@@ -3,6 +3,7 @@ import { Playfair_Display, Lora } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import SiteFooter from "@/components/SiteFooter";
+import { SITE_NAME, SITE_URL } from "@/lib/legal";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -19,10 +20,39 @@ const lora = Lora({
   display: "swap",
 });
 
+const TITLE = "Phon.Audio — Signal Chain Compatibility Engine";
+const DESCRIPTION =
+  "Find perfect gear pairings. Check impedance, power, gain staging, and damping across your full audio signal chain — source to speaker.";
+
 export const metadata: Metadata = {
-  title: "Phon.Audio — Signal Chain Compatibility Engine",
-  description:
-    "Find perfect gear pairings. Check impedance, power, gain staging, and damping across your full audio signal chain — source to speaker.",
+  // Required for OG/canonical URLs to resolve absolutely from relative paths.
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: TITLE,
+    // Pages set a bare title; this appends the brand consistently.
+    template: "%s | Phon.Audio",
+  },
+  description: DESCRIPTION,
+  applicationName: SITE_NAME,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    title: TITLE,
+    description: DESCRIPTION,
+    url: SITE_URL,
+    locale: "en_GB",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

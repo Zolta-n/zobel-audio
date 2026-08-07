@@ -113,6 +113,26 @@ export const CATEGORY_LABELS: Record<ComponentCategory, string> = {
   headphone:    "Headphones",
 };
 
+/**
+ * Singular, prose-friendly category names for page titles and descriptions.
+ * CATEGORY_LABELS is plural because it labels filter pills, which reads wrong
+ * in a sentence about one product ("SA30 — Integrated Amps specifications").
+ * These also use the fuller term people actually search for.
+ */
+export const CATEGORY_LABELS_SINGULAR: Record<ComponentCategory, string> = {
+  source:       "Source",
+  turntable:    "Turntable",
+  dac:          "DAC",
+  preamp:       "Preamplifier",
+  power_amp:    "Power Amplifier",
+  tube_amp_se:  "Single-Ended Tube Amplifier",
+  tube_amp_pp:  "Push-Pull Tube Amplifier",
+  integrated:   "Integrated Amplifier",
+  headphone_amp:"Headphone Amplifier",
+  speaker:      "Speaker",
+  headphone:    "Headphones",
+};
+
 export const CATEGORY_BADGE: Record<ComponentCategory, string> = {
   source:       "SRC",
   turntable:    "TT",

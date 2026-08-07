@@ -10,7 +10,7 @@ import {
 } from "@/lib/legal";
 
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${SITE_NAME}`,
+  title: "Privacy Policy",
   description:
     "What data Phon.Audio collects, why, how long it is kept, and the rights you have over it under the GDPR.",
   alternates: { canonical: "/privacy" },

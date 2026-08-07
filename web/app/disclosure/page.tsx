@@ -9,7 +9,7 @@ import {
 } from "@/lib/legal";
 
 export const metadata: Metadata = {
-  title: `Affiliate Disclosure | ${SITE_NAME}`,
+  title: "Affiliate Disclosure",
   description:
     "How Phon.Audio makes money, which links earn commission, and why affiliate relationships do not influence the compatibility engine's verdicts.",
   alternates: { canonical: "/disclosure" },
