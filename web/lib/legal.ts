@@ -7,7 +7,7 @@
 export const SITE_OPERATOR = "Zoltán Németh";
 
 /** Contact address for privacy, legal and general enquiries. */
-export const CONTACT_EMAIL = "zoltan.nemeth@zobel.audio";
+export const CONTACT_EMAIL = "contact@zobel.audio";
 
 /**
  * Postal address of the controller.
