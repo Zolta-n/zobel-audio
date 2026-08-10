@@ -43,6 +43,10 @@ export interface UIComponent {
   /** Submitted by a user and still awaiting admin review — visible only to
    *  its submitter (and admins) until approved. */
   pendingReview?: boolean;
+  /** A human has checked these specs against their sources. Distinct from the
+   *  automated corroboration signal in the collection pipeline — this one is
+   *  only ever set by a person, so it is safe to show users as a trust mark. */
+  specsVerified?: boolean;
 }
 
 /** A single node in the user's chain */

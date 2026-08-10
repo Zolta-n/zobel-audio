@@ -35,6 +35,7 @@ export function rowToComponent(row: ComponentRow): UIComponent {
     affiliateUrl: row.affiliate_url ?? null,
     imageUrl: row.image_url ?? null,
     pendingReview: row.created_by != null && row.verified !== true,
+    specsVerified: row.verified === true,
   };
 }
 

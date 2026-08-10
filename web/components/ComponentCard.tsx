@@ -65,6 +65,19 @@ export default function ComponentCard({ component, isFavorite, onToggleFavorite,
               {component.manufacturer}
             </span>
           )}
+          {component.specsVerified && (
+            <span
+              title="Specs reviewed by a person against their published sources"
+              style={{
+                fontSize: "0.68rem",
+                color: "var(--pa-accent2)",
+                fontFamily: "var(--pa-font-ui)",
+                letterSpacing: "0.08em",
+              }}
+            >
+              &#10003;
+            </span>
+          )}
         </div>
         <div style={{
           fontFamily: "var(--pa-font-display)",

@@ -207,6 +207,19 @@ export default async function ComponentPage({
               {component.manufacturer ? ` \u00B7 ${component.manufacturer}` : ""}
             </p>
             <h1 className="text-2xl font-bold text-pa-text mb-2" style={{ fontFamily: "var(--pa-font-display)" }}>{component.name}</h1>
+            {component.specsVerified && (
+              <p
+                className="inline-flex items-center gap-1.5 text-xs font-semibold mb-2 rounded px-2 py-1 border"
+                style={{
+                  borderColor: "var(--pa-status-ok-border, #4f7942)",
+                  background: "var(--pa-status-ok-bg, #eef4ea)",
+                  color: "var(--pa-status-ok-text, #2f4a28)",
+                }}
+                title="A person has checked these specifications against their published sources."
+              >
+                <span aria-hidden="true">&#10003;</span> Specs reviewed
+              </p>
+            )}
             {component.note && (
               <p className="text-sm text-amber-700 bg-amber-50 rounded px-3 py-1.5 border border-amber-200">
                 {component.note}
