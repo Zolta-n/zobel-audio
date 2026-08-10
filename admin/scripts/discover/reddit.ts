@@ -4,7 +4,7 @@
 
 import type { Snippet } from "./sources";
 
-const REDDIT_UA = "PhonAudioBot/1.0 (component discovery; contact via phon-audio.com)";
+const REDDIT_UA = "ZobelAudioBot/1.0 (component discovery; contact via zobel-audio.com)";
 const DELAY_MS = 1100; // < 60 req/min, well under the 100 QPM cap
 
 interface RedditPost {

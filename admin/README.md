@@ -1,4 +1,4 @@
-# Phon.Audio Admin — discovery → collection → migration pipeline
+# Zobel.Audio Admin — discovery → collection → migration pipeline
 
 Standalone internal tool (never linked from the consumer app) that finds popular
 audiophile gear in community sources, collects specs for admin-selected items,
@@ -68,5 +68,5 @@ visible on `/runs`.
   `middleware.ts`) only redirects logged-out visitors; real authorization is
   `requireAdminPage()` / `requireAdminApi()` in every page and route handler.
 - **Politeness:** all HTML fetching honors robots.txt (`isAllowedByRobots`) with
-  the identifying PhonAudioBot UA; Reddit is sequential and well under rate
+  the identifying ZobelAudioBot UA; Reddit is sequential and well under rate
   limits; only aggregate counts + URLs are stored from community content.

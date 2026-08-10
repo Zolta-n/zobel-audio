@@ -6,7 +6,7 @@ import { SITE_OPERATOR, CONTACT_EMAIL, SITE_NAME, LEGAL_LAST_UPDATED } from "@/l
 export const metadata: Metadata = {
   title: `Terms of Use | ${SITE_NAME}`,
   description:
-    "The terms governing use of Phon.Audio: what the compatibility engine is and is not, accounts, contributions, and limits of liability.",
+    "The terms governing use of Zobel.Audio: what the compatibility engine is and is not, accounts, contributions, and limits of liability.",
   alternates: { canonical: "/terms" },
 };
 

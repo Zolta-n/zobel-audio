@@ -2,7 +2,7 @@
 
 ## Context
 
-phon.audio's compatibility engine only produces trustworthy answers when each component's `specs` are **complete** and **verified**. Manufacturer pages publish only 2-4 of the ~8-15 fields the port model (`src/types.ts`) needs per component, so the catalog is sparse. The repo already has a working end-to-end pipeline (admin app: Discovery → Selection → Collection → Staged review → Migration, with per-field provenance in `staged_components.field_meta` and a `verified` flag on the public `components` table). The gap is **sourcing depth and verification rigor**, not architecture.
+zobel.audio's compatibility engine only produces trustworthy answers when each component's `specs` are **complete** and **verified**. Manufacturer pages publish only 2-4 of the ~8-15 fields the port model (`src/types.ts`) needs per component, so the catalog is sparse. The repo already has a working end-to-end pipeline (admin app: Discovery → Selection → Collection → Staged review → Migration, with per-field provenance in `staged_components.field_meta` and a `verified` flag on the public `components` table). The gap is **sourcing depth and verification rigor**, not architecture.
 
 This plan does two things, in order (quality first, then batch):
 

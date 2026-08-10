@@ -1,4 +1,4 @@
-// Re-exports the Phon.Audio deterministic engine for use in Next.js API routes.
+// Re-exports the Zobel.Audio deterministic engine for use in Next.js API routes.
 // Engine logic is server-side only — never imported in client components.
 export { evaluateChain, formatReport } from "../../src/engine/index";
 export type {

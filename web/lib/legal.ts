@@ -7,7 +7,7 @@
 export const SITE_OPERATOR = "Zoltán Németh";
 
 /** Contact address for privacy, legal and general enquiries. */
-export const CONTACT_EMAIL = "zoltan.nemeth@phon.audio";
+export const CONTACT_EMAIL = "zoltan.nemeth@zobel.audio";
 
 /**
  * Postal address of the controller.
@@ -20,8 +20,8 @@ export const CONTACT_EMAIL = "zoltan.nemeth@phon.audio";
  */
 export const POSTAL_ADDRESS = "";
 
-export const SITE_NAME = "Phon.Audio";
-export const SITE_URL = "https://phon.audio";
+export const SITE_NAME = "Zobel.Audio";
+export const SITE_URL = "https://zobel.audio";
 
 /** Date the legal documents were last revised (ISO, YYYY-MM-DD). */
 export const LEGAL_LAST_UPDATED = "2026-08-07";

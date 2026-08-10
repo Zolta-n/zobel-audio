@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Phon.Audio — expert-tier figure registry
+// Zobel.Audio — expert-tier figure registry
 //
 // Keyed by the explainer slug (engine check id or ContextSettings field name).
 // Consumers look up FIGURES[slug]; a missing key simply means the parameter

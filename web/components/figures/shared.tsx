@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Phon.Audio — shared primitives for expert-tier figures
+// Zobel.Audio — shared primitives for expert-tier figures
 //
 // Every figure is a pure, server-safe SVG component: no client JS, no state,
 // no imports beyond React types. Colors come from the site's --pa-* variables

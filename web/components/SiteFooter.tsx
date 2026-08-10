@@ -76,7 +76,7 @@ export default function SiteFooter() {
             margin: 0,
           }}
         >
-          Phon<span style={{ color: "rgba(217,119,6,0.7)" }}>.</span>Audio — High-fidelity signal
+          Zobel<span style={{ color: "rgba(217,119,6,0.7)" }}>.</span>Audio — High-fidelity signal
           chain design © 2026
         </p>
       </div>

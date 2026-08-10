@@ -20,7 +20,7 @@ const lora = Lora({
 });
 
 export const metadata: Metadata = {
-  title: "Phon.Audio — Signal Chain Compatibility Engine",
+  title: "Zobel.Audio — Signal Chain Compatibility Engine",
   description:
     "Find perfect gear pairings. Check impedance, power, gain staging, and damping across your full audio signal chain — source to speaker.",
 };

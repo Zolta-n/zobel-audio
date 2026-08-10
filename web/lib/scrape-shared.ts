@@ -12,7 +12,7 @@ import * as cheerio from "cheerio";
 
 /** Honest, identifying UA for all outbound scraping. */
 export const USER_AGENT =
-  "Mozilla/5.0 (compatible; PhonAudioBot/1.0; +https://phon-audio.com/bot)";
+  "Mozilla/5.0 (compatible; ZobelAudioBot/1.0; +https://zobel-audio.com/bot)";
 
 /** One model for both pipelines so batch and on-demand output match. */
 export const SCRAPE_MODEL = "claude-sonnet-4-6";
@@ -260,7 +260,7 @@ function parseRobots(text: string): RobotsGroup[] {
  * disallow rules in the most specific matching group. Unreachable or missing
  * robots.txt counts as allowed.
  */
-export async function isAllowedByRobots(rawUrl: string, botToken = "phonaudiobot"): Promise<boolean> {
+export async function isAllowedByRobots(rawUrl: string, botToken = "zobelaudiobot"): Promise<boolean> {
   let url: URL;
   try {
     url = new URL(rawUrl);

@@ -11,7 +11,7 @@ import {
 export const metadata: Metadata = {
   title: `Affiliate Disclosure | ${SITE_NAME}`,
   description:
-    "How Phon.Audio makes money, which links earn commission, and why affiliate relationships do not influence the compatibility engine's verdicts.",
+    "How Zobel.Audio makes money, which links earn commission, and why affiliate relationships do not influence the compatibility engine's verdicts.",
   alternates: { canonical: "/disclosure" },
 };
 

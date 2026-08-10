@@ -62,7 +62,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <span className="text-pa-accent text-3xl" style={{ fontFamily: "var(--pa-font-display)" }}>Ω</span>
-          <h1 className="text-2xl font-bold text-pa-text mt-3 mb-1" style={{ fontFamily: "var(--pa-font-display)" }}>Sign in to Phon.Audio</h1>
+          <h1 className="text-2xl font-bold text-pa-text mt-3 mb-1" style={{ fontFamily: "var(--pa-font-display)" }}>Sign in to Zobel.Audio</h1>
           <p className="text-pa-muted text-sm">Save and share your signal chains</p>
         </div>
 

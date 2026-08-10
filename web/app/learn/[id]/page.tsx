@@ -23,9 +23,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { id } = await params;
   const entry = getExplainer(id);
-  if (!entry) return { title: "Not found — Phon.Audio" };
+  if (!entry) return { title: "Not found — Zobel.Audio" };
   return {
-    title: `${entry.label} — Phon.Audio`,
+    title: `${entry.label} — Zobel.Audio`,
     description: entry.summary,
     alternates: { canonical: `/learn/${entry.slug}` },
   };

@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Phon.Audio — parameter explainers (single source of truth)
+// Zobel.Audio — parameter explainers (single source of truth)
 //
 // Static editorial content for every metric the engine evaluates, plus the
 // room/listening-context inputs that feed them. Keyed by the engine's stable

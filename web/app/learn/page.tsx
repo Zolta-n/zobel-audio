@@ -3,7 +3,7 @@ import Link from "next/link";
 import { explainersByGroup } from "@/lib/explainers";
 
 export const metadata: Metadata = {
-  title: "Learn — Audio Signal Chain Parameters | Phon.Audio",
+  title: "Learn — Audio Signal Chain Parameters | Zobel.Audio",
   description:
     "Plain-language to expert explanations of every electrical parameter that determines audio gear compatibility: impedance bridging, damping factor, gain staging, power headroom, and more.",
   alternates: { canonical: "/learn" },

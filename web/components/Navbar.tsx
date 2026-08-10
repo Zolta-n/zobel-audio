@@ -26,7 +26,7 @@ export default function Navbar() {
           textDecoration: "none",
           letterSpacing: "0.06em",
         }}>
-          Phon<span style={{ color: "var(--pa-accent)" }}>.</span>Audio
+          Zobel<span style={{ color: "var(--pa-accent)" }}>.</span>Audio
         </Link>
         <nav style={{ display: "flex", gap: "40px", alignItems: "center" }}>
           <Link href="/builder" className="pa-navlink">Compatibility</Link>
