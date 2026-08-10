@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Phon.Audio — core schema
+// Zobel.Audio — core schema
 //
 // Port-based model: every component declares input and output ports. Each port
 // carries a signal *domain* and the electrical specs relevant to that domain.

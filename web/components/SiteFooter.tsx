@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AMAZON_DISCLOSURE } from "@/lib/legal";
+import { AMAZON_DISCLOSURE, SITE_NAME } from "@/lib/legal";
 
 const LINKS = [
   { href: "/components", label: "Components" },
@@ -76,8 +76,7 @@ export default function SiteFooter() {
             margin: 0,
           }}
         >
-          Phon<span style={{ color: "rgba(217,119,6,0.7)" }}>.</span>Audio — High-fidelity signal
-          chain design © 2026
+          {SITE_NAME} — High-fidelity signal chain design © 2026
         </p>
       </div>
     </footer>

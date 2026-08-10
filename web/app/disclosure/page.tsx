@@ -10,8 +10,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Affiliate Disclosure",
-  description:
-    "How Phon.Audio makes money, which links earn commission, and why affiliate relationships do not influence the compatibility engine's verdicts.",
+  description: `How ${SITE_NAME} makes money, which links earn commission, and why affiliate relationships do not influence the compatibility engine's verdicts.`,
   alternates: { canonical: "/disclosure" },
 };
 

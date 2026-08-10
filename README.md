@@ -1,4 +1,4 @@
-# Phon.Audio
+# Zobel.Audio
 
 A deterministic **compatibility engine for full audio signal chains** —
 source → DAC → preamp → power amp → speaker (and headphone chains), including

@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Phon.Audio — display equation block
+// Zobel.Audio — display equation block
 //
 // Renders a MathML string (native browser support, zero JS, crawlable) as a
 // centered display equation with a muted caption. The MathML comes from the
