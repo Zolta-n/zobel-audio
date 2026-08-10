@@ -1,5 +1,7 @@
 import Link from "next/link";
 import AuthButton from "./AuthButton";
+import { ZobelWordmark } from "./ZobelWordmark";
+import { SITE_NAME } from "@/lib/legal";
 
 export default function Navbar() {
   return (
@@ -18,15 +20,8 @@ export default function Navbar() {
         alignItems: "center",
         justifyContent: "space-between",
       }}>
-        <Link href="/" style={{
-          fontFamily: "var(--pa-font-display)",
-          fontSize: "1.45rem",
-          fontWeight: 500,
-          color: "var(--pa-cream)",
-          textDecoration: "none",
-          letterSpacing: "0.06em",
-        }}>
-          Phon<span style={{ color: "var(--pa-accent)" }}>.</span>Audio
+        <Link href="/" aria-label={SITE_NAME} style={{ textDecoration: "none", display: "flex" }}>
+          <ZobelWordmark size={24} />
         </Link>
         <nav style={{ display: "flex", gap: "40px", alignItems: "center" }}>
           <Link href="/builder" className="pa-navlink">Compatibility</Link>

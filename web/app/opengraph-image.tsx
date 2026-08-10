@@ -1,19 +1,48 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+import { SITE_NAME } from "@/lib/legal";
 
-export const alt = "Phon.Audio — Signal Chain Compatibility Engine";
+export const alt = `${SITE_NAME} — Signal Chain Compatibility Engine`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 /**
  * Default social card, generated at build time so there is no binary asset to
- * keep in sync with the brand. Colours mirror the --pa-* tokens in globals.css.
+ * keep in sync with the brand.
  *
- * Uses ImageResponse's built-in font rather than the brand faces: loading
- * Playfair would mean committing a .ttf and reading it at build time, which is
- * not worth it for one image. The amber rule, gradient and wordmark carry the
- * brand instead.
+ * The brand faces are read from disk rather than pulled through
+ * next/font/google: Satori needs raw font bytes, and the handoff calls out OG
+ * images specifically as a context where the webfonts are not loaded. The two
+ * TTFs in assets/ are subset to latin (~48 KB together) for that reason. Only
+ * ttf/otf/woff are supported here — woff2 is rejected.
+ *
+ * The mark is inlined as a data-URI SVG because Satori renders <img> reliably
+ * where support for inline <svg> children is patchier.
  */
-export default function Image() {
+
+const BG = "#14110f";
+const FG = "#efe9df";
+const FG_2 = "#c9bfb1";
+const FG_3 = "#8a7f72";
+const LINE = "#2b2521";
+const ACCENT = "#F4A261";
+
+const MARK_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 44 44" fill="none">
+  <circle cx="22" cy="22" r="20.5" stroke="${ACCENT}" stroke-width="1" opacity="0.5"/>
+  <path d="M8 27 C13 27 14 13 20 13 C26 13 27 27 36 27" stroke="${FG}" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M8 27 H36" stroke="${ACCENT}" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="36" cy="27" r="2.6" fill="${ACCENT}"/>
+</svg>`;
+
+const MARK_DATA_URI = `data:image/svg+xml;base64,${Buffer.from(MARK_SVG).toString("base64")}`;
+
+export default async function Image() {
+  const [garamond, plexMono] = await Promise.all([
+    readFile(join(process.cwd(), "assets/EBGaramond-Medium.ttf")),
+    readFile(join(process.cwd(), "assets/IBMPlexMono-Medium.ttf")),
+  ]);
+
   return new ImageResponse(
     (
       <div
@@ -24,46 +53,58 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "88px",
-          background: "linear-gradient(135deg, #140b00 0%, #2a1705 55%, #3d2208 100%)",
-          color: "#fdf6ec",
-          fontFamily: "serif",
+          background: BG,
+          color: FG,
+          fontFamily: "EB Garamond",
         }}
       >
-        {/* Amber rule + kicker, echoing .pa-kicker */}
-        <div style={{ display: "flex", alignItems: "center", gap: "18px", marginBottom: "34px" }}>
-          <div style={{ width: "72px", height: "3px", background: "#d97706" }} />
-          <div
-            style={{
-              fontSize: "22px",
-              letterSpacing: "8px",
-              textTransform: "uppercase",
-              color: "#d97706",
-              fontFamily: "sans-serif",
-            }}
-          >
-            Phon.Audio
+        {/* Horizontal lockup: mark · gap · Zobel· · AUDIO */}
+        <div style={{ display: "flex", alignItems: "center", gap: "18px" }}>
+          <img src={MARK_DATA_URI} width={88} height={88} alt="" />
+          <div style={{ display: "flex", alignItems: "baseline" }}>
+            <div style={{ fontSize: "68px", letterSpacing: "0.01em" }}>Zobel</div>
+            <div style={{ fontSize: "68px", color: ACCENT }}>.</div>
+            <div
+              style={{
+                fontSize: "24px",
+                fontFamily: "IBM Plex Mono",
+                letterSpacing: "5px",
+                color: FG_3,
+                paddingLeft: "6px",
+              }}
+            >
+              AUDIO
+            </div>
           </div>
         </div>
 
-        <div style={{ fontSize: "82px", lineHeight: 1.1, maxWidth: "900px" }}>
+        {/* Hairline, not elevation — the rule the whole system leans on. */}
+        <div style={{ height: "1px", background: LINE, margin: "52px 0" }} />
+
+        <div style={{ fontSize: "76px", lineHeight: 1.1, maxWidth: "940px" }}>
           Every connection, every impedance, every watt.
         </div>
 
         <div
           style={{
-            fontSize: "32px",
+            display: "flex",
+            fontSize: "30px",
             lineHeight: 1.45,
-            color: "rgba(253,246,236,0.72)",
-            marginTop: "30px",
-            maxWidth: "860px",
-            fontStyle: "italic",
+            color: FG_2,
+            marginTop: "28px",
+            maxWidth: "880px",
           }}
         >
-          Check impedance, power, gain staging and damping across your full
-          signal chain — source to speaker.
+          Signal chain compatibility, <span style={{ color: ACCENT }}>by the numbers</span>.
         </div>
       </div>
     ),
-    size,
+    {
+      ...size,
+      fonts: [
+        { name: "EB Garamond", data: garamond, style: "normal", weight: 500 },
+        { name: "IBM Plex Mono", data: plexMono, style: "normal", weight: 500 },
+      ],
+    },
   );
 }
