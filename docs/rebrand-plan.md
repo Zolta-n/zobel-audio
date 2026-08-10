@@ -19,7 +19,7 @@ The code changes are easy. The failure modes are all sequencing:
 
 | Risk | Why | Mitigation |
 |---|---|---|
-| **Auth email blackout** | Brevo's DKIM/SPF records live on `phon.audio`. Sign-in is magic-link/OTP only — no passwords. If the old DNS dies before the new domain is authenticated in Brevo, **nobody can log in at all.** | Authenticate the new domain in Brevo and send a real test email *before* cutover. |
+| **Auth email blackout** | Sign-in is magic-link/OTP only — no passwords — so Supabase's SMTP relay must work on the new domain before cutover, or **nobody can log in at all.** Largely already defused: `zobel.audio` has Zoho Mail's MX/DKIM/SPF live in Cloudflare DNS ahead of the code cutover (see `docs/zoho-smtp-setup.md`), unlike the original plan for a separately-authenticated relay. | Wire Supabase's custom SMTP to Zoho and send a real test email *before* cutover. |
 | **Lost admin identity** | `zoltan.nemeth@phon.audio` is in `ADMIN_EMAILS` (local + Vercel) and exists as a Supabase auth account. It becomes unreachable. | `zn.ponty@yahoo.com` is also an admin and is unaffected — **verify this before starting.** Add the new-domain admin address and confirm it works before removing the old. |
 | **Broken login redirects** | Supabase Site URL and redirect URLs point at `phon.audio`. | Add the new domain's callback URLs before cutover; remove the old only after. |
 | **Indexing the wrong domain** | Commit `7bbe4bd` (SEO: sitemap, robots, canonicals) is committed locally but **not pushed**. Shipping it now would actively drive Google to index `phon.audio` canonical URLs. | **Do not push `7bbe4bd` until the new domain is live.** Rebase the rename onto it and ship them together. |
@@ -103,8 +103,12 @@ These bypass `legal.ts` and must be changed by hand. Prefer importing `SITE_NAME
 ## Phase 2 — Platform settings, in dependency order
 
 1. **Cloudflare — register the new domain.** Nothing else can proceed.
-2. **Cloudflare Email Routing on the new domain.** Recreate the forwarding rule and **send a real test email that lands in the destination inbox.** This address becomes the published legal contact.
-3. **Brevo — authenticate the new domain.** The native Cloudflare OAuth integration creates the records automatically, as it did for `phon.audio`. Update the sender address. **Send a test auth email end-to-end before going further** — this is the single most likely thing to break the site.
+2. **Mailbox on the new domain.** No separate email-routing step needed if a
+   real mailbox provider (e.g. Zoho Mail) is already handling MX/DKIM/SPF for
+   the domain — verify the published contact address actually receives mail.
+3. **Zoho SMTP → Supabase.** See `docs/zoho-smtp-setup.md`. **Send a test auth
+   email end-to-end before going further** — this is the single most likely
+   thing to break the site.
 4. **Supabase**
    - Auth → URL Configuration: add the new Site URL and `/auth/callback` redirect URLs. Keep the old entries until cutover.
    - Auth → SMTP: sender address on the new domain.
@@ -112,7 +116,11 @@ These bypass `legal.ts` and must be changed by hand. Prefer importing `SITE_NAME
    - Create the new admin auth account and confirm sign-in works.
    - Rename the project (cosmetic; ref unchanged).
 5. **Vercel**
-   - Add the new domain and `www`, confirm certificates issue and the apex→www redirect behaves.
+   - Add the new domain and `www`, confirm certificates issue. `SITE_URL` in
+     `web/lib/legal.ts` is the bare apex (no `www`) — set the apex as the
+     primary/production domain and redirect `www` → apex, the *opposite* of
+     `phon.audio`'s current apex→`www` redirect. Confirm that redirect
+     direction, not the old one, is what's actually configured.
    - Env vars: `NEXT_PUBLIC_APP_URL` → new domain; `ADMIN_EMAILS` → drop the `@phon.audio` address, add the replacement.
    - **Redeploy** — env changes do not apply to existing deployments.
    - Rename the project (changes the `*.vercel.app` URL).

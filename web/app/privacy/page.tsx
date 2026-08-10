@@ -115,7 +115,7 @@ export default function PrivacyPage() {
           <strong>Vercel</strong> — application hosting and delivery.
         </li>
         <li>
-          <strong>Brevo</strong> — delivery of authentication emails.
+          <strong>Zoho</strong> — delivery of authentication emails.
         </li>
       </ul>
       <p>
