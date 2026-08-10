@@ -4,9 +4,8 @@ import LegalPage from "@/components/LegalPage";
 import { SITE_OPERATOR, CONTACT_EMAIL, SITE_NAME, LEGAL_LAST_UPDATED } from "@/lib/legal";
 
 export const metadata: Metadata = {
-  title: `Terms of Use | ${SITE_NAME}`,
-  description:
-    "The terms governing use of Phon.Audio: what the compatibility engine is and is not, accounts, contributions, and limits of liability.",
+  title: "Terms of Use",
+  description: `The terms governing use of ${SITE_NAME}: what the compatibility engine is and is not, accounts, contributions, and limits of liability.`,
   alternates: { canonical: "/terms" },
 };
 

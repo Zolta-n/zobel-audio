@@ -10,9 +10,22 @@
 import Anthropic from "@anthropic-ai/sdk";
 import * as cheerio from "cheerio";
 
-/** Honest, identifying UA for all outbound scraping. */
+/**
+ * Honest, identifying UA for all outbound scraping.
+ *
+ * The contact is a mailto rather than a +URL: the previous value advertised
+ * https://phon-audio.com/bot, a domain that was never owned, so anyone trying
+ * to reach us hit nothing. Keep the token here in step with BOT_TOKEN below.
+ */
 export const USER_AGENT =
-  "Mozilla/5.0 (compatible; PhonAudioBot/1.0; +https://phon-audio.com/bot)";
+  "Mozilla/5.0 (compatible; ZobelAudioBot/1.0; +mailto:contact@zobel.audio)";
+
+/**
+ * The lowercased product token a site's robots.txt would name to address this
+ * crawler. It MUST stay consistent with USER_AGENT above — if they drift,
+ * robots.txt group matching silently stops finding our rules.
+ */
+export const BOT_TOKEN = "zobelaudiobot";
 
 /** One model for both pipelines so batch and on-demand output match. */
 export const SCRAPE_MODEL = "claude-sonnet-4-6";
@@ -260,7 +273,7 @@ function parseRobots(text: string): RobotsGroup[] {
  * disallow rules in the most specific matching group. Unreachable or missing
  * robots.txt counts as allowed.
  */
-export async function isAllowedByRobots(rawUrl: string, botToken = "phonaudiobot"): Promise<boolean> {
+export async function isAllowedByRobots(rawUrl: string, botToken = BOT_TOKEN): Promise<boolean> {
   let url: URL;
   try {
     url = new URL(rawUrl);

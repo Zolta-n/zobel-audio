@@ -23,9 +23,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { id } = await params;
   const entry = getExplainer(id);
-  if (!entry) return { title: "Not found — Phon.Audio" };
+  // Bare titles: the root layout's title template appends the brand. Repeating
+  // it here rendered "Damping Factor — Phon.Audio | Phon.Audio".
+  if (!entry) return { title: "Not found" };
   return {
-    title: `${entry.label} — Phon.Audio`,
+    title: entry.label,
     description: entry.summary,
     alternates: { canonical: `/learn/${entry.slug}` },
   };

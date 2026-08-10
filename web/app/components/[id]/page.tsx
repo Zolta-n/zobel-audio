@@ -1,10 +1,60 @@
+import type { Metadata } from "next";
+import { cache } from "react";
 import type { Port } from "@/types";
-import { CATEGORY_LABELS } from "@/types";
+import { CATEGORY_LABELS, CATEGORY_LABELS_SINGULAR } from "@/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getComponentById } from "@/lib/getComponents";
+import { fullComponentName } from "@/lib/componentTitle";
 import { getViewer, canEditComponent } from "@/lib/entitlements";
 import { createServiceClient } from "@/lib/supabase-admin";
+
+// generateMetadata and the page body both need the component. Cache per request
+// so it costs one query, not two.
+const loadComponent = cache(getComponentById);
+
+const loadOwnership = cache(async (id: string) => {
+  const { data } = await createServiceClient()
+    .from("components")
+    .select("created_by, verified")
+    .eq("id", id)
+    .single();
+  return data;
+});
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const component = await loadComponent(id);
+  if (!component) return { title: "Component not found" };
+
+  const label = CATEGORY_LABELS_SINGULAR[component.category] ?? "Component";
+  const fullName = fullComponentName(component.manufacturer, component.name);
+  const title = `${fullName} — ${label} Specifications`;
+  const description =
+    `Full specifications and compatibility data for the ${fullName} ${label.toLowerCase()}. ` +
+    `Check impedance matching, gain staging and power headroom against the rest of your signal chain.`;
+
+  return {
+    title,
+    description,
+    alternates: { canonical: `/components/${component.id}` },
+    // A submission awaiting review is visible only to its submitter, so it must
+    // not be indexed even if that person shares the URL.
+    ...(component.pendingReview ? { robots: { index: false, follow: false } } : {}),
+    openGraph: {
+      type: "article",
+      title,
+      description,
+      url: `/components/${component.id}`,
+      ...(component.imageUrl ? { images: [{ url: component.imageUrl }] } : {}),
+    },
+    twitter: { card: "summary_large_image", title, description },
+  };
+}
 
 /** Impact descriptions for missing specs */
 const UNKNOWN_IMPACT: Record<string, string> = {
@@ -113,16 +163,12 @@ export default async function ComponentPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [component, viewer] = await Promise.all([getComponentById(id), getViewer()]);
+  const [component, viewer] = await Promise.all([loadComponent(id), getViewer()]);
   if (!component) notFound();
 
-  // getComponentById already refused rows this viewer may not see, so reaching
+  // loadComponent already refused rows this viewer may not see, so reaching
   // here with pendingReview means it is their own submission (or they are admin).
-  const { data: row } = await createServiceClient()
-    .from("components")
-    .select("created_by, verified")
-    .eq("id", id)
-    .single();
+  const row = await loadOwnership(id);
   const canEdit = !!row && canEditComponent(viewer, row);
 
   return (

@@ -4,7 +4,9 @@
 
 import type { Snippet } from "./sources";
 
-const REDDIT_UA = "PhonAudioBot/1.0 (component discovery; contact via phon-audio.com)";
+// Reddit's API rules expect a contactable UA, so this carries a real mailbox —
+// the previous value cited phon-audio.com, a domain that was never owned.
+const REDDIT_UA = "ZobelAudioBot/1.0 (component discovery; contact@zobel.audio)";
 const DELAY_MS = 1100; // < 60 req/min, well under the 100 QPM cap
 
 interface RedditPost {

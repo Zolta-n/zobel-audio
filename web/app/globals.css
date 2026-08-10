@@ -1,6 +1,39 @@
 @import "tailwindcss";
 
 :root {
+  /* ---------------------------------------------------------------------
+   * Zobel.Audio brand tokens.
+   *
+   * The identity these come from is dark-first: warm near-black ground, bone
+   * type, one warm accent, 2px radius everywhere and NO shadows — depth comes
+   * from hairlines, not elevation. Bone (--z-bg-invert) is a reversed moment
+   * for print or a single hero band, not a light theme.
+   *
+   * Only the wordmark and the OG card consume these today; the rest of the UI
+   * still runs on the --pa-* cream/amber set below. The visual redesign
+   * migrates --pa-* onto these and then deletes it. Do not mix the two sets in
+   * one surface in the meantime.
+   * ------------------------------------------------------------------- */
+  --z-bg:        #14110f; /* page ground */
+  --z-bg-raised: #1b1714; /* cards, panels */
+  --z-bg-hover:  #221d19; /* hover lifts one step */
+  --z-line:      #2b2521; /* the 1px hairline that replaces shadows */
+
+  --z-fg:   #efe9df; /* primary type on dark */
+  --z-fg-2: #c9bfb1; /* editorial body */
+  --z-fg-3: #8a7f72; /* eyebrows, mono labels */
+
+  /* Reversed (bone) ground. */
+  --z-bg-invert:   #efe9df;
+  --z-line-invert: #ded5c6;
+  --z-fg-invert:   #14110f;
+  --z-fg-invert-2: #5c5348;
+
+  --z-accent: #F4A261; /* one accent per surface — never pair two */
+  --z-accent-oxblood: #9B3B36; /* warnings only */
+
+  --z-radius: 2px; /* everywhere; no pills, no large radii */
+
   /* Cream surfaces */
   --pa-bg:       #faf8f5;
   --pa-surface:  #f3ede3;

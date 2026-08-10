@@ -4,6 +4,8 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase";
+import { ZobelMark } from "@/components/ZobelWordmark";
+import { SITE_NAME } from "@/lib/legal";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -61,15 +63,20 @@ export default function LoginPage() {
     <div className="flex items-center justify-center min-h-[calc(100vh-10rem)] px-4">
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
-          <span className="text-pa-accent text-3xl" style={{ fontFamily: "var(--pa-font-display)" }}>Ω</span>
-          <h1 className="text-2xl font-bold text-pa-text mt-3 mb-1" style={{ fontFamily: "var(--pa-font-display)" }}>Sign in to Phon.Audio</h1>
+          {/* Cream ground, so the curve takes the inverted (near-black) fg. */}
+          <span className="inline-flex justify-center">
+            <ZobelMark size={40} fg="var(--z-fg-invert, #14110f)" />
+          </span>
+          <h1 className="text-2xl font-bold text-pa-text mt-3 mb-1" style={{ fontFamily: "var(--pa-font-display)" }}>Sign in to {SITE_NAME}</h1>
           <p className="text-pa-muted text-sm">Save and share your signal chains</p>
         </div>
 
         <div className="bg-pa-cream rounded-xl border border-pa-border p-8" style={{ boxShadow: "var(--pa-shadow-md)" }}>
           {sent ? (
             <div className="text-center">
-              <p className="text-pa-accent text-2xl mb-3" style={{ fontFamily: "var(--pa-font-display)" }}>Ω</p>
+              <p className="mb-3 flex justify-center">
+                <ZobelMark size={32} fg="var(--z-fg-invert, #14110f)" />
+              </p>
               <p className="font-semibold text-pa-text mb-2">Check your inbox</p>
               <p className="text-sm text-pa-muted mb-5">
                 We sent a link and a 6-digit code to <strong>{email}</strong>.
