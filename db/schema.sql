@@ -162,6 +162,17 @@ alter table public.profiles
 alter table public.profiles
   add constraint profiles_tier_check check (tier in ('free', 'paid'));
 
+-- Stripe customer id, written by the billing webhook. Needed because a
+-- `customer.subscription.deleted` event identifies a Stripe *customer*, not a
+-- Supabase user — without this mapping there is no way to know whose tier to
+-- revoke on cancellation. Unique so one Stripe customer cannot be attached to
+-- two accounts.
+alter table public.profiles
+  add column if not exists stripe_customer_id text;
+create unique index if not exists profiles_stripe_customer_id_key
+  on public.profiles (stripe_customer_id)
+  where stripe_customer_id is not null;
+
 alter table public.profiles enable row level security;
 
 -- A user may read their own profile; only the service key may write it, so a

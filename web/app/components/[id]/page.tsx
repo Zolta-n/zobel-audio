@@ -8,6 +8,7 @@ import { getComponentById } from "@/lib/getComponents";
 import { fullComponentName } from "@/lib/componentTitle";
 import { getViewer, canEditComponent } from "@/lib/entitlements";
 import { createServiceClient } from "@/lib/supabase-admin";
+import UpgradeNotice from "@/components/UpgradeNotice";
 
 // generateMetadata and the page body both need the component. Cache per request
 // so it costs one query, not two.
@@ -159,11 +160,17 @@ function PortSpecs({ port }: { port: Port }) {
 
 export default async function ComponentPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ upgrade?: string }>;
 }) {
   const { id } = await params;
-  const [component, viewer] = await Promise.all([loadComponent(id), getViewer()]);
+  const [component, viewer, query] = await Promise.all([
+    loadComponent(id),
+    getViewer(),
+    searchParams,
+  ]);
   if (!component) notFound();
 
   // loadComponent already refused rows this viewer may not see, so reaching
@@ -173,6 +180,12 @@ export default async function ComponentPage({
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-10">
+      {query.upgrade && (
+        <div className="mb-6">
+          <UpgradeNotice param={query.upgrade} />
+        </div>
+      )}
+
       {component.pendingReview && (
         <div
           className="mb-6 rounded-lg border px-4 py-3 text-sm"
