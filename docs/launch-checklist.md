@@ -57,8 +57,12 @@ them. Starting the indexing clock first gives that deadline a chance.
 ## A3. Submit the sitemap
 
 7. In Search Console, open the new property → **Sitemaps** (left nav).
-8. Enter `sitemap.xml` in the "Add a new sitemap" box (the domain prefix is
-   filled in for you) and **Submit**.
+8. Enter the **full URL** — `https://zobel.audio/sitemap.xml` — and **Submit**.
+
+> A **Domain** property (the one set up in A1) shows an empty "Enter sitemap
+> URL" box and needs the complete URL. Only *URL-prefix* properties prefill the
+> domain and accept a bare `sitemap.xml`. A domain property spans every
+> subdomain and both protocols, so Google can't infer which one you mean.
 9. Status should become **Success** with ~192 discovered URLs. "Couldn't
    fetch" immediately after submitting is often just Google not having
    retried yet — check again the next day before investigating.
