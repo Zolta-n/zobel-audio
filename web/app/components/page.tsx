@@ -1,9 +1,18 @@
 import { getComponents } from "@/lib/getComponents";
 import { getViewer } from "@/lib/entitlements";
 import ComponentSearch from "@/components/ComponentSearch";
+import UpgradeNotice from "@/components/UpgradeNotice";
 
-export default async function ComponentsPage() {
-  const [catalog, viewer] = await Promise.all([getComponents(), getViewer()]);
+export default async function ComponentsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ upgrade?: string }>;
+}) {
+  const [catalog, viewer, params] = await Promise.all([
+    getComponents(),
+    getViewer(),
+    searchParams,
+  ]);
   const brandCount = new Set(catalog.map((c) => c.manufacturer ?? "Other")).size;
 
   return (
@@ -32,6 +41,11 @@ export default async function ComponentsPage() {
 
       {/* Content */}
       <div className="pa-container" style={{ padding: "36px 56px 64px", boxSizing: "border-box" }}>
+        {params.upgrade && (
+          <div style={{ marginBottom: "24px" }}>
+            <UpgradeNotice param={params.upgrade} />
+          </div>
+        )}
         <ComponentSearch catalog={catalog} canSubmit={viewer.canSubmit} />
       </div>
     </div>

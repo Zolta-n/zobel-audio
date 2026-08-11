@@ -8,6 +8,7 @@ import {
   SITE_NAME,
   LEGAL_LAST_UPDATED,
 } from "@/lib/legal";
+import { isBillingConfigured } from "@/lib/stripe";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -117,6 +118,14 @@ export default function PrivacyPage() {
         <li>
           <strong>Zoho</strong> — delivery of authentication emails.
         </li>
+        {/* Listed only while billing is actually live: naming a processor that
+            is not processing anything would be inaccurate, and hard-coding it
+            now would mean remembering to add it on the day payments open. */}
+        {isBillingConfigured() && (
+          <li>
+            <strong>Stripe</strong> — payment processing for paid plans.
+          </li>
+        )}
       </ul>
       <p>
         Where a provider processes data outside the European Economic Area, that transfer relies on

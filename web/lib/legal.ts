@@ -12,11 +12,20 @@ export const CONTACT_EMAIL = "contact@zobel.audio";
 /**
  * Postal address of the controller.
  *
- * GDPR Art. 13 requires the controller's contact details, and several EU
- * jurisdictions (notably Germany's TMG §5 Impressum duty) expect a postal
- * address on a public site. Left empty deliberately rather than invented —
- * fill this in before promoting the site widely, and it will render
- * automatically wherever the contact block appears.
+ * GDPR Art. 13 requires the controller's *contact details*, which the email
+ * above satisfies for a natural person — so the site is not exposed while
+ * this is blank.
+ *
+ * The rule that will require an address is the e-commerce disclosure duty:
+ * for a Hungarian operator that is Act CVIII of 2001 (Elkertv.), implementing
+ * the EU E-Commerce Directive, which expects a service provider's name and
+ * address. It bites properly once the site sells a service rather than only
+ * carrying affiliate links.
+ *
+ * Left empty deliberately rather than invented. Fill it in on registering as
+ * egyéni vállalkozó (the székhely address) — the same step needed before
+ * taking payments. It renders automatically wherever the contact block
+ * appears.
  */
 export const POSTAL_ADDRESS = "";
 
