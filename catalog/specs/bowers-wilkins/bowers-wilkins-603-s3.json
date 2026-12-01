@@ -14,7 +14,7 @@
           "nominalImpedanceOhm": 8,
           "minImpedanceOhm": 2.85,
           "sensitivityDb_2_83V_1m": 88.7,
-          "powerHandlingW": 150
+          "powerHandlingW": 200
         }
       }
     ],
@@ -22,9 +22,10 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_apac_shared/default/dwaf5387a0/archive-manuals/eng_fp12416_dm603-s3_info_sheet.pdf",
+      "source": "https://www.stassen.nl/images/603%20S3%20Information%20Sheet%20-%20live.pdf",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.minImpedanceOhm": {
       "source": "https://hifinews.com/content/bw-603-s3-loudspeaker-lab-report",
@@ -37,16 +38,16 @@
       "status": "filled"
     },
     "inputs.0.powerHandlingW": {
-      "source": "https://bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_apac_shared/default/dwaf5387a0/archive-manuals/eng_fp12416_dm603-s3_info_sheet.pdf",
-      "confidence": "rated",
-      "status": "filled"
+      "source": "B&W publishes no power handling; upper end of recommended amplifier power 30-200 W into 8 ohm (https://www.stassen.nl/images/603%20S3%20Information%20Sheet%20-%20live.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
     }
   },
   "missing_fields": [],
   "sources": [
-    "https://bowerswilkins.com/on/demandware.static/-/Library-Sites-bowers_apac_shared/default/dwaf5387a0/archive-manuals/eng_fp12416_dm603-s3_info_sheet.pdf",
+    "https://www.stassen.nl/images/603%20S3%20Information%20Sheet%20-%20live.pdf",
     "https://hifinews.com/content/bw-603-s3-loudspeaker-lab-report",
     "https://audioholics.com/tower-speaker-reviews/bowers-wilkins-600-series-s3"
   ],
-  "notes": "Hi-Fi News lab: minimum impedance 2.85 ohm @ 113 Hz (B&W rates 3.0 ohm); sensitivity 88.7 dB mean / 89.7 dB @1 kHz / 87.2 dB IEC at 2.83 V/1 m (B&W rates 90 dB) – HFN mean kept. Power handling 150 W into 8 ohm is from the B&W info sheet; no recommended amplifier range on that sheet."
+  "notes": "Hi-Fi News lab: minimum impedance 2.85 ohm @ 113 Hz (B&W rates 3.0 ohm); sensitivity 88.7 dB mean / 89.7 dB @1 kHz / 87.2 dB IEC at 2.83 V/1 m (B&W rates 90 dB) – HFN mean kept. Checker 2026-12-02: powerHandlingW 150 -> 200 (estimated_typical/verify). The cited B&W sheet (eng_fp12416_dm603-s3_info_sheet.pdf) is for the older DM603 S3 (Kevlar mid/bass), not the current 603 S3; its 150 W figure was the wrong model. Current 603 S3 info sheet gives 8 ohm (min 3.0 ohm), 90 dB/2.83 V/1 m, recommended amp 30-200 W into 8 ohm, no power handling; nominal-impedance source replaced. HFN measured 2.85 ohm / 88.7 dB re-confirmed."
 }
