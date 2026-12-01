@@ -21,15 +21,32 @@
     "outputs": []
   },
   "field_meta": {
-    "inputs.0.nominalImpedanceOhm": { "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf", "confidence": "rated", "status": "filled" },
-    "inputs.0.minImpedanceOhm": { "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf", "confidence": "rated", "status": "filled" },
-    "inputs.0.sensitivityDb_2_83V_1m": { "source": "https://stereophile.com/content/kef-ls50-meta-loudspeaker-measurements", "confidence": "measured", "status": "filled", "corroborated": true },
-    "inputs.0.powerHandlingW": { "source": "KEF publishes no power handling; upper end of recommended amplifier power 40-100 W (https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf)", "confidence": "estimated_typical", "status": "verify" }
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf (rated 85 dB, 2.83V/1m); corroborated by https://stereophile.com/content/kef-ls50-meta-loudspeaker-measurements (84.5 dB(B)/2.83V/m)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "KEF publishes no power handling; upper end of recommended amplifier power 40-100 W (https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
   },
   "missing_fields": [],
   "sources": [
     "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf",
     "https://stereophile.com/content/kef-ls50-meta-loudspeaker-measurements"
   ],
-  "notes": "Stereophile measured 84.5 dB/2.83 V/m, within error of the rated 85 dB, so the rated figure is kept and marked corroborated. Stereophile: min EPDR 1.66 Ω at 135–140 Hz – the amp must be comfortable driving 4 Ω."
+  "notes": "Stereophile measured 84.5 dB/2.83 V/m, within error of the rated 85 dB, so the rated figure is kept and marked corroborated. Stereophile: min EPDR 1.66 Ω at 135–140 Hz – the amp must be comfortable driving 4 Ω. Checker 2026-12-01: sensitivity field_meta said confidence \"measured\" with the Stereophile source although the stored 85 dB is KEF's rated figure (Stereophile measured 84.5 dB); relabelled to rated / KEF info sheet, corroborated by Stereophile. Value unchanged. All values confirmed against the info sheet (8 Ω, min 3.5 Ω, 85 dB 2.83V/1m, 40-100 W)."
 }
