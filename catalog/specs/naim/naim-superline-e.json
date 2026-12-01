@@ -38,7 +38,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": null,
-          "maxOutputVrms": null
+          "maxOutputVrms": 7.5
         }
       }
     ]
@@ -51,13 +51,13 @@
       "corroborated": true
     },
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://84mi8.naimaudio.com/node/19860.html (load options 10kΩ, 1k, 500Ω, 220Ω, 100Ω); https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('10k Ohms (no plug)') – default/highest load stored",
+      "source": "https://84mi8.naimaudio.com/node/19860.html (load options 10kΩ, 1k, 500Ω, 220Ω, 100Ω); https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('10k Ohms (no plug)') – default/highest load stored; https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=4 (owner's manual: 10kΩ and 100pF internal, default with no load plugs fitted)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.inputCapacitancePf": {
-      "source": "https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('100pF (no plug)'); https://84mi8.naimaudio.com/node/19860.html (100pF, 1nF, 5.6nF, 10nF) – default stored",
+      "source": "https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('100pF (no plug)'); https://84mi8.naimaudio.com/node/19860.html (100pF, 1nF, 5.6nF, 10nF) – default stored; https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=4 (owner's manual: 10kΩ and 100pF internal, default with no load plugs fitted)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -75,19 +75,25 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://84mi8.naimaudio.com/node/19860.html (load options 10kΩ, 1k, 500Ω, 220Ω, 100Ω); https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('10k Ohms (no plug)') – default/highest load stored",
+      "source": "https://84mi8.naimaudio.com/node/19860.html (load options 10kΩ, 1k, 500Ω, 220Ω, 100Ω); https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('10k Ohms (no plug)') – default/highest load stored; https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=4 (owner's manual: 10kΩ and 100pF internal, default with no load plugs fitted)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputCapacitancePf": {
-      "source": "https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('100pF (no plug)'); https://84mi8.naimaudio.com/node/19860.html (100pF, 1nF, 5.6nF, 10nF) – default stored",
+      "source": "https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/ ('100pF (no plug)'); https://84mi8.naimaudio.com/node/19860.html (100pF, 1nF, 5.6nF, 10nF) – default stored; https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=4 (owner's manual: 10kΩ and 100pF internal, default with no load plugs fitted)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.gainDb": {
       "source": "https://84mi8.naimaudio.com/node/19860.html (Gain: 64dB at 1kHz; SuperLine E 58dB at 1kHz); https://www.upscaleaudio.com/products/naim-superline-reference-moving-coil-phonostage",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=7 (Naim SuperLine owner's manual, section 5 specifications: Max. output 7.5VRMS (21Vpkpk), listed identically for Standard and Low Gain (E) models); French spec page https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=23 '7.5Veff (21Vcc)' for both",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -98,17 +104,14 @@
       "portType": "outputs",
       "index": 0,
       "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "maxOutputVrms"
     }
   ],
   "sources": [
     "https://84mi8.naimaudio.com/node/19860.html",
     "https://www.theabsolutesound.com/articles/tas-194-naim-audio-superline-reference-phonostage-1/",
-    "https://www.upscaleaudio.com/products/naim-superline-reference-moving-coil-phonostage"
+    "https://www.upscaleaudio.com/products/naim-superline-reference-moving-coil-phonostage",
+    "https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=7",
+    "https://www.manualsdir.com/manuals/745639/naim-audio-superline.html?page=4"
   ],
-  "notes": "SuperLine E (lower gain, for higher-output MC): 58 dB, input sensitivity 200 µV–1 mV, overload 10 mV rms at 1 kHz, S/N 78 dB. Max output not published for the E version (null). Needs its own devices.csv row. MC only. Loading via plug-in DIN loading plugs: 10 kΩ (no plug, stored), 1 kΩ, 500 Ω, 220 Ω, 100 Ω resistive; 100 pF (no plug), 1 nF, 5.6 nF, 10 nF capacitive – 20 combinations. Inputs: one RCA (port 0) and one BNC (port 1; BNC socket, mapped to rca – no BNC in enum). Output: Naim SNAIC DIN socket to the HiCap/SuperCap power supply, which passes the signal on to the preamp – DIN socket (5-pin), mapped to rca; non-Naim use needs a DIN-to-RCA lead. Output impedance not published. No internal PSU: 24 V from a compatible Naim amp/preamp or FlatCap XS/HiCap/SuperCap (dedicated supply recommended). No bench measurements found (HIFICRITIC 2018 and TAS 194 reviews quote manufacturer specs only)."
+  "notes": "SuperLine E (lower gain, for higher-output MC): 58 dB, input sensitivity 200 µV–1 mV, overload 10 mV rms at 1 kHz, S/N 78 dB. Max output 7.5 Vrms (21 Vpp) per Naim owner's manual (same for Standard and E). Needs its own devices.csv row. MC only. Loading via plug-in DIN loading plugs: 10 kΩ (no plug, stored), 1 kΩ, 500 Ω, 220 Ω, 100 Ω resistive; 100 pF (no plug), 1 nF, 5.6 nF, 10 nF capacitive – 20 combinations. Inputs: one RCA (port 0) and one BNC (port 1; BNC socket, mapped to rca – no BNC in enum). Output: Naim SNAIC DIN socket to the HiCap/SuperCap power supply, which passes the signal on to the preamp – DIN socket (5-pin), mapped to rca; non-Naim use needs a DIN-to-RCA lead. Output impedance not published. No internal PSU: 24 V from a compatible Naim amp/preamp or FlatCap XS/HiCap/SuperCap (dedicated supply recommended). No bench measurements found (HIFICRITIC 2018 and TAS 194 reviews quote manufacturer specs only). Checker 2026-12-02: values confirmed vs Naim product page and owner's manual; maxOutputVrms filled 7.5 Vrms from the owner's manual (was null). TAS 194 page not reachable for re-check."
 }

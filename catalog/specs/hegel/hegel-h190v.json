@@ -11,8 +11,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 11400,
+          "inputSensitivityVrms": 0.92
         }
       },
       {
@@ -21,8 +21,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 8000,
+          "inputSensitivityVrms": 0.91
         }
       },
       {
@@ -31,8 +31,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 8000,
+          "inputSensitivityVrms": 0.91
         }
       },
       {
@@ -42,7 +42,7 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "mm",
-          "inputImpedanceOhm": null,
+          "inputImpedanceOhm": 52200,
           "gainDb": null
         }
       },
@@ -129,12 +129,24 @@
             },
             {
               "ohm": 4,
-              "watts": 250
+              "watts": 240
             }
           ],
           "ratedMinImpedanceOhm": 2,
-          "outputImpedanceOhm": 0.002,
-          "gainDb": null
+          "outputImpedanceOhm": 0.021,
+          "gainDb": 31.5,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1000,
+          "maxOutputVrms": null,
+          "gainDb": 5.6
         }
       },
       {
@@ -144,17 +156,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": null,
-          "maxOutputVrms": null
-        }
-      },
-      {
-        "domain": "line",
-        "connector": "rca",
-        "balanced": false,
-        "specs": {
-          "kind": "line_out",
-          "outputImpedanceOhm": null,
-          "maxOutputVrms": null
+          "maxOutputVrms": 2.0
         }
       },
       {
@@ -163,14 +165,30 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
-          "maxVrms": null,
-          "maxCurrentMa": null
+          "outputImpedanceOhm": 2.2,
+          "maxVrms": 5.8,
+          "maxCurrentMa": 68,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 150
+            },
+            {
+              "ohm": 300,
+              "mw": 102
+            },
+            {
+              "ohm": 600,
+              "mw": 53
+            }
+          ],
+          "gainDb": 9.5
         }
       }
     ],
     "dac": {
-      "chipset": "ESS (model not stated)"
+      "chipset": "ESS (model not stated)",
+      "dynamicRangeDb": 95
     }
   },
   "field_meta": {
@@ -281,9 +299,10 @@
       "corroborated": true
     },
     "outputs.0.powerW": {
-      "source": "https://www.hegel.com/products/integrated/h190v: '2*150W in 8 ohms @ 1kHz 1% THD'; 250 W/4 Ω from the Hegel press release as reproduced at https://hifiplus.com/?p=51177 (not on hegel.com spec list)",
-      "confidence": "rated",
-      "status": "verify"
+      "source": "8 Ω: rated '2*150W in 8 ohms @ 1kHz 1% THD' (https://www.hegel.com/products/integrated/h190v), SoundStage measured 149 W/8 Ω at 1% THD; 4 Ω: SoundStage measured 240 W/4 Ω at 1% THD (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article). Hegel publishes no 4 Ω rating for the H190v.",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
       "source": "https://www.hegel.com/products/integrated/h190v: 'Minimum load: 2 ohms'; https://audiotehnika.ee/media/wysiwyg/files/Hegel_H190v.pdf",
@@ -292,7 +311,7 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: rated damping factor 'More than 4000 (main output stage)' (https://www.hegel.com/products/integrated/h190v) → Zout = 8/4000 = 0.002 Ω (upper bound; output-stage figure, excludes binding posts/wiring)",
+      "source": "derived: SoundStage measured damping factor 475 (L) / 376 (R) re 8 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article) → Zout = 8/376 = 0.021 Ω (worse channel). DF falls to ~250 (L)/185 (R) at 20 kHz. Rated DF >4000 (output stage only) would give 0.002 Ω.",
       "confidence": "derived",
       "status": "filled"
     },
@@ -300,58 +319,103 @@
       "source": "https://soundstagehifi.com/index.php/equipment-reviews/1941-hegel-music-systems-h190v-streaming-integrated-amplifier: DAC described as an ESS chipset, no model number",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: balanced (XLR) input impedance 11.4k ohms (L and R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.hegel.com/products/integrated/h190v) → V = √(150×8) = 34.64 Vrms; SoundStage measured gain 31.5 dB (max volume, XLR in) = ×37.58 → 34.64/37.58 = 0.92 Vrms (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: unbalanced (RCA) input impedance 8k ohms (L and R) – one figure for both RCA inputs (RCA 1 of 2)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.hegel.com/products/integrated/h190v) → 34.64 Vrms; SoundStage measured gain 31.6 dB (max volume, RCA in) = ×38.02 → 34.64/38.02 = 0.91 Vrms (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: unbalanced (RCA) input impedance 8k ohms (L and R) – one figure for both RCA inputs (RCA 2 of 2)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.hegel.com/products/integrated/h190v) → 34.64 Vrms; SoundStage measured gain 31.6 dB (max volume, RCA in) = ×38.02 → 34.64/38.02 = 0.91 Vrms (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: phono (MM) input impedance 52.2k ohms (L), 52.6k (R); lower channel stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: 'Gain (maximum volume, XLR in)' 31.5 dB (RCA in 31.6 dB)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.hegel.com/products/integrated/h190v) → V = √(150×8) = 34.64 Vrms; SoundStage measured gain 31.5 dB (max volume, XLR in) = ×37.58 → 34.64/37.58 = 0.92 Vrms (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: 'Output impedance (pre-out)' 1k ohms (L and R) – assigned to the variable RCA out",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: 'Gain (pre-out)' 5.6 dB",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: fixed line-level outputs, '0dBFS yielded approximately 2Vrms' (approximate)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone output impedance 2.2 ohms",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone 'Maximum output voltage (100k ohm load)' 5.8 Vrms",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: SoundStage measured 150 mW into 32 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article) → I = √(0.150/32) = 68 mA (current at that power point; true current limit not published, lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone power 150 mW/32 Ω, 102 mW/300 Ω, 53 mW/600 Ω (THD criterion not stated)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone gain (maximum gain) 9.5 dB",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article: 'Dynamic range (149W 8 ohms, A-weighted, digital 24/96)' 95 dB (L) / 96 dB (R) – measured through the whole amp at the speaker output, used as DAC proxy",
+      "confidence": "measured",
+      "status": "verify"
     }
   },
   "missing_fields": [
     {
       "portType": "inputs",
-      "index": 0,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 3,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
       "index": 3,
       "field": "gainDb"
-    },
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "gainDb"
-    },
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
     },
     {
       "portType": "outputs",
@@ -362,31 +426,6 @@
       "portType": "outputs",
       "index": 2,
       "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 2,
-      "field": "maxOutputVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "maxVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "maxCurrentMa"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
-      "field": "dynamicRangeDb"
     },
     {
       "portType": "dac",
@@ -396,10 +435,10 @@
   ],
   "sources": [
     "https://www.hegel.com/products/integrated/h190v",
-    "https://hifiplus.com/?p=51177",
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3013%3Ahegel-music-systems-h190v-streaming-integrated-amplifier-measurements&option=com_content&view=article",
     "https://soundstagehifi.com/index.php/equipment-reviews/1941-hegel-music-systems-h190v-streaming-integrated-amplifier",
     "https://www.theabsolutesound.com/articles/hegel-h190v-streaming-integrated-amp-dac/",
     "https://audiotehnika.ee/media/wysiwyg/files/Hegel_H190v.pdf"
   ],
-  "notes": "Streaming integrated (successor of H190 – H190 measurements, e.g. ASR/Stereonet, NOT used). Ports: XLR + 2× RCA line in, MM phono (RCA), coax 24/192, 3× optical 24/96, USB 24/96, network 24/192 (AirPlay, Roon Ready, Spotify Connect, UPnP; not modelled); outputs: speakers, RCA variable (outputs.1) and RCA fixed (outputs.2), 6.3 mm headphone (dedicated amp, no specs). Rated 150 W/8 Ω; 250 W/4 Ω only in the press release (hifiplus) – verify. Output impedance derived from DF >4000. NOT FOUND: gain/input sensitivity, input impedances, phono gain/impedance, line-out level/impedance, headphone output data, DSD/MQA support (none listed), DAC chip model. SoundStage! Hi-Fi measured the H190v – page soundstagenetwork.com/index.php?option=com_content&view=article&id=3013:hegel-music-systems-h190v-integrated-amplifier-measurements could not be fetched (permission timeout); checker should fill gain, input impedances, headphone and line-out figures from it. Press release (hifiplus) omits the phono input that hegel.com lists – hegel.com followed."
+  "notes": "Streaming integrated (successor of H190 – H190 measurements, e.g. ASR/Stereonet, NOT used). Ports: XLR + 2× RCA line in, MM phono (RCA), coax 24/192, 3× optical 24/96, USB 24/96, network 24/192 (AirPlay, Roon Ready, Spotify Connect, UPnP; not modelled); outputs: speakers, RCA variable (outputs.1) and RCA fixed (outputs.2), 6.3 mm headphone (dedicated amp, no specs). Rated 150 W/8 Ω; 250 W/4 Ω only in the press release (hifiplus) – verify. Output impedance derived from DF >4000. NOT FOUND: gain/input sensitivity, input impedances, phono gain/impedance, line-out level/impedance, headphone output data, DSD/MQA support (none listed), DAC chip model. SoundStage! Hi-Fi measured the H190v – page soundstagenetwork.com/index.php?option=com_content&view=article&id=3013:hegel-music-systems-h190v-integrated-amplifier-measurements could not be fetched (permission timeout); checker should fill gain, input impedances, headphone and line-out figures from it. Press release (hifiplus) omits the phono input that hegel.com lists – hegel.com followed. CHECK 2026-12-02 (independent checker): SoundStage! measurements page (id=3013) fetched – filled line-in impedance (XLR 11.4k, RCA 8k), gain 31.5/31.6 dB and derived sensitivity 0.92/0.91 V, phono input impedance 52.2k, pre-out 1 kΩ/5.6 dB (assigned to variable out), fixed out ~2 V at 0 dBFS, headphone 2.2 Ω/5.8 V/9.5 dB/150-102-53 mW, DR 95 dB proxy. FIXED: 250 W/4 Ω came from hifiplus ?p=51177, which is the H190 (predecessor) press release, not the H190v – replaced by SoundStage measured 240 W/4 Ω; hifiplus removed from sources. FIXED: outputImpedanceOhm 0.002 (from rated DF>4000, output stage only) → 0.021 Ω derived from measured DF 376 (worse channel). Phono gain left null: SoundStage lists 'Gain (default phono preamplifier)' 46.4 dB without the output point (likely phono-in → pre-out incl. 5.6 dB pre-out gain, i.e. stage ≈40.8 dB) – not stored to avoid guessing."
 }

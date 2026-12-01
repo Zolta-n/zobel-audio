@@ -231,19 +231,22 @@
       "corroborated": true
     },
     "inputs.6.formats": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.6.maxSampleRateKhz": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.6.maxBitDepth": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.6.dsdMaxRateMhz": {
       "source": "https://iear.be/docs/spec-sheet/199657.pdf: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
@@ -251,19 +254,22 @@
       "status": "filled"
     },
     "inputs.7.formats": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.7.maxSampleRateKhz": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.7.maxBitDepth": {
-      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)' (naimaudio.com page lists '1 x coaxial RCA')",
+      "source": "https://iear.be/docs/spec-sheet/199657.pdf: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; Naim product page mirror https://84mi8.naimaudio.com/node/41347.html: two coaxial RCA inputs up to 24-bit/192 kHz",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.7.dsdMaxRateMhz": {
       "source": "https://iear.be/docs/spec-sheet/199657.pdf: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
@@ -378,7 +384,8 @@
   ],
   "sources": [
     "https://iear.be/docs/spec-sheet/199657.pdf",
-    "https://www.naimaudio.com/product/uniti-nova/support"
+    "https://www.naimaudio.com/product/uniti-nova/support",
+    "https://84mi8.naimaudio.com/node/41347.html"
   ],
-  "notes": "Product type verified: Naim calls it an 'all in one player' with '1 x Stereo power amplifier' output (150 W/8 Ω class D) – a streaming integrated, so category 'integrated' unchanged. Port order: line RCA ×2, line 5-pin DIN ×2 (DIN modelled as connector 'rca'), 2× optical, 2× coax RCA, 1× BNC ('coax'); outputs: speakers, RCA pre-out, 4-pin DIN pre-out ('rca'), 3.5 mm headphone. HDMI ARC, USB-A, network, Bluetooth not modelled. Coax RCA count: Naim product sheet (SCLC 08/01/2024 v1, via iear.be) says 2, naimaudio.com support page says 1 – second coax marked verify. Gain derived from 'input signal for clipping' 770 mV at default trim (adjustable; max sensitivity 65 mV) and 150 W/8 Ω; output impedance 8/43 from damping factor. ratedMinImpedanceOhm = 2 because the sheet rates burst power 725 W into 2 Ω (and 25 A peak into 1 Ω) – verify. Digital inputs clip at –10.6 dBFS at default (max sensitivity –18.25 dBFS). S/N 81 dB(A) ref 100 W; THD+N <0.005% at 2/3 power. Line-input impedance, pre-out and headphone figures not published (null). HFN lab report exists (hifinews.com) but fetch failed; Naim's own sheet at dam.focal-naim.com was not fetchable (permission timeout)."
+  "notes": "Product type verified: Naim calls it an 'all in one player' with '1 x Stereo power amplifier' output (150 W/8 Ω class D) – a streaming integrated, so category 'integrated' unchanged. Port order: line RCA ×2, line 5-pin DIN ×2 (DIN modelled as connector 'rca'), 2× optical, 2× coax RCA, 1× BNC ('coax'); outputs: speakers, RCA pre-out, 4-pin DIN pre-out ('rca'), 3.5 mm headphone. HDMI ARC, USB-A, network, Bluetooth not modelled. Coax RCA count: 2 (Naim product sheet SCLC 08/01/2024 v1 via iear.be, and Naim's own product page mirror https://84mi8.naimaudio.com/node/41347.html); the naimaudio.com support page's '1 x coaxial RCA' is an error. Gain derived from 'input signal for clipping' 770 mV at default trim (adjustable; max sensitivity 65 mV) and 150 W/8 Ω; output impedance 8/43 from damping factor. ratedMinImpedanceOhm = 2 because the sheet rates burst power 725 W into 2 Ω (and 25 A peak into 1 Ω) – verify. Digital inputs clip at –10.6 dBFS at default (max sensitivity –18.25 dBFS). S/N 81 dB(A) ref 100 W; THD+N <0.005% at 2/3 power. Line-input impedance, pre-out and headphone figures not published (null). HFN lab report exists (hifinews.com) but fetch failed; Naim's own sheet at dam.focal-naim.com was not fetchable (permission timeout). Checker (2026-12-02): re-confirmed against the Naim sheet and Naim's product page – 150 W/8 Ω and 250 W/4 Ω at 0.1% THD+N, DF 43 (8/43 = 0.186 Ω), 770 mV clipping input at default ⇒ 20·log10(34.64/0.77) = 33.06 dB, 725 W burst into 2 Ω, 25 A into 1 Ω, 2× RCA + 2× 5-pin DIN in, RCA + 4-pin DIN pre-out; second coax set to filled (corroborated). ratedMinImpedanceOhm 2 Ω still verify (burst rating only). HFN lab report still unreachable."
 }
