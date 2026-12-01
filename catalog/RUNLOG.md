@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-01 17:30 (Asia/Shanghai) – batch 2, scheduled
+- Lineup: Dali verified (Oberon 1/3/5/7 → discontinued, replaced by Sonik; +10: Sonik 3/9, Menuet, Opticon 1/8 MK2, Epikore 3/7/9/11, Kore). Cambridge Audio verified (CXA61, Evo 75/150, CXN100, Alva ST, Alva TT V2 → discontinued; +9: CXN100 SE, Evo 150 SE, Evo 300, AXA25, MXW70, Spira, SX-50, MSX10, MSX20). Marantz verified (all 11 current; +10: Model 60n, PM-10, Model 70, PM-12SE, CD 60, CD 70, SA-10, SA-12SE, TT-15S1, MM7025).
+- Lineup caveats: Dali sells no prices on its site – Rubikore/Epikore/Kore prices are launch MSRPs; Marantz Model 70, PM-12SE, SA-10, SA-12SE UK-only (GBP); MM7025 sits among AV amps – drop if unwanted. Skipped: Marantz MCR 60n (all-in-one), Dali Fazon (type unclear), Cambridge Edge A (archive status unclear).
+- Collected: 15 (sennheiser-hd-490-pro … sennheiser-hdv-820); needs_review: 0. All Sennheiser sensitivities rated in dB/V; no ASR/Rtings electrical data found for most.
+- For the checker: HD 800 S (rated 102 dB/V kept; Stereophile/HFN measurements disagree), HD 620S (110 vs 105 dB/V between Sennheiser sources, status verify), HDV 820 (many headphone-out figures missing; maxCurrentMa left null; confirm 4.4 mm jack count and ASR output impedance).
+- Checked: 15 KEF (14 OK, 1 fixed: LS50 Meta sensitivity confidence measured→rated, value unchanged). sennheiser-hd-600 is next in the check queue.
+- Validator: 0 errors, 0 warnings (31 files).
+
 ## 2026-12-01 14:40 (Asia/Shanghai) – batch 1, interactive
 - Lineup: KEF verified (R5 Meta not on US site → discontinued; +5 flagships: Reference 3/5 Meta, Blade One/Two Meta, Muon). Sennheiser verified (+HD 505, HD 550, HD 620S, IE 300, HD 6XX, HDV 820). B&W verified (805 D4 → discontinued; +800 Series D5: 805/804/803/802/801).
 - Collected: 15 (14 KEF speakers + Sennheiser HD 600). KEF publishes no power handling → estimated from recommended amp range, status verify. KEF Muon: no min impedance published.
