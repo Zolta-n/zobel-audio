@@ -1,0 +1,44 @@
+{
+  "id": "sennheiser-hd-620s",
+  "name": "HD 620S",
+  "category": "headphone",
+  "manufacturer": "Sennheiser",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 150,
+          "sensitivity": {
+            "value": 110,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-at/articles/38295672452893-HD-620S-Specifications (150 Ohm); same on https://global.sennheiser-hearing.com/products/hd-620s and spec sheet https://content.abt.com/documents/162405/sennheiser-over-ear-headphones-700401-spec-sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-at/articles/38295672452893-HD-620S-Specifications and https://global.sennheiser-hearing.com/products/hd-620s: SPL 110 dB / 1 V RMS. CONFLICT: spec sheet https://content.abt.com/documents/162405/sennheiser-over-ear-headphones-700401-spec-sheet.pdf says 105 dB (1 kHz / 1 Vrms)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.sennheiser-hearing.com/hc/en-at/articles/38295672452893-HD-620S-Specifications",
+    "https://global.sennheiser-hearing.com/products/hd-620s",
+    "https://content.abt.com/documents/162405/sennheiser-over-ear-headphones-700401-spec-sheet.pdf"
+  ],
+  "notes": "SENSITIVITY CONFLICT: current Sennheiser support page and product page both give 110 dB / 1 V RMS (kept, status verify); the launch spec sheet (retailer-hosted PDF, abt.com) gives 105 dB (1 kHz / 1 Vrms). 5 dB difference – checker should settle with a bench measurement. Unit dB/V is unambiguous in all sources. Stock cable 1.8 m with 3.5 mm plug (6.3 mm adapter); optional 4.4 mm balanced cable. THD < 0.05 % (1 kHz / 90 dB SPL). Rtings review page was paywalled."
+}

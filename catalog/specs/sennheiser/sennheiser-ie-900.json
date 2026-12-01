@@ -1,0 +1,44 @@
+{
+  "id": "sennheiser-ie-900",
+  "name": "IE 900",
+  "category": "headphone",
+  "manufacturer": "Sennheiser",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 16,
+          "sensitivity": {
+            "value": 123,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-at/articles/38276613379101-IE-900-Specifications (16 Ω); same value in the spec table of https://global.sennheiser-hearing.com/products/ie-900",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-at/articles/38276613379101-IE-900-Specifications: SPL 123 dB (1 kHz, 1 Vrms); identical on https://global.sennheiser-hearing.com/products/ie-900",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.sennheiser-hearing.com/hc/en-at/articles/38276613379101-IE-900-Specifications",
+    "https://global.sennheiser-hearing.com/products/ie-900"
+  ],
+  "notes": "Sensitivity published as 123 dB SPL at 1 kHz, 1 Vrms -> dB/V. The product page's feature list says 'Impedance: 18 ohms' while its spec table and the support spec page say 16 Ω; 16 Ω kept. Detachable MMCX cables: stock set includes 3.5 mm unbalanced (modelled), 2.5 mm and 4.4 mm balanced. THD < 0.05 % (1 kHz, 94 dB). No ASR/Rtings bench figure found for impedance/sensitivity."
+}

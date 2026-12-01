@@ -1,0 +1,45 @@
+{
+  "id": "sennheiser-hd-550",
+  "name": "HD 550",
+  "category": "headphone",
+  "manufacturer": "Sennheiser",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 150,
+          "sensitivity": {
+            "value": 106.7,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-ae/articles/38273943045533-HD-550-Specifications (150 Ω); same on https://global.sennheiser-hearing.com/products/hd-550 and Sennheiser spec sheet https://magnumsound.nz/cdn/shop/files/HD-550_Spec-Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://magnumsound.nz/cdn/shop/files/HD-550_Spec-Sheet.pdf: SPL 106.7 dB (1 kHz / 1 Vrms); https://support.sennheiser-hearing.com/hc/en-ae/articles/38273943045533-HD-550-Specifications and https://global.sennheiser-hearing.com/products/hd-550: 106.7 dB / 1 V RMS",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.sennheiser-hearing.com/hc/en-ae/articles/38273943045533-HD-550-Specifications",
+    "https://global.sennheiser-hearing.com/products/hd-550",
+    "https://magnumsound.nz/cdn/shop/files/HD-550_Spec-Sheet.pdf"
+  ],
+  "notes": "Sensitivity 106.7 dB SPL at 1 kHz / 1 Vrms (frequency stated in the official spec sheet PDF) -> dB/V. Stock cable 1.8 m detachable with 3.5 mm plug (6.35 mm screw adapter included); optional 4.4 mm balanced cable sold separately. THD < 0.2 % (1 kHz / 90 dB SPL). Rtings review exists (early access) but showed no impedance/sensitivity figures."
+}

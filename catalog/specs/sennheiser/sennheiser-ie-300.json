@@ -1,0 +1,45 @@
+{
+  "id": "sennheiser-ie-300",
+  "name": "IE 300",
+  "category": "headphone",
+  "manufacturer": "Sennheiser",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 16,
+          "sensitivity": {
+            "value": 124,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://global.sennheiser-hearing.com/products/ie-300 (16 Ω); same in Sennheiser IE 300 Quick Guide technical data https://cdn.shopify.com/s/files/1/0875/3864/files/Sennheiser_IE_300_Quick_Guide.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "Sennheiser IE 300 Quick Guide technical data https://cdn.shopify.com/s/files/1/0875/3864/files/Sennheiser_IE_300_Quick_Guide.pdf: SPL 124 dB at 1 kHz, 1 Vrms; same spec quoted by SoundStage! Solo https://soundstagesolo.com/index.php/equipment/earphones/278-sennheiser-ie300-earphones",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0875/3864/files/Sennheiser_IE_300_Quick_Guide.pdf",
+    "https://global.sennheiser-hearing.com/products/ie-300",
+    "https://soundstagesolo.com/index.php/equipment/earphones/278-sennheiser-ie300-earphones"
+  ],
+  "notes": "Sensitivity 124 dB SPL at 1 kHz, 1 Vrms -> dB/V (SoundStage! Solo notes this is ~106 dB/mW at 16 Ω). No support.sennheiser-hearing.com spec article found; product page lists impedance but not SPL. SoundStage! measurement page (soundstagenetwork.com, IE 300 earphones) exists but could not be fetched – checker may confirm. Stock MMCX cable with 3.5 mm unbalanced plug. THD < 0.08 % (1 kHz, 94 dB)."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sennheiser-hd-6xx-drop",
+  "name": "HD 6XX",
+  "category": "headphone",
+  "manufacturer": "Sennheiser",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 300,
+          "sensitivity": {
+            "value": 103,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-us/articles/38298983470749-HD-6XX-Specifications (300 Ω, HD 6XX's own spec page)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://support.sennheiser-hearing.com/hc/en-us/articles/38298983470749-HD-6XX-Specifications: SPL 103 dB (1 V)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.sennheiser-hearing.com/hc/en-us/articles/38298983470749-HD-6XX-Specifications"
+  ],
+  "notes": "Figures are from Sennheiser's own HD 6XX spec page (not borrowed from HD 650). SPL stated as 103 dB (1 V) with no frequency given -> dB/V. Drop's product page (drop.com/buy/massdrop-sennheiser-hd6xx) now redirects to a Corsair landing page, so no Drop-side figures could be read. Stock cable 1.8 m with 3.5 mm plug (6.35 mm adapter included). THD < 0.1 % (1 kHz, 1 V). Single source – checker should corroborate with a bench measurement."
+}
