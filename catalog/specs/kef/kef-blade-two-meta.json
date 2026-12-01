@@ -1,0 +1,52 @@
+{
+  "id": "kef-blade-two-meta",
+  "name": "Blade Two Meta",
+  "category": "speaker",
+  "manufacturer": "KEF",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 2.8,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 400
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://assets.kef.com/pdf_doc/blade-mat/blade-Info-sheet-EN.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/kef-blade-two-meta-loudspeaker-measurements",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://assets.kef.com/pdf_doc/blade-mat/blade-Info-sheet-EN.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "KEF publishes no power handling; upper end of recommended amplifier power 50-400 W (https://assets.kef.com/pdf_doc/blade-mat/blade-Info-sheet-EN.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://assets.kef.com/pdf_doc/blade-mat/blade-Info-sheet-EN.pdf",
+    "https://stereophile.com/content/kef-blade-two-meta-loudspeaker-measurements"
+  ],
+  "notes": "Stereophile: min impedance 2.8 Ω at 37 Hz vs rated 3.2 Ω (measured kept); sensitivity est. 86.7 dB(B) vs rated 86 dB."
+}

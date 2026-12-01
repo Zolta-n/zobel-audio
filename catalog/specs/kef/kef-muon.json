@@ -1,0 +1,51 @@
+{
+  "id": "kef-muon",
+  "name": "Muon",
+  "category": "speaker",
+  "manufacturer": "KEF",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 400
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://us.kef.com/products/muon",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://us.kef.com/products/muon",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "KEF publishes no power handling; upper end of recommended amplifier power 100-400 W (https://us.kef.com/products/muon)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://us.kef.com/products/muon"
+  ],
+  "notes": "KEF lists no minimum impedance."
+}
