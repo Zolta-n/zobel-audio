@@ -1,0 +1,35 @@
+{
+  "id": "kef-ls50-meta",
+  "name": "LS50 Meta",
+  "category": "speaker",
+  "manufacturer": "KEF",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.5,
+          "sensitivityDb_2_83V_1m": 85,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": { "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf", "confidence": "rated", "status": "filled" },
+    "inputs.0.minImpedanceOhm": { "source": "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf", "confidence": "rated", "status": "filled" },
+    "inputs.0.sensitivityDb_2_83V_1m": { "source": "https://stereophile.com/content/kef-ls50-meta-loudspeaker-measurements", "confidence": "measured", "status": "filled", "corroborated": true },
+    "inputs.0.powerHandlingW": { "source": "KEF publishes no power handling; upper end of recommended amplifier power 40-100 W (https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf)", "confidence": "estimated_typical", "status": "verify" }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stassen.nl/images/LS50 Meta_Info_sheet_EN_20250624.pdf",
+    "https://stereophile.com/content/kef-ls50-meta-loudspeaker-measurements"
+  ],
+  "notes": "Stereophile measured 84.5 dB/2.83 V/m, within error of the rated 85 dB, so the rated figure is kept and marked corroborated. Stereophile: min EPDR 1.66 Ω at 135–140 Hz – the amp must be comfortable driving 4 Ω."
+}
