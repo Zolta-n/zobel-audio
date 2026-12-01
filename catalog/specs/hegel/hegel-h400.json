@@ -1,0 +1,445 @@
+{
+  "id": "hegel-h400",
+  "name": "H400",
+  "category": "integrated",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9300,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 225
+            },
+            {
+              "ohm": 4,
+              "watts": 340
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 32.55,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1000,
+          "maxOutputVrms": null,
+          "gainDb": 5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.49,
+          "gainDb": -0.13
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "intrinsicJitterPs": 535.1
+        }
+      }
+    ],
+    "dac": {}
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: 'balanced input impedance measured 9.3k ohms across the audioband'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω (https://www.hegel.com/products/integrated/h400) → V = √(250×8) = 44.72 Vrms; measured gain 32.55 dB at speaker out, balanced and unbalanced inputs, volume 100 (https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements) = ×42.41 → 44.72/42.41 = 1.05 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: unbalanced input impedance 14k ohms at 20 Hz and 1 kHz, 12.8k ohms at 20 kHz (RCA input 1 of 2; Stereophile gives one figure for the unbalanced inputs)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω (https://www.hegel.com/products/integrated/h400) → V = √(250×8) = 44.72 Vrms; measured gain 32.55 dB at speaker out, balanced and unbalanced inputs, volume 100 (https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements) = ×42.41 → 44.72/42.41 = 1.05 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: unbalanced input impedance 14k ohms at 20 Hz and 1 kHz, 12.8k ohms at 20 kHz (RCA input 2 of 2; Stereophile gives one figure for the unbalanced inputs)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω (https://www.hegel.com/products/integrated/h400) → V = √(250×8) = 44.72 Vrms; measured gain 32.55 dB at speaker out, balanced and unbalanced inputs, volume 100 (https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements) = ×42.41 → 44.72/42.41 = 1.05 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '1 x coaxial (BNC, S/PDIF 24/192, DSD64 (DoP), MQA 8x)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial BNC S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial BNC S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: DSD64 (DoP) = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '1 x coaxial (RCA, S/PDIF 24/192, DSD64 (DoP), MQA 8x)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial RCA S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial RCA S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: DSD64 (DoP) = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '3 x optical (S/PDIF 24/96, MQA 8x)' – no DSD listed (optical 1 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96; https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: optical input accepts up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (connector physics, per src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '3 x optical (S/PDIF 24/96, MQA 8x)' – no DSD listed (optical 2 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96; https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: optical input accepts up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (connector physics, per src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '3 x optical (S/PDIF 24/96, MQA 8x)' – no DSD listed (optical 3 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96; https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: optical input accepts up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: optical S/PDIF 24/96",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (connector physics, per src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: '1 x USB (32/384, DSD256 (DoP), MQA 8x)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: USB accepted 16-, 24- and 32-bit integer data at all rates from 44.1 kHz to 768 kHz (measured); manufacturer rates 32/384 (https://www.hegel.com/products/integrated/h400)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: USB 32/384; https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: 32-bit integer data accepted",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.dsdMaxRateMhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: DSD256 (DoP) = 11.2896 MHz, stored as 11.3",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: clipping (1% THD+N) both channels driven 225 W into 8 Ω (247 W one channel) and 340 Wpc into 4 Ω; rated 2×250 W/8 Ω @1 kHz 1% THD (https://www.hegel.com/products/integrated/h400); no 4 Ω rating published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.hegel.com/products/integrated/h400: 'Minimum load: 2 Ω'; https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-specifications: 2-ohm minimum load",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: 'loudspeaker output impedance was extremely low at just 0.02 ohm' (rated DF >4000 would imply ≤0.002 Ω, 8/4000)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: voltage gain at 1 kHz from loudspeaker outputs into 8 Ω 32.55 dB, balanced and unbalanced inputs, volume at 100",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω (https://www.hegel.com/products/integrated/h400) → V = √(250×8) = 44.72 Vrms; measured gain 32.55 dB at speaker out, balanced and unbalanced inputs, volume 100 (https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements) = ×42.41 → 44.72/42.41 = 1.05 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: 'The Preamp Out output impedance was 1k ohm from 20Hz to 20kHz' (assigned to the variable output; article does not say whether fixed is the same)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: gain 5 dB at the variable preamplifier output, volume 100",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "derived: https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: digital input at 1 kHz, –20 dBFS gave 248.8 mV at the fixed preamp output → 0 dBFS = 0.2488 × 10 = 2.49 Vrms (linear extrapolation)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements: gain –0.13 dB at the fixed preamplifier output",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.hegel.com/products/integrated/h400: 'Digital Outputs: 1 x coaxial (BNC) S/PDIF 24/192' (retailer copy https://audiot.co.uk/p-33567-H400-Amplifier.aspx adds DSD64 DoP – not on hegel.com, not used)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial BNC S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.hegel.com/products/integrated/h400: coaxial BNC S/PDIF 24/192",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.intrinsicJitterPs": {
+      "source": "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements: digital loopback via the coaxial output, 16-bit Miller/Dunn J-Test: 535.1 ps",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    }
+  ],
+  "sources": [
+    "https://www.hegel.com/products/integrated/h400",
+    "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-measurements",
+    "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-more-measurements",
+    "https://stereophile.com/content/hegel-h400-streaming-integrated-amplifier-specifications",
+    "https://audiot.co.uk/p-33567-H400-Amplifier.aspx"
+  ],
+  "notes": "Streaming integrated, dual mono, no headphone output and no phono input (hegel.com lists neither; Audio T: 'Headphone output: Not included'). Speaker powerW = Stereophile measured clipping (225 W/8 Ω both ch., 340 W/4 Ω both ch.); rated 2×250 W/8 Ω @1% THD, no 4 Ω rating. Input sensitivity derived from rated 250 W and measured 32.55 dB gain (would be 1.00 V for the measured 225 W). Output impedance 0.02 Ω measured (rated DF >4000). Line-in impedance measured (XLR 9.3 kΩ, RCA 14 kΩ; 12.8 kΩ at 20 kHz). Preamp out 1 kΩ measured – assigned to the variable output; fixed-output impedance unknown. Fixed out 0 dBFS level 2.49 V derived from Stereophile's –20 dBFS reading. Variable out max level not measured. USB: rated 32/384 DSD256 DoP, Stereophile found it accepts up to 768 kHz – stored measured 768 (verify). Network (Ethernet, 24/192, DSD64, MQA 8x; AirPlay/Roon etc.) not modelled – no connector type. MQA 8x on all digital inputs. DAC chip not published; Stereophile: resolution ~16–17 bits below 1 kHz, harmonics < –100 dB at 0 dBFS, no data-related jitter sidebands (Toslink/USB); dac section left empty. HFN H400 lab report (hifinews.com/content/hegel-h400-network-attached-amp-lab-report) exists but could not be fetched – checker: get continuous/dynamic power at 4/2 Ω and DAC 0 dBFS output from it. Predecessor H390 (HFN: 270 W/8 Ω, 490 W/4 Ω, +32.6 dB) is a different model – not used."
+}

@@ -1,0 +1,108 @@
+{
+  "id": "naim-nvc-tt",
+  "name": "NVC TT",
+  "category": "preamp",
+  "manufacturer": "Naim",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 42
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 67
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (separate MM input, stereo RCA); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (Naim factsheet: MM loading 47kΩ and 100pF); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (MM loading 47kΩ and 100pF); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (Gain MM 42dB); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (separate MC input, stereo RCA); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf: MC resistive load 16 selectable values 85Ω–1000Ω; highest setting (1000Ω) stored; https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf: MC gain 61dB low / 67dB high (switchable); high-gain setting stored; https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf (Maximum output signal 8Vrms); https://www.naimaudio.com/product/nvc-tt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.kjwestone.co.uk/wp-content/uploads/2023/05/FP_NVC_TT_EN_2.pdf",
+    "https://hifilounge.co.uk/wp-content/uploads/2023/05/NVC_TT_ProductSheet.pdf",
+    "https://www.naimaudio.com/product/nvc-tt"
+  ],
+  "notes": "Type confirmed: NVC TT is a standalone MM/MC phono stage (Naim 300 series / Solstice), so category preamp. Separate MM and MC inputs, each stereo RCA. MC loading switchable: 16 resistive values 85–1000 Ω and 16 capacitive values 100–4600 pF; record stores the highest resistive load (1000 Ω) and the high-gain setting (67 dB; low gain 61 dB) – status verify. MC input capacitance omitted (range 100–4600 pF; validator hard max 1000 pF). Outputs: one stereo RCA (modelled) plus one 5-pin DIN and one 8-pin DIN (not modelled separately since a real RCA output exists). Max output 8 Vrms; output impedance not published. Headroom 22 dB ref 5 mV (MM), 23 dB ref 0.5 mV (MC low), 17 dB ref 0.5 mV (MC high). No internal PSU: needs ±18 V DC @300 mA, from the dedicated NPX TT supply (recommended) or the 8-pin DIN of an NAC 332 / NSC 222. No bench measurements found (Enjoy the Music review is listening-only)."
+}

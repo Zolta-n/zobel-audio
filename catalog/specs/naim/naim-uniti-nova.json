@@ -1,0 +1,342 @@
+{
+  "id": "naim-uniti-nova",
+  "name": "Uniti Nova",
+  "category": "integrated",
+  "manufacturer": "Naim",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.432,
+          "maxInputVrms": 2.65
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.432
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 155
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.3,
+          "gainDb": 35.35,
+          "inputSensitivityVrms": 0.432
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 6.7
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'The input impedance was a usefully high 50k ohms at low and middle frequencies'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 80 W/8 Ω ⇒ sqrt(80×8) = 25.30 V; ÷ measured max gain 10^(35.35/20) = 58.55 ⇒ 0.432 V (https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements, https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'as set the analog inputs overloaded at 2.65V'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 80 W/8 Ω ⇒ sqrt(80×8) = 25.30 V; ÷ measured max gain 10^(35.35/20) = 58.55 ⇒ 0.432 V (https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements, https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications); assumes DIN input shares the RCA gain (Stereophile gives gain for 'the analog inputs')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Optical TOSLink (up to 24bit/96kHz)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 optical TOSLINK up to 24/96",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '2 x Coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 2 coaxial RCA up to 24/192",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '1 x BNC (up to 192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 1 BNC up to 24-bit/192 kHz (bit depth from Stereophile sidebar)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '1 x BNC (up to 192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 1 BNC up to 24-bit/192 kHz (bit depth from Stereophile sidebar)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: '1 x BNC (up to 192kHz, DoP 64Fs)'; https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: 1 BNC up to 24-bit/192 kHz (bit depth from Stereophile sidebar)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://kjwestone.co.uk/product/naim-uniti-nova: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications: '80 W per channel into 8 ohms (19 dBW); 155 W into 4 ohms'; https://kjwestone.co.uk/product/naim-uniti-nova: '80W per channel into 8 ohms'. Measured at 1% THD+N both channels: 103 W/8 Ω, 160 W/4 Ω (https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'The output impedance at the speaker terminals was 0.3 ohm at all audio frequencies' (rated 0.22 Ω, https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'the maximum voltage gain at 1kHz from the speaker terminals into 8 ohms measured 35.35dB'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 80 W/8 Ω ⇒ sqrt(80×8) = 25.30 V; ÷ measured max gain 10^(35.35/20) = 58.55 ⇒ 0.432 V (https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements, https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'The gain at the preamplifier outputs was 6.7dB'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements: 'The headphone output impedance was extremely low, at 0.5 ohms at all audio frequencies'",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-measurements",
+    "https://stereophile.com/content/naim-audio-uniti-nova-integrated-amplifier-media-player-specifications",
+    "https://kjwestone.co.uk/product/naim-uniti-nova"
+  ],
+  "notes": "Streaming integrated (class A/B). Analogue inputs: 1× RCA + 1× 5-pin DIN per Naim spec copy (kjwestone); Stereophile sidebar lists '2 RCA, 2 DIN' (ambiguous) – checker confirm count. DIN modelled as connector 'rca'. Digital: 2× optical, 2× coax RCA, 1× BNC ('coax'); HDMI ARC, USB-A, SD card, network not modelled. Outputs: speakers, RCA sub/pre out, 3.5 mm headphone. powerW = rated (80 W/8, 155 W/4 per Stereophile spec sidebar); Stereophile measured 103 W/8 Ω and 160 W/4 Ω at 1% THD+N. Output impedance measured 0.3 Ω (rated 0.22 Ω). ratedMinImpedanceOhm not published (null). Gain 35.35 dB is max analogue gain (volume max); unity at volume '43'; analogue inputs overload at 2.65 V. Pre-out level/impedance and headphone max output not published or measured (null). Stereophile S/N only 69.3 dB(A) ref 1 W at max volume. naimaudio.com /product/uniti-nova/support now serves the Nova PE page – no official Nova page found; specs via retailer copy + Stereophile."
+}

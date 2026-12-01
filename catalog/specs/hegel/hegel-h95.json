@@ -1,0 +1,341 @@
+{
+  "id": "hegel-h95",
+  "name": "H95",
+  "category": "integrated",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.58
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.58
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 73
+            },
+            {
+              "ohm": 4,
+              "watts": 106
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.052,
+          "gainDb": 31.5,
+          "inputSensitivityVrms": 0.58
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 778,
+          "maxOutputVrms": 2.43
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100.9,
+      "intrinsicJitterPs": 30,
+      "chipset": "AKM (model not stated)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω (https://www.hegel.com/products/integrated/h95) → V = √(60×8) = 21.91 Vrms; HFN measured overall gain +31.5 dB (https://www.hifinews.com/node/131470) = ×37.58 → 21.91/37.58 = 0.58 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω (https://www.hegel.com/products/integrated/h95) → V = √(60×8) = 21.91 Vrms; HFN measured overall gain +31.5 dB (https://www.hifinews.com/node/131470) = ×37.58 → 21.91/37.58 = 0.58 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DSD and MQA not supported",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: all digital inputs except USB up to 24/192 PCM 'per Hegel's claim' (hegel.com spec page https://www.hegel.com/products/integrated/h95 gives no rates)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: up to 24-bit/192 kHz per Hegel's claim",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DSD not supported (optical 1 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: all digital inputs except USB up to 24/192 PCM 'per Hegel's claim' – unusual for Toslink, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: up to 24-bit per Hegel's claim",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DSD not supported (optical 2 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: all digital inputs except USB up to 24/192 PCM 'per Hegel's claim' – unusual for Toslink, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: up to 24-bit per Hegel's claim",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DSD not supported (optical 3 of 3)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: all digital inputs except USB up to 24/192 PCM 'per Hegel's claim' – unusual for Toslink, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: up to 24-bit per Hegel's claim",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DSD not supported",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: USB up to 24/96 PCM, limited by Tenor TE7022 receiver; reviewer's Windows test played 16/8k–24/96 (no 88.2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: USB up to 24-bit/96 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/node/131470: continuous power (<1% THD) 73 W/8 Ω, 106 W/4 Ω (dynamic 108/196/79/6 W into 8/4/2/1 Ω); rated 2×60 W/8 Ω @1 kHz 1% THD (https://www.hegel.com/products/integrated/h95)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.hegel.com/products/integrated/h95: 'Minimum load: 2 ohms'; https://cdlnz.com/content/images/PDF/h95.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/node/131470: output impedance 0.019–0.052 Ω (20 Hz–20 kHz); upper end stored (conservative). Rated DF >2000 would imply ≤0.004 Ω (8/2000)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.hifinews.com/node/131470: 'a sensible +31.5dB overall gain'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω (https://www.hegel.com/products/integrated/h95) → V = √(60×8) = 21.91 Vrms; HFN measured overall gain +31.5 dB (https://www.hifinews.com/node/131470) = ×37.58 → 21.91/37.58 = 0.58 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/node/131470: 'The preamp RCAs offer a 2.43V output from a high 778ohm source impedance'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.hifinews.com/node/131470: preamp RCAs offer a 2.43 V output (conditions not stated – HFN also notes the preamp 'clips above 1V output (volume = 84) at 20kHz')",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.hifinews.com/node/131470: A-wtd S/N re 0 dBFS (digital input) 100.9 dB – S/N via the whole amp, used as dynamic-range proxy",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.hifinews.com/node/131470: digital jitter (S/PDIF) 30 ps at 48 kHz, 135 ps at 96 kHz; 48 kHz figure stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac: DAC 'based on one of the AKM chipsets', exact model not named",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.hegel.com/products/integrated/h95",
+    "https://www.hifinews.com/node/131470",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1442-hegel-music-systems-h95-integrated-amplifier-dac",
+    "https://cdlnz.com/content/images/PDF/h95.pdf"
+  ],
+  "notes": "Streaming integrated. 2× RCA line in only (no XLR, no phono); variable RCA pre-out; 6.3 mm headphone jack (no published headphone specs – all null); all inputs can be set to fixed level. powerW = HFN measured continuous 73/106 W into 8/4 Ω (rated 60 W/8 Ω; dynamic 108/196/79/6 W at 8/4/2/1 Ω). Output impedance HFN 0.019–0.052 Ω, 0.052 stored. Gain +31.5 dB (HFN, input not specified – presumably analogue). Line-in impedance not published or measured. Pre-out 2.43 V / 778 Ω from HFN – level conditions unclear (verify). Digital rates: hegel.com gives none; SoundStage review relays Hegel's claim of 24/192 on coax and optical (optical 192 unusual – verify) and USB 24/96 (TE7022), no DSD/MQA. Network streaming (AirPlay, Spotify Connect, UPnP) not modelled. dac.dynamicRangeDb = HFN A-wtd S/N re 0 dBFS (100.9 dB), a proxy. SoundStage! measurements page (soundstagenetwork.com …id=2651:hegel-music-systems-h95-integrated-amplifier-dac-measurements) could not be fetched (permission timeout) – checker: use it for input impedance, headphone output and DAC level. HFN lab URL hifinews.com/content/… refused, www.hifinews.com/node/131470 worked."
+}

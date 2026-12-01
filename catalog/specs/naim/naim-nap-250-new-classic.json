@@ -1,0 +1,93 @@
+{
+  "id": "naim-nap-250-new-classic",
+  "name": "NAP 250 (New Classic)",
+  "category": "power_amp",
+  "manufacturer": "Naim",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 190
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.31,
+          "gainDb": 28.6,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-measurements (Stereophile/J. Atkinson: measured 47k ohms balanced at 20Hz and 1kHz, 24.4k at 20kHz); rated 47kΩ balanced in https://www.stassen.nl/images/FP_NAP_250_EN.pdf and https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.stassen.nl/images/FP_NAP_250_EN.pdf (input signal for clipping 1V RMS); https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications ('Full output needs 1V input')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stassen.nl/images/FP_NAP_250_EN.pdf (100W into 8Ω at 0.1% THD+N; 190W into 4Ω at 1% THD+N); https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications; https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-measurements measured clipping (1% THD+N) 110Wpc/8Ω and 195Wpc/4Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/FP_NAP_250_EN.pdf and https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications: Naim rates 300W burst into 2Ω (1kHz, 20ms bursts, IHF); 2Ω is the lowest load Naim rates. Continuous rating only down to 4Ω",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-measurements (measured 0.31 ohm at low and middle frequencies, 0.33 ohm at top of audioband). Rated damping factor 36 into 8Ω (https://www.stassen.nl/images/FP_NAP_250_EN.pdf) gives 8/36 = 0.22 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-measurements (measured voltage gain 28.6dB, 1kHz, 8Ω); rated +29dB (https://www.stassen.nl/images/FP_NAP_250_EN.pdf); derived check: 1V for 100W/8Ω → sqrt(100×8)=28.28V → 20·log10(28.28/1)=29.0dB",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.stassen.nl/images/FP_NAP_250_EN.pdf (input signal for clipping 1V RMS); https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-measurements",
+    "https://stereophile.com/content/naim-classic-200-series-nap-250-power-amplifier-specifications",
+    "https://www.stassen.nl/images/FP_NAP_250_EN.pdf"
+  ],
+  "notes": "New Classic (6th-gen) NAP 250, pure class A/B. Input: one stereo pair of balanced XLR (true balanced); single-ended connection only via the supplied legacy adaptor lead (34 kΩ single-ended) – no DIN or RCA socket on the amp, so no separate single-ended port. Outputs: 4 mm sockets (Naim speaker-cable spacing). Power: rated 100 W/8 Ω (0.1% THD+N), 190 W/4 Ω (1% THD+N); Stereophile measured clipping 110 W/8 Ω and 195 W/4 Ω (1% THD+N) – corroborates. 2 Ω: only a 300 W burst rating (20 ms, IHF) and ±28 A peak current, so no continuous 2 Ω power entry; ratedMinImpedanceOhm=2 is from the burst rating (status verify). Output impedance: measured 0.31 Ω kept; the rated damping factor 36 implies 0.22 Ω. Gain: measured 28.6 dB kept, rated 29 dB. Input impedance measured 47k at 1 kHz, dropping to 24.4k at 20 kHz. Checker: Stereophile's spec sidebar is the primary rated source; HFN/Australian Hi-Fi lab reports not consulted."
+}

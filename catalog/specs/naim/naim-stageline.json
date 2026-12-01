@@ -1,0 +1,78 @@
+{
+  "id": "naim-stageline",
+  "name": "StageLine N (MM)",
+  "category": "preamp",
+  "manufacturer": "Naim",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 35,
+          "inputCapacitancePf": 470
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://audiot.co.uk/p-187668-naim-stageline-mm-and-mc-phono-stage-audio-t.aspx (version N: moving magnet); https://84mi8.naimaudio.com/node/19861.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://84mi8.naimaudio.com/node/19861.html (Naim spec: input load 47kΩ for version N); https://audiot.co.uk/p-187668-naim-stageline-mm-and-mc-phono-stage-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://84mi8.naimaudio.com/node/19861.html (Gain: N 35dB at 1kHz, K & S 60dB at 1kHz); https://audiot.co.uk/p-187668-naim-stageline-mm-and-mc-phono-stage-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://84mi8.naimaudio.com/node/19861.html (input load capacitance 470 pF for this version); https://audiot.co.uk/p-187668-naim-stageline-mm-and-mc-phono-stage-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://84mi8.naimaudio.com/node/19861.html",
+    "https://audiot.co.uk/p-187668-naim-stageline-mm-and-mc-phono-stage-audio-t.aspx",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Accessories English Issue 4A.pdf"
+  ],
+  "notes": "This record is the N (moving-magnet) version; the base row naim-stageline maps to it. Rated input sensitivity 2 mV. StageLine is factory-configured (no user MM/MC switch); variants N (MM), E (selected MC), K and S (low-output MC) have different input loads and gains, so each published variant has its own record. Input: stereo RCA + signal ground. Output: Naim DIN socket (5-pin), mapped to rca – output and 24 V power share the two DIN sockets; non-Naim amps need a DIN-to-RCA lead. Output level and output impedance not published (line_out fields null). No internal PSU: needs 24 V from a compatible Naim amp/preamp (NAIT XS 2/3, SUPERNAIT 2/3, NaimUniti 2, most Naim preamps excl. NAC-N 172 XS / NAC-N 272) or FlatCap XS/HiCap/SuperCap. Audio T says StageLine 'is no longer available' in Naim's current range – coordinator should re-check lineup_status. No bench measurements found."
+}

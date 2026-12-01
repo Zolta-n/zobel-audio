@@ -1,0 +1,350 @@
+{
+  "id": "naim-nsc-222",
+  "name": "NSC 222",
+  "category": "preamp",
+  "manufacturer": "Naim",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 41000,
+          "inputCapacitancePf": 470,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 3.13,
+          "maxInputVrms": 7.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 53000,
+          "inputSensitivityVrms": 3.13,
+          "maxInputVrms": 7.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 45,
+          "maxOutputVrms": 8.0,
+          "gainDb": 8.15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 23,
+          "maxOutputVrms": 8.0,
+          "gainDb": 8.15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5.3,
+          "maxVrms": 8.0,
+          "maxCurrentMa": 306,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 1500
+            }
+          ],
+          "gainDb": 15.6
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 102,
+      "thdPlusNPct": 0.0035,
+      "chipset": "Burr-Brown PCM1791A"
+    }
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'MM phono: 47kΩ/470pF, 5mV, 23dB overload (75mV max)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-specifications: moving-magnet phono input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'input impedance measured 41k ohms at 20Hz and 1kHz, and 28.4k ohms at 20kHz' (rated 47 kΩ, https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'MM phono: 47kΩ/470pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'Phono stage MM: 40dB'. https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements measured 49.2 dB phono-to-line-out at max volume, i.e. phono stage + 8.15 dB line gain – consistent with ~40-41 dB stage gain",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x 8-pin DIN (47kΩ, 2.2V typical, 7.5Vrms max)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: measured line-out clipping 8.0 V ÷ measured line gain at max volume 10^(8.15/20)=2.557 → 3.13 V (https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements). Using rated figures instead (7 Vrms max out, 15.5 dB gain, https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf) gives 7/5.96 = 1.18 V – discrepancy, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '47kΩ, 2.2V typical, 7.5Vrms max'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: RCA line input 'I measured 53k ohms at 20Hz and 1kHz, 40.7k ohms at 20kHz' (rated 47 kΩ, https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: measured line-out clipping 8.0 V ÷ measured line gain at max volume 10^(8.15/20)=2.557 → 3.13 V (https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements). Using rated figures instead (7 Vrms max out, 15.5 dB gain, https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf) gives 7/5.96 = 1.18 V – discrepancy, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '47kΩ, 2.2V typical, 7.5Vrms max'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '2 x Optical TOSLINK (up to 24bit/96kHz)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'accepted data sampled up to 96kHz' (optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial RCA (up to 24bit/192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial BNC (up to 24bit 192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial BNC (up to 24bit 192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x coaxial BNC (up to 24bit 192kHz, DoP 64Fs)'; https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: coaxial S/PDIF 'accepted data sampled up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'DoP 64Fs' = DSD64 = 2.8224 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'balanced output impedance was a low 45 ohms at 1kHz and 20kHz, rising to 1149 ohms at 20Hz'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: balanced output 'clipping at a high 8V' into 100k (7.3 V into 600 Ω); rated '1 x XLR pair (balanced 7Vrms max)' (https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: line gain 'measured 8.15dB from the balanced and single-ended outputs' (volume max). Rated 'Analogue gain Preamplifier at max volume: 15.5dB' (https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: unbalanced 'source impedance of 23 ohms at 1kHz and 20kHz but 447 ohms at 20Hz'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'The unbalanced and headphone outputs clipped at the same voltage [8V] into 100k ohms'; rated '1 x RCA pair (7Vrms max)' (https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: line gain 'measured 8.15dB from the balanced and single-ended outputs' (volume max). Rated 'Analogue gain Preamplifier at max volume: 15.5dB' (https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: 'The headphone jack offered an appropriately low output impedance of 5.3 ohms'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: headphone output clipped at the same 8 V as the line outputs into 100k ohms (open-circuit figure). Rated 1.5 W/16 Ω ⇒ sqrt(1.5×16) = 4.90 V at 16 Ω",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from rated '1 x 6.35mm headphone jack (1.5W into 16Ω)' (https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf): I = sqrt(1.5 W / 16 Ω) = 306 mA – current at the 16 Ω rating point, true current limit not published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: '1 x 6.35mm headphone jack (1.5W into 16Ω)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements: line input gain '15.6dB from the headphone output' (volume max)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'PCM1791A DAC'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: S/N 'Digital: 102dB ref 0dBFS A-wtd volume at 0dB' – S/N used as dynamic-range proxy",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf: 'Digital: 0.0035% @0dBFS volume at 0dB, 1kHz' – published as THD, not THD+N",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-measurements",
+    "https://www.stereophile.com/content/naim-nsc-222-streaming-preamplifier-npx-300-power-supply-specifications",
+    "https://www.stassen.nl/images/FP_NSC_222_EN_1.pdf"
+  ],
+  "notes": "Streaming preamp (New Classic 200 series) with MM phono, DAC and 6.35 mm headphone jack. Port order: phono MM (RCA), line 8-pin DIN (modelled as connector 'rca' – enum has no DIN; also takes 5-pin), line RCA, 2× optical, coax RCA, coax BNC (modelled 'coax'). Outputs: XLR, RCA, headphone. USB-A (storage), network, Bluetooth, HDMI not modelled. KEY DISCREPANCY: Naim rates 'analogue gain at max volume 15.5 dB'; Stereophile measured 8.15 dB at XLR/RCA outputs but 15.6 dB at the headphone jack – line-out gain kept as measured, line-in sensitivity derived from measured 8.0 V clip / 8.15 dB = 3.13 V (would be 1.18 V from rated figures). Checker: confirm. Line-out max kept as measured 8.0 V (rated 7 Vrms). Phono input impedance measured 41k (rated 47k). DIN input impedance/max are rated (Stereophile measured RCA only). Digital level rated 2.1 V at 0 dBFS with volume at 0 dB; Stereophile: at max volume –12 dBFS gave 3.156 V unbalanced (1.34 V balanced, oddly) – digital clips before 0 dBFS at max volume. Headphone maxVrms 8 V is open-circuit (100k) measured; maxCurrentMa 306 is derived from 1.5 W/16 Ω rating point (verify). dac: S/N 102 dB(A) used as DR proxy; 0.0035% is THD. Stereophile J-test jitter rejection 'superb' (no number). Optional NPX 300 PSU not modelled."
+}
