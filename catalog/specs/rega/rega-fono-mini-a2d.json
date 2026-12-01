@@ -1,0 +1,99 @@
+{
+  "id": "rega-fono-mini-a2d",
+  "name": "Fono Mini A2D",
+  "category": "preamp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 7
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d (MM phono stage)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: rated input sensitivity '5 mV for 500 mV Output' (https://www.rega.co.uk/products/fono-mini-a2d) → 20·log10(500/5) = 40 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: output impedance 100 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: rated max input 70 mV @1 kHz × gain ×100 (40 dB) = 7.0 Vrms (https://www.rega.co.uk/products/fono-mini-a2d); output at input overload, not a published output clip figure",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: USB A/D output, PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: '16bit 44.1kHz (48kHz max) when transferring files via USB'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: '16bit 44.1kHz (48kHz max)'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/fono-mini-a2d"
+  ],
+  "notes": "Current product is the Fono Mini A2D MK2 (rega.co.uk page and manual are MK2); specs here are the MK2's – coordinator may want to rename the row. MM only. RCA phono in, RCA line out, USB-B A/D output (7.5 mV input = 0 dBFS). S/N 78 dBA ref 5 mV. External 24 V AC PSU. No bench measurements found."
+}

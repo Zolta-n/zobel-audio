@@ -1,0 +1,348 @@
+{
+  "id": "nad-c-328",
+  "name": "C 328",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 45000,
+          "gainDb": 36.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 56
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.12,
+          "gainDb": 25.6,
+          "inputSensitivityVrms": 1.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 11.6,
+          "maxVrms": null,
+          "maxCurrentMa": null,
+          "gainDb": 1.2
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Cirrus Logic CS42528"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: line input impedance 15k Ω at low/middle frequencies, 14.4k Ω at 20 kHz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: line input impedance 15k Ω at low/middle frequencies, 14.4k Ω at 20 kHz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier: Phono input MM only; https://www.crutchfield.ca/p_745C328/NAD-C-328.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: MM input impedance 45k Ω at 20 Hz and 1 kHz, 39.5k Ω at 20 kHz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: Stereophile measured phono→speaker max gain 62 dB minus line→speaker 25.6 dB (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) = 36.4 dB; corroborated by rated sensitivities 250 mV line / 3.6 mV phono (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) → 20·log10(250/3.6) = 36.8 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 coaxial digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked to all rates up to 192 kHz; https://stereophile.com/content/nad-c-328-integrated-amplifier: Cirrus CS42528 24/192 (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: 2 optical digital inputs, max 24-bit/192 kHz PCM; https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: S/PDIF inputs locked up to 192 kHz (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: at 1% THD+N, both channels driven, 50 Wpc/8 Ω (17 dBW), 56 Wpc/4 Ω (14.5 dBW); rated 50 W into 8 and 4 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications), manual says 40 W (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11); IHF dynamic 90/166 W 8/4 Ω, 210 W/2 Ω dynamic per https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.crutchfield.ca/p_745C328/NAD-C-328.html: for 4–8 Ω speakers; continuous ratings into 8 and 4 Ω only (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier); 2 Ω only as dynamic power (https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: output impedance 0.1 Ω at 20 Hz and 1 kHz, 0.12 Ω at 20 kHz (upper stored); rated DF >100 → ≤0.08 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: 'maximum voltage gain at 1kHz into 8 ohms measured 25.6dB' (volume 0.0 dB); rated analogue gain 37 dB (https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications; https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – 11.4 dB conflict, see notes",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier: Subwoofer output, output impedance 200 ohms; https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: 'The headphone output impedance was a low 11.6 ohms at all audio frequencies'; rated 11 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: max voltage gain 1.2 dB from the headphone terminals",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier: DAC is a Cirrus Logic CS42528 (24/192)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier",
+    "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements",
+    "https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications",
+    "https://stereophile.com/content/nad-c-328-integrated-amplifier",
+    "https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11",
+    "https://www.crutchfield.ca/p_745C328/NAD-C-328.html"
+  ],
+  "notes": "Class D integrated with DAC. Ports: 2× RCA line (Streaming, TV), MM phono, 2× coax, 2× optical (24/192 PCM), Bluetooth (not modelled); outputs: speakers, mono RCA subwoofer out (outputs.1, fixed 100 Hz low-pass, modelled as line_out; rated gain '17 dB' in manual pairing uncertain, omitted), 6.35 mm headphone. No pre-out. powerW = Stereophile measured 50/56 W (1% THD+N, both ch.); rating 50 W (NAD page/Stereophile spec) vs 40 W (manual). CHECKER: gain conflict – Stereophile measured max gain 25.6 dB (line→speaker) and 62 dB phono, while NAD rates 37 dB analogue / 47 dB digital and 250 mV for 40 W (→37.1 dB); Stereophile also says −6 dBFS just clips into 8 Ω. Measured kept per runbook (gain and derived input sensitivity 1.05 V marked verify) – confirm whether Stereophile's 'volume 0.0 dB' was maximum. Stereophile: DAC resolution >19 bits, S/N 95 dB A-wtd line, 73 dB A-wtd phono, phono overload margin >17 dB. NOT FOUND: dac dynamic range/THD+N figures, sub-out max level, headphone max voltage/current. price: US$849 on nadelectronics.com (devices.csv $799; Stereophile review $549)."
+}

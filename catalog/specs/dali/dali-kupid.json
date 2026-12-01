@@ -1,0 +1,54 @@
+{
+  "id": "dali-kupid",
+  "name": "Kupid",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 4.07,
+          "sensitivityDb_2_83V_1m": 82.9,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.dali-speakers.com/en/products/kupid/kupid/ (Nominal Impedance 4 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://res.cloudinary.com/dalispeakers/image/upload/v1768227275/Storyblok/Images/News/Hi-Fi-News_review_DALI-KUPID_Outstanding-Product.pdf (Hi-Fi News lab report reprint, also https://www.hifinews.com/content/dali-kupid-loudspeaker-lab-report): impedance modulus min 4.07 Ω @ 255 Hz; min EPDR 1.9 Ω @ 790 Hz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://res.cloudinary.com/dalispeakers/image/upload/v1768227275/Storyblok/Images/News/Hi-Fi-News_review_DALI-KUPID_Outstanding-Product.pdf: SPL/1m/2.83V 82.9 dB (1 kHz) / 83.9 dB (mean) / 82.8 dB (IEC); rated 83 dB 2.83V/1m (https://www.dali-speakers.com/en/products/kupid/kupid/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 40–120 W (https://www.dali-speakers.com/en/products/kupid/kupid/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.dali-speakers.com/en/products/kupid/kupid/",
+    "https://res.cloudinary.com/dalispeakers/image/upload/v1768227275/Storyblok/Images/News/Hi-Fi-News_review_DALI-KUPID_Outstanding-Product.pdf",
+    "https://www.hifinews.com/content/dali-kupid-loudspeaker-lab-report",
+    "https://audioholics.com/bookshelf-speaker-reviews/dali-kupid"
+  ],
+  "notes": "HFN lab (measured) used for sensitivity (82.9 dB/1 kHz, rated 83 dB) and min impedance (4.07 Ω/255 Hz; max 22.5 Ω/2.67 kHz; phase −31.9°/+55°; min EPDR 1.9 Ω/790 Hz). LF −6 dB 85 Hz (ref 200 Hz). Rated: 63 Hz–25 kHz ±3 dB, max SPL 103 dB, 40–120 W recommended. HFN lab page itself refused fetch; values taken from DALI-hosted HFN review PDF."
+}

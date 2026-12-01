@@ -1,0 +1,62 @@
+{
+  "id": "rega-planar-1-carbon",
+  "name": "Planar 1 (Carbon)",
+  "category": "turntable",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": null,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/carbon (Carbon moving magnet cartridge); https://www.rega.co.uk/products/planar-1 (Factory fitted Carbon moving magnet cartridge)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.rega.co.uk/products/carbon (Output: 2.5 mV @ 1 kHz); corroborated by https://www.selby.com.au/rega-carbon-moving-magnet-mm-turntable-cartridge.html and https://www.kirstein.de/en/HiFi/Hi-fi-turntables-and-accessories/Hi-fi-cartridges/Rega-Carbon-MM.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.rega.co.uk/products/carbon",
+    "https://www.rega.co.uk/products/planar-1",
+    "https://www.selby.com.au/rega-carbon-moving-magnet-mm-turntable-cartridge.html",
+    "https://www.kirstein.de/en/HiFi/Hi-fi-turntables-and-accessories/Hi-fi-cartridges/Rega-Carbon-MM.html"
+  ],
+  "notes": "Plain Planar 1 with factory-fitted Rega Carbon MM (conical stylus, 2-3 g); no built-in phono stage – the Planar 1 Plus (built-in phono stage, line output) is a separate row (rega-planar-1-plus). Rega publishes only the output voltage (2.5 mV @ 1 kHz); recommended load impedance/capacitance, internal impedance not found on rega.co.uk or retailer pages. Carbon user leaflet PDF (https://www.rega.co.uk/download/carbon-leaflet-eng.pdf) could not be fetched in this run – checker should open it for load data. Retailer copy says Carbon is based on the Audio-Technica AT91 (not used as a source for values). No bench measurement found."
+}

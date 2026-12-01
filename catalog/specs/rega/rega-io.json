@@ -1,0 +1,204 @@
+{
+  "id": "rega-io",
+  "name": "io",
+  "category": "integrated",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.21,
+          "maxInputVrms": 10.25
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.21,
+          "maxInputVrms": 10.25
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 30
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 37.4,
+          "inputSensitivityVrms": 0.21
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 109,
+          "maxVrms": 8,
+          "maxCurrentMa": 50,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 80
+            },
+            {
+              "ohm": 300,
+              "mw": 108
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (MM phono, input 1); https://hifichoice.com/node/145472",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: Input 1 (Phono) '2.1mV @ 47kΩ in parallel with 220pF'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: Input 1 (Phono) '2.1mV @ 47kΩ in parallel with 220pF'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: phono sensitivity 2.1 mV vs line sensitivity 210 mV for the same full output (https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf) → 20·log10(210/2.1) = 40 dB phono-stage gain",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: '30W RMS both channels driven into the rated load of 8Ω'; no 4 Ω rating published; https://hifichoice.com/node/145472 (quoted 2× 30 W/8 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: recommends 6–8 Ω speakers; 4 Ω can be driven but 'Continued high level use into 4Ω may cause the case to exceed 40°C above the ambient temperature'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: V = √(30 W × 8 Ω) = 15.49 Vrms; line sensitivity 0.21 Vrms (https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf) → 20·log10(15.49/0.21) = 37.4 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: line input sensitivity 210 mV (for rated output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: headphone 'Source impedance 109Ω'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf: headphone output 'No load = 8V'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: rated 1.6 V into 32 Ω (https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf) → 1.6/32 = 50 mA (theoretical short-circuit limit 8 V/109 Ω = 73 mA)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "derived from rated voltages (https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf): 1.6 V/32 Ω = 80 mW; 5.7 V/300 Ω = 108 mW",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): Input 2-3 '210mV @ 47kΩ'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): Input 2-3 '210mV @ 47kΩ'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): max input level Input 2-3 '10.25V'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): Input 2-3 '210mV @ 47kΩ'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): Input 2-3 '210mV @ 47kΩ'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf (Rega io manual): max input level Input 2-3 '10.25V'; https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.mediaexpert.pl/products/files/66/6634110/instrukcja-obslugi-rega-io.pdf",
+    "https://www.analogueseduction.net/integrated-amplifiers/REGAio.html?currency=4",
+    "https://www.sevenoakssoundandvision.co.uk/p-49068-rega-io-amplifier.aspx",
+    "https://hifichoice.com/node/145472",
+    "https://www.tnt-audio.com/ampli/rega_io_e.html"
+  ],
+  "notes": "Inputs: 1× MM phono (RCA), 2× line (RCA); 3.5 mm headphone jack (fed from power amp stage via resistor network, hence 109 Ω source impedance; rated 1.6 V/32 Ω, 2.4 V/54 Ω, 5.7 V/300 Ω, 8 V no load). Power 30 W/8 Ω only; Rega publishes no 4 Ω power and no damping factor, so outputImpedanceOhm is null (no DF to derive from). Phono max input 100 mV. 135 W is mains consumption (Sevenoaks table mislabels it as max output). No bench measurements found (analogplanet 'cautionary tale' article not fetchable – robots; rega.co.uk/products/io fetch timed out)."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "rega-planar-2-nd3",
+  "name": "Planar 2 + Nd3",
+  "category": "turntable",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/nd3 (moving magnet); https://audiot.co.uk/p-32382-rega-planar-2-turntable-with-nd3-cartridge-audio-t.aspx (Cartridge: Factory-fitted Rega Nd3 moving magnet)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.rega.co.uk/products/nd3 (Nominal Output Voltage: 5-6mV – lower bound stored); https://the-ear.net/review-hardware/rega-nd3-redefines-budget-mm-cartridge/ (5-6mV)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://the-ear.net/review-hardware/rega-nd3-redefines-budget-mm-cartridge/ (spec list: Input load impedance 47kOhms)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.rega.co.uk/products/nd3",
+    "https://the-ear.net/review-hardware/rega-nd3-redefines-budget-mm-cartridge/",
+    "https://www.rega.co.uk/products/planar-2",
+    "https://audiot.co.uk/p-32382-rega-planar-2-turntable-with-nd3-cartridge-audio-t.aspx"
+  ],
+  "notes": "Factory-fitted Rega Nd3 MM. Rega publishes nominal output as a range, 5-6 mV; the lower bound 5 mV is stored (upper 6 mV). Load 47 kΩ from The Ear's spec list (not on rega.co.uk product page); Rega's Nd cartridge leaflet PDF (https://www.rega.co.uk/download/Nd_Cartridge_Range_-_User_Leaflet_-_Ver_1.pdf) could not be fetched in this run – checker should open it for load capacitance / coil data. No load capacitance, coil resistance or inductance found; no bench measurement found. No built-in phono stage (separate phono stage required). Rega's Planar 2 page lists the Carbon as standard with Nd3 as factory-fitted option; this row is the Nd3 package. HFN's Planar 2 lab report (hifinews.com/content/rega-planar-2-turntable-lab-report) is the 2016 model with no cartridge data."
+}

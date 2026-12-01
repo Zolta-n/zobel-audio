@@ -1,0 +1,71 @@
+{
+  "id": "rega-fono-mc-mk4",
+  "name": "Fono MC MK4",
+  "category": "preamp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 400,
+          "inputCapacitancePf": 1000,
+          "gainDb": 63.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 10
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4 (moving-coil phono stage)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: input loading resistance '1 and 2 off = 400 Ω / 1 on = 100 Ω / 2 on = 150 Ω / 1 and 2 on = 70 Ω'; default (switches off) 400 Ω stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: '3 off = 1000 pF / 3 on = 4300 pF'; default 1000 pF stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: gain at 1 kHz '4 off = 63.5 dB / 4 on = 69.5 dB'; default 63.5 dB stored (consistent with 133 µV for 200 mV out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: output impedance 200 Ω (recommended min. output load 5 kΩ)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: rated overload 6.7 mV @1 kHz (gain 63.5 dB, ×1496) → 6.7 mV × 1496 = 10.0 Vrms; high-gain setting 3.4 mV × 2985 = 10.2 Vrms agrees (https://www.rega.co.uk/products/fono-mc-mk4). Output level at input overload, not a published output clip figure",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/fono-mc-mk4"
+  ],
+  "notes": "Switchable MC stage (DIP switches): load 70/100/150/400 Ω, capacitance 1000/4300 pF, gain 63.5/69.5 dB – record stores the factory default (all switches off: 400 Ω, 1000 pF, 63.5 dB). Input sensitivity 133 µV (63.5 dB) / 67 µV (69.5 dB) for 200 mV out; overload 6.7 mV / 3.4 mV. RCA in, RCA out; external 24 V AC PSU. No S/N published. No bench measurements found (HFC group test reprint at rega.co.uk/pdf/FONO-MC-MK4-HFC-495-GT-phono-Rega-Reprint.pdf not checked for lab data). Input capacitance 1000 pF is high by design (WARN expected)."
+}

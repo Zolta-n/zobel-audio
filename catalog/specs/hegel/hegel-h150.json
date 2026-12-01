@@ -1,0 +1,409 @@
+{
+  "id": "hegel-h150",
+  "name": "H150",
+  "category": "integrated",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 11400,
+          "inputSensitivityVrms": 0.65
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7900,
+          "inputSensitivityVrms": 0.644
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 52800,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 81
+            },
+            {
+              "ohm": 4,
+              "watts": 121
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.05,
+          "gainDb": 31.5,
+          "inputSensitivityVrms": 0.65
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1002,
+          "maxOutputVrms": null,
+          "gainDb": 5.6
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 77,
+          "maxVrms": 7.2,
+          "maxCurrentMa": 65.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 137
+            },
+            {
+              "ohm": 300,
+              "mw": 109
+            },
+            {
+              "ohm": 600,
+              "mw": 67
+            }
+          ],
+          "gainDb": 18.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 105.2,
+      "thdPlusNPct": 0.013,
+      "intrinsicJitterPs": 5,
+      "chipset": "not named (custom four-layer DAC board)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: input impedance line XLR 11.4k Ω (L and R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://www.hegel.com/en/products/integrated/h150) → V = √(75×8) = 24.49 Vrms; SoundStage! measured gain line→speaker 31.5 dB XLR (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) = ×37.58 → 24.49/37.58 = 0.65 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: input impedance line RCA 7.9k Ω (L and R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://www.hegel.com/en/products/integrated/h150) → V = √(75×8) = 24.49 Vrms; SoundStage! measured gain line→speaker 31.6 dB RCA (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) = ×38.02 → 24.49/38.02 = 0.644 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1 x Unbalanced (RCA) for Moving Magnet (MM)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: phono MM input impedance 52.8k Ω (L), 52.9k Ω (R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial (RCA) S/PDIF - 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial (RCA) S/PDIF - 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial (RCA) S/PDIF - 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 1 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 1 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 1 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 2 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 2 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '2x Optical S/PDIF - 24/96 (optical 2 of 2)' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x USB B- 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x USB B- 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x USB B- 24/192' – no DSD listed; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier same rates",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: power at 1% THD+N 81 W/8 Ω, 121 W/4 Ω (L and R; IHF burst 95.9/164.5 W); HFN lab (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf) measured 90 W/8 Ω, 140 W/4 Ω (<1% THD; dynamic 126/216/106/18 W into 8/4/2/1 Ω); rated 2×75 W/8 Ω @1 kHz 1% THD (https://www.hegel.com/en/products/integrated/h150)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: 'Minimum load: 2 ohms'; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hegel.com/images/reviews/H150hifinewsuk.pdf: HFN lab output impedance 0.024–0.05 Ω (20 Hz–20 kHz), upper end stored; SoundStage! damping factor 220–331 at 1 kHz (≈0.024–0.036 Ω), ~150–300 across band (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article); rated DF >2000 would imply ≤0.004 Ω",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: gain line→speaker 31.5 dB (XLR, max volume), 31.6 dB (RCA); HFN lab ~+31.5 dB overall (XLR) (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://www.hegel.com/en/products/integrated/h150) → V = √(75×8) = 24.49 Vrms; SoundStage! measured gain line→speaker 31.5 dB XLR (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) = ×37.58 → 24.49/37.58 = 0.65 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: pre-out output impedance 1002 Ω; HFN lab 935 Ω (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: gain line→pre-out 5.6 dB (L and R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone output impedance 77 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone max output 7.2 Vrms into 100k Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: SoundStage! measured 137 mW into 32 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) → I = √(0.137/32) = 65.4 mA (current at that load, not a stated current limit)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: headphone max output 137 mW/32 Ω, 109 mW/300 Ω, 67 mW/600 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: gain line→headphone out 18.8 dB (max gain)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial S/PDIF - 24/192' digital output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial S/PDIF - 24/192' digital output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: '1x Coaxial S/PDIF - 24/192' digital output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: dynamic range 24/96 A-wtd 105.2 dB (L), 105.9 dB (R), coax input; worse channel stored (16/44.1: 94.8–94.9 dB); HFN DAC A-wtd S/N 101.1 dB (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: THD+N 24/96 A-wtd <0.013% (L), <0.009% (R); worse channel stored as upper bound (level not stated in summary); HFN DAC THD 0.0019–0.008% at 0 dBFS (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.hegel.com/images/reviews/H150hifinewsuk.pdf: HFN digital jitter <5 ps at 48 and 96 kHz – stored as upper bound 5",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.hegel.com/en/products/integrated/h150: 'custom-designed, four-layered digital-to-analog converter (DAC)', chip not named; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier: chip not named, differs from H120",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.hegel.com/en/products/integrated/h150",
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article",
+    "https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier",
+    "https://www.hegel.com/images/reviews/H150hifinewsuk.pdf",
+    "https://www.stereonet.com/news/hegels-new-h150-streaming-amplifier-replaces-h120"
+  ],
+  "notes": "Streaming integrated (2025, 'The Prodigy', replaces H120). Ports: XLR + RCA line in, MM phono (RCA), coax 24/192, 2× optical 24/96, USB-B 24/192; USB-A drive playback and network 24/192 (Spotify/Tidal/Qobuz Connect, AirPlay, Google Cast, Roon Ready, UPnP) not modelled. Outputs: speakers, RCA variable pre-out, 6.35 mm headphone, coax digital out 24/192. powerW = SoundStage! measured 81/121 W at 1% THD+N (rated 75 W/8 Ω; HFN measured 90/140 W). Output impedance HFN 0.024–0.05 Ω (0.05 stored); SoundStage DF only 220–331 at 1 kHz vs rated >2000. Phono: SoundStage phono→speaker gain 46.2/46.4 dB at default phono setting; phono-stage-only gain not separable reliably (46.2 − 31.6 = 14.6 dB looks implausibly low for MM) → gainDb null, checker verify. Pre-out max output not published/measured. Headphone maxCurrentMa derived from 137 mW/32 Ω. price: US$3,600 / £2,750 / €2,995 (SoundStage review, HFN). HFN lab pages on hifinews.com refused; HFN figures taken from the HFN review PDF hosted on hegel.com."
+}
