@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-01 21:30 (Asia/Shanghai) – batch 3, scheduled
+- Lineup: Focal (speakers) verified (Chora 806/826 → discontinued, not on focal.com; +10: Aria Evo X N°3, Vestia N°3, Kanta N°3, Sopra N°1/2/3, Scala Utopia Evo M, Omada N1/N3/N4). Focal (headphones) verified (all 6; +Lensys Professional, Listen Professional). HIFIMAN verified (HE6se V2 → discontinued, refurb only; +19 incl. HE6 Remastered, Edition XV, Audivina LE, Arya/Ananda/HE1000 Unveiled, Isvarna, HE-R10 Dynamic/Planar, EF400/499/500/600, Serenade, Serenade JR, HM800).
+- Lineup caveats: focal.com shows no prices (Focal speaker prices empty except Omada/Scala launch MSRPs); Omada not on focal.com UK category page – confirm; Focal headphone prices from listenup/audio46; HIFIMAN prices are store regular prices (heavy sales shown). Skipped: Focal Utopia III Evo range (models unclear), Theva N°3-D, centres/surrounds/subs; HIFIMAN electrostatics (Shangri-La, Jade II), Deva Pro, Prelude, GA-10 (type unclear), EF1000 (combo-only). Phileweb mentions a Focal "Utopia SG" – not added, confirm.
+- Collected: 14 (bowers-wilkins-607-s3 … bowers-wilkins-801-d5); needs_review: 1 (naim-uniti-atom-headphone-edition – no output impedance/voltage/pre-out/input data published; HFN lab report unreachable).
+- For the checker: 603 S3 uses HFN measured 2.85 Ω / 88.7 dB; 705 S3 uses Stereophile 88.9 dB(B); 706/707 S3 from Audio T retailer copy (707 min 4 Ω unconfirmed on B&W site); 802 D5 min 3.0 Ω (B&W German sheet) vs 3.3 Ω (Audioholics); 801 D5 HFN lab report unreachable.
+- Checked: 15 Sennheiser (13 OK, 2 needs_review: HD 800 S measurements disagree, HD 620S 110 vs 105 dB/V). sennheiser-hdv-820 is next in the check queue.
+- Tooling note: WebFetch only works via the web-fetch subagent; hifinews.com, stereophile.com spec pages and bhphotovideo.com refuse fetches.
+- Validator: 0 errors, 0 warnings (45 files).
+
 ## 2026-12-01 17:30 (Asia/Shanghai) – batch 2, scheduled
 - Lineup: Dali verified (Oberon 1/3/5/7 → discontinued, replaced by Sonik; +10: Sonik 3/9, Menuet, Opticon 1/8 MK2, Epikore 3/7/9/11, Kore). Cambridge Audio verified (CXA61, Evo 75/150, CXN100, Alva ST, Alva TT V2 → discontinued; +9: CXN100 SE, Evo 150 SE, Evo 300, AXA25, MXW70, Spira, SX-50, MSX10, MSX20). Marantz verified (all 11 current; +10: Model 60n, PM-10, Model 70, PM-12SE, CD 60, CD 70, SA-10, SA-12SE, TT-15S1, MM7025).
 - Lineup caveats: Dali sells no prices on its site – Rubikore/Epikore/Kore prices are launch MSRPs; Marantz Model 70, PM-12SE, SA-10, SA-12SE UK-only (GBP); MM7025 sits among AV amps – drop if unwanted. Skipped: Marantz MCR 60n (all-in-one), Dali Fazon (type unclear), Cambridge Edge A (archive status unclear).
