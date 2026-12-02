@@ -437,9 +437,9 @@
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: balanced pre-out '47Ω' (row partly garbled in PDF text); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Output impedance: 47 ohms' (one figure for both outputs)",
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Balanced Pre Out Max gain 11.5dB (Balanced In) or 17.5dB (Unbalanced In) / 47Ω' (re-read 2026-12-02); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Output impedance: 47 ohms'",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.1.gainDb": {
@@ -515,5 +515,5 @@
     "https://highfidelity.pl/@main-1581&lang=en",
     "https://hifi.de/test/rega-mercury-test-268564"
   ],
-  "notes": "Reference line preamp with DAC and headphone amp (no phono). Inputs: 1× XLR (15 kΩ, 25 V max), 4× RCA line + RCA record in (≥20 kΩ, 12.5 V max; one RCA input switchable to AV bypass, not modelled), 2× coax + 2× Toslink (PCM ≤24/192), USB-B async (PCM ≤32/192, DSD64 DoP). Outputs: RCA + XLR pre-out (47 Ω, max gain 11.5 dB; XLR out 17.5 dB from an RCA input), RCA record out (0 dB, 100 Ω), front 6.3 mm headphone (What Hi-Fi, High Fidelity) – pre-out muted when headphones inserted. Line-in sensitivity stored is Rega's rated 220/440 mV for 820 mV/1.6 V out at max gain (no max output published – pre-out maxOutputVrms null). Headphone: 9 V/2.5 W into 33 Ω, 10.85 V/0.5 W into 240 Ω (0.1% THD+N); output impedance not published. DAC: two Wolfson WM8742 (HFC 539, What Hi-Fi; hifi.de says WM8720), THD+N 0.0045%; no dynamic range/S/N published. Pre THD+N 0.001%. No bench measurements found."
+  "notes": "Reference line preamp with DAC and headphone amp (no phono). Inputs: 1× XLR (15 kΩ, 25 V max), 4× RCA line + RCA record in (≥20 kΩ, 12.5 V max; one RCA input switchable to AV bypass, not modelled), 2× coax + 2× Toslink (PCM ≤24/192), USB-B async (PCM ≤32/192, DSD64 DoP). Outputs: RCA + XLR pre-out (47 Ω, max gain 11.5 dB; XLR out 17.5 dB from an RCA input), RCA record out (0 dB, 100 Ω), front 6.3 mm headphone (What Hi-Fi, High Fidelity) – pre-out muted when headphones inserted. Line-in sensitivity stored is Rega's rated 220/440 mV for 820 mV/1.6 V out at max gain (no max output published – pre-out maxOutputVrms null). Headphone: 9 V/2.5 W into 33 Ω, 10.85 V/0.5 W into 240 Ω (0.1% THD+N); output impedance not published. DAC: two Wolfson WM8742 (HFC 539, What Hi-Fi; hifi.de says WM8720), THD+N 0.0045%; no dynamic range/S/N published. Pre THD+N 0.001%. No bench measurements found. Check 2026-12-02: all line-in/pre-out/record/headphone/DAC figures re-confirmed against the manual, rega.co.uk and Audio T (headphone 9 V/2.5 W @33 Ω and 10.85 V/0.5 W @240 Ω consistent with V²/R); balanced pre-out row now reads cleanly as 47 Ω, so XLR Zout verify cleared; DAC WM8742 confirmed by HFC 539 and What Hi-Fi (hifi.de's WM8720 treated as an error); 25 V XLR max input WARN is Rega's figure. Only change: outputs.1.outputImpedanceOhm status verify→filled."
 }

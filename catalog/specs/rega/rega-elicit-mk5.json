@@ -116,7 +116,7 @@
           "powerW": [
             {
               "ohm": 8,
-              "watts": 105
+              "watts": 99
             },
             {
               "ohm": 6,
@@ -124,7 +124,7 @@
             },
             {
               "ohm": 4,
-              "watts": 162
+              "watts": 144
             }
           ],
           "ratedMinImpedanceOhm": 4,
@@ -324,10 +324,10 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://www.rega.co.uk/products/elicit-mk5: '105 W per channel into 8 Ω; 127 W per channel into 6 Ω; 162 w per channel into 4 Ω'; https://www.rega.co.uk/download/Elicit_MK5_-_User_Manual_Multi_-_Ver_2_1.pdf; https://audiot.co.uk/p-30485-Elicit-Mk5.aspx. Alpha Audio measured 99 W/8 Ω and 144 W/4 Ω max power (https://www.alpha-audio.net/review/rega-elicit-mk5-wolf-in-sheeps-clothing/4/) but gives no THD criterion – rated kept",
-      "confidence": "rated",
+      "source": "https://www.alpha-audio.net/review/rega-elicit-mk5-wolf-in-sheeps-clothing/4/: measured 99 W/8 Ω (specified 105 W) and 144 W/4 Ω (specified 162 W), THD criterion not stated. 6 Ω entry is the RATED 127 W (no measurement at 6 Ω): https://www.rega.co.uk/products/elicit-mk5; https://www.rega.co.uk/download/Elicit_MK5_-_User_Manual_Multi_-_Ver_2_1.pdf. Rated 105/127/162 W per RUNBOOK kept in notes",
+      "confidence": "measured",
       "status": "filled",
-      "corroborated": true
+      "corroborated": false
     },
     "outputs.0.ratedMinImpedanceOhm": {
       "source": "https://www.rega.co.uk/download/Elicit_MK5_-_User_Manual_Multi_-_Ver_2_1.pdf: speaker terminals 'intended for use with 4-16Ω speakers'; 162 W/4 Ω rated (https://www.rega.co.uk/products/elicit-mk5)",
@@ -424,5 +424,5 @@
     "https://www.alpha-audio.net/review/rega-elicit-mk5-wolf-in-sheeps-clothing/4/",
     "https://www.rega.co.uk/pdf/HFC-490-Rega-Reprint-Combined.pdf"
   ],
-  "notes": "Inputs: 1× MM phono (RCA, 2 mV, 47 kΩ/220 pF), 4× line (RCA, inputs 2–5) + record in (196 mV/10 kΩ), direct (power-amp) in (760 mV/50 kΩ), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB). Outputs: speakers, front 6.35 mm headphone (109 Ω source; rated 2.4 V/32 Ω, 3.6 V/54 Ω, 8.1 V/300 Ω, 11.5 V no load), variable pre-out (760 mV at rated input), fixed record out (196 mV); 'Record Output Link' not modelled. Power rated 105 W/8 Ω, 127 W/6 Ω, 162 W/4 Ω; Alpha Audio measured 99 W/8 Ω, 144 W/4 Ω (THD criterion not stated, so rated kept). No damping factor published (Zout null). Power-amp gain 31.6 dB rated; overall 43.4 dB derived. Pre/record out impedance and max output unpublished. DAC: Wolfson (model not stated), THD+N 0.004% typ. Audio (PL) lab PDF robots-blocked; HFC 490 reprint has no lab data."
+  "notes": "Inputs: 1× MM phono (RCA, 2 mV, 47 kΩ/220 pF), 4× line (RCA, inputs 2–5) + record in (196 mV/10 kΩ), direct (power-amp) in (760 mV/50 kΩ), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB). Outputs: speakers, front 6.35 mm headphone (109 Ω source; rated 2.4 V/32 Ω, 3.6 V/54 Ω, 8.1 V/300 Ω, 11.5 V no load), variable pre-out (760 mV at rated input), fixed record out (196 mV); 'Record Output Link' not modelled. Power rated 105 W/8 Ω, 127 W/6 Ω, 162 W/4 Ω; Alpha Audio measured 99 W/8 Ω, 144 W/4 Ω (THD criterion not stated, so rated kept). No damping factor published (Zout null). Power-amp gain 31.6 dB rated; overall 43.4 dB derived. Pre/record out impedance and max output unpublished. DAC: Wolfson (model not stated), THD+N 0.004% typ. Audio (PL) lab PDF robots-blocked; HFC 490 reprint has no lab data. Check 2026-12-02: powerW changed to measured per RUNBOOK (measured beats rated): 8 Ω 105 → 99 W, 4 Ω 162 → 144 W (Alpha Audio, THD criterion unstated); 6 Ω keeps rated 127 W (not measured). Rated 105/127/162 W retained here. gainDb 43.4 and sensitivities stay referenced to rated 105 W/8 Ω. Manual Ver 2.1, Audio T and rega.co.uk re-opened: 2 mV/47 kΩ/220 pF phono, 196 mV/10 kΩ line, 760 mV/50 kΩ direct, power-amp gain 31.6 dB, pre-out 760 mV, record out 196 mV, headphone 109 Ω / 11.5 V no load / 2.4 V@32 Ω / 8.1 V@300 Ω, DAC 0.004%, PCM 32–192 kHz 16–24 bit re-confirmed."
 }
