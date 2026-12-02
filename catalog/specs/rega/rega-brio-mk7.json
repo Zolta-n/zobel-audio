@@ -1,0 +1,291 @@
+{
+  "id": "rega-brio-mk7",
+  "name": "Brio MK7",
+  "category": "integrated",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.21
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.21
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.21
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 72
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 39.6,
+          "inputSensitivityVrms": 0.21
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 109,
+          "maxVrms": 8,
+          "maxCurrentMa": 56,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 101
+            },
+            {
+              "ohm": 300,
+              "mw": 116
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://audiot.co.uk/p-33074-Brio-MK7.aspx: 'Moving magnet phono inputs: One stereo RCA pair' (Input 1); https://www.whathifi.com/hi-fi/stereo-amplifiers/rega-brio-mk7 (MM only)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: phono '2.1mV load 47k in parallel with 220pF'; https://audiot.co.uk/p-33074-Brio-MK7.aspx; https://www.sevenoakssoundandvision.co.uk/p-790369-rega-brio-mk7-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: '47k in parallel with 220pF'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: phono sensitivity 2.1 mV vs line sensitivity 210 mV for the same output (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) → 20·log10(210/2.1) = 40 dB phono-stage gain",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Line Inputs 2-4 210mV load 47kΩ'; https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://rega.co.uk/products/brio-mk7: D1 'S/PDIF Isolated 0.5V 75Ω Co-axial', rates '32, 44.1, 48, 88.2, 96, 176.4, 192kHz'; manual: 16 to 24 bit; https://www.whathifi.com/hi-fi/stereo-amplifiers/rega-brio-mk7 (PCM to 24/192, no DSD)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "https://rega.co.uk/products/brio-mk7: 'S/PDIF Isolated 0.5V 75Ω Co-axial'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://rega.co.uk/products/brio-mk7: D2 'S/PDIF Optical Toslink', rates up to 192 kHz, 16–24 bit (manual); optical is inherently isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://rega.co.uk/products/brio-mk7: '50 W per channel into 8 Ω', '72 W per channel into 4 Ω'; same in manual (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) and https://audiot.co.uk/p-33074-Brio-MK7.aspx. Sevenoaks and hifi.de list '73W into 6 Ohms' instead – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: recommends 6–8 Ω nominal; 4 Ω possible but may engage thermal protection; 72 W/4 Ω rating on https://rega.co.uk/products/brio-mk7",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: V = √(50 W × 8 Ω) = 20.0 Vrms; line sensitivity 0.21 Vrms (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) → 20·log10(20.0/0.21) = 39.6 dB. Manual labels the sensitivity 'for 72W into 8Ω' (likely copy from Elex); if so gain would be 20·log10(24.0/0.21) = 41.2 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: line inputs 210 mV",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: headphone 'Source impedance = 109Ω'; https://audiot.co.uk/p-33074-Brio-MK7.aspx; https://www.sevenoakssoundandvision.co.uk/p-790369-rega-brio-mk7-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: headphone 'No Load = 8V'; https://www.sevenoakssoundandvision.co.uk/p-790369-rega-brio-mk7-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: rated 1.8 V into 32 Ω (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) → 1.8/32 = 56 mA (theoretical short-circuit limit 8 V/109 Ω = 73 mA)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "derived from rated voltages (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf): 1.8²/32 = 101 mW; 5.9²/300 = 116 mW",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://rega.co.uk/products/brio-mk7 + https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: PCM 32–192 kHz; DSD not supported (What Hi-Fi / Audio T)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://rega.co.uk/products/brio-mk7 + https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Supported bit depths 16 to 24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://rega.co.uk/products/brio-mk7 + https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: PCM 32–192 kHz; DSD not supported (What Hi-Fi / Audio T)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://rega.co.uk/products/brio-mk7 + https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: 'Supported bit depths 16 to 24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "Toslink optical input (https://rega.co.uk/products/brio-mk7 + https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) – optical is inherently galvanically isolated (types.ts)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxInputVrms"
+    }
+  ],
+  "sources": [
+    "https://rega.co.uk/products/brio-mk7",
+    "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf",
+    "https://audiot.co.uk/p-33074-Brio-MK7.aspx",
+    "https://www.sevenoakssoundandvision.co.uk/p-790369-rega-brio-mk7-amplifier.aspx",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/rega-brio-mk7",
+    "https://hifi.de/test/rega-brio-mk7-test-233908"
+  ],
+  "notes": "Inputs: 1× MM phono (RCA), 3× line (RCA), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB); 3.5 mm headphone jack (109 Ω source; rated 1.8 V/32 Ω, 2.6 V/54 Ω, 5.9 V/300 Ω, 8 V no load). No pre-out. Power 50 W/8 Ω, 72 W/4 Ω (Rega site + manual); Sevenoaks spec table and hifi.de print '73 W into 6 Ω' – conflict, Rega's own figure kept. Manual labels line/phono sensitivity 'for 72W into 8Ω' (inconsistent with 50 W rating) – gain derived from 50 W (39.6 dB), status verify. No damping factor published → outputImpedanceOhm null. THD+N 0.005% (A-wtd, 1 kHz, line) only; DAC chip not named ('Rega designed'), so no dac section. No bench measurements found: Stereophile pages are for older Brio generations; Audio (PL) lab PDF robots-blocked; The Ear review PDF on rega.co.uk not tried (subjective)."
+}

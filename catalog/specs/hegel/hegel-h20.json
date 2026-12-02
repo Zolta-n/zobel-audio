@@ -1,0 +1,104 @@
+{
+  "id": "hegel-h20",
+  "name": "H20",
+  "category": "power_amp",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://hegel.com/products/power/h20: 'Input impedance: Balanced 10 kohm, unbalanced 50 kohm'; https://www.stassen.nl/images/hegel_h20_infosheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://hegel.com/products/power/h20: 'Input impedance: Balanced 10 kohm, unbalanced 50 kohm'; https://www.stassen.nl/images/hegel_h20_infosheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hegel.com/products/power/h20: '> 200 W + 200 W in 8 ohms @ 1kHz 1% THD, Dual mono'; https://www.manualslib.com/manual/789445/Hegel-H20.html?page=11 and https://www.stassen.nl/images/hegel_h20_infosheet.pdf same; no 4/2 Ω rating published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 'More than 1000' (https://hegel.com/products/power/h20; https://www.manualslib.com/manual/789445/Hegel-H20.html?page=11) → Zout = 8/1000 = 0.008 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    }
+  ],
+  "sources": [
+    "https://hegel.com/products/power/h20",
+    "https://www.stassen.nl/images/hegel_h20_infosheet.pdf",
+    "https://www.manualslib.com/manual/789445/Hegel-H20.html?page=11",
+    "https://10audio.com/?p=1838",
+    "https://www.theaudiotailor.com.au/blogs/reviews/hegel-h20-power-amplifier-review-mastering-power-and-precision"
+  ],
+  "notes": "Stereo dual-mono power amp, current on hegel.com (Power amplifiers menu). Ports: 1 pair XLR + 1 pair RCA in, two pairs of speaker terminals (one port). Rated >200 W/8 Ω @1 kHz 1% THD only – no 4/2 Ω power, no minimum load, no gain or input sensitivity published (hegel.com, owner's manual, Stassen infosheet, reviews checked). Zout 0.008 Ω derived from DF >1000 (upper bound). Input Z rated 10 kΩ XLR / 50 kΩ RCA. Rated S/N >100 dB, THD <0.006% @100 W/8 Ω, IMD <0.01%, ±0.2 dB 20 Hz–20 kHz; 1000 VA transformer. No bench measurement found (10audio review gives none). price: US$5,750 at 10audio review (csv lists $7,200)."
+}

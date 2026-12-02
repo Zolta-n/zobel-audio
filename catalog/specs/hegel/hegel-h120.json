@@ -1,0 +1,347 @@
+{
+  "id": "hegel-h120",
+  "name": "H120",
+  "category": "integrated",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.71
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.71
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.71
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 90
+            },
+            {
+              "ohm": 4,
+              "watts": 149
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.049,
+          "gainDb": 31.5,
+          "inputSensitivityVrms": 0.71
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "AK4490"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf: Audio (PL) lab – input sensitivity for max power 0.71 V (input not stated; applied to all analogue inputs)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf: Audio (PL) lab – input sensitivity for max power 0.71 V (input not stated; applied to all analogue inputs)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf: Audio (PL) lab – input sensitivity for max power 0.71 V (input not stated; applied to all analogue inputs)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac confirms 192 kHz acceptance",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac confirms 192 kHz acceptance",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac confirms 192 kHz acceptance",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: review test – coax and TosLink inputs 'accepted all common sampling rates, from 44.1 up to 192kHz' incl. 176.4 kHz; Hegel lists no rates (https://www.hegel.com/en/products/discontinued/h120); PCM only (no DSD mentioned)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac confirms 192 kHz acceptance",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: 'its USB input is limited to a maximum resolution of 24/96' (rejects 88.2 kHz, accepts 44.1/48/96)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: 'its USB input is limited to a maximum resolution of 24/96' (rejects 88.2 kHz, accepts 44.1/48/96)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: 'its USB input is limited to a maximum resolution of 24/96' (rejects 88.2 kHz, accepts 44.1/48/96)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf: Audio (PL) lab, 1 kHz 1% THD+N, both channels driven 90 W/8 Ω, 149 W/4 Ω (one channel 99/185 W); rated 2×75 W/8 Ω @1 kHz 1% THD (https://www.hegel.com/en/products/discontinued/h120); StereoNET quotes 75/120/175 W into 8/4/2 Ω (https://www.stereonet.com/uk/reviews/hegel-h120-integrated-amplifier-review/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.hegel.com/en/products/discontinued/h120: minimum load 2 Ω; https://hifiplus.com/articles/hegel-h120-integrated-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: Audio (PL) lab damping factor 81 referenced to 4 Ω (https://audio.com.pl/files/edy/2700-Hegel-H120.pdf) → Zout = 4/81 = 0.049 Ω; rated DF >2000 (https://www.hegel.com/en/products/discontinued/h120) would imply ≤0.004 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: Audio (PL) lab (https://audio.com.pl/files/edy/2700-Hegel-H120.pdf) 0.71 V for max power, max power 90 W/8 Ω both channels → √(90×8) = 26.83 V / 0.71 V = ×37.8 = 31.5 dB (31.96 dB if referenced to the 99 W one-channel figure); unclear which the sensitivity refers to",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf: Audio (PL) lab input sensitivity for max power 0.71 V (at measured max power, not rated 75 W)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.stereonet.com/uk/reviews/hegel-h120-integrated-amplifier-review/: 'AKM AK4490'; https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac: 'a less-advanced AKM chip'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.hegel.com/en/products/discontinued/h120",
+    "https://audio.com.pl/files/edy/2700-Hegel-H120.pdf",
+    "https://soundstagehifi.com/index.php/equipment-reviews/1412-hegel-music-systems-h120-integrated-amplifier-dac",
+    "https://www.stereonet.com/uk/reviews/hegel-h120-integrated-amplifier-review/",
+    "https://hifiplus.com/articles/hegel-h120-integrated-amplifier/",
+    "https://www.stereonet.com/news/hegels-new-h150-streaming-amplifier-replaces-h120",
+    "https://www.manualslib.com/manual/2563025/Hegel-H120.html?page=10"
+  ],
+  "notes": "DISCONTINUED: hegel.com now lists the H120 under /products/discontinued/h120 (old /products/integrated/h120 URL 404s); replaced by H150 (StereoNET). Ports: 1× XLR + 2× RCA line in, coax, 3× optical, USB-B; network/AirPlay/Roon/Spotify not modelled. Outputs: speakers, RCA variable pre-out, front headphone jack (6.35 mm assumed, no data). powerW = Audio (PL) lab measured 90/149 W both channels at 1% THD+N (rated 75 W/8 Ω; StereoNET quotes 120 W/4 Ω, 175 W/2 Ω). Zout 0.049 Ω derived from measured DF 81 @4 Ω (rated DF >2000). Sensitivity 0.71 V measured; gain 31.5 dB derived (31.5–32.0 depending on reference power; verify). S/PDIF 44.1–192 kHz and USB 24/96 from SoundStage! acceptance tests (Hegel publishes no rates); 24-bit derived from S/PDIF limit. DAC AK4490. NOT FOUND: input impedances, pre-out and headphone data (no SoundStage measurements page linked; Audio PL measured no HP). Audio PL: S/N 90 dB A-wtd re 1 W, 'dynamic range' 110 dB (amp, not stored as DAC). Rated S/N >100 dB, THD <0.01% @50 W. price: US$3,000 (SoundStage review) / £2,200 (StereoNET, Hi-Fi+). soundstagesimplifi.com review blocked."
+}

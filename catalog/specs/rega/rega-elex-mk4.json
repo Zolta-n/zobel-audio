@@ -1,0 +1,372 @@
+{
+  "id": "rega-elex-mk4",
+  "name": "Elex MK4",
+  "category": "integrated",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 40.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 72
+            },
+            {
+              "ohm": 6,
+              "watts": 90
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 43.3,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 109,
+          "maxVrms": 11.3,
+          "maxCurrentMa": 75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 180
+            },
+            {
+              "ohm": 300,
+              "mw": 219
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 11.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 0
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.004
+    }
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Phono Input 1.6mV load 47k in parallel with 220pF' (MM, Input 1); https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: phono '1.6mV load 47k in parallel with 220pF'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx: 'Phono loading 47 kΩ in parallel with 220 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: '47k in parallel with 220pF'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: phono sensitivity 1.6 mV vs line sensitivity 164 mV for the same output (72 W/8 Ω) (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf) → 20·log10(164/1.6) = 40.2 dB phono-stage gain",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Line Inputs 2-5 164mV load 10k' (read as 10 kΩ input impedance, same 'load' convention as the phono line). Not given on https://audiot.co.uk/p-31182-ELEX-MK4.aspx or https://rega.co.uk/products/elex-mk4",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input Sensitivity (for 72W into 8Ω)' – 'Line Inputs 2-5 164mV'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx: line sensitivity 164 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Line Inputs 2-5 164mV load 10k' (read as 10 kΩ input impedance, same 'load' convention as the phono line). Not given on https://audiot.co.uk/p-31182-ELEX-MK4.aspx or https://rega.co.uk/products/elex-mk4",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input Sensitivity (for 72W into 8Ω)' – 'Line Inputs 2-5 164mV'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx: line sensitivity 164 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Line Inputs 2-5 164mV load 10k' (read as 10 kΩ input impedance, same 'load' convention as the phono line). Not given on https://audiot.co.uk/p-31182-ELEX-MK4.aspx or https://rega.co.uk/products/elex-mk4",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input Sensitivity (for 72W into 8Ω)' – 'Line Inputs 2-5 164mV'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx: line sensitivity 164 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Line Inputs 2-5 164mV load 10k' (read as 10 kΩ input impedance, same 'load' convention as the phono line). Not given on https://audiot.co.uk/p-31182-ELEX-MK4.aspx or https://rega.co.uk/products/elex-mk4",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input Sensitivity (for 72W into 8Ω)' – 'Line Inputs 2-5 164mV'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx: line sensitivity 164 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://rega.co.uk/products/elex-mk4: one coaxial input, '32, 44.1, 48, 88.2, 96, 176.4 and 192 kHz', 16–24 bit; https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input D1 S/PDIF Isolated 0.5V 75Ω Co-axial'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx (no DSD)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'S/PDIF Isolated 0.5V 75Ω Co-axial'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://rega.co.uk/products/elex-mk4: one optical input, up to 192 kHz, 16–24 bit; https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Input D2 S/PDIF Optical Toslink' (optical inherently isolated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rega.co.uk/products/elex-mk4: 72 W/8 Ω, 90 W/6 Ω; https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: '72W per channel into 8Ω', '90W per channel into 6Ω'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx. No 4 Ω rating published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: recommended speaker impedance 4 to 16 Ω (sustained use below 8 Ω runs warmer); https://audiot.co.uk/p-31182-ELEX-MK4.aspx: 4 to 16 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: V = √(72 W × 8 Ω) = 24.0 Vrms; line sensitivity 0.164 Vrms for 72 W/8 Ω (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf) → 20·log10(24.0/0.164) = 43.3 dB. Cross-check: pre-out gain 11.6 dB + rated power-amp gain 31.6 dB (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf; https://audiot.co.uk/p-31182-ELEX-MK4.aspx) = 43.2 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: line inputs 164 mV for 72 W into 8 Ω; https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: headphone source impedance 109 Ω; https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: headphone 'No load' 11.3 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: rated 2.4 V into 32 Ω (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf) → 2.4/32 = 75 mA (short-circuit limit 11.3 V/109 Ω = 104 mA)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "derived from rated voltages (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf): 2.4²/32 = 180 mW; 8.1²/300 = 219 mW (also 3.6 V/54 Ω)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: pre-amplifier output 625 mV at rated input 164 mV (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf; https://audiot.co.uk/p-31182-ELEX-MK4.aspx) → 20·log10(625/164) = 11.6 dB (at the volume setting giving rated output)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.gainDb": {
+      "source": "derived: record output 164 mV at rated inputs 164 mV, fixed level unaffected by volume (https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf; https://audiot.co.uk/p-31182-ELEX-MK4.aspx) → 0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'THD+Noise (DAC Output from Tape Out) Typically 0.004% at 1kHz'; https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://rega.co.uk/products/elex-mk4 + https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: PCM 32–192 kHz; DSD not supported (What Hi-Fi / Audio T)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://rega.co.uk/products/elex-mk4 + https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Supported bit depths 16 to 24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://rega.co.uk/products/elex-mk4 + https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: PCM 32–192 kHz; DSD not supported (What Hi-Fi / Audio T)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://rega.co.uk/products/elex-mk4 + https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf: 'Supported bit depths 16 to 24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "Toslink optical input (https://rega.co.uk/products/elex-mk4 + https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf) – optical is inherently galvanically isolated (types.ts)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxInputVrms"
+    }
+  ],
+  "sources": [
+    "https://rega.co.uk/products/elex-mk4",
+    "https://audioadvisor.com/content/pdf/Rega_Elex_Mk4_User_Manual.pdf",
+    "https://audiot.co.uk/p-31182-ELEX-MK4.aspx",
+    "https://www.whathifi.com/reviews/rega-elex-mk4",
+    "https://tnt-audio.com/ampli/rega_elex4_e.html"
+  ],
+  "notes": "Inputs: 1× MM phono (RCA), 4× line (RCA, inputs 2–5), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB). Outputs: speakers, 6.35 mm headphone (109 Ω source; rated 2.4 V/32 Ω, 3.6 V/54 Ω, 8.1 V/300 Ω, 11.3 V no load), variable pre-out (625 mV at rated input, always active), fixed record out (164 mV). Power 72 W/8 Ω, 90 W/6 Ω; no 4 Ω figure, no damping factor (Zout null). Rated power-amp gain 31.6 dB; overall gain 43.3 dB derived (consistent with 11.6 + 31.6). Line input impedance '10k' from manual spec table only (Rega io/Brio are 47 kΩ) – status verify. Pre/record out impedance and max output unpublished (625/164 mV are nominal levels, not max). dac: DAC chip only 'Wolfson' (DAC-R-based), no model; THD+N 0.004% typical at 1 kHz from tape out (rated). No bench measurements found (Audio (PL) lab PDF robots-blocked; rega.co.uk PDF not read)."
+}

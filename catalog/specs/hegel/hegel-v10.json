@@ -1,0 +1,128 @@
+{
+  "id": "hegel-v10",
+  "name": "V10",
+  "category": "preamp",
+  "manufacturer": "Hegel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": 40.3
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": null,
+          "gainDb": 60.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 96.5,
+          "maxOutputVrms": 23.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.hegel.com/products/phono/v10 (1 x unbalanced (RCA) MM input); https://manuals.online/hegel/amplifier/v10/user-manual/1i7ea",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report (input loading 47kohm MM, measured table); https://support.hegel.com/product-articles/v10-settings ('The MM input will always have a 47kOhm standard impedance')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report (measured MM gain +40.3/45.8/50.8/52.8dB, RCA in/XLR out; lowest = base setting, no boost); rated XLR-out MM 40/45/50/52dB, RCA-out 34/39/44/46dB (https://www.hegel.com/products/phono/v10)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.hegel.com/products/phono/v10 (1 x unbalanced (RCA) MC input); https://manuals.online/hegel/amplifier/v10/user-manual/1i7ea",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report (measured MC gain +60.6/66.1/71.1/73.0dB, RCA in/XLR out; lowest = base setting); rated XLR-out MC 60/65/70/72dB, RCA-out 54/59/64/66dB (https://www.hegel.com/products/phono/v10)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report (measured output impedance 96.5ohm 20Hz-20kHz, XLR balanced out); rated 200 ohm XLR/RCA (https://www.hegel.com/products/phono/v10)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report (measured maximum output 23.9V re 1% THD, XLR balanced out)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hegel.com/products/phono/v10 (Output Impedance XLR / RCA: 200 ohm); https://manuals.online/hegel/amplifier/v10/user-manual/1i7ea ('XLR / RCA: 200 ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.hifinews.com/content/hegel-v10-phono-preamplifier-lab-report",
+    "https://www.hegel.com/products/phono/v10",
+    "https://manuals.online/hegel/amplifier/v10/user-manual/1i7ea",
+    "https://support.hegel.com/product-articles/v10-settings",
+    "https://www.hifinews.com/content/hegel-v10-phono-preamplifier"
+  ],
+  "notes": "MM/MC phono stage: separate RCA inputs for MM and MC, fixed-level XLR (balanced) and RCA outputs. Gain is set by DIP switches: base 40 dB MM / 60 dB MC with optional +5/+10/+12 dB boosts; Hegel rates gain at the XLR output – RCA output is 6 dB lower (MM 34/39/44/46, MC 54/59/64/66 dB). Stored gainDb = HFN-measured base setting via XLR out (40.3 / 60.6 dB); when feeding the RCA output subtract 6 dB. MM: 47 kΩ fixed; capacitance switchable (hegel.com table 47/100/147/220/267/320/367 pF; prose says 100–467 pF; factory default only shown in a manual image) – null. MC load: hegel.com says 'freely adjustable 33–550 Ω / 47 kΩ' (HFN also 33–550 Ω), but the user manual lists 100/300 Ω/47 kΩ switch positions – no default stated, so MC inputImpedanceOhm is null (likely revision difference; checker should look at the manual image or manualslib). HFN measured (XLR out): Zout 96.5 Ω (rated 200 Ω XLR/RCA), max output 23.9 V, overload 238/123/71/56 mV (MM) and 22/13/6.8/5.4 mV (MC) by gain step, S/N 79.4 dB MM / 76.9 dB MC A-wtd re 0 dBV, RIAA −0.19/+0.05 dB 20 Hz–20 kHz, subsonic filter −3.5 dB at 20 Hz. RCA max output not published/measured. Max output 23.9 V exceeds validator soft range (measured, WARN expected)."
+}

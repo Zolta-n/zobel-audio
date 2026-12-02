@@ -1,0 +1,40 @@
+{
+  "id": "rega-planar-1-plus",
+  "name": "Planar 1 Plus",
+  "category": "turntable",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1000,
+          "maxOutputVrms": 0.37
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf (Specifications: Output Impedance: 1 kΩ)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf (Specifications: Maximum Output Level (3.54 cm/s RMS 45° CBS STR100 Band 6a and 7a): 370-410 mV – lower bound stored)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rega.co.uk/products/planar-1-plus",
+    "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf",
+    "https://www.rega.co.uk/products/carbon"
+  ],
+  "notes": "Planar 1 with factory-fitted Carbon MM and a built-in MM phono stage; the only output is the phono stage's line-level RCA pair (manual: connect to a line-level input, never to an amplifier phono input; supplied phono-phono lead or phono-3.5 mm). No bypass switch or phono-level output mentioned on rega.co.uk or in the manual, so no phono_out port is modelled. Built-in stage (manual, rated): gain 40 dB, input loading 47 kΩ || 220 pF, output impedance 1 kΩ, S/N -75 dB A-wtd ref max output, RIAA ±0.4 dB, 14 Hz-100 kHz. maxOutputVrms 0.37 V is Rega's 'Maximum Output Level' at a 3.54 cm/s reference groove (370-410 mV range, lower bound stored), i.e. nominal output with the Carbon, not a clipping figure – hence status verify and the <0.5 V WARN. Carbon cartridge rated 2.5 mV @ 1 kHz (rega.co.uk/products/carbon; see rega-planar-1-carbon). No overload figure, no bench measurement found."
+}
