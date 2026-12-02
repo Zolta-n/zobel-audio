@@ -45,7 +45,7 @@
               "watts": 340
             }
           ],
-          "ratedMinImpedanceOhm": 2,
+          "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.06,
           "gainDb": 28.6,
           "inputSensitivityVrms": 1.43
@@ -104,9 +104,9 @@
       "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
-      "source": "https://audioadvisor.com/content/pdf/NAD_C_298_Data_Sheet.pdf: no continuous 2 Ω rating; IHF dynamic power stereo '2 ohms: 570 W' and peak current >25 A (1 Ω, 1 ms) (https://www.manualslib.com/manual/2088993/Nad-C-298.html?page=8) – 2 Ω from the dynamic rating. Stereophile: amp went into protection at 20 V into 2 Ω at higher frequencies (https://stereophile.com/content/nad-c-298-power-amplifier-measurements)",
+      "source": "https://audioadvisor.com/content/pdf/NAD_C_298_Data_Sheet.pdf and https://www.manualslib.com/manual/2088993/Nad-C-298.html?page=8: continuous power rated into 8 and 4 Ω only; 2 Ω appears only as IHF dynamic power (570 W). Catalog convention (all other NAD amps): 2 Ω from IHF dynamic only → 4 Ω. Stereophile: amp went into protection at 20 V into 2 Ω at higher frequencies (https://stereophile.com/content/nad-c-298-power-amplifier-measurements)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "https://stereophile.com/content/nad-c-298-power-amplifier-measurements: stereo output impedance 0.06 Ω at 20 Hz and 1 kHz, 0.072 Ω at 20 kHz (includes 6 ft speaker cable). Rated DF >800 → 8/800 = 0.01 Ω (https://audioadvisor.com/content/pdf/NAD_C_298_Data_Sheet.pdf)",
@@ -150,5 +150,5 @@
     "https://www.manualslib.com/manual/2088993/Nad-C-298.html?page=8",
     "https://nadelectronics.com/collections/current-products/products/c-298-stereo-power-amplifier"
   ],
-  "notes": "Class D (Purifi Eigentakt modules, same as M33/M28) stereo/bridgeable power amp. Ports per Stereophile review: XLR + RCA inputs (toggle-selected), RCA loop-through line outputs for daisy-chaining (outputs.1), two pairs of multiway binding posts, 12 V trigger in/out, ground lug, mini-USB service port. Stored values are stereo mode, fixed gain. Measured (Stereophile, JA): gain 28.6 dB fixed (variable 9.35–28.5 dB; bridged 25.3 dB fixed / 15.4–34.55 dB variable), input Z 49k RCA / 100k XLR (rated 56k + 280 pF both – measured kept), Zout 0.06 Ω incl. 6 ft cable (rated DF >800 → 0.01 Ω), clipping 275 W/8 Ω, 510 W/4 Ω, bridged 980 W/8 Ω; went into protection at 20 V into 2 Ω. Rated: 185 W/8 Ω, 340 W/4 Ω, bridged 620 W/8 Ω; IHF dynamic 260/490/570 W at 8/4/2 Ω; sensitivity 1.43 V for 185 W/8 Ω; max input >7 Vrms. ratedMinImpedanceOhm=2 only from the IHF 2 Ω dynamic figure (status verify). HFN lab report exists (hifinews.com/content/nad-c-298-class-d-power-amp-lab-report) but could not be fetched – checker may add it."
+  "notes": "Class D (Purifi Eigentakt modules, same as M33/M28) stereo/bridgeable power amp. Ports per Stereophile review: XLR + RCA inputs (toggle-selected), RCA loop-through line outputs for daisy-chaining (outputs.1), two pairs of multiway binding posts, 12 V trigger in/out, ground lug, mini-USB service port. Stored values are stereo mode, fixed gain. Measured (Stereophile, JA): gain 28.6 dB fixed (variable 9.35–28.5 dB; bridged 25.3 dB fixed / 15.4–34.55 dB variable), input Z 49k RCA / 100k XLR (rated 56k + 280 pF both – measured kept), Zout 0.06 Ω incl. 6 ft cable (rated DF >800 → 0.01 Ω), clipping 275 W/8 Ω, 510 W/4 Ω, bridged 980 W/8 Ω; went into protection at 20 V into 2 Ω. Rated: 185 W/8 Ω, 340 W/4 Ω, bridged 620 W/8 Ω; IHF dynamic 260/490/570 W at 8/4/2 Ω; sensitivity 1.43 V for 185 W/8 Ω; max input >7 Vrms. ratedMinImpedanceOhm 4 Ω (checker 2026-12-03: was 2 Ω from the IHF dynamic figure only; changed to 4 Ω per the convention used for every other NAD amp, supported by Stereophile's 2 Ω protection trip). Rated gain stereo 28.6 dB / bridge 25.4 dB fixed (data sheet) – NAD bridge fixed gain is lower than stereo, as measured. HFN lab report exists (hifinews.com/content/nad-c-298-class-d-power-amp-lab-report) but could not be fetched – checker may add it."
 }

@@ -69,32 +69,35 @@
   },
   "field_meta": {
     "inputs.0.cartridgeType": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: separate MM and MC spec blocks",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: separate MM and MC spec blocks; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf: 'deux entrées, une pour le type MM … et une pour le type MC' (separate MM and MC inputs)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Input Impedance (R and C): 47 kilohm + 200pF'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Input Impedance (R and C): 47 kilohm + 200pF'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf same",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputCapacitancePf": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Input Impedance (R and C): 47 kilohm + 200pF'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Input Impedance (R and C): 47 kilohm + 200pF'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf same",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.gainDb": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Gain at 1kHz: 35dB'. Rated sensitivity 5mV for 200 mV out implies 32.0 dB – see notes",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MM 'Gain at 1kHz: 35dB'. Rated sensitivity 5mV for 200 mV out implies 32.0 dB – see notes CHECKED 2026-12-03: https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf (French NAD spec sheet) also 35 dB; overload 100 mV @1 kHz vs max out 5.3 V implies 34.5 dB – supports the rated gain; the 5 mV sensitivity is the outlier",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.cartridgeType": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: separate MM and MC spec blocks",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: separate MM and MC spec blocks; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf: separate MM and MC inputs",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MC 'Input Impedance (R and C): 100 Ohm + 180pF'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MC 'Input Impedance (R and C): 100 Ohm + 180pF'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf prints '100 kΩ + 180 pF' for MC (typo/extraction – NAD page 100 Ω kept)",
       "confidence": "rated",
       "status": "filled"
     },
@@ -104,9 +107,10 @@
       "status": "filled"
     },
     "inputs.1.gainDb": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MC 'Gain at 1kHz: 58dB'. Rated sensitivity 0.38mV for 200 mV out implies 54.4 dB – see notes",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: MC 'Gain at 1kHz: 58dB'. Rated sensitivity 0.38mV for 200 mV out implies 54.4 dB – see notes CHECKED 2026-12-03: https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf also 58 dB; overload 6.5 mV @1 kHz vs max out 5.3 V implies 58.2 dB – supports the rated gain; the 0.38 mV sensitivity is the outlier",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.2.inputImpedanceOhm": {
       "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: Line In 'Input Impedance: 47 kilohm + 180pF'",
@@ -129,19 +133,22 @@
       "status": "filled"
     },
     "outputs.1.formats": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf same",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxSampleRateKhz": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf same",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxBitDepth": {
-      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'",
+      "source": "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier: USB 'Digital output (USB): 16 bit linear PCM', 'Sampling frequency: 48kHz'; https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf same",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
@@ -152,7 +159,8 @@
     }
   ],
   "sources": [
-    "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier"
+    "https://nadelectronics.com/products/pp-4-digital-phono-usb-preamplifier",
+    "https://www.easylounge.com/pdf/Produits/7ff41a83-7aa9-444c-b0b7-ae0e12464bfd/Fiche%20Technique%20NAD%20PP4.pdf"
   ],
-  "notes": "MM/MC phono stage with line input and USB-B output (built-in ADC, 16-bit/48 kHz, record level 0 to −6 dB; ADC dynamic range 89 dB MM / 86 dB MC). US$399 on nadelectronics.com. Only source reachable: NAD product page (retailer copies at audioadvisor/B&H not cross-checked; cobra.fr PDF failed). No bench measurements found. All values rated. Open questions: MM gain 35 dB/MC 58 dB rated, but rated sensitivities (MM 5 mV, MC 0.38 mV for 200 mV out) imply 32.0/54.4 dB (status verify). Line input gain/sensitivity not published (max in 5.3 V = max out 5.3 V suggests unity gain buffer) → inputSensitivityVrms null. Overload MM 10/100/900 mV, MC 0.65/6.5/60 mV; S/N 76/78 dB(A); infrasonic filter −14 dB @5 Hz. Physical inputs: MM and MC on one RCA pair or separate not confirmed."
+  "notes": "MM/MC phono stage with line input and USB-B output (built-in ADC, 16-bit/48 kHz, record level 0 to −6 dB; ADC dynamic range 89 dB MM / 86 dB MC). US$399 on nadelectronics.com. Only source reachable: NAD product page (retailer copies at audioadvisor/B&H not cross-checked; cobra.fr PDF failed). No bench measurements found. All values rated. Open questions: MM gain 35 dB/MC 58 dB rated, but rated sensitivities (MM 5 mV, MC 0.38 mV for 200 mV out) imply 32.0/54.4 dB (status verify). Line input gain/sensitivity not published (max in 5.3 V = max out 5.3 V suggests unity gain buffer) → inputSensitivityVrms null. Overload MM 10/100/900 mV, MC 0.65/6.5/60 mV; S/N 76/78 dB(A); infrasonic filter −14 dB @5 Hz. Physical inputs: separate MM and MC inputs per the French NAD sheet (easylounge). CHECKED 2026-12-03: all values re-confirmed on NAD page; gains 35/58 dB corroborated by easylounge sheet and by overload-vs-max-output maths (34.5/58.2 dB) → status filled; sensitivities are the outliers."
 }

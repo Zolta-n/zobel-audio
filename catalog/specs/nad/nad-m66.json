@@ -46,7 +46,7 @@
           "cartridgeType": "mm",
           "inputImpedanceOhm": 51000,
           "inputCapacitancePf": 100,
-          "gainDb": 40.7
+          "gainDb": 35.2
         }
       },
       {
@@ -58,7 +58,7 @@
           "cartridgeType": "mc",
           "inputImpedanceOhm": 100,
           "inputCapacitancePf": 280,
-          "gainDb": 63.5
+          "gainDb": 57.2
         }
       },
       {
@@ -312,9 +312,9 @@
       "corroborated": true
     },
     "inputs.3.gainDb": {
-      "source": "derived: rated MM sensitivity '1.7 mV (ref. 500 mV out, Volume maximum)' → 49.37 dB total; rated single-ended line sensitivity 185 mV → 8.64 dB; phono stage = 49.37 − 8.64 = 40.7 dB (https://iear.be/docs/spec-sheet/199426.pdf). Stereophile measured MM max gain 43.9 dB at XLR / 37.9 dB at RCA out (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements) – inconsistent with this unless phono uses a different volume path; see notes",
+      "source": "derived from measured: Stereophile max 1 kHz gain MM → unbalanced out 37.9 dB in Analog Direct; line RCA → RCA 2.7 dB in Analog Direct (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements) → phono stage 37.9 − 2.7 = 35.2 dB (same result via the DSP path: both +6 dB; via XLR out 43.9 − 2.7 − 6 dB SE→bal). Rated sensitivity 1.7 mV for 500 mV (Analog bypass block, https://iear.be/docs/spec-sheet/199426.pdf) would give 49.4 − 8.6 = 40.7 dB – measured kept",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.4.cartridgeType": {
       "source": "https://soundstagehifi.com/index.php/equipment-reviews/1911-nad-masters-m66-streaming-preamplifier: separate MC phono input; https://iear.be/docs/spec-sheet/199426.pdf MM/MC stage",
@@ -334,9 +334,9 @@
       "status": "filled"
     },
     "inputs.4.gainDb": {
-      "source": "derived: rated MC sensitivity '123 µV (ref. 500 mV out, Volume maximum)' → 72.18 dB total; minus SE line gain 8.64 dB (185 mV for 500 mV) = 63.5 dB (https://iear.be/docs/spec-sheet/199426.pdf). Stereophile: MC 22 dB above MM (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements) – rated difference is 22.8 dB",
+      "source": "derived from measured: Stereophile 'The MC input's maximum gain was 22dB greater' than MM (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements) → 35.2 + 22 = 57.2 dB. Rated 123 µV for 500 mV (https://iear.be/docs/spec-sheet/199426.pdf) would give 63.5 dB (rated MC−MM difference 22.8 dB) – measured kept",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.5.formats": {
       "source": "https://iear.be/docs/spec-sheet/199426.pdf: 'Sampling Rates up to 192kHz', 'Bit depths 16-24' (not split per input; DSD not mentioned → pcm only); https://nadelectronics.com/collections/current-products/products/m66-bluos-streaming-dac-preamplifier: 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24'",
@@ -439,18 +439,18 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements: balanced output impedance 44 Ω (HFN measured 21 Ω balanced, https://hifinews.com/content/nad-masters-m66-lab-report; rated 'Source Impedance + 22 Ohm', https://iear.be/docs/spec-sheet/199426.pdf) – higher Stereophile figure stored",
+      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements: balanced output impedance 44 Ω (HFN measured 21 Ω balanced, https://hifinews.com/node/134091; rated 'Source Impedance + 22 Ohm', https://iear.be/docs/spec-sheet/199426.pdf) – higher Stereophile figure stored",
       "confidence": "measured",
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements-page-2: digital input, 0 dBFS, volume max: '5.28V balanced'; HFN 5.04 V XLR (https://hifinews.com/content/nad-masters-m66-lab-report). Analogue in: clips at 5.4 V balanced with Analog Direct off, 15.5 V (100 kΩ) in Analog Direct (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements)",
+      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements-page-2: digital input, 0 dBFS, volume max: '5.28V balanced'; HFN 5.04 V XLR (https://hifinews.com/node/134091). Analogue in: clips at 5.4 V balanced with Analog Direct off, 15.5 V (100 kΩ) in Analog Direct (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements)",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.gainDb": {
-      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements: line gain at volume 100 = 2.7 dB in Analog Direct; 'Bypassing Analog Direct adds 6dB' → 8.7 dB; HFN max +8.5 dB, +2.7 dB in Analogue Direct (https://hifinews.com/content/nad-masters-m66-lab-report); rated SE 185 mV→500 mV = 8.64 dB (https://iear.be/docs/spec-sheet/199426.pdf)",
+      "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements: line gain at volume 100 = 2.7 dB in Analog Direct; 'Bypassing Analog Direct adds 6dB' → 8.7 dB; HFN max +8.5 dB, +2.7 dB in Analogue Direct (https://hifinews.com/node/134091); rated SE 185 mV→500 mV = 8.64 dB (https://iear.be/docs/spec-sheet/199426.pdf)",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
@@ -472,84 +472,84 @@
       "status": "filled"
     },
     "outputs.2.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.2.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 10 V to the balanced XLR sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 10 V → balanced XLR sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.3.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.3.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 10 V to the balanced XLR sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 10 V → balanced XLR sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.4.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.4.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 10 V to the balanced XLR sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 10 V → balanced XLR sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.5.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.5.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 10 V to the balanced XLR sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 10 V → balanced XLR sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.6.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.6.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 5 V to the unbalanced RCA sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 5 V → single-ended RCA sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.7.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.7.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 5 V to the unbalanced RCA sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 5 V → single-ended RCA sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.8.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.8.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 5 V to the unbalanced RCA sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 5 V → single-ended RCA sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.9.outputImpedanceOhm": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' (not split balanced/unbalanced)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer output 'Output impedance 480 Ohms' in both the balanced and single-ended SUBWOOFER OUTPUT blocks",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.9.maxOutputVrms": {
-      "source": "https://iear.be/docs/spec-sheet/199426.pdf: subwoofer out 'Maximum voltage output' '>5 V (ref. 0.1% THD)' in the Line-in block and '>10 V (ref. 0.1 % THD)' in the Balanced-in block – mapped 5 V to the unbalanced RCA sub outs (assumption)",
+      "source": "https://iear.be/docs/spec-sheet/199426.pdf: block 'BALANCED IN, BALANCED /SUBWOOFER OUTPUT/2SUBWOOFERS' maximum voltage output '>10 V (ref. 0.1 % THD)'; block 'LINE IN, SINGLE-ENDED/SUBWOOFER OUTPUT/2SUBWOOFERS' '>5 V (ref. 0.1% THD)' – 5 V → single-ended RCA sub outs (block headings confirmed by checker 2026-12-03)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.10.outputImpedanceOhm": {
       "source": "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements: headphone output impedance 5 Ω; rated 'Source Z + 4.7ohms' (https://iear.be/docs/spec-sheet/199426.pdf)",
@@ -563,17 +563,17 @@
       "status": "filled"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://hifinews.com/content/nad-masters-m66-lab-report: A-wtd S/N 117.5 dB (USB/network inputs, re 0 dBFS) – S/N used as dynamic-range proxy; Stereophile: 22-bit resolution (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements-page-2); rated digital-in SNR >108 dB ref 500 mV (https://iear.be/docs/spec-sheet/199426.pdf)",
+      "source": "https://hifinews.com/node/134091: A-wtd S/N 117.5 dB (USB/network inputs, re 0 dBFS) – S/N used as dynamic-range proxy; Stereophile: 22-bit resolution (https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements-page-2); rated digital-in SNR >108 dB ref 500 mV (https://iear.be/docs/spec-sheet/199426.pdf)",
       "confidence": "measured",
       "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://hifinews.com/content/nad-masters-m66-lab-report: distortion 0.00013% at 1 kHz/0 dBFS (0.00085% at −30 dBFS) – published as THD, not THD+N; rated digital in THD <0.0005% at 2 V out (https://iear.be/docs/spec-sheet/199426.pdf)",
+      "source": "https://hifinews.com/node/134091: distortion 0.00013% at 1 kHz/0 dBFS (0.00085% at −30 dBFS) – published as THD, not THD+N; rated digital in THD <0.0005% at 2 V out (https://iear.be/docs/spec-sheet/199426.pdf) (HFN table row 'Distortion (1kHz, 0dBFs/-30dBFs) 0.00013% / 0.00085%'; the 20 kHz row is labelled 'Distortion & Noise' 0.0010%)",
       "confidence": "measured",
       "status": "filled"
     },
     "dac.intrinsicJitterPs": {
-      "source": "https://hifinews.com/content/nad-masters-m66-lab-report: jitter 8 ps (48 kHz), 11 ps (96 kHz), 12 ps (192 kHz), '<12psec (PSU-induced)' – worst case stored",
+      "source": "https://hifinews.com/node/134091: jitter 8 ps (48 kHz), 11 ps (96 kHz), 12 ps (192 kHz), '<12psec (PSU-induced)' – worst case stored",
       "confidence": "measured",
       "status": "filled"
     },
@@ -594,10 +594,10 @@
   "sources": [
     "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements",
     "https://www.stereophile.com/content/nad-m66-streaming-preamplifier-measurements-page-2",
-    "https://hifinews.com/content/nad-masters-m66-lab-report",
+    "https://hifinews.com/node/134091",
     "https://iear.be/docs/spec-sheet/199426.pdf",
     "https://nadelectronics.com/collections/current-products/products/m66-bluos-streaming-dac-preamplifier",
     "https://soundstagehifi.com/index.php/equipment-reviews/1911-nad-masters-m66-streaming-preamplifier"
   ],
-  "notes": "Masters series BluOS streaming DAC/preamp with MM/MC phono, ADC (ES9822PRO) + DSP (Dirac Live/bass management), 4 sub outs. Ports per SoundStage! review + spec sheet: 2× RCA line, 1× XLR line, separate MM and MC phono inputs (RCA), 2× coax, 2× optical, 1× AES/EBU (XLR); outputs: XLR pre-out (outputs.0), RCA pre-out (outputs.1), 4× balanced XLR sub outs (outputs.2-5), 4× RCA sub outs (outputs.6-9), headphone jack (outputs.10). NOT modelled: HDMI eARC input, USB-A (storage only – SoundStage!: no USB-B computer input), Ethernet/Wi-Fi/Bluetooth 5.0 aptX HD, two MDC2 slots. Measured (Stereophile, HFN): line gain 2.7 dB Analog Direct / 8.7 dB DSP path (HFN 8.5 dB) – DSP path stored; 0 dBFS output 5.28 V XLR / 2.64 V RCA / 7.93 V headphone; clipping 15.5 V XLR Analog Direct, 5.4 V otherwise; Zout 44 Ω XLR (HFN says 21 Ω), 22 Ω RCA, 5 Ω headphone; input Z 25k RCA (rated 56k), 100k XLR, 51k MM, 100 Ω MC; HFN A-wtd S/N 117.5 dB, THD 0.00013%, jitter ≤12 ps. OPEN for checker: (1) phono gain – stored values are derived from rated sensitivities (MM 40.7 dB, MC 63.5 dB, status verify) but Stereophile measured total MM gain 43.9 dB XLR / 37.9 dB RCA (MC +22 dB), which implies a ~29–35 dB MM stage depending on volume path; (2) rated balanced-in sensitivity 92.5 mV (14.7 dB) conflicts with measured XLR→XLR 8.7 dB; (3) line-in sensitivities derived from measured DSP-path clip 5.4 V/2.7 V (status verify; Analog Direct would allow much more); (4) rated SE max output >5 V vs measured 2.64 V at 0 dBFS; (5) sub-out 480 Ω / 5–10 V mapping is from an ambiguous spec block. Headphone max current not published. Headphone jack size not confirmed (trs)."
+  "notes": "Masters series BluOS streaming DAC/preamp with MM/MC phono, ADC (ES9822PRO) + DSP (Dirac Live/bass management), 4 sub outs. Ports per SoundStage! review + spec sheet: 2× RCA line, 1× XLR line, separate MM and MC phono inputs (RCA), 2× coax, 2× optical, 1× AES/EBU (XLR); outputs: XLR pre-out (outputs.0), RCA pre-out (outputs.1), 4× balanced XLR sub outs (outputs.2-5), 4× RCA sub outs (outputs.6-9), headphone jack (outputs.10). NOT modelled: HDMI eARC input, USB-A (storage only – SoundStage!: no USB-B computer input), Ethernet/Wi-Fi/Bluetooth 5.0 aptX HD, two MDC2 slots. Measured (Stereophile, HFN): line gain 2.7 dB Analog Direct / 8.7 dB DSP path (HFN 8.5 dB) – DSP path stored; 0 dBFS output 5.28 V XLR / 2.64 V RCA / 7.93 V headphone; clipping 15.5 V XLR Analog Direct, 5.4 V otherwise; Zout 44 Ω XLR (HFN says 21 Ω), 22 Ω RCA, 5 Ω headphone; input Z 25k RCA (rated 56k), 100k XLR, 51k MM, 100 Ω MC; HFN A-wtd S/N 117.5 dB, THD 0.00013%, jitter ≤12 ps. CHECKER 2026-12-03: (1) phono gain fixed – MM 40.7 → 35.2 dB, MC 63.5 → 57.2 dB, derived from Stereophile's measured phono→RCA 37.9 dB minus line RCA→RCA 2.7 dB (both Analog Direct; MC +22 dB); rated sensitivities (1.7 mV / 123 µV, listed under 'Analog bypass') imply 5.5–6 dB more and were not used; (5) sub-out mapping confirmed by the spec-sheet block headings ('BALANCED … SUBWOOFER OUTPUT' >10 V, 'SINGLE-ENDED/SUBWOOFER OUTPUT' >5 V, 480 Ω both). Still open: (2) rated balanced-in sensitivity 92.5 mV (14.7 dB) conflicts with measured XLR→XLR 8.7 dB; (3) line-in sensitivities derived from measured DSP-path clip 5.4 V/2.7 V (status verify; Analog Direct would allow much more); (4) rated SE max output >5 V vs measured 2.64 V at 0 dBFS; (5) sub-out 480 Ω / 5–10 V mapping is from an ambiguous spec block. Headphone max current not published. Headphone jack size not confirmed (trs)."
 }

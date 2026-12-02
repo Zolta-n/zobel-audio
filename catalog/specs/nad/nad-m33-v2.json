@@ -213,7 +213,7 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes",
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes CHECKED 2026-12-03: 1.5 V re-confirmed on the NAD V2 page and V2 sheet; the preliminary Ambertech copy (re-opened) still says 865 mV. Plausibility: original M33 measured 33.3 dB line→speaker incl. 5.3 dB pre gain (https://www.stereophile.com/content/nad-masters-series-m33-streaming-integrated-amplifier-measurements) – i.e. 865 mV matched V1; V2's rated pre gain 0.7 dB (460 mV → 500 mV) plus the V1 power-section gain 28.0 dB gives ≈28.7 dB ≈ 1.46 V, consistent with 1.5 V. SoundStage! V2 lab sheet (id 3059) still not fetchable.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -230,9 +230,9 @@
       "status": "verify"
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: rated pre-out sensitivity Line In 460 mV vs Balanced In 250 mV for 500 mV out (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → balanced is 5.3 dB more sensitive; 1.5 V × 250/460 = 0.82 Vrms for 200 W/8 Ω",
+      "source": "derived: rated pre-out sensitivity Line In 460 mV vs Balanced In 250 mV for 500 mV out (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → balanced is 5.3 dB more sensitive; 1.5 V × 250/460 = 0.82 Vrms for 200 W/8 Ω CHECKED 2026-12-03: status → verify: on the original M33 Stereophile measured identical gain for balanced and unbalanced inputs (https://www.stereophile.com/content/nad-masters-series-m33-streaming-integrated-amplifier-measurements), so the 5.3 dB rated difference may not hold in practice",
       "confidence": "derived",
-      "status": "filled"
+      "status": "verify"
     },
     "inputs.1.maxInputVrms": {
       "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: 'Maximum input level 3.5 Vrms' (not split per input); https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
@@ -387,12 +387,12 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: 200 W/8 Ω → 40.0 Vrms; rated input sensitivity 1.5 V (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → 20·log10(40/1.5) = 28.5 dB (RCA line in, volume max)",
+      "source": "derived: 200 W/8 Ω → 40.0 Vrms; rated input sensitivity 1.5 V (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → 20·log10(40/1.5) = 28.5 dB (RCA line in, volume max) CHECKED 2026-12-03: 1.5 V re-confirmed on the NAD V2 page and V2 sheet; the preliminary Ambertech copy (re-opened) still says 865 mV. Plausibility: original M33 measured 33.3 dB line→speaker incl. 5.3 dB pre gain (https://www.stereophile.com/content/nad-masters-series-m33-streaming-integrated-amplifier-measurements) – i.e. 865 mV matched V1; V2's rated pre gain 0.7 dB (460 mV → 500 mV) plus the V1 power-section gain 28.0 dB gives ≈28.7 dB ≈ 1.46 V, consistent with 1.5 V. SoundStage! V2 lab sheet (id 3059) still not fetchable.",
       "confidence": "derived",
       "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes",
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes CHECKED 2026-12-03: 1.5 V re-confirmed on the NAD V2 page and V2 sheet; the preliminary Ambertech copy (re-opened) still says 865 mV. Plausibility: original M33 measured 33.3 dB line→speaker incl. 5.3 dB pre gain (https://www.stereophile.com/content/nad-masters-series-m33-streaming-integrated-amplifier-measurements) – i.e. 865 mV matched V1; V2's rated pre gain 0.7 dB (460 mV → 500 mV) plus the V1 power-section gain 28.0 dB gives ≈28.7 dB ≈ 1.46 V, consistent with 1.5 V. SoundStage! V2 lab sheet (id 3059) still not fetchable.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -450,7 +450,7 @@
       "corroborated": true
     },
     "outputs.5.outputImpedanceOhm": {
-      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output impedance Source Z + 3.3 ohms' (3.3 Ω stored); https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output impedance Source Z + 3.3 ohms' (3.3 Ω stored); https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same; https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier same; jack is 6.35 mm (1/4\") per https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -495,7 +495,8 @@
     "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf",
     "https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier",
     "https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2",
-    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf"
+    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf",
+    "https://www.stereophile.com/content/nad-masters-series-m33-streaming-integrated-amplifier-measurements"
   ],
-  "notes": "'V2' is real: NAD sells it as 'M33 V2 BluOS Streaming DAC Amplifier' (nadelectronics.com, US$7,399, sold out at fetch). Refresh of the M33: Purifi 1ET6525SA Eigentakt modules, ES9039PRO DAC + ES9823MPRO ADC, Dirac Live Bass Control (SoundStage! Hi-Fi review). Ports (SoundStage! + NAD): RCA + XLR line in, switchable MM/MC RCA phono (two phono_in ports), 2× coax, 2× optical, AES/EBU; outputs: speakers (bi-wire), RCA + XLR pre-out, 2× RCA sub out (outputs.3–4), headphone jack (size not stated; trs assumed). Not modelled: HDMI eARC (no connector type in schema), USB-A (storage only), Ethernet/Wi-Fi/Bluetooth, 2 MDC slots. No bench measurements obtained: SoundStage! measurements page (soundstagenetwork.com id=3059) exists but was blocked; no ASR/Stereophile/HFN lab for V2 found (Stereophile/HFN measured the original M33 – not used). All values rated/derived. Open questions: power-amp sensitivity 1.5 V on NAD V2 page and V2 spec sheet vs 865 mV in preliminary Ambertech copy and original M33 sheet → stored 1.5 V/28.5 dB; checker should confirm against the SoundStage! lab sheet. Line Zin 53 kΩ assumed for XLR too (status verify); pre-out Zout 49.9 Ω not split SE/XLR. Phono gains 39.3/61.9 dB derived from sensitivities (MM 5 mV, MC 370 µV). Headphone max V/I are lower bounds from 300 mW/32 Ω. Digital inputs 24/192 from original M33 sheet (verify). DAC DR/THD+N not published for the unit (Purifi module >137 dB DR is module-only, not stored)."
+  "notes": "'V2' is real: NAD sells it as 'M33 V2 BluOS Streaming DAC Amplifier' (nadelectronics.com, US$7,399, sold out at fetch). Refresh of the M33: Purifi 1ET6525SA Eigentakt modules, ES9039PRO DAC + ES9823MPRO ADC, Dirac Live Bass Control (SoundStage! Hi-Fi review). Ports (SoundStage! + NAD): RCA + XLR line in, switchable MM/MC RCA phono (two phono_in ports), 2× coax, 2× optical, AES/EBU; outputs: speakers (bi-wire), RCA + XLR pre-out, 2× RCA sub out (outputs.3–4), 6.35 mm headphone jack (SoundStage! review; trs). Not modelled: HDMI eARC (no connector type in schema), USB-A (storage only), Ethernet/Wi-Fi/Bluetooth, 2 MDC slots. No bench measurements obtained: SoundStage! measurements page (soundstagenetwork.com id=3059) exists but was blocked; no ASR/Stereophile/HFN lab for V2 found (Stereophile/HFN measured the original M33 – not used). All values rated/derived. Open questions: power-amp sensitivity 1.5 V on NAD V2 page and V2 spec sheet vs 865 mV in preliminary Ambertech copy and original M33 sheet → stored 1.5 V/28.5 dB; checker should confirm against the SoundStage! lab sheet. Line Zin 53 kΩ assumed for XLR too (status verify); pre-out Zout 49.9 Ω not split SE/XLR. Phono gains 39.3/61.9 dB derived from sensitivities (MM 5 mV, MC 370 µV). Headphone max V/I are lower bounds from 300 mW/32 Ω. Digital inputs 24/192 from original M33 sheet (verify). DAC DR/THD+N not published for the unit (Purifi module >137 dB DR is module-only, not stored). CHECKED 2026-12-03: all rated values re-confirmed against NAD V2 page and V2 sheet; 1.5 V kept (consistent with V2 rated pre gain + V1 measured power-section gain, see field_meta); XLR sensitivity 0.82 V set to verify (V1 measured equal gain bal/unbal). SoundStage! id 3059 still blocked."
 }
