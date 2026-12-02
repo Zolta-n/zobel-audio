@@ -1,0 +1,258 @@
+{
+  "id": "nad-c-700-v2",
+  "name": "C 700 V2",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18300,
+          "inputSensitivityVrms": 0.59
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 41100,
+          "inputCapacitancePf": 100,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 83
+            },
+            {
+              "ohm": 4,
+              "watts": 108
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.087,
+          "gainDb": 32.6,
+          "inputSensitivityVrms": 0.59
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 101,
+          "maxOutputVrms": null,
+          "gainDb": 5.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 667,
+          "maxOutputVrms": 5.2
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: line (RCA) input impedance 18.3k Ω (L), 18.2k Ω (R); not rated by NAD",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 80 W/8 Ω (https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf) → √(80×8) = 25.3 Vrms; SoundStage! measured max line→speaker gain 32.6 dB = ×42.7 (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154) → 25.3/42.7 = 0.59 Vrms; rated 616 mV for 80 W/8 Ω (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf) and 550 mV (https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier) agree",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: PHONO IN for Moving Magnet (MM) cartridges only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: phono MM input impedance 41.1k Ω (L), '40.9 ohms' (R, evidently 40.9k); rated 46 kΩ (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: phono input capacitance 100 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one coaxial input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one coaxial input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one coaxial input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one optical input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one optical input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf: one optical input ('OPTICAL IN / COAXIAL IN'); manual audio spec 'Sampling Rates up to 192 kHz', 'Bit depths 16–24' (BluOS audio section); https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS ES9028, sample-rate support capped at 192 kHz; https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: coax tested with 24/192 data – PCM only (MQA decoding per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: 1% THD+N unweighted, 83 W/8 Ω and 108 W/4 Ω (both channels); at rated 0.1% THD 81/104 W; rated 80 W/8 Ω, 100 W/4 Ω (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf; https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf; https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / damping factor 92 (SoundStage! measured DF 20 Hz–20 kHz ref 8 Ω, 113 L / 92 R, lower stored, https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154) = 0.087 Ω; rated DF >115 (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf) → <0.07 Ω, product page >90 (https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: line in → speaker gain 32.6 dB (L) / 32.5 dB (R) at maximum volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 80 W/8 Ω (https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf) → √(80×8) = 25.3 Vrms; SoundStage! measured max line→speaker gain 32.6 dB = ×42.7 (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154) → 25.3/42.7 = 0.59 Vrms; rated 616 mV for 80 W/8 Ω (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf) and 550 mV (https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier) agree",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: pre-out output impedance 101 Ω (both channels); not rated by NAD",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: line in → pre-out gain 5.6 dB (both channels) at maximum volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: sub out output impedance 667 Ω at 60 Hz; rated 600 Ω (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf; https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154: sub out maximum 5.2 Vrms (manufacturer rating 4 Vrms per https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier; manual 5 V ref. 20 Hz 0.1%, https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier: ESS Sabre ES9028 DAC",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/collections/current-products/products/c-700-v2-bluos-streaming-amplifier",
+    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/06/C700-V2-OM-EN-07.pdf",
+    "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3021:nad-c700-v2-streaming-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154",
+    "https://soundstageaccess.com/index.php/equipment-reviews/1344-nad-c-700-v2-streaming-integrated-amplifier",
+    "https://soundstageaccess.com/index.php/feature-articles/1341-first-look-nad-c700-v2-streaming-integrated-amplifier"
+  ],
+  "notes": "BluOS streaming integrated (Hypex UcD class D, per SoundStage!). Ports per owner's manual rear panel: inputs.0 RCA Line In, inputs.1 MM phono, inputs.2 coax, inputs.3 optical; HDMI eARC (audio only) and USB-A (mass storage) not modelled (no connector type); Ethernet/Wi-Fi/Bluetooth aptX HD two-way not modelled. Outputs: speakers (one pair), outputs.1 RCA pre-out, outputs.2 SUBW out. No headphone jack (manual lists none; SoundStage! measured no headphone output). Measured (SoundStage! Audio-Electronics Lab): 83/108 W @1% THD+N 8/4 Ω, 81/104 W @0.1%, line gain 32.6 dB, pre-out gain 5.6 dB, Zin line 18.3k, phono 41.1k, pre-out Zout 101 Ω, sub Zout 667 Ω, sub max 5.2 V, DF 92–113, S/N 100 dB A-wtd (80 W, 1 V in), 88 dB A-wtd re 1 W, phono S/N 71 dB, phono overload 16.4/15.6 dB re 5 mV, phono→speaker 34.8 dB (default phono setting). Rated: 80 W/8 Ω, 100 W/4 Ω, clipping >80/>105 W, DF >115 (manual) / >90 (web), line sens 616 mV (manual) / 550 mV (web) for 80 W, digital −10.65 dBFS, phono 46 kΩ/100 pF, 4.5 mV ref 2 V, max in <27 mV (sic), sub 600 Ω, max 5 V (manual) / 4 V (web). NOT FOUND: phono stage gain (SoundStage! phono→speaker 34.8 dB is only 2.2 dB above line→speaker 32.6 dB, which can't be the stage gain at equal volume – likely different volume setting or ADC headroom; rated 4.5 mV for 2 V implies ~53 dB to an unstated output – left null), pre-out max output, DAC DR/THD+N. Price $1,999 on nadelectronics.com (= devices.csv); SoundStage!: CA$2,199, £1,499, €1,599. HFN has a lab report only for the original C 700 (V1), not used. FOR THE CHECKER: Zout derived from measured DF 92 (worst channel); maxBitDepth 24 from the manual's BluOS audio section; phono gain null – see above."
+}

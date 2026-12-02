@@ -1,0 +1,409 @@
+{
+  "id": "nad-c-379",
+  "name": "C 379",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56200,
+          "inputSensitivityVrms": 0.44,
+          "maxInputVrms": 4.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56200,
+          "inputSensitivityVrms": 0.44,
+          "maxInputVrms": 4.6
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 46000,
+          "inputCapacitancePf": 100,
+          "gainDb": 35.7
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 80
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.027,
+          "gainDb": 35.2,
+          "inputSensitivityVrms": 0.44
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 320,
+          "maxOutputVrms": 4.5,
+          "gainDb": 5.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.2,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS Sabre ES9028"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Input impedance (R and C) 56.2 kohms + 100 pF' (line input, pre-out); https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Input sensitivity (for 80 W in 8 ohms) Line In: 440 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Input impedance (R and C) 56.2 kohms + 100 pF' (line input, pre-out); https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Input sensitivity (for 80 W in 8 ohms) Line In: 440 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): rear panel 'PHONO' – Moving Magnet cartridges only; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: 'Moving Magnet phono input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): phono 'Input Impedance (R and C) 46 kohms/100 pF'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same (printed in the 'Input sensitivity' row)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): phono 'Input Impedance (R and C) 46 kohms/100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: phono stage gain relative to the line input = 20·log10(257 mV line / 4.2 mV phono), both 'ref. 500 mV out, Volume maximum' at pre-out (https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf, C 379-OM-EN-07 - Sept 2024) = 35.7 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Continuous output power into 8 ohms and 4 ohms 80 W (ref. 20 Hz-20 kHz at rated THD, both channels driven)'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier: 80 W into 8 Ω both channels driven; https://soundstageaccess.com/index.php/equipment-reviews/1324-nad-c-379-integrated-amplifier: 80 Wpc into 8 or 4 Ω; preliminary sheet https://www.stassen.nl/images/NAD-C-379-Data-Sheet.pdf: 2 x 80 W 8/4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): continuous power rated into 8 and 4 ohms only; 2 Ω appears only as IHF dynamic power (IHF dynamic 120 W/8 Ω, 220 W/4 Ω, 250 W/2 Ω per manual)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / damping factor; https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Damping factor >300 (ref. 8 ohms, 20Hz to 6.5kHz)' → 8/300 = 0.027 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 80 W/8 Ω → √(80×8) = 25.30 Vrms; rated line-in sensitivity 440 mV for 80 W/8 Ω (https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf, C 379-OM-EN-07 - Sept 2024) → 20·log10(25.30/0.44) = 35.2 dB (volume maximum)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Input sensitivity (for 80 W in 8 ohms) Line In: 440 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): pre-out 'Output impedance Source Z + 320 ohms' – stored the 320 Ω series part; real value adds the source's impedance (volume/buffer), so treat as lower bound",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): 'Maximum voltage output - IHF load >4.5 V (ref. 0.1 % THD)' (lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: line input sensitivity 257 mV for 500 mV pre-out at volume maximum (https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf, C 379-OM-EN-07 - Sept 2024) → 20·log10(500/257) = 5.8 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf (C 379-OM-EN-07 - Sept 2024): line input, headphone out 'Output impedance 2.2 ohms'; https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.stassen.nl/images/NAD-C-379-Data-Sheet.pdf: 'ESS SABRE ES9028' (32-bit/384 kHz) named in the body text",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://nubert.de/down/g0/ef/e8/1726489163/nad-c-379-bedienungsanleitung.pdf",
+    "https://nadelectronics.com/collections/current-products/products/c-379-hybrid-digital-dac-amplifier",
+    "https://www.stassen.nl/images/NAD-C-379-Data-Sheet.pdf",
+    "https://soundstageaccess.com/index.php/equipment-reviews/1324-nad-c-379-integrated-amplifier"
+  ],
+  "notes": "Class D 'HybridDigital' integrated with DAC, 2× MDC2 slots, bridgeable (>280 W mono per manual, >300 W per NAD page; BRIDGE switch). Ports (manual C 379-OM-EN-07 rear panel list): LINE 1-2 (RCA), PHONO (MM only), COAXIAL 1-2, OPTICAL 1-2, HDMI eARC (NOT modelled – src/types.ts Connector has no 'hdmi'), Bluetooth aptX HD (not modelled), SERVICE = firmware only (SoundStage!: no USB-DAC input). Outputs: SPEAKERS (two identical sets, one speaker_out), PRE OUT RCA (outputs.1), SUB OUT 1, 2 (outputs.2/3, no published Zout/level → null), front headphone jack (outputs.4). All values rated/derived from the final manual (Sept 2024) and nadelectronics.com, which agree: 80 W 8/4 Ω, line-in 440 mV for 80 W/8 Ω, DF >300, pre-out 257 mV / phono 4.2 mV ref. 500 mV out, Source Z + 320 Ω, >4.5 V, line Zin 56.2 kΩ + 100 pF, phono 46 kΩ/100 pF, headphone 2.2 Ω, 24/192. IHF: manual 120/220/250 W (8/4/2 Ω), NAD page 140 W/8 Ω, SoundStage! 140/250/260 W. The 'PRELIMINARY' sheet (stassen.nl, © 05/07 24-003) has C 399-copied values (65 mV, 750 mV/50 kΩ, DF >100, 32/384) – ignored. No bench measurement found (SoundStage! Access review has none; audio.com.pl PDF robots-blocked). NOT FOUND: sub-out Zout/max, headphone max voltage/current/gain, DAC DR/THD+N. Price devices.csv from $1,499 (SoundStage!: $1,099 stock, $1,499 with BluOS-D)."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "dali-epikore-9",
+  "name": "Epikore 9",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.6,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 500
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en/products/epikore/epikore-9/ (Nominal impedance 4 Ω); https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf (DALI Epikore spec sheet, Epikore 9: 4 Ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://dali-speakers.com/media/8356/stereo_01-25_dali-epikore-9.pdf (STEREO 01/2025 lab, DALI-hosted PDF: 'minimale Impedanz sehr gut (3,6 bei 82 Hz)' → 3.6 Ω @ 82 Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://dali-speakers.com/en/products/epikore/epikore-9/ (Sensitivity 2.83V/1m 88 dB); https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf ('88 dB @ 1 m for 2.83 V'). STEREO 01/2025 lab Kennschalldruck 92 dB has no stated reference, so rated kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended amplifier power 40–500 W (https://dali-speakers.com/en/products/epikore/epikore-9/; https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://dali-speakers.com/en/products/epikore/epikore-9/",
+    "https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf",
+    "https://dali-speakers.com/media/8356/stereo_01-25_dali-epikore-9.pdf",
+    "https://www.soundstagehifi.com/index.php/reference-components/1935-recommended-reference-component-dali-epikore-9-loudspeaker"
+  ],
+  "notes": "Rated: 29 Hz–34 kHz ±3 dB, max SPL 112 dB, 2×8\" woofers + 6½\" midrange + EVO-K hybrid tweeter (35 mm dome + 10×55 mm planar), 4-way, crossovers 400/3,100/12,500 Hz, recommended amp 40–500 W. STEREO 01/2025 lab (DALI-hosted PDF): min impedance 3.6 Ω @ 82 Hz; Kennschalldruck 92 dB but reference not stated (same issue as Epikore 3) – rated 88 dB kept, checker may compare; distortion only graded 'befriedigend', no % values. No HFN/Stereophile/SoundStage! lab report found (SoundStage! Hi-Fi/Ultra reviews are listening-only). Price $40,000/pair (devices.csv)."
+}

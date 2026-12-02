@@ -1,0 +1,379 @@
+{
+  "id": "nad-d-3045",
+  "name": "D 3045",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.26,
+          "maxInputVrms": 5.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 0.26,
+          "maxInputVrms": 5.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 44000,
+          "gainDb": 36.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "usbMode": "async",
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 64.1
+            },
+            {
+              "ohm": 4,
+              "watts": 76.7
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.016,
+          "gainDb": 35.6,
+          "inputSensitivityVrms": 0.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 440,
+          "maxOutputVrms": 4,
+          "gainDb": 15.8
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 8.3,
+          "maxCurrentMa": 217
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "AKM AK4490"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Input impedance (R and C) 47 kohms + 220 pF'; NB SoundStage!/NRC measured only Line 2 at 18.0 kΩ (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154) – LINE 1 likely the same, rated kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Input sensitivity 260 mV (for 60 W in 4 ohms)' (line input/speaker out) – NB the NAD web page https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier prints '260mV (for 30W in 4 Ohms)'; the 60 W reading matches the measured gain (35.5 vs 35.6 dB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Maximum input signal >5.5Vrms (ref. 0.1% THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: input impedance @1 kHz, Line 2: 18.0k ohms (rated 47 kΩ + 220 pF, https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Input sensitivity 260 mV (for 60 W in 4 ohms)' (line input/speaker out) – NB the NAD web page https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier prints '260mV (for 30W in 4 Ohms)'; the 60 W reading matches the measured gain (35.5 vs 35.6 dB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Maximum input signal >5.5Vrms (ref. 0.1% THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'PHONO (MM)' – Moving Magnet cartridges only; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: input impedance @1 kHz, Phono: 44.0k ohms (no rated figure in manual)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "derived from https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154 measurements: phono→pre/sub out 51.8 dB minus Line 2→pre/sub out 15.8 dB = 36.0 dB (speaker: 71.6 − 35.6 = 36.0 dB); rated 20·log10(82 mV/1.35 mV) = 35.7 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'COMPUTER' USB Type B, 'Asynchronous USB 24 bit/384 kHz input'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier: asynchronous USB; DSD per https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac ('24-bit/384kHz PCM, up to DSD 256, and MQA') and https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier ('MQA and DSD playback')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'COMPUTER' USB Type B, 'Asynchronous USB 24 bit/384 kHz input'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier: asynchronous USB; DSD per https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac ('24-bit/384kHz PCM, up to DSD 256, and MQA') and https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier ('MQA and DSD playback')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'COMPUTER' USB Type B, 'Asynchronous USB 24 bit/384 kHz input'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier: asynchronous USB; DSD per https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac ('24-bit/384kHz PCM, up to DSD 256, and MQA') and https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier ('MQA and DSD playback')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.usbMode": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Asynchronous USB 24 bit/384 kHz input'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac: 'up to DSD 256' (= 11.3 MHz); the manual does not mention DSD",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (OPTICAL 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (COAXIAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (COAXIAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Supports bit rate/sample rate up to 24 bit/192 kHz (digital sources)', 'can accept PCM audio signal only'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same (COAXIAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: power at 1% THD+N, both channels driven: 64.1 W (8 Ω), 76.7 W (4 Ω); rated 60 W into 4 and 8 Ω at 0.03% THD (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): continuous power rated 'into 4 and 8 ohms'; 2 Ω only as IHF dynamic (200 W)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: output impedance @50 Hz, speaker: 0.016 ohm; rated DF >300 → ≤0.027 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: gain Line 2 → speaker 60.2X (35.6 dB) with volume at '+10 dB' (taken as maximum, not stated); rated 260 mV for 60 W/4 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf) → 20·log10(15.49/0.26) = 35.5 dB agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Input sensitivity 260 mV (for 60 W in 4 ohms)' (line input/speaker out) – NB the NAD web page https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier prints '260mV (for 30W in 4 Ohms)'; the 60 W reading matches the measured gain (35.5 vs 35.6 dB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: output impedance @50 Hz, Pre/Sub: 440 ohms; rated 400 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf, D3045_eng_OM_v08 - Sep 2018)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): 'Maximum voltage output - IHF load >4V (ref. 0.1% THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: gain Line 2 → Pre/Sub out 6.16X (15.8 dB) at volume '+10 dB'; rated 20·log10(500/82) = 15.7 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf (D3045_eng_OM_v08 - Sep 2018): line input/headphone out 'Output impedance 2 ohms'; https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived from https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: clipping begins at about 115 mW into 600 Ω → √(0.115×600) = 8.3 Vrms; rated '>8V' max output (32 Ω load per manual, https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf) agrees",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154: clipping begins at about 1.5 W into 32 Ω → √(1.5/32) = 0.217 A = 217 mA (voltage there √(1.5×32) = 6.9 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac: 'AKM AK4490 chipset'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2185:bhk-labs-measurements-nad-d3045-integrated-amplifier-dac&catid=97:amplifier-measurements&Itemid=154",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3045_eng_OM_v08FE.pdf",
+    "https://nadelectronics.com/collections/current-products/products/d-3045-hybrid-digital-dac-amplifier",
+    "https://www.soundstageaccess.com/index.php/equipment-reviews/998-nad-d3045-integrated-amplifier-dac"
+  ],
+  "notes": "Class D compact integrated with DAC. Ports (manual v08 rear panel): LINE 1 = 3.5 mm stereo jack (manual: use a 3.5 mm-to-RCA adapter; inputs.0, 'trs'), LINE 2 RCA (inputs.1), PHONO (MM) RCA, COMPUTER USB-B (async, 24/384 PCM; DSD256 per SoundStage!; MQA), OPTICAL 1-2, COAXIAL, HDMI ARC (NOT modelled – src/types.ts Connector has no 'hdmi'), SERVICE USB (firmware only), +12 V trigger in; Bluetooth aptX HD (not modelled). Outputs: SPEAKERS, PRE/SUB OUT (one RCA pair, switchable pre-out or sub-out, modelled once; SoundStage! review text calls it a miniplug but the manual says RCA-to-RCA cable – manual followed), front 3.5 mm PHONES. Measured (SoundStage!/NRC BHK Labs, linked from the SoundStage! Access review): 64.1/76.7 W at 1% THD+N 8/4 Ω, speaker Zout 0.016 Ω, pre/sub Zout 440 Ω, Line 2 Zin 18 kΩ (rated 47 kΩ – measured kept; LINE 1 left at rated 47 kΩ with status verify), phono Zin 44 kΩ, gains at volume '+10 dB' (line→spk 35.6, phono→spk 71.6, line→pre 15.8, phono→pre 51.8 dB), headphone clipping ~1.5 W/32 Ω and ~115 mW/600 Ω. Rated: 60 W 4/8 Ω at 0.03% THD, clipping >80 W (4 Ω), IHF 80/150/200 W (8/4/2 Ω), DF >300, 260 mV for 60 W/4 Ω (NAD web page says 'for 30W' – manual reading matches measured gain), pre-out 400 Ω/>4 V, headphone 2 Ω / '>8V' (web page prints '<8V'). NOT FOUND: DAC DR/THD+N (NRC page content not summarised for DAC), headphone gain. Manual web page lists net weight 3.6 kg > shipping 2.6 kg (sic). Price devices.csv $699."
+}

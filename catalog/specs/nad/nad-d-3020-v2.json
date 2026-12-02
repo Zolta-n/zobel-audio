@@ -1,0 +1,272 @@
+{
+  "id": "nad-d-3020-v2",
+  "name": "D 3020 V2",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56000,
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 5.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": 39.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 58
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 32.8,
+          "inputSensitivityVrms": 0.25
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 193,
+          "maxOutputVrms": 4.5,
+          "gainDb": 12.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 100,
+          "maxVrms": 6.8,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): AUX 'Input impedance (R and C) 56 kohms + 100 pF'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): 'Input sensitivity 250 mV (for 30 W in 4 ohms)' (line input/speaker out); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same – NB referenced to 30 W into 4 Ω (10.95 V); for 30 W/8 Ω it would be 0.354 V at the same gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): 'Maximum input signal >5.5 Vrms (ref. 0.1 % THD)' (lower bound); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel 'PHONO' Moving Magnet input; https://hifinews.com/node/129861: phono stage 'good for MMs and high output MCs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "derived: 20·log10(113 mV line / 1.15 mV phono), both 'ref. 500 mV out, Volume maximum' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf, D3020v2_eng_OM_v11 - Nov 2017) = 39.8 dB; cross-check https://hifinews.com/node/129861: phono→pre-out 'maximum +52dB gain' minus derived line→pre-out 12.9 dB = 39.1 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): rear panel OPTICAL ×1 and COAXIAL ×1, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/node/129861: 'Continuous power (<1% THD, 8/4ohm): 50W / 58W'; dynamic (<2% THD) 70/140/240/165 W into 8/4/2/1 Ω. Rated 30 W into 4 and 8 Ω at 0.1% THD (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): continuous power rated 'into 4 and 8 ohms'; 2 Ω only as IHF dynamic power (150 W)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/129861: 'Output impedance (20Hz–20kHz): 0.028-0.1ohm' (upper stored); rated DF >300 → ≤0.027 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 30 W/4 Ω → √(30×4) = 10.95 Vrms; rated 250 mV for 30 W in 4 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf, D3020v2_eng_OM_v11 - Nov 2017; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf) → 20·log10(10.95/0.25) = 32.8 dB (volume maximum)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): 'Input sensitivity 250 mV (for 30 W in 4 ohms)' (line input/speaker out); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same – NB referenced to 30 W into 4 Ω (10.95 V); for 30 W/8 Ω it would be 0.354 V at the same gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/129861: output impedance '172-193ohm, pre' (upper stored); rated 'Output impedance 200 ohms' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf, D3020v2_eng_OM_v11 - Nov 2017)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://hifinews.com/node/129861: 'a maximum 4.5V preamp output'; rated 'Maximum voltage output - IHF load >4 V (ref. 0.1 % THD)' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: line input sensitivity 113 mV for 500 mV pre-out at volume maximum (https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf, D3020v2_eng_OM_v11 - Nov 2017) → 20·log10(500/113) = 12.9 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): line input/headphone out 'Output impedance 100 ohms'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf (D3020v2_eng_OM_v11 - Nov 2017): 'Maximum headphone output 6.8V (300 ohms load)' – voltage INTO 300 Ω through the 100 Ω output impedance (open-circuit would be ~9 V); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/129861",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/D3020v2_eng_OM_v11.pdf",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/NAD-D3020-V2-Data-Sheet.pdf"
+  ],
+  "notes": "Class D (Hypex-based) compact integrated with DAC. Ports (manual v11 rear panel): AUX twin RCA line in, PHONO (MM), OPTICAL ×1, COAXIAL ×1, +12 V trigger, SERVICE (firmware only, no USB audio); Bluetooth aptX (not modelled). Outputs: SPEAKERS, PRE-OUT and SUBW OUT are 3.5 mm jacks on the rear (supplied 3.5 mm-to-RCA cables) → connector 'trs' (outputs.1 pre-out, outputs.2 mono sub out with no published Zout/level → null), front 3.5 mm PHONES (outputs.3). BASS EQ switch (+6 dB at 80 Hz). Measured (Hi-Fi News lab report, PM): 50/58 W at <1% THD 8/4 Ω, dynamic 70/140/240/165 W (8/4/2/1 Ω), speaker Zout 0.028–0.1 Ω, pre-out Zout 172–193 Ω, max pre-out 4.5 V, phono max gain +52 dB, phono overload 99 mV, S/N 93.9 dB (Aux re 0 dBV) / 82.1 dB (MM re 5 mV). Rated: 30 W 4/8 Ω at 0.1% THD, clipping >50 W (4 Ω), IHF 60/100/150 W, DF >300, 250 mV for 30 W/4 Ω. Gain is volume-maximum (derived from rated sensitivity), sensitivity stored as rated 0.25 V re 30 W into 4 Ω (powerW stores the measured 1% figures). Headphone Zout 100 Ω rated (high – matters for low-Z headphones). NOT FOUND: phono input impedance (no row in manual/data sheet; HFN gives none), sub-out specs, headphone current, DAC chipset/DR/THD+N (data sheet: '24/192 DAC with 8 channels mixed to 2'). Price devices.csv $599 (HFN £400)."
+}

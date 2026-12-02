@@ -1,0 +1,408 @@
+{
+  "id": "nad-c-389",
+  "name": "C 389",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56200,
+          "inputSensitivityVrms": 0.301,
+          "maxInputVrms": 4.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56200,
+          "inputSensitivityVrms": 0.301,
+          "maxInputVrms": 4.6
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 46000,
+          "inputCapacitancePf": 100,
+          "gainDb": 35.7
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.057,
+          "gainDb": 41.2,
+          "inputSensitivityVrms": 0.301
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 330,
+          "maxOutputVrms": 4.5,
+          "gainDb": 5.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.2,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS Sabre ES9028"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input impedance (R and C) 56.2 kohms + 100 pF' (line input, pre-out); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input sensitivity (for 150 W in 8 ohms) Line In: 301 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input impedance (R and C) 56.2 kohms + 100 pF' (line input, pre-out); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input sensitivity (for 150 W in 8 ohms) Line In: 301 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): rear panel 'PHONO' – Moving Magnet cartridges only; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: 'Moving Magnet phono input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): phono 'Input Impedance (R and C) 46 kohms/100 pF'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same (printed in the 'Input sensitivity' row)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): phono 'Input Impedance (R and C) 46 kohms/100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: phono stage gain relative to the line input = 20·log10(257 mV line / 4.2 mV phono), both 'ref. 500 mV out, Volume maximum' at pre-out (https://iear.be/docs/manual/197947.pdf, C389-OM-EN-V13 - MAY 2023) = 35.7 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'OPTICAL 1-2 / COAXIAL 1-2' digital inputs, 'Supports bit rate/sample rate up to 24 bit/192 kHz'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: two optical, two coaxial (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Continuous output power into 8 ohms and 4 ohms 150 W (ref. 20 Hz-20 kHz at rated THD, both channels driven)'; NB https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier and the 'Preliminary' sheet https://iear.be/docs/spec-sheet/197947.pdf (© 05/22) still say 2×130 W – final manual figure kept",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): continuous power rated into 8 and 4 ohms only; 2 Ω appears only as IHF dynamic power (IHF dynamic 228 W/8 Ω, 440 W/4 Ω, 290 W/2 Ω per manual)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / damping factor; https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Damping factor >140 (ref. 8 ohms, 20Hz to 6.5kHz)' → 8/140 = 0.057 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 150 W/8 Ω → √(150×8) = 34.64 Vrms; rated line-in sensitivity 301 mV for 150 W/8 Ω (https://iear.be/docs/manual/197947.pdf, C389-OM-EN-V13 - MAY 2023) → 20·log10(34.64/0.301) = 41.2 dB (volume maximum)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input sensitivity (for 150 W in 8 ohms) Line In: 301 mV' (line in, speaker out)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): pre-out 'Output impedance Source Z + 330 ohms' – stored the 330 Ω series part; real value adds the source's impedance (volume/buffer), so treat as lower bound",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Maximum voltage output - IHF load >4.5 V (ref. 0.1 % THD)' (lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: line input sensitivity 257 mV for 500 mV pre-out at volume maximum (https://iear.be/docs/manual/197947.pdf, C389-OM-EN-V13 - MAY 2023) → 20·log10(500/257) = 5.8 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): line input, headphone out 'Output impedance 2.2 ohms'; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://iear.be/docs/spec-sheet/197947.pdf: 'ESS Sabre 9028'; https://www.audioholics.com/amplifier-reviews/nad-c-389: ESS Sabre ES9028, 32-bit/384 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://iear.be/docs/manual/197947.pdf",
+    "https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier",
+    "https://iear.be/docs/spec-sheet/197947.pdf",
+    "https://www.audioholics.com/amplifier-reviews/nad-c-389"
+  ],
+  "notes": "Class D 'HybridDigital' integrated with DAC, 2× MDC2 slots. Ports (manual V13 rear panel list): LINE 1-2 IN (RCA), PHONO (MM only), COAXIAL 1-2, OPTICAL 1-2, HDMI eARC (NOT modelled – src/types.ts Connector has no 'hdmi'), Bluetooth aptX HD (not modelled), SERVICE USB = firmware only. Outputs: SPEAKERS (two identical parallel sets, one speaker_out), PRE OUT RCA (outputs.1), SUB OUT 1, 2 (outputs.2/3, no published Zout/level → null), front headphone jack (outputs.4, trs). SOURCE CONFLICT: nadelectronics.com and the 'Preliminary' spec sheet (© 05/22) list 2×130 W, line-in 201 mV for 130 W, DF >150, pre-out 65 mV / Source Z + 320 Ω / >>5 V – identical to the C 399 sheet, i.e. apparently copied. The final owner's manual C389-OM-EN-V13 (May 2023) gives 150 W 8/4 Ω, line-in 301 mV for 150 W (digital 14.65% FS), DF >140, clipping >160 W, IHF 228/440/290 W (8/4/2 Ω – 2 Ω lower than 4 Ω as printed), pre-out sensitivity 257 mV / phono 4.2 mV ref. 500 mV out, Source Z + 330 Ω, >4.5 V, line Zin 56.2 kΩ + 100 pF, digital up to 24/192 (page says 32/384). Manual values stored throughout; checker please confirm against a second copy of the final manual (nadelectronics.com C389-OM-EN). No bench measurement found (Audioholics is a preview; audio.com.pl lab PDF robots-blocked). NOT FOUND: sub-out Zout/max, headphone max voltage/current/gain, DAC DR/THD+N. Phono gain 35.7 dB derived (pre-out referenced, volume max). Price devices.csv $1,999 (Audioholics preview: $1,499 + $549 BluOS-D)."
+}

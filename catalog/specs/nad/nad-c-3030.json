@@ -1,0 +1,240 @@
+{
+  "id": "nad-c-3030",
+  "name": "C 3030",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 46000,
+          "inputCapacitancePf": 100,
+          "gainDb": 53.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.75,
+          "maxInputVrms": 5.7
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 50
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.15,
+          "gainDb": 28.5,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 345,
+          "maxOutputVrms": 5.0,
+          "gainDb": 14.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.2,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: 'PHONO IN (MM)' moving magnet only; https://www.audioholics.com/amplifier-reviews/nad-c-3030-c-3030s: MM phono",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: phono 'Input impedance 46 kohms / 100 pF'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: phono 'Input impedance 46 kohms / 100 pF'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: rated phono sensitivity 1.6 mV for 50 W/8 Ω at volume maximum (https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf) → phono→speaker 20·log10(20.0/0.0016) = 81.9 dB; minus line→speaker 28.5 dB (750 mV for 50 W) = 53.4 dB. High for MM but consistent with the low rated phono overload (>15 mV vs >63 mV on the C 359S, ~12 dB) – assumes the 750 mV figure is also at volume maximum",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: line 'Input impedance 28 kohms + 360 pF'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: LINE IN, SUB-OUT 28 kΩ + 360 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: 'Input sensitivity (50 W in 8 ohms) 750 mV' (LINE IN, SPEAKER OUT block); https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf and https://www.stassen.nl/images/NAD C3030-Full-Specs.pdf same. Volume setting not stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: 'Maximum input signal >5.7 Vrms (0.1 % THD)'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: rear-panel OPTICAL digital input (S/PDIF – PCM); no DSD or sample-rate figures published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: continuous 50 W into 8 and 4 Ω (20 Hz–20 kHz, both channels driven), <0.03% THD 250 mW–50 W; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf, https://www.stassen.nl/images/NAD C3030-Full-Specs.pdf, https://www.audioholics.com/amplifier-reviews/nad-c-3030-c-3030s same; clipping >55 W/8 Ω, >70 W/4 Ω; IHF dynamic 120/250/390 W 8/4/2 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: continuous ratings into 8 and 4 Ω only; 2 Ω appears only as IHF dynamic power",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor >52 (20 Hz–6.5 kHz, 50 W, 8 Ω) (https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf) → Zout = 8/52 = 0.15 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 50 W/8 Ω → √(50×8) = 20.0 Vrms; rated input sensitivity 750 mV (https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier) → 20·log10(20.0/0.75) = 28.5 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: 'Input sensitivity (50 W in 8 ohms) 750 mV' (LINE IN, SPEAKER OUT block); https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf and https://www.stassen.nl/images/NAD C3030-Full-Specs.pdf same. Volume setting not stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: LINE IN, SUB-OUT (analog bypass on) 'Output impedance 345 ohms'; https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: LINE IN, SUB-OUT 'Maximum voltage output >5 V (0.1 % THD)'; https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: LINE IN, SUB-OUT input sensitivity '100 mV (500 mV out, Volume maximum)' (https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf; https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier) → 20·log10(0.5/0.1) = 14.0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: LINE IN, HEADPHONE OUT 'Output impedance 2.2 ohms'; https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier",
+    "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf",
+    "https://www.stassen.nl/images/NAD C3030-Full-Specs.pdf",
+    "https://www.audioholics.com/amplifier-reviews/nad-c-3030-c-3030s"
+  ],
+  "notes": "Non-streaming C 3030 (the BluOS C 3030S is a separate model, not in devices.csv). Ports per owner's manual (OM EN 07): MM phono (RCA), 1× RCA LINE IN, 1× OPTICAL, HDMI eARC (not modelled – no hdmi connector type), Bluetooth (not modelled); outputs: speakers (one pair), SUBW out (outputs.1, bass-managed, optional 80 Hz high-pass on mains), 6.35 mm front headphone. nadelectronics.com also lists a 'pre-out' among outputs, but the manual's rear panel shows only SUBW – not modelled; checker please confirm. No bench measurements found (Audioholics/StereoNET/GoodSound: no lab data). All values rated/derived. Speaker gain 28.5 dB derived from 750 mV for 50 W (volume setting not stated). Phono gain 53.4 dB derived (verify) – unusually high for MM, but the rated phono overload (>15 mV) supports a high-gain stage. Optical input: no sample rate/bit depth published (formats left null). NOT FOUND: DAC chip/figures, headphone max voltage/current. Price: US$1,199 on nadelectronics.com (sold out); Audioholics: C 3030 $1,199, C 3030S $1,499 (Jan 2026)."
+}

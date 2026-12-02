@@ -1,0 +1,55 @@
+{
+  "id": "dali-epikore-11",
+  "name": "Epikore 11",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.74,
+          "sensitivityDb_2_83V_1m": 92.1,
+          "powerHandlingW": 1000
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en/products/epikore/epikore-11/ (Nominal impedance 4 Ω); https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf (Epikore 11: 4 Ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://hifinews.com/node/134302 (Hi-Fi News lab report, also https://hifinews.com/content/dali-epikore-11-loudspeaker-lab-report): impedance modulus min 3.74 Ω @ 805 Hz, max 22.1 Ω @ 48 Hz; min EPDR 1.58 Ω @ 68 Hz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://hifinews.com/node/134302: SPL/1m/2.83V 92.1 dB (1 kHz) / 90.3 dB (mean 500 Hz–8 kHz) / 88.8 dB (IEC); 'significantly higher than DALI's rated 89dB'; rated 89 dB @ 2.83 V/1 m (https://dali-speakers.com/en/products/epikore/epikore-11/; https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended amplifier power 40–1,000 W (https://dali-speakers.com/en/products/epikore/epikore-11/; https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://dali-speakers.com/en/products/epikore/epikore-11/",
+    "https://hifinews.com/node/134302",
+    "https://hifinews.com/content/dali-epikore-11-loudspeaker-lab-report",
+    "https://www.poulissen.nl/sites/default/files/product/bijlagen/DALI%20EPIKORE%2011%20-%20Specificaties.pdf",
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/dali-epikore-11-floor-standing-loudspeaker-review/"
+  ],
+  "notes": "HFN lab (measured): sensitivity 92.1 dB @1 kHz / 90.3 dB mean / 88.8 dB IEC (rated 89 dB; 1 kHz figure stored as in the Epikore 7 record – checker may prefer the 90.3 dB mean, the 1 kHz value sits on a response peak), min impedance 3.74 Ω @805 Hz, max 22.1 Ω @48 Hz, phase −59° @55 Hz/+36° @38 Hz, min EPDR 1.58 Ω @68 Hz (demanding load), LF −6 dB 17 Hz, HF 43.9/36.4 kHz, THD 0.06/0.25/0.3 % @100 Hz/1 kHz/10 kHz (90 dB SPL). Rated: 29 Hz–34 kHz ±3 dB, max SPL 116 dB, 4×8\" woofers + 6½\" midrange + EVO-K hybrid tweeter, 4½-way, crossovers 170/370/3,100/12,500 Hz, amp 40–1,000 W. Price $60,000/pair (devices.csv)."
+}
