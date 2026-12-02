@@ -25,9 +25,9 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf (Specifications: Maximum Output Level (3.54 cm/s RMS 45° CBS STR100 Band 6a and 7a): 370-410 mV – lower bound stored)",
+      "source": "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf (Specifications: 'Maximum Output Level (3.54 cm/s RMS 45° CBS STR100 Band 6a and 7a): 370-410 mV' – lower bound stored; S/N is quoted 'ref maximum output'). Semantics: types.ts LineOut.maxOutputVrms is the device's programme output level for a source (DAC: nominal at 0 dBFS) and the engine's gainStaging uses it as such; for a turntable the reference-groove level is the analogue of that, on the same reference as cartridge outputVoltageMv. Louder grooves can exceed it by several dB, so gain-staging results are conservative; no clipping/overload figure is published",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     }
   },
   "missing_fields": [],
@@ -36,5 +36,5 @@
     "https://rega.co.uk/download/planar-1-plus-manual-2018-web-white.pdf",
     "https://www.rega.co.uk/products/carbon"
   ],
-  "notes": "Planar 1 with factory-fitted Carbon MM and a built-in MM phono stage; the only output is the phono stage's line-level RCA pair (manual: connect to a line-level input, never to an amplifier phono input; supplied phono-phono lead or phono-3.5 mm). No bypass switch or phono-level output mentioned on rega.co.uk or in the manual, so no phono_out port is modelled. Built-in stage (manual, rated): gain 40 dB, input loading 47 kΩ || 220 pF, output impedance 1 kΩ, S/N -75 dB A-wtd ref max output, RIAA ±0.4 dB, 14 Hz-100 kHz. maxOutputVrms 0.37 V is Rega's 'Maximum Output Level' at a 3.54 cm/s reference groove (370-410 mV range, lower bound stored), i.e. nominal output with the Carbon, not a clipping figure – hence status verify and the <0.5 V WARN. Carbon cartridge rated 2.5 mV @ 1 kHz (rega.co.uk/products/carbon; see rega-planar-1-carbon). No overload figure, no bench measurement found."
+  "notes": "Planar 1 with factory-fitted Carbon MM and a built-in MM phono stage; the only output is the phono stage's line-level RCA pair (manual: connect to a line-level input, never to an amplifier phono input; supplied phono-phono lead or phono-3.5 mm). No bypass switch or phono-level output mentioned on rega.co.uk or in the manual, so no phono_out port is modelled. Built-in stage (manual, rated): gain 40 dB, input loading 47 kΩ || 220 pF, output impedance 1 kΩ, S/N -75 dB A-wtd ref max output, RIAA ±0.4 dB, 14 Hz-100 kHz. maxOutputVrms 0.37 V is Rega's 'Maximum Output Level' at a 3.54 cm/s reference groove (370-410 mV range, lower bound stored), i.e. nominal output with the Carbon, not a clipping figure – hence status verify and the <0.5 V WARN. Carbon cartridge rated 2.5 mV @ 1 kHz (rega.co.uk/products/carbon; see rega-planar-1-carbon). No overload figure, no bench measurement found. CHECK 2026-12-02: manual re-read – gain 40 dB, 47 kΩ||220 pF, Zout 1 kΩ, 'Maximum Output Level' 370–410 mV at 3.54 cm/s reference groove, S/N −75 dB ref maximum output; rega.co.uk confirms factory Carbon MM and line-level-only output (twin phono lead; manual: never connect to a phono input). Field semantics OK: Rega itself calls 0.37 V its maximum output level, and per types.ts/engine maxOutputVrms is a source's programme level (like a DAC's 0 dBFS output); it is not a clipping point (peaks on loud records can be several dB higher). Validator WARN (<0.5 V) expected."
 }

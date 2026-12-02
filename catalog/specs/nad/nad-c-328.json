@@ -12,7 +12,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 15000,
-          "inputSensitivityVrms": 1.05
+          "inputSensitivityVrms": 0.26
         }
       },
       {
@@ -22,7 +22,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 15000,
-          "inputSensitivityVrms": 1.05
+          "inputSensitivityVrms": 0.26
         }
       },
       {
@@ -110,8 +110,8 @@
           ],
           "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.12,
-          "gainDb": 25.6,
-          "inputSensitivityVrms": 1.05
+          "gainDb": 37.6,
+          "inputSensitivityVrms": 0.26
         }
       },
       {
@@ -121,7 +121,8 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 200,
-          "maxOutputVrms": null
+          "maxOutputVrms": null,
+          "gainDb": 17
         }
       },
       {
@@ -133,7 +134,7 @@
           "outputImpedanceOhm": 11.6,
           "maxVrms": null,
           "maxCurrentMa": null,
-          "gainDb": 1.2
+          "gainDb": 13.2
         }
       }
     ],
@@ -148,9 +149,10 @@
       "status": "filled"
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; max gain 37.6 dB = ×75.9 (Stereophile 25.6 dB at '0.0dB' + 12 dB at '+12dB', https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/75.9 = 0.26 Vrms; rated 250 mV for 40 W/8 Ω (https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf) agrees",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: line input impedance 15k Ω at low/middle frequencies, 14.4k Ω at 20 kHz",
@@ -158,9 +160,10 @@
       "status": "filled"
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; max gain 37.6 dB = ×75.9 (Stereophile 25.6 dB at '0.0dB' + 12 dB at '+12dB', https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/75.9 = 0.26 Vrms; rated 250 mV for 40 W/8 Ω (https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf) agrees",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.2.cartridgeType": {
       "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier: Phono input MM only; https://www.crutchfield.ca/p_745C328/NAD-C-328.html",
@@ -174,7 +177,7 @@
       "status": "filled"
     },
     "inputs.2.gainDb": {
-      "source": "derived: Stereophile measured phono→speaker max gain 62 dB minus line→speaker 25.6 dB (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) = 36.4 dB; corroborated by rated sensitivities 250 mV line / 3.6 mV phono (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) → 20·log10(250/3.6) = 36.8 dB",
+      "source": "derived: Stereophile measured phono→speaker max gain 62 dB minus line→speaker 25.6 dB (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) = 36.4 dB (both at the same '0.0dB' volume setting, so the difference is volume-independent); corroborated by rated sensitivities 250 mV line / 3.6 mV phono (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) → 20·log10(250/3.6) = 36.8 dB",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -277,14 +280,16 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: 'maximum voltage gain at 1kHz into 8 ohms measured 25.6dB' (volume 0.0 dB); rated analogue gain 37 dB (https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications; https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – 11.4 dB conflict, see notes",
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: line→speaker gain 25.6 dB into 8 Ω measured with the volume at '0.0dB', and 'Increasing the volume setting to \"+12dB\" increased the gain by exactly 12dB from both sets of outputs' → 25.6 + 12 = 37.6 dB at the +12 dB setting; matches rated analogue-in/speaker-out gain 37 dB (https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) and 250 mV for 40 W/8 Ω (→ 37.1 dB). +12 dB not explicitly stated as the volume maximum, but the rated figure corroborates it",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; Stereophile measured max gain 25.6 dB = ×19.05 (https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/19.05 = 1.05 Vrms. Rated: 250 mV for 40 W/8 Ω (https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11) – large conflict, see notes",
+      "source": "derived: rated 50 W/8 Ω (https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier; https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications) → √(50×8) = 20.0 Vrms; max gain 37.6 dB = ×75.9 (Stereophile 25.6 dB at '0.0dB' + 12 dB at '+12dB', https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements) → 20.0/75.9 = 0.26 Vrms; rated 250 mV for 40 W/8 Ω (https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf) agrees",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://nadelectronics.com/products/c-328-hybrid-digital-dac-amplifier: Subwoofer output, output impedance 200 ohms; https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11",
@@ -299,7 +304,7 @@
       "corroborated": true
     },
     "outputs.2.gainDb": {
-      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: max voltage gain 1.2 dB from the headphone terminals",
+      "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier-measurements: headphone gain 1.2 dB at volume '0.0dB'; '+12dB' setting adds exactly 12 dB to both outputs → 13.2 dB",
       "confidence": "measured",
       "status": "filled"
     },
@@ -307,6 +312,12 @@
       "source": "https://stereophile.com/content/nad-c-328-integrated-amplifier: DAC is a Cirrus Logic CS42528 (24/192)",
       "confidence": "rated",
       "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf: 'Gain (analog in/subwoofer out) 17 dB'; https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
@@ -342,7 +353,8 @@
     "https://stereophile.com/content/nad-c-328-integrated-amplifier-specifications",
     "https://stereophile.com/content/nad-c-328-integrated-amplifier",
     "https://www.manualslib.com/manual/1504444/Nad-C-328.html?page=11",
-    "https://www.crutchfield.ca/p_745C328/NAD-C-328.html"
+    "https://www.crutchfield.ca/p_745C328/NAD-C-328.html",
+    "https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf"
   ],
-  "notes": "Class D integrated with DAC. Ports: 2× RCA line (Streaming, TV), MM phono, 2× coax, 2× optical (24/192 PCM), Bluetooth (not modelled); outputs: speakers, mono RCA subwoofer out (outputs.1, fixed 100 Hz low-pass, modelled as line_out; rated gain '17 dB' in manual pairing uncertain, omitted), 6.35 mm headphone. No pre-out. powerW = Stereophile measured 50/56 W (1% THD+N, both ch.); rating 50 W (NAD page/Stereophile spec) vs 40 W (manual). CHECKER: gain conflict – Stereophile measured max gain 25.6 dB (line→speaker) and 62 dB phono, while NAD rates 37 dB analogue / 47 dB digital and 250 mV for 40 W (→37.1 dB); Stereophile also says −6 dBFS just clips into 8 Ω. Measured kept per runbook (gain and derived input sensitivity 1.05 V marked verify) – confirm whether Stereophile's 'volume 0.0 dB' was maximum. Stereophile: DAC resolution >19 bits, S/N 95 dB A-wtd line, 73 dB A-wtd phono, phono overload margin >17 dB. NOT FOUND: dac dynamic range/THD+N figures, sub-out max level, headphone max voltage/current. price: US$849 on nadelectronics.com (devices.csv $799; Stereophile review $549)."
+  "notes": "Class D integrated with DAC. Ports: 2× RCA line (Streaming, TV), MM phono, 2× coax, 2× optical (24/192 PCM), Bluetooth (not modelled); outputs: speakers, mono RCA subwoofer out (outputs.1, fixed 100 Hz low-pass, modelled as line_out; rated gain 17 dB analogue in → sub out), 6.35 mm headphone. No pre-out. powerW = Stereophile measured 50/56 W (1% THD+N, both ch.); rating 50 W (NAD page/Stereophile spec) vs 40 W (manual). Stereophile: DAC resolution >19 bits, S/N 95 dB A-wtd line, 73 dB A-wtd phono, phono overload margin >17 dB. NOT FOUND: dac dynamic range/THD+N figures, sub-out max level, headphone max voltage/current. price: US$849 on nadelectronics.com (devices.csv $799; Stereophile review $549). CHECK 2026-12-02 (fixed): the gain conflict was a volume-setting artefact – Stereophile's 25.6 dB (line) and 1.2 dB (headphone) were measured at the '0.0dB' volume setting, and the review states '+12dB' adds exactly 12 dB → max line→speaker gain 37.6 dB (was 25.6; rated 37 dB), headphone gain 13.2 dB (was 1.2), input sensitivity 0.26 V (was 1.05 V; rated 250 mV for 40 W). Phono stage gain 36.4 dB unchanged (difference at same setting). Re-confirmed: 2× coax + 2× optical + 2× RCA line + MM phono, mono SUBW OUT (fixed 100 Hz LP, 200 Ω, rated 17 dB gain), headphone 11 Ω rated / 11.6 Ω measured, Zout 0.1–0.12 Ω, Zin 15k/45k, 50/56 W at 1% (owner's manual https://www.ambertech.com.au/Documents/brochures/NA-DC328-Owners-Manual.pdf rates 40 W, sub out 17 dB, DF >100). Stereophile review text says one coax – the owner's manual (COAX 1-2) and Crutchfield say two, two kept. Sub-out gain 17 dB added (rated; both manuals list 'Gain: analog in/subwoofer out 17 dB')."
 }

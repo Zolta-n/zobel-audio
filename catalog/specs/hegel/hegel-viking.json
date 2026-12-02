@@ -42,7 +42,6 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 109.8,
       "thdPlusNPct": 0.00013,
       "chipset": "AKM AK4493SEQ"
     }
@@ -67,9 +66,10 @@
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://www.hegel.com/products/cd/viking: 'Output Voltage Analog 2,5V RMS' (one figure for both RCA and XLR fixed outputs). Neither lab states a separate XLR level",
+      "source": "https://www.hegel.com/products/cd/viking: 'Output Voltage Analog 2,5V RMS' (one figure for both fixed outputs; same in owner's manual https://www.manualslib.com/manual/3400678/Hegel-Viking.html); https://audiot.co.uk/p-33564-hegel-viking-reference-cd-player-audio-t.aspx states explicitly 'true balanced XLR outputs ... at a fixed 2.5V RMS level' and 'The RCA output also operates at a fixed 2.5V RMS level'. Neither lab reports a separate XLR level",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.formats": {
       "source": "https://www.hegel.com/products/cd/viking: 'Digital Output 1 BNC true 75 Ohm'; plays '12 cm Redbook CDs' only → PCM",
@@ -87,14 +87,9 @@
       "status": "verify"
     },
     "outputs.2.intrinsicJitterPs": {
-      "source": "https://www.stereophile.com/content/hegel-music-systems-viking-cd-player-measurements: coaxial S/PDIF output jitter average 389 ps (50 Hz–100 kHz) vs 340.5 ps analyzer loopback",
+      "source": "https://www.stereophile.com/content/hegel-music-systems-viking-cd-player-measurements: coaxial S/PDIF output jitter average 389 ps (50 Hz–100 kHz) vs 340.5 ps analyzer loopback. HFN's 116 ps ('Digital jitter (44kHz/16-bit)', 'the intrinsic limit for a 16-bit jitter test ... Hegel's discrete low phase noise clocks', https://hifinews.com/content/hegel-viking-cd-player-lab-report) describes the player's D/A clocking, not the S/PDIF output, so the two figures are not in conflict; HFN does not state the measurement point, so 116 ps is not stored in dac.intrinsicJitterPs",
       "confidence": "measured",
       "status": "filled"
-    },
-    "dac.dynamicRangeDb": {
-      "source": "https://hifinews.com/content/hegel-viking-cd-player-lab-report: A-wtd S/N ratio 109.8 dB (balanced outputs) – used as dynamic-range proxy",
-      "confidence": "measured",
-      "status": "verify"
     },
     "dac.thdPlusNPct": {
       "source": "https://hifinews.com/content/hegel-viking-cd-player-lab-report: distortion 0.00013% at 1 kHz/0 dBFS (0.0009% at −30 dBFS). Rated <0.0015% (https://www.hegel.com/products/cd/viking)",
@@ -108,12 +103,20 @@
       "corroborated": true
     }
   },
-  "missing_fields": [],
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
   "sources": [
     "https://www.hegel.com/products/cd/viking",
     "https://www.stereophile.com/content/hegel-music-systems-viking-cd-player-measurements",
     "https://www.stereophile.com/content/hegel-music-systems-viking-cd-player-specifications",
-    "https://hifinews.com/content/hegel-viking-cd-player-lab-report"
+    "https://hifinews.com/content/hegel-viking-cd-player-lab-report",
+    "https://audiot.co.uk/p-33564-hegel-viking-reference-cd-player-audio-t.aspx",
+    "https://www.manualslib.com/manual/3400678/Hegel-Viking.html"
   ],
-  "notes": "Redbook-only CD player (no digital inputs, no SACD). Outputs: fixed RCA, fixed XLR, BNC 75 Ω S/PDIF out (modelled as connector 'coax'). Measured (Stereophile + HFN): 2.51 Vrms at 0 dBFS, Zout 22 Ω RCA / 44 Ω XLR flat across the band; rated 2.5 Vrms (Hegel) / 2.6 Vrms (Stereophile sidebar). XLR level not measured separately – rated 2.5 V stored, status verify. dac: HFN A-wtd S/N 109.8 dB used as DR proxy; distortion 0.00013% (1 kHz/0 dBFS) is HFN's THD figure (rated <0.0015%). S/PDIF jitter: Stereophile 389 ps (loopback 340.5 ps), HFN 116 ps (different method) – Stereophile figure stored. Frequency response +0.01/−0.22 dB 20 Hz–20 kHz (HFN), minimum-phase filter. Stereophile spec sidebar price $5000 (csv $5,500)."
+  "notes": "Redbook-only CD player (no digital inputs, no SACD). Outputs: fixed RCA, fixed XLR, BNC 75 Ω S/PDIF out (modelled as connector 'coax'). Measured (Stereophile + HFN): 2.51 Vrms at 0 dBFS, Zout 22 Ω RCA / 44 Ω XLR flat across the band; rated 2.5 Vrms (Hegel) / 2.6 Vrms (Stereophile sidebar). XLR level not measured separately – rated 2.5 V stored, status verify. dac: HFN A-wtd S/N 109.8 dB used as DR proxy; distortion 0.00013% (1 kHz/0 dBFS) is HFN's THD figure (rated <0.0015%). S/PDIF jitter: Stereophile 389 ps (loopback 340.5 ps), HFN 116 ps (different method) – Stereophile figure stored. Frequency response +0.01/−0.22 dB 20 Hz–20 kHz (HFN), minimum-phase filter. Stereophile spec sidebar price $5000 (csv $5,500). CHECK 2026-12-02 (fixed): dac.dynamicRangeDb 109.8 removed → null – it was HFN's A-wtd S/N (balanced outputs), not a dynamic-range measurement; no lab or Hegel figure for dynamic range exists (HFN's '110dB dynamic range' refers to low-level linearity range), and on 16-bit CD playback the real dynamic range is bounded near 96–98 dB anyway. XLR 2.5 V now corroborated by Audio T's per-connector wording (status filled). Jitter: Stereophile 389 ps is the S/PDIF output (analyser loopback 340.5 ps); HFN 116 ps refers to the player's own clocks/D/A – different measurement points, no conflict. dac.thdPlusNPct 0.00013% is HFN's 1 kHz/0 dBFS distortion figure (THD, as in other HFN-based records). Other values (2.51 V, 22/44 Ω, AK4493SEQ, BNC out, RCA+XLR) re-confirmed."
 }

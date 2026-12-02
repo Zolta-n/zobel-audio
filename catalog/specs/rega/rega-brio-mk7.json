@@ -210,9 +210,9 @@
       "status": "verify"
     },
     "outputs.0.gainDb": {
-      "source": "derived: V = √(50 W × 8 Ω) = 20.0 Vrms; line sensitivity 0.21 Vrms (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) → 20·log10(20.0/0.21) = 39.6 dB. Manual labels the sensitivity 'for 72W into 8Ω' (likely copy from Elex); if so gain would be 20·log10(24.0/0.21) = 41.2 dB",
+      "source": "derived: V = √(50 W × 8 Ω) = 20.0 Vrms; line sensitivity 0.21 Vrms (https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf) → 20·log10(20.0/0.21) = 39.6 dB. The MK7 manual's headings 'Input sensitivity (for 72W into 8Ω)' and 'Bandwidth (at 80W into 8Ω)' are template text from the Elex (Elex MK4 manual uses the same heading for its own 164 mV); the previous Brio manual (https://www.manualslib.com/manual/2302778/Rega-Brio.html?page=5) gives the identical 2.1 mV / 210 mV figures 'for rated output level' = 50 W into 8 Ω, so 50 W is the reference",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
       "source": "https://www.rega.co.uk/download/Brio_MK7_-_User_Manual_Multilingual_-_Ver_2.pdf: line inputs 210 mV",
@@ -285,7 +285,8 @@
     "https://audiot.co.uk/p-33074-Brio-MK7.aspx",
     "https://www.sevenoakssoundandvision.co.uk/p-790369-rega-brio-mk7-amplifier.aspx",
     "https://www.whathifi.com/hi-fi/stereo-amplifiers/rega-brio-mk7",
-    "https://hifi.de/test/rega-brio-mk7-test-233908"
+    "https://hifi.de/test/rega-brio-mk7-test-233908",
+    "https://www.manualslib.com/manual/2302778/Rega-Brio.html?page=5"
   ],
-  "notes": "Inputs: 1× MM phono (RCA), 3× line (RCA), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB); 3.5 mm headphone jack (109 Ω source; rated 1.8 V/32 Ω, 2.6 V/54 Ω, 5.9 V/300 Ω, 8 V no load). No pre-out. Power 50 W/8 Ω, 72 W/4 Ω (Rega site + manual); Sevenoaks spec table and hifi.de print '73 W into 6 Ω' – conflict, Rega's own figure kept. Manual labels line/phono sensitivity 'for 72W into 8Ω' (inconsistent with 50 W rating) – gain derived from 50 W (39.6 dB), status verify. No damping factor published → outputImpedanceOhm null. THD+N 0.005% (A-wtd, 1 kHz, line) only; DAC chip not named ('Rega designed'), so no dac section. No bench measurements found: Stereophile pages are for older Brio generations; Audio (PL) lab PDF robots-blocked; The Ear review PDF on rega.co.uk not tried (subjective)."
+  "notes": "Inputs: 1× MM phono (RCA), 3× line (RCA), isolated coax S/PDIF + Toslink (PCM 32–192 kHz, 16–24 bit, no DSD, no USB); 3.5 mm headphone jack (109 Ω source; rated 1.8 V/32 Ω, 2.6 V/54 Ω, 5.9 V/300 Ω, 8 V no load). No pre-out. Power 50 W/8 Ω, 72 W/4 Ω (Rega site + manual); Sevenoaks spec table and hifi.de print '73 W into 6 Ω' – conflict, Rega's own figure kept. Manual labels line/phono sensitivity 'for 72W into 8Ω' (inconsistent with 50 W rating) – gain derived from 50 W (39.6 dB), status verify. No damping factor published → outputImpedanceOhm null. THD+N 0.005% (A-wtd, 1 kHz, line) only; DAC chip not named ('Rega designed'), so no dac section. No bench measurements found: Stereophile pages are for older Brio generations; Audio (PL) lab PDF robots-blocked; The Ear review PDF on rega.co.uk not tried (subjective). CHECK 2026-12-02: manual + rega.co.uk re-read (50 W/8, 72 W/4 Ω; MM 2.1 mV 47k||220 pF; line 210 mV 47k ×3; HP 109 Ω, 8 V/5.9 V/2.6 V/1.8 V; coax+opt 32–192 kHz 16–24 bit). Gain reference settled: the '72W into 8Ω' sensitivity heading (and 'Bandwidth at 80W into 8Ω') is Elex template text; the previous Brio manual lists the same 2.1 mV/210 mV for rated output (50 W/8 Ω) → 39.6 dB kept, verify cleared. hifi.de body text also says 72 W at 4 Ω (its spec box '73 W/6 Ω' is the outlier). Audio (PL) lab PDF still robots-blocked."
 }
