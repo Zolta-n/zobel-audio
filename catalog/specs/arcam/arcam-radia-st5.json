@@ -1,0 +1,129 @@
+{
+  "id": "arcam-radia-st5",
+  "name": "Radia ST5",
+  "category": "source",
+  "manufacturer": "Arcam",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 47,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.007,
+      "intrinsicJitterPs": 20,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: Analog Outputs 'Output Impedance 47Ω unbalanced'; https://audiot.co.uk/p-31855-arcam-radia-st5-high-resolution-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: 'Output level (fixed) 2.0V rms' (variable mode also available); https://audiot.co.uk/p-31855-arcam-radia-st5-high-resolution-music-streamer-audio-t.aspx: 'Fixed analogue-output level: 2.0V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: 'Signal/Noise Ratio (Awtd) 115dB' (reference level not stated); https://audiot.co.uk/p-31855-arcam-radia-st5-high-resolution-music-streamer-audio-t.aspx same – S/N used as DR proxy",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: 'Harmonic Distortion (1kHz) < 0.007%' – THD, not THD+N, upper bound; https://audiot.co.uk/p-31855-arcam-radia-st5-high-resolution-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: 'Jitter RMS < 20 psec' (upper bound)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf: 'Digital to Analog Converter ESS ES9018K2M'; https://www.arcam.co.uk/product,streamers,st5.htm: 'ESS ES9018 high resolution DAC'; https://www.whathifi.com/reviews/arcam-st5: 'an ESS ES9018 DAC chip'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/product,streamers,st5.htm; https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf: hi-res media 'Supported samples rates (kHz): 44.1, 48, 88.2, 96, 176.4, 192', 'Bit depth: 16, 24' (playback, device-wide – no per-output rate published; https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf same). Applied to the S/PDIF outs; DSD128 playback is not stated to be output as DoP → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://WWW.ARCAM.CO.UK/ugc/tor/ST5/English Owner's Manual/ARCAM ST5 Owner's Manual EN V3.pdf",
+    "https://www.arcam.co.uk/product,streamers,st5.htm",
+    "https://www.arcam.co.uk/ugc/tor/ST5/ST5%20Specification%20Sheet/ARCAM_ST5_Spec_Sheet_V5.pdf",
+    "https://audiot.co.uk/p-31855-arcam-radia-st5-high-resolution-music-streamer-audio-t.aspx",
+    "https://www.whathifi.com/reviews/arcam-st5"
+  ],
+  "notes": "Compact streamer with internal DAC (MQA decoder; Output Type menu: Analogue or Digital with full/partial MQA decoding – digital outs disabled by default and force fixed volume). Ports (Arcam page/spec sheet/manual): outputs.0 RCA analogue (fixed 2.0 V or variable), outputs.1 coax, outputs.2 optical S/PDIF; USB 2.0 (storage), Ethernet, Wi-Fi 802.11b/g/n not modelled; no headphone out, no inputs. All values rated, from the owner's manual spec table (corroborated by Audio T copy): ES9018K2M, 2.0 Vrms fixed, Zout 47 Ω, S/N 115 dB A-wtd (stored as DR proxy), THD <0.007% at 1 kHz, jitter <20 ps, FR 10 Hz–20 kHz ±0.05 dB, 12 W. Formats: PCM up to 24/192, DSD128, MQA. S/PDIF outputs: device-wide 24/192 applied (status verify). No bench measurements found (no HFN/Stereophile/ASR/SoundStage! lab for the ST5; Sound & Vision A25+ST5 review robots-blocked). Note: S/N 115 dB and THD 0.007% are oddly far apart (−83 dB) – rated figures as published."
+}

@@ -1,0 +1,222 @@
+{
+  "id": "bluesound-vault-2i",
+  "name": "VAULT 2i",
+  "category": "source",
+  "manufacturer": "Bluesound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 110,
+      "thdPlusNPct": 0.005
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.bluesound.com/products/vault: native sampling rates '32 - 192 kHz', bit depths '16, 24' (Toslink half of the Toslink/3.5 mm combo input); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/vault: 'Native Sampling Rates 32 - 192 kHz' – device-wide figure, not split per interface (Toslink half of the Toslink/3.5 mm combo input); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/vault: 'Bit Depths 16, 24' – device-wide figure; https://iear.be/docs/spec-sheet/192359.pdf '16 - 24'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.bluesound.com/products/vault: native sampling rates '32 - 192 kHz', bit depths '16, 24' (coax RCA output); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/vault: 'Native Sampling Rates 32 - 192 kHz' – device-wide figure, not split per interface (coax RCA output); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/vault: 'Bit Depths 16, 24' – device-wide figure; https://iear.be/docs/spec-sheet/192359.pdf '16 - 24'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://www.bluesound.com/products/vault: native sampling rates '32 - 192 kHz', bit depths '16, 24' (Toslink output); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/vault: 'Native Sampling Rates 32 - 192 kHz' – device-wide figure, not split per interface (Toslink output); https://iear.be/docs/spec-sheet/192359.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/vault: 'Bit Depths 16, 24' – device-wide figure; https://iear.be/docs/spec-sheet/192359.pdf '16 - 24'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://iear.be/docs/spec-sheet/192359.pdf: 'Signal-to-Noise Ratio: - 110dBA' – S/N used as dynamic-range proxy (reference not stated); https://www.bluesound.com/products/vault lists '110dBA' (mislabelled in the THD+N row)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://iear.be/docs/spec-sheet/192359.pdf: 'Distortion: THD+N, 0.005%' (level/frequency not stated); https://www.bluesound.com/products/vault 'Distortion 0.005%'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.bluesound.com/products/vault",
+    "https://iear.be/docs/spec-sheet/192359.pdf"
+  ],
+  "notes": "VAULT 2i (Generation 2i, ~2018; spec sheet print code 18-022) – still the current VAULT on bluesound.com at CA$2,599 (= devices.csv); no newer generation found. Model number not published on the pages opened (N130 unconfirmed). Streamer + CD ripper + 2 TB library. Ports per bluesound.com / spec sheet: combo Toslink/3.5 mm input (inputs.0 optical, inputs.1 3.5 mm analogue), 2× USB-A (FAT32 storage, not modelled), Ethernet, aptX HD Bluetooth 5.0, IR; outputs: RCA stereo with FIXED option (outputs.0), RCA subwoofer (outputs.1), coax (outputs.2), Toslink (outputs.3), 3.5 mm headphone (outputs.4), 12 V trigger. All values rated: DAC '32-Bit, 192kHz' (chip not named – dac.chipset omitted), S/N 110 dBA (stored as DR proxy), THD+N 0.005%, frequency response 20 Hz–20 kHz ±0.3 dB, 50 kHz -3 dB, native 32–192 kHz / 16–24 bit (no DSD listed). bluesound.com mislabels '110dBA' in its THD+N row; spec sheet has the correct split. No bench measurement found (domain searches of Stereophile/HFN/ASR/SoundStage! found none; SoundStage! Simplifi (soundstagesimplifi.com equipment-reviews/69) and Hi-Fi Choice reviews surfaced but were not opened – checker may look for a lab link there). NOT FOUND: line-out level and output impedance (main and sub), analogue input impedance/sensitivity, all headphone data. Thin record – checker may prefer needs_review if no further data turns up."
+}

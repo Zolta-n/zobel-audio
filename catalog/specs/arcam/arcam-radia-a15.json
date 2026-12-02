@@ -1,0 +1,337 @@
+{
+  "id": "arcam-radia-a15",
+  "name": "Radia A15+",
+  "category": "integrated",
+  "manufacturer": "Arcam",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 120
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 5,
+          "maxCurrentMa": 78,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 195
+            },
+            {
+              "ohm": 300,
+              "mw": 83
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.3.cartridgeType": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: 'Phono MM input'; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf (A5+/A15+/A25+ manual): phono input for MM cartridges only; https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx: moving-coil not supported",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: phono MM input impedance 47kΩ + 100pF; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: phono MM input impedance 47kΩ + 100pF; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: coaxial and optical sample rates 44.1, 48, 88.2, 96, 176.4, 192 kHz; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: sample rates up to 192 kHz, bit depths 16/24; 2× coaxial + 1× optical per https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx (manual names three digital inputs 'Digital 1–3', https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf); stereo PCM only, no DSD (https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: continuous power 2 channels driven, 0.5% THD: 80 W into 8 Ω (20 Hz–20 kHz), 120 W into 4 Ω (1 kHz); https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf and https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf same; https://www.audioholics.com/amplifier-reviews/arcam-radia-integrated-amp same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: continuous power rated into 8 and 4 Ω only; https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx: speaker terminals marked 4–16 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: headphone maximum output level (RMS) 2.5 V into 32 Ω / 5 V into 300 Ω, load range 16 Ω–2 kΩ; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf same – 5 V is the voltage INTO 300 Ω (open-circuit maximum not published)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived lower bound: https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: headphone maximum output level (RMS) 2.5 V into 32 Ω / 5 V into 300 Ω, load range 16 Ω–2 kΩ; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf same → 2.5 V / 32 Ω = 78 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "derived: https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: headphone maximum output level (RMS) 2.5 V into 32 Ω / 5 V into 300 Ω, load range 16 Ω–2 kΩ; https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf same → 2.5²/32 = 195 mW (32 Ω), 5²/300 = 83 mW (300 Ω)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf: DAC ES9018K2M; https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx: ESS Sabre ES9018K2M; https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf: ESS ES9018",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.arcam.co.uk/ugc/tor/A15Plus/Specification%20Sheet/ARCAM_A15Plus_Spec_Sheet_V2.pdf",
+    "https://www.auditorium.de/media/f3/01/59/1759757417/auditorium-arcam-a25--2B-vollverstaerker-213593-bedienungsanleitung.pdf",
+    "https://www.arcam.co.uk/ugc/tor/A25Plus/Francais%20Manuel%20d'utilisation/ARCAM%20A5P_A15P_A25P%20OM%20FR%20V1.pdf",
+    "https://audiot.co.uk/p-33573-arcam-a15-integrated-amplifier-with-hdmi-earc-audio-t.aspx",
+    "https://www.audioadvice.com/blogs/expert-advice/arcam-radia-plus-series-overview",
+    "https://www.audioholics.com/amplifier-reviews/arcam-radia-integrated-amp"
+  ],
+  "notes": "Class AB integrated with MM phono, DAC (ES9018K2M) and Bluetooth 5.4 (aptX Lossless, Snapdragon Sound, LE Audio/Auracast TX+RX – not modelled). Ports: inputs.0–2 RCA line (Analogue 1–3; Zin and sensitivity not published), inputs.3 MM phono (47 kΩ/100 pF), inputs.4–5 coax, inputs.6 optical; HDMI eARC/ARC (stereo PCM, ≤192 kHz) not modelled (no connector type). Outputs: speakers (one pair), outputs.1 variable RCA pre-out (no level/Zout published; no dedicated sub out), outputs.2 front 3.5 mm headphone (2.5 V/32 Ω, 5 V/300 Ω, 16 Ω–2 kΩ; Zout not published). Service USB-A (updates only), IR, Radia control, 12 V trigger not modelled. Rated: 80 W/8 Ω (20 Hz–20 kHz) and 120 W/4 Ω (1 kHz), 0.5% THD, both channels; THD 0.002% at 80% power; analogue S/N 106 dB A-wtd (ref. 50 W, 1 V input – a reference condition, NOT an input sensitivity); phono S/N 80 dB A-wtd (ref. 50 W, 5 mV); digital S/N 109 dB A-wtd (ref. 50 W, 0 dBFS; not stored as dynamic range). Arcam publishes no damping factor, input sensitivity, line input impedance, phono gain, pre-out or headphone output impedance for the Radia+ range (spec sheet, multi-language owner's manual). Bit-depth cells in the manual's table are not clearly assigned per model; 24-bit for coax/optical taken from Audio T's per-input listing. No bench test of the A5+/A15+ or their non-plus predecessors found (searched Stereophile, SoundStage!, HFN, ASR, Audioholics – only the A25 was measured). Audio Advice: A5+ refined PSU/layout, A15+ reworked transformer, ratings unchanged. FOR THE CHECKER: speaker gainDb/outputImpedanceOhm, line Zin/sensitivity, phono gain, pre-out and HP Zout all null – fill only from a bench test of the plus model (or decide whether the predecessor A25 data may be used). Port counts (2 coax + 1 optical) come from Audio T retailer pages; Arcam's own docs only say 'Digital 1–3'."
+}

@@ -1,0 +1,127 @@
+{
+  "id": "bluesound-node-nano",
+  "name": "NODE NANO",
+  "category": "source",
+  "manufacturer": "Bluesound",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "thdPlusNPct": 0.0007,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "outputs.1.formats": {
+      "source": "https://www.bluesound.com/products/node-nano: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (coax RCA output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (coax RCA output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://www.bluesound.com/products/node-nano: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (Toslink output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (Toslink output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Signal-to-Noise Ratio: -118 dB' – S/N used as dynamic-range proxy (weighting/reference not stated); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.bluesound.com/products/node-nano: 'Distortion: THD+N, 0.0007%' (level/frequency not stated); https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.bluesound.com/products/node-nano: 'DAC: ESS ES9039Q2M'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf same; https://www.soundstagesimplifi.com/index.php/equipment-reviews/268-bluesound-node-nano-streamer 'ESS ES9039Q2M Sabre DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.bluesound.com/products/node-nano",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/NODE NANO N030 Data Sheet.pdf",
+    "https://www.bluesound.com/blogs/news/bluesound-introduces-three-new-node-wireless-hi-res-music-streamers-with-class-leading-performance",
+    "https://www.soundstagesimplifi.com/index.php/equipment-reviews/268-bluesound-node-nano-streamer"
+  ],
+  "notes": "NODE NANO, version N030, launched 20 Aug 2024 (Bluesound news: US$299 / CA$399; bluesound.com now CA$499 = devices.csv) – current, first generation. No audio inputs at all (Bluesound: 'only includes digital/analog outputs'); USB-A is storage / 'USB Audio 2.0' digital out (not modelled), Ethernet, Wi-Fi 5, Bluetooth aptX Adaptive two-way, IR in, 12 V trigger, powered by USB-C 5 V/2 A. Outputs: outputs.0 RCA stereo (variable/fixed), outputs.1 coax, outputs.2 Toslink; subwoofer and headphones wireless only (PULSE SUB+, Bluetooth) – not modelled. All values rated (bluesound.com + N030 data sheet): ES9039Q2M, THD+N 0.0007%, S/N 118 dB (stored as DR proxy, conditions unstated), up to 24/192, DSD256 'via future BluOS update' (not stored). Device-wide 24/192 applied to both S/PDIF outs. No bench measurement found (SoundStage! Simplifi review is listening-only and links no lab page; areadvd/What Hi-Fi/T3 listening only; Polish Audio magazine PDF audio.com.pl/files/bqw/3309 likely has lab data but robots-blocked). NOT FOUND: RCA output level and output impedance."
+}

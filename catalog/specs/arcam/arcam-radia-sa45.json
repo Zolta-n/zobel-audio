@@ -1,0 +1,409 @@
+{
+  "id": "arcam-radia-sa45",
+  "name": "Radia SA45",
+  "category": "integrated",
+  "manufacturer": "Arcam",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 198
+            },
+            {
+              "ohm": 4,
+              "watts": 323
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.053,
+          "gainDb": 32.3,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 96,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0014,
+      "intrinsicJitterPs": 5,
+      "chipset": "ESS ES9027SPRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 180 W/8 Ω (https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf) → √(180×8) = 37.95 Vrms; measured overall gain +32.3 dB = ×41.2 (Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'the sensible +32.3dB overall gain') → 37.95/41.2 = 0.92 Vrms. HFN does not state which input was used (assumed RCA line); Arcam publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 180 W/8 Ω (https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf) → √(180×8) = 37.95 Vrms; measured overall gain +32.3 dB = ×41.2 (Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'the sensible +32.3dB overall gain') → 37.95/41.2 = 0.92 Vrms. HFN does not state which input was used (assumed RCA line); Arcam publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 180 W/8 Ω (https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf) → √(180×8) = 37.95 Vrms; measured overall gain +32.3 dB = ×41.2 (Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'the sensible +32.3dB overall gain') → 37.95/41.2 = 0.92 Vrms. HFN does not state which input was used (assumed RCA line); Arcam publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.formats": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.formats": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: 'Supported Digital input Bit depth: 16, 24', 'Supported Digital input sample rates (kHz): Up to 192 kHz' (device-wide, not split per input); https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: 'PCM up to 24-bit/192kHz' for the physical digital inputs; DSD not stated for S/PDIF inputs → pcm only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://www.arcam.co.uk/sa45: 'Phono Inputs: MM and MC'; https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: separate MM and MC inputs, both stereo RCA; Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'separate MM and MC phono inputs' with no loading options",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://www.arcam.co.uk/sa45: 'Phono Inputs: MM and MC'; https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: separate MM and MC inputs, both stereo RCA; Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'separate MM and MC phono inputs' with no loading options",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): spec box 'Power output (<1% THD, 8/4ohm) 198W / 323W'; dynamic (<1% THD, 8/4/2/1 Ω) 255/475/805/745 W. Rated 180 W/8 Ω (2ch, 20 Hz–20 kHz, 0.5% THD) and 300 W/4 Ω (2ch, 1 kHz, 0.5% THD) (https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf; https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf: continuous power rated into 8 and 4 Ω only; https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier: binding posts for '4-to-16-ohm loads'. HFN dynamic 805 W/2 Ω, 745 W/1 Ω (not a continuous rating)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): spec box 'Output imp. (20Hz–20kHz, Pre/Amp) 96ohm / 0.19-0.053ohm'; lab text '0.02-0.05ohm output impedance (20Hz-20kHz)'. The two disagree (box '0.19' is probably a typo for 0.019); 0.053 Ω upper bound stored. Arcam publishes no damping factor",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'the sensible +32.3dB overall gain'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 180 W/8 Ω (https://www.arcam.co.uk/sa45; https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf) → √(180×8) = 37.95 Vrms; measured overall gain +32.3 dB = ×41.2 (Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'the sensible +32.3dB overall gain') → 37.95/41.2 = 0.92 Vrms. HFN does not state which input was used (assumed RCA line); Arcam publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'Output imp. (20Hz–20kHz, Pre/Amp) 96ohm' – HFN does not say whether RCA or XLR pre-out was measured; assigned to RCA",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'Distortion (DAC, 0dBFs/Amp, 10W) 0.0002-0.0014%' – THD over 20 Hz–20 kHz at 0 dBFS, worst case stored; not strictly THD+N at 1 kHz",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'Digital jitter (48kHz / 96kHz) <5psec / 5psec'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "Hi-Fi News lab report (Paul Miller) reprinted at https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf and https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f (original https://www.hifinews.com/content/arcam-sa45-streaming-amplifier-lab-report refused by WebFetch): 'ESS ES9027SPro DAC'; Arcam only says 'Hyperstream iV DAC topology from ESS, in a balanced configuration' (https://www.arcam.co.uk/sa45)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "gainDb"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
+  "sources": [
+    "https://manuals.plus/m/66020a839c25520f700c87fcdc8f542aa3488a4f971c50a39d1d9fd5fc61c36d.pdf",
+    "https://manuals.plus/m/5c47f961fe7a9eadcfefe7eaa86ed12c0f016097061efd0e5c5bcf1935e6e39f",
+    "https://www.arcam.co.uk/sa45",
+    "https://arcam.co.uk/ugc/tor/SA45/English%20Owner's%20Manual/ARCAM%20SA45%20OM%20EN%20V2.pdf",
+    "https://soundstagesimplifi.com/index.php/equipment-reviews/304-arcam-radia-sa45-streaming-integrated-amplifier",
+    "https://audiot.co.uk/p-32364-arcam-sa45-all-in-one-streaming-amplifier-arcam-audio-t.aspx",
+    "https://hifi.de/test/arcam-radia-sa45-test-256100"
+  ],
+  "notes": "Class G streaming integrated (Radia series flagship), Dirac Live, ESS ES9027SPRO DAC (HFN). Ports per Arcam page/owner's manual/SoundStage! Simplifi: inputs.0–2 RCA line (AN1–AN3), inputs.3 XLR balanced line, inputs.4 MM phono, inputs.5 MC phono (separate RCA pairs, no loading options), inputs.6–7 coax, inputs.8–9 optical; HDMI eARC, USB-A (storage), Ethernet/Wi-Fi, Bluetooth 5.4 two-way (aptX/Auracast) not modelled. Outputs: speakers (one pair), outputs.1 RCA pre-out, outputs.2 XLR pre-out. NOT modelled (no electrical data): SUB1/SUB2 unbalanced + balanced sub outs; coax + optical digital OUTPUTS shown in the owner's manual rear-panel list (not mentioned by HFN/SoundStage!) – checker should confirm and add digital_out ports if real. No wired headphone socket per owner's manual, Audio T ('Wired headphone output: Not provided') and HFN; hifi.de's data box lists '1x Kopfhörer (3,5 mm)' – conflicting, not modelled. Measured (HFN lab, via manuals.plus reprints of the HFN review): 198/323 W <1% THD 8/4 Ω (stored), dynamic 255/475/805/745 W 8/4/2/1 Ω, gain +32.3 dB, Zout amp 0.02–0.05 Ω (text) vs '0.19-0.053' (spec box), pre Zout 96 Ω, amp S/N 96.1 dB A-wtd re 0 dBW, DAC S/N 111.4 dB A-wtd (not stored as dynamic range, as in nad-c-3050), jitter <5 ps, DAC distortion 0.0002–0.0014%, FR −0.17 dB at 20 kHz/−6.05 dB at 100 kHz, 54 W idle. Rated (Arcam): 180 W/8 Ω 20 Hz–20 kHz and 300 W/4 Ω 1 kHz (0.5% THD), THD 0.002% (80% power), S/N 106 dB analogue (ref 50 W, 1 V in – implies ~1 V-class sensitivity, consistent with derived 0.92 V), 110 dB digital, digital in 16/24-bit up to 192 kHz, streaming up to 32/384 and DSD256 (HFN says DSD512), 1000 W max consumption. NOT FOUND: line/XLR input impedance, XLR sensitivity, phono gain/impedance/capacitance, pre-out levels, XLR pre-out Zout. SoundStage! Audio-Electronics Lab measurements exist (soundstagenetwork.com id=3043, linked from the Simplifi review) but the fetch was refused this run – checker should use it to fill Zin, phono and pre-out figures and to confirm gain/Zout. Original hifinews.com lab report and arcam.co.uk spec sheet PDFs refused (client_error). Price £4,499 (devices.csv); Stereophile/hifi.de cite $4,999/€4,999."
+}

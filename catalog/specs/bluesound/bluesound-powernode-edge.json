@@ -1,0 +1,169 @@
+{
+  "id": "bluesound-powernode-edge",
+  "name": "POWERNODE EDGE",
+  "category": "integrated",
+  "manufacturer": "Bluesound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7700,
+          "inputSensitivityVrms": 0.915
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 48
+            },
+            {
+              "ohm": 4,
+              "watts": 80
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0028,
+          "gainDb": 25.8,
+          "inputSensitivityVrms": 0.915
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": null,
+          "gainDb": 8.3
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 101.9,
+      "thdPlusNPct": 0.0045
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.bluesound.com/products/powernode-edge: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (mini-TOSLINK half of the optical/3.5 mm combo jack); https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/products/powernode-edge: 'Native Sampling Rates: up to 192 kHz' – device-wide figure; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf same. SoundStage! (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article) found the 24/192 response identical to 24/96 (-3 dB just past 30 kHz), 'suggesting resampling to 96kHz' – input accepts 192 kHz, internal processing likely 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.bluesound.com/products/powernode-edge: 'Bit Depth: 16-24' – device-wide figure; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: line input impedance 7.7k Ω (both channels), 1/8\" TRS analogue input; not published by Bluesound",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: input sensitivity for rated power (40 W/8 Ω) at maximum volume 0.915 Vrms (L) / 0.910 Vrms (R) – higher (L) value stored; consistent with measured gain 25.8 dB (√(40×8)=17.9 V / 19.5 = 0.915 V). SoundStage! notes 2 Vrms input caused sporadic ADC noise, so tests used 1.7 Vrms",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: at 1% THD+N, both channels driven, 48 W/8 Ω and 80 W/4 Ω (IHF burst also 48/80 W; continuous dynamic test clamped by protection at ~53 W/4 Ω); rated 40 W x 2 (8 Ω), IHF dynamic 50 W/8 Ω, 80 W/4 Ω (https://www.bluesound.com/products/powernode-edge; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.bluesound.com/products/powernode-edge: 'Minimum impedance 4 Ohms'; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: SoundStage! damping factor 4834 (L) / 2860 (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article) → 8 / 2860 = 0.0028 Ω (worse channel). DF varies with frequency: ~330 at 20 kHz (→ 0.024 Ω) to ~8000 at 3 kHz (L)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: gain at maximum volume 25.8 dB (L) / 25.9 dB (R), analogue 1/8\" input → speaker out, 8 Ω. Volume is digital (analogue input is digitised), range -51 to +26 dB",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: 0.915 Vrms (L) / 0.910 Vrms (R) for rated 40 W/8 Ω at maximum volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: subwoofer output impedance 220 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: subwoofer output gain 8.3 dB (line input → sub out, maximum volume; 120 Hz crossover, 18 dB/oct)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: dynamic range, A-weighted, 24/96 digital input 102.1 dB (L) / 101.9 dB (R) – lower stored; measured at the speaker terminals (whole DirectDigital amp chain). 16/44.1: 95.4/95.6 dB. Rated S/N 91 dBA (https://www.bluesound.com/products/powernode-edge; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf); measured S/N 97.1 dB A-wtd re 40 W",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article: THD+N A-weighted via 24/96 digital input <0.0045% (L) / <0.0035% (R), 1 kHz – SoundStage! spec comparison lists this as 1 W/8 Ω, i.e. NOT near full scale; worse channel stored. Rated THD+N 0.008% (1 kHz, 1 W, 8 Ω, A-wtd per SoundStage! table; https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf '0.008%')",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=2948%3Abluesound-powernode-edge-integrated-amplifier-measurements&option=com_content&view=article",
+    "https://www.bluesound.com/products/powernode-edge",
+    "https://www.audioadvisor.com/content/pdf/Bluesound_POWERNODE_EDGE_Data_Sheet.pdf",
+    "https://www.soundstagesimplifi.com/index.php/equipment-reviews/237-bluesound-powernode-edge-streaming-integrated-amplifier",
+    "https://www.bluesound.com/blogs/news/bluesound-announces-the-powernode-edge"
+  ],
+  "notes": "POWERNODE EDGE, version N230 (data sheet; retail SKUs N230BLKUNV/N230WHTUNV), launched 2020 and still current on bluesound.com (CA$999, matches devices.csv). Compact Class D 'DirectDigital' streaming amp. Ports per bluesound.com / data sheet: one combo jack (mini-TOSLINK optical = inputs.0, 3.5 mm stereo analogue = inputs.1), HDMI eARC, USB-A (FAT32 storage), Ethernet, Wi-Fi, Bluetooth two-way, IR – HDMI/USB-A/network not modelled. Outputs: 5-way binding posts (outputs.0), RCA subwoofer out (outputs.1; also wireless to PULSE SUB+). No wired headphone jack (Bluetooth headphones only) – not modelled. No digital outputs. Measured by SoundStage! Audio-Electronics Lab (APx555, July 2023): 48/80 W @1% THD+N into 8/4 Ω, gain 25.8 dB at max volume, line Zin 7.7 kΩ, sensitivity 0.915 V, DF 4834/2860 (L/R; ~330 at 20 kHz), S/N 97.1 dB A-wtd re 40 W, DR 102 dB (24/96), THD+N <0.0045%, sub-out Zout 220 Ω / gain 8.3 dB, clipping no-load 21 Vrms, DC offset -32/-147 mV, crosstalk -92 dB. Analogue input is digitised (ADC); volume, tone and bass management digital. Rated: 40 W x 2 / 8 Ω, IHF dynamic 50 W/8 Ω, 80 W/4 Ω, min 4 Ω, THD+N 0.008%, S/N 91 dBA, up to 24/192, DSD256 (bluesound.com). dac fields are whole-chain speaker-terminal measurements (THD+N at 1 W, not near FS). NOT FOUND: sub-out maximum level. CHECKER: right-channel DC offset -147 mV is high (SoundStage! figure, please re-read); the SoundStage! page could be fetched only via the URL form surfaced by a domain-restricted WebSearch (the &id=2948:… form from the Simplifi review timed out)."
+}

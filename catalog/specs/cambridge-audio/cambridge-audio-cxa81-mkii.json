@@ -1,0 +1,420 @@
+{
+  "id": "cambridge-audio-cxa81-mkii",
+  "name": "CXA81 Mk II",
+  "category": "integrated",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 43000,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 43000,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 43000,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 43000,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 120
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.073,
+          "gainDb": 36.7,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'CXA81/CXA81 Mk II: Input A1 (balanced) 50 kOhm'; same in retailer copy of the CXA61/CXA81/CXA81 Mk II spec sheet (https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf). Stereophile measured 100 kΩ balanced ('the specified 50k ohms per phase') on the Mk I (https://stereophile.com/content/cambridge-audio-cxa81-integrated-amplifier-measurements) – rated per-phase figure stored (conservative)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'CXA81/CXA81 Mk II: ... Input A1-A4 (unbalanced) 43 kOhm'; https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same (Mk I measured 41 kΩ by Stereophile)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 370mV RMS'; https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same. Mk I measured 40 dB RCA→speaker gain (Stereophile) would mean ~0.25 V – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 43 kOhm' (A2); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 370mV RMS' (A2); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 43 kOhm' (A3); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 370mV RMS' (A3); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 43 kOhm' (A4); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 370mV RMS' (A4); https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'S/PDIF coaxial: 16/24bit 32-192kHz PCM only'; manual 'Coax SPDIF: 16/24-bit 32-192kHz' (https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii). One coax input per What Hi-Fi Mk II spec box (https://www.whathifi.com/hi-fi/stereo-amplifiers/cambridge-audio-cxa81-mkii)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'S/PDIF coaxial: 16/24bit 32-192kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'S/PDIF coaxial: 16/24bit 32-192kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii 'TOSLINK: 16/24-bit 32-96kHz'. Two optical inputs per What Hi-Fi Mk II spec box (https://www.whathifi.com/hi-fi/stereo-amplifiers/cambridge-audio-cxa81-mkii) and Mk I page (https://www.cambridgeaudio.com/row/en/products/hi-fi/cx-series-2/cxa81?page=2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same (Stereophile found Mk I optical locking to 192 kHz – rated limit stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only' (second optical input); https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'TOSLINK optical: 16/24bit 32-96kHz PCM only'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'USB: audio profile 1.0/2.0 (default 2.0), up to 24-bit 384kHz PCM, up to DSD256 or DoP256'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii 'USB Audio Class 2: Up to 24-bit 384kHz (asynchronous) and up to DSD-256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'up to 24-bit 384kHz PCM' (USB Audio Class 2); https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'up to 24-bit 384kHz PCM'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.dsdMaxRateMhz": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'up to DSD256 or DoP256' → DSD256 = 11.3 MHz; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii 'up to DSD-256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.usbMode": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'USB Audio Class 1: Up to 24-bit 96kHz (asynchronous)', 'USB Audio Class 2: Up to 24-bit 384kHz (asynchronous)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: '80W RMS into 8 Ohms, 120W RMS into 4 Ohms'; https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii 'CXA81/CXA81 Mk II' same. Mk I measured 89/128 W @1% THD+N (Stereophile) – not stored, see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: power rated into 8 and 4 Ω ('120W RMS into 4 Ohms'); no 2 Ω rating published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>110 at 1kHz' (https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii; https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf) → 8/110 = 0.073 Ω (upper bound at 1 kHz). Mk I measured 0.115 Ω incl. 6 ft cable (Stereophile)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 80 W/8 Ω → √(80×8) = 25.30 Vrms; rated sensitivity 370 mV (https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii) → 20·log10(25.30/0.37) = 36.7 dB. Mk I measured 40 dB RCA→speaker, 31 dB XLR→speaker at max volume (https://stereophile.com/content/cambridge-audio-cxa81-integrated-amplifier-measurements) – disagrees by 3.3 dB, see notes",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii: 'Input A1-A4 (unbalanced) 370mV RMS'; https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii: 'DAC: ESS Sabre ES9018K2M'; manual 'CXA81 Mk II: ES9018K2M' (https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii); Mk I used ES9016K2M (https://www.cambridgeaudio.com/row/de/blogs/raising-the-standard)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx-series/cxa81-mkii",
+    "https://www.cambridgeaudio.com/row/en/manuals/cxa618181-mk-ii",
+    "https://www.poulissen.nl/sites/default/files/product/bijlagen/Cambridge%20Audio%20CXA81%20Mk%20II%20-%20Specificaties_compressed.pdf",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/cambridge-audio-cxa81-mkii",
+    "https://www.soundandvision.com/content/cambridge-audio-previews-upgraded-cxa81-mk-ii-integrated-amp",
+    "https://www.cambridgeaudio.com/row/de/blogs/raising-the-standard",
+    "https://www.cambridgeaudio.com/row/en/products/hi-fi/cx-series-2/cxa81?page=2",
+    "https://stereophile.com/content/cambridge-audio-cxa81-integrated-amplifier-measurements"
+  ],
+  "notes": "Class AB 80/120 W integrated with DAC (ES9018K2M, Mk I: ES9016K2M), no phono stage. All stored values are RATED/derived for the Mk II: no Mk II bench test found (no ASR review of CXA81 or Mk II found by domain search – only a forum request thread; no HFN/SoundStage!/Stereophile Mk II lab report located). Mk I measurements (Stereophile) are NOT stored because Cambridge says the Mk II has 'ten major component changes' plus layout improvements in addition to the DAC change (CA blog 'Raising the standard'; Sound & Vision: amp circuitry 'retuned', ten new parts) – although the joint CXA61/81/81 Mk II spec sheet gives identical power, sensitivity, Zin, DF, THD and S/N for Mk I and Mk II. Mk I measured (Stereophile, for reference): 89/128 W @1% THD+N 8/4 Ω, gain 40 dB RCA / 31 dB XLR → speaker, pre-out 9.2 dB, HP 18.6 dB (XLR) / ~24.6 dB (RCA), Zin 41 kΩ RCA / 100 kΩ XLR, speaker Zout 0.115–0.16 Ω incl. cable, pre-out Zout 48–77 Ω, HP Zout 33 Ω, S/N 80.1 dB A-wtd re 2.83 V, DAC ~19 bits, optical/coax locked to 192 kHz, USB to 705.6 kHz. Ports: inputs.0 XLR balanced (A1), inputs.1–4 RCA A1–A4, inputs.5 coax, inputs.6–7 Toslink, inputs.8 USB-B (UAC1 24/96 or UAC2 24/384 + DSD256, async); Bluetooth 4.2 aptX HD receiver not modelled. Outputs: speaker A+B (one port), outputs.1 RCA pre-out (full-range, no LPF), outputs.2 RCA sub out, outputs.3 3.5 mm headphone (8–600 Ω recommended; mutes speakers/pre/sub). Rated: THD <0.002% 1 kHz / <0.02% 20 Hz–20 kHz at 80% power, S/N >93 dB re 1 W, >105 dB re full power, response <5 Hz–60 kHz ±1 dB, DF >110 @1 kHz. NOT FOUND: XLR sensitivity, pre-out/sub-out level and Zout, all headphone figures, DAC DR/THD+N. FOR THE CHECKER: rated 370 mV for 80 W (36.7 dB) vs Mk I measured 40 dB RCA gain (→ ~0.25 V) – derived 36.7 dB stored; XLR input impedance stored as rated 50 kΩ (Stereophile reads this as per phase, 100 kΩ differential); optical rated 96 kHz though Mk I locked to 192 kHz. A Mk II bench test would upgrade this record."
+}
