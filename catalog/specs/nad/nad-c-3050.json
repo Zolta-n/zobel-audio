@@ -22,7 +22,7 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
+          "inputImpedanceOhm": 50000,
           "inputSensitivityVrms": 0.99
         }
       },
@@ -146,9 +146,10 @@
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: rated 100 W/8 Ω → 28.28 Vrms; HFN measured gain via Main In +29.1 dB = ×28.5 (https://www.hifinews.com/node/133257) → 28.28/28.5 = 0.99 Vrms",
+      "source": "derived: rated 100 W/8 Ω → 28.28 Vrms; HFN measured gain via Main In +29.1 dB = ×28.5 (https://www.hifinews.com/node/133257) → 28.28/28.5 = 0.99 Vrms; corroborated by Stereophile power-amplifier voltage gain 29 dB into 8 Ω (https://stereophile.com/content/nad-c-3050-le-bluos-streaming-integrated-amplifier-measurements). NAD's 540 mV for 100 W/8 Ω is listed in the manual's Power Amplifier (Main In) section, i.e. it is the rating for this input (would need 34.4 dB – disagrees with both bench gains)",
       "confidence": "derived",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.2.cartridgeType": {
       "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/10/C3050-LE-OM-ENG-v06FE.pdf: PHONO IN for moving magnet cartridges only; https://nadelectronics.com/collections/current-products/products/c-3050-stereophonic-amplifier (MM phono input)",
@@ -270,14 +271,14 @@
       "source": "https://www.hifinews.com/node/133257: DAC TI PCM5242, linear phase filter; NAD: '32-bit/384kHz differential DAC' (https://nadelectronics.com/collections/current-products/products/c-3050-stereophonic-amplifier)",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-c-3050-le-bluos-streaming-integrated-amplifier-measurements: 'power amplifier input impedance 50k ohms at 20Hz and 1kHz, 26k ohms at 20kHz' (Main In); NAD publishes no Main In impedance (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/10/C3050-LE-OM-ENG-v06FE.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputImpedanceOhm"
-    },
     {
       "portType": "outputs",
       "index": 2,
@@ -318,5 +319,5 @@
     "https://stereophile.com/content/nad-c-3050-le-bluos-streaming-integrated-amplifier-page-2",
     "https://www.ecoustics.com/products/nad-c-3050-integrated-amplifier/"
   ],
-  "notes": "Hybrid Digital (Class D) integrated, retro styling. Bench data are from the C 3050 LE (Stereophile, HFN), which is the same amplifier sold with the MDC2 BluOS-D module pre-installed; the standard C 3050 shares the LE's published spec sheet value-for-value (NAD product page vs LE owner's manual) and takes the MDC2 BluOS-D as an optional extra (BluOS streaming, Dirac Live ≤500 Hz, Bluetooth aptX HD two-way; ecoustics: module $599). Ports: inputs.0 RCA Line In, inputs.1 RCA Main In (power-amp direct, impedance not published), inputs.2 MM phono, inputs.3 coax, inputs.4 optical; HDMI eARC (TV audio) and USB-A (mass storage/Dirac mic) not modelled (no connector type), Ethernet/Wi-Fi/Bluetooth via module not modelled. Outputs: speaker A/B (one speaker_out port – both pairs share the same amp), outputs.1 RCA pre-out, outputs.2 SUBW out (low-pass up to 80 Hz, no electrical data published), outputs.3 6.35 mm headphone. Measured (Stereophile): 106/155 W @1% into 8/4 Ω, line gain 29 dB / pre 0.07 dB / HP 4.2 dB at max volume, Zin 27k/45k, pre Zout 433 Ω, HP Zout 11 Ω (rated 2.2 Ω), S/N 77.4 dB A-wtd re 2.83 V, DAC resolution 18–19 bits, phono overload margin 19.3 dB. HFN: 120/200 W <1% THD, Zout 0.035–0.039 Ω, digital S/N 108.1 dB A-wtd (re 0 dBFS; not stored as dynamic range), jitter ~10–15 ps, PCM5242 DAC. Rated: 100 W into 8/4 Ω, IHF dynamic 180/250/300 W 8/4/2 Ω, peak current >20 A, line 28 kΩ/360 pF, 270 mV/540 mV sensitivity, phono 46 kΩ/100 pF, 5.5 mV, max in >80 mV, HP 2.2 Ω. NOT FOUND: Main In impedance, sub-out Zout/level, headphone max voltage/current (Stereophile: 3.45 V at 0 dBFS, not a clipping figure), DAC DR/THD+N. Price: $1,899 on nadelectronics.com (marked sold out; devices.csv 'from $1,899'); ecoustics cites USD $1,299 at Crutchfield; Stereophile LE review $1,972. FOR THE CHECKER: rated 540 mV for 100 W/8 Ω conflicts with both measured gains (29/28.6 dB → ~1.0 V) – derived 1.0 V stored; rated pre-out gain (5.3 dB) vs measured 0.07 dB likewise; powerW uses Stereophile 106/155 W, HFN found 120/200 W; maxBitDepth 24 is from the manual's BluOS audio spec, not a per-input statement."
+  "notes": "Hybrid Digital (Class D) integrated, retro styling. Bench data are from the C 3050 LE (Stereophile, HFN), which is the same amplifier sold with the MDC2 BluOS-D module pre-installed; the standard C 3050 shares the LE's published spec sheet value-for-value (NAD product page vs LE owner's manual) and takes the MDC2 BluOS-D as an optional extra (BluOS streaming, Dirac Live ≤500 Hz, Bluetooth aptX HD two-way; ecoustics: module $599). Ports: inputs.0 RCA Line In, inputs.1 RCA Main In (power-amp direct; impedance not published by NAD, 50 kΩ measured by Stereophile), inputs.2 MM phono, inputs.3 coax, inputs.4 optical; HDMI eARC (TV audio) and USB-A (mass storage/Dirac mic) not modelled (no connector type), Ethernet/Wi-Fi/Bluetooth via module not modelled. Outputs: speaker A/B (one speaker_out port – both pairs share the same amp), outputs.1 RCA pre-out, outputs.2 SUBW out (low-pass up to 80 Hz, no electrical data published), outputs.3 6.35 mm headphone. Measured (Stereophile): 106/155 W @1% into 8/4 Ω, line gain 29 dB / pre 0.07 dB / HP 4.2 dB at max volume, Zin 27k/45k, pre Zout 433 Ω, HP Zout 11 Ω (rated 2.2 Ω), S/N 77.4 dB A-wtd re 2.83 V, DAC resolution 18–19 bits, phono overload margin 19.3 dB. HFN: 120/200 W <1% THD, Zout 0.035–0.039 Ω, digital S/N 108.1 dB A-wtd (re 0 dBFS; not stored as dynamic range), jitter ~10–15 ps, PCM5242 DAC. Rated: 100 W into 8/4 Ω, IHF dynamic 180/250/300 W 8/4/2 Ω, peak current >20 A, line 28 kΩ/360 pF, 270 mV/540 mV sensitivity, phono 46 kΩ/100 pF, 5.5 mV, max in >80 mV, HP 2.2 Ω. NOT FOUND: sub-out Zout/level, headphone max voltage/current (Stereophile: 3.45 V at 0 dBFS, not a clipping figure), DAC DR/THD+N. Price: $1,899 on nadelectronics.com (marked sold out; devices.csv 'from $1,899'); ecoustics cites USD $1,299 at Crutchfield; Stereophile LE review $1,972. FOR THE CHECKER: rated 540 mV for 100 W/8 Ω conflicts with both measured gains (29/28.6 dB → ~1.0 V) – derived 1.0 V stored; rated pre-out gain (5.3 dB) vs measured 0.07 dB likewise; powerW uses Stereophile 106/155 W, HFN found 120/200 W; maxBitDepth 24 is from the manual's BluOS audio spec, not a per-input statement. CHECK 2026-12-03: all values re-verified against Stereophile measurements, HFN node/133257, NAD product page and LE owner's manual. Fixed: Main In (inputs.1) impedance null → 50 kΩ measured (Stereophile 'power amplifier input impedance 50k ohms at 20Hz and 1kHz, 26k at 20kHz' – had been missed). Clarified: NAD's 540 mV/100 W rating belongs to the manual's Power Amplifier (Main In) section, not the line input; derived ~1.0 V sensitivities kept (measured 29 dB gain both via line and power-amp input)."
 }

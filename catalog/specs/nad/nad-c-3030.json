@@ -14,7 +14,7 @@
           "cartridgeType": "mm",
           "inputImpedanceOhm": 46000,
           "inputCapacitancePf": 100,
-          "gainDb": 53.4
+          "gainDb": null
         }
       },
       {
@@ -88,7 +88,10 @@
           "maxCurrentMa": null
         }
       }
-    ]
+    ],
+    "dac": {
+      "chipset": "Texas Instruments PCM5242"
+    }
   },
   "field_meta": {
     "inputs.0.cartridgeType": {
@@ -108,11 +111,6 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
-    },
-    "inputs.0.gainDb": {
-      "source": "derived: rated phono sensitivity 1.6 mV for 50 W/8 Ω at volume maximum (https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf) → phono→speaker 20·log10(20.0/0.0016) = 81.9 dB; minus line→speaker 28.5 dB (750 mV for 50 W) = 53.4 dB. High for MM but consistent with the low rated phono overload (>15 mV vs >63 mV on the C 359S, ~12 dB) – assumes the 750 mV figure is also at volume maximum",
-      "confidence": "derived",
-      "status": "verify"
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier: line 'Input impedance 28 kohms + 360 pF'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf: LINE IN, SUB-OUT 28 kΩ + 360 pF",
@@ -191,9 +189,19 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.soundstageaccess.com/index.php/equipment-reviews/1381-nad-c-3030-integrated-amplifier: 'Same exact DAC chip: the Texas Instruments PCM5242' (as in the C 3050)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "gainDb"
+    },
     {
       "portType": "inputs",
       "index": 2,
@@ -217,11 +225,6 @@
     {
       "portType": "dac",
       "index": 0,
-      "field": "chipset"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
       "field": "dynamicRangeDb"
     },
     {
@@ -234,7 +237,8 @@
     "https://nadelectronics.com/collections/current-products/products/c-3030-integrated-amplifier",
     "https://gibbyselectronicsupermarket.ca/cdn/shop/files/NAD_C3030_OM_EN_07.pdf",
     "https://www.stassen.nl/images/NAD C3030-Full-Specs.pdf",
-    "https://www.audioholics.com/amplifier-reviews/nad-c-3030-c-3030s"
+    "https://www.audioholics.com/amplifier-reviews/nad-c-3030-c-3030s",
+    "https://www.soundstageaccess.com/index.php/equipment-reviews/1381-nad-c-3030-integrated-amplifier"
   ],
-  "notes": "Non-streaming C 3030 (the BluOS C 3030S is a separate model, not in devices.csv). Ports per owner's manual (OM EN 07): MM phono (RCA), 1× RCA LINE IN, 1× OPTICAL, HDMI eARC (not modelled – no hdmi connector type), Bluetooth (not modelled); outputs: speakers (one pair), SUBW out (outputs.1, bass-managed, optional 80 Hz high-pass on mains), 6.35 mm front headphone. nadelectronics.com also lists a 'pre-out' among outputs, but the manual's rear panel shows only SUBW – not modelled; checker please confirm. No bench measurements found (Audioholics/StereoNET/GoodSound: no lab data). All values rated/derived. Speaker gain 28.5 dB derived from 750 mV for 50 W (volume setting not stated). Phono gain 53.4 dB derived (verify) – unusually high for MM, but the rated phono overload (>15 mV) supports a high-gain stage. Optical input: no sample rate/bit depth published (formats left null). NOT FOUND: DAC chip/figures, headphone max voltage/current. Price: US$1,199 on nadelectronics.com (sold out); Audioholics: C 3030 $1,199, C 3030S $1,499 (Jan 2026)."
+  "notes": "Non-streaming C 3030 (the BluOS C 3030S is a separate model, not in devices.csv). Ports per owner's manual (OM EN 07): MM phono (RCA), 1× RCA LINE IN, 1× OPTICAL, HDMI eARC (not modelled – no hdmi connector type), Bluetooth (not modelled); outputs: speakers (one pair), SUBW out (outputs.1, bass-managed, optional 80 Hz high-pass on mains), 6.35 mm front headphone. nadelectronics.com also lists a 'pre-out' among outputs, but the manual's rear panel shows only SUBW – not modelled; checker please confirm. No bench measurements found (Audioholics/StereoNET/GoodSound: no lab data). All values rated/derived. Speaker gain 28.5 dB derived from 750 mV for 50 W (volume setting not stated). Optical input: no sample rate/bit depth published (formats left null). NOT FOUND: DAC figures, headphone max voltage/current. Price: US$1,199 on nadelectronics.com (sold out); Audioholics: C 3030 $1,199, C 3030S $1,499 (Jan 2026). CHECK 2026-12-03: all rated values re-confirmed against the NAD page, OM EN 07 and the Stassen spec PDF. Phono gain (was 53.4 dB derived) set to null: NAD's phono sensitivity reads '1.6 mV (20 Hz 50W out, Volume maximum)' in all three sources. If that is a 20 Hz test tone, RIAA adds ~19.3 dB vs 1 kHz → ~14.7 mV at 1 kHz → stage gain ≈34.2 dB (and full power at ~15 mV matches the '>15 mVrms at 1 kHz' max-input figure); if '20 Hz' is a truncated band (20 Hz–20 kHz) the 1 kHz figure gives 53.4 dB. 19 dB ambiguity, no bench measurement exists (SoundStage! Access review 1381 has no lab page) – needs_review. Added DAC chip TI PCM5242 (SoundStage! Access review). No pre-out confirmed: manual rear panel has SUBW only (NAD web table calls it 'Pre-Out')."
 }

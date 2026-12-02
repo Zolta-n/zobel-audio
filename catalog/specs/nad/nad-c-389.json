@@ -13,7 +13,7 @@
           "kind": "line_in",
           "inputImpedanceOhm": 56200,
           "inputSensitivityVrms": 0.301,
-          "maxInputVrms": 4.6
+          "maxInputVrms": 2.35
         }
       },
       {
@@ -24,7 +24,7 @@
           "kind": "line_in",
           "inputImpedanceOhm": 56200,
           "inputSensitivityVrms": 0.301,
-          "maxInputVrms": 4.6
+          "maxInputVrms": 2.35
         }
       },
       {
@@ -177,10 +177,9 @@
       "status": "filled"
     },
     "inputs.0.maxInputVrms": {
-      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023), LINE INPUT, PRE-OUT block: 'Maximum input signal >2.35 Vrms (ref. 0.1 % THD)' (lower bound). Checker 2026-12-03: earlier value 4.6 Vrms does not appear anywhere in this manual (it is the C 379/C 399 figure)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): 'Input impedance (R and C) 56.2 kohms + 100 pF' (line input, pre-out); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
@@ -194,10 +193,9 @@
       "status": "filled"
     },
     "inputs.1.maxInputVrms": {
-      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): line input 'Maximum input signal >4.6 Vrms (ref. 0.1 % THD)' (lower bound); https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier same",
+      "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023), LINE INPUT, PRE-OUT block: 'Maximum input signal >2.35 Vrms (ref. 0.1 % THD)' (lower bound). Checker 2026-12-03: earlier value 4.6 Vrms does not appear anywhere in this manual (it is the C 379/C 399 figure)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "inputs.2.cartridgeType": {
       "source": "https://iear.be/docs/manual/197947.pdf (C389-OM-EN-V13 - MAY 2023): rear panel 'PHONO' – Moving Magnet cartridges only; https://nadelectronics.com/collections/current-products/products/c-389-hybrid-digital-dac-amplifier: 'Moving Magnet phono input'",
@@ -404,5 +402,5 @@
     "https://iear.be/docs/spec-sheet/197947.pdf",
     "https://www.audioholics.com/amplifier-reviews/nad-c-389"
   ],
-  "notes": "Class D 'HybridDigital' integrated with DAC, 2× MDC2 slots. Ports (manual V13 rear panel list): LINE 1-2 IN (RCA), PHONO (MM only), COAXIAL 1-2, OPTICAL 1-2, HDMI eARC (NOT modelled – src/types.ts Connector has no 'hdmi'), Bluetooth aptX HD (not modelled), SERVICE USB = firmware only. Outputs: SPEAKERS (two identical parallel sets, one speaker_out), PRE OUT RCA (outputs.1), SUB OUT 1, 2 (outputs.2/3, no published Zout/level → null), front headphone jack (outputs.4, trs). SOURCE CONFLICT: nadelectronics.com and the 'Preliminary' spec sheet (© 05/22) list 2×130 W, line-in 201 mV for 130 W, DF >150, pre-out 65 mV / Source Z + 320 Ω / >>5 V – identical to the C 399 sheet, i.e. apparently copied. The final owner's manual C389-OM-EN-V13 (May 2023) gives 150 W 8/4 Ω, line-in 301 mV for 150 W (digital 14.65% FS), DF >140, clipping >160 W, IHF 228/440/290 W (8/4/2 Ω – 2 Ω lower than 4 Ω as printed), pre-out sensitivity 257 mV / phono 4.2 mV ref. 500 mV out, Source Z + 330 Ω, >4.5 V, line Zin 56.2 kΩ + 100 pF, digital up to 24/192 (page says 32/384). Manual values stored throughout; checker please confirm against a second copy of the final manual (nadelectronics.com C389-OM-EN). No bench measurement found (Audioholics is a preview; audio.com.pl lab PDF robots-blocked). NOT FOUND: sub-out Zout/max, headphone max voltage/current/gain, DAC DR/THD+N. Phono gain 35.7 dB derived (pre-out referenced, volume max). Price devices.csv $1,999 (Audioholics preview: $1,499 + $549 BluOS-D)."
+  "notes": "Class D 'HybridDigital' integrated with DAC, 2× MDC2 slots. Ports (manual V13 rear panel list): LINE 1-2 IN (RCA), PHONO (MM only), COAXIAL 1-2, OPTICAL 1-2, HDMI eARC (NOT modelled – src/types.ts Connector has no 'hdmi'), Bluetooth aptX HD (not modelled), SERVICE USB = firmware only. Outputs: SPEAKERS (two identical parallel sets, one speaker_out), PRE OUT RCA (outputs.1), SUB OUT 1, 2 (outputs.2/3, no published Zout/level → null), front headphone jack (outputs.4, trs). SOURCE CONFLICT: nadelectronics.com and the 'Preliminary' spec sheet (© 05/22) list 2×130 W, line-in 201 mV for 130 W, DF >150, pre-out 65 mV / Source Z + 320 Ω / >>5 V – identical to the C 399 sheet, i.e. apparently copied. The final owner's manual C389-OM-EN-V13 (May 2023) gives 150 W 8/4 Ω, line-in 301 mV for 150 W (digital 14.65% FS), DF >140, clipping >160 W, IHF 228/440/290 W (8/4/2 Ω – 2 Ω lower than 4 Ω as printed), pre-out sensitivity 257 mV / phono 4.2 mV ref. 500 mV out, Source Z + 330 Ω, >4.5 V, line Zin 56.2 kΩ + 100 pF, digital up to 24/192 (page says 32/384). Manual values stored throughout; checker please confirm against a second copy of the final manual (nadelectronics.com C389-OM-EN). No bench measurement found (Audioholics is a preview; audio.com.pl lab PDF robots-blocked). NOT FOUND: sub-out Zout/max, headphone max voltage/current/gain, DAC DR/THD+N. Phono gain 35.7 dB derived (pre-out referenced, volume max). Price devices.csv $1,999 (Audioholics preview: $1,499 + $549 BluOS-D). CHECK 2026-12-03: line maxInputVrms corrected 4.6 → 2.35 Vrms (final manual V13 line/pre-out block reads '>2.35 Vrms'; 4.6 V was the C 379/C 399 figure; corroborated flag removed). Re-confirmed in manual V13: 150 W 8/4 Ω, 301 mV for 150 W, DF >140, 257 mV / 4.2 mV ref. 500 mV out, 46 kΩ/100 pF phono, Source Z + 330 Ω, >4.5 V out, 56.2 kΩ, headphone 2.2 Ω, 24/192. Manual also lists phono max input >38.8 mV (not stored) and a stray 'IHF dynamic power 8 ohms: 145 W' in the phono block. Preliminary sheet (iear.be spec-sheet) confirmed 130 W / 201 mV / DF >150 / ES9028 – chipset kept. nadelectronics.com page could not be re-opened this run."
 }

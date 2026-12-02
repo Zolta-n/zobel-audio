@@ -131,7 +131,7 @@
       "status": "filled"
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Input sensitivity (for 100W in 8 ohms) Line In: 377 mV'; NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) says 456 mV – conflict, manual (OM-03) kept",
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Input sensitivity (for 100W in 8 ohms) Line In: 377 mV'; NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) says 456 mV – conflict, manual (OM-03) kept; German manual OM GER 02 (https://www.hifi-regler.de/fm/products/nad/downloads/m10-v3-om-ger-02.pdf) also 377 mV; Worldwide Stereo copy of the web table 456 mV",
       "confidence": "rated",
       "status": "verify"
     },
@@ -171,9 +171,10 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Rated output power into 8 ohms 100W' and 'into 4 ohms 200W' (20 Hz–20 kHz at rated THD, both channels driven); clipping >123 W/8 Ω, >236 W/4 Ω; IHF dynamic 160/300 W 8/4 Ω. NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) and Audioholics (https://www.audioholics.com/amplifier-reviews/nad-m10-v3) state '>100W' into 8 and 4 ohms – 4 Ω figure conflicts, manual kept",
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Rated output power into 8 ohms 100W' and 'into 4 ohms 200W' (20 Hz–20 kHz at rated THD, both channels driven); clipping >123 W/8 Ω, >236 W/4 Ω; IHF dynamic 160/300 W 8/4 Ω. NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) and Audioholics (https://www.audioholics.com/amplifier-reviews/nad-m10-v3) state '>100W' into 8 and 4 ohms – 4 Ω figure conflicts, manual kept – CHECK 2026-12-03: German manual OM GER 02 (https://www.hifi-regler.de/fm/products/nad/downloads/m10-v3-om-ger-02.pdf) also states 200 W/4 Ω; the web '>100W into 8 and 4 ohms' is a floor, not a contradiction, and both manual and web clipping figures (>236/>230 W at 4 Ω) support 200 W",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
       "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: continuous ratings into 8 and 4 Ω only",
@@ -191,7 +192,7 @@
       "status": "verify"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Input sensitivity (for 100W in 8 ohms) Line In: 377 mV'; NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) says 456 mV – conflict, manual (OM-03) kept",
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf: 'Input sensitivity (for 100W in 8 ohms) Line In: 377 mV'; NAD web page (https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier) says 456 mV – conflict, manual (OM-03) kept; German manual OM GER 02 (https://www.hifi-regler.de/fm/products/nad/downloads/m10-v3-om-ger-02.pdf) also 377 mV; Worldwide Stereo copy of the web table 456 mV",
       "confidence": "rated",
       "status": "verify"
     },
@@ -257,7 +258,8 @@
     "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/08/M10-V3-ENG-OM-03.pdf",
     "https://nadelectronics.com/collections/current-products/products/m10-v3-bluos-streaming-amplifier",
     "https://www.audioholics.com/amplifier-reviews/nad-m10-v3",
-    "https://www.areadvd.de/tests/test-ultrakompakter-streaming-verstaerker-nad-m10-v3-kraft-klangkultur-und-vollausstattung/3/"
+    "https://www.areadvd.de/tests/test-ultrakompakter-streaming-verstaerker-nad-m10-v3-kraft-klangkultur-und-vollausstattung/3/",
+    "https://www.hifi-regler.de/fm/products/nad/downloads/m10-v3-om-ger-02.pdf"
   ],
-  "notes": "Streaming integrated (Class D, BluOS, Dirac Live). V3 differs from M10/M10 V2 (new ESS DAC, added MM phono) – the Stereophile/HFN/ASR/audioXpress measurements of the original M10 are NOT used. Ports per owner's manual OM-03: MM phono (RCA), 1× RCA LINE IN, 1× coax, 1× optical, HDMI eARC (not modelled – no hdmi connector type), USB-A (media storage, not a DAC input – not modelled), LAN, Wi-Fi, Bluetooth aptX HD; outputs: speakers, PRE OUT RCA (outputs.1), SUBW OUT 1 and 2 (outputs.2/3, 600 Ω, 5 V max). No wired headphone jack (Bluetooth headphone mode only). No bench measurements of the V3 found (Audioholics, areadvd.de, hifireport: listening only). All values rated/derived. CONFLICTS (manual OM-03 vs nadelectronics.com page): 4 Ω power 200 W vs '>100W into 8 and 4 ohms'; line sensitivity 377 vs 456 mV; DF >174 vs >190; S/N >82 vs >85.1 dB; clipping 123/236 vs 130/230 W – manual kept, gain/power marked verify. Phono: 46 kΩ/100 pF, 4.5 mV for 2 V at PRE OUT (volume setting not stated), max input <27 mV (sic) – phono stage gain not derivable (line→pre-out gain unpublished) → null. NOT FOUND: line input impedance, pre-out impedance/max level, phono gain, DAC DR/THD+N. Price: US$3,199 on nadelectronics.com (sold out; devices.csv $2,999; Audioholics MSRP $2,500). B&H spec page could not be fetched (permission timeout)."
+  "notes": "Streaming integrated (Class D, BluOS, Dirac Live). V3 differs from M10/M10 V2 (new ESS DAC, added MM phono) – the Stereophile/HFN/ASR/audioXpress measurements of the original M10 are NOT used. Ports per owner's manual OM-03: MM phono (RCA), 1× RCA LINE IN, 1× coax, 1× optical, HDMI eARC (not modelled – no hdmi connector type), USB-A (media storage, not a DAC input – not modelled), LAN, Wi-Fi, Bluetooth aptX HD; outputs: speakers, PRE OUT RCA (outputs.1), SUBW OUT 1 and 2 (outputs.2/3, 600 Ω, 5 V max). No wired headphone jack (Bluetooth headphone mode only). No bench measurements of the V3 found (Audioholics, areadvd.de, hifireport: listening only). All values rated/derived. CONFLICTS (manual OM-03 vs nadelectronics.com page): 4 Ω power 200 W vs '>100W into 8 and 4 ohms'; line sensitivity 377 vs 456 mV; DF >174 vs >190; S/N >82 vs >85.1 dB; clipping 123/236 vs 130/230 W – manual kept, gain/power marked verify. Phono: 46 kΩ/100 pF, 4.5 mV for 2 V at PRE OUT (volume setting not stated), max input <27 mV (sic) – phono stage gain not derivable (line→pre-out gain unpublished) → null. NOT FOUND: line input impedance, pre-out impedance/max level, phono gain, DAC DR/THD+N. Price: US$3,199 on nadelectronics.com (sold out; devices.csv $2,999; Audioholics MSRP $2,500). B&H spec page could not be fetched (permission timeout). CHECK 2026-12-03: all values re-confirmed against OM-03 and the NAD page; German manual OM GER 02 agrees with OM-03 (100 W/8 Ω, 200 W/4 Ω, 377 mV, DF >174). 4 Ω power status verify → filled (web '>100W' is a floor; clipping >230 W/4 Ω supports 200 W). Line sensitivity 377 (both manuals) vs 456 mV (web, Worldwide Stereo) still unsettled – no V3 bench data; gain 37.5 dB stays verify (35.9 dB with 456 mV)."
 }
