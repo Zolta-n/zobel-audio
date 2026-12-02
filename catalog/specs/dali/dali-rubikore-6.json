@@ -22,14 +22,16 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Nominal Impedance 4 Ω)",
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Nominal Impedance 4 Ω); DALI spec sheet https://iear.be/docs/spec-sheet/200470.pdf",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Sensitivity [2.83V/1m] 88.5 dB)",
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Sensitivity [2.83V/1m] 88.5 dB); DALI spec sheet https://iear.be/docs/spec-sheet/200470.pdf",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.powerHandlingW": {
       "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 40–200 W (https://dali-speakers.com/en/products/rubikore/rubikore-6)",
@@ -46,7 +48,8 @@
   ],
   "sources": [
     "https://dali-speakers.com/en/products/rubikore/rubikore-6",
-    "https://erinsaudiocorner.com/loudspeakers/dali_rubikore_6/"
+    "https://erinsaudiocorner.com/loudspeakers/dali_rubikore_6/",
+    "https://iear.be/docs/spec-sheet/200470.pdf"
   ],
-  "notes": "Rated: 38 Hz–34 kHz ±3 dB, max SPL 110 dB, 2½+½-way, crossover 800/2,600/14,000 Hz, 17×45 mm planar + 29 mm soft dome, 2× 6½\" woofers, port 34 Hz, bi-wire. Erin's Audio Corner measured it (spinorama + impedance graph) but gives no numeric min impedance or sensitivity in text; graph not read, so minImpedanceOhm left null. No HFN/Stereophile lab report found."
+  "notes": "Rated: 38 Hz–34 kHz ±3 dB, max SPL 110 dB, 2½+½-way, crossover 800/2,600/14,000 Hz, 17×45 mm planar + 29 mm soft dome, 2× 6½\" woofers, port 34 Hz, bi-wire. Erin's Audio Corner measured it (spinorama + impedance graph) but gives no numeric min impedance or sensitivity in text; graph not read, so minImpedanceOhm left null. No HFN/Stereophile lab report found. CHECK 2026-12-02: re-confirmed 88.5 dB @ 2.83V/1m, 4 Ω, 40–200 W on https://www.dali-speakers.com/en-us/products/rubikore/rubikore-6 and DALI spec sheet https://iear.be/docs/spec-sheet/200470.pdf ('88.5 dB @ 1 m for 2.83 V', '4 ohm', '40 - 200 Watt'); Erin's text quotes the same 2.83 V figure. Erin's impedance curve exists only as an image (Dali-Rubikore-6-Impedance.png) with no numeric value in the text, so minImpedanceOhm stays null."
 }
