@@ -1,0 +1,436 @@
+{
+  "id": "nad-m32",
+  "name": "M32",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1.93,
+          "maxInputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1.93,
+          "maxInputVrms": 4.0
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 39000,
+          "inputCapacitancePf": null,
+          "gainDb": 35.7
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 190
+            },
+            {
+              "ohm": 4,
+              "watts": 180
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.17,
+          "gainDb": 26.1,
+          "inputSensitivityVrms": 1.93
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 240,
+          "maxOutputVrms": 2.0,
+          "gainDb": 10.7
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.0,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 107.2
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the input impedance was 10k ohms at low and middle frequencies' (9.4k at 20 kHz); rated '10kohms + 100pF' (https://manualmachine.com/nad/m32/8133410-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: measured voltage gain 26.1 dB line→speaker at max volume (https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the maximum voltage gain at 1kHz into 8 ohms measured 26.1dB'; 140 mV gave 1 W/8 Ω) and measured clipping 190 W/8 Ω (√(190×8) = 38.99 V) → 38.99 / 10^(26.1/20) = 1.93 Vrms. With rated 180 W it would be 1.88 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: Line Input 'Maximum input >4Vrms (ref. 0.1% THD)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the input impedance was 10k ohms at low and middle frequencies' (9.4k at 20 kHz); rated '10kohms + 100pF' (https://manualmachine.com/nad/m32/8133410-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: measured voltage gain 26.1 dB line→speaker at max volume (https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the maximum voltage gain at 1kHz into 8 ohms measured 26.1dB'; 140 mV gave 1 W/8 Ω) and measured clipping 190 W/8 Ω (√(190×8) = 38.99 V) → 38.99 / 10^(26.1/20) = 1.93 Vrms. With rated 180 W it would be 1.88 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: Line Input 'Maximum input >4Vrms (ref. 0.1% THD)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: 'MM Phono Input'; https://manualmachine.com/nad/m32/8133410-user-manual: one MM PHONO IN",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: phono input impedance 45k ohms at 29 Hz, 39k ohms at 1 kHz, 16k ohms at 20 kHz (1 kHz value stored); no rated figure published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: measured phono→speaker max gain 61.75 dB minus measured line→speaker 26.1 dB = 35.65 dB (https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements); rated sensitivities (https://manualmachine.com/nad/m32/8133410-user-manual) phono 2.38 mV vs line 146 mV for the same 500 mV pre-out → 20·log10(146/2.38) = 35.76 dB – agree",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: 'DIGITAL INPUT (COAXIAL, OPTICAL, AES/EBU) … up to 24 bit/192kHz'; https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: '32kHz to 192kHz', 'AES/EBU, Coax, and Optical 24/192 Inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.formats": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf and https://manualmachine.com/nad/m32/8133410-user-manual features: 'Asynchronous USB 2.0 (24/192) Computer Input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf and https://manualmachine.com/nad/m32/8133410-user-manual features: 'Asynchronous USB 2.0 (24/192) Computer Input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf and https://manualmachine.com/nad/m32/8133410-user-manual features: 'Asynchronous USB 2.0 (24/192) Computer Input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.usbMode": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf and https://manualmachine.com/nad/m32/8133410-user-manual features: 'Asynchronous USB 2.0 (24/192) Computer Input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'with continuous drive the M32 delivered 190Wpc into 8 ohms … and 180Wpc into 4 ohms' (1% THD+N); https://hifinews.com/node/129844: 190 W/190 W into 8/4 Ω (<1% THD), dynamic 200/400/433/167 W into 8/4/2/1 Ω. Rated: ≥150 W 8/4 Ω (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf) or 180 W 8/4 Ω (https://manualmachine.com/nad/m32/8133410-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf: continuous rating into 8 and 4 Ω; 2 Ω only as IHF dynamic power (440 W)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'With the M32's output optimized for 4 ohm loads, the output impedance at the speaker terminals was 0.17 ohm at 20Hz and 1kHz'; https://hifinews.com/node/129844: 0.005–0.20 Ω (20 Hz–20 kHz). Rated DF >800 (https://manualmachine.com/nad/m32/8133410-user-manual) would give 0.01 Ω – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the maximum voltage gain at 1kHz into 8 ohms measured 26.1dB from the speaker terminals' (unbalanced line input, volume 0.0 dB)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: measured voltage gain 26.1 dB line→speaker at max volume (https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'the maximum voltage gain at 1kHz into 8 ohms measured 26.1dB'; 140 mV gave 1 W/8 Ω) and measured clipping 190 W/8 Ω (√(190×8) = 38.99 V) → 38.99 / 10^(26.1/20) = 1.93 Vrms. With rated 180 W it would be 1.88 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: PREAMPLIFIER Line Input, Pre Out 'Output impedance 240 Ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://manualmachine.com/nad/m32/8133410-user-manual: Pre Out 'Maximum voltage output -IHF load >2V (ref. 0.1% THD)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: https://manualmachine.com/nad/m32/8133410-user-manual Line Input 'Input sensitivity 146mV (ref. 500mV out, Volume Maximum)' → 20·log10(0.5/0.146) = 10.7 dB line→pre-out",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements: 'The headphone output impedance was a very low 1 ohm.' Rated 0.5 Ω (https://manualmachine.com/nad/m32/8133410-user-manual: Line Input, Headphone Out 'Output impedance 0.5 Ohm')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/129844: A-weighted S/N re. 0 dBFS, digital input, at speaker terminals: 107.2 dB (analogue input 84.8 dB re 0 dBW). Stereophile: ~20 bits' resolution (https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/nad-masters-series-m32-directdigital-da-integrated-amplifier-measurements",
+    "https://hifinews.com/node/129844",
+    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2016/09/NAD_M32_Datasheet.pdf",
+    "https://manualmachine.com/nad/m32/8133410-user-manual",
+    "https://nadelectronics.com/collections/archived-product/products/m32-direct-digital-amplifier"
+  ],
+  "notes": "Masters Series DirectDigital integrated (no conventional DAC chip – PCM converted straight to PWM; analogue inputs are digitised). DISCONTINUED: now under nadelectronics.com 'archived-product' collection (devices.csv already says possibly run-out; $3,299 sale). Ports per manual/data sheet: 2× RCA line (LINE 1/2), MM phono, 2× coax, 2× optical, AES/EBU, async USB-B computer input (MDC DD modules), RCA PRE-OUT/SUBW (outputs.1), bi-wire speaker outputs, front headphone jack (size not stated; trs assumed). BluOS is an optional MDC module. No balanced inputs. Bench: Stereophile (JA) – gain 26.1 dB, line Zin 10 kΩ, phono Zin 39 kΩ@1 kHz, Zout 0.17 Ω, clipping 190/180 W 8/4 Ω, headphone Zout 1 Ω, phono→speaker 61.75 dB; HFN lab – 190/190 W, dynamic 200/400/433/167 W 8/4/2/1 Ω, Zout 0.005–0.20 Ω, digital S/N 107.2 dB(A). Rated vs measured: continuous power rated ≥150 W (data sheet) vs 180 W (manual) – measured 190/180 kept; DF rated >800 (manual; data sheet marketing '>1000') vs measured Zout 0.17 Ω – measured kept; headphone Zout rated 0.5 Ω vs measured 1 Ω. Line sensitivity 1.93 V derived from measured gain + clipping. Phono gain 35.7 dB corroborated by measurement and rated sensitivities. Phono capacitance, headphone max V/I, DAC THD+N not published. SoundStage!/GoodSound reviewed it but no lab sheet found."
+}

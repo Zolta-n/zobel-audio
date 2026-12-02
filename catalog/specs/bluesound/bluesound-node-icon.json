@@ -1,0 +1,355 @@
+{
+  "id": "bluesound-node-icon",
+  "name": "NODE ICON",
+  "category": "source",
+  "manufacturer": "Bluesound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 3.74,
+          "maxCurrentMa": 96.8,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 150
+            },
+            {
+              "ohm": 32,
+              "mw": 235
+            },
+            {
+              "ohm": 250,
+              "mw": 56
+            },
+            {
+              "ohm": 600,
+              "mw": 23
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 3.74,
+          "maxCurrentMa": 96.8,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 150
+            },
+            {
+              "ohm": 32,
+              "mw": 235
+            },
+            {
+              "ohm": 250,
+              "mw": 56
+            },
+            {
+              "ohm": 600,
+              "mw": 23
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 121,
+      "thdPlusNPct": 0.0004,
+      "chipset": "ESS ES9039Q2M ×2 (dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.bluesound.com/usa/node-icon: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (Toslink optical input); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (Toslink optical input); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.bluesound.com/usa/node-icon: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (USB-C 'PC input'); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (USB-C 'PC input'); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'the NODE ICON is rated at 2V for RCA out and 4V for XLR' (fixed-level output, nominal 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'rated at 2V for RCA out and 4V for XLR'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.bluesound.com/usa/node-icon: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (coax RCA output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (coax RCA output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://www.bluesound.com/usa/node-icon: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (Toslink output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Native Sampling Rates: up to 192 kHz' – device-wide figure, not split per interface (Toslink output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Bit Depth: 16-24' – device-wide figure, not split per interface; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxVrms": {
+      "source": "derived: rated 56 mW into 250 Ω (https://www.bluesound.com/usa/node-icon) → √(0.056×250) = 3.74 Vrms (23 mW/600 Ω → 3.71 V agrees); voltage at the THD<0.1% power point, true open-circuit max not published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.5.maxCurrentMa": {
+      "source": "derived: rated 150 mW into 16 Ω (https://www.bluesound.com/usa/node-icon) → √(0.150/16) = 96.8 mA (current at that power point; true current limit not published)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.5.powerMw": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Headphone Continuous Output Power (THD<0.1%)' 150mW/16Ω, 235mW/32Ω, 56mW/250Ω, 23mW/600Ω (preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf: 160/230/53/22 mW)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.maxVrms": {
+      "source": "derived: rated 56 mW into 250 Ω (https://www.bluesound.com/usa/node-icon) → √(0.056×250) = 3.74 Vrms (23 mW/600 Ω → 3.71 V agrees); voltage at the THD<0.1% power point, true open-circuit max not published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.6.maxCurrentMa": {
+      "source": "derived: rated 150 mW into 16 Ω (https://www.bluesound.com/usa/node-icon) → √(0.150/16) = 96.8 mA (current at that power point; true current limit not published)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.6.powerMw": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Headphone Continuous Output Power (THD<0.1%)' 150mW/16Ω, 235mW/32Ω, 56mW/250Ω, 23mW/600Ω (preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf: 160/230/53/22 mW)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Signal-to-Noise Ratio: -129dB (XLR) -121dB (RCA)' – RCA figure stored as dynamic-range proxy (XLR 129 dB); conditions unstated. Preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf said 'TBD'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'Distortion: THD+N, 0.0004%' (level/frequency not stated). Preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf said 'TBD'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.bluesound.com/usa/node-icon: 'DAC: ESS ES9039Q2M x2'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf same; https://www.hifichoice.com/node/145986 ('a pair of ESS Sabre ES9039Q2M DACs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 6,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.bluesound.com/usa/node-icon",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
+    "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135",
+    "https://soundstagesimplifi.com/index.php/equipment-reviews/284-bluesound-node-icon-streaming-preamplifier",
+    "https://www.hifichoice.com/node/145986"
+  ],
+  "notes": "NODE ICON (N530). Ports per bluesound.com spec table + SoundStage! Simplifi review: inputs = Toslink, USB-C (PC input), RCA analogue (ESS ES9826 ADC), HDMI eARC and USB-A storage (not modelled); outputs = RCA and balanced XLR (both variable/fixed), RCA sub out (outputs.2), coax, Toslink, two 6.35 mm THX AAA headphone jacks (one each side, outputs.5/6), USB-A 'USB Audio 2.0' (not modelled), 12 V trigger. All values rated; line-out levels 2 V RCA / 4 V XLR come from a Bluesound Product Support Manager reply on support1.bluesound.com, not a spec sheet. dac: THD+N 0.0004%, S/N 121 dB RCA (stored) / 129 dB XLR from bluesound.com (preliminary data sheet said TBD). Device-wide 'up to 192 kHz / 16-24 bit' applied per interface (not split per input); DSD256 supported (path not stated). Headphone maxVrms/maxCurrentMa derived from rated power table (bluesound.com 150/235/56/23 mW; preliminary data sheet 160/230/53/22 mW). NOT FOUND: output impedances (RCA, XLR, sub, headphone), analogue input impedance/sensitivity, USB mode. Checker: SoundStage! Audio-Electronics Lab measured the ICON (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3019:bluesound-node-icon-streaming-preamplifier-measurements&catid=433:preamplifier-measurements&Itemid=142) – the page could not be fetched in this run (permission prompt timed out); it should supply measured max output, output impedance, THD+N, dynamic range and input impedance. HFN review (hifinews.com/content/bluesound-node-icon-streamerdacpreamp) also fails to load; try its /node/<id> URL. Hi-Fi Choice lists a coax INPUT – Bluesound's spec table and SoundStage! list coax as output only; kept as output."
+}

@@ -1,0 +1,111 @@
+{
+  "id": "nad-m23-v2",
+  "name": "M23 V2",
+  "category": "power_amp",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56000,
+          "inputSensitivityVrms": 1.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 56000,
+          "inputSensitivityVrms": 1.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 380
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 1.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: 'Input impedance ... Balanced: 56 kohms +200 pF'; identical in original-M23 datasheet https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/01/M23_Datasheet_accessible.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: input sensitivity (for 200 W into 8 ohms) '4.5V (low gain), 2.5V (Mid gain), 1.4V (High gain)' – high-gain setting stored (matches stored gainDb 29.2 dB)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: 'Single-ended: 56 kohms + 200 pF'; identical in https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/01/M23_Datasheet_accessible.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: '4.5V (low gain), 2.5V (Mid gain), 1.4V (High gain)' for 200 W/8 Ω – high-gain setting stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: 'Rated output power into 8 Ohms and 4 ohms (Stereo mode) >200W into 8 Ohm, >380W into 4 Ohm'; same in https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/01/M23_Datasheet_accessible.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: continuous ratings into 8 and 4 Ω only; no 2 Ω figure published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>800 (ref. 8 ohms, 20 Hz to 6.5 kHz)' (https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier) → Zout = 8/800 = 0.01 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: voltage gain stereo '19dB (low), 23.9dB (mid), 29.2 (high)' – high setting stored (switchable, status verify); cross-check 200 W/8 Ω = 40.0 V, 40.0/1.4 V → 29.1 dB",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier: 1.4 V (High gain) for 200 W into 8 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://nadelectronics.com/collections/current-products/products/m23-v2-stereo-power-amplifier",
+    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2022/01/M23_Datasheet_accessible.pdf",
+    "https://www.audioholics.com/amplifier-reviews/nad-m23-amplifier"
+  ],
+  "notes": "Name verified: NAD's current page is 'M23 V2 Stereo Power Amplifier' (M23 V1 is in NAD's archived products). V2 uses the newer-generation Purifi Eigentakt modules; NAD's published V2 spec table is identical to the V1 datasheet (200 W/8 Ω, 380 W/4 Ω, bridged 700 W/8 Ω, DF >800, 56k + 200 pF, gain 19/23.9/29.2 dB, THD <0.00069% XLR / <0.0013% RCA, SNR >101.7 dB at 1 W). All values rated/derived – no bench measurement of the V2 found. V1 measurements (Audioholics: 259 W/8 Ω, 529 W/4 Ω at 1% THD+N, gain ≈19/23/29 dB; also SoundStage!/HFN lab reports exist) are NOT stored because the module changed; checker may decide whether they corroborate. Gain is switchable (low/mid/high); the high setting (29.2 dB, 1.4 V) is stored – status verify. Ports: auto-sensing XLR + RCA inputs, binding posts (bridged terminals far apart), 12 V trigger. No line/loop-through output listed. Rated min impedance 4 Ω (no 2 Ω rating)."
+}

@@ -1,0 +1,377 @@
+{
+  "id": "nad-c-658",
+  "name": "C 658",
+  "category": "preamp",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 0.84,
+          "maxInputVrms": 4.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 0.84,
+          "maxInputVrms": 4.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": 36.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 240,
+          "maxOutputVrms": 4.5,
+          "gainDb": 14.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "chipset": "ESS Sabre 32-bit (exact model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: Line input 'Input impedance 22 kohms + 100 pF'; https://www.stassen.nl/images/Specificaties NAD C658.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated line input sensitivity '93 mV (ref. 500 mV out, Volume maximum)' → max-volume gain 20·log10(0.5/0.093) = 14.61 dB; rated max pre-out >4.5 V → 4.5 / 10^(14.61/20) = 0.84 V for full output (https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21; https://www.stassen.nl/images/Specificaties NAD C658.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: 'Maximum input signal >4.5 Vrms (ref. 0.1 % THD)'; https://www.stassen.nl/images/Specificaties NAD C658.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: Line input 'Input impedance 22 kohms + 100 pF'; https://www.stassen.nl/images/Specificaties NAD C658.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated line input sensitivity '93 mV (ref. 500 mV out, Volume maximum)' → max-volume gain 20·log10(0.5/0.093) = 14.61 dB; rated max pre-out >4.5 V → 4.5 / 10^(14.61/20) = 0.84 V for full output (https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21; https://www.stassen.nl/images/Specificaties NAD C658.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: 'Maximum input signal >4.5 Vrms (ref. 0.1 % THD)'; https://www.stassen.nl/images/Specificaties NAD C658.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'MM phono input'; https://www.stassen.nl/images/Specificaties NAD C658.pdf 'MM Phono Input'; https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac moving-magnet",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: rated phono sensitivity '1.44 mV (ref. 500 mV out, Volume maximum)' → phono→pre-out 50.81 dB; line 93 mV → 14.61 dB; phono stage gain = 50.81 − 14.61 = 36.2 dB (https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac; https://www.stassen.nl/images/Specificaties NAD C658.pdf; https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac: max resolution 24-bit/192 kHz PCM for network and hardwired digital sources; https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac: 'Native sampling rates up to 32bit/192kHz', 'Bit depths 16 – 24', DSD only 'converted DSD playback via the BluOS desktop app (only)' → pcm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: Pre-out 'Output impedance Source Z + 240 ohms' (240 Ω stored, plus source impedance); https://www.stassen.nl/images/Specificaties NAD C658.pdf, https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: 'Maximum voltage output -IHF load >4.5 V (ref. 0.1 % THD)'; https://www.stassen.nl/images/Specificaties NAD C658.pdf, https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: line input sensitivity 93 mV for 500 mV out at volume maximum → 20·log10(0.5/0.093) = 14.6 dB (https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21; https://www.stassen.nl/images/Specificaties NAD C658.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21: Headphone out 'Output impedance 6 ohms'; https://www.stassen.nl/images/Specificaties NAD C658.pdf, https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.stassen.nl/images/Specificaties NAD C658.pdf: '118dB Dynamic Range' (retailer copy of NAD feature text; not on NAD's current product page https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.manualslib.com/manual/1551188/Nad-C-658.html?page=21",
+    "https://www.stassen.nl/images/Specificaties NAD C658.pdf",
+    "https://nadelectronics.com/collections/current-products/products/c-658-bluos-streaming-dac",
+    "https://soundstagesimplifi.com/index.php/equipment-reviews/107-nad-classic-c658-bluos-streaming-dac",
+    "https://soundandvision.com/node/120219"
+  ],
+  "notes": "BluOS streaming DAC/preamp (Classic series) with MM phono, Dirac Live, MQA, aptX HD Bluetooth (two-way), Gigabit Ethernet, Wi-Fi. Ports per SoundStage! Simplifi and Sound & Vision: 2× RCA line, MM phono (+ground post), 2× coax, 2× optical; outputs: balanced XLR pre-out (outputs.0), RCA pre-out (outputs.1), two RCA subwoofer outputs (outputs.2-3; NAD spec sheet says 'Mono Subwoofer Output', S&V says 'stereo subwoofer outputs', SoundStage! 'two RCA outputs'), front 6.35 mm headphone. USB-A (storage/Dirac mic) and two MDC slots not modelled; HDMI only via the optional MDC HDM-2 module (3 in/1 out) – not modelled. No bench measurements found (S&V, SoundStage! Simplifi, What Hi-Fi, StereoNET: listening only). All values rated/derived from the owner's manual spec page (manualslib) and the NL retailer PDF (Stassen) and NAD's page. Line gain 14.6 dB and phono stage gain 36.2 dB derived from rated sensitivities; line-in sensitivity 0.84 V derived (4.5 V max out / 14.6 dB). NOT PUBLISHED: phono input impedance/capacitance, XLR pre-out and sub-out specs, headphone max voltage/current, DAC THD+N. Open questions: DAC dynamic range 118 dB only in retailer marketing copy (status verify); sample-rate claim differs: Stassen PDF 'up to 32bit/384kHz', NAD page 'up to 32bit/192kHz' – 24/192 stored for coax/optical per SoundStage!. DAC chip only 'ESS Sabre 32-bit' (S&V: 'ESS Sabre 32-bit/384kHz'). Rated SNR line >106 dB, phono >76 dB (IHF)/>84 dB (200 Ω), headphone Zout 6 Ω."
+}

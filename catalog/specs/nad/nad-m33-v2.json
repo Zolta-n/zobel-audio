@@ -1,0 +1,501 @@
+{
+  "id": "nad-m33-v2",
+  "name": "M33 V2",
+  "category": "integrated",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 53000,
+          "inputSensitivityVrms": 1.5,
+          "maxInputVrms": 3.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 53000,
+          "inputSensitivityVrms": 0.82,
+          "maxInputVrms": 3.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 25600,
+          "inputCapacitancePf": 180,
+          "gainDb": 39.3
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 280,
+          "gainDb": 61.9
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 380
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 28.5,
+          "inputSensitivityVrms": 1.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 49.9,
+          "maxOutputVrms": 3.6,
+          "gainDb": 0.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 49.9,
+          "maxOutputVrms": 7.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 3.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 3.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 3.3,
+          "maxVrms": 3.1,
+          "maxCurrentMa": 97,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 300
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9039PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Preamplifier Section (Line In, Balanced In) 'Input impedance (R and C) 53 kohms/280 pF'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: 'Maximum input level 3.5 Vrms'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier/https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: '53 kohms/280 pF' listed once under 'Preamplifier Section (Line In, Balanced In)' – not split per input, so assumed to apply to XLR too",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated pre-out sensitivity Line In 460 mV vs Balanced In 250 mV for 500 mV out (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → balanced is 5.3 dB more sensitive; 1.5 V × 250/460 = 0.82 Vrms for 200 W/8 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: 'Maximum input level 3.5 Vrms' (not split per input); https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier: 'a switchable MM/MC RCA phono input with grounding post'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Phono 'Input impedance (R and C) MM: 25.6 kohms/180 pF, MC: 100 ohms/280 pF'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same (original M33 sheet: MM 56 kΩ/100 pF)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Phono 'Input impedance (R and C) MM: 25.6 kohms/180 pF, MC: 100 ohms/280 pF'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: rated phono sensitivity MM 5 mV for 500 mV pre-out and Line In 460 mV for the same 500 mV (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → phono stage gain = 20·log10(460/5) = 39.3 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier: 'a switchable MM/MC RCA phono input with grounding post'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Phono 'Input impedance (R and C) MM: 25.6 kohms/180 pF, MC: 100 ohms/280 pF'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same (original M33 sheet: MM 56 kΩ/100 pF)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Phono 'Input impedance (R and C) MM: 25.6 kohms/180 pF, MC: 100 ohms/280 pF'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "derived: rated phono sensitivity MC 0.37 mV for 500 mV pre-out and Line In 460 mV for the same 500 mV (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → phono stage gain = 20·log10(460/0.37) = 61.9 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.formats": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.formats": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "original M33 data sheet (https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf): 'All digital inputs 24-bit/192 kHz capable'; M33 V2 (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) only gives 'Sampling rate up to 192 kHz', 'Bit depths 16 – 24' without per-input split",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: 'Rated output power … >200 W into 8 ohms, >380 W into 4 ohms' (both channels driven, 20 Hz–20 kHz); https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf; https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier same. Bridge >700 W/8 Ω; clipping >210 W (0.1% 1 kHz 8 Ω); IHF dynamic 280/560 W 8/4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: power rated into 8 and 4 Ω only; no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>800 (8 ohms, 20 Hz to 6.5 kHz)' (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → 8/800 = 0.01 Ω (upper bound, 20 Hz–6.5 kHz)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 200 W/8 Ω → 40.0 Vrms; rated input sensitivity 1.5 V (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → 20·log10(40/1.5) = 28.5 dB (RCA line in, volume max)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Amplifier section 'Input sensitivity 1.5 V (200W 8 ohms, Volume maximum)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf (M33 V2 spec sheet) same. Preliminary Ambertech copy (https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2) and the original M33 sheet say 865 mV – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier / https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Pre Out 'Output impedance Source Z + 49.9 ohms' (49.9 Ω stored; not split SE/balanced)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Pre Out 'Maximum output level SE OUT: 3.6 Vrms (0.1% THD)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: Line In 'Input sensitivity 460 mV (500 mV out, Volume maximum)' (https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf) → 20·log10(0.5/0.46) = 0.7 dB RCA in → pre-out",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier / https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Pre Out 'Output impedance Source Z + 49.9 ohms' (49.9 Ω stored; not split SE/balanced)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: Pre Out 'Balanced OUT: 7.6 Vrms (0.1% THD)'; https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Sub Out (1 Subwoofer, 2 Subwoofers) 'Output impedance Source Z + 220 ohms'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Sub Out 'Maximum output level 3 Vrms (0.1 % THD 100Hz)'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Sub Out (1 Subwoofer, 2 Subwoofers) 'Output impedance Source Z + 220 ohms'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxOutputVrms": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Sub Out 'Maximum output level 3 Vrms (0.1 % THD 100Hz)'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.outputImpedanceOhm": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output impedance Source Z + 3.3 ohms' (3.3 Ω stored); https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxVrms": {
+      "source": "derived lower bound: https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output power > 300 mW/32 ohms'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same → √(0.3×32) = 3.10 Vrms into 32 Ω; open-circuit maximum not published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.5.maxCurrentMa": {
+      "source": "derived lower bound: https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output power > 300 mW/32 ohms'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same → √(0.3/32) = 96.8 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.5.powerMw": {
+      "source": "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf: Headphone 'Output power > 300 mW/32 ohms'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier: 'ESS ES9039PRO DAC'; https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier: 'the ES9039PRO'; https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/collections/current-products/products/m33-v2-bluos-streaming-dac-amplifier",
+    "https://audiotehnika.ee/media/wysiwyg/files/M33V2.pdf",
+    "https://soundstagehifi.com/index.php/equipment-reviews/2126-nad-masters-m33-v2-streaming-integrated-amplifier",
+    "https://ambertech.com.au/nad-masters-m33-v2-digital-integrated-amplifier-nadm33v2",
+    "https://nadelectronics.com/wp1.nadelectronics.com/wp-content/uploads/2024/04/NAD-M33-Data-Sheet_accessible.pdf"
+  ],
+  "notes": "'V2' is real: NAD sells it as 'M33 V2 BluOS Streaming DAC Amplifier' (nadelectronics.com, US$7,399, sold out at fetch). Refresh of the M33: Purifi 1ET6525SA Eigentakt modules, ES9039PRO DAC + ES9823MPRO ADC, Dirac Live Bass Control (SoundStage! Hi-Fi review). Ports (SoundStage! + NAD): RCA + XLR line in, switchable MM/MC RCA phono (two phono_in ports), 2× coax, 2× optical, AES/EBU; outputs: speakers (bi-wire), RCA + XLR pre-out, 2× RCA sub out (outputs.3–4), headphone jack (size not stated; trs assumed). Not modelled: HDMI eARC (no connector type in schema), USB-A (storage only), Ethernet/Wi-Fi/Bluetooth, 2 MDC slots. No bench measurements obtained: SoundStage! measurements page (soundstagenetwork.com id=3059) exists but was blocked; no ASR/Stereophile/HFN lab for V2 found (Stereophile/HFN measured the original M33 – not used). All values rated/derived. Open questions: power-amp sensitivity 1.5 V on NAD V2 page and V2 spec sheet vs 865 mV in preliminary Ambertech copy and original M33 sheet → stored 1.5 V/28.5 dB; checker should confirm against the SoundStage! lab sheet. Line Zin 53 kΩ assumed for XLR too (status verify); pre-out Zout 49.9 Ω not split SE/XLR. Phono gains 39.3/61.9 dB derived from sensitivities (MM 5 mV, MC 370 µV). Headphone max V/I are lower bounds from 300 mW/32 Ω. Digital inputs 24/192 from original M33 sheet (verify). DAC DR/THD+N not published for the unit (Purifi module >137 dB DR is module-only, not stored)."
+}

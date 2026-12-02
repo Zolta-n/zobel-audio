@@ -1,0 +1,149 @@
+{
+  "id": "nad-c-268",
+  "name": "C 268",
+  "category": "power_amp",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 0.92,
+          "maxInputVrms": 7.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.92,
+          "maxInputVrms": 7.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 80
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 28.8,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 7.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Input impedance (R and C) Single-ended: 33 kOhms + 220 pF'; https://www.iear.be/docs/spec-sheet/191166.pdf same (German data sheet https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf says 50 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: ANALOG AUDIO INPUT/SPEAKER OUT 'Input sensitivity (for 80 W in 8 Ohms) Fixed Gain mode: 920 mV'; https://www.iear.be/docs/spec-sheet/191166.pdf same. Older German data sheet https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf says '750 mV/50 kΩ' – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Maximum input >7.0 Vrms (ref. 0.1% THD)'; https://www.iear.be/docs/spec-sheet/191166.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Input impedance (R and C) Balanced: 10 kOhms +20 pF'; https://www.iear.be/docs/spec-sheet/191166.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Input sensitivity (for 80 W in 8 Ohms) Fixed Gain mode: 920 mV' – not split by input; gain figures are given for 'Line In – Balanced and Single-ended' jointly, so the same sensitivity is assumed for XLR; https://www.iear.be/docs/spec-sheet/191166.pdf same",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Maximum input >7.0 Vrms (ref. 0.1% THD)' (not split by input); https://www.iear.be/docs/spec-sheet/191166.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: 'Continuous output power into 8 ohms and 4 ohms 80 W (ref. 20 Hz-20 kHz at rated THD, both channels driven)'; https://www.iear.be/docs/spec-sheet/191166.pdf; https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf '2 x 80 W Dauerleistung an 4 und 8 Ω'. Bridge 300 W/8 Ω; clipping >95 W; IHF dynamic 120/200/250 W into 8/4/2 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: continuous rating into 8 and 4 Ω; 2 Ω only as IHF dynamic power (250 W)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>100 (ref. 8 ohms 20 Hz - 20 kHz)' (https://manualmachine.com/nad/c268/8078347-user-manual/; https://www.iear.be/docs/spec-sheet/191166.pdf; https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf) → Zout = 8/100 = 0.08 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 80 W/8 Ω → √(80×8) = 25.30 Vrms; rated input sensitivity 920 mV fixed-gain mode (https://manualmachine.com/nad/c268/8078347-user-manual/; https://www.iear.be/docs/spec-sheet/191166.pdf) → 20·log10(25.30/0.92) = 28.8 dB. NAD's own '25 dB' fixed gain figure sits under 'Bridge Mode Gain' and is inconsistent with this (see notes)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: ANALOG AUDIO INPUT/SPEAKER OUT 'Input sensitivity (for 80 W in 8 Ohms) Fixed Gain mode: 920 mV'; https://www.iear.be/docs/spec-sheet/191166.pdf same. Older German data sheet https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf says '750 mV/50 kΩ' – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://manualmachine.com/nad/c268/8078347-user-manual/: ANALOG AUDIO INPUT/LINE OUT 'Maximum output >7.0 V (ref. 0.1% THD, IHF load)'; https://www.iear.be/docs/spec-sheet/191166.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://manualmachine.com/nad/c268/8078347-user-manual/",
+    "https://www.iear.be/docs/spec-sheet/191166.pdf",
+    "https://www.heimkino.de/media/pdf/e9/fe/61/NAD_C268_Datenblatt.pdf"
+  ],
+  "notes": "Stereo power amp, bridgeable to 300 W mono. Ports: RCA + XLR line inputs, RCA LINE OUT (daisy-chain pass-through, outputs.1), speaker binding posts; 12 V trigger in/out, variable/fixed gain mode switch. No bench measurements found (no ASR/Stereophile/SoundStage!/HFN lab report). All values rated/derived from the owner's manual spec page (manualmachine copy) and iear.be spec sheet; nadelectronics.com product page not reachable. Gain open question: manual lists 'Bridge Mode Gain – Line In Balanced and Single-ended: Fixed Gain mode 25 dB, Variable 14.5–34.5 dB' and bridge sensitivity 2.8 V for 300 W/8 Ω (≈24.9 dB), but stereo sensitivity 920 mV for 80 W/8 Ω implies 28.8 dB – bridging should raise gain by 6 dB, so one figure is off. Stored derived 28.8 dB (fixed-gain mode). Variable gain mode can go up to 34.5 dB. Older German data sheet (heimkino.de) gives '750 mV/50 kΩ' (→30.6 dB) – conflicts with manual (920 mV, 33 kΩ RCA / 10 kΩ XLR); manual kept. XLR sensitivity assumed equal to RCA (status verify). LINE OUT output impedance printed as '440 hms' (typo – 4 Ω? 44 Ω? 440 Ω?) → left null. Line out gain (fixed vs follows level control) not stated. Price US$1,299."
+}

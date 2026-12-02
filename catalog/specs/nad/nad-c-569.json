@@ -1,0 +1,122 @@
+{
+  "id": "nad-c-569",
+  "name": "C 569",
+  "category": "source",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 110,
+      "thdPlusNPct": 0.006,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://nadelectronics.com/products/c-569-cd-player: 'Line Out: 2.2 ±0.2V' (nominal 0 dBFS level); https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player ('Line output level: 2.2 ±0.2V') and https://listenup.com/products/nad-c-569-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "CD player, Redbook source → PCM (https://nadelectronics.com/products/c-569-cd-player: 'Digital Audio Out - Coaxial: 0.5 – 0.8 Vp-p 75 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz; no S/PDIF output rate published (https://nadelectronics.com/products/c-569-cd-player)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit; no S/PDIF word length published (https://nadelectronics.com/products/c-569-cd-player)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "CD player, Redbook source → PCM (https://nadelectronics.com/products/c-569-cd-player: 'Digital Audio Out - Coaxial: 0.5 – 0.8 Vp-p 75 ohms'); optical output per https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player ('Digital outputs: Optical, coaxial') and https://listenup.com/products/nad-c-569-cd-player",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz; no S/PDIF output rate published (https://nadelectronics.com/products/c-569-cd-player)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit; no S/PDIF word length published (https://nadelectronics.com/products/c-569-cd-player)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://nadelectronics.com/products/c-569-cd-player: SNR '≥110 dB (1 kHz, A-weighted LPF 20 kHz Play)' – S/N used as dynamic-range proxy (lower bound); https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player and https://listenup.com/products/nad-c-569-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://nadelectronics.com/products/c-569-cd-player: THD '≤0.006% (1kHz, LPF 20kHz)' – published as THD, not THD+N (upper bound); https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player and https://listenup.com/products/nad-c-569-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://nadelectronics.com/products/c-569-cd-player: 'ESS ES9039Q2M Sabre DAC'; https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player ('DAC: ESS ES9039Q2M SABRE®')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/products/c-569-cd-player",
+    "https://www.worldwidestereo.com/products/nad-electronics-c-569-cd-player",
+    "https://listenup.com/products/nad-c-569-cd-player",
+    "https://audiolab.com/collections/nad-cd-players-transports/products/nad-c-569-cd-player"
+  ],
+  "notes": "Redbook CD player (QRONO d2a filtering, NAD DDH). Ports: stereo RCA line out, coax (0.5–0.8 Vp-p/75 Ω) and Toslink digital outs; no digital inputs. Optical output not in nadelectronics.com spec list (only coax level given) but listed by World Wide Stereo and ListenUp. All values rated (nadelectronics.com spec list; ListenUp marks them 'preliminary'); no bench measurement found (no ASR/Stereophile/SoundStage!/HFN lab report). S/PDIF 16/44.1 derived from Redbook. dac.dynamicRangeDb is the A-wtd S/N ≥110 dB; dac.thdPlusNPct is THD ≤0.006% (not THD+N). NOT FOUND: analogue output impedance. Checker: Audiolab retailer copy lists THD <0.002%, SNR >118 dB, a front USB-A (MP3/WMA) and 12V trigger in – these look like carried-over C 568-era copy and conflict with NAD's own page (no USB mentioned); not used. Frequency response 20 Hz–20 kHz ±0.5 dB. Price US$999 (nadelectronics.com)."
+}

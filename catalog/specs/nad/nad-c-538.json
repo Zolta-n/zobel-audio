@@ -1,0 +1,113 @@
+{
+  "id": "nad-c-538",
+  "name": "C 538",
+  "category": "source",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.01,
+      "chipset": "Wolfson 24-bit/192 kHz (exact model not published)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf: 'Output level Analog: 2.2 ± 0.1 V'; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf, https://www.nubert.de/down/98/20/e4/1657714866/nad-c538-datenblatt.pdf same (nominal 0 dBFS output)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD player (plays CD/CD-R/CD-RW, MP3/WMA – https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf); manual lists 'DIGITAL AUDIO OUT (OPTICAL/COAXIAL)' without a format (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf) → Red Book PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: Red Book CD = 44.1 kHz; no other rate published (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: Red Book CD = 16 bit; no other depth published (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player; 'DIGITAL AUDIO OUT (OPTICAL/COAXIAL)' (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf) → Red Book PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: Red Book CD = 44.1 kHz (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: Red Book CD = 16 bit (https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf: 'Total harmonic distortion ≤0.01% (ref. 1 kHz, Audio LPF)' – published as THD, not THD+N, upper bound; https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf, https://www.nubert.de/down/98/20/e4/1657714866/nad-c538-datenblatt.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
+  "sources": [
+    "https://www.ambertech.com.au/Documents/brochures/NA-DC538-Owners-Manual.pdf",
+    "https://www.ambertech.com.au/Documents/brochures/NA-DC538-Data-Sheet.pdf",
+    "https://www.nubert.de/down/98/20/e4/1657714866/nad-c538-datenblatt.pdf"
+  ],
+  "notes": "Entry-level CD player (CD/CD-R/CD-RW, MP3/WMA discs). Rear panel per owner's manual: RCA LINE OUT, DIGITAL AUDIO OUT coaxial + optical, AC mains; IR receiver on front; no USB, no trigger, no digital input. All values rated (owner's manual p.10, NAD data sheet via Ambertech, Nubert DE datasheet): output 2.2 ±0.1 V, THD ≤0.01% (1 kHz), S/N ≥110 dB A-wtd, separation ≥90 dB, FR ±0.5 dB 20 Hz–20 kHz. Digital outs stored as 16/44.1 PCM (Red Book, derived – NAD publishes no format). DAC: 'Wolfson High Spec 24/192 DAC', exact part not published. No bench measurements found (no Stereophile/HFN/ASR/SoundStage! lab data). NOT PUBLISHED: analogue output impedance. dac.dynamicRangeDb deliberately left null: the only figure is S/N ≥110 dB A-wtd, which exceeds what 16-bit CD can carry (~96–98 dB), so it is not a usable DR proxy. An archive.org copy of the manual could not be fetched (permission timeout)."
+}

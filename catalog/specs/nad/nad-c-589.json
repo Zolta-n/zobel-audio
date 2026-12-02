@@ -1,0 +1,173 @@
+{
+  "id": "nad-c-589",
+  "name": "C 589",
+  "category": "source",
+  "manufacturer": "NAD",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.005,
+      "chipset": "ESS ES9039PRO"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://nadelectronics.com/products/c-589-cd-player: 'Line Out: 2.2 ±0.1V' (nominal 0 dBFS level); https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf and https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://nadelectronics.com/products/c-589-cd-player: 'Balanced: 4.4 ±0.2V'; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf ('Audio Out, Balanced (XLR) 4.4 ±0.2 V') and https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "CD player/transport, Redbook (MQA-CD is carried in 16/44.1 PCM) → PCM (https://nadelectronics.com/products/c-589-cd-player: 'Digital Audio Out - Balanced: 2 - 3 Vp-p 110 ohms' (AES/EBU XLR))",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz; no digital-output rate published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit; no digital-output word length published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "CD player/transport, Redbook (MQA-CD is carried in 16/44.1 PCM) → PCM (https://nadelectronics.com/products/c-589-cd-player: 'Digital Audio Out - Coaxial: 0.5 – 0.8 Vp-p 75 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz; no digital-output rate published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit; no digital-output word length published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "CD player/transport, Redbook (MQA-CD is carried in 16/44.1 PCM) → PCM (https://nadelectronics.com/products/c-589-cd-player: 'Coaxial, optical, and AES/EBU digital outputs')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz; no digital-output rate published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit; no digital-output word length published (https://nadelectronics.com/products/c-589-cd-player; https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://nadelectronics.com/products/c-589-cd-player: SNR '≥ 115 dB (1 kHz, A-weighted LPF 20 kHz Play)' – S/N used as dynamic-range proxy (lower bound); https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf and https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://nadelectronics.com/products/c-589-cd-player: THD '≤ 0.005% (1kHz, LPF 20kHz)' – published as THD, not THD+N (upper bound); https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf and https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf (preliminary data sheet): 'ESS ES9039PRO' with QRONO d2a; https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player ('ESS ES9039PRO DAC with QRONO d2a'). nadelectronics.com only says 'a fully balanced DAC from ESS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://nadelectronics.com/products/c-589-cd-player",
+    "https://www.stassen.nl/images/NAD%20C%20589%20CD%20Player%20Data%20Sheet.pdf",
+    "https://www.worldwidestereo.com/products/nad-electronics-c-589-cd-player",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/c-589",
+    "https://nadelectronics.com/blogs/news/nad-introduces-the-c-589-cd-player",
+    "https://www.whathifi.com/hi-fi/cd-players/nads-precision-engineered-cd-player-uses-advanced-digital-filtering-to-deliver-a-lifelike-and-precise-sound"
+  ],
+  "notes": "Redbook CD player with QRONO d2a. Ports: RCA + balanced XLR line outs (2.2 V / 4.4 V), AES/EBU (XLR, 2–3 Vp-p/110 Ω), coax (0.5–0.8 Vp-p/75 Ω), Toslink digital outs; no digital inputs, no USB mentioned. All values rated (nadelectronics.com spec list, matching NAD 'PRELIMINARY' data sheet via stassen.nl and World Wide Stereo); no bench measurement found. dac.dynamicRangeDb is A-wtd S/N ≥115 dB; dac.thdPlusNPct is THD ≤0.005% (not THD+N). Chip ES9039PRO from preliminary data sheet + WWS (NAD's page: unnamed 'fully balanced DAC from ESS'). Digital outs 16/44.1 derived. NOT FOUND: analogue output impedances. Open questions: (1) MQA-CD decoding – preliminary data sheet and WWS say 'MQA CD Decoding support', NAD's product page and launch press release mention only QRONO d2a (MQA Labs filtering), not MQA-CD decoding; (2) price – NAD launch release and What Hi-Fi give US$1,399 (£1,199/€1,599), devices.csv and WWS show $1,699. Channel separation ≥110 dB, FR 20 Hz–20 kHz ±0.3 dB."
+}
