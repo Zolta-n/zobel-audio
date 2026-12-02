@@ -1,0 +1,57 @@
+{
+  "id": "dali-sonik-9",
+  "name": "Sonik 9",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 4.18,
+          "sensitivityDb_2_83V_1m": 87.8,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en-ap/products/sonik/sonik-9 (Nominal Impedance 4 Ω); DALI SONIK spec sheet https://www.poulissen.nl/cdn/shop/files/DALI_SONIK_Specificaties.pdf (4 ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://res.cloudinary.com/dalispeakers/image/upload/v1777031978/Storyblok/Images/News/HiFi_News_Review_-_DALI_SONIK_9.pdf (Hi-Fi News lab report reprint, also https://hifinews.com/node/135090): impedance modulus min 4.18 Ω @ 135 Hz; min EPDR 2.0 Ω @ 97 Hz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://res.cloudinary.com/dalispeakers/image/upload/v1777031978/Storyblok/Images/News/HiFi_News_Review_-_DALI_SONIK_9.pdf (also https://hifinews.com/node/135090): SPL/1m/2.83V 87.8 dB (1 kHz) / 88.5 dB (mean) / 87.2 dB (IEC); rated 90 dB 2.83V/1m (https://dali-speakers.com/en-ap/products/sonik/sonik-9)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 50–300 W (https://dali-speakers.com/en-ap/products/sonik/sonik-9)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://dali-speakers.com/en-ap/products/sonik/sonik-9",
+    "https://www.poulissen.nl/cdn/shop/files/DALI_SONIK_Specificaties.pdf",
+    "https://res.cloudinary.com/dalispeakers/image/upload/v1777031978/Storyblok/Images/News/HiFi_News_Review_-_DALI_SONIK_9.pdf",
+    "https://hifinews.com/node/135090",
+    "https://www.hifinews.com/content/dali-sonik-9-loudspeaker-lab-report"
+  ],
+  "notes": "HFN lab (measured) used for sensitivity (87.8 dB/1 kHz; rated 90 dB – HFN: rating 'not met in practice') and min impedance (4.18 Ω/135 Hz; max 18.2 Ω/66 Hz; phase −45°/+37°; min EPDR 2.0 Ω/97 Hz). LF −6 dB 32 Hz. Rated: 34 Hz–30 kHz ±3 dB, max SPL 111 dB, 50–300 W, crossover 400/2,100/14,000 Hz, 3× 7\" woofers + 17×45 mm planar + 29 mm dome. HFN lab values identical on hifinews.com node page and DALI-hosted PDF (corroborated); hifinews.com/content/... URL refused fetch."
+}

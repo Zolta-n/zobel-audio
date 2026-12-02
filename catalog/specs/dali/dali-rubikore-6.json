@@ -1,0 +1,52 @@
+{
+  "id": "dali-rubikore-6",
+  "name": "Rubikore 6",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Nominal Impedance 4 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-6 (Sensitivity [2.83V/1m] 88.5 dB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 40–200 W (https://dali-speakers.com/en/products/rubikore/rubikore-6)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://dali-speakers.com/en/products/rubikore/rubikore-6",
+    "https://erinsaudiocorner.com/loudspeakers/dali_rubikore_6/"
+  ],
+  "notes": "Rated: 38 Hz–34 kHz ±3 dB, max SPL 110 dB, 2½+½-way, crossover 800/2,600/14,000 Hz, 17×45 mm planar + 29 mm soft dome, 2× 6½\" woofers, port 34 Hz, bi-wire. Erin's Audio Corner measured it (spinorama + impedance graph) but gives no numeric min impedance or sensitivity in text; graph not read, so minImpedanceOhm left null. No HFN/Stereophile lab report found."
+}

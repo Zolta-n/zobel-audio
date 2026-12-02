@@ -1,0 +1,55 @@
+{
+  "id": "dali-sonik-7",
+  "name": "Sonik 7",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 180
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en-ap/products/sonik/sonik-7 (Nominal Impedance 6 Ω); DALI SONIK spec sheet https://www.poulissen.nl/cdn/shop/files/DALI_SONIK_Specificaties.pdf (6 ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://dali-speakers.com/en-ap/products/sonik/sonik-7 (Sensitivity [2.83V/1m] 88.5 dB); DALI SONIK spec sheet https://www.poulissen.nl/cdn/shop/files/DALI_SONIK_Specificaties.pdf (88.5 dB @ 1 m for 2.83 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 30–180 W (https://dali-speakers.com/en-ap/products/sonik/sonik-7)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://dali-speakers.com/en-ap/products/sonik/sonik-7",
+    "https://www.poulissen.nl/cdn/shop/files/DALI_SONIK_Specificaties.pdf",
+    "https://www.audioholics.com/tower-speaker-reviews/dali-sonik"
+  ],
+  "notes": "Rated: 36 Hz–30 kHz ±3 dB, max SPL 110 dB, 2+½-way, 17×45 mm planar + 29 mm soft dome, 2× 7\" woofers, crossover 2,300/14,000 Hz. DALI publishes no minimum impedance; no bench measurement found (HFN lab-tested Sonik 9 only; Audioholics page is a lineup preview, rated specs only)."
+}

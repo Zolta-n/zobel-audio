@@ -1,0 +1,56 @@
+{
+  "id": "dali-rubikore-2",
+  "name": "Rubikore 2",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-2/ (Nominal Impedance 4 Ω); DALI RUBIKORE 2 spec sheet https://iear.be/docs/spec-sheet/200465.pdf (4 ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://dali-speakers.com/en/products/rubikore/rubikore-2/ (Sensitivity [2.83V/1m] 87 dB); DALI RUBIKORE 2 spec sheet https://iear.be/docs/spec-sheet/200465.pdf (87 dB @ 1 m for 2.83 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 40–150 W (https://dali-speakers.com/en/products/rubikore/rubikore-2/; spec sheet https://iear.be/docs/spec-sheet/200465.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://dali-speakers.com/en/products/rubikore/rubikore-2/",
+    "https://iear.be/docs/spec-sheet/200465.pdf",
+    "https://www.stereonet.com/uk/reviews/dali-rubikore-2-loudspeaker-review",
+    "https://hifi.de/test/dali-rubikore-2-test-197818"
+  ],
+  "notes": "Rated: 50 Hz–26 kHz ±3 dB, max SPL 107 dB, 2-way, 29 mm soft dome + 1 x 6½\" woofer, crossover 2.8 kHz, port 44 Hz, 40–150 W recommended. No bench measurement of Rubikore 2 found (STEREO/Erin measured Rubikore 6 only: STEREO min 5 Ω for the 6, not used). StereoNET writes \"87 dB/W/m\"; DALI states 2.83 V/1 m, DALI reference used."
+}

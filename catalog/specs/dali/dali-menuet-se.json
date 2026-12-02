@@ -1,0 +1,54 @@
+{
+  "id": "dali-menuet-se",
+  "name": "Menuet SE",
+  "category": "speaker",
+  "manufacturer": "DALI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.dali-speakers.com/en/products/menuet/dali-menuet-se (Nominal Impedance 4 Ω); DALI MENUET SE spec sheet https://iear.be/docs/spec-sheet/197558.pdf (4.0 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.dali-speakers.com/en/products/menuet/dali-menuet-se (Sensitivity [2.83V/1m] 86 dB); DALI MENUET SE spec sheet https://iear.be/docs/spec-sheet/197558.pdf (86 dB 2.83V/1m)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "DALI publishes no power handling; upper end of Recommended Amp. Power 20–100 W (https://www.dali-speakers.com/en/products/menuet/dali-menuet-se)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.dali-speakers.com/en/products/menuet/dali-menuet-se",
+    "https://iear.be/docs/spec-sheet/197558.pdf"
+  ],
+  "notes": "Rated: 59 Hz–25 kHz ±3 dB, max SPL 105 dB, 2-way, 28 mm soft dome + 1 x 4½\" wood-fibre woofer, crossover 3 kHz, 20–100 W recommended. DALI publishes no minimum impedance; no bench measurement of the SE found (Alpha Audio review has none; DALI-hosted AUDIO/hifi-records tests are of the original Menuet, not used)."
+}
