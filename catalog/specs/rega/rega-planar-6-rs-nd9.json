@@ -1,0 +1,63 @@
+{
+  "id": "rega-planar-6-rs-nd9",
+  "name": "Planar 6 RS + Nd9",
+  "category": "turntable",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/nd9 (Rega Nd9 moving magnet cartridge); https://rega.co.uk/products/planar-6-rs-edition (Planar 6 RS Edition: two cartridge options Nd9 MM or Ania MC factory fitted; connectivity RCA - Phono)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.rega.co.uk/products/nd9 (Nominal Output Voltage: 5-6mV – lower bound stored); https://audiot.co.uk/p-33755-rega-nd9-moving-magnet-cartridge-audio-t.aspx (Nominal output voltage 5 to 6 mV); https://the-ear.net/review-hardware/rega-nd9-the-accidental-masterpiece/ (Nominal output voltage: 5-6mV)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://the-ear.net/review-hardware/rega-nd9-the-accidental-masterpiece/ (The Ear review spec list: Input load impedance: 47kOhms) – not on rega.co.uk spec page",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://rega.co.uk/products/planar-6-rs-edition",
+    "https://www.rega.co.uk/products/nd9",
+    "https://the-ear.net/review-hardware/rega-nd9-the-accidental-masterpiece/",
+    "https://audiot.co.uk/p-33755-rega-nd9-moving-magnet-cartridge-audio-t.aspx",
+    "https://phonophono.de/mwdownloads/download/link/id/1418"
+  ],
+  "notes": "Planar 6 RS Edition (Neo Mk2 PSU) with factory-fitted Rega Nd9 MM (boron cantilever); rega.co.uk offers it with Nd9 or Ania MC. Rega publishes nominal output as a range, 5-6 mV; lower bound 5 mV stored (upper 6 mV). Load 47 kΩ from The Ear's review spec list, not on Rega's own spec page. No load capacitance, coil resistance or inductance published (rega.co.uk page and Nd-range fitting leaflet give only 5-6 mV and 1.75 g; coils 38 µm wire, 1275 turns). No bench measurement found. No built-in phono stage."
+}

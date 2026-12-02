@@ -1,0 +1,56 @@
+{
+  "id": "rega-aya",
+  "name": "Aya",
+  "category": "speaker",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 4,
+          "sensitivityDb_2_83V_1m": 90.8,
+          "powerHandlingW": 110
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://rega.co.uk/products/aya-loudspeakers ('Impedance 6 Ω'); https://www.hifigear.co.uk/rega-aya.html ('Nominal 6 Ω'); https://www.rega.co.uk/pdf/AYA-HFC-march-2024.pdf (HFC review reprint: 6ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://the-ear.net/review-hardware/rega-aya-bargain-speakers-o-the-moment/: 'rated at a nominal 6 Ohms (dipping to just 4 Ohms in the treble region)' – reviewer statement, unclear whether Rega figure or the-ear measurement; Rega publishes no minimum",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: https://www.rega.co.uk/pdf/AYA-HFC-march-2024.pdf (Hi-Fi Choice, March 2024, rega.co.uk reprint) 'Claimed sensitivity: 89.5dB/1W/1M (6ohm)' → 2.83 V at 6 Ω = 2.83²/6 = 1.335 W → 89.5 + 10·log10(1.335) = 89.5 + 1.25 = 90.8 dB @ 2.83 V/1 m (inverse of sensitivityDb1W in src/units.ts). Rega's own page (https://rega.co.uk/products/aya-loudspeakers) and hifigear/the-ear/HiFi Pig give 89.5 dB with no conditions; HFC body text says '89dB/W'",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://rega.co.uk/products/aya-loudspeakers ('Power handling 110W per channel (dependent on amplification)'); https://www.hifigear.co.uk/rega-aya.html ('110w per channel')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rega.co.uk/products/aya-loudspeakers",
+    "https://www.rega.co.uk/pdf/AYA-HFC-march-2024.pdf",
+    "https://www.hifigear.co.uk/rega-aya.html",
+    "https://the-ear.net/review-hardware/rega-aya-bargain-speakers-o-the-moment/",
+    "https://www.hifipig.com/?p=183094"
+  ],
+  "notes": "Rega AYA floorstander (ZRR tweeter, 5\" MX-125 bass/mid, 7\" RR7.8 bass), current on rega.co.uk. Rega: 6 Ω, 89.5 dB (no conditions), 110 W power handling. Sensitivity converted from Hi-Fi Choice's 'claimed 89.5dB/1W/1M (6ohm)' to 90.8 dB @ 2.83 V (derived, verify) – if Rega's 89.5 dB is actually a 2.83 V figure, 89.5 is right (same open question as rega-kyte). Min impedance 4 Ω from the-ear review text ('dipping to just 4 Ohms in the treble'), not a Rega figure. No frequency-response spec published; no bench measurement (HFN/Stereophile) found; the-ear published only an unlabeled in-room sweep."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "rega-aos-mc",
+  "name": "Aos MC",
+  "category": "preamp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 1000,
+          "gainDb": 69
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 13
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/aos-mc (moving-coil-only phono stage); https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf: resistive loading 70/100/150/400 Ω, default '100Ω and 1000pF' (DIP 1 on, 2 off); https://www.rega.co.uk/products/aos-mc: 'Input Load 70, 100, 150, & 400Ω'; https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx: 70/100/150/400 Ω. Default 100 Ω stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf: '1000, 4300pF', default 1000 pF (DIP 3 off); https://www.rega.co.uk/products/aos-mc: 'Capacitive Load 1000, 4300pF'; https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf: high gain (0 dB setting, DIP 4 on = default) '69dB at 1kHz', low gain 63 dB; https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx: '69 dB at 1 kHz' / 63 dB; https://www.rega.co.uk/products/aos-mc says 69.3 dB / 63.5 dB. 69 dB stored (sensitivity 75 µV for 200 mV → 20·log10(200/0.075) = 68.5 dB, consistent)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf: 'Output resistance 100Ω'; https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx: 'Output resistance: 100 O[hm]'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf: 'Maximum output level 13V RMS'; https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx: '13 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/aos-mc",
+    "https://www.rega.co.uk/download/Aos_MC_-_User_Manual_EN_-_Ver_3.pdf",
+    "https://audiot.co.uk/p-34035-rega-aos-mc-phono-stage-rega-audio-t.aspx"
+  ],
+  "notes": "MC-only phono stage derived from the Aura. RCA in, RCA out (single output), earth terminal; rear DIP switches: load 70/100/150/400 Ω, capacitance 1000/4300 pF, gain 69/63 dB. Record stores the manual's factory default (100 Ω, 1000 pF, high gain 69 dB, 'recommended for Rega MC cartridges'). rega.co.uk product page quotes 69.3/63.5 dB, manual and Audio T 69/63 dB. Sensitivity 75 µV (high) / 145 µV (low) for 200 mV out; max input 5.1 mV (high) / 10 mV (low) at 1 kHz; max output 13 Vrms (WARN >12 V expected); output 100 Ω. Noise 'S/N -67dB' (reference unclear), THD+N 0.035% at 1 V (low gain). No bench measurements found (AnalogPlanet review robots-blocked; The Ear/Hi-Fi+/HFC reprints are listening reviews)."
+}

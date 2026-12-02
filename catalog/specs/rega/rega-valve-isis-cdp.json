@@ -1,0 +1,179 @@
+{
+  "id": "rega-valve-isis-cdp",
+  "name": "Valve Isis CDP",
+  "category": "source",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.06,
+      "chipset": "Wolfson WM8741 ×2"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx (Valve Isis: 'USB resolution: 16 bit', 'USB sampling rates: 44.1kHz and 48kHz') → PCM; https://highfidelity.pl/@main-160&lang=en (manufacturer data: USB 16/44.1/48 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('USB sampling rates: 44.1kHz and 48kHz'); https://highfidelity.pl/@main-160&lang=en ('16 /44,1/48 kHz'); https://www.theaudiobeat.com/equipment/rega_valve_isis.htm ('up to 16-bit/48kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('USB resolution: 16 bit'); https://highfidelity.pl/@main-160&lang=en; https://www.theaudiobeat.com/equipment/rega_valve_isis.htm ('up to 16-bit/48kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "https://www.rega.co.uk/products/valve-isis (isolated double-clocked USB interface); https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis (isolated, double-clocked, own regulated supply)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-160&lang=en (manufacturer data as printed in the review, RCA: '2,4 V source impedance 600 Ω'); https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis (both outputs 2.4 V from 600 Ω)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://highfidelity.pl/@main-160&lang=en (RCA: '2,4 V source impedance 600 Ω'); https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis (2.4 V). Nominal 0 dBFS level",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-160&lang=en (XLR: '2,4 V source impedance 600 Ω'); https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis (600 Ω). Transformer-balanced output (https://rega.co.uk/download/valve-isis-manual-english-text-only.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://highfidelity.pl/@main-160&lang=en (XLR: '2,4 V source impedance 600 Ω'); https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis (2.4 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.rega.co.uk/products/valve-isis and https://rega.co.uk/download/valve-isis-manual-english-text-only.pdf ('The overall THD is typically 0.06%' – THD, not THD+N); https://audiot.co.uk/p-12163-isis.aspx ('Typical THD: Approximately 0.06 per cent'); https://highfidelity.pl/@main-160&lang=en ('< 0,06%')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.rega.co.uk/products/valve-isis (twin Wolfson WM8741); https://rega.co.uk/download/valve-isis-manual-english-text-only.pdf ('Wolfson WM8741'); https://www.theaudiobeat.com/equipment/rega_valve_isis.htm ('Wolfson WM8741 DACs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "CD transport, Redbook only (https://www.rega.co.uk/products/valve-isis: 'Digital Sampling Frequency 44.1 kHz') → PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz (https://www.rega.co.uk/products/valve-isis: 'Digital Sampling Frequency: 44.1 kHz'); no S/PDIF output rate published; https://highfidelity.pl/@main-160&lang=en: 'S/PDIF output 0,5 V source impedance 75 Ω'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit (https://www.rega.co.uk/products/valve-isis); no S/PDIF word length published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "CD transport, Redbook only (https://www.rega.co.uk/products/valve-isis: 'Digital Sampling Frequency 44.1 kHz') → PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz (https://www.rega.co.uk/products/valve-isis: 'Digital Sampling Frequency: 44.1 kHz'); no S/PDIF output rate published; https://highfidelity.pl/@main-160&lang=en: 'Toslink compatible output'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit (https://www.rega.co.uk/products/valve-isis); no S/PDIF word length published",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/valve-isis",
+    "https://rega.co.uk/download/valve-isis-manual-english-text-only.pdf",
+    "https://audiot.co.uk/p-12163-isis.aspx",
+    "https://highfidelity.pl/@main-160&lang=en",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/valve-isis",
+    "https://www.theaudiobeat.com/equipment/rega_valve_isis.htm",
+    "https://6moons.com/audioreviews/rega2/1.html"
+  ],
+  "notes": "Current Rega name 'Valve Isis Ref' / 'Valve IsisRef' (rega.co.uk); csv 'Valve Isis CDP'. Redbook CD player, twin Wolfson WM8741, 5814A + ECC88 valve output stage, transformer-balanced XLR; RCA output also fitted (6moons, The Audio Beat), per the manual not fully isolated. Analogue 2.4 V / 600 Ω for both RCA and XLR comes from manufacturer data reprinted by HighFidelity.pl, matched by hifiverse.io – not on rega.co.uk or in the text-only manual; RCA marked verify. THD typically 0.06% (rated, a THD figure stored as THD+N); FR 30 Hz–20 kHz ±0.5 dB (HighFidelity.pl). Dynamic range/S/N not published. USB 16-bit 44.1/48 kHz, isolated. No bench measurements found."
+}

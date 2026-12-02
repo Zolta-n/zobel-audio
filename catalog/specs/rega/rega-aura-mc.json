@@ -1,0 +1,100 @@
+{
+  "id": "rega-aura-mc",
+  "name": "Aura MC",
+  "category": "preamp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 1000,
+          "gainDb": 69.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 14.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 29
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/aura-mc (MC phono stage); https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf; https://hifi.de/test/rega-aura-test-278517 ('1x Cinch (MC)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf: 50/100/150/300/400 Ω, 100 Ω 'optimised for the Rega range of MC cartridges' (no factory default named); https://www.rega.co.uk/products/aura-mc: 'Input Load 50, 100, 150, 300 & 400 Ω'; https://audiot.co.uk/p-26453-aura.aspx: same list. 100 Ω stored (hifi.de lists 20/100/200/300/400 Ω – disagrees)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf: 1000/2000/3200/4300/5700 pF, 1000 pF optimised for Rega MC; https://www.rega.co.uk/products/aura-mc; https://audiot.co.uk/p-26453-aura.aspx; https://hifi.de/test/rega-aura-test-278517. 1000 pF stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf: 'Gain I selects 69.5dB (switch out) and Gain II selects 63.5dB (switch in)'; https://www.rega.co.uk/products/aura-mc: 69.5 dB (Gain I) / 63.5 dB (Gain II); https://audiot.co.uk/p-26453-aura.aspx; https://hifi.de/test/rega-aura-test-278517. Gain I 69.5 dB stored (sensitivity 67 µV for 200 mV → 69.5 dB, consistent); front-panel switch, no factory default stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf: output impedance 100 Ω unbalanced; https://audiot.co.uk/p-26453-aura.aspx: 'Unbalanced output resistance: 100 O[hm]', min. load 500 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-26453-aura.aspx: 'Maximum unbalanced output: 14.5 V RMS' (manual table garbled in fetch; not independently confirmed)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf: output impedance 200 Ω balanced; https://audiot.co.uk/p-26453-aura.aspx: 'Balanced output resistance: 200 O[hm]', min. load 1000 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-26453-aura.aspx: 'Maximum balanced output: 29 V RMS' (2 × unbalanced)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/aura-mc",
+    "https://www.rega.co.uk/download/Aura---User-Manual-Multilingual---Ver-3.pdf",
+    "https://audiot.co.uk/p-26453-aura.aspx",
+    "https://hifi.de/test/rega-aura-test-278517"
+  ],
+  "notes": "Reference MC-only phono stage. 1× RCA in, RCA + XLR out (both driven; balanced pin 2 = unbalanced signal), earth terminal. Front-panel switching: load 50/100/150/300/400 Ω, capacitance 1000/2000/3200/4300/5700 pF, gain 69.5 (I) / 63.5 dB (II), mute, mono. Record stores Rega's recommended setting for Rega MC (100 Ω, 1000 pF) and Gain I; no factory default named – status verify. Sensitivity 67 µV (69.5 dB) / 131 µV (63.5 dB) for 200 mV unbalanced (400 mV balanced); overload 4.9 mV / 9.6 mV at 1 kHz; output 100 Ω RCA / 200 Ω XLR, min load 500/1000 Ω; max out 14.5 / 29 Vrms (Audio T; WARN >12 V expected); noise -77/-82 dBV A-wtd. hifi.de lists loads 20/100/200/300/400 Ω, which disagrees with Rega and Audio T (50/100/150/300/400). No bench measurements found (HFC/The Ear/Hi-Fi+/What Hi-Fi listening reviews only)."
+}

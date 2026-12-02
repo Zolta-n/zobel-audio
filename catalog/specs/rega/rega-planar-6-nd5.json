@@ -1,0 +1,62 @@
+{
+  "id": "rega-planar-6-nd5",
+  "name": "Planar 6 + Nd5",
+  "category": "turntable",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.rega.co.uk/products/nd5 ('The all new Nd5 moving magnet cartridge'); https://www.rega.co.uk/products/planar-6 (Nd5 (MM) factory-fitted option); https://www.rega.co.uk/pdf/The-Ear-Rega-Nd5.pdf (Type: moving magnet cartridge)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.rega.co.uk/products/nd5 ('Nominal output voltage 5-6mV' – lower bound stored); https://www.rega.co.uk/download/Nd_Cartridge_Range_-_User_Leaflet_-_Ver_1.pdf (5-6mV); https://www.rega.co.uk/pdf/The-Ear-Rega-Nd5.pdf (5-6mV). Same as rega-planar-3-rs-nd5",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.rega.co.uk/pdf/The-Ear-Rega-Nd5.pdf (The Ear review reprint on rega.co.uk, spec list: 'Input load impedance: 47kOhms'). Same as rega-planar-3-rs-nd5",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.rega.co.uk/products/planar-6",
+    "https://www.rega.co.uk/products/nd5",
+    "https://www.rega.co.uk/download/Nd_Cartridge_Range_-_User_Leaflet_-_Ver_1.pdf",
+    "https://www.rega.co.uk/pdf/The-Ear-Rega-Nd5.pdf"
+  ],
+  "notes": "Planar 6 (RB330 arm, Neo Mk2 PSU) with factory-fitted Rega Nd5 MM. Cartridge data reused from rega-planar-3-rs-nd5 (Nd5 page re-read this run: 5-6 mV, 1.75 g, 38 µm/1275-turn coils): 5 mV stored (lower bound of 5-6 mV); 47 kΩ load from The Ear spec list (rega.co.uk reprint), not on Rega's own spec page. Rega publishes no load capacitance or coil resistance/inductance for Nd cartridges. No bench measurement found. No built-in phono stage."
+}

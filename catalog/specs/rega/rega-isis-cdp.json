@@ -1,0 +1,178 @@
+{
+  "id": "rega-isis-cdp",
+  "name": "Isis CDP",
+  "category": "source",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 560,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 560,
+          "maxOutputVrms": 4.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0013,
+      "chipset": "Burr-Brown PCM1794 ×2 (dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('USB input: USB Type-B', 'USB resolution: 16 bit', 'USB sampling rates: 44.1kHz and 48kHz') → PCM; https://www.rega.co.uk/download/isis-manual.pdf ('16bit/44.1 & 48K files … via the USB interface')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('USB sampling rates: 44.1kHz and 48kHz'); https://www.rega.co.uk/download/isis-manual.pdf ('16bit/44.1 & 48K'); https://www.hifiverse.io/components/sources/cd-sacd-players/isis (16-bit at 44.1 or 48 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('USB resolution: 16 bit'); https://www.rega.co.uk/download/isis-manual.pdf ('16bit'); https://www.tonepublications.com/?p=4195 (cannot play 24/96 files)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "https://www.rega.co.uk/products/isis ('an isolated double-clocked USB interface'); https://www.rega.co.uk/download/isis-manual.pdf (same wording)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('RCA output source impedance: 560 ohms'); https://www.hifiverse.io/components/sources/cd-sacd-players/isis (560 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('RCA analogue output: 2.2V'); https://www.hifiverse.io/components/sources/cd-sacd-players/isis (RCA 2.2 V). Nominal 0 dBFS level",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('XLR output source impedance: 560 ohms'); https://www.hifiverse.io/components/sources/cd-sacd-players/isis (560 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-12163-isis.aspx ('Balanced XLR output: 4.4V'); https://www.hifiverse.io/components/sources/cd-sacd-players/isis (balanced XLR 4.4 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.rega.co.uk/products/isis ('THD+Noise < 0.0013%'); https://audiot.co.uk/p-12163-isis.aspx ('Less than 0.0013 per cent') – upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.rega.co.uk/products/isis (two Burr Brown PCM1794 in parallel dual mono mode); https://www.tonepublications.com/?p=4195 (two PCM1794 in dual mono)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "CD transport, Redbook only (https://www.rega.co.uk/products/isis: 'Digital Sampling Frequency 44.1 kHz') → PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz (https://www.rega.co.uk/products/isis: 'Digital Sampling Frequency: 44.1 kHz'); no S/PDIF output rate published; https://audiot.co.uk/p-12163-isis.aspx: 'Coaxial digital output: 0.5V, 75 ohms'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit (https://www.rega.co.uk/products/isis); no S/PDIF word length published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "CD transport, Redbook only (https://www.rega.co.uk/products/isis: 'Digital Sampling Frequency 44.1 kHz') → PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: Redbook CD → 44.1 kHz (https://www.rega.co.uk/products/isis: 'Digital Sampling Frequency: 44.1 kHz'); no S/PDIF output rate published; https://audiot.co.uk/p-12163-isis.aspx: 'Optical digital output: Toslink'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: Redbook CD = 16-bit (https://www.rega.co.uk/products/isis); no S/PDIF word length published",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rega.co.uk/products/isis",
+    "https://www.rega.co.uk/isis.html",
+    "https://www.rega.co.uk/download/isis-manual.pdf",
+    "https://audiot.co.uk/p-12163-isis.aspx",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/isis",
+    "https://www.tonepublications.com/?p=4195"
+  ],
+  "notes": "Current Rega name is 'Isis Ref' / 'IsisRef' (rega.co.uk heading); retailers call it Isis Reference – csv name 'Isis CDP'. Redbook CD player with USB input (isolated, double-clocked, 16-bit 44.1/48 kHz), RCA + balanced XLR analogue outs, coax (0.5 V/75 Ω) and Toslink digital outs; no coax/optical inputs. Analogue levels/impedance (2.2 V RCA, 4.4 V XLR, 560 Ω both) from Audio T's spec list, matched by hifiverse.io; the Rega manual PDF's spec table text is font-garbled and its values could not be read, rega.co.uk spec table omits them. dac: THD+N <0.0013% and FR 17 Hz–20 kHz ±0.1 dB rated; dynamic range not published ('wide'). USB mode (async/adaptive) not stated. No bench measurement (HFN/Stereophile/SoundStage!) found."
+}

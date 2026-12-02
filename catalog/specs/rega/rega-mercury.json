@@ -1,0 +1,519 @@
+{
+  "id": "rega-mercury",
+  "name": "Mercury",
+  "category": "preamp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.44,
+          "maxInputVrms": 25
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.22,
+          "maxInputVrms": 12.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.22,
+          "maxInputVrms": 12.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.22,
+          "maxInputVrms": 12.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.22,
+          "maxInputVrms": 12.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.22,
+          "maxInputVrms": 12.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "galvanicIsolation": true,
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "galvanicIsolation": true,
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 2.8,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 47,
+          "maxOutputVrms": null,
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 47,
+          "maxOutputVrms": null,
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": null,
+          "gainDb": 0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 10.85,
+          "maxCurrentMa": 273,
+          "powerMw": [
+            {
+              "ohm": 33,
+              "mw": 2500
+            },
+            {
+              "ohm": 240,
+              "mw": 500
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0045,
+      "chipset": "WM8742 (×2)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: balanced line in (Input 1, XLR) '25V max (0dB gain) / 15kΩ'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '15 kilohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: pre-amp sensitivity 440 mV balanced for 1.6 V balanced out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced or 440mV balanced'. Rated sensitivity for rated output, not for max output (max output not published)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '25V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '25V at 0dB gain'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Line In (Input 2-5 and Record In) 12.5V max (0dB gain) / minimum 20kΩ (max gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Minimum 20 kilohms at maximum gain'. Minimum value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 220 mV unbalanced in gives 820 mV out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced'. Rated sensitivity for rated output, not for max output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '12.5V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Line In (Input 2-5 and Record In) 12.5V max (0dB gain) / minimum 20kΩ (max gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Minimum 20 kilohms at maximum gain'. Minimum value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 220 mV unbalanced in gives 820 mV out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced'. Rated sensitivity for rated output, not for max output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '12.5V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Line In (Input 2-5 and Record In) 12.5V max (0dB gain) / minimum 20kΩ (max gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Minimum 20 kilohms at maximum gain'. Minimum value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 220 mV unbalanced in gives 820 mV out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced'. Rated sensitivity for rated output, not for max output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '12.5V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Line In (Input 2-5 and Record In) 12.5V max (0dB gain) / minimum 20kΩ (max gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Minimum 20 kilohms at maximum gain'. Minimum value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 220 mV unbalanced in gives 820 mV out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced'. Rated sensitivity for rated output, not for max output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '12.5V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Line In (Input 2-5 and Record In) 12.5V max (0dB gain) / minimum 20kΩ (max gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Minimum 20 kilohms at maximum gain'. Minimum value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 220 mV unbalanced in gives 820 mV out at max gain; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: '220mV unbalanced'. Rated sensitivity for rated output, not for max output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.maxInputVrms": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: '12.5V max (0dB gain)'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: S/PDIF co-ax and optical '16-24 bit @ 32/44.1/48/88.2/96/176.4/192kHz' (PCM); https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'only supports DSD playback over USB via DoP'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit @ ... 192kHz'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (2× coax); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: S/PDIF co-ax and optical '16-24 bit @ 32/44.1/48/88.2/96/176.4/192kHz' (PCM); https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'only supports DSD playback over USB via DoP'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit @ ... 192kHz'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (2× coax); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.formats": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: S/PDIF co-ax and optical '16-24 bit @ 32/44.1/48/88.2/96/176.4/192kHz' (PCM); https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'only supports DSD playback over USB via DoP'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit @ ... 192kHz'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (2× optical); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "Toslink optical input (https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx) – optical is inherently galvanically isolated (types.ts)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: S/PDIF co-ax and optical '16-24 bit @ 32/44.1/48/88.2/96/176.4/192kHz' (PCM); https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'only supports DSD playback over USB via DoP'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit @ ... 192kHz'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (2× optical); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: '16-24 bit'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "Toslink optical input (https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx) – optical is inherently galvanically isolated (types.ts)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: USB '16-32 bit @ 44.1/48/88.2/96/176.4/192kHz PCM or DSD64 (DoP), Asynchronous'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (USB 2.0 Type-B); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: USB '16-32 bit @ 44.1/48/88.2/96/176.4/192kHz PCM or DSD64 (DoP), Asynchronous'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (USB 2.0 Type-B); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: USB '16-32 bit @ 44.1/48/88.2/96/176.4/192kHz PCM or DSD64 (DoP), Asynchronous'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (USB 2.0 Type-B); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.dsdMaxRateMhz": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: USB '16-32 bit @ 44.1/48/88.2/96/176.4/192kHz PCM or DSD64 (DoP), Asynchronous'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (USB 2.0 Type-B); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.usbMode": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: USB '16-32 bit @ 44.1/48/88.2/96/176.4/192kHz PCM or DSD64 (DoP), Asynchronous'; https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf (USB 2.0 Type-B); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Unbalanced Pre Out Max gain 11.5dB / 47Ω'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Output impedance: 47 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: unbalanced pre-out max gain 11.5 dB; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx. Cross-check 20·log10(820/220) = 11.4 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: balanced pre-out '47Ω' (row partly garbled in PDF text); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: 'Output impedance: 47 ohms' (one figure for both outputs)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: balanced pre-out max gain 11.5 dB from balanced input (17.5 dB from unbalanced input); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx. 11.5 dB stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Record Out Gain 0dB / 100Ω'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx: record output 100 ohms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf: 'Record Out Gain 0dB' (not affected by volume); https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: headphone 'Max Level 240Ω 10.85V / 0.5W @ 0.1% THD+N'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx. Loaded (240 Ω) figure – no-load voltage not published, so true max is ≥ this",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: rated 9 V into 33 Ω (https://www.rega.co.uk/products/mercury-pre-amplifier: 'Max Level 33Ω 9V / 2.5W @ 0.1% THD+N') → 9/33 = 273 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: 2.5 W into 33 Ω, 0.5 W into 240 Ω at 0.1% THD+N; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.rega.co.uk/products/mercury-pre-amplifier: DAC 'THD+N Typically 0.0045% @ 1kHz 0dBFS 2V Pre Out'; https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.rega.co.uk/products/mercury-pre-amplifier",
+    "https://www.rega.co.uk/download/Mercury_-_User_Manual_EN_-_Ver_2.pdf",
+    "https://audiot.co.uk/p-33642-rega-mercury-reference-pre-amplifier-with-dac-audio-t.aspx",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/rega-mercury-solis",
+    "https://www.rega.co.uk/pdf/HFC_539_Rega_Reprint-LOW_1.pdf",
+    "https://highfidelity.pl/@main-1581&lang=en",
+    "https://hifi.de/test/rega-mercury-test-268564"
+  ],
+  "notes": "Reference line preamp with DAC and headphone amp (no phono). Inputs: 1× XLR (15 kΩ, 25 V max), 4× RCA line + RCA record in (≥20 kΩ, 12.5 V max; one RCA input switchable to AV bypass, not modelled), 2× coax + 2× Toslink (PCM ≤24/192), USB-B async (PCM ≤32/192, DSD64 DoP). Outputs: RCA + XLR pre-out (47 Ω, max gain 11.5 dB; XLR out 17.5 dB from an RCA input), RCA record out (0 dB, 100 Ω), front 6.3 mm headphone (What Hi-Fi, High Fidelity) – pre-out muted when headphones inserted. Line-in sensitivity stored is Rega's rated 220/440 mV for 820 mV/1.6 V out at max gain (no max output published – pre-out maxOutputVrms null). Headphone: 9 V/2.5 W into 33 Ω, 10.85 V/0.5 W into 240 Ω (0.1% THD+N); output impedance not published. DAC: two Wolfson WM8742 (HFC 539, What Hi-Fi; hifi.de says WM8720), THD+N 0.0045%; no dynamic range/S/N published. Pre THD+N 0.001%. No bench measurements found."
+}

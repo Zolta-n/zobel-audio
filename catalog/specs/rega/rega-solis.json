@@ -1,0 +1,129 @@
+{
+  "id": "rega-solis",
+  "name": "Solis",
+  "category": "power_amp",
+  "manufacturer": "Rega",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 26000,
+          "inputSensitivityVrms": 1.64
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 35000,
+          "inputSensitivityVrms": 0.82
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 168
+            },
+            {
+              "ohm": 4,
+              "watts": 305
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 33.3,
+          "inputSensitivityVrms": 0.82
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: balanced input '1.64V at 26kΩ'; https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx: 'Balanced input impedance: 26 kilohms'; https://highfidelity.pl/@main-1581&lang=en: 'XLR 1.64 V/26 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: balanced '1.64V at 26kΩ'; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx: 'Balanced input sensitivity: 1.64V'; https://highfidelity.pl/@main-1581&lang=en",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: unbalanced input '820mV at 35kΩ'; https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx: 'Unbalanced input impedance: 35 kilohms'; https://highfidelity.pl/@main-1581&lang=en: 'RCA 820 mV/35 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: unbalanced '820mV at 35kΩ'; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx: 'Unbalanced input sensitivity: 820mV'; https://highfidelity.pl/@main-1581&lang=en",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: '168W RMS per channel into 8Ω', '305W RMS per channel into 4Ω' (@1 kHz, 0.1% THD); https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx; https://highfidelity.pl/@main-1581&lang=en. No 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf: speaker terminals 'intended for use with 4-16Ω speakers' (sustained high level below 6 Ω runs warmer); 305 W/4 Ω rated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: 'Power Amplifier Gain 33.3dB'; https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx. Cross-check: √(168×8) = 36.66 V / 0.82 V → 33.0 dB (unbalanced); balanced in: 36.66/1.64 → 27.0 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.rega.co.uk/products/solis-power-amplifier: unbalanced 820 mV; https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx (balanced 1.64 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxInputVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxInputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.rega.co.uk/products/solis-power-amplifier",
+    "https://www.rega.co.uk/download/Solis_-_User_Manual_EN_-_Ver_1.pdf",
+    "https://audiot.co.uk/p-33641-rega-solis-reference-stereo-power-amplifier-audio-t.aspx",
+    "https://highfidelity.pl/@main-1581&lang=en",
+    "https://hifi.de/test/rega-solis-test-269070"
+  ],
+  "notes": "Reference stereo power amp (partner of Mercury). One XLR pair + one RCA pair, selected by rear switch; one set of speaker terminals; 12 V trigger in/out. Rated 168 W/8 Ω, 305 W/4 Ω (1 kHz, 0.1% THD); 4–16 Ω speakers. Gain 33.3 dB rated – applies to the RCA input; XLR needs 1.64 V for full power (≈27 dB). No damping factor or output impedance published (Zout null). THD+N 0.015% at 100 W/8 Ω. No bench measurements found (HFC 539, What Hi-Fi, hifi.de, High Fidelity (PL) are listening reviews)."
+}
