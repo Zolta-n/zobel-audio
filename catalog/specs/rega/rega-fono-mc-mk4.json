@@ -38,19 +38,22 @@
       "status": "filled"
     },
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://www.rega.co.uk/products/fono-mc-mk4: input loading resistance '1 and 2 off = 400 Ω / 1 on = 100 Ω / 2 on = 150 Ω / 1 and 2 on = 70 Ω'; default (switches off) 400 Ω stored",
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: input loading resistance '1 and 2 off = 400 Ω / 1 on = 100 Ω / 2 on = 150 Ω / 1 and 2 on = 70 Ω'; default (switches off) 400 Ω stored; corroborated: https://hifi.de/test/rega-fono-mc-mk4-test-148407 (Technische Daten: 63.5/69.5 dB, 70/100/150/400 Ω, 1000/4300 pF)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputCapacitancePf": {
-      "source": "https://www.rega.co.uk/products/fono-mc-mk4: '3 off = 1000 pF / 3 on = 4300 pF'; default 1000 pF stored",
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: '3 off = 1000 pF / 3 on = 4300 pF'; default 1000 pF stored; corroborated: https://hifi.de/test/rega-fono-mc-mk4-test-148407 (Technische Daten: 63.5/69.5 dB, 70/100/150/400 Ω, 1000/4300 pF)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.gainDb": {
-      "source": "https://www.rega.co.uk/products/fono-mc-mk4: gain at 1 kHz '4 off = 63.5 dB / 4 on = 69.5 dB'; default 63.5 dB stored (consistent with 133 µV for 200 mV out)",
+      "source": "https://www.rega.co.uk/products/fono-mc-mk4: gain at 1 kHz '4 off = 63.5 dB / 4 on = 69.5 dB'; default 63.5 dB stored (consistent with 133 µV for 200 mV out); corroborated: https://hifi.de/test/rega-fono-mc-mk4-test-148407 (Technische Daten: 63.5/69.5 dB, 70/100/150/400 Ω, 1000/4300 pF)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "https://www.rega.co.uk/products/fono-mc-mk4: output impedance 200 Ω (recommended min. output load 5 kΩ)",
@@ -65,7 +68,8 @@
   },
   "missing_fields": [],
   "sources": [
-    "https://www.rega.co.uk/products/fono-mc-mk4"
+    "https://www.rega.co.uk/products/fono-mc-mk4",
+    "https://hifi.de/test/rega-fono-mc-mk4-test-148407"
   ],
-  "notes": "Switchable MC stage (DIP switches): load 70/100/150/400 Ω, capacitance 1000/4300 pF, gain 63.5/69.5 dB – record stores the factory default (all switches off: 400 Ω, 1000 pF, 63.5 dB). Input sensitivity 133 µV (63.5 dB) / 67 µV (69.5 dB) for 200 mV out; overload 6.7 mV / 3.4 mV. RCA in, RCA out; external 24 V AC PSU. No S/N published. No bench measurements found (HFC group test reprint at rega.co.uk/pdf/FONO-MC-MK4-HFC-495-GT-phono-Rega-Reprint.pdf not checked for lab data). Input capacitance 1000 pF is high by design (WARN expected)."
+  "notes": "Switchable MC stage (DIP switches): load 70/100/150/400 Ω, capacitance 1000/4300 pF, gain 63.5/69.5 dB – record stores the factory default (all switches off: 400 Ω, 1000 pF, 63.5 dB). Input sensitivity 133 µV (63.5 dB) / 67 µV (69.5 dB) for 200 mV out; overload 6.7 mV / 3.4 mV. RCA in, RCA out; external 24 V AC PSU. No S/N published. No bench measurements found (HFC group test reprint at rega.co.uk/pdf/FONO-MC-MK4-HFC-495-GT-phono-Rega-Reprint.pdf not checked for lab data). Input capacitance 1000 pF is high by design (WARN expected). Check 2026-12-02: all values re-confirmed on rega.co.uk; load/cap/gain corroborated by hifi.de. HFC 495 reprint checked – listening only, no lab data. Rega recommends 100 Ω / 1000 pF / high gain (69.5 dB) for Rega MC cartridges; record keeps switches-off default."
 }

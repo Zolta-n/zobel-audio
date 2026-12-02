@@ -51,14 +51,16 @@
       "status": "filled"
     },
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'",
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'; corroborated: https://www.rega.co.uk/download/fono-mini-a2d-instructions-english-complete.pdf (manual: 47k +100pF, 5mV for 500mV out, 70mV max in, 100 Ohms out)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputCapacitancePf": {
-      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'",
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: input loading '47 k +100 pF'; corroborated: https://www.rega.co.uk/download/fono-mini-a2d-instructions-english-complete.pdf (manual: 47k +100pF, 5mV for 500mV out, 70mV max in, 100 Ohms out)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.gainDb": {
       "source": "derived: rated input sensitivity '5 mV for 500 mV Output' (https://www.rega.co.uk/products/fono-mini-a2d) → 20·log10(500/5) = 40 dB",
@@ -66,9 +68,10 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.rega.co.uk/products/fono-mini-a2d: output impedance 100 Ω",
+      "source": "https://www.rega.co.uk/products/fono-mini-a2d: output impedance 100 Ω; corroborated: https://www.rega.co.uk/download/fono-mini-a2d-instructions-english-complete.pdf (manual: 47k +100pF, 5mV for 500mV out, 70mV max in, 100 Ohms out)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
       "source": "derived: rated max input 70 mV @1 kHz × gain ×100 (40 dB) = 7.0 Vrms (https://www.rega.co.uk/products/fono-mini-a2d); output at input overload, not a published output clip figure",
@@ -93,7 +96,8 @@
   },
   "missing_fields": [],
   "sources": [
-    "https://www.rega.co.uk/products/fono-mini-a2d"
+    "https://www.rega.co.uk/products/fono-mini-a2d",
+    "https://www.rega.co.uk/download/fono-mini-a2d-instructions-english-complete.pdf"
   ],
-  "notes": "Current product is the Fono Mini A2D MK2 (rega.co.uk page and manual are MK2); specs here are the MK2's – coordinator may want to rename the row. MM only. RCA phono in, RCA line out, USB-B A/D output (7.5 mV input = 0 dBFS). S/N 78 dBA ref 5 mV. External 24 V AC PSU. No bench measurements found."
+  "notes": "Current product is the Fono Mini A2D MK2 (rega.co.uk page and manual are MK2); specs here are the MK2's – coordinator may want to rename the row. MM only. RCA phono in, RCA line out, USB-B A/D output (7.5 mV input = 0 dBFS). S/N 78 dBA ref 5 mV. External 24 V AC PSU. No bench measurements found. Check 2026-12-02: all values re-confirmed on rega.co.uk and the English manual PDF (manual does not state MK1/MK2; same figures). Gain 40 dB and maxOut 7.0 V derivations verified."
 }

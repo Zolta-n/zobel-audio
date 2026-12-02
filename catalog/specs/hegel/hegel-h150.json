@@ -12,7 +12,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 11400,
-          "inputSensitivityVrms": 0.65
+          "inputSensitivityVrms": 0.655
         }
       },
       {
@@ -33,7 +33,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 52800,
-          "gainDb": null
+          "gainDb": 46.2
         }
       },
       {
@@ -111,7 +111,7 @@
           "ratedMinImpedanceOhm": 2,
           "outputImpedanceOhm": 0.05,
           "gainDb": 31.5,
-          "inputSensitivityVrms": 0.65
+          "inputSensitivityVrms": 0.655
         }
       },
       {
@@ -169,7 +169,7 @@
       "dynamicRangeDb": 105.2,
       "thdPlusNPct": 0.013,
       "intrinsicJitterPs": 5,
-      "chipset": "not named (custom four-layer DAC board)"
+      "chipset": "AK4493SEQ"
     }
   },
   "field_meta": {
@@ -179,9 +179,10 @@
       "status": "filled"
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: rated 75 W/8 Ω (https://www.hegel.com/en/products/integrated/h150) → V = √(75×8) = 24.49 Vrms; SoundStage! measured gain line→speaker 31.5 dB XLR (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) = ×37.58 → 24.49/37.58 = 0.65 Vrms",
-      "confidence": "derived",
-      "status": "filled"
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: line table 'Input sensitivity (75W 8 ohms, maximum volume)' 0.655 Vrms (L and R); consistent with rated 75 W/8 Ω (24.49 V) / 31.5 dB XLR gain = 0.65 Vrms",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: input impedance line RCA 7.9k Ω (L and R)",
@@ -310,9 +311,10 @@
       "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "derived: rated 75 W/8 Ω (https://www.hegel.com/en/products/integrated/h150) → V = √(75×8) = 24.49 Vrms; SoundStage! measured gain line→speaker 31.5 dB XLR (https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article) = ×37.58 → 24.49/37.58 = 0.65 Vrms",
-      "confidence": "derived",
-      "status": "filled"
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: line table 'Input sensitivity (75W 8 ohms, maximum volume)' 0.655 Vrms (L and R); consistent with rated 75 W/8 Ω (24.49 V) / 31.5 dB XLR gain = 0.65 Vrms",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: pre-out output impedance 1002 Ω; HFN lab 935 Ω (https://www.hegel.com/images/reviews/H150hifinewsuk.pdf)",
@@ -381,17 +383,17 @@
       "status": "verify"
     },
     "dac.chipset": {
-      "source": "https://www.hegel.com/en/products/integrated/h150: 'custom-designed, four-layered digital-to-analog converter (DAC)', chip not named; https://soundstagehifi.com/index.php/equipment-reviews/2028-hegel-music-systems-h150-streaming-integrated-amplifier: chip not named, differs from H120",
+      "source": "https://www.hegel.com/images/reviews/H150hifinewsuk.pdf: HFN 'Handling digital sources is a custom-designed DAC stage incorporating AKM's AK4493SEQ chip'; Hegel (https://www.hegel.com/en/products/integrated/h150) only says 'custom-designed, four-layered DAC'",
       "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97%3Aamplifier-measurements&id=3039%3Ahegel-music-systems-h150-streaming-integrated-amplifier-measurements&option=com_content&view=article: phono table 'Gain (default phono preamplifier)' 46.2 dB (L), 46.4 dB (R), lower stored. Cross-check: 'Input sensitivity' 3.15 mVrms (L) → 46.2 dB phono + 31.6 dB line→speaker = 77.8 dB = ×7762 → 3.15 mV × 7762 = 24.45 Vrms = 75 W/8 Ω, i.e. 46.2 dB is the phono-stage gain alone (SoundStage row label says '149W', which does not reconcile; 75 W does)",
+      "confidence": "measured",
       "status": "filled"
     }
   },
   "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "gainDb"
-    },
     {
       "portType": "outputs",
       "index": 1,
@@ -405,5 +407,5 @@
     "https://www.hegel.com/images/reviews/H150hifinewsuk.pdf",
     "https://www.stereonet.com/news/hegels-new-h150-streaming-amplifier-replaces-h120"
   ],
-  "notes": "Streaming integrated (2025, 'The Prodigy', replaces H120). Ports: XLR + RCA line in, MM phono (RCA), coax 24/192, 2× optical 24/96, USB-B 24/192; USB-A drive playback and network 24/192 (Spotify/Tidal/Qobuz Connect, AirPlay, Google Cast, Roon Ready, UPnP) not modelled. Outputs: speakers, RCA variable pre-out, 6.35 mm headphone, coax digital out 24/192. powerW = SoundStage! measured 81/121 W at 1% THD+N (rated 75 W/8 Ω; HFN measured 90/140 W). Output impedance HFN 0.024–0.05 Ω (0.05 stored); SoundStage DF only 220–331 at 1 kHz vs rated >2000. Phono: SoundStage phono→speaker gain 46.2/46.4 dB at default phono setting; phono-stage-only gain not separable reliably (46.2 − 31.6 = 14.6 dB looks implausibly low for MM) → gainDb null, checker verify. Pre-out max output not published/measured. Headphone maxCurrentMa derived from 137 mW/32 Ω. price: US$3,600 / £2,750 / €2,995 (SoundStage review, HFN). HFN lab pages on hifinews.com refused; HFN figures taken from the HFN review PDF hosted on hegel.com."
+  "notes": "Streaming integrated (2025, 'The Prodigy', replaces H120). Ports: XLR + RCA line in, MM phono (RCA), coax 24/192, 2× optical 24/96, USB-B 24/192; USB-A drive playback and network 24/192 (Spotify/Tidal/Qobuz Connect, AirPlay, Google Cast, Roon Ready, UPnP) not modelled. Outputs: speakers, RCA variable pre-out, 6.35 mm headphone, coax digital out 24/192. powerW = SoundStage! measured 81/121 W at 1% THD+N (rated 75 W/8 Ω; HFN measured 90/140 W). Output impedance HFN 0.024–0.05 Ω (0.05 stored); SoundStage DF only 220–331 at 1 kHz vs rated >2000. Phono: SoundStage phono→speaker gain 46.2/46.4 dB at default phono setting; phono-stage-only gain not separable reliably (46.2 − 31.6 = 14.6 dB looks implausibly low for MM) → gainDb null, checker verify. Pre-out max output not published/measured. Headphone maxCurrentMa derived from 137 mW/32 Ω. price: US$3,600 / £2,750 / €2,995 (SoundStage review, HFN). HFN lab pages on hifinews.com refused; HFN figures taken from the HFN review PDF hosted on hegel.com. Check 2026-12-02: phono gainDb filled 46.2 dB (SoundStage 'Gain (default phono preamplifier)' = phono stage alone; reconciles with 3.15 mV sensitivity for 75 W via 46.2+31.6 dB); line input sensitivity now measured 0.655 V (was derived 0.65); chipset AK4493SEQ per HFN. All other values re-confirmed against SoundStage id=3039, HFN PDF and hegel.com. DF 220–331 measured vs rated >2000 is a real discrepancy (rated figure is output stage only) – measured 0.05 Ω kept."
 }
