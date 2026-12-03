@@ -1,0 +1,158 @@
+{
+  "id": "marantz-cd-60",
+  "name": "CD 60",
+  "category": "source",
+  "manufacturer": "Marantz",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": 29.6,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 28
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS ES9016K2M"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html: line output '2.2Vrms'; https://www.nubert.de/down/48/g0/6f/1657714572/marantz-cd-60-datenblatt.pdf: 'Fester Ausgangspegel 2,2Vrms'. Owner's manual specifications (https://www.manualowl.com/m/Marantz/Marantz-CD-60/Manual/664112?page=55): '2.15 V RMS stereo' (PCM and DSD)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html: headphone '28mW / 32 ohms'; manual (https://www.manualowl.com/m/Marantz/Marantz-CD-60/Manual/664112?page=55): '28 mW/32 Ω (variable maximum)'; gain Low/Mid/High",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived from rated 28 mW/32 Ω (https://www.manualowl.com/m/Marantz/Marantz-CD-60/Manual/664112?page=55): √(0.028/32) = 29.6 mA – current at rated power, not a published current limit",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs (only front USB-A media; https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html lists optical/coax in/out 0/1). Digital-out rate/bit depth not published. Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.manualowl.com/m/Marantz/Marantz-CD-60/Manual/664112?page=55: dynamic range '100 dB (16 bits)', '110 dB (24 bits)'; https://marantz.com/on/demandware.static/-/Library-Sites-marantz_europe_shared/default/dwc7af0398/archive-downloads/Marantz_CD60_Infosheet_EU.pdf: 'Dynamic Range 100 dB'. https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html/https://www.nubert.de/down/48/g0/6f/1657714572/marantz-cd-60-datenblatt.pdf list CD 101 dB, USB PCM 24-bit 118 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://marantz.com/on/demandware.static/-/Library-Sites-marantz_europe_shared/default/dwc7af0398/archive-downloads/Marantz_CD60_Infosheet_EU.pdf: 'DAC IC ES9016K2M'; https://www.nubert.de/down/48/g0/6f/1657714572/marantz-cd-60-datenblatt.pdf: 'D/A-Wandler ES9016K2M'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.manualowl.com/m/Marantz/Marantz-CD-60/Manual/664112?page=55",
+    "https://www.marantz.com/en-us/product/cd-sacd-players/cd-60/300507.html",
+    "https://marantz.com/on/demandware.static/-/Library-Sites-marantz_europe_shared/default/dwc7af0398/archive-downloads/Marantz_CD60_Infosheet_EU.pdf",
+    "https://www.nubert.de/down/48/g0/6f/1657714572/marantz-cd-60-datenblatt.pdf"
+  ],
+  "notes": "CD player (CD only, no SACD; devices.csv product_type says 'CD / SACD player'). No digital inputs for external sources (product page optical/coax in/out '0 / 1'); front USB-A plays MP3/WMA/AAC/WAV/FLAC/ALAC/AIFF/DSD files – not modelled. Ports: outputs.0 fixed RCA, outputs.1 headphone (HDAM-SA2 buffer + op-amp, gain Low/Mid/High; jack size not stated), outputs.2 coax out, outputs.3 Toslink out. Rated: 2.2 Vrms (product page, Nubert datasheet) vs 2.15 Vrms (owner's manual), HP 28 mW/32 Ω, S/N 110 dB (manual) vs 118 dB CD (product page), DR 100/110 dB 16/24-bit (manual) vs CD 101 dB (product page), THD 0.0016% 16-bit (manual) / 0.0015% CD (product page) / 0.002% (EU info sheet), channel separation 98 dB, 46 W. An HFN lab report exists (https://www.hifinews.com/content/marantz-cd-60-cd-playerdac-lab-report) but hifinews.com refused to load – no measured values captured. NOT FOUND: output impedances, THD+N, headphone max voltage, digital-out rates. FOR THE CHECKER: retry the HFN lab report (would give output level/impedance, S/N, distortion, jitter); manual 2.15 V vs marketing 2.2 V; manualowl page is a third-party copy of the owner's manual.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ]
+}

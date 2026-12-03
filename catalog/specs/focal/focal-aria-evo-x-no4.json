@@ -1,0 +1,55 @@
+{
+  "id": "focal-aria-evo-x-no4",
+  "name": "Aria Evo X N°4",
+  "category": "speaker",
+  "manufacturer": "Focal",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 2.5,
+          "sensitivityDb_2_83V_1m": 89.5,
+          "powerHandlingW": 350
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.focal.com/products/aria-evo-x-n4 ('Nominal Impedance : 8 Ω'); Focal 2024 catalogue https://r2.gear4music.com/media/110/1102804/download_1102804.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.focal.com/products/aria-evo-x-n4 ('Minimum impedance : 2.5 Ω'); Focal 2024 catalogue https://r2.gear4music.com/media/110/1102804/download_1102804.pdf; Audioholics (https://www.audioholics.com/tower-speaker-reviews/focal-aria-evo-x-no.4) measured the minimum not quite as low as 2.5 Ω (dip around 100 Hz, value not stated) – rated kept as the conservative figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audioholics.com/tower-speaker-reviews/focal-aria-evo-x-no.4: 'I measured the sensitivity to be 89.5dB at 1 meter for 2.83v which is a bit off from Focal's spec of 92.5dB' (rated 92.5 dB (2.83V/1 m) in Focal 2024 catalogue https://r2.gear4music.com/media/110/1102804/download_1102804.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Focal publishes no power handling; upper end of recommended amplifier power 40–350 W (https://www.focal.com/products/aria-evo-x-n4; https://r2.gear4music.com/media/110/1102804/download_1102804.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.focal.com/products/aria-evo-x-n4",
+    "https://r2.gear4music.com/media/110/1102804/download_1102804.pdf",
+    "https://avcomfort.ru/uploads/instructions/focal/137584/acousticsolutionscatalog_2024_web_en.pdf",
+    "https://www.audioholics.com/tower-speaker-reviews/focal-aria-evo-x-no.4"
+  ],
+  "notes": "3-way floorstander (TNF tweeter, Flax midrange, 3 × Flax woofers). Sensitivity: measured 89.5 dB/2.83 V/1 m by Audioholics (outdoor measurements) stored per runbook; Focal rates 92.5 dB at 2.83 V/1 m (2024 catalogue, mirror https://avcomfort.ru/uploads/instructions/focal/137584/acousticsolutionscatalog_2024_web_en.pdf). Impedance: rated 8 Ω nominal / 2.5 Ω minimum; Audioholics calls 8 Ω nominal 'a real stretch', most of the range stays above 4 Ω with a dip near 100 Hz (did not reach 2.5 Ω; exact value not published) and advises against budget AVRs. FR 37 Hz–30 kHz ±3 dB, −6 dB 31 Hz; crossovers 280 Hz / 2.6 kHz. Power handling not published → 350 W = top of recommended 40–350 W, estimated_typical/verify."
+}

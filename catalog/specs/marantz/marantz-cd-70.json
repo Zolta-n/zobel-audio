@@ -1,0 +1,154 @@
+{
+  "id": "marantz-cd-70",
+  "name": "CD 70",
+  "category": "source",
+  "manufacturer": "Marantz",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": 71.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 163
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS ES9020Q (per What Hi-Fi review; not named by Marantz)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php: analog output level '2.2 V RMS stereo' (PCM and DSD); load not stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php: headphone output (32 Ω, THD 0.7% or below) '163 mW' GAIN HIGH, '130 mW' MID, '16 mW' LOW – HIGH stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived from rated 163 mW/32 Ω at GAIN HIGH, THD ≤0.7% (https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php): √(0.163/32) = 71.4 mA – current at rated power, not a published current limit",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: optical/coax in 0, out 1; manual https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php lists only USB-A front as digital input). Digital-out rate/bit depth not published (manual: coax '0.5 Vp-p / 75 Ω', optical '–19 dBm'). Red Book CD = 16-bit/44.1 kHz PCM is the guaranteed minimum; whether USB hi-res files are output natively is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php: dynamic range PCM '100 dB (16 bits)', '110 dB (24 bits)', DSD 110 dB; https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html: 'Dynamic Range 100 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70: review states the CD 70 uses the ES9020Q DAC chip; Marantz product page (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html) does not name the chip",
+      "confidence": "inferred",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php",
+    "https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html",
+    "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70"
+  ],
+  "notes": "CD player (CD only, no SACD – product page marks SA-CD 'No'; devices.csv product_type says 'CD / SACD player'). No digital inputs for external sources; front USB-A (USB 2.0 HS) plays FLAC/WAV/AIFF/ALAC/DSD files (What Hi-Fi: up to 24/192 and DSD 5.6) – not modelled. Ports: outputs.0 fixed RCA, outputs.1 6.3 mm headphone (What Hi-Fi; HDAM-SA2, gain Low/Mid/High), outputs.2 coax out, outputs.3 Toslink out. Rated (online manual Specifications): 2.2 Vrms, HP 163/130/16 mW at 32 Ω (High/Mid/Low gain, THD ≤0.7%), S/N 110 dB, DR 100/110 dB (16/24-bit), THD 0.0016/0.0010% (16/24-bit), FR 2 Hz–20 kHz (44.1) / 2 Hz–50 kHz −3 dB (192 kHz), 32 W. Product page: S/N 110 dB, DR 100 dB, THD 0.0016%. No bench measurement found. NOT FOUND: output impedances, THD+N, headphone max voltage, digital-out rates. FOR THE CHECKER: What Hi-Fi spec table lists coax/optical inputs but its own text and Marantz say none – treated as no inputs; chipset only from What Hi-Fi.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ]
+}

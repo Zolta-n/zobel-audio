@@ -1,0 +1,110 @@
+{
+  "id": "marantz-mm7025",
+  "name": "MM7025",
+  "category": "power_amp",
+  "manufacturer": "Marantz",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30000,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 140
+            },
+            {
+              "ohm": 6,
+              "watts": 170
+            }
+          ],
+          "ratedMinImpedanceOhm": 6,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: 'Input sensitivity/impedance 1.2 V / 22 kΩ (UNBALANCED)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: '1.2 V / 22 kΩ (UNBALANCED)'; consistent with derived √(140×8)=33.47 Vrms / 29 dB (×28.2) = 1.19 Vrms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: '2.4 V / 30 kΩ (BALANCED)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: '2.4 V / 30 kΩ (BALANCED)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: 'Rated power output (from 20 Hz to 20 kHz, two channels driven): 140 W/ch, 8 Ω / 170 W/ch, 6 Ω'; https://www.marantz.com/en-us/product/power-amplifiers/mm7025/136932.html: '140W (20Hz-20kHz, 0.08%)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: 'Use speakers with impedance of 6 ohms or more'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / damping factor 100 (https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf) = 0.08 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: 'Voltage amplification level: 29 dB'; consistent with derived 20·log10(33.47 Vrms / 1.2 V) = 28.9 dB (unbalanced input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf: 1.2 V (unbalanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.marantz.com/en-us/product/power-amplifiers/mm7025/136932.html",
+    "https://www.marantz.com/on/demandware.static/-/Library-Sites-marantz_northamerica_shared/default/dw3144bb64/archive-downloads/mm7055_7025_u_en_ug_v00.pdf"
+  ],
+  "notes": "2-channel class AB power amp (shares user guide with 5-ch MM7055). Rated 140 W/ch 8 Ω and 170 W/ch 6 Ω, 20 Hz–20 kHz, both channels driven (product page: 0.08% THD; output bandwidth 5 Hz–40 kHz at 0.09%); max effective 210 W/ch 6 Ω at 1 kHz. Marantz publishes NO 4 Ω rating and states speakers must be 6 Ω or more – ratedMinImpedanceOhm=6. DF 100 → Zout 0.08 Ω. Gain 29 dB is the rated figure and matches the unbalanced input; balanced input needs 2.4 V for full output, i.e. effective balanced gain ≈ 22.9 dB (20·log10(33.47/2.4)) – speaker_out.gainDb refers to the RCA input. One physical input pair is selected by a rear RCA/XLR selector switch. No line pass-through outputs. S/N 105 dB (IHF-A), FR 8 Hz–100 kHz ±3 dB. No bench measurements found (Stereophile/ASR/SoundStage have none)."
+}
