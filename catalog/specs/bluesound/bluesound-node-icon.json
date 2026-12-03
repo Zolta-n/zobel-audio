@@ -38,8 +38,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.48
         }
       }
     ],
@@ -50,7 +50,7 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 116,
           "maxOutputVrms": 2
         }
       },
@@ -60,7 +60,7 @@
         "balanced": true,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 231,
           "maxOutputVrms": 4
         }
       },
@@ -106,8 +106,8 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
-          "maxVrms": 3.74,
+          "outputImpedanceOhm": 1,
+          "maxVrms": 3.85,
           "maxCurrentMa": 96.8,
           "powerMw": [
             {
@@ -135,8 +135,8 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
-          "maxVrms": 3.74,
+          "outputImpedanceOhm": 1,
+          "maxVrms": 3.85,
           "maxCurrentMa": 96.8,
           "powerMw": [
             {
@@ -160,8 +160,8 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 121,
-      "thdPlusNPct": 0.0004,
+      "dynamicRangeDb": 126,
+      "thdPlusNPct": 0.00014,
       "chipset": "ESS ES9039Q2M ×2 (dual mono)"
     }
   },
@@ -208,14 +208,16 @@
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'the NODE ICON is rated at 2V for RCA out and 4V for XLR' (fixed-level output, nominal 0 dBFS)",
+      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'the NODE ICON is rated at 2V for RCA out and 4V for XLR' (fixed-level output, nominal 0 dBFS) | SoundStage! (https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article) lists Bluesound's S/N spec conditions as 'max 3.7 Vrms out' XLR / 'max 1.8 Vrms out' RCA and measured 3.8 Vrms max (XLR, 1% THD+N, analogue input clipping at ADC); gain RCA −2.3 dB vs XLR +3.7 dB (RCA ≈ half of XLR). Rated 2 V/4 V kept (within 0.9 dB)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'rated at 2V for RCA out and 4V for XLR'",
+      "source": "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135: Bluesound Product Support Manager (Oct 2024): 'rated at 2V for RCA out and 4V for XLR' | SoundStage! (https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article) lists Bluesound's S/N spec conditions as 'max 3.7 Vrms out' XLR / 'max 1.8 Vrms out' RCA and measured 3.8 Vrms max (XLR, 1% THD+N, analogue input clipping at ADC); gain RCA −2.3 dB vs XLR +3.7 dB (RCA ≈ half of XLR). Rated 2 V/4 V kept (within 0.9 dB)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.formats": {
       "source": "https://www.bluesound.com/usa/node-icon: native PCM 'up to 192 kHz', 'Bit Depth: 16-24' (coax RCA output); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
@@ -254,8 +256,8 @@
       "corroborated": true
     },
     "outputs.5.maxVrms": {
-      "source": "derived: rated 56 mW into 250 Ω (https://www.bluesound.com/usa/node-icon) → √(0.056×250) = 3.74 Vrms (23 mW/600 Ω → 3.71 V agrees); voltage at the THD<0.1% power point, true open-circuit max not published",
-      "confidence": "derived",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: headphone maximum output voltage 3.85 Vrms into 100 kΩ (0 dBFS 24/96, optical input); replaces 3.74 V derived from the rated 56 mW/250 Ω. Measured power 242 mW/32 Ω, 49 mW/300 Ω, 24 mW/600 Ω (rated 235/–/23 mW)",
+      "confidence": "measured",
       "status": "filled"
     },
     "outputs.5.maxCurrentMa": {
@@ -270,8 +272,8 @@
       "corroborated": true
     },
     "outputs.6.maxVrms": {
-      "source": "derived: rated 56 mW into 250 Ω (https://www.bluesound.com/usa/node-icon) → √(0.056×250) = 3.74 Vrms (23 mW/600 Ω → 3.71 V agrees); voltage at the THD<0.1% power point, true open-circuit max not published",
-      "confidence": "derived",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: headphone maximum output voltage 3.85 Vrms into 100 kΩ (0 dBFS 24/96, optical input); replaces 3.74 V derived from the rated 56 mW/250 Ω. Measured power 242 mW/32 Ω, 49 mW/300 Ω, 24 mW/600 Ω (rated 235/–/23 mW)",
+      "confidence": "measured",
       "status": "filled"
     },
     "outputs.6.maxCurrentMa": {
@@ -286,13 +288,13 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.bluesound.com/usa/node-icon: 'Signal-to-Noise Ratio: -129dB (XLR) -121dB (RCA)' – RCA figure stored as dynamic-range proxy (XLR 129 dB); conditions unstated. Preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf said 'TBD'",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: dynamic range 126.0 dB (L) / 126.2 dB (R), A-weighted, 24/96 digital (optical) input, XLR output at 2 Vrms – lower stored. Replaces rated S/N proxy 121 dB (RCA); rated S/N 129 dB XLR / 121 dB RCA (https://www.bluesound.com/usa/node-icon), SS! measured 130/121 dB",
+      "confidence": "measured",
       "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://www.bluesound.com/usa/node-icon: 'Distortion: THD+N, 0.0004%' (level/frequency not stated). Preliminary data sheet https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf said 'TBD'",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: THD+N A-weighted, 24/96 digital input, XLR 2 Vrms out <0.00014% (L) / <0.00012% (R) – worse stored (16/44.1 <0.0016%, analogue input <0.00066%). Rated 0.0004% (https://www.bluesound.com/usa/node-icon; SS! table lists rated <0.0004% at XLR 2 Vrms)",
+      "confidence": "measured",
       "status": "filled"
     },
     "dac.chipset": {
@@ -300,29 +302,39 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: output impedance RCA 116 Ω (L) / 116 Ω (R), SoundStage! Audio-Electronics Lab",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: output impedance XLR 230 Ω (L) / 231 Ω (R) – worse channel stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.5.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: headphone output impedance 1 Ω (L/R identical). SS! does not say which of the two 6.35 mm jacks was measured – same THX AAA amp assumed for both",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.6.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: headphone output impedance 1 Ω (L/R identical). SS! does not say which of the two 6.35 mm jacks was measured – same THX AAA amp assumed for both",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: input impedance RCA line input 10 kΩ (L/R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived from https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article: max output 3.8 Vrms (XLR, 1% THD+N, clipping occurs at the ADC input) / gain at max volume +3.7 dB (RCA in → XLR out) → 3.8 / 10^(3.7/20) = 2.48 Vrms (also the effective input overload point)",
+      "confidence": "derived",
+      "status": "filled"
     }
   },
   "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
-    },
     {
       "portType": "outputs",
       "index": 2,
@@ -332,24 +344,15 @@
       "portType": "outputs",
       "index": 2,
       "field": "maxOutputVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 5,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 6,
-      "field": "outputImpedanceOhm"
     }
   ],
   "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=142&catid=433%3Apreamplifier-measurements&id=3019%3Abluesound-node-icon-streaming-preamplifier-measurements&option=com_content&view=article",
     "https://www.bluesound.com/usa/node-icon",
     "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Bluesound%20NODE%20ICON%20N530%20Data%20Sheet.pdf",
     "https://support1.bluesound.com/hc/en-us/community/posts/27198500621079/comments/27282722490135",
     "https://soundstagesimplifi.com/index.php/equipment-reviews/284-bluesound-node-icon-streaming-preamplifier",
     "https://www.hifichoice.com/node/145986"
   ],
-  "notes": "NODE ICON (N530). Ports per bluesound.com spec table + SoundStage! Simplifi review: inputs = Toslink, USB-C (PC input), RCA analogue (ESS ES9826 ADC), HDMI eARC and USB-A storage (not modelled); outputs = RCA and balanced XLR (both variable/fixed), RCA sub out (outputs.2), coax, Toslink, two 6.35 mm THX AAA headphone jacks (one each side, outputs.5/6), USB-A 'USB Audio 2.0' (not modelled), 12 V trigger. All values rated; line-out levels 2 V RCA / 4 V XLR come from a Bluesound Product Support Manager reply on support1.bluesound.com, not a spec sheet. dac: THD+N 0.0004%, S/N 121 dB RCA (stored) / 129 dB XLR from bluesound.com (preliminary data sheet said TBD). Device-wide 'up to 192 kHz / 16-24 bit' applied per interface (not split per input); DSD256 supported (path not stated). Headphone maxVrms/maxCurrentMa derived from rated power table (bluesound.com 150/235/56/23 mW; preliminary data sheet 160/230/53/22 mW). NOT FOUND: output impedances (RCA, XLR, sub, headphone), analogue input impedance/sensitivity, USB mode. Checker: SoundStage! Audio-Electronics Lab measured the ICON (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3019:bluesound-node-icon-streaming-preamplifier-measurements&catid=433:preamplifier-measurements&Itemid=142) – the page could not be fetched in this run (permission prompt timed out); it should supply measured max output, output impedance, THD+N, dynamic range and input impedance. HFN review (hifinews.com/content/bluesound-node-icon-streamerdacpreamp) also fails to load; try its /node/<id> URL. Hi-Fi Choice lists a coax INPUT – Bluesound's spec table and SoundStage! list coax as output only; kept as output."
+  "notes": "NODE ICON (N530). Ports per bluesound.com spec table + SoundStage! Simplifi review: inputs = Toslink, USB-C (PC input), RCA analogue (ESS ES9826 ADC), HDMI eARC and USB-A storage (not modelled); outputs = RCA and balanced XLR (both variable/fixed), RCA sub out (outputs.2), coax, Toslink, two 6.35 mm THX AAA headphone jacks (one each side, outputs.5/6), USB-A 'USB Audio 2.0' (not modelled), 12 V trigger. All values rated; line-out levels 2 V RCA / 4 V XLR come from a Bluesound Product Support Manager reply on support1.bluesound.com, not a spec sheet. dac: THD+N 0.0004%, S/N 121 dB RCA (stored) / 129 dB XLR from bluesound.com (preliminary data sheet said TBD). Device-wide 'up to 192 kHz / 16-24 bit' applied per interface (not split per input); DSD256 supported (path not stated). Headphone maxVrms/maxCurrentMa derived from rated power table (bluesound.com 150/235/56/23 mW; preliminary data sheet 160/230/53/22 mW). NOT FOUND: output impedances (RCA, XLR, sub, headphone), analogue input impedance/sensitivity, USB mode. Checker: SoundStage! Audio-Electronics Lab measured the ICON (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3019:bluesound-node-icon-streaming-preamplifier-measurements&catid=433:preamplifier-measurements&Itemid=142) – the page could not be fetched in this run (permission prompt timed out); it should supply measured max output, output impedance, THD+N, dynamic range and input impedance. HFN review (hifinews.com/content/bluesound-node-icon-streamerdacpreamp) also fails to load; try its /node/<id> URL. Hi-Fi Choice lists a coax INPUT – Bluesound's spec table and SoundStage! list coax as output only; kept as output. CHECKED 2026-12-03: SoundStage! measurements id 3019 read – filled measured Zout RCA 116 Ω / XLR 231 Ω / headphone 1 Ω, line-in Zin 10 kΩ, HP max 3.85 V (was 3.74 derived), DR 126 dB (was S/N proxy 121), THD+N 0.00014% (was rated 0.0004%); line sens 2.48 V derived. Rated 2/4 V line levels confirmed on support1 (SS! manufacturer table says 1.8/3.7 V). Data sheet + bluesound.com confirmed. HFN review still not read. Sub out still unpublished."
 }

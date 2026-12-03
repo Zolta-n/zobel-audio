@@ -45,12 +45,13 @@
     ],
     "dac": {
       "dynamicRangeDb": 115,
-      "chipset": "ESS ES9018 (ES9018K2M per HiFi Report)"
+      "chipset": "ESS ES9018K2M",
+      "thdPlusNPct": 0.007
     }
   },
   "field_meta": {
     "outputs.0.maxOutputVrms": {
-      "source": "https://arcam.co.uk/product,players,cd5.htm: 'Max Analogue Output (0dBFS) 2.1V rms'; https://www.audioadvice.com/arcam-cd5-compact-disc-player, https://audiot.co.uk/p-31854-arcam-cd5-cd-player-arcam-audio-t.aspx, https://www.hifireport.com/arcam-cd5-review/ same (fixed level)",
+      "source": "https://arcam.co.uk/product,players,cd5.htm: 'Max Analogue Output (0dBFS) 2.1V rms'; https://www.audioadvice.com/arcam-cd5-compact-disc-player, https://audiot.co.uk/p-31854-arcam-cd5-cd-player-arcam-audio-t.aspx, https://www.hifireport.com/arcam-cd5-review/ same (fixed level); https://www.arcam.co.uk/ugc/tor/CD5/CD5%20Specification%20Sheet/ARCAM_CD5_Spec_Sheet.pdf same; owner's manual (https://www.arcam.co.uk/ugc/tor/CD5/English%20Owner's%20Manual/ARCAM%20CD5%20Owner's%20Manual%20EN%20V2.pdf) gives 'Nominal output level 2.0 ± 0.3V' (consistent)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -62,7 +63,7 @@
       "corroborated": true
     },
     "dac.chipset": {
-      "source": "https://www.whathifi.com/reviews/arcam-cd5: 'an ESS ES9018 DAC'; https://www.audioadvice.com/arcam-cd5-compact-disc-player: 'ESS ES9018 DAC'; https://audiot.co.uk/p-31854-arcam-cd5-cd-player-arcam-audio-t.aspx: 'ESS Sabre ES9018'; https://www.hifireport.com/arcam-cd5-review/: 'ES9018K2M'. Arcam's own page (https://arcam.co.uk/product,players,cd5.htm) names no chip",
+      "source": "https://www.arcam.co.uk/ugc/tor/CD5/English%20Owner's%20Manual/ARCAM%20CD5%20Owner's%20Manual%20EN%20V2.pdf: 'DAC ESS ES9018K2M'; https://www.hifireport.com/arcam-cd5-review/: 'ES9018K2M'; https://www.arcam.co.uk/ugc/tor/CD5/CD5%20Specification%20Sheet/ARCAM_CD5_Spec_Sheet.pdf, https://www.whathifi.com/reviews/arcam-cd5, https://www.audioadvice.com/arcam-cd5-compact-disc-player: 'ESS ES9018'",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -96,6 +97,11 @@
       "source": "derived: Red Book CD = 16 bit; Arcam gives no digital-output bit depth (https://arcam.co.uk/product,players,cd5.htm); 24-bit files possible via USB – lower bound",
       "confidence": "derived",
       "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.arcam.co.uk/ugc/tor/CD5/English%20Owner's%20Manual/ARCAM%20CD5%20Owner's%20Manual%20EN%20V2.pdf: 'Total harmonic distortion + Noise 0.007%' (test level/frequency not stated)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -103,11 +109,6 @@
       "portType": "outputs",
       "index": 0,
       "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
-      "field": "thdPlusNPct"
     }
   ],
   "sources": [
@@ -115,7 +116,9 @@
     "https://www.audioadvice.com/arcam-cd5-compact-disc-player",
     "https://audiot.co.uk/p-31854-arcam-cd5-cd-player-arcam-audio-t.aspx",
     "https://www.whathifi.com/reviews/arcam-cd5",
-    "https://www.hifireport.com/arcam-cd5-review/"
+    "https://www.hifireport.com/arcam-cd5-review/",
+    "https://www.arcam.co.uk/ugc/tor/CD5/English%20Owner's%20Manual/ARCAM%20CD5%20Owner's%20Manual%20EN%20V2.pdf",
+    "https://www.arcam.co.uk/ugc/tor/CD5/CD5%20Specification%20Sheet/ARCAM_CD5_Spec_Sheet.pdf"
   ],
-  "notes": "CD player with USB-A mass-storage playback (WAV/FLAC/MP3/AAC/WMA; 16–24 bit, 32–96 kHz, 88.2/96 only for WAV & FLAC per Arcam; What Hi-Fi says 24/192 – conflicting, Arcam figure trusted). Ports (Arcam page): 1× RCA analogue (fixed), 1× coax, 1× optical digital out; no digital inputs, no headphone out. All values rated: 2.1 Vrms at 0 dBFS, S/N 93 dB (16-bit)/115 dB (24-bit) A-wtd, FR 20 Hz–20 kHz ±0.05 dB (filter 1), three selectable DAC filters, 12 W. DAC chip ES9018 from What Hi-Fi/Audio Advice/Audio T (HiFi Report: ES9018K2M); Arcam's page names none. dac.dynamicRangeDb = 115 dB (24-bit S/N proxy, verify). Digital outs stored as 16/44.1 PCM (derived lower bound). No bench measurements obtained: Polish Audio magazine test (audio.com.pl/files/dgs/3244-Arcam Radia CD5_A25.pdf) has lab data but was robots-blocked; arcam.co.uk/cd5 refused and the CD5 spec-sheet PDF failed (client_error). NOT FOUND: analogue output impedance, THD/THD+N."
+  "notes": "CD player with USB-A mass-storage playback (WAV/FLAC/MP3/AAC/WMA; 16–24 bit, 32–96 kHz, 88.2/96 only for WAV & FLAC per Arcam; What Hi-Fi says 24/192 – conflicting, Arcam figure trusted). Ports (Arcam page): 1× RCA analogue (fixed), 1× coax, 1× optical digital out; no digital inputs, no headphone out. All values rated: 2.1 Vrms at 0 dBFS, S/N 93 dB (16-bit)/115 dB (24-bit) A-wtd, FR 20 Hz–20 kHz ±0.05 dB (filter 1), three selectable DAC filters, 12 W. DAC chip ES9018 from What Hi-Fi/Audio Advice/Audio T (HiFi Report: ES9018K2M); Arcam's page names none. dac.dynamicRangeDb = 115 dB (24-bit S/N proxy, verify). Digital outs stored as 16/44.1 PCM (derived lower bound). No bench measurements obtained: Polish Audio magazine test (audio.com.pl/files/dgs/3244-Arcam Radia CD5_A25.pdf) has lab data but was robots-blocked; arcam.co.uk/cd5 refused and the CD5 spec-sheet PDF failed (client_error). NOT FOUND: analogue output impedance, THD/THD+N. CHECKED 2026-12-03: values confirmed vs arcam.co.uk product page/spec sheet; FIXED: added dac.thdPlusNPct 0.007% and chipset ES9018K2M from the CD5 owner's manual (EN V2), which the collector had not opened."
 }

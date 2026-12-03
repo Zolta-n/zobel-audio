@@ -27,7 +27,7 @@
             "dsd"
           ],
           "maxSampleRateKhz": 192,
-          "maxBitDepth": 32,
+          "maxBitDepth": 24,
           "dsdMaxRateMhz": 2.8
         }
       },
@@ -42,7 +42,7 @@
             "dsd"
           ],
           "maxSampleRateKhz": 192,
-          "maxBitDepth": 32,
+          "maxBitDepth": 24,
           "dsdMaxRateMhz": 2.8
         }
       }
@@ -78,8 +78,8 @@
       "corroborated": true
     },
     "outputs.1.maxBitDepth": {
-      "source": "https://www.cambridgeaudio.com/eur/es/manuals/mxn10: 'Digital Coax and Optical outputs support a maximum of 192kHz 32bit'",
-      "confidence": "rated",
+      "source": "https://www.cambridgeaudio.com/eur/en/node/19475/printable/pdf/download (manual): 'Digital Coax and Optical outputs support a maximum of 192kHz 32bit, up to DSD64' – 32 bit is the accepted source word length; an S/PDIF (IEC 60958) subframe carries at most 24 audio bits, so the output word is capped at 24 bit. Stereophile tested S/PDIF outputs only with 16-bit data (https://stereophile.com/content/cambridge-audio-mxn10-streamer150da-processor-measurements)",
+      "confidence": "derived",
       "status": "filled"
     },
     "outputs.1.dsdMaxRateMhz": {
@@ -99,8 +99,8 @@
       "corroborated": true
     },
     "outputs.2.maxBitDepth": {
-      "source": "https://www.cambridgeaudio.com/eur/es/manuals/mxn10: 'Digital Coax and Optical outputs support a maximum of 192kHz 32bit'",
-      "confidence": "rated",
+      "source": "https://www.cambridgeaudio.com/eur/en/node/19475/printable/pdf/download (manual): 'Digital Coax and Optical outputs support a maximum of 192kHz 32bit, up to DSD64' – 32 bit is the accepted source word length; an S/PDIF (IEC 60958) subframe carries at most 24 audio bits, so the output word is capped at 24 bit. Stereophile tested S/PDIF outputs only with 16-bit data (https://stereophile.com/content/cambridge-audio-mxn10-streamer150da-processor-measurements)",
+      "confidence": "derived",
       "status": "filled"
     },
     "outputs.2.dsdMaxRateMhz": {
@@ -132,5 +132,5 @@
     "https://www.cambridgeaudio.com/gbr/en/products/hi-fi/mx/mxn10",
     "https://www.audioholics.com/gadget-reviews/mxn10-dacmagic-200m"
   ],
-  "notes": "Compact network streamer with internal DAC (ES9033Q). No physical audio inputs: Ethernet (100 Mbit), Wi-Fi 5, USB-A (mass storage only) and Bluetooth 5.0 receiver (SBC/AAC) are not modelled (inputs empty). Ports: outputs.0 RCA line out (unbalanced; fixed or variable per StreamMagic setting), outputs.1 coax S/PDIF, outputs.2 Toslink. Streaming/USB playback up to 32/768 PCM and DSD512 (internal DAC; not stored on ports). Measured (Stereophile): line out 2.1 V max at 1 kHz into 100 kΩ, Zout 437 Ω (20 Hz–20 kHz), non-inverting, −0.1 dB at 20 kHz, −3 dB at 90 kHz (192 kHz data), resolution ~20 bits, 2nd/3rd harmonics < −100 dB at full scale, IMD ≤ −107 dB, separation >103 dB (<2 kHz) / 96 dB (20 kHz); jitter 389 ps (optical out) / 340.5 ps (coax out) 50 Hz–100 kHz – not stored (measurement chain via external DAC unclear). Rated (manual): 2 Vrms ±10%, 500 Ω, THD+N <0.001% (0 dBFS, 1 kHz, 20k BW), S/N >110 dB (20k BW) used as DR proxy, 20 Hz–70 kHz ±1 dB (product page +0/−1 dB), S/PDIF outs 192 kHz/32-bit + DSD64 (DoP). Audioholics review has no bench data. FOR THE CHECKER: dac.dynamicRangeDb is rated S/N (unweighted 20k BW), not AES17 DR; S/PDIF 32-bit is Cambridge's figure (S/PDIF frames carry 24 bits) – may want 24; manual weight 3 kg vs product page 1.2 kg (irrelevant to engine)."
+  "notes": "Compact network streamer with internal DAC (ES9033Q). No physical audio inputs: Ethernet (100 Mbit), Wi-Fi 5, USB-A (mass storage only) and Bluetooth 5.0 receiver (SBC/AAC) are not modelled (inputs empty). Ports: outputs.0 RCA line out (unbalanced; fixed or variable per StreamMagic setting), outputs.1 coax S/PDIF, outputs.2 Toslink. Streaming/USB playback up to 32/768 PCM and DSD512 (internal DAC; not stored on ports). Measured (Stereophile): line out 2.1 V max at 1 kHz into 100 kΩ, Zout 437 Ω (20 Hz–20 kHz), non-inverting, −0.1 dB at 20 kHz, −3 dB at 90 kHz (192 kHz data), resolution ~20 bits, 2nd/3rd harmonics < −100 dB at full scale, IMD ≤ −107 dB, separation >103 dB (<2 kHz) / 96 dB (20 kHz); jitter 389 ps (optical out) / 340.5 ps (coax out) 50 Hz–100 kHz – not stored (measurement chain via external DAC unclear). Rated (manual): 2 Vrms ±10%, 500 Ω, THD+N <0.001% (0 dBFS, 1 kHz, 20k BW), S/N >110 dB (20k BW) used as DR proxy, 20 Hz–70 kHz ±1 dB (product page +0/−1 dB), S/PDIF outs 192 kHz/32-bit + DSD64 (DoP). Audioholics review has no bench data. FOR THE CHECKER: dac.dynamicRangeDb is rated S/N (unweighted 20k BW), not AES17 DR; S/PDIF 32-bit is Cambridge's figure (S/PDIF frames carry 24 bits) – may want 24; manual weight 3 kg vs product page 1.2 kg (irrelevant to engine). CHECKED 2026-12-03: Stereophile line out (2.1 V into 100 kΩ, 437 Ω), S/PDIF 192 kHz, jitter, ~20-bit resolution, harmonics < −100 dB and manual (2 Vrms ±10%, 500 Ω, THD+N <0.001%, S/N >110 dB 20k BW, ES9033Q, S/PDIF 192k/32bit/DSD64, DoP) confirmed. FIXED outputs.1/2 maxBitDepth 32 → 24: S/PDIF frames carry max 24 audio bits (IEC 60958); CA's 32 bit is the source word length. dac.dynamicRangeDb kept as S/N proxy (unweighted 20k BW, conservative vs A-wtd DR; types.ts allows SNR)."
 }
