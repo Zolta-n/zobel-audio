@@ -1,0 +1,44 @@
+{
+  "id": "focal-stellia",
+  "name": "Stellia",
+  "category": "headphone",
+  "manufacturer": "Focal",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 35,
+          "sensitivity": {
+            "value": 119.6,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.focal.com/products/stellia (Impedance 35 Ω); https://www.cobra.Fr/fichier/A/1327.pdf (Focal Stellia sheet: '35 Ohms'); https://hifinews.com/content/focal-stellia-headphones-lab-report (nominal 35 ohm; measured modulus 29.8 ohm @ 2.27 kHz to 56.7 ohm @ 73 Hz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://hifinews.com/content/focal-stellia-headphones-lab-report (HFN lab: 119.6 dB SPL at 1 kHz for 1 Vrms, mean of both capsules)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/content/focal-stellia-headphones-lab-report",
+    "https://www.focal.com/products/stellia",
+    "https://www.cobra.Fr/fichier/A/1327.pdf"
+  ],
+  "notes": "Closed-back. Sensitivity is HFN lab measurement 119.6 dB SPL/1 Vrms @ 1 kHz (stored as dB/V); rated 106 dB SPL/1 mW @ 1 kHz (Focal sheet), which HFN equates to ~120.6 dB/V, so measured is ~1 dB lower. Nominal 35 Ω rated (HFN measured range 29.8-56.7 Ω, no single nominal figure). focal.com labels 106 dB as 'max SPL (peak at 1 m)' - same page error pattern. Port modelled as unbalanced TRS. Still listed on focal.com (Dec 2026)."
+}

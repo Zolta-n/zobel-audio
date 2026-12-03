@@ -1,0 +1,46 @@
+{
+  "id": "focal-lensys-professional",
+  "name": "Lensys Professional",
+  "category": "headphone",
+  "manufacturer": "Focal",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 26,
+          "sensitivity": {
+            "value": 100,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.focal.com/products/lensys-professional ('26 Ω'); https://powersound.com.cy/wp-content/uploads/2025/01/lensys_professional-datasheet.pdf (Focal datasheet: 'Impedance 26Ω'); https://www.soundonsound.com/reviews/focal-lensys-pro ('nominal impedance of 26Ω'); bench check https://reference-audio-analyzer.pro/en/report/hp/focal-lensys-professional.php (25.1/25.3 Ω at 1 kHz L/R)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://www.focal.com/products/lensys-professional ('100 dB SPL/1 mW @ 1 kHz'); https://powersound.com.cy/wp-content/uploads/2025/01/lensys_professional-datasheet.pdf; https://www.soundonsound.com/reviews/focal-lensys-pro; bench check https://reference-audio-analyzer.pro/en/report/hp/focal-lensys-professional.php (114.8/116.7 dB/V at 1 kHz L/R, consistent with 100 dB/mW at 26 Ω = 115.9 dB/V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.focal.com/products/lensys-professional",
+    "https://powersound.com.cy/wp-content/uploads/2025/01/lensys_professional-datasheet.pdf",
+    "https://www.soundonsound.com/reviews/focal-lensys-pro",
+    "https://reference-audio-analyzer.pro/en/report/hp/focal-lensys-professional.php"
+  ],
+  "notes": "Closed-back studio headphone. Rated 26 Ω, 100 dB SPL/1 mW @ 1 kHz, THD 0.3% @ 1 kHz/100 dB SPL, 5 Hz-22 kHz. Reference Audio Analyzer bench: 25.1/25.3 Ω and 114.8/116.7 dB/V (L/R) at 1 kHz - agrees with rating (100 dB/mW at 26 Ω ≈ 115.9 dB/V), so rated values kept with the measurement as corroboration (RAA not on the runbook source list; 1.9 dB L/R spread on that sample). Port modelled as unbalanced TRS. Still listed on focal.com (Dec 2026, pro headphones)."
+}
