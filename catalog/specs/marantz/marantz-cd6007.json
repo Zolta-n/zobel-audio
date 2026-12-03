@@ -1,0 +1,155 @@
+{
+  "id": "marantz-cd6007",
+  "name": "CD6007",
+  "category": "source",
+  "manufacturer": "Marantz",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": 29.6,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 28
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS ES9010K2M (units with serial >*70001; earlier units AKM AK4490)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf (Specifications): analog output level '2.4 V RMS' (PCM), '1.64 V RMS' (DSD files); load not stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived from rated headphone output '28 mW/32 Ω (variable maximum)' (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf): √(0.028/32) = 29.6 mA – current at rated power, not a published current limit",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf: headphone output '28 mW/32 Ω/ohms (variable maximum)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf: dynamic range '100 dB (16 bits)' / '110 dB (24 bits)' – CD (16-bit) figure stored; https://www.marantz.com/-/media/files/documentmaster/marantzna/us/marantz_cd6007_information_sheet_2.pdf and https://blog.son-video.com/en/2020/12/marantz-pm6007-amplifier-marantz-cd6007-cd-player-review '100 dB' (CDDA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.whathifi.com/reviews/marantz-cd6007: current CD6007 uses ESS ES9010K2M since the 2021 AKM factory fire (serials above *70001); earlier units AK4490 (https://blog.son-video.com/en/2020/12/marantz-pm6007-amplifier-marantz-cd6007-cd-player-review: 'Asahi Kasei AK4490')",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf",
+    "https://www.marantz.com/-/media/files/documentmaster/marantzna/us/marantz_cd6007_information_sheet_2.pdf",
+    "https://www.whathifi.com/reviews/marantz-cd6007",
+    "https://blog.son-video.com/en/2020/12/marantz-pm6007-amplifier-marantz-cd6007-cd-player-review"
+  ],
+  "notes": "CD player (CD only, no SACD despite devices.csv product_type 'CD / SACD player'; no digital inputs for external sources – front USB-A plays media files WAV/FLAC/ALAC/AIFF up to 24/192 and DSD 2.8/5.6 MHz, not modelled). Ports: outputs.0 fixed RCA analogue out, outputs.1 6.35 mm headphone (HDAM-SA2, 3 gain settings), outputs.2 coax out, outputs.3 Toslink out (switchable off). Rated (owner's manual Specifications): output 2.4 Vrms PCM / 1.64 Vrms DSD, headphone 28 mW/32 Ω, S/N 110 dB, DR 100 dB (16-bit) / 110 dB (24-bit), THD 0.0016% (16-bit) / 0.0010% (24-bit), FR 2 Hz–20 kHz (CD), 2 Hz–50 kHz −3 dB (192 kHz files), channel separation 98 dB (info sheet), 32 W. Information sheet lists THD 0.002%, S/N 110 dB. No bench measurement found. NOT FOUND: analogue/headphone output impedance, THD+N (only THD rated), headphone max voltage. FOR THE CHECKER: rated line level 2.4 V (not the usual 2.0 V) – re-read manual p. 59; digital-out 16/44.1 derived from CD, USB file passthrough rate unknown; chipset changed mid-production.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ]
+}

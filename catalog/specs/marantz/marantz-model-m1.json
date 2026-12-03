@@ -1,0 +1,170 @@
+{
+  "id": "marantz-model-m1",
+  "name": "Model M1",
+  "category": "integrated",
+  "manufacturer": "Marantz",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.2,
+          "maxInputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 113
+            },
+            {
+              "ohm": 4,
+              "watts": 113
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.038,
+          "gainDb": 43.0,
+          "inputSensitivityVrms": 0.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "intrinsicJitterPs": 1580
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php: LINE IN input sensitivity/impedance '200 mV/20 kΩ/kohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php: LINE IN '200 mV/20 kΩ/kohms' (for rated output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php: LINE IN 'Maximum allowable input level: 2.5 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/FIQOSYjvkborkx.php: optical supports '2-channel Linear PCM' only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/FIQOSYjvkborkx.php: '2-channel, 32 kHz – 192 kHz, 16/20/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/FIQOSYjvkborkx.php: '2-channel, 32 kHz – 192 kHz, 16/20/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/marantz-model-m1-lab-report: 'Power output (<1% THD, 8/4ohm) 113W / 113W'; dynamic 113/145/82/35 W into 8/4/2/1 Ω. Rated 100 W/8 Ω (20 Hz–20 kHz, 0.05% THD) and 125 W/4 Ω (1 kHz, 0.05% THD) per https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php: speaker impedance '4 – 16 Ω/ohms'; 4 Ω power rated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/marantz-model-m1-lab-report: 'Output Impedance (20Hz-20kHz) 0.035-0.038Ohm' – upper value stored (no damping factor published)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated LINE IN sensitivity 200 mV for rated 100 W/8 Ω (https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php) → √(100×8) = 28.28 V / 0.2 V → 20·log10 = 43.0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php: LINE IN '200 mV/20 kΩ/kohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/content/marantz-model-m1-lab-report: digital jitter '1580psec' with a skirt of uncorrelated phase noise",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/content/marantz-model-m1-lab-report",
+    "https://manuals.marantz.com/MODELM1/ALL/EN/DRDZSYcxubpiej.php",
+    "https://manuals.marantz.com/MODELM1/ALL/EN/FIQOSYjvkborkx.php",
+    "https://marantz.com/product/amplifiers/model-m1/300836.html",
+    "https://soundstagesimplifi.com/index.php/equipment-reviews/270-marantz-model-m1-streaming-integrated-amplifier",
+    "https://audioholics.com/amplifier-reviews/marantz-model-m1-m4-streaming-amps"
+  ],
+  "notes": "Compact HEOS streaming amplifier, 100 W/8 Ω rated. Ports (marantz.com product page, SoundStage! Simplifi): inputs.0 RCA line in (no phono), inputs.1 Toslink optical (PCM 32–192 kHz, 16/20/24 bit); HDMI eARC (no hdmi connector type), USB-A storage playback, Ethernet/Wi-Fi, Bluetooth (SBC) and AirPlay not modelled. Outputs: outputs.0 speakers (4-way binding posts), outputs.1 mono RCA subwoofer out (no published level/Zout). No pre-out, no headphone jack. Measured (Hi-Fi News lab report): 113 W/113 W continuous <1% THD into 8/4 Ω (stored; 4 Ω figure is BELOW the 125 W/4 Ω rating, which is a 1 kHz figure), dynamic 113/145/82/35 W into 8/4/2/1 Ω (best with 8 Ω speakers), Zout 0.035–0.038 Ω, jitter 1580 ps, A-wtd S/N 82.5 dB line / 85.9 dB optical re 0 dBW, THD+N 0.001–0.002% at 1 kHz (rated power), 0.85% at 20 kHz, line inputs digitised at 96 kHz; shaped noise rises above 20 kHz (192 kHz media do not help). Rated (manual): 100 W/8 Ω 20 Hz–20 kHz 0.05% THD, 125 W/4 Ω 1 kHz 0.05%, FR 20 Hz–40 kHz ±3 dB, S/N IHF-A 105 dB optical/HDMI, 91 dB line, 70 W consumption. Network/USB files up to 24/192 and DSD 2.8/5.6 MHz. NOT FOUND: DAC chipset, DAC DR/THD+N (HFN S/N figures are amp-referenced, not stored), sub-out level/Zout. gainDb derived from rated sensitivity (no measured gain published)."
+}

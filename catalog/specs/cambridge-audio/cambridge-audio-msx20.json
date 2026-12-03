@@ -1,0 +1,54 @@
+{
+  "id": "cambridge-audio-msx20",
+  "name": "MSX20",
+  "category": "speaker",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx20: impedance '8 Ohms'; https://www.cambridgeaudio.com/row/en/manuals/msx-20-compact-speaker: '8 Ohms Compatible'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx20: 'Sensitivity 88dB (2.83 Vrms input)'; https://www.cambridgeaudio.com/row/en/manuals/msx-20-compact-speaker: 'Sensitivity (SPL) 88B' (sic)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Cambridge publishes no continuous power handling; top of recommended amplifier power 25–200 W (https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx20; https://www.cambridgeaudio.com/row/en/manuals/msx-20-compact-speaker)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx20",
+    "https://www.cambridgeaudio.com/row/en/manuals/msx-20-compact-speaker"
+  ],
+  "notes": "Passive compact wired satellite (MSX 20), two 2.25\" full-range BMR drivers (1 mid-bass, 1 bass per product page), 120 Hz–20 kHz (needs a sub/bass management), 8 Ω, 88 dB @2.83 V, recommended amp 25–200 W; product page also lists '200W maximum power' (peak/max, not continuous) – powerHandlingW 200 is the top of the recommended range per runbook rule (same treatment as MSX10) and looks high for 2.25\" drivers; treat as unverified. 79×155×97 mm, 0.75 kg. No bench measurement found. NOT FOUND: minimum impedance, continuous power handling. The lineup URL in devices.csv (node/20971) was not readable (fetch permission timed out); product page /usa/en/products/speakers/msx/msx20 used instead.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ]
+}
