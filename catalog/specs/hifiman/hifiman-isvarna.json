@@ -1,0 +1,42 @@
+{
+  "id": "hifiman-isvarna",
+  "name": "Isvarna",
+  "category": "headphone",
+  "manufacturer": "HIFIMAN",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 23.4,
+          "sensitivity": {
+            "value": 96.6,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=5841 (RAA measured: 23.4 Ω average 40 Hz-15 kHz L/R; range 12.4-32.9 Ω; 24.1/24.4 Ω at 1 kHz). Rated 16 Ω: https://hifiman.com/attachments/file/20250211/20250211035631_32505.pdf (ISVARNA owner's guide)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=5841 (RAA measured: 96.6 dB/mW SPL (L 96.7 / R 96.5; 113.0/112.9 dB/V) average 100 Hz-10 kHz; 1 kHz 113.6/113.1 dB/V ≈ 97.2 dB/mW at 24.2 Ω). Rated '93dB' (unit not stated): https://hifiman.com/attachments/file/20250211/20250211035631_32505.pdf",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=5841",
+    "https://hifiman.com/attachments/file/20250211/20250211035631_32505.pdf"
+  ],
+  "notes": "Closed-back hybrid (dynamic bass + planar mid/treble). Rated 16 Ω, 93 dB, 6 Hz-60 kHz, 462 g (HiFiMan owner's guide). Measured (RAA) 23.4 Ω / 96.6 dB/mW kept per runbook; both differ from rating (+7 Ω, +3.6 dB) – hybrid crossover makes impedance vary 12.4-32.9 Ω, so the minimum is below the rated 16 Ω. Stock cables 4-pin XLR, 6.35 mm, 3.5 mm; port modelled as unbalanced TRS. RAA = Reference Audio Analyzer bench report (not on the runbook source list – open owner question, used as in earlier HiFiMan records); impedance = average 40 Hz-15 kHz, sensitivity = average 100 Hz-10 kHz in dB/mW SPL as RAA publishes it (not a 1 kHz figure). HiFiMan's bare 'dB' rating read as dB/mW (brand convention)."
+}

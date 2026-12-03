@@ -1,0 +1,46 @@
+{
+  "id": "hifiman-ananda-stealth",
+  "name": "Ananda Stealth",
+  "category": "headphone",
+  "manufacturer": "HIFIMAN",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 16,
+          "sensitivity": {
+            "value": 93,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://hifiman.com/attachments/file/20250211/20250211033417_43642.pdf (HiFiMan ANANDA Stealth Magnets manual, Feb 2025: V3 16 Ω / V2 26 Ω); https://audio46.com/products/hifiman-ananda-stealth-planar-magnetic-headphones (16 Ω, 398 g = V3). Audio Advisor's spec table gives 25 Ω/103 dB (pre-Stealth original Ananda) and its text 16 Ω – not used",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://hifiman.com/attachments/file/20250211/20250211033417_43642.pdf (V2 and V3 both '93 dB', no reference); https://audio46.com/products/hifiman-ananda-stealth-planar-magnetic-headphones (93 dB). Stored as dB/mW per HiFiMan's bare-'dB' convention (HFN/RAA checks on other HiFiMan models confirm per mW)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifiman.com/attachments/file/20250211/20250211033417_43642.pdf",
+    "https://audio46.com/products/hifiman-ananda-stealth-planar-magnetic-headphones",
+    "https://www.audioadvisor.com/collections/hifiman/products/hifiman-ananda-planar-magnetic-headphones",
+    "https://store.hifiman.com/index.php/ananda-stealth-refurbished.html"
+  ],
+  "notes": "Version mess: original Ananda (2018) 25 Ω/103 dB; Stealth Magnets V2 (2022) 26 Ω/93 dB/440 g; current V3 16 Ω/93 dB/398 g (HiFiMan manual Feb 2025 lists V2 and V3). Record = V3 (latest manual, Audio46 listing); impedance status verify because the box sold may still be V2 stock (26 Ω) – hifiman.com product page and store.hifiman.com product page did not give specs (store listing blocked; refurbished page confirms $999 regular, no specs). Audio Advisor page mixes original and V3 figures. No bench data for the Stealth version: TechPowerUp 2022 review gives no electrical specs, RAA has only 'Ananda 2020' and Ananda Nano. Stock cable: dual 3.5 mm at the cups to 3.5 mm plug + 6.35 mm adapter; modelled as unbalanced TRS."
+}

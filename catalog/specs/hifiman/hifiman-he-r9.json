@@ -1,0 +1,44 @@
+{
+  "id": "hifiman-he-r9",
+  "name": "HE-R9",
+  "category": "headphone",
+  "manufacturer": "HIFIMAN",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 31.2,
+          "sensitivity": {
+            "value": 103.9,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r9.php (RAA measured: 31.0/31.3 Ω average 40 Hz-15 kHz, mean 31.2 Ω; range 29.2-38.3 Ω; 29.3/29.5 Ω at 1 kHz). Launch rating 32 Ω (https://techpowerup.com/review/hifiman-he-r9-closed-back-headphones); CURRENT HiFiMan rating 60 Ω (https://hifiman.com/products/detail/318; https://hifiman.com/attachments/file/20250211/20250211035545_31997.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r9.php (RAA measured: 102.6/105.1 dB/mW SPL L/R average 100 Hz-10 kHz, mean 103.9 dB/mW; 117.7/120.1 dB/V; 1 kHz 114.8/116.8 dB/V). Rated '100dB' (hifiman.com product 318, 2025 guide); TechPowerUp quotes 100 dB/mW",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r9.php",
+    "https://hifiman.com/products/detail/318",
+    "https://hifiman.com/attachments/file/20250211/20250211035545_31997.pdf",
+    "https://techpowerup.com/review/hifiman-he-r9-closed-back-headphones"
+  ],
+  "notes": "Closed-back dynamic (Topology diaphragm), wired version (Bluetooth dongle package is the same headphone). IMPEDANCE CONFLICT: launch spec (TechPowerUp table) 32 Ω / 100 dB/mW, RAA measured 31.2 Ω; current hifiman.com page and 2025 owner's guide say 60 Ω / 100 dB, same 15 Hz-35 kHz and 328 g – either a silent revision or a HiFiMan doc error. Measured value kept per runbook; checker/owner to confirm which applies to units sold now. RAA L/R sensitivity differs 2.5 dB (sample imbalance). Single 3.5 mm socket (dual 3.5 mm TRS or single TRRS cable); modelled as unbalanced TRS. csv price $599 vs hifiman.com page $109 – check. RAA = Reference Audio Analyzer bench report (not on the runbook source list – open owner question, used as in earlier HiFiMan records); impedance = average 40 Hz-15 kHz, sensitivity = average 100 Hz-10 kHz in dB/mW SPL as RAA publishes it (not a 1 kHz figure). HiFiMan's bare 'dB' rating read as dB/mW (brand convention)."
+}

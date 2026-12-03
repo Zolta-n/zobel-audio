@@ -1,0 +1,45 @@
+{
+  "id": "hifiman-he-r10-dynamic",
+  "name": "HE-R10 Dynamic",
+  "category": "headphone",
+  "manufacturer": "HIFIMAN",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 31.3,
+          "sensitivity": {
+            "value": 101.8,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r10d.php (RAA measured: 31.3 Ω average 40 Hz-15 kHz L/R; range 29.1-42.6 Ω; 29.2/29.3 Ω at 1 kHz). Launch rating 32 Ω (https://www.soundonsound.com/reviews/hifiman-sundara-arya-he-r10d, Apr 2022); CURRENT HiFiMan guides say 60 Ω (https://hifiman.com/attachments/file/20250219/20250219084806_19961.pdf, also 2023/2024 guides)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r10d.php (RAA measured: 101.8 dB/mW SPL (L 101.5 / R 102.0; 116.8 dB/V) average 100 Hz-10 kHz; 1 kHz 116.9/117.3 dB/V). Rated '103dB' (HiFiMan guides; Sound On Sound)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/hifiman-he-r10d.php",
+    "https://hifiman.com/attachments/file/20250219/20250219084806_19961.pdf",
+    "https://hifiman.com/attachments/file/20231024/20231024095401_40959.pdf",
+    "https://www.soundonsound.com/reviews/hifiman-sundara-arya-he-r10d",
+    "https://audio46.com/products/hifiman-he-r10d-closed-back-dynamic-headphones"
+  ],
+  "notes": "Closed-back dynamic (Topology diaphragm), wired version (HE-R10D). IMPEDANCE CONFLICT: launch spec 32 Ω / 103 dB (Sound On Sound 2022; Audio46 lists 32 Ω) and RAA measured 31.3 Ω, but every HiFiMan owner's guide from Oct 2023 to Feb 2025 ('HE-R10 Dynamic Version') says 60 Ω / 103 dB, 15 Hz-35 kHz, 355 g – either a revision or a doc error. Measured value kept per runbook; checker/owner to confirm. 3.5 mm cable + 6.35 mm adapter; modelled as unbalanced TRS. RAA = Reference Audio Analyzer bench report (not on the runbook source list – open owner question, used as in earlier HiFiMan records); impedance = average 40 Hz-15 kHz, sensitivity = average 100 Hz-10 kHz in dB/mW SPL as RAA publishes it (not a 1 kHz figure). HiFiMan's bare 'dB' rating read as dB/mW (brand convention)."
+}
