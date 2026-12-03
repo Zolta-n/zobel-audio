@@ -12,8 +12,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 50,
-          "maxOutputVrms": null
+          "outputImpedanceOhm": 1060,
+          "maxOutputVrms": 2.1
         }
       },
       {
@@ -31,16 +31,16 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 95,
-      "chipset": "Wolfson WM8524"
+      "dynamicRangeDb": 104.3,
+      "chipset": "Wolfson WM8524",
+      "intrinsicJitterPs": 145
     }
   },
   "field_meta": {
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'Output impedance <50 ohms' (upper bound); https://www.cambridgeaudio.com//en/manuals/axc2535 same; https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player same",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier-lab-report: lab table 'Output imp. (20Hz–20kHz, Amp/CD) … 928-1060ohm'; text '930ohm source impedance (rising to 1.06kohm/20Hz) is a little high' – 20 Hz worst case stored. Rated '<50 ohms' (https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1; https://www.cambridgeaudio.com//en/manuals/axc2535) contradicted by measurement",
+      "confidence": "measured",
+      "status": "filled"
     },
     "outputs.1.formats": {
       "source": "derived: CD playback only (CD/CD-R/CD-RW, CDDA, MP3/WMA discs per https://www.cambridgeaudio.com//en/manuals/axc2535); https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player: coax output passes disc data unconverted when used as a transport → Red Book CDDA = 16-bit/44.1 kHz PCM",
@@ -58,24 +58,28 @@
       "status": "filled"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'S/N ratio, A weighted >95dB' – S/N used as DR proxy; https://www.cambridgeaudio.com//en/manuals/axc2535 '> 95dB'. Audio Advisor spec list prints '>93dB' while its own description says 'better than 95dB' (https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player)",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier-lab-report: 'A-wtd S/N ratio (re. 0dBFs/0dBW) 104.3dB (CD)' – A-wtd S/N used as DR proxy. Rated 'S/N ratio, A weighted >95dB' (https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1); Audio Advisor prints '>93dB'",
+      "confidence": "measured",
+      "status": "filled"
     },
     "dac.chipset": {
       "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'D/A Convertor Wolfson Microelectronics WM8524'; https://www.cambridgeaudio.com//en/manuals/axc2535 same; https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier-lab-report: 'a maximum 2.10V output' (CD player, 0 dBFS); not rated by Cambridge",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier-lab-report: lab table 'Digital Jitter 145psec' (HFN J-test on the analogue output)",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "maxOutputVrms"
-    },
     {
       "portType": "dac",
       "index": 0,
@@ -83,9 +87,10 @@
     }
   ],
   "sources": [
+    "https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier-lab-report",
     "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1",
     "https://www.cambridgeaudio.com//en/manuals/axc2535",
     "https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player"
   ],
-  "notes": "Entry CD player (CD/CD-R/RW, MP3/WMA discs), WM8524 DAC, 2-pole Butterworth analogue filter. Ports: outputs.0 RCA line out, outputs.1 coax S/PDIF (AXC35 only; <75 Ω). No audio inputs. All values rated; no bench test found (HFN AXC35/AXA35 page and Hi-Fi Choice page failed to load). Rated: THD <0.006% @1 kHz 0 dBFS, <0.01% @−10 dBFS (THD only, no THD+N → thdPlusNPct null), S/N >95 dB A-wtd, response 20 Hz–20 kHz ±0.4 dB, crosstalk <−98 dB @1 kHz / <−95 dB @20 kHz. NOT FOUND: analogue output level (Cambridge only says 'line level'; WM8524 is a 2 Vrms-class part but that is chipset-typical, not product-rated – not stored). FOR THE CHECKER: maxOutputVrms is the key gap – try the HFN AXC35/AXA35 review (https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier, maybe via /node/) for a measured level; Zout stored as rated '<50 Ω' upper bound; digital_out 16/44.1 is derived from the disc format."
+  "notes": "Entry CD player (CD/CD-R/RW, MP3/WMA discs), WM8524 DAC, 2-pole Butterworth analogue filter. Ports: outputs.0 RCA line out, outputs.1 coax S/PDIF (AXC35 only; <75 Ω). No audio inputs. Measured (HFN AXC35/AXA35 lab report): max output 2.10 V, output impedance 928–1060 Ω (20 Hz–20 kHz; 930 Ω midband), A-wtd S/N 104.3 dB re 0 dBFS, THD 0.004–0.031% (20 Hz–20 kHz, 0 dBFS), jitter 145 ps, response ±0.06 dB. Rated: Zout <50 Ω (contradicted by HFN), THD <0.006% @1 kHz 0 dBFS, <0.01% @−10 dBFS (THD only → thdPlusNPct null), S/N >95 dB A-wtd, response ±0.4 dB, crosstalk <−98 dB. CHECK 2026-12-03: HFN lab report now readable – maxOutputVrms filled (2.10 V), Zout corrected from rated <50 Ω to measured 1060 Ω (20 Hz worst case; ~930 Ω midband), DR proxy 95 → 104.3 dB, jitter 145 ps added. A ~1 kΩ source impedance matters into low-Zin inputs."
 }

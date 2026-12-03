@@ -90,8 +90,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 50,
-          "maxOutputVrms": 2.1
+          "outputImpedanceOhm": 48,
+          "maxOutputVrms": 1.9
         }
       },
       {
@@ -100,8 +100,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 61,
-          "maxOutputVrms": 3.85
+          "outputImpedanceOhm": 94.8,
+          "maxOutputVrms": 3.9
         }
       },
       {
@@ -110,25 +110,29 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
-          "maxVrms": 3.12,
-          "maxCurrentMa": 96.8,
+          "outputImpedanceOhm": 1,
+          "maxVrms": 3.07,
+          "maxCurrentMa": 94.9,
           "powerMw": [
             {
               "ohm": 32,
-              "mw": 300
+              "mw": 288
             },
             {
-              "ohm": 150,
-              "mw": 65
+              "ohm": 300,
+              "mw": 31.2
+            },
+            {
+              "ohm": 600,
+              "mw": 15.7
             }
           ]
         }
       }
     ],
     "dac": {
-      "dynamicRangeDb": 115.1,
-      "thdPlusNPct": 0.0005,
+      "dynamicRangeDb": 125.5,
+      "thdPlusNPct": 0.00016,
       "intrinsicJitterPs": 11,
       "chipset": "ESS ES9028Q2M (x2)"
     }
@@ -253,7 +257,7 @@
       "corroborated": true
     },
     "inputs.4.maxBitDepth": {
-      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: '44.1kHz to 768kHz PCM, Native DSD 64x to 512x, DoP 64x to 256x (USB)', word width '16-24bit (USB)'; https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same. SoundStage! Access review text says '32-bit/768kHz' – rated Cambridge spec-table 24-bit stored",
+      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: '44.1kHz to 768kHz PCM, Native DSD 64x to 512x, DoP 64x to 256x (USB)', word width '16-24bit (USB)'; https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same. SoundStage! Access review text says '32-bit/768kHz' – rated Cambridge spec-table 24-bit stored. Checker: Cambridge manual (re-opened) lists '16-24bit (USB)' – 24 confirmed",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -265,58 +269,54 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: 'Output impedance <50 Ohms (unbal), <100 Ohm (bal)' – upper bound stored; https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same; https://hometheaterhifi.com/reviews/dac/cambridge-audio-dacmagic-200m-review/ spec copy same",
-      "confidence": "rated",
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: SoundStage! lab output impedance unbalanced 48 Ω (published '<50 ohms', https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: 'Max output level (unbalanced) 2.1V rms (fixed or variable, user selectable)'; https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same. Not measured on RCA by HFN (XLR only)",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: max output level unbalanced 1.9/2.0 Vrms (L/R), 0 dBFS, volume in fixed default mode – lower stored; rated 2.1 V rms (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report: lab table 'Maximum output level / Impedance 3.85Vrms / 45-61ohm (XLR)' – upper end (61 Ω) stored as conservative; rated '<100 Ohm (bal)' (https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m)",
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: balanced output impedance 94.8 Ω (L) / 94.4 Ω (R) – worse stored; rated '<100 Ohm (bal)' (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m). Replaces 61 Ω (top of HFN's '45-61ohm', https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report; HFN page could not be re-opened this run)",
       "confidence": "measured",
       "status": "filled"
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report: 'offers a full 3.85V, from a ~45ohm source impedance, via its balanced XLR outputs'; Australian Hi-Fi lab test 'maximum output voltage (3.9-volts)' (https://www.pressreader.com/australia/australian-hifi/20210927/282883733859498); rated 4.2 V rms (https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m)",
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: balanced max output 3.902 Vrms (L) / 4.045 Vrms (R) at 0 dBFS into 200 kΩ, fixed mode – lower stored (3.9); Australian Hi-Fi lab 3.9 V (https://www.pressreader.com/australia/australian-hifi/20210927/282883733859498); HFN 3.85 V (https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report); rated 4.2 V rms (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m)",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.2.maxVrms": {
-      "source": "derived: rated '>65mW @ 150ohm' (https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m) → √(0.065×150) = 3.12 Vrms (lower bound; '>300mW @ 32ohm' gives √(0.3×32) = 3.10 V, consistent)",
-      "confidence": "derived",
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: headphone max output 3.07 Vrms (L) / 3.19 Vrms (R) at 0 dBFS into 300 Ω – lower stored. Replaces 3.12 V derived from rated '>65mW @ 150ohm'",
+      "confidence": "measured",
       "status": "filled"
     },
     "outputs.2.maxCurrentMa": {
-      "source": "derived: rated '>300mW @ 32ohm' (https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m) → √(0.3/32) = 96.8 mA rms (lower bound)",
+      "source": "derived: SoundStage! measured 288 mW (L, worse channel) into 32 Ω at 1% THD+N (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577) → √(0.288/32) = 94.9 mA rms (current at that power point; true current limit not published)",
       "confidence": "derived",
       "status": "filled"
     },
     "outputs.2.powerMw": {
-      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: 'Max output power >300mW @ 32ohm, >65mW @ 150ohm' (lower bounds); https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: max power at 1% THD+N (unweighted), worse channel: 288 mW/32 Ω (R 309), 31.19 mW/300 Ω (R 33.58), 15.65 mW/600 Ω (R 16.85). Rated '>300mW @ 32ohm, >65mW @ 150ohm' (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report: 'A-wtd S/N ratio (S/PDIF / USB) 115.1dB / 115.1dB' – A-wtd S/N used as DR proxy; rated S/N '>115dB (A-Weighted)' (https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m). Australian Hi-Fi measured 121 dB A-wtd / 115 dB unweighted (https://www.pressreader.com/australia/australian-hifi/20210927/282883733859498)",
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: dynamic range, balanced output, 24/96, A-weighted 125.6 dB (L) / 125.5 dB (R) – lower stored (16/44.1: 95.9 dB). Replaces HFN A-wtd S/N proxy 115.1 dB (https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report); rated S/N '>115dB (A-Weighted)' (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m); SS! S/N 125.2 dB",
       "confidence": "measured",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m: 'THD+N @ 1kHz 0dBFS <0.0005% (A-Weighted)' (upper bound); https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m same. HFN measured THD 0.0001% @1 kHz 0 dBFS (distortion only, not THD+N) (https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report)",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: THD+N balanced out, 1 kHz 0 dBFS, 200 kΩ, 24/96, A-weighted <0.00015% (L) / <0.00016% (R) – worse stored (16/44.1: <0.0016%). Rated '<0.0005% (A-Weighted)' (https://www.cambridgeaudio.com/usa/en/manuals/dacmagic-200m)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "dac.intrinsicJitterPs": {
-      "source": "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report: 'Digital jitter (LPCM / USB) 11psec / 10psec' – worse (11 ps, S/PDIF) stored; HFN J-test on analogue output",
+      "source": "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report: 'Digital jitter (LPCM / USB) 11psec / 10psec' – worse (11 ps, S/PDIF) stored; HFN J-test on analogue output. Unchanged at check: HFN page not re-openable this run; SoundStage! J-test (https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577) shows coax jitter components below −140 dBrA (no ps figure)",
       "confidence": "measured",
       "status": "filled"
     },
@@ -325,16 +325,16 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577: headphone output impedance 1 Ω (L and R); not published by Cambridge",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 2,
-      "field": "outputImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
+    "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2553%3Acambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577",
     "https://www.hifinews.com/content/cambridge-audio-dacmagic-200m-usbwireless-dac-lab-report",
     "https://www.pressreader.com/australia/australian-hifi/20210927/282883733859498",
     "https://www.cambridgeaudio.com/can/en/products/hi-fi/dacmagic/dacmagic-200m",
@@ -342,5 +342,5 @@
     "https://soundstageaccess.com/index.php/equipment-reviews/1130-cambridge-audio-dacmagic-200m-digital-to-analog-converter",
     "https://hometheaterhifi.com/reviews/dac/cambridge-audio-dacmagic-200m-review/"
   ],
-  "notes": "DAC/preamp/headphone amp with dual ES9028Q2M, MQA, Bluetooth 4.2 aptX receiver (not modelled). Ports: inputs.0–1 coax D1/D2, inputs.2–3 Toslink D1/D2 (each D input is a paired coax+optical, only one of each pair usable at a time per SoundStage! Access; counts 2+2 per Home Theater HiFi), inputs.4 USB-B (UAC2; Windows driver; USB mode not stated → usbMode omitted). Outputs: outputs.0 RCA, outputs.1 XLR (both fixed or variable), outputs.2 6.35 mm headphone (10–600 Ω recommended). Measured (HFN lab): XLR 3.85 V / 45–61 Ω, A-wtd S/N 115.1 dB, THD 0.0001% (1 kHz 0 dBFS), 0.0003% @20 kHz, jitter 10–11 ps, response −0.1 dB @20 kHz. Australian Hi-Fi (Newport Test Labs): max out 3.9 V, S/N 115 dB unwtd / 121 dB A-wtd, separation 141 dB @1 kHz. Rated: RCA 2.1 V / <50 Ω, XLR 4.2 V / <100 Ω, THD+N <0.0005%, S/N >115 dB A, HP >300 mW/32 Ω, >65 mW/150 Ω, HP THD+N <0.001% @100 mW/32 Ω. NOT FOUND: headphone output impedance (not published; the SoundStage! lab measurements page https://soundstagenetwork.com/index.php?option=com_content&view=article&id=2553:cambridge-audio-dacmagic-200m-digital-to-analog-converter-measurements&catid=434&Itemid=577 likely has it but was blocked by this session's proxy). FOR THE CHECKER: (1) try the SoundStage! measurements page for HP Zout, RCA output and HP max voltage – would upgrade outputs.2 and outputs.0; (2) XLR Zout stored as 61 Ω (upper end of HFN's 45–61 Ω range); (3) HP maxVrms/maxCurrentMa derived from rated '>' power figures (lower bounds); (4) dynamicRangeDb is A-wtd S/N, not AES17 DR; (5) USB bit depth 24 (Cambridge spec) vs '32-bit' in SoundStage! Access text."
+  "notes": "DAC/preamp/headphone amp with dual ES9028Q2M, MQA, Bluetooth 4.2 aptX receiver (not modelled). Ports: inputs.0–1 coax D1/D2, inputs.2–3 Toslink D1/D2 (each D input is a paired coax+optical, only one of each pair usable at a time per SoundStage! Access; counts 2+2 per Home Theater HiFi), inputs.4 USB-B (UAC2; Windows driver; USB mode not stated → usbMode omitted). Outputs: outputs.0 RCA, outputs.1 XLR (both fixed or variable), outputs.2 6.35 mm headphone (10–600 Ω recommended). Measured (HFN lab): XLR 3.85 V / 45–61 Ω, A-wtd S/N 115.1 dB, THD 0.0001% (1 kHz 0 dBFS), 0.0003% @20 kHz, jitter 10–11 ps, response −0.1 dB @20 kHz. Australian Hi-Fi (Newport Test Labs): max out 3.9 V, S/N 115 dB unwtd / 121 dB A-wtd, separation 141 dB @1 kHz. Rated: RCA 2.1 V / <50 Ω, XLR 4.2 V / <100 Ω, THD+N <0.0005%, S/N >115 dB A, HP >300 mW/32 Ω, >65 mW/150 Ω, HP THD+N <0.001% @100 mW/32 Ω. SoundStage! lab (re-opened at check): RCA 48 Ω / 1.9–2.0 V; XLR 94.4–94.8 Ω / 3.90–4.05 V (200 kΩ); HP 1 Ω, 3.07–3.19 V into 300 Ω, 288–309 mW/32 Ω; DR 125.5 dB A (24/96); THD+N <0.00016% A (24/96). CHECK 2026-12-03: filled HP Zout and replaced line-out, HP and DAC figures with SoundStage! measurements; XLR Zout corrected 61 → 94.8 Ω (HFN's 45–61 Ω disagrees with SS! and rated <100 Ω); USB 24-bit confirmed from Cambridge spec."
 }

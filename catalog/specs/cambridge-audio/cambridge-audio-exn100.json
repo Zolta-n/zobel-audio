@@ -237,9 +237,9 @@
       "status": "filled"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'Signal to Noise Ratio (Ref 1W) > 120dB'; https://www.cambridgeaudio.com/row/de/manuals/exn100 same – rated S/N used as DR proxy (odd 'ref 1W' reference, weighting not stated). Stereophile: resolution 'close to 21 bits' (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements)",
+      "source": "https://www.cambridgeaudio.com/usa/en/manuals/exn100: 'Signal to noise ratio (REF 1W) > 120dB'; Cambridge product page same; Stereophile spec sidebar (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-specifications) prints 'S/N ratio (ref. 1V): >120dB' – 'ref 1W' is evidently a typo for 1 V. Rated S/N used as DR proxy (weighting not stated). Stereophile: resolution 'close to 21 bits' (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements)",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "dac.chipset": {
@@ -261,7 +261,8 @@
     "https://stereophile.com/content/cambridge-exn100-streaming-da-processor",
     "https://www.cambridgeaudio.com/row/de/manuals/exn100",
     "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100",
-    "https://www.hifiverse.io/components/sources/streamers/exn100"
+    "https://www.hifiverse.io/components/sources/streamers/exn100",
+    "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-specifications"
   ],
-  "notes": "Network streamer / DAC / preamp (ES9028Q2M), category source like the MXN10. No analogue inputs. Ports: inputs.0 coax, inputs.1 Toslink, inputs.2 USB-B (async, 32/768 PCM, DSD512); HDMI eARC (PCM up to 24/192, rated – no hdmi connector type), USB-A media, Ethernet, Wi-Fi, Bluetooth 5.0 aptX HD not modelled. Outputs: outputs.0 RCA, outputs.1 XLR (variable in Pre-Amp mode, 0.5/1 dB steps), outputs.2 coax out (16/24, 32–192 kHz), outputs.3 Toslink out (32–96 kHz). Measured (Stereophile, J. Atkinson): max 4.32 V XLR / 2.16 V RCA at full scale with volume at max; Zout XLR 120 Ω @20 Hz, 94 Ω @1–20 kHz, RCA half (stored 60 Ω worst case); resolution ~21 bits; H3 −114 dB (0.0002%) XLR, H2 −116 dB RCA; IMD ~−130 dB; separation >120 dB <3 kHz; USB async locks 44.1–768 kHz; TosLink up to 192 kHz (rated 96 stored); fixed reconstruction filter. Rated (manual/product page): THD <0.0005% @1 kHz & 20 kHz 0 dBFS, S/N >120 dB ('ref 1W'), crosstalk <−120 dB, FR 20 Hz–20 kHz ±0.1 dB / 7 Hz–75 kHz +0/−1 dB. No rated output level or impedance. NOT FOUND: THD+N (only THD rated and single harmonics measured – not stored as THD+N). FOR THE CHECKER: dac.dynamicRangeDb is the rated S/N (verify); output impedance stored as the 20 Hz worst case, RCA value inferred from Stereophile's 'half these values'; maxOutputVrms is at max volume (no fixed-output mode measured)."
+  "notes": "Network streamer / DAC / preamp (ES9028Q2M), category source like the MXN10. No analogue inputs. Ports: inputs.0 coax, inputs.1 Toslink, inputs.2 USB-B (async, 32/768 PCM, DSD512); HDMI eARC (PCM up to 24/192, rated – no hdmi connector type), USB-A media, Ethernet, Wi-Fi, Bluetooth 5.0 aptX HD not modelled. Outputs: outputs.0 RCA, outputs.1 XLR (variable in Pre-Amp mode, 0.5/1 dB steps), outputs.2 coax out (16/24, 32–192 kHz), outputs.3 Toslink out (32–96 kHz). Measured (Stereophile, J. Atkinson): max 4.32 V XLR / 2.16 V RCA at full scale with volume at max; Zout XLR 120 Ω @20 Hz, 94 Ω @1–20 kHz, RCA half (stored 60 Ω worst case); resolution ~21 bits; H3 −114 dB (0.0002%) XLR, H2 −116 dB RCA; IMD ~−130 dB; separation >120 dB <3 kHz; USB async locks 44.1–768 kHz; TosLink up to 192 kHz (rated 96 stored); fixed reconstruction filter. Rated (manual/product page): THD <0.0005% @1 kHz & 20 kHz 0 dBFS, S/N >120 dB ('ref 1W'), crosstalk <−120 dB, FR 20 Hz–20 kHz ±0.1 dB / 7 Hz–75 kHz +0/−1 dB. No rated output level or impedance. NOT FOUND: THD+N (only THD rated and single harmonics measured – not stored as THD+N). Output impedance stored as the 20 Hz worst case (convention), RCA value from Stereophile's 'half these values'; maxOutputVrms is at max volume. CHECK 2026-12-03: all values re-confirmed against Stereophile and the Cambridge manual/product page; S/N reference clarified as 1 V (Stereophile spec sidebar), dynamicRangeDb status verify → filled."
 }

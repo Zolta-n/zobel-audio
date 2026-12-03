@@ -11,8 +11,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 113000,
+          "inputSensitivityVrms": 0.78
         }
       },
       {
@@ -123,15 +123,15 @@
           "powerW": [
             {
               "ohm": 8,
-              "watts": 100
+              "watts": 118
             },
             {
               "ohm": 4,
-              "watts": 155
+              "watts": 180
             }
           ],
           "ratedMinImpedanceOhm": 4,
-          "outputImpedanceOhm": 0.05,
+          "outputImpedanceOhm": 0.037,
           "gainDb": 37.1,
           "inputSensitivityVrms": 0.395
         }
@@ -142,8 +142,9 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
-          "maxOutputVrms": null
+          "outputImpedanceOhm": 48,
+          "maxOutputVrms": null,
+          "gainDb": 9.0
         }
       },
       {
@@ -162,67 +163,84 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
-          "maxVrms": null,
-          "maxCurrentMa": null
+          "outputImpedanceOhm": 1.7,
+          "maxVrms": 9.8,
+          "maxCurrentMa": 134.6,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 580
+            },
+            {
+              "ohm": 300,
+              "mw": 245
+            },
+            {
+              "ohm": 600,
+              "mw": 137
+            }
+          ],
+          "gainDb": 18.8
         }
       }
     ],
     "dac": {
-      "chipset": "ESS ES9018K2M"
+      "chipset": "ESS ES9018K2M",
+      "dynamicRangeDb": 112,
+      "thdPlusNPct": 0.0015
     }
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1 (balanced) 100 kOhm'; https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: line input XLR 113 kΩ (L) / 117 kΩ (R) – lower stored; rated 100 kOhm (https://www.cambridgeaudio.com/usa/en/faqs/what-are-technical-specifications-exa100)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A1); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A1); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same. SoundStage! measured RCA line input 50.2 kΩ (L) / 49.7 kΩ (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article; input not named) – rated 45 kΩ kept (lower, conservative)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A1); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A1); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same; SoundStage! measured 395 mVrms RCA (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.2.inputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A2); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A2); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same. SoundStage! measured RCA line input 50.2 kΩ (L) / 49.7 kΩ (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article; input not named) – rated 45 kΩ kept (lower, conservative)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.2.inputSensitivityVrms": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A2); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A2); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same; SoundStage! measured 395 mVrms RCA (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.3.inputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A3); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A3); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same. SoundStage! measured RCA line input 50.2 kΩ (L) / 49.7 kΩ (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article; input not named) – rated 45 kΩ kept (lower, conservative)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.3.inputSensitivityVrms": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A3); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A3); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same; SoundStage! measured 395 mVrms RCA (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.4.inputImpedanceOhm": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A4); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 45 kOhm' (A4); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same. SoundStage! measured RCA line input 50.2 kΩ (L) / 49.7 kΩ (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article; input not named) – rated 45 kΩ kept (lower, conservative)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.4.inputSensitivityVrms": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A4); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
+      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'INPUT SENSITIVITY - Input A1-A4 (unbalanced) 395mV RMS' (A4); https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same; SoundStage! measured 395 mVrms RCA (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -321,10 +339,9 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'CONTINUOUS POWER OUTPUT - 100W RMS into 8 Ohms, 155W RMS into 4 Ohms'; https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same; https://www.audioholics.com/amplifier-reviews/cambridge-audio-ex-series '100W RMS into 8 Ohms @ <1%THD+N, 155W RMS into 4 Ohms @ 1kHz <1%THD+N'",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: max power at 1% THD+N, both channels driven: 118 W/8 Ω, 180 W/4 Ω (IHF burst 135/223 W). Rated 100 W RMS/8 Ω, 155 W RMS/4 Ω (https://www.cambridgeaudio.com/usa/en/faqs/what-are-technical-specifications-exa100)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "outputs.0.ratedMinImpedanceOhm": {
       "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: power rated into 8 and 4 Ω only; no 2 Ω rating published",
@@ -332,18 +349,19 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: rated damping factor '>160 at 1kHz into 8 Ohm' (https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100; https://manuals.cambridgeaudio.com/en/node/649/pdf/a4) → 8/160 = 0.05 Ω (upper bound at 1 kHz)",
+      "source": "derived: SoundStage! damping factor at 1 kHz 225 (L) / 216 (R) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article) → 8/216 = 0.037 Ω (worse channel); DF 'just over 200' up to ~6 kHz. Rated DF '>160 at 1kHz into 8 Ohm' (https://www.cambridgeaudio.com/usa/en/faqs/what-are-technical-specifications-exa100) → 0.05 Ω",
       "confidence": "derived",
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 Vrms; rated sensitivity 395 mV (https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100) → 20·log10(28.28/0.395) = 37.1 dB (RCA input)",
-      "confidence": "derived",
-      "status": "filled"
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: gain at maximum volume, RCA in 37.1 dB (L and R); XLR in 31.2 dB. Matches 37.1 dB derived from rated 100 W/8 Ω and 395 mV (https://www.cambridgeaudio.com/usa/en/faqs/what-are-technical-specifications-exa100)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100: 'Input A1-A4 (unbalanced) 395mV RMS'; https://manuals.cambridgeaudio.com/en/node/649/pdf/a4 same",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: RCA input sensitivity 395 mVrms (manufacturer and lab); https://www.cambridgeaudio.com/usa/en/faqs/what-are-technical-specifications-exa100 'Input A1-A4 (unbalanced) 395mV RMS'",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
@@ -352,20 +370,60 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: XLR input sensitivity 780 mVrms (L and R) for 100 W into 8 Ω at maximum volume; not rated by Cambridge",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: pre-out output impedance 48 Ω (L and R)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: pre-out gain at maximum volume 9.0 dB from RCA in (3.15 dB from XLR in)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: headphone output impedance 1.7 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: headphone maximum output voltage 9.8 Vrms (1% THD, 100 kΩ load)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: SoundStage! headphone max power 580 mW into 32 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article) → √(0.58/32) = 134.6 mA rms (current at that power point)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: headphone maximum power 580 mW/32 Ω, 245 mW/300 Ω, 137 mW/600 Ω (1% THD); no rated figures",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: headphone maximum gain 18.8 dB",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: dynamic range, digital 24/96 input, A-weighted, at the speaker terminals (100 W/8 Ω reference) 112 dB (L and R); 16/44.1: 96 dB. Whole DAC+amp chain, not the DAC stage alone",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article: THD+N A-weighted, digital 24/96 input, at the speaker output (10 W/8 Ω test conditions) <0.0011% (L) / <0.0015% (R) – worse stored (16/44.1 <0.0022%)",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [
     {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
-    },
-    {
       "portType": "outputs",
       "index": 1,
       "field": "maxOutputVrms"
@@ -379,38 +437,14 @@
       "portType": "outputs",
       "index": 2,
       "field": "maxOutputVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "maxVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 3,
-      "field": "maxCurrentMa"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
-      "field": "dynamicRangeDb"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
-      "field": "thdPlusNPct"
     }
   ],
   "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3023%3Acambridge-audio-exa100-integrated-amplifier-measurements&option=com_content&view=article",
     "https://www.cambridgeaudio.com/row/en/faqs/what-are-technical-specifications-exa100",
     "https://manuals.cambridgeaudio.com/en/node/649/pdf/a4",
     "https://soundstagehifi.com/index.php/equipment-reviews/2009-cambridge-audio-exa100-integrated-amplifier",
     "https://www.audioholics.com/amplifier-reviews/cambridge-audio-ex-series"
   ],
-  "notes": "Class AB 100/155 W integrated with ES9018K2M DAC, no phono stage. All values RATED/derived: no accessible bench test (SoundStage! Hi-Fi measured it – https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=3023:cambridge-audio-exa100-integrated-amplifier-measurements&catid=97:amplifier-measurements&Itemid=154 – but that page was blocked by this session's proxy; Audioholics EX-series piece is a preview without bench data; no HFN/Stereophile/ASR lab report found). Ports: inputs.0 XLR (A1 balanced), inputs.1–4 RCA A1–A4 (one RCA input switchable to power-amp/bypass mode per SoundStage! – not modelled), inputs.5 coax, inputs.6–7 Toslink (D1–D3 = 1 coax + 2 optical per SoundStage!), inputs.8 USB-B (UAC1 24/96 or UAC2 24/384 + DSD256, async). HDMI eARC and Bluetooth 5.0 aptX HD not modelled (no connector enum). Outputs: speaker A+B (one port), outputs.1 RCA pre-out, outputs.2 RCA mono sub out (LPF), outputs.3 6.35 mm headphone. Rated: THD <0.002% 1 kHz / <0.02% 20 Hz–20 kHz at rated power, S/N >91 dB re 1 W / >105 dB re full power, response <3 Hz–>40 kHz ±1 dB, DF >160 @1 kHz. NOT FOUND: XLR sensitivity, pre-out/sub-out level and Zout, all headphone figures, DAC DR/THD+N. FOR THE CHECKER: the SoundStage! measurements page (id=3023) should give measured power, gain, Zin, Zout, HP output – re-try it; gain 37.1 dB and Zout 0.05 Ω are derived from rated figures."
+  "notes": "Class AB 100/155 W integrated with ES9018K2M DAC, no phono stage. Measured (SoundStage! Hi-Fi lab, re-opened at check): 118 W/8 Ω, 180 W/4 Ω (1% THD+N, both ch.); DF 216–225 @1 kHz; gain 37.1 dB RCA / 31.2 dB XLR at max volume; Zin XLR 113–117 kΩ, RCA 49.7–50.2 kΩ; sensitivity 395 mV RCA / 780 mV XLR; pre-out 48 Ω, gain 9.0 dB (RCA); HP 1.7 Ω, 9.8 V, 580/245/137 mW (32/300/600 Ω), gain 18.8 dB; DR 112 dB A (24/96, speaker out); THD+N <0.0015% A (24/96); S/N 94 dB A re 1 W (rated >91). Ports: inputs.0 XLR (A1 balanced), inputs.1–4 RCA A1–A4 (one RCA input switchable to power-amp/bypass mode – not modelled), inputs.5 coax, inputs.6–7 Toslink, inputs.8 USB-B (UAC1 24/96 or UAC2 24/384 + DSD256, async). HDMI eARC and Bluetooth 5.0 aptX HD not modelled. Outputs: speaker A+B (one port), outputs.1 RCA pre-out, outputs.2 RCA mono sub out (LPF; SS! measured response only), outputs.3 6.35 mm headphone. Rated: 100/155 W, THD <0.002% 1 kHz, S/N >91 dB re 1 W, DF >160. NOT FOUND: pre-out max level, sub-out Zout/level. CHECK 2026-12-03: SoundStage! measurements page now readable – power, Zout, XLR Zin/sensitivity, pre-out Zout, all headphone figures and DAC DR/THD+N filled from it."
 }
