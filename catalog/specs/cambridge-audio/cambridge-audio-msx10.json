@@ -1,0 +1,54 @@
+{
+  "id": "cambridge-audio-msx10",
+  "name": "MSX10",
+  "category": "speaker",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx10; https://www.cambridgeaudio.com/row/en/manuals/msx-10-compact-speaker: impedance '8 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx10: 'Sensitivity 86dB (2.83 Vrms input)'; manual (https://www.cambridgeaudio.com/row/en/manuals/msx-10-compact-speaker) '86dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Cambridge publishes no continuous power handling; top of recommended amplifier power 25–200 W (https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx10; https://www.cambridgeaudio.com/row/en/manuals/msx-10-compact-speaker)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/speakers/msx/msx10",
+    "https://www.cambridgeaudio.com/row/en/manuals/msx-10-compact-speaker"
+  ],
+  "notes": "Passive compact wired satellite (MSX 10), single 2.25\" full-range BMR driver, 150 Hz–20 kHz (needs a sub/bass management), 8 Ω, 86 dB @2.83 V, recommended amp 25–200 W; product page also lists '200W maximum power' (a peak/max figure, not continuous) – powerHandlingW 200 is the top of the recommended range per runbook rule and looks high for a 2.25\" driver; checker should treat as unverified. No bench measurement found. NOT FOUND: minimum impedance, continuous power handling."
+}

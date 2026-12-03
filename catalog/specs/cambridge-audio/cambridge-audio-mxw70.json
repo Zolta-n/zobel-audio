@@ -1,0 +1,113 @@
+{
+  "id": "cambridge-audio-mxw70",
+  "name": "MXW70",
+  "category": "power_amp",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 0.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 35000,
+          "inputSensitivityVrms": 1.9
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 70
+            },
+            {
+              "ohm": 4,
+              "watts": 125
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.044,
+          "gainDb": 28.8,
+          "inputSensitivityVrms": 0.9
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70: 'Input impedance 22kohm (RCA), 35kohm (XLR)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70; https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download (manual): 'Input sensitivity 3.6V (mono XLR), 1.65V (mono RCA), 0.9V (stereo RCA), 1.9V (stereo XLR)' – stereo RCA value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70: 'Input impedance 22kohm (RCA), 35kohm (XLR)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70; https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download: stereo XLR '1.9V' (mono XLR 3.6 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70; https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download: '2 x 70W RMS into 8 Ohms', '2 x 125W RMS into 4 Ohms' (mono bridged '1 x 250W RMS into 8 Ohms' not stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download: 'You can use types with an impedance of between 4 and 8 Ohms in stereo mode'; 'Only 8ohm loudspeaker is supported in mono mode'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>180 @ 1kHz 8ohm' (https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70) → 8/180 = 0.044 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70: 'Gain 22.2dB (XLR), 28.8dB (RCA)' – RCA value stored. Cross-check derived from rated sensitivity: √(70×8)=23.66 Vrms / 0.9 V = 28.4 dB (RCA), /1.9 V = 21.9 dB (XLR) – within 0.4 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70; https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download: '0.9V (stereo RCA)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/mx/mxw70",
+    "https://www.cambridgeaudio.com/usa/en/node/19547/printable/pdf/download",
+    "https://www.cambridgeaudio.com/usa/en/manuals/mxw70",
+    "https://hifi.de/test/cambridge-audio-mxw70-test-242792"
+  ],
+  "notes": "Compact stereo power amp, bridgeable to mono (250 W/8 Ω; mono mode 8 Ω only, mono sensitivity 1.65 V RCA / 3.6 V XLR). Ports: inputs.0 RCA (unbalanced), inputs.1 XLR (balanced); outputs.0 one set of speaker terminals. 12 V trigger in/loop not modelled. speaker_out gainDb/inputSensitivity are the RCA (stereo) figures; XLR gain is 22.2 dB rated. Rated: THD+N <0.015% @5 W/8 Ω; 10 Hz–30 kHz (−1 dB, manual); crosstalk <−82 dB; DF >180 @1 kHz/8 Ω. S/N differs between sources: product page '>92dB (XLR), >89dB (RCA)' ref 1 W vs manual '>110dB' ref 1 W – not stored. No bench measurement found (hifi.de review quotes maker specs only). Manual web page (cambridgeaudio.com/usa/en/manuals/mxw70) was blocked; the printable PDF of the manual was read instead."
+}

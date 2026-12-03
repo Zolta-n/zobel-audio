@@ -1,0 +1,86 @@
+{
+  "id": "cambridge-audio-spira",
+  "name": "Spira",
+  "category": "turntable",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": null,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/spira; https://www.cambridgeaudio.com/gbr/en/node/23248/printable/pdf/download (SPIRA 1 manual): fitted 'Audio-Technica AT3600L'; AT3600L is a moving-magnet (A-T 'VM' dual magnet) cartridge – A-T AT-LP60XBT manual (https://docs.audio-technica.com/us/at_lp60xbt_um_162501372_v2_en_web_190609.pdf) 'Cartridge Type VM'; retailers list 'AT3600L MM Cartridge' (https://www.worldwidestereo.com/products/cambridge-audio-spira-1-turntable-with-audio-technica-at3600l-mm-cartridge-black)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://manuals.plus/asin/B01681SDF8: AT3600L 'Load Impedance: 47K ohm'; https://hifi-wiki.com/index.php/Audio_Technica_AT_3600: 'Recommended terminating resistor: 47 kΩ'. Not from an Audio-Technica page (A-T cartridge page unreachable)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputVoltageMv"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/spira",
+    "https://www.cambridgeaudio.com/gbr/en/node/23248/printable/pdf/download",
+    "https://www.lpgear.com/product/ATC3600L.html",
+    "https://manuals.plus/asin/B01681SDF8",
+    "https://hifi-wiki.com/index.php/Audio_Technica_AT_3600",
+    "https://elusivedisc.com/audio-technica-at3600l-mm-cartridge",
+    "https://decibelhifi.com.au/at3600l-mm-cartridge-with-lp-stylus",
+    "https://docs.audio-technica.com/us/at_lp60xbt_um_162501372_v2_en_web_190609.pdf"
+  ],
+  "notes": "NEEDS REVIEW. Sold as 'SPIRA 1' (Cambridge manual/product page). Belt drive, 33/45, aluminium straight arm with removable headshell, 218.5 mm effective length, W&F <0.15%, S/N 60 dB, Bluetooth transmitter. Rear 'Output Level Switch' selects Line (internal RIAA preamp) or Phono (external stage needed, use ground screw) on the same RCA 'Signal Output Sockets' – modelled as outputs.0 phono_out and outputs.1 line_out. Cambridge publishes NO preamp gain, line output level or output impedance. AT3600L output voltage is contradictory and no Audio-Technica spec page could be read: 3.5 mV (LP Gear), 2.5 mV ±3 dB @1 kHz 3.54 cm/s (Elusive Disc ≈ 3.5 mV at 5 cm/s), 4.2 mV @5 cm/s (manuals.plus, hifi-wiki, Decibel HiFi); A-T's AT-LP60XBT manual (same AT3600L) gives 2.5 mV nominal PHONO output @1 kHz 5 cm/s (system figure). Left null. No load capacitance or DC resistance found anywhere. Checker: find an official A-T AT3600L sheet or a Spira measurement."
+}

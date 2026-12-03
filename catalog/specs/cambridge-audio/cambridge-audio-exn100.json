@@ -1,0 +1,267 @@
+{
+  "id": "cambridge-audio-exn100",
+  "name": "EXN100",
+  "category": "source",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 60,
+          "maxOutputVrms": 2.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": 4.32
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 120,
+      "chipset": "ESS ES9028Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'S/PDIF Coaxial Input' '16/24bit 32-192kHz PCM, DoP64'; https://www.cambridgeaudio.com/row/de/manuals/exn100: coax 'suitable for 16-24 bit content up to 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: '16/24bit 32-192kHz PCM, DoP64'; https://www.cambridgeaudio.com/row/de/manuals/exn100 same (up to 192kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: '16/24bit 32-192kHz'; https://www.cambridgeaudio.com/row/de/manuals/exn100 '16-24 bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'DoP64' → DSD64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'S/PDIF TOSLINK Input' '16/24bit 32-96kHz PCM, DoP64'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: '16/24bit 32-96kHz'; https://www.cambridgeaudio.com/row/de/manuals/exn100: 'up to 96kHz (TOSLINK is not recommended at 192kHz sampling rates)'. Stereophile found TosLink accepting up to 192 kHz (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements) – rated limit stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: '16/24bit 32-96kHz'; https://www.cambridgeaudio.com/row/de/manuals/exn100 '16-24 bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'DoP64' → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'Asynchronous USB Input' 'PCM up to 32-bit 768kHz, DSD up to x512'; https://www.hifiverse.io/components/sources/streamers/exn100 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: USB data 'sampled at all rates from 44.1kHz to 768kHz' (32-bit integer); rated 'PCM up to 32-bit 768kHz' (https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'PCM up to 32-bit 768kHz'; Stereophile fed 32-bit integer data (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'DSD up to x512' → DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.usbMode": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'Asynchronous USB Input'; https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: 'the USB port operated in the optimal isochronous asynchronous mode'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: balanced 'was 120 ohms at 20Hz and 94 ohms at 1kHz and 20kHz'; 'The impedance from the single-ended outputs was half these values' → 60 Ω at 20 Hz (worst case stored), 47 Ω at 1/20 kHz. No rated figure published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: 'With the volume control set to the maximum, the output levels with a full-scale 1kHz signal measured 4.32V balanced and 2.16V unbalanced'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: 'The output impedance from the balanced outputs was 120 ohms at 20Hz and 94 ohms at 1kHz and 20kHz' – worst case (20 Hz) stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements: '...measured 4.32V balanced and 2.16V unbalanced' (volume at maximum, full-scale 1 kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: digital outputs 'S/PDIF Coaxial: 16/24-bit, 32-192kHz' (no DSD/DoP stated for outputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: 'S/PDIF Coaxial: 16/24-bit, 32-192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: 'S/PDIF Coaxial: 16/24-bit, 32-192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: digital outputs 'TOSLINK Optical: 16/24-bit, 32-96kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: 'TOSLINK Optical: 16/24-bit, 32-96kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.cambridgeaudio.com/row/de/manuals/exn100: 'TOSLINK Optical: 16/24-bit, 32-96kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'Signal to Noise Ratio (Ref 1W) > 120dB'; https://www.cambridgeaudio.com/row/de/manuals/exn100 same – rated S/N used as DR proxy (odd 'ref 1W' reference, weighting not stated). Stereophile: resolution 'close to 21 bits' (https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100: 'ESS ES9028Q2M'; https://www.cambridgeaudio.com/row/de/manuals/exn100 and https://www.hifiverse.io/components/sources/streamers/exn100 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/cambridge-exn100-streaming-da-processor-measurements",
+    "https://stereophile.com/content/cambridge-exn100-streaming-da-processor",
+    "https://www.cambridgeaudio.com/row/de/manuals/exn100",
+    "https://www.cambridgeaudio.com/usa/products/hi-fi/ex/exn100",
+    "https://www.hifiverse.io/components/sources/streamers/exn100"
+  ],
+  "notes": "Network streamer / DAC / preamp (ES9028Q2M), category source like the MXN10. No analogue inputs. Ports: inputs.0 coax, inputs.1 Toslink, inputs.2 USB-B (async, 32/768 PCM, DSD512); HDMI eARC (PCM up to 24/192, rated – no hdmi connector type), USB-A media, Ethernet, Wi-Fi, Bluetooth 5.0 aptX HD not modelled. Outputs: outputs.0 RCA, outputs.1 XLR (variable in Pre-Amp mode, 0.5/1 dB steps), outputs.2 coax out (16/24, 32–192 kHz), outputs.3 Toslink out (32–96 kHz). Measured (Stereophile, J. Atkinson): max 4.32 V XLR / 2.16 V RCA at full scale with volume at max; Zout XLR 120 Ω @20 Hz, 94 Ω @1–20 kHz, RCA half (stored 60 Ω worst case); resolution ~21 bits; H3 −114 dB (0.0002%) XLR, H2 −116 dB RCA; IMD ~−130 dB; separation >120 dB <3 kHz; USB async locks 44.1–768 kHz; TosLink up to 192 kHz (rated 96 stored); fixed reconstruction filter. Rated (manual/product page): THD <0.0005% @1 kHz & 20 kHz 0 dBFS, S/N >120 dB ('ref 1W'), crosstalk <−120 dB, FR 20 Hz–20 kHz ±0.1 dB / 7 Hz–75 kHz +0/−1 dB. No rated output level or impedance. NOT FOUND: THD+N (only THD rated and single harmonics measured – not stored as THD+N). FOR THE CHECKER: dac.dynamicRangeDb is the rated S/N (verify); output impedance stored as the 20 Hz worst case, RCA value inferred from Stereophile's 'half these values'; maxOutputVrms is at max volume (no fixed-output mode measured)."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "cambridge-audio-cxc-v2",
+  "name": "CXC v2",
+  "category": "source",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16,
+          "intrinsicJitterPs": 200
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16,
+          "intrinsicJitterPs": 200
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.intrinsicJitterPs": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxc: 'Total correlated jitter <0.2ns' (= 200 ps, upper bound, device-wide, not stated as RMS); product page https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc says 'Total correlated jitter <140ps' – conflicting rated figures, looser manual value stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD transport (CD only, no DAC, no upsampling mentioned) outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM; neither manual (https://www.cambridgeaudio.com/row/en/manuals/cxc) nor product page (https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc) states a rate/bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.intrinsicJitterPs": {
+      "source": "https://www.cambridgeaudio.com/row/en/manuals/cxc: 'Total correlated jitter <0.2ns' (= 200 ps, upper bound, device-wide, not stated as RMS); product page https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc says 'Total correlated jitter <140ps' – conflicting rated figures, looser manual value stored",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.cambridgeaudio.com/row/en/manuals/cxc",
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/cx/cxc",
+    "https://www.audioadvice.com/products/cambridge-audio-cxc-compact-disc-transport"
+  ],
+  "notes": "Dedicated CD transport (CD only – no SACD despite devices.csv product_type 'CD / SACD player'; no DAC, no analogue output). Cambridge calls the current model just 'CXC' (the earlier one is archived as 'CXC v1'); manual published 28 Apr 2022, revised Aug 2026. Ports (manual rear panel): outputs.0 S/PDIF coax, outputs.1 TOSLINK optical; Control Bus and IR-in not modelled. Rated: digital output impedance <75 Ω (coax), total correlated jitter <0.2 ns (manual) / <140 ps (product page), 25 W max consumption, 4.3 kg. No bench measurement found. FOR THE CHECKER: 16/44.1 is derived from the CD format, not published; jitter figures conflict (200 vs 140 ps) and are informational only."
+}

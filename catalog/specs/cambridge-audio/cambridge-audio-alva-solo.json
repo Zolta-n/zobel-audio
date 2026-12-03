@@ -1,0 +1,78 @@
+{
+  "id": "cambridge-audio-alva-solo",
+  "name": "Alva Solo",
+  "category": "preamp",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 39
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://manuals.cambridgeaudio.com/en/node/209/pdf/a4: 'Alva Solo Moving Magnet Phono Preamplifier', rear 'MM Input Sockets'; https://www.audioadvisor.com/products/cambridge-audio-alva-solo-mm-phono-preamplifier 'MM Phono Preamplifier'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-solo?page=2: 'Input impedance 47k Ohm'; https://manuals.cambridgeaudio.com/en/node/209/pdf/a4 '47kOhm'; https://www.audioadvisor.com/products/cambridge-audio-alva-solo-mm-phono-preamplifier '47k ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-solo?page=2: 'Input capacitance 100pF'; https://manuals.cambridgeaudio.com/en/node/209/pdf/a4 same; https://www.audioadvisor.com/products/cambridge-audio-alva-solo-mm-phono-preamplifier '100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-solo?page=2: 'Gain @ 1kHz 39dB'; https://manuals.cambridgeaudio.com/en/node/209/pdf/a4 same; https://www.audioadvisor.com/products/cambridge-audio-alva-solo-mm-phono-preamplifier '39 dB'. Consistent with rated 3.35 mV for 300 mV nominal output: 20·log10(300/3.35) = 39.0 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-solo?page=2",
+    "https://manuals.cambridgeaudio.com/en/node/209/pdf/a4",
+    "https://www.audioadvisor.com/products/cambridge-audio-alva-solo-mm-phono-preamplifier"
+  ],
+  "notes": "MM-only phono stage (one RCA MM input pair, one RCA line output, rear balance control, ground post; the product-page image alt text mentions an 'MM/MC switch' but the manual lists only MM inputs and the product is sold as MM-only). All values rated (Cambridge page, manual and Audio Advisor copy agree); no bench test found. Rated: nominal output 300 mV for 3.35 mV in; overload margin >30 dB; EIN ~0.09 µV (A); S/N >90 dB (ref 1 V, 20 Hz–20 kHz); THD+N <0.0025%; RIAA ±0.65 dB 30 Hz–20 kHz; crosstalk >85 dB @20 kHz; subsonic filter −3 dB @15 Hz, 12 dB/oct. NOT FOUND: line-out output impedance and max output level (only 300 mV nominal published). FOR THE CHECKER: phono input (the engine-relevant part) is fully sourced; line_out is empty – a bench test or service data would complete it."
+}

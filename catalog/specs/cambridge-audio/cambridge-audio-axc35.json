@@ -1,0 +1,91 @@
+{
+  "id": "cambridge-audio-axc35",
+  "name": "AXC35",
+  "category": "source",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 95,
+      "chipset": "Wolfson WM8524"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'Output impedance <50 ohms' (upper bound); https://www.cambridgeaudio.com//en/manuals/axc2535 same; https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD playback only (CD/CD-R/CD-RW, CDDA, MP3/WMA discs per https://www.cambridgeaudio.com//en/manuals/axc2535); https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player: coax output passes disc data unconverted when used as a transport → Red Book CDDA = 16-bit/44.1 kHz PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD playback only (CD/CD-R/CD-RW, CDDA, MP3/WMA discs per https://www.cambridgeaudio.com//en/manuals/axc2535); https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player: coax output passes disc data unconverted when used as a transport → Red Book CDDA = 16-bit/44.1 kHz PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD playback only (CD/CD-R/CD-RW, CDDA, MP3/WMA discs per https://www.cambridgeaudio.com//en/manuals/axc2535); https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player: coax output passes disc data unconverted when used as a transport → Red Book CDDA = 16-bit/44.1 kHz PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'S/N ratio, A weighted >95dB' – S/N used as DR proxy; https://www.cambridgeaudio.com//en/manuals/axc2535 '> 95dB'. Audio Advisor spec list prints '>93dB' while its own description says 'better than 95dB' (https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1: 'D/A Convertor Wolfson Microelectronics WM8524'; https://www.cambridgeaudio.com//en/manuals/axc2535 same; https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/ax/axc35?page=1",
+    "https://www.cambridgeaudio.com//en/manuals/axc2535",
+    "https://www.audioadvisor.com/collections/cd-players-and-transports/products/cambridge-audio-axc35-cd-player"
+  ],
+  "notes": "Entry CD player (CD/CD-R/RW, MP3/WMA discs), WM8524 DAC, 2-pole Butterworth analogue filter. Ports: outputs.0 RCA line out, outputs.1 coax S/PDIF (AXC35 only; <75 Ω). No audio inputs. All values rated; no bench test found (HFN AXC35/AXA35 page and Hi-Fi Choice page failed to load). Rated: THD <0.006% @1 kHz 0 dBFS, <0.01% @−10 dBFS (THD only, no THD+N → thdPlusNPct null), S/N >95 dB A-wtd, response 20 Hz–20 kHz ±0.4 dB, crosstalk <−98 dB @1 kHz / <−95 dB @20 kHz. NOT FOUND: analogue output level (Cambridge only says 'line level'; WM8524 is a 2 Vrms-class part but that is chipset-typical, not product-rated – not stored). FOR THE CHECKER: maxOutputVrms is the key gap – try the HFN AXC35/AXA35 review (https://www.hifinews.com/content/cambridge-audio-axc35-axa35-cd-playeramplifier, maybe via /node/) for a measured level; Zout stored as rated '<50 Ω' upper bound; digital_out 16/44.1 is derived from the disc format."
+}

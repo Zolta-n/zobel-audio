@@ -1,0 +1,130 @@
+{
+  "id": "cambridge-audio-alva-duo",
+  "name": "Alva Duo",
+  "category": "preamp",
+  "manufacturer": "Cambridge Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 39
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.cambridgeaudio.com/usa/en/manuals/alva-duo: separate 'MM Input Sockets' and 'MC Input Sockets' on the rear panel, front 'Cartridge Type Selector'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2: 'Input impedance MM: 47k Ohms | MC: 100 Ohms'; https://www.cambridgeaudio.com/usa/en/manuals/alva-duo '47k Ohm (Moving magnet)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2: 'Input capacitance 100pF' (single value, not split MM/MC – stored on MM only); https://www.cambridgeaudio.com/usa/en/manuals/alva-duo same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2: 'Gain @ 1kHz MM: 39dB | MC: 60dB'; https://www.cambridgeaudio.com/usa/en/manuals/alva-duo '39dB (Moving magnet)'. Consistent with rated sensitivity 3.35 mV for 300 mV nominal out: 20·log10(300/3.35) = 39.0 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.cambridgeaudio.com/usa/en/manuals/alva-duo: 'MC Input Sockets - RCA connections used to connect to a turntable fitted with a moving-coil cartridge'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2: 'MC: 100 Ohms'; https://www.cambridgeaudio.com/usa/en/manuals/alva-duo '100 Ohm (Moving coil)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2: 'MC: 60dB'; https://www.cambridgeaudio.com/usa/en/manuals/alva-duo '60dB (Moving coil)'. Consistent with rated sensitivity 305 µV for 300 mV out: 20·log10(300/0.305) = 59.9 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.cambridgeaudio.com/usa/en/products/hi-fi/alva/alva-duo?page=2",
+    "https://www.cambridgeaudio.com/usa/en/manuals/alva-duo"
+  ],
+  "notes": "MM/MC phono stage with headphone amp (6.35 mm, volume control, 32–600 Ω recommended). Separate MM and MC RCA input pairs plus a front MM/MC selector; rear balance control; one RCA line output. All values rated (Cambridge product page + manual agree); no bench test found (Australian Hi-Fi 'Laboratory Test Report' hit was the Alva ST turntable). Rated: nominal output 300 mV; sensitivity MM 3.35 mV / MC 305 µV; overload margin >30 dB; EIN ~0.09 µV MM / ~0.08 µV MC (A); S/N MM >90 dB / MC >70 dB (ref 1 V); THD+N MM <0.0025% / MC <0.20%; RIAA ±0.3 dB 30 Hz–20 kHz; crosstalk @10 kHz MM >85 dB / MC 75 dB. NOT FOUND: line-out output impedance and max output (only 300 mV nominal is published – not a max), all headphone-amp figures. FOR THE CHECKER: input capacitance 100 pF is a single figure in Cambridge's table – stored on MM only; MC THD+N rated <0.20% looks high but is what both sources print."
+}
