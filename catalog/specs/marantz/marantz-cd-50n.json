@@ -44,7 +44,8 @@
           ],
           "maxSampleRateKhz": 384,
           "maxBitDepth": 32,
-          "dsdMaxRateMhz": 11.2
+          "dsdMaxRateMhz": 11.2,
+          "usbMode": "async"
         }
       }
     ],
@@ -256,6 +257,11 @@
       "source": "https://www.marantz.com/en-au/product/cd-players/cd50n: DAC 'ESS ES9038', D/A conversion 'ESS Hyper Stream' (exact variant not stated)",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.2.usbMode": {
+      "source": "https://www.marantz.com/en-au/product/cd-players/cd50n: spec list 'Asynchronous mode rear USB-B | Yes'",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "sources": [
@@ -265,7 +271,7 @@
     "https://sfcc-prod-marantz.soundunited.com/on/demandware.static/-/Library-Sites-marantz_europe_shared/default/dw6dd54eca/archive-downloads/Marantz_Infosheet_CD50n_EU.pdf",
     "https://soundstagesimplifi.com/index.php/equipment-reviews/256-marantz-cd-50n-streaming-cd-player"
   ],
-  "notes": "Network CD player/streamer/DAC (HEOS), CD only (no SACD). Ports (SoundStage! Simplifi + Marantz AU spec list): inputs.0 coax, inputs.1 Toslink, inputs.2 USB-B (USB-DAC; async not stated, usbMode omitted); HDMI ARC (PCM up to 24/192 – no hdmi connector type), USB-A media, Ethernet/Wi-Fi/Bluetooth not modelled. Outputs: outputs.0 fixed RCA, outputs.1 variable RCA (no level/Zout data found), outputs.2 6.35 mm headphone (3 gain settings; rated 200/120/16 mW at 32 Ω for high/mid/low gain), outputs.3 coax out, outputs.4 Toslink out. Measured (SoundStage! NRC, coax input): RCA 95 Ω, 2.33–2.34 V, THD+N 24/96 0.00034–0.00052%, DR 122.5–122.9 dB A-wtd 24/96 (96.4 dB 16/44.1), separation 138 dB; headphone 67 Ω, 7.6 V, 147/120/74 mW 32/300/600 Ω. Rated (SS! table/Marantz): THD <0.001%, DR 112 dB, separation 110 dB; info sheet S/N 112 dB, DR 100 dB (CD), 35 W. NOT FOUND: variable-out level/Zout, digital-out bit depth. FOR THE CHECKER: chipset given only as 'ESS ES9038' on the Marantz AU page; SS! headphone 'gain' figures (14.27/6.17/2.23) units unclear – not stored; owner's manual Specifications page (manuals.marantz.com/CD50n/…/YRWWSYgzkdztfj.php) was not reachable – could fill variable-out max level.",
+  "notes": "Network CD player/streamer/DAC (HEOS), CD only (no SACD). Ports (SoundStage! Simplifi + Marantz AU spec list): inputs.0 coax, inputs.1 Toslink, inputs.2 USB-B (USB-DAC, asynchronous); HDMI ARC (PCM up to 24/192 – no hdmi connector type), USB-A media, Ethernet/Wi-Fi/Bluetooth not modelled. Outputs: outputs.0 fixed RCA, outputs.1 variable RCA (no level/Zout data found), outputs.2 6.35 mm headphone (3 gain settings; rated 200/120/16 mW at 32 Ω for high/mid/low gain), outputs.3 coax out, outputs.4 Toslink out. Measured (SoundStage! NRC, coax input): RCA 95 Ω, 2.33–2.34 V, THD+N 24/96 0.00034–0.00052%, DR 122.5–122.9 dB A-wtd 24/96 (96.4 dB 16/44.1), separation 138 dB; headphone 67 Ω, 7.6 V, 147/120/74 mW 32/300/600 Ω. Rated (SS! table/Marantz): THD <0.001%, DR 112 dB, separation 110 dB; info sheet S/N 112 dB, DR 100 dB (CD), 35 W. NOT FOUND: variable-out level/Zout, digital-out bit depth. FOR THE CHECKER: chipset given only as 'ESS ES9038' on the Marantz AU page; SS! headphone 'gain' figures (14.27/6.17/2.23) units unclear – not stored; owner's manual Specifications page (manuals.marantz.com/CD50n/…/YRWWSYgzkdztfj.php) was not reachable – could fill variable-out max level. Checker 2026-12-03: re-read SoundStage! id 2977 – RCA 95 Ω, 2.33 V, DR 122.5 dB, THD+N unweighted 24/96 <0.00052% (coax input), HP 67 Ω/7.59 V/147–120–74 mW all confirmed; SS! headphone 'gain' rows are Vrms per full scale (14.27/6.17/2.23 V/FS for High/Mid/Low), not dB. Added usbMode async from the Marantz AU spec list ('Asynchronous mode rear USB-B: Yes'). Owner's manual Specifications page (OBAOSYzhracbqm.php) still not fetchable, so variable-out level/Zout stay null.",
   "missing_fields": [
     {
       "portType": "outputs",

@@ -67,9 +67,10 @@
   },
   "field_meta": {
     "outputs.0.maxOutputVrms": {
-      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf (Specifications): analog output level '2.4 V RMS' (PCM), '1.64 V RMS' (DSD files); load not stated",
+      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf (Specifications): analog output level '2.4 V RMS' (PCM), '1.64 V RMS' (DSD files); load not stated; Marantz Japan product information (https://www.marantz.com/-/media/files/documentmaster/marantz-apac/ja-jp/20200803_cd6007_product_information.pdf): 'アンバランス出力：2.4 V RMS' (PCM), 1.64 V RMS (DSD)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxCurrentMa": {
       "source": "derived from rated headphone output '28 mW/32 Ω (variable maximum)' (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf): √(0.028/32) = 29.6 mA – current at rated power, not a published current limit",
@@ -77,9 +78,10 @@
       "status": "verify"
     },
     "outputs.1.powerMw": {
-      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf: headphone output '28 mW/32 Ω/ohms (variable maximum)'",
+      "source": "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf: headphone output '28 mW/32 Ω/ohms (variable maximum)'; https://www.marantz.com/-/media/files/documentmaster/marantz-apac/ja-jp/20200803_cd6007_product_information.pdf '28 mW / 32 Ω（可変最大）'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.formats": {
       "source": "derived: CD player whose only digital source besides CD is front USB-A media; the coax/optical output rate and bit depth are not published (https://richersounds.com/content/product_files/CD6007_EU_EN.pdf lists only '0.5 Vp-p / 75 Ω' coax and '–19 dBm' optical). Red Book CD-DA = 16-bit/44.1 kHz PCM, so this is the guaranteed minimum; whether USB hi-res files (up to 24/192) are output at native rate is not stated",
@@ -127,9 +129,10 @@
     "https://richersounds.com/content/product_files/CD6007_EU_EN.pdf",
     "https://www.marantz.com/-/media/files/documentmaster/marantzna/us/marantz_cd6007_information_sheet_2.pdf",
     "https://www.whathifi.com/reviews/marantz-cd6007",
-    "https://blog.son-video.com/en/2020/12/marantz-pm6007-amplifier-marantz-cd6007-cd-player-review"
+    "https://blog.son-video.com/en/2020/12/marantz-pm6007-amplifier-marantz-cd6007-cd-player-review",
+    "https://www.marantz.com/-/media/files/documentmaster/marantz-apac/ja-jp/20200803_cd6007_product_information.pdf"
   ],
-  "notes": "CD player (CD only, no SACD despite devices.csv product_type 'CD / SACD player'; no digital inputs for external sources – front USB-A plays media files WAV/FLAC/ALAC/AIFF up to 24/192 and DSD 2.8/5.6 MHz, not modelled). Ports: outputs.0 fixed RCA analogue out, outputs.1 6.35 mm headphone (HDAM-SA2, 3 gain settings), outputs.2 coax out, outputs.3 Toslink out (switchable off). Rated (owner's manual Specifications): output 2.4 Vrms PCM / 1.64 Vrms DSD, headphone 28 mW/32 Ω, S/N 110 dB, DR 100 dB (16-bit) / 110 dB (24-bit), THD 0.0016% (16-bit) / 0.0010% (24-bit), FR 2 Hz–20 kHz (CD), 2 Hz–50 kHz −3 dB (192 kHz files), channel separation 98 dB (info sheet), 32 W. Information sheet lists THD 0.002%, S/N 110 dB. No bench measurement found. NOT FOUND: analogue/headphone output impedance, THD+N (only THD rated), headphone max voltage. FOR THE CHECKER: rated line level 2.4 V (not the usual 2.0 V) – re-read manual p. 59; digital-out 16/44.1 derived from CD, USB file passthrough rate unknown; chipset changed mid-production.",
+  "notes": "CD player (CD only, no SACD despite devices.csv product_type 'CD / SACD player'; no digital inputs for external sources – front USB-A plays media files WAV/FLAC/ALAC/AIFF up to 24/192 and DSD 2.8/5.6 MHz, not modelled). Ports: outputs.0 fixed RCA analogue out, outputs.1 6.35 mm headphone (HDAM-SA2, 3 gain settings), outputs.2 coax out, outputs.3 Toslink out (switchable off). Rated (owner's manual Specifications): output 2.4 Vrms PCM / 1.64 Vrms DSD, headphone 28 mW/32 Ω, S/N 110 dB, DR 100 dB (16-bit) / 110 dB (24-bit), THD 0.0016% (16-bit) / 0.0010% (24-bit), FR 2 Hz–20 kHz (CD), 2 Hz–50 kHz −3 dB (192 kHz files), channel separation 98 dB (info sheet), 32 W. Information sheet lists THD 0.002%, S/N 110 dB. No bench measurement found. NOT FOUND: analogue/headphone output impedance, THD+N (only THD rated), headphone max voltage. FOR THE CHECKER: rated line level 2.4 V (not the usual 2.0 V) – re-read manual p. 59; digital-out 16/44.1 derived from CD, USB file passthrough rate unknown; chipset changed mid-production. Checker 2026-12-03: 2.4 Vrms PCM / 1.64 Vrms DSD and 28 mW/32 Ω re-confirmed in the Marantz Japan product-information PDF (which also lists DR 100/110 dB, THD 0.0016/0.0010%, and says digital output stops during DSD playback; launch DAC AK4490EQ). What Hi-Fi confirms ES9010K2M in units from May 2021 (serial above 70001). EU manual PDF on richersounds.com not re-fetchable this run (permission prompt), but its values match the JP sheet. Digital-out 44.1 kHz/16-bit stays derived/verify.",
   "missing_fields": [
     {
       "portType": "outputs",
