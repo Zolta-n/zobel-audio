@@ -1,0 +1,57 @@
+{
+  "id": "focal-sopra-no1",
+  "name": "Sopra N°1",
+  "category": "speaker",
+  "manufacturer": "Focal",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.9,
+          "sensitivityDb_2_83V_1m": 87.8,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://focal.com/products/sopra-n1 (Nominal impedance 8 Ω); https://r2.gear4music.com/media/110/1102804/download_1102804.pdf (Focal JMlab 2024 catalogue, '8Ώ (min 3.9Ώ)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://focal.com/products/sopra-n1 (Minimum impedance 3.9 Ω); https://r2.gear4music.com/media/110/1102804/download_1102804.pdf ('min 3.9Ώ'). Audioholics measured nothing as low as 3.9 Ω 10 Hz-22 kHz, lowest ~5 Ω in mid-bass (https://www.audioholics.com/bookshelf-speaker-reviews/focal-sopra-nb01/focal-sopra-nb01-conclusion) - approximate, so conservative rated value kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audioholics.com/bookshelf-speaker-reviews/focal-sopra-nb01/focal-sopra-nb01-conclusion (Audioholics: measured 87.8 dB for 2.83 V at 1 m); NRC via SoundStage! https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2275:nrc-measurements-focal-sopra-no1-loudspeakers&catid=77:loudspeaker-measurements&Itemid=153: 86.83 dB (listening window avg 300 Hz-3 kHz, 2.83V/1m)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Focal publishes no power handling; upper end of recommended amplifier power 25-150 W (https://focal.com/products/sopra-n1; https://r2.gear4music.com/media/110/1102804/download_1102804.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://focal.com/products/sopra-n1",
+    "https://r2.gear4music.com/media/110/1102804/download_1102804.pdf",
+    "https://www.audioholics.com/bookshelf-speaker-reviews/focal-sopra-nb01/focal-sopra-nb01-conclusion",
+    "https://www.audioholics.com/bookshelf-speaker-reviews/focal-sopra-nb01",
+    "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2275:nrc-measurements-focal-sopra-no1-loudspeakers&catid=77:loudspeaker-measurements&Itemid=153",
+    "https://soundstagehifi.com/index.php/equipment-reviews/1379-focal-sopra-no1-loudspeakers"
+  ],
+  "notes": "2-way bass-reflex standmount, 27 mm IHL pure Beryllium inverted-dome tweeter + 16.5 cm 'W' mid/bass with TMD suspension; rated 45 Hz-40 kHz ±3 dB, -6 dB 41 Hz. Rated 89 dB (2.83V/1m), 8 Ω, min 3.9 Ω, 25-150 W (focal.com, 2024 catalogue; some older docs/reviews quote 88 dB). Measured sensitivity kept per runbook: Audioholics 87.8 dB/2.83V/1m (NRC listening-window average 86.8 dB). Min impedance: rated 3.9 Ω kept because Audioholics only gives an approximate measured low (~5 Ω mid-bass) - an easy load. No Stereophile/HFN lab report found."
+}
