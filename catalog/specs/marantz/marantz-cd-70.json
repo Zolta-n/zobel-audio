@@ -62,7 +62,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 100,
-      "chipset": "ESS ES9020Q (per What Hi-Fi review; not named by Marantz)"
+      "chipset": "ESS ES9020Q"
     }
   },
   "field_meta": {
@@ -118,17 +118,19 @@
       "corroborated": true
     },
     "dac.chipset": {
-      "source": "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70: review states the CD 70 uses the ES9020Q DAC chip; Marantz product page (https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html) does not name the chip",
+      "source": "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70: 'the CD 70 uses a new ES9020Q DAC chip'; https://www.audioholics.com/news/marantzmodel70cd70: 'The CD 70 is engineered around the ES9020Q DAC chip from ESS'. Marantz product page / manual / dealer spec sheet (https://cobra.fr/cdn/shop/files/FICHE_CONSTRUCTEUR_MARANTZ_CD_70.pdf) do not name the chip",
       "confidence": "inferred",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "sources": [
     "https://manuals.marantz.com/CD70/NA/EN/OBAOSYqwgclbuv.php",
     "https://www.marantz.com/en-us/product/cd-sacd-players/cd-70/301142.html",
-    "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70"
+    "https://www.whathifi.com/hi-fi/cd-players/marantz-cd-70",
+    "https://www.audioholics.com/news/marantzmodel70cd70"
   ],
-  "notes": "CD player (CD only, no SACD – product page marks SA-CD 'No'; devices.csv product_type says 'CD / SACD player'). No digital inputs for external sources; front USB-A (USB 2.0 HS) plays FLAC/WAV/AIFF/ALAC/DSD files (What Hi-Fi: up to 24/192 and DSD 5.6) – not modelled. Ports: outputs.0 fixed RCA, outputs.1 6.3 mm headphone (What Hi-Fi; HDAM-SA2, gain Low/Mid/High), outputs.2 coax out, outputs.3 Toslink out. Rated (online manual Specifications): 2.2 Vrms, HP 163/130/16 mW at 32 Ω (High/Mid/Low gain, THD ≤0.7%), S/N 110 dB, DR 100/110 dB (16/24-bit), THD 0.0016/0.0010% (16/24-bit), FR 2 Hz–20 kHz (44.1) / 2 Hz–50 kHz −3 dB (192 kHz), 32 W. Product page: S/N 110 dB, DR 100 dB, THD 0.0016%. No bench measurement found. NOT FOUND: output impedances, THD+N, headphone max voltage, digital-out rates. FOR THE CHECKER: What Hi-Fi spec table lists coax/optical inputs but its own text and Marantz say none – treated as no inputs; chipset only from What Hi-Fi.",
+  "notes": "CD player (CD only, no SACD – product page marks SA-CD 'No'; devices.csv product_type says 'CD / SACD player'). No digital inputs for external sources; front USB-A (USB 2.0 HS) plays FLAC/WAV/AIFF/ALAC/DSD files (What Hi-Fi: up to 24/192 and DSD 5.6) – not modelled. Ports: outputs.0 fixed RCA, outputs.1 6.3 mm headphone (What Hi-Fi; HDAM-SA2, gain Low/Mid/High), outputs.2 coax out, outputs.3 Toslink out. Rated (online manual Specifications): 2.2 Vrms, HP 163/130/16 mW at 32 Ω (High/Mid/Low gain, THD ≤0.7%), S/N 110 dB, DR 100/110 dB (16/24-bit), THD 0.0016/0.0010% (16/24-bit), FR 2 Hz–20 kHz (44.1) / 2 Hz–50 kHz −3 dB (192 kHz), 32 W. Product page: S/N 110 dB, DR 100 dB, THD 0.0016%. No bench measurement found. NOT FOUND: output impedances, THD+N, headphone max voltage, digital-out rates. FOR THE CHECKER: What Hi-Fi spec table lists coax/optical inputs but its own text and Marantz say none – treated as no inputs; chipset only from What Hi-Fi. Checker 2026-12-03: re-read Marantz online manual spec page (2.2 V RMS; HP 163/130/16 mW at 32 Ω High/Mid/Low, THD ≤0.7%; DR 100/110 dB; coax 0.5 Vp-p/75 Ω) – all stored values confirmed, units OK. FIXED: dac.chipset string cleaned to 'ESS ES9020Q' (was 'ESS ES9020Q (per What Hi-Fi review; not named by Marantz)'); chip now corroborated by Audioholics news article, still not named by Marantz → confidence stays 'inferred'.",
   "missing_fields": [
     {
       "portType": "outputs",
