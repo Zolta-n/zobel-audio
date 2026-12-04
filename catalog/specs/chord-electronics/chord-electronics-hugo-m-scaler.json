@@ -108,14 +108,15 @@
       "status": "verify"
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'M Scaler supports incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 PCM list up to 768 kHz. Not stated per input – applied to USB (the only input able to carry 768 kHz)",
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'M Scaler supports incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 PCM list up to 768 kHz. Not stated per input – applied to USB (the only input able to carry 768 kHz); Stereophile bench (https://stereophile.com/content/chord-electronics-hugo-m-scaler-upsampling-digital-processor-measurements): 'via USB, the M Scaler accepted 32-bit integer data sampled at all rates from 32 to 768kHz'",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.maxBitDepth": {
-      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 '16 – 32bit'",
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 '16 – 32bit'; Stereophile bench: USB 'accepted 32-bit integer data'",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.0.galvanicIsolation": {
@@ -218,7 +219,8 @@
     "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf",
     "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf",
     "https://audiot.co.uk/p-26786-chord-electronics-m-scaler-chord-electronics-audio-t.aspx",
-    "https://goldensound.audio/2022/03/17/chord-hugo-m-scaler-measurements-and-technical-evaluation/"
+    "https://goldensound.audio/2022/03/17/chord-hugo-m-scaler-measurements-and-technical-evaluation/",
+    "https://stereophile.com/content/chord-electronics-hugo-m-scaler-upsampling-digital-processor-measurements"
   ],
-  "notes": "Digital-in/digital-out upscaler (1,015,808-tap WTA filter), no D/A and no analogue output – category source per devices.csv, no dac section. Inputs: USB-B (galvanically isolated), 2× BNC coax S/PDIF, 2× optical. Outputs: dual-BNC (dual-data, Chord DACs only, isolated, 768 kHz; modelled as one coax port), single BNC S/PDIF (384 kHz), optical. Per-input maximum rates are only in the manual's §4.5 graph (not readable from the text extraction) – S/PDIF input rates/bit depths left null; Chord gives only a device-wide 44.1–768 kHz/16–32-bit. Optical output max rate unpublished (null; GoldenSound says non-Chord DACs are 'limited to 192khz'). Quickstart lists 'DSD' among selectable upsample rates, and DSD input is not documented – formats kept pcm (verify). GoldenSound bench: −2.78 dB digital level reduction in all modes incl. passthrough; S/PDIF-input jitter 'very poor', USB better (graphs only, no ps figures); latency ~0.72 s (video mode ~0.13 s). Output rate modes: pass-through/low/medium/high."
+  "notes": "Digital-in/digital-out upscaler (1,015,808-tap WTA filter), no D/A and no analogue output – category source per devices.csv, no dac section. Inputs: USB-B (galvanically isolated), 2× BNC coax S/PDIF, 2× optical. Outputs: dual-BNC (dual-data, Chord DACs only, isolated, 768 kHz; modelled as one coax port), single BNC S/PDIF (384 kHz), optical. Per-input maximum rates are only in the manual's §4.5 graph (not readable from the text extraction) – S/PDIF input rates/bit depths left null; Chord gives only a device-wide 44.1–768 kHz/16–32-bit. Optical output max rate unpublished (null). GoldenSound: BNC S/PDIF 'Upto 384khz output, though most DACs are limited to 192khz input via SPDIF'; dual BNC 768 kHz with Chord DACs, 'limited to 192khz with anything else' – no optical figure. Quickstart lists 'DSD' among selectable upsample rates, and DSD input is not documented – formats kept pcm (verify). GoldenSound bench: −2.78 dB digital level reduction in all modes incl. passthrough; S/PDIF-input jitter 'very poor', USB better (graphs only, no ps figures); latency ~0.72 s (video mode ~0.13 s). Output rate modes: pass-through/low/medium/high. Check 2026-12-04: §4.5 chart re-read (audioadvisor and Headphone Zone manual copies) – cell markings not recoverable from text, and the chart maps input rate to achievable OUTPUT rate per output, not input limits; S/PDIF input limits stay null. Stereophile bench added as USB-input corroboration (32-bit, 32–768 kHz). Note corrected: GoldenSound '192khz' remark concerns S/PDIF / dual-BNC into non-Chord DACs, not the optical output."
 }
