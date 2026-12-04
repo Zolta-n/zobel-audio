@@ -67,7 +67,7 @@
       "corroborated": true
     },
     "inputs.0.gainDb": {
-      "source": "https://chordelectronics.co.uk/?p=594: gain '40dB – 80dB'; https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx: 'Selectable gain: 40dB - 80dB' – max stored. Conflicts: https://www.stassen.nl/images/Symphonic-Specifications.pdf/https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm spec list 'Gain range 0dB - 60dB, 40dB @ 1kHz'; reviewer (https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm) reports settings up to 85 dB (74 dB second-highest)",
+      "source": "https://chordelectronics.co.uk/?p=594: gain '40dB – 80dB'; https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx: 'Selectable gain: 40dB - 80dB'; https://www.stassen.nl/images/Symphonic-Specifications.pdf also 'Moving Coil 40dBv to 80dBv' – max stored. The '0dB - 60dB, 40dB @ 1kHz' line in the older sheet is labelled 'Equalization Range' in https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm (RIAA EQ span, not gain) – no real conflict. Reviewer (same review) reports settings up to 85 dB (74 dB second-highest) – unexplained, max kept at the maker's 80 dB",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -79,13 +79,13 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://chordelectronics.co.uk/?p=594: input impedance '4.7Ω, 33Ω, 100Ω' (selectable); https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx same. Highest current step (100 Ω) stored as a setting choice; older distributor spec (https://www.stassen.nl/images/Symphonic-Specifications.pdf) also lists 4k7/47k steps – not current",
+      "source": "https://chordelectronics.co.uk/?p=594: input impedance '4.7Ω, 33Ω, 100Ω' (selectable); https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx same. Highest current step (100 Ω) stored as a setting choice; older distributor spec (https://www.stassen.nl/images/Symphonic-Specifications.pdf) also lists 4k7/47k steps – not current. Check batch 20: the older sheet's (garbled) table shows unbalanced steps 9R4/66R/200R vs balanced 4R7/33R/100R – RCA load may be 2× the XLR figure; current Chord page gives only 4.7/33/100",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
     },
     "inputs.1.gainDb": {
-      "source": "https://chordelectronics.co.uk/?p=594: gain '40dB – 80dB'; https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx: 'Selectable gain: 40dB - 80dB' – max stored. Conflicts: https://www.stassen.nl/images/Symphonic-Specifications.pdf/https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm spec list 'Gain range 0dB - 60dB, 40dB @ 1kHz'; reviewer (https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm) reports settings up to 85 dB (74 dB second-highest)",
+      "source": "https://chordelectronics.co.uk/?p=594: gain '40dB – 80dB'; https://audiot.co.uk/p-21112-chord-electronics-symphonic-mc-phono-stage-audio-t.aspx: 'Selectable gain: 40dB - 80dB'; https://www.stassen.nl/images/Symphonic-Specifications.pdf also 'Moving Coil 40dBv to 80dBv' – max stored. The '0dB - 60dB, 40dB @ 1kHz' line in the older sheet is labelled 'Equalization Range' in https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm (RIAA EQ span, not gain) – no real conflict. Reviewer (same review) reports settings up to 85 dB (74 dB second-highest) – unexplained, max kept at the maker's 80 dB",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -133,5 +133,5 @@
     "https://www.stassen.nl/images/Symphonic-Specifications.pdf",
     "https://enjoythemusic.com/magazine/equipment/0119/Chord_Electronics_Symphonic_MC_Phono_Preamplifier_Review.htm"
   ],
-  "notes": "MC-only Choral phonostage. Inputs: 1 stereo XLR + 1 stereo RCA (rear-panel selector), modelled as two mc phono_in ports; outputs RCA + XLR. Rated (chordelectronics.co.uk): load 4.7/33/100 Ω, gain 40–80 dB selectable, Zout 520 Ω, 10 Vrms max out, drives 600 Ω at 50% output, input noise 1.5 nV/√Hz, RIAA ±0.1 dB 12 Hz–25 kHz, Rausch rumble filter −24 dB/oct <50 Hz. Gain figures conflict between sources (40–80 dB current page vs '0–60 dB, 40 dB @1 kHz' older spec sheet vs reviewer's settings up to 85 dB) – max 80 dB stored, verify (validator WARN >70 dB expected). Older spec sheet lists load capacitance 47/200 pF (RCA) and 47/100 pF (XLR) options and loads up to 47 kΩ – not on current page, capacitance left missing. No bench measurements found."
+  "notes": "MC-only Choral phonostage. Inputs: 1 stereo XLR + 1 stereo RCA (rear-panel selector), modelled as two mc phono_in ports; outputs RCA + XLR. Rated (chordelectronics.co.uk): load 4.7/33/100 Ω, gain 40–80 dB selectable, Zout 520 Ω, 10 Vrms max out, drives 600 Ω at 50% output, input noise 1.5 nV/√Hz, RIAA ±0.1 dB 12 Hz–25 kHz, Rausch rumble filter −24 dB/oct <50 Hz. Gain 40–80 dB per Chord page, Audio T and the older sheet ('40dBv to 80dBv'); the older sheet's '0–60 dB, 40 dB @1 kHz' is the RIAA 'Equalization Range', not gain (Check batch 20). Reviewer saw settings up to 85 dB – unexplained; max 80 dB stored, verify (validator WARN >70 dB genuine). Older spec sheet lists load capacitance 47/200 pF (RCA) and 47/100 pF (XLR) options and loads up to 47 kΩ – not on current page, capacitance left missing. No bench measurements found. Check batch 20: all values re-confirmed against chordelectronics.co.uk, Audio T, Stassen sheet and Enjoy the Music; gain-conflict note corrected (EQ range ≠ gain); older sheet hints RCA load steps may be 2× XLR (9.4/66/200 Ω)."
 }
