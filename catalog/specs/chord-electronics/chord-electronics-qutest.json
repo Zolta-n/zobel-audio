@@ -1,0 +1,207 @@
+{
+  "id": "chord-electronics-qutest",
+  "name": "Qutest",
+  "category": "dac",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 0.4,
+          "maxOutputVrms": 3.01
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 124,
+      "chipset": "Chord FPGA (Rob Watts WTA filter, pulse array)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: USB-B PCM 44.1–768 kHz 16–32 bit; native DSD up to DSD512 (ASIO), DSD64–256 DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements: 'accepted 32-bit integer data sampled at all rates from 32 to 768kHz' (USB); rated 768 kHz/32-bit (https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements: USB accepted 32-bit integer data; rated 32-bit (https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: native DSD512 via ASIO (Windows) = 22.5792 MHz, stored 22.6; DoP max DSD256; https://cdn.shopify.com/s/files/1/0212/2502/files/HFC_436_Chord_Qutest_Reprint-LOW.pdf: 'DSD up to DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: COAX 1 (BNC) PCM + DSD up to DSD128 via DoP",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: COAX 1 (BNC) 24-bit up to 384 kHz (768 kHz only in dual-data mode with both BNCs). Stereophile locked to 192 kHz, the highest rate tested (https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: BNC coax 24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: DSD128 via DoP = 5.6448 MHz, stored 5.6",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: COAX 2 (BNC) PCM + DSD up to DSD128 via DoP",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: COAX 2 (BNC) 24-bit up to 384 kHz (768 kHz only in dual-data mode with both BNCs). Stereophile locked to 192 kHz, the highest rate tested (https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: BNC coax 24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: DSD128 via DoP = 5.6448 MHz, stored 5.6",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: optical PCM + DSD64 DoP rated, but DoP DSD64 needs 176.4 kHz and https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements found optical 'locked to datastreams with sample rates up to 96kHz' – PCM only stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements: 'The optical input locked to datastreams with sample rates up to 96kHz' (rated 192 kHz, https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: optical 24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements: 'output impedance was an extraordinarily low 0.4 ohm at 20Hz and 1kHz, rising to 0.9 ohm at 20kHz'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements: 0 dBFS gave '3.01V into 100k ohms' with output set to 3V (2.01 V / 1.01 V at 2V/1V settings); rated selectable 1/2/3 V RMS (https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: dynamic range 124 dB A-weighted (Stereophile gives no DR figure; 24-bit noise ~21 bits' resolution)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf: Chord FPGA, 10-element pulse array, WTA filter 49,152 taps; https://cdn.shopify.com/s/files/1/0212/2502/files/HFC_436_Chord_Qutest_Reprint-LOW.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/chord-electronics-qutest-da-processor-measurements",
+    "https://www.richersounds.com/content/product_files/Qutest_User_manual_2_1.pdf",
+    "https://cdn.shopify.com/s/files/1/0212/2502/files/HFC_436_Chord_Qutest_Reprint-LOW.pdf",
+    "https://audiot.co.uk/p-25747-Qutest.aspx"
+  ],
+  "notes": "Standalone DAC, fixed RCA line out only (selectable 1/2/3 V via filter/power-on setting; 3 V stored, Stereophile measured 3.01/2.01/1.01 V). Inputs: USB-B, 2× BNC coax (dual-data 768 kHz with M Scaler), Toslink. Optical: rated 192 kHz/DSD64 but Stereophile found it locked only to 96 kHz – measured kept. Coax: rated 384 kHz; Stereophile tested only to 192 kHz. thdPlusNPct null: Chord rates THD 0.0001% (1 kHz, 2.5 V, 300 Ω) – THD only, not THD+N; Stereophile gives harmonics only (19.1 kHz 2nd just below –90 dB, 50 Hz/600 Ω 2nd –120 dB). Channel separation rated 138 dB, measured >120 dB. No ASR review found."
+}

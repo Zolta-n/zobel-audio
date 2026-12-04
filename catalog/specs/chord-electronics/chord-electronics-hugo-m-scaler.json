@@ -1,0 +1,224 @@
+{
+  "id": "chord-electronics-hugo-m-scaler",
+  "name": "Hugo M Scaler",
+  "category": "source",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": 24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://chordelectronics.co.uk/?p=8054: PCM support '44.1kHz … 768kHz. 16 – 32bit'; no DSD input listed by Chord (manual does not mention DSD)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'M Scaler supports incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 PCM list up to 768 kHz. Not stated per input – applied to USB (the only input able to carry 768 kHz)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'incoming sample rates from 44.1 kHz to 768 kHz - 16-bit to 32-bit'; https://chordelectronics.co.uk/?p=8054 '16 – 32bit'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "https://chordelectronics.co.uk/?p=8054: '1x Galvanically isolated Type-B USB'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://chordelectronics.co.uk/?p=8054: inputs '2x Coax BNC'; PCM only listed",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://chordelectronics.co.uk/?p=8054: inputs '2x Coax BNC'; PCM only listed",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://chordelectronics.co.uk/?p=8054: inputs '2x Optical'; PCM only listed",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "Optical (Toslink) input is inherently galvanically isolated (types.ts DigitalIn doc); port per https://chordelectronics.co.uk/?p=8054 '2x Optical'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://chordelectronics.co.uk/?p=8054: inputs '2x Optical'; PCM only listed",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "Optical (Toslink) input is inherently galvanically isolated (types.ts DigitalIn doc); port per https://chordelectronics.co.uk/?p=8054 '2x Optical'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.formats": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: 'converts your sources to 705.6 or 768kHz 24-bit PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=8054: '1x Galvanically isolated dual BNC (enables upscaling to the maximum 768kHz)'; https://audiot.co.uk/p-26786-chord-electronics-m-scaler-chord-electronics-audio-t.aspx 'Maximum dual-BNC output: 768kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: 'converts your sources to 705.6 or 768kHz 24-bit PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.galvanicIsolation": {
+      "source": "https://chordelectronics.co.uk/?p=8054: '1x Galvanically isolated dual BNC'; manual §6.2 'Galvanic isolation also features on the dual-BNC outputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: '…24-bit PCM' output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf: 'If you only plug one BNC cable into the device you will only experience a maximum upsampling of 384kHz'; https://goldensound.audio/2022/03/17/chord-hugo-m-scaler-measurements-and-technical-evaluation/ (bench review): BNC S/PDIF 'Upto 384khz output'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: 'converts your sources to 705.6 or 768kHz 24-bit PCM' – device-wide, applied to single BNC",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: '…24-bit PCM' output; port per https://chordelectronics.co.uk/?p=8054 '1x Optical'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf §1.1: '24-bit PCM' – device-wide, applied to optical",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 1, "field": "maxSampleRateKhz" },
+    { "portType": "inputs", "index": 1, "field": "maxBitDepth" },
+    { "portType": "inputs", "index": 2, "field": "maxSampleRateKhz" },
+    { "portType": "inputs", "index": 2, "field": "maxBitDepth" },
+    { "portType": "inputs", "index": 3, "field": "maxSampleRateKhz" },
+    { "portType": "inputs", "index": 3, "field": "maxBitDepth" },
+    { "portType": "inputs", "index": 4, "field": "maxSampleRateKhz" },
+    { "portType": "inputs", "index": 4, "field": "maxBitDepth" },
+    { "portType": "outputs", "index": 2, "field": "maxSampleRateKhz" }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/?p=8054",
+    "https://www.audioadvisor.com/content/pdf/Chord-Hugo-M-Scaler-User-Manual.pdf",
+    "https://www.audioadvisor.com/content/pdf/Chord_Hugo_M_Scaler_Quickstart_Guide.pdf",
+    "https://audiot.co.uk/p-26786-chord-electronics-m-scaler-chord-electronics-audio-t.aspx",
+    "https://goldensound.audio/2022/03/17/chord-hugo-m-scaler-measurements-and-technical-evaluation/"
+  ],
+  "notes": "Digital-in/digital-out upscaler (1,015,808-tap WTA filter), no D/A and no analogue output – category source per devices.csv, no dac section. Inputs: USB-B (galvanically isolated), 2× BNC coax S/PDIF, 2× optical. Outputs: dual-BNC (dual-data, Chord DACs only, isolated, 768 kHz; modelled as one coax port), single BNC S/PDIF (384 kHz), optical. Per-input maximum rates are only in the manual's §4.5 graph (not readable from the text extraction) – S/PDIF input rates/bit depths left null; Chord gives only a device-wide 44.1–768 kHz/16–32-bit. Optical output max rate unpublished (null; GoldenSound says non-Chord DACs are 'limited to 192khz'). Quickstart lists 'DSD' among selectable upsample rates, and DSD input is not documented – formats kept pcm (verify). GoldenSound bench: −2.78 dB digital level reduction in all modes incl. passthrough; S/PDIF-input jitter 'very poor', USB better (graphs only, no ps figures); latency ~0.72 s (video mode ~0.13 s). Output rate modes: pass-through/low/medium/high."
+}

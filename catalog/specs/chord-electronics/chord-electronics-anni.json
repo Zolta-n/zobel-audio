@@ -1,0 +1,200 @@
+{
+  "id": "chord-electronics-anni",
+  "name": "Anni",
+  "category": "integrated",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.31
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.31
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 5
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 13.7,
+          "inputSensitivityVrms": 1.31
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 10.5,
+          "maxCurrentMa": 124,
+          "powerMw": [
+            {
+              "ohm": 600,
+              "mw": 184
+            },
+            {
+              "ohm": 8,
+              "mw": 124
+            }
+          ],
+          "gainDb": 5.2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 10.5,
+          "maxCurrentMa": 124,
+          "powerMw": [
+            {
+              "ohm": 600,
+              "mw": 184
+            },
+            {
+              "ohm": 8,
+              "mw": 124
+            }
+          ],
+          "gainDb": 5.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(5 W × 8 Ω) = 6.32 V / 10^(13.7/20) = 1.31 Vrms, from HFN measured high-gain +13.7 dB and sustained ~5 W/8 Ω (https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf); with rated 10 W: 8.94/4.84 = 1.85 V; low gain (+5.1 dB) needs ~3.5 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(5 W × 8 Ω) = 6.32 V / 10^(13.7/20) = 1.31 Vrms, from HFN measured high-gain +13.7 dB and sustained ~5 W/8 Ω (https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf); with rated 10 W: 8.94/4.84 = 1.85 V; low gain (+5.1 dB) needs ~3.5 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: 'the Anni will not sustain a continuous 10W/8ohm – a figure of 5W/8ohm is more likely'; rated 10 W/8 Ω (https://www.richersounds.com/content/product_files/411823.pdf, https://audiot.co.uk/p-29872-chord-electronics-anni-desktop-integrated-amplifier-audio-t.aspx); dynamic 13/20/35/60 W into 8/4/2/1 Ω (HFN)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: 'The two gain options are +5.1dB and +13.7dB' – high gain stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 6.32 V (5 W/8 Ω) / 10^(13.7/20) = 1.31 Vrms (https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: headphone lab table 'Output Impedance (20Hz-20kHz) 450-600mohm' – upper value stored (6.35 mm jack; HFN does not say which jack)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: maximum output (<1% THD) 10.5 V into 47 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(0.124 W / 8 Ω) = 124 mA from HFN measured 124 mW/8 Ω (https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: ~184 mW/600 Ω, 124 mW/8 Ω (<1% THD); 32 Ω figure ('3.385W', likely 338.5 mW) omitted as doubtful",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: headphone fixed gain 5.2 dB (550 mV for 0 dBV)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: headphone lab table 'Output Impedance (20Hz-20kHz) 450-600mohm' – upper value stored (3.5 mm jack; HFN does not say which jack)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: maximum output (<1% THD) 10.5 V into 47 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(0.124 W / 8 Ω) = 124 mA from HFN measured 124 mW/8 Ω (https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: ~184 mW/600 Ω, 124 mW/8 Ω (<1% THD); 32 Ω figure ('3.385W', likely 338.5 mW) omitted as doubtful",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf: headphone fixed gain 5.2 dB (550 mV for 0 dBV)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0153/8863/files/HFN_Feb_Chord_Anni_Reprint.pdf",
+    "https://www.richersounds.com/content/product_files/411823.pdf",
+    "https://audiot.co.uk/p-29872-chord-electronics-anni-desktop-integrated-amplifier-audio-t.aspx",
+    "https://www.hifinews.com/content/chord-anni-desktop-amplifier"
+  ],
+  "notes": "Desktop integrated (speaker + headphone) amp, analogue only, no DAC/phono. Inputs: 2× RCA line. Outputs: 4 mm speaker sockets, 6.35 mm + 3.5 mm headphone (simultaneous), 12 V DC out for Huei; no pre-out. Chord rates only 10 W/8 Ω, THD 0.02 %, S/N −92 dB, 5 Hz–60 kHz; no 4 Ω rating, input impedance, sensitivity, damping factor or min load published → nulls. HFN (Paul Miller, Feb 2022) measured: sustained ~5 W/8 Ω (kept over rated 10 W), dynamic 13/20/35/60 W into 8/4/2/1 Ω, speaker gain +5.1/+13.7 dB, S/N ~81 dB re 0 dBW. Headphone: 10.5 V max, 0.45–0.6 Ω, 184 mW/600 Ω, 124 mW/8 Ω; 32 Ω value printed '3.385W' looks like a typo (338.5 mW?) – omitted. Speaker Zout not published."
+}

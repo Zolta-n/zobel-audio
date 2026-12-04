@@ -1,0 +1,51 @@
+{
+  "id": "chord-electronics-poly",
+  "name": "Poly",
+  "category": "source",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm", "dsd"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://chordelectronics.co.uk/product/poly/: PCM 44.1–768 kHz and 'DSD via DoP' DSD64–DSD256; https://www.audioadvice.com/collections/chord-electronics/products/chord-electronics-poly-wireless-streaming-module-for-mojo: 'DSD via DoP sample rates: DSD64 – DSD256 (Quad-DSD)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://www.audioadvice.com/collections/chord-electronics/products/chord-electronics-poly-wireless-streaming-module-for-mojo: 'PCM sample rates: 44.1kHz, 48kHz, 88.2kHz, 96kHz, 176.4kHz, 192kHz, 358.8kHz, 384kHz,717.6kHz and 768kHz' (same list on https://chordelectronics.co.uk/product/poly/); https://hometheaterhifi.com/reviews/dac/chord-electronics-mojo-dac-and-poly-streamer/ 44.1–768 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://chordelectronics.co.uk/product/poly/: DSD via DoP 'DSD64 to DSD256' → DSD256 = 11.3 MHz. Audio Advice copy also says 'DSD64 to DSD512' / 'DSD512 (8x) Capable' elsewhere – inconsistent, DoP DSD256 kept",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "maxBitDepth" }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/product/poly/",
+    "https://www.audioadvice.com/collections/chord-electronics/products/chord-electronics-poly-wireless-streaming-module-for-mojo",
+    "https://hometheaterhifi.com/reviews/dac/chord-electronics-mojo-dac-and-poly-streamer/"
+  ],
+  "notes": "Battery-powered network streamer/player module for Mojo and Mojo 2; no DAC, no analogue output. 'The Poly has two tiny micro USB male connectors that plug into those USB inputs' (Audio Advice) – data + charge; spec sheet output 'USB to Mojo only' (Secrets). Modelled as one usb digital_out (the data plug). Bit depth not published by Chord (null). Inputs not modelled (no connector type in types.ts): 2.4 GHz Wi-Fi (client/hotspot), Bluetooth, microSD slot; Roon Ready, DLNA, AirPlay, MPD/SMB; no Ethernet. Chord lists '358.8kHz' and '717.6kHz' – typos for 352.8/705.6 kHz. No bench measurements of the module (it does not alter the host DAC's analogue specs). 2200 mAh LiPo, ~9 h."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "chord-electronics-huei",
+  "name": "Huei",
+  "category": "preamp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": 36.7
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": null,
+          "gainDb": 64.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 520,
+          "maxOutputVrms": 9.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 520,
+          "maxOutputVrms": 19
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://chordelectronics.co.uk/?p=8773 (Huei product page): 'Moving magnet: 47,000Ω' – MM/MC switchable phono stage",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=8773: input impedance 'Moving magnet: 47,000Ω'; https://www.audioadvisor.com/content/pdf/Chord_Huei_Manual.pdf: 'Input impedance MM 47,000Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "Hi-Fi World lab (https://soundgarden.no/userfiles/file/Soundgarden/Huei-HiFi-World-Review.pdf), Measured Performance: 'Max gain MM, MC, phono out x68; x1600' → MM RCA-out max gain 20·log10(68) = 36.7 dB. Rated max (gain switches off) 42 dB RCA / 48 dB XLR (manual gain table; https://chordelectronics.co.uk/?p=8773 'RCA – 21dB – 42dB'). Measured kept per runbook; XLR output adds ~6 dB (measured x136 = 42.7 dB)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://chordelectronics.co.uk/?p=8773: 'Moving coil: 100Ω – 3,700Ω, 12-step user selectable'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=8773: 'Moving coil: 100Ω – 3,700Ω, 12-step user selectable'; manual (https://www.audioadvisor.com/content/pdf/Chord_Huei_Manual.pdf) steps 3700/1000/470/320/150/100 Ω, each also with +2.2 µF option. No factory default published – lowest step (100 Ω) stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "Hi-Fi World lab (https://soundgarden.no/userfiles/file/Soundgarden/Huei-HiFi-World-Review.pdf): 'Max gain MM, MC, phono out x68; x1600' → MC RCA-out max gain 20·log10(1600) = 64.1 dB (XLR x3200 = 70.1 dB). Rated max MC RCA: 62 dB (manual gain table) vs 70 dB (chordelectronics.co.uk 'RCA – 49dB – 70dB') – makers' figures disagree, measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=8773: output impedance '520Ω (resistive)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "Hi-Fi World lab (https://soundgarden.no/userfiles/file/Soundgarden/Huei-HiFi-World-Review.pdf): 'O'load (phono/XLR) 9.5V/19V out' → RCA 9.5 V. Rated 'Max output voltage 20V RMS' (chordelectronics.co.uk / manual, output not specified – matches XLR)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=8773: output impedance '520Ω (resistive)' – single figure, not stated per output; applied to XLR too",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "Hi-Fi World lab (https://soundgarden.no/userfiles/file/Soundgarden/Huei-HiFi-World-Review.pdf): 'O'load (phono/XLR) 9.5V/19V out' → XLR 19 V; rated 'Max output voltage 20V RMS' (https://chordelectronics.co.uk/?p=8773) agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "inputCapacitancePf" },
+    { "portType": "inputs", "index": 1, "field": "inputCapacitancePf" }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/?p=8773",
+    "https://www.audioadvisor.com/content/pdf/Chord_Huei_Manual.pdf",
+    "https://soundgarden.no/userfiles/file/Soundgarden/Huei-HiFi-World-Review.pdf"
+  ],
+  "notes": "MM/MC phono stage, one RCA input pair switched MM/MC (modelled as two phono_in ports per runbook convention); RCA and balanced XLR outputs. Gain is switchable in 8 steps per mode (manual: MM 21–42 dB RCA / 27–48 dB XLR; MC 49–62 dB RCA / 55–68 dB XLR); XLR output is +6 dB over RCA. The Chord web page instead states MC 49–70 dB RCA / 55–76 dB XLR – conflicts with the manual. Record stores Hi-Fi World measured max gain at the RCA output (MM 36.7 dB, MC 64.1 dB). MC load 100–3700 Ω in 6 values, each optionally with 2.2 µF; MM fixed 47 kΩ; no input capacitance published. Rated: output impedance 520 Ω, max output 20 Vrms, input noise 1.1 nV/√Hz, RIAA ±0.1 dB, 12 Hz–25 kHz, switchable Rausch rumble filter (−24 dB/oct below 50 Hz). Hi-Fi World measured: overload 9.5 V (RCA) / 19 V (XLR) out, noise −81 dBV MM / −67 dBV MC, 4 Hz–20 kHz. External 12 V PSU."
+}

@@ -1,0 +1,273 @@
+{
+  "id": "chord-electronics-mojo-2",
+  "name": "Mojo 2",
+  "category": "dac",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.06,
+          "maxVrms": 5.2,
+          "maxCurrentMa": 140,
+          "powerMw": [
+            {
+              "ohm": 300,
+              "mw": 90
+            },
+            {
+              "ohm": 30,
+              "mw": 600
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.06,
+          "maxVrms": 5.2,
+          "maxCurrentMa": 140,
+          "powerMw": [
+            {
+              "ohm": 300,
+              "mw": 90
+            },
+            {
+              "ohm": 30,
+              "mw": 600
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117.3,
+      "thdPlusNPct": 0.0003,
+      "chipset": "Chord FPGA (Rob Watts WTA filter, pulse array)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 'High-speed USB-C input'; DSD up to DSD256 via DoP (not stated per input); https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: 'capable of playing files up to 768 kHz 32-bit and DSD 256'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: device plays 'up to 768 kHz 32-bit' – USB-C rate not stated separately (https://chordelectronics.co.uk/product/mojo-2)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: 'up to 768 kHz 32-bit'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: DSD256 (4×) via DoP = 11.2896 MHz, stored 11.3; https://audiot.co.uk/p-30508-Mojo-2.aspx",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: '768kHz Micro USB Input'; DSD256 via DoP; https://audiot.co.uk/p-30508-Mojo-2.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: '768kHz Micro USB Input'; https://audiot.co.uk/p-30508-Mojo-2.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: 'up to 768 kHz 32-bit' (device-level)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: DSD256 via DoP = 11.2896 MHz, stored 11.3; https://audiot.co.uk/p-30508-Mojo-2.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: coax PCM; DSD not listed for coax",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: '768kHz Coax Input via Jack' (3.5 mm); https://audiot.co.uk/p-30508-Mojo-2.aspx: 'up to 768 kHz where the source is compatible'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: optical PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: '96kHz Optical Input'; https://audiot.co.uk/p-30508-Mojo-2.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: output impedance 0.06 Ω (device figure, 3.5 mm jack); https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: '0.06 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 90 mW into 300 Ω at 1% distortion '(5.2 V RMS)'; https://audiot.co.uk/p-30508-Mojo-2.aspx. GoldenSound found clipping above 4.3 V (load not stated) (https://goldensound.audio/2022/05/26/chord-mojo-2-measurements/)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: 4.2 Vrms / 30 Ω = 140 mA from rated 600 mW/30 Ω (4.2 V RMS) at 1% distortion (https://chordelectronics.co.uk/product/mojo-2)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 90 mW/300 Ω, 600 mW/30 Ω (1% distortion); https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: output impedance 0.06 Ω (device figure, 4.4 mm jack (pseudo-balanced, single-ended circuit)); https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf: '0.06 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 90 mW into 300 Ω at 1% distortion '(5.2 V RMS)'; https://audiot.co.uk/p-30508-Mojo-2.aspx. GoldenSound found clipping above 4.3 V (load not stated) (https://goldensound.audio/2022/05/26/chord-mojo-2-measurements/)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: 4.2 Vrms / 30 Ω = 140 mA from rated 600 mW/30 Ω (4.2 V RMS) at 1% distortion (https://chordelectronics.co.uk/product/mojo-2)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 90 mW/300 Ω, 600 mW/30 Ω (1% distortion); https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://goldensound.audio/2022/05/26/chord-mojo-2-measurements/: 'Dynamic Range (AES17): 117.3dB' at 4.3 V output setting (headphones.com/GoldenSound); rated 125 dB A-wtd (https://chordelectronics.co.uk/product/mojo-2, https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://chordelectronics.co.uk/product/mojo-2: 'Distortion and noise 0.0003 % at 2.5 V 300 ohms'; https://audiot.co.uk/p-30508-Mojo-2.aspx; manual lists it as THD (https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://chordelectronics.co.uk/mojo-2: Chord FPGA, 104-bit UHD DSP, 40,960-tap WTA filter (https://www.ecoustics.com/products/chord-mojo-2-2025)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/product/mojo-2",
+    "https://chordelectronics.co.uk/mojo-2",
+    "https://chordelectronics.co.uk/wp-content/uploads/2022/01/Mojo-2-4.4-user-manual.pdf",
+    "https://audiot.co.uk/p-30508-Mojo-2.aspx",
+    "https://goldensound.audio/2022/05/26/chord-mojo-2-measurements/",
+    "https://headphones.com/blogs/reviews/chord-mojo-2-review-measurements",
+    "https://www.ecoustics.com/products/chord-mojo-2-2025"
+  ],
+  "notes": "Portable DAC/headphone amp, battery. Current version (2025) has one 3.5 mm + one 4.4 mm headphone jack (4.4 mm replaced one of the original two 3.5 mm jacks); eCoustics: 4.4 mm is 'pseudo-balanced … internal circuitry remains single-ended' → balanced:false. Both jacks same specs. No line-out jack (headphone outs only). Inputs: USB-C, micro-USB, 3.5 mm coax, Toslink (Chord lists 'dual-data coax' as a mode). Coax/optical bit depth not published → null. USB-C rate assumed = device max (verify). DR: GoldenSound measured 117.3 dB AES17 / SNR 118.5 dB vs rated 125 dB(A) DR, SNR 123 dB(A); measured kept. Rated noise 2.7 µV(A), separation 118 dB. No ASR/HFN lab numbers obtained (HFN page blocked)."
+}

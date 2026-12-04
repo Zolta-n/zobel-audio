@@ -1,0 +1,286 @@
+{
+  "id": "hifiman-ef600",
+  "name": "EF600",
+  "category": "headphone_amp",
+  "manufacturer": "HIFIMAN",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 12.8,
+          "maxCurrentMa": 400.0,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 5120
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 7.59,
+          "maxCurrentMa": 237.2,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1800
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "thdPlusNPct": 0.0014,
+      "chipset": "2× HIFIMAN HYMALAYA PRO R2R (dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "formats: https://headfonics.com/hifiman-ef600-review/ ('PCM ... up to 32-bit at 192kHz and nothing else' – no DSD); https://www.headphonesty.com/2024/04/hifiman-ef600-review/ also PCM only; press release https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/: HYMALAYA PRO 'supports the common PCM signal'. Rate/bit depth conflict (Headfonics 32/192, Headphonesty 24/768, press 'maximum 24Bit') – left null",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "formats: https://headfonics.com/hifiman-ef600-review/ ('PCM ... up to 32-bit at 192kHz and nothing else' – no DSD); https://www.headphonesty.com/2024/04/hifiman-ef600-review/ also PCM only; press release https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/: HYMALAYA PRO 'supports the common PCM signal'. Rate/bit depth conflict (Headfonics 32/192, Headphonesty 24/768, press 'maximum 24Bit') – left null",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(5.12 W × 32 Ω) = 12.80 Vrms from rated balanced 5.12 W @ 32 Ω (only load rated – true voltage swing into high impedance may be higher); https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: maxCurrentMa = sqrt(P/R) = sqrt(5.12 W / 32 Ω) = 400.0 mA from rated balanced 5.12 W @ 32 Ω; https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "rated (balanced): https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1.8 W × 32 Ω) = 7.59 Vrms from rated unbalanced (6.35 mm) 1.8 W @ 32 Ω (only load rated – true voltage swing into high impedance may be higher); https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: maxCurrentMa = sqrt(P/R) = sqrt(1.8 W / 32 Ω) = 237.2 mA from rated unbalanced (6.35 mm) 1.8 W @ 32 Ω; https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "rated (unbalanced (6.35 mm)): https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Max Power Output：5.12 WPC@32Ω balanced/1.8 WPC@32Ω unbalanced'); same in https://www.adorama.com/col/productManuals/HMEF600.pdf and https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('Signal to Noise Ratio: 118dB（A Weighted）') – rated SNR stored as dynamic range; same in https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf ('THD+N ( Line out ) : 0.0014%（-8dB)') – at −8 dB, not full scale; same in https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.adorama.com/col/productManuals/HMEF600.pdf ('Hymalaya Pro DAC module'); https://headfonics.com/hifiman-ef600-review/ ('a pair of custom HIMALAYA PRO R2R chips')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hifiman.com/attachments/file/20250211/20250211034351_46521.pdf",
+    "https://www.adorama.com/col/productManuals/HMEF600.pdf",
+    "https://headfonics.com/hifiman-ef600-review/",
+    "https://www.headphonesty.com/2024/04/hifiman-ef600-review/",
+    "https://hometheaterhifi.com/press-releases/hifimans-ef600-desktop-dac-amp-features-hymalaya-pro-modules-for-audiophile-grade-output/",
+    "https://soundnews.net/reviews/amplifiers/headphone-amps/a-deep-dive-into-the-hifiman-ef600-r2r-dac-headphone-amp-headphone-stand/"
+  ],
+  "notes": "DAC/headphone amp, dual HYMALAYA PRO R2R, Bluetooth (QCC5124/5125; AAC/SBC/aptX/aptX-HD/LDAC – not modelled, no connector type). No bench measurements found. Ports per manual: inputs USB-B, USB-C, coax, XLR line in, RCA line in; outputs XLR + RCA line out, front 4-pin XLR bal + 6.35 mm SE. Press release (Secrets) lists front 3.5 mm and 4.4 mm too – contradicts manual and Headfonics ('No 4.4mm'), not added. Headfonics says rear outs are fixed (DAC) outputs; no level/Zout published. Line-in impedance/sensitivity not published. Sample rate conflict: Headfonics PCM 32/192 (matches EF400 TPU measurement), Headphonesty PCM 24/768 – null pending checker. Rated 5.12 W @32 Ω bal / 1.8 W @32 Ω SE (Headfonics: real-world seems conservatively rated); maxVrms/current derived from single-load ratings. Channel separation 131±3 dB."
+}

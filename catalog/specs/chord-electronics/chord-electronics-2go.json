@@ -1,0 +1,54 @@
+{
+  "id": "chord-electronics-2go",
+  "name": "2go",
+  "category": "source",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm", "dsd"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://chordelectronics.co.uk/product/2go/: '44.1kHz – 768kHZ (16bit – 32bit) | DSD 64 to DSD 256 (via DoP)' – DSD delivered as DoP over the USB link",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/product/2go/: '44.1kHz – 768kHZ (16bit – 32bit)'; https://the-ear.net/hardware_review/chord-electronics-2go-portable-streamer-server/: 'Maximum sampling rates of 32-bit/768kHz PCM and DSD256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://chordelectronics.co.uk/product/2go/: '(16bit – 32bit)'; https://the-ear.net/hardware_review/chord-electronics-2go-portable-streamer-server/: '32-bit/768kHz PCM'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://chordelectronics.co.uk/product/2go/: 'DSD 64 to DSD 256 (via DoP)' → DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://chordelectronics.co.uk/product/2go/",
+    "https://the-ear.net/hardware_review/chord-electronics-2go-portable-streamer-server/",
+    "https://www.hifinews.com/content/chord-electronics-2go2yu-network-bridge-lab-report"
+  ],
+  "notes": "Battery-powered streamer/server module, no DAC and no analogue output. It docks to Hugo 2 by 'two captive micro-USB plugs [that] seat into Hugo's corresponding sockets for data and power' (the-ear.net) – modelled as one usb digital_out (the data plug); the power plug is not a signal port. With the 2yu bridge it can also feed other DACs (2yu outputs USB-A 768 kHz/DSD256, coax 384 kHz/DSD64, optical 192 kHz/DSD64 per HFN – those belong to a separate 2yu record). Inputs not modelled (no connector type in types.ts): Gigabit Ethernet, 2.4 GHz Wi-Fi, Bluetooth 4.1 A2DP, 2× microSD (up to 4 TB); Roon Ready, DLNA, AirPlay. HFN lab (2go → Hugo 2): no audible/measurable change to Hugo 2 output (4.57 V max, 116.1 dB A-wtd S/N, THD 0.0002% 1 kHz), Hugo 2 jitter 14 ps with 2go (10 ps via 2yu) – these are properties of the host DAC, not stored here. All port values rated."
+}
