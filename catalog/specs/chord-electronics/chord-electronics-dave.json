@@ -1,0 +1,393 @@
+{
+  "id": "chord-electronics-dave",
+  "name": "DAVE",
+  "category": "dac",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 66,
+          "maxOutputVrms": 6.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 0.5,
+          "maxOutputVrms": 3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 6.8,
+          "maxCurrentMa": 206,
+          "powerMw": [
+            {
+              "ohm": 300,
+              "mw": 154
+            },
+            {
+              "ohm": 33,
+              "mw": 1400
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117.6,
+      "thdPlusNPct": 4.22e-05,
+      "chipset": "Chord FPGA (Rob Watts WTA filter, pulse array)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: 'USB Type B – 44.1kHz to 768kHz (16 – 32bit) – PCM and DSD'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: USB 44.1–768 kHz; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '1 x USB ( B type ) 44KHz - 768KHz PCM + DSD'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://chordelectronics.co.uk/?p=473: USB '(16 – 32bit)'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx: PCM word length 16 to 32-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: 'DSD64 to DSD512 native DSD + DoP (input dependant)' – DSD512 = 22.5792 MHz, stored 22.6; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "https://chordelectronics.co.uk/?p=473: 'Galvanically Isolated USB'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx: USB galvanic isolation: Yes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '1x AES XLR – 44.1kHz to 96kHz' – PCM (DSD support only listed as 'input dependant')",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: AES XLR 44.1–96 kHz; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '1 x AES Balanced XLR 44.1KHz - 96KHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '4x 75Ω S/PDIF BNC Coax' – PCM (manual says DSD+ mode allows DSD 'using any digital input' – presumably DoP; not modelled, https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: BNC '44.1kHz to 384kHz'; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '4 x 75Ω SP/DIF BNC Coax 44.1KHz - 384KHz'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '4x 75Ω S/PDIF BNC Coax' – PCM (manual says DSD+ mode allows DSD 'using any digital input' – presumably DoP; not modelled, https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: BNC '44.1kHz to 384kHz'; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '4 x 75Ω SP/DIF BNC Coax 44.1KHz - 384KHz'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '4x 75Ω S/PDIF BNC Coax' – PCM (manual says DSD+ mode allows DSD 'using any digital input' – presumably DoP; not modelled, https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: BNC '44.1kHz to 384kHz'; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '4 x 75Ω SP/DIF BNC Coax 44.1KHz - 384KHz'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '4x 75Ω S/PDIF BNC Coax' – PCM (manual says DSD+ mode allows DSD 'using any digital input' – presumably DoP; not modelled, https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: BNC '44.1kHz to 384kHz'; https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: '4 x 75Ω SP/DIF BNC Coax 44.1KHz - 384KHz'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '2x Fibre Optic TOSLINK' – PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: TOSLINK '44.1kHz to 96kHz' (also https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx); older manual says 44–192 kHz (https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf) – conflict, current product page kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://chordelectronics.co.uk/?p=473: '2x Fibre Optic TOSLINK' – PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://chordelectronics.co.uk/?p=473: TOSLINK '44.1kHz to 96kHz' (also https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx); older manual says 44–192 kHz (https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf) – conflict, current product page kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/chord-electronics-dave-da-processor-measurements: balanced output impedance '66 ohms at all audio frequencies' (rated device-wide 0.0055 Ω, https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://stereophile.com/content/chord-electronics-dave-da-processor-measurements: Fixed (DAC) mode 6.2 V balanced at 0 dBFS; rated fixed-mode 6 V balanced (https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf); variable mode reaches 8.75 V at '0dB', clips at +3 dB",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/chord-electronics-dave-da-processor-measurements: unbalanced and headphone output impedance 0.5 Ω (rated 0.0055 Ω in manual https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf, 0.055 Ω on https://chordelectronics.co.uk/?p=473)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf: DAC (fixed) mode 3 V unbalanced / 6 V balanced (manual writes '3dB', read as 3 V); consistent with https://stereophile.com/content/chord-electronics-dave-da-processor-measurements: fixed = volume '−3dB', i.e. 4.375 V / 10^(3/20) = 3.10 V unbalanced",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/chord-electronics-dave-da-processor-measurements: headphone output impedance 0.5 Ω (rated 0.055 Ω https://chordelectronics.co.uk/?p=473/https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx; 0.0055 Ω https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://chordelectronics.co.uk/?p=473: '1% THD 6.8v RMS with 300Ω (154mW)' and '6.8v RMS with 33Ω (1.4w)'; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx; Stereophile measured clipping above 6.18 V unbalanced at volume +3 dB with 0 dBFS (https://stereophile.com/content/chord-electronics-dave-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(1.4 W / 33 Ω) = 0.206 A from rated 1.4 W/33 Ω at 1% THD (https://chordelectronics.co.uk/?p=473)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://chordelectronics.co.uk/?p=473: 154 mW/300 Ω, 1.4 W/33 Ω (1% THD); https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf; https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://goldensound.audio/2022/03/14/chord-dave-measurements-with-mscaler/: Dynamic Range (AES17) 117.6 dB, SNR 119.0 dB (GoldenSound APx bench). Rated 127.5 dB A-weighted (https://chordelectronics.co.uk/?p=473) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://chordelectronics.co.uk/?p=473: THD+N '−127.5dB (AWT)' → 10^(−127.5/20)×100 = 0.0000422 %. Suspicious (identical to rated DR); no bench THD+N number found (Stereophile: 3rd harmonic −120 dB into 600 Ω, https://stereophile.com/content/chord-electronics-dave-da-processor-measurements)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://chordelectronics.co.uk/?p=473: Chord Spartan-6 FPGA, Rob Watts WTA filter / pulse array DAC",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "intrinsicJitterPs"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/chord-electronics-dave-da-processor-measurements",
+    "https://www.stereophile.com/content/chord-electronics-dave-da-processor-specifications",
+    "https://goldensound.audio/2022/03/14/chord-dave-measurements-with-mscaler/",
+    "https://chordelectronics.co.uk/?p=473",
+    "https://moon-audio.com/cdn/shop/files/chord-dave-manual.pdf",
+    "https://audiot.co.uk/p-22686-chord-electronics-dave-reference-dac-and-headphone-amp-audio-t.aspx"
+  ],
+  "notes": "Reference DAC/preamp/headphone amp. Inputs: USB-B (isolated, PCM 768 kHz/32-bit, DSD512 native+DoP), 4× BNC S/PDIF (384 kHz; BNC pairs also dual-data for Hugo M Scaler), AES XLR (96 kHz), 2× Toslink (96 kHz per product page; old manual 192 kHz). Per-input bit depth for S/PDIF/AES/optical unpublished → null. Outputs: XLR + RCA line (fixed DAC mode or variable preamp mode), one 6.35 mm headphone jack; all share one digital volume. Line ports store fixed-mode level (Stereophile 6.2 V XLR measured; manual 3 V RCA / 6 V XLR); variable mode max 8.75 V XLR / 4.375 V RCA at '0dB', clipping at '+3dB' (Stereophile, GoldenSound). Output impedance: rated 0.0055 Ω (manual, 'damping factor 145') / 0.055 Ω (product page, Audio T) – conflicting maker figures; Stereophile measured 0.5 Ω RCA/headphone and 66 Ω XLR – measured stored. DAC: rated DR 127.5 dB A-wtd and THD+N '−127.5 dB'; GoldenSound measured DR 117.6 dB (AES17), SNR 119 dB – measured stored; THD+N stored from rated figure (verify). Stereophile: resolution ~20 bits, J-test no jitter sidebands (no ps figure)."
+}

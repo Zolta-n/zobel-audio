@@ -1,0 +1,114 @@
+{
+  "id": "chord-electronics-suzi-amp",
+  "name": "Suzi Amp",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 30
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-amp-user-manual-V1.pdf: 'Input maximum voltage 3 V RMS'; https://chordelectronics.co.uk/?p=12822",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-amp-user-manual-V1.pdf: 'Input maximum voltage 3 V RMS'; https://chordelectronics.co.uk/?p=12822 (second RCA set 'reserved for Hugo 2')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-amp-user-manual-V1.pdf: 'Power output 30 W into 8 Ω'; https://chordelectronics.co.uk/?p=12822; but rated 'Output maximum voltage 15 V RMS into 8 Ω' implies only 15²/8 = 28.1 W",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/?p=12822",
+    "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-amp-user-manual-V1.pdf",
+    "https://www.hifi-advice.com/blog/?p=40328"
+  ],
+  "notes": "Modular stereo power amp (ULTIMA), sold as 'Suzi' on Chord UK price list. Inputs: 2× RCA (one set reserved for Hugo 2). Outputs: 4 mm banana sockets, 12 V DC out, headphone pass-through jacks (3.5/6.35 mm, active only with Suzi Pre/Hugo 2 docked – not modelled). Chord rates only 30 W/8 Ω, output max 15 Vrms into 8 Ω (=28.1 W, slight conflict), input max 3 Vrms, THD 0.01 %, S/N 116 dB, crosstalk −97 dB. No 4 Ω/2 Ω power, minimum load, input impedance, gain/sensitivity, damping factor or output impedance published (3 V 'input maximum' is an overload rating, not stated as sensitivity – gain not derived). No bench measurements found."
+}

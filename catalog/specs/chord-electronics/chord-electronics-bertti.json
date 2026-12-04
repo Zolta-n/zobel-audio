@@ -1,0 +1,118 @@
+{
+  "id": "chord-electronics-bertti",
+  "name": "BerTTi",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.78
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.78
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 75
+            },
+            {
+              "ohm": 4,
+              "watts": 110
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 30,
+          "inputSensitivityVrms": 0.78
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Input impedance 100 kΩ unbalanced/balanced'; https://chordelectronics.co.uk/?p=12211: '100kΩ Unbalanced/Balanced' (balanced XLR input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Input sensitivity 0.78 V'; https://chordelectronics.co.uk/?p=12211: '0.78 V' – single figure, not stated per input (balanced XLR); consistent with 30 dB gain at 75 W/8 Ω (√(75×8)=24.49 V / 0.78 V = ×31.4 = 29.9 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Input impedance 100 kΩ unbalanced/balanced'; https://chordelectronics.co.uk/?p=12211: '100kΩ Unbalanced/Balanced' (unbalanced RCA input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Input sensitivity 0.78 V'; https://chordelectronics.co.uk/?p=12211: '0.78 V' – single figure, not stated per input (unbalanced RCA); consistent with 30 dB gain at 75 W/8 Ω (√(75×8)=24.49 V / 0.78 V = ×31.4 = 29.9 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf 'Output power 75 W into 8 Ω'; https://www.whathifi.com/news/chord-unveils-its-most-affordable-stereo-power-amplifier-yet-with-the-new-bertti '75 watts ... per channel into 8 ohms' (Chord spec-table on https://chordelectronics.co.uk/?p=12211 says 55 W – conflicts, see notes). 4 Ω: https://www.stereonet.com/reviews/chord-electronics-bertti-power-amplifier-review 'claimed ... 110W into half that load' (reviewer quoting maker claim; not on Chord page/manual)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load with a rated power figure: 110 W/4 Ω quoted in https://www.stereonet.com/reviews/chord-electronics-bertti-power-amplifier-review; Chord publishes no minimum load",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Gain 30 dB'; https://chordelectronics.co.uk/?p=12211: '30dB'; https://www.hifipig.com/?p=168679: 'Gain: 30 dB'. Derived check: 0.78 V for 75 W/8 Ω → 20·log10(24.49/0.78) = 29.9 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf: 'Input sensitivity 0.78 V'; https://chordelectronics.co.uk/?p=12211",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audioadvisor.com/content/pdf/Chord_BerTTi_Manual.pdf",
+    "https://chordelectronics.co.uk/?p=12211",
+    "https://www.stereonet.com/reviews/chord-electronics-bertti-power-amplifier-review",
+    "https://www.whathifi.com/news/chord-unveils-its-most-affordable-stereo-power-amplifier-yet-with-the-new-bertti",
+    "https://www.hifipig.com/?p=168679"
+  ],
+  "notes": "Compact Ultima-derived fully balanced Class AB MOSFET stereo power amp (replaces TToby, rated 50 W). Inputs: 1 stereo pair XLR, 1 stereo pair RCA (selectable), one pair speaker terminals, 12 V trigger. Rated (manual): 75 W/8 Ω, THD 0.008%, S/N 87 dB A-wtd, 5 Hz–100 kHz ±0.5 dB, input 100 kΩ, sensitivity 0.78 V, gain 30 dB. CONFLICT: the spec table on chordelectronics.co.uk/?p=12211 lists 'Output power 55 W into 8 Ω' while the same page's headline, the manual and all launch press say 75 W – 75 W kept, checker should confirm. 4 Ω 110 W only from the StereoNET review text (maker claim, no Chord document found) – verify. No damping factor/output impedance and no bench measurements (no HFN/Stereophile/SoundStage/ASR lab found) – outputImpedanceOhm missing."
+}

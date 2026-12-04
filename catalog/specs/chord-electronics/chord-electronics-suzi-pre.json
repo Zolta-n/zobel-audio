@@ -1,0 +1,250 @@
+{
+  "id": "chord-electronics-suzi-pre",
+  "name": "Suzi Pre",
+  "category": "preamp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 470,
+          "inputCapacitancePf": 47,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 3.5,
+          "maxInputVrms": 3.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 3.5,
+          "maxInputVrms": 3.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 5,
+          "maxOutputVrms": 3.5,
+          "gainDb": 0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 4.0,
+          "maxCurrentMa": 40,
+          "powerMw": [
+            {
+              "ohm": 100,
+              "mw": 160
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 4.0,
+          "maxCurrentMa": 40,
+          "powerMw": [
+            {
+              "ohm": 100,
+              "mw": 160
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://chordelectronics.co.uk/?p=12837: '1 x Stereo RCA turntable input (MM/MC)'; https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'MM = 47 kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: phono 'MM = 47 kΩ'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: MC loads '50 Ω', '235 Ω + 47pF', '470 Ω + 47pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: MC load options 50 / 235+47 pF / 470+47 pF Ω (also https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx); no default published – 470 Ω stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: '470 Ω + 47pF' (also for 235 Ω; none stated for 50 Ω)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Input impedance 46 kΩ'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: line gain 0 dB (https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf) → 3.5 V out (rated max output) needs 3.5 V / 10^(0/20) = 3.5 Vrms in",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Input maximum voltage 3.5 V RMS'; https://chordelectronics.co.uk/?p=12837",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Input impedance 46 kΩ'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: line gain 0 dB (https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf) → 3.5 V out (rated max output) needs 3.5 V / 10^(0/20) = 3.5 Vrms in",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Input maximum voltage 3.5 V RMS'; https://chordelectronics.co.uk/?p=12837",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Output impedance 5 Ω'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Output maximum voltage 3.5 V RMS'; https://chordelectronics.co.uk/?p=12837",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf: 'Gain 0 dB'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx 'Line gain: 0dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: √(0.16 W × 100 Ω) = 4.0 Vrms from rated 'Output power (Headphones): 160 mW into 100 Ω' (https://chordelectronics.co.uk/?p=12837); exceeds the 3.5 V 'output max voltage' rating – 6.35 mm jack, verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(0.16 W / 100 Ω) = 40 mA from rated 160 mW/100 Ω (https://chordelectronics.co.uk/?p=12837); current at 100 Ω only – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://chordelectronics.co.uk/?p=12837: 'Output power (Headphones): 160 mW into 100 Ω'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(0.16 W × 100 Ω) = 4.0 Vrms from rated 'Output power (Headphones): 160 mW into 100 Ω' (https://chordelectronics.co.uk/?p=12837); exceeds the 3.5 V 'output max voltage' rating – 3.5 mm jack, verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(0.16 W / 100 Ω) = 40 mA from rated 160 mW/100 Ω (https://chordelectronics.co.uk/?p=12837); current at 100 Ω only – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://chordelectronics.co.uk/?p=12837: 'Output power (Headphones): 160 mW into 100 Ω'; https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/?p=12837",
+    "https://chordelectronics.co.uk/wp-content/uploads/2024/05/Suzi-Pre-user-manual-V1.pdf",
+    "https://audiot.co.uk/p-32374-chord-electronics-suzi-pre-amplifier-chord-electronics-audio-t.aspx",
+    "https://r2.gear4music.com/media/120/1209911/download_1209911.pdf"
+  ],
+  "notes": "Pre/headphone amp with MM/MC phono stage (csv said MM only – maker says MM/MC with MC loads 50 / 235+47 pF / 470+47 pF Ω). One RCA phono input modelled as MM + MC phono_in ports (Huei convention); 2× RCA line in (product page; csv note said 3), RCA pre out, 6.35 mm + 3.5 mm headphone (simultaneous), 12 V DC in (external PSU). Phono gain only 'High/Low' – no dB figures published → gainDb null. Rated line stage: 46 kΩ in, 0 dB gain, 5 Ω out, 3.5 Vrms max in/out, THD 0.0007 % A-wtd, S/N −103 dB, 7 Hz–30 kHz ±3 dB, crosstalk −95 dB. Headphone: only 160 mW/100 Ω rated (implies 4.0 V, above the 3.5 V output rating) – no Zout, no 32/300 Ω figures. No bench measurements found."
+}

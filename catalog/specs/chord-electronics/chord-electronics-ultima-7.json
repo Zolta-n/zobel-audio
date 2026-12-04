@@ -1,0 +1,112 @@
+{
+  "id": "chord-electronics-ultima-7",
+  "name": "ULTIMA 7",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 140
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 20.9,
+          "inputSensitivityVrms": 3
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Input impedence 47 k Ohm' (single figure, not stated per connector)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Input sensitivity 3 V RMS' (single figure, not stated per connector)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Input impedence 47 k Ohm' (single figure, not stated per connector)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Input sensitivity 3 V RMS' (single figure, not stated per connector)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Output Power 140 W RMS per channel into 8 Ω / 250 W RMS per channel into 4 Ω'; same figures in https://audioxpress.com/news/chord-electronics-ultima-7-stereo-power-amp-now-available, https://www.stereonet.com/news/chord-electronics-goes-class-g-with-ultima-7, https://darko.audio/2026/11/chord-electronics-ultima-7-power-amplifier-goes-class-g/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 140 W into 8 Ω → √(140·8) = 33.47 Vrms; rated input sensitivity 3 Vrms (https://chordelectronics.co.uk/product/ultima7) → 20·log10(33.47/3) = 20.95 dB. CONFLICT: same page states 'Gain 30 dBV' – inconsistent with the sensitivity figure",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://chordelectronics.co.uk/product/ultima7 spec table: 'Input sensitivity 3 V RMS'",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://chordelectronics.co.uk/product/ultima7",
+    "https://audioxpress.com/news/chord-electronics-ultima-7-stereo-power-amp-now-available",
+    "https://www.stereonet.com/news/chord-electronics-goes-class-g-with-ultima-7",
+    "https://darko.audio/2026/11/chord-electronics-ultima-7-power-amplifier-goes-class-g/",
+    "https://chordelectronics.co.uk/?p=13755"
+  ],
+  "notes": "NEW Nov 2026 Class G stereo power amp (vertical MOSFETs, dual feed-forward), replaces ULTIMA 6; £6,500. Ports per chordelectronics.co.uk: 1 stereo pair XLR + 1 stereo pair RCA inputs, one pair of speaker terminals per channel, 12 V trigger in/out. Power: Chord product page and audioXpress/StereoNET/Darko all state 140 W/ch @8 Ω and 250 W/ch @4 Ω (the earlier '135 W' in devices.csv is not found on the current audioXpress page; Chord's Aug 2026 teaser https://chordelectronics.co.uk/?p=13755 said 280 W @4 Ω – superseded by the launch spec page). Bursts >1,000 W claimed (no load stated). No 2 Ω rating, minimum load, damping factor or output impedance published. Gain CONFLICT: Chord lists 'Input sensitivity 3 V RMS' and 'Gain 30 dBV' – these are inconsistent (3 V → 33.5 V at 140 W/8 Ω = 20.9 dB; 30 dB gain would need ~1.06 V). Per runbook the gain is derived from sensitivity + rated power (20.9 dB); checker please confirm against a manual or bench test. Sensitivity/impedance given once, applied to both XLR and RCA (unverified per connector). Rated: input impedance 47 kΩ, THD 0.015 %, S/N −105 dB, 5 Hz–25 kHz, channel separation 98 dB, 20 W idle / 640 W max. No bench measurements yet."
+}

@@ -1,0 +1,110 @@
+{
+  "id": "chord-electronics-etude",
+  "name": "Étude",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.77
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.77
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 4,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 30,
+          "inputSensitivityVrms": 0.77
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=7923: '100kΩ Unbalanced/Balanced'; https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx: 'Input impedance: 100k ohms balanced / unbalanced' (balanced XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/4 Ω (https://chordelectronics.co.uk/?p=7923) → V = √(150×4) = 24.49 Vrms; rated gain 30 dB = ×31.62 (https://chordelectronics.co.uk/?p=7923, https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx) → 24.49/31.62 = 0.77 Vrms (gain stated for both XLR and RCA, no separate figure)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=7923: '100kΩ Unbalanced/Balanced'; https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx: 'Input impedance: 100k ohms balanced / unbalanced' (unbalanced RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/4 Ω (https://chordelectronics.co.uk/?p=7923) → V = √(150×4) = 24.49 Vrms; rated gain 30 dB = ×31.62 (https://chordelectronics.co.uk/?p=7923, https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx) → 24.49/31.62 = 0.77 Vrms (gain stated for both XLR and RCA, no separate figure)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://chordelectronics.co.uk/?p=7923: '150w RMS per channel @ 0.05% distortion into 4Ω'; https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx, https://hifiplus.com/articles/chord-electronics-etude-stereo-power-amplifier/, https://www.whathifi.com/news/chord-electronics-launches-new-choral-etude-power-amplifier agree (300 W bridged mono/4 Ω). No 8 Ω rating published anywhere found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest (and only) load with a rated power figure: 4 Ω (https://chordelectronics.co.uk/?p=7923); no explicit minimum load published",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/?p=7923: 'Output impedance 0.02Ω'; https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx: 'Output impedance: 0.02 ohms' (output inductance 2.6 µH). Hi-Fi+ spec box (https://hifiplus.com/articles/chord-electronics-etude-stereo-power-amplifier/) gives damping factor 10,000 → 8/10000 = 0.0008 Ω – maker's direct 0.02 Ω kept (more conservative)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://chordelectronics.co.uk/?p=7923: 'Gain 30dB'; https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx: 'Gain: 30dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/4 Ω (https://chordelectronics.co.uk/?p=7923) → V = √(150×4) = 24.49 Vrms; rated gain 30 dB = ×31.62 (https://chordelectronics.co.uk/?p=7923, https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx) → 24.49/31.62 = 0.77 Vrms (gain stated for both XLR and RCA, no separate figure)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://chordelectronics.co.uk/?p=7923",
+    "https://audiot.co.uk/p-27259-chord-electronics-tude-stereo-power-amplifier-audio-t.aspx",
+    "https://hifiplus.com/articles/chord-electronics-etude-stereo-power-amplifier/",
+    "https://www.whathifi.com/news/chord-electronics-launches-new-choral-etude-power-amplifier"
+  ],
+  "notes": "Choral-range stereo power amp, Cordell-derived error-correction topology. Inputs: 1 stereo pair XLR, 1 stereo pair RCA; one pair speaker terminals; bridgeable. Rated: 150 W/ch into 4 Ω @0.05% THD, 300 W bridged mono into 4 Ω; gain 30 dB; input 100 kΩ (<30 pF); output impedance 0.02 Ω (DF 10,000 per Hi-Fi+ box would imply 0.0008 Ω); S/N 108 dB, 20 Hz–20 kHz ±0.1 dB (Hi-Fi+). NO 8 Ω power rating is published (the '150 W' headline is a 4 Ω figure) – powerW holds only 4 Ω, so the engine will clamp 8 Ω to 150 W (likely optimistic; checker please look for an 8 Ω figure). Input sensitivity derived from 4 Ω power + gain. No bench measurements found (HFN/Stereophile/SoundStage/ASR)."
+}
