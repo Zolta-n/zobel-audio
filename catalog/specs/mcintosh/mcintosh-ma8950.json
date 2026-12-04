@@ -12,7 +12,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -22,7 +23,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -32,7 +34,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -42,7 +45,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -52,7 +56,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -62,7 +67,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.25
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
         }
       },
       {
@@ -72,7 +78,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 20000,
-          "inputSensitivityVrms": 0.5
+          "inputSensitivityVrms": 0.5,
+          "maxInputVrms": 16
         }
       },
       {
@@ -82,8 +89,9 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "mm",
-          "inputImpedanceOhm": null,
-          "gainDb": 40
+          "inputImpedanceOhm": 47000,
+          "gainDb": 40,
+          "inputCapacitancePf": 50
         }
       },
       {
@@ -93,8 +101,9 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "mc",
-          "inputImpedanceOhm": null,
-          "gainDb": 60
+          "inputImpedanceOhm": 100,
+          "gainDb": 60,
+          "inputCapacitancePf": 100
         }
       },
       {
@@ -104,7 +113,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": null,
-          "inputSensitivityVrms": 1.4
+          "inputSensitivityVrms": 1.4,
+          "maxInputVrms": 16
         }
       },
       {
@@ -210,8 +220,9 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
-          "maxOutputVrms": 8
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 8,
+          "gainDb": 15
         }
       },
       {
@@ -220,8 +231,9 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
-          "maxOutputVrms": 8
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 8,
+          "gainDb": 15
         }
       },
       {
@@ -247,7 +259,7 @@
       }
     ],
     "dac": {
-      "chipset": "ESS ES9028PRO (inferred)"
+      "chipset": "ESS ES9028PRO"
     }
   },
   "field_meta": {
@@ -324,9 +336,10 @@
       "corroborated": true
     },
     "inputs.6.inputImpedanceOhm": {
-      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: '20K/20K' (balanced). Conflict: https://www.electori.co.jp/mcintosh/ma8950.pdf lists 40 kΩ balanced",
+      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: '20K/20K' (balanced/unbalanced); https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'High Level, 20K ohms' (single figure). https://www.electori.co.jp/mcintosh/ma8950.pdf lists 40 kΩ balanced – two McIntosh documents outweigh the distributor sheet",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.6.inputSensitivityVrms": {
       "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 0.5 V balanced; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier; https://www.electori.co.jp/mcintosh/ma8950.pdf: 500 mV balanced",
@@ -340,7 +353,7 @@
       "status": "filled"
     },
     "inputs.7.gainDb": {
-      "source": "derived: rated sensitivities high level 0.25 V vs MM 2.5 mV for rated output (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier) → 20·log10(250/2.5) = 40 dB",
+      "source": "derived: rated sensitivities high level 0.25 V vs MM 2.5 mV for rated output (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier) → 20·log10(250/2.5) = 40 dB; corroborated by SM voltage gains Phono MM→Output 55 dB minus High Level→Output 15 dB = 40 dB (https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf)",
       "confidence": "derived",
       "status": "filled"
     },
@@ -350,12 +363,12 @@
       "status": "filled"
     },
     "inputs.8.gainDb": {
-      "source": "derived: rated sensitivities high level 0.25 V vs MC 0.25 mV (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier) → 20·log10(250/0.25) = 60 dB",
+      "source": "derived: rated sensitivities high level 0.25 V vs MC 0.25 mV (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier) → 20·log10(250/0.25) = 60 dB; corroborated by SM voltage gains Phono MC→Output 75 dB minus High Level→Output 15 dB = 60 dB (https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf)",
       "confidence": "derived",
       "status": "filled"
     },
     "inputs.9.inputSensitivityVrms": {
-      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 'Sensitivity (Power Amp input) 1.4V'; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier",
+      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 'Sensitivity (Power Amp input) 1.4V'; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier; https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Power Amp In, 1.4V'",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -467,14 +480,16 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: rated 200 W/8 Ω → √(200×8) = 40.0 Vrms; rated balanced sensitivity 0.5 V for rated output (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950) → 20·log10(40/0.5) = 38.1 dB (balanced input; RCA 0.25 V → 44.1 dB). Assumes high-level sensitivity refers to full rated power (preamp rated out = power-amp sensitivity 1.4 V, as in the MA12000/MA9500 OMs); MA8950 OM not read",
+      "source": "derived: rated 200 W/8 Ω → √(200×8) = 40.0 Vrms; rated balanced sensitivity 0.5 V for rated output (https://mcintoshlabs.com/products/integrated-amplifiers/MA8950; https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Sensitivity (for rated output) High Level, 250mV unbalanced, 500mV balanced') → 20·log10(40/0.5) = 38.1 dB (balanced input). Cross-check SM gains 15 dB pre + 29 dB power = 44 dB from RCA → 0.25 V × 10^(44/20) = 39.6 V ≈ rated output",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 0.5 V balanced (balanced input)",
+      "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 0.5 V balanced (balanced input); https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 500mV balanced for rated output",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
       "source": "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950: 'Maximum Output 8V Unbalanced'; https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier (variable output 1 of 2)",
@@ -489,36 +504,96 @@
       "corroborated": true
     },
     "dac.chipset": {
-      "source": "inferred: MA8950 uses the DA2 digital module (https://hifidiprinzio.it/files/2024/12/202412161227031.pdf; auditorium.de spec sheet 'inkl. DAC DA 2'); Hi-Fi News found ESS9028PRO on the MA9500's DA2 board (https://www.hifinews.com/content/mcintosh-ma9500-integrated-amplifier-lab-report). McIntosh only states '8-channel, 32-bit/384kHz PCM/DSD, Quad Balanced' (https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier)",
-      "confidence": "inferred",
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: DIGITAL AUDIO / DA2 schematic (DAC and Output sheet) shows U37 = ES9028PRO",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.inputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Phono MM - 47K ohms; 50pF' (fixed loading)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.inputCapacitancePf": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Phono MM - 47K ohms; 50pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.inputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Phono MC - 50, 100, 200, 400 or 1,000 ohms; 100pF' – 100 Ω stored as a chosen setting",
+      "confidence": "rated",
       "status": "verify"
+    },
+    "inputs.8.inputCapacitancePf": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Phono MC - ... 100pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: maximum input 'High Level, 8V unbalanced, 16V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxInputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Power Amplifier In, 16V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Preamplifier Output Impedance 220 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: voltage gain 'High Level to Output 1 and 2: 15dB'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: 'Preamplifier Output Impedance 220 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf: voltage gain 'High Level to Output 1 and 2: 15dB'",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
     {
       "portType": "inputs",
-      "index": 7,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 8,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
       "index": 9,
       "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 2,
-      "field": "outputImpedanceOhm"
     },
     {
       "portType": "outputs",
@@ -550,7 +625,8 @@
     "https://mcintoshlabs.com/products/integrated-amplifiers/MA8950",
     "https://kjwestone.co.uk/product/mcintosh-ma8950-integrated-amplifier",
     "https://www.electori.co.jp/mcintosh/ma8950.pdf",
-    "https://hifidiprinzio.it/files/2024/12/202412161227031.pdf"
+    "https://hifidiprinzio.it/files/2024/12/202412161227031.pdf",
+    "https://mcintoshlabs.com/-/media/dealerdashboarddocuments/service-manuals/integrated-amplifier-service-manuals/ma8950/ma8950sm01_ajp1001.pdf"
   ],
-  "notes": "Solid-state integrated with McIntosh Autoformers (2/4/8 Ω taps, 200 W on every tap), DA2 digital module, 5-band tone. Ports per mcintoshlabs.com spec table/brochure: inputs.0–5 RCA line (6 unbalanced), inputs.6 XLR (1 balanced), inputs.7 MM phono (fixed loading, value not published), inputs.8 MC (adjustable loading, values not published), inputs.9 RCA power-amp input, inputs.10–11 coax, 12–13 optical, 14 USB. NOT modelled: MCT (CD 16/44.1 + DSD64) and HDMI ARC (no enum connector). Outputs: speaker (taps), outputs.1–2 RCA variable (spec table says 2, feature text says 1), outputs.3 RCA fixed, outputs.4 1/4\" HXD headphone (no specs → nulls). No balanced output. Rated: 200 W 2/4/8 Ω, THD 0.005%, dynamic headroom 3.1 dB, DF >40, sensitivity 0.25/0.5 V RCA/XLR, MM 2.5 mV, MC 0.25 mV, power amp in 1.4 V, S/N 95 line/82 MM/80 MC/113 power amp, max out 8 V. Conflict: balanced input impedance 20 kΩ (McIntosh) vs 40 kΩ (electori.co.jp, Japanese distributor PDF). NOT FOUND: phono input impedances/capacitance, pre-out Zout, power-amp input impedance, voltage gains (MA8950 OM not reachable – manualshive blocked). No bench measurements found (What Hi-Fi review has none). speaker_out gain is for the balanced input, 8 Ω tap. DAC chip only inferred (verify)."
+  "notes": "Solid-state integrated with McIntosh Autoformers (2/4/8 Ω taps, 200 W on every tap), DA2 digital module, 5-band tone. Ports per mcintoshlabs.com spec table/brochure: inputs.0–5 RCA line (6 unbalanced), inputs.6 XLR (1 balanced), inputs.7 MM phono (fixed loading, value not published), inputs.8 MC (adjustable loading, values not published), inputs.9 RCA power-amp input, inputs.10–11 coax, 12–13 optical, 14 USB. NOT modelled: MCT (CD 16/44.1 + DSD64) and HDMI ARC (no enum connector). Outputs: speaker (taps), outputs.1–2 RCA variable (spec table says 2, feature text says 1), outputs.3 RCA fixed, outputs.4 1/4\" HXD headphone (no specs → nulls). No balanced output. Rated: 200 W 2/4/8 Ω, THD 0.005%, dynamic headroom 3.1 dB, DF >40, sensitivity 0.25/0.5 V RCA/XLR, MM 2.5 mV, MC 0.25 mV, power amp in 1.4 V, S/N 95 line/82 MM/80 MC/113 power amp, max out 8 V. Balanced input impedance 20 kΩ (McIntosh site + service manual) kept; electori.co.jp distributor PDF says 40 kΩ. NOT FOUND: power-amp input impedance. No bench measurements found (What Hi-Fi review has none). speaker_out gain is for the balanced input, 8 Ω tap. Check 2026-12-04: filled from McIntosh service manual MA8950SM01 – MM 47 kΩ/50 pF, MC 50–1000 Ω/100 pF (100 Ω stored), pre-out Zout 220 Ω and gain 15 dB, max input 8 V RCA/16 V XLR/16 V power-amp in, power-amp gain 29 dB (confirms sensitivity = full power, so speaker gain 38.1 dB set to filled), DAC chip ES9028PRO per DA2 schematic (U37) replacing the unsourced inference."
 }

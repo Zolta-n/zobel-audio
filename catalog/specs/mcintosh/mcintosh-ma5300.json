@@ -69,7 +69,7 @@
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
           "inputCapacitancePf": 50,
-          "gainDb": 40.0
+          "gainDb": 40
         }
       },
       {
@@ -79,7 +79,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": null,
-          "inputSensitivityVrms": 1.0,
+          "inputSensitivityVrms": 1,
           "maxInputVrms": 8
         }
       },
@@ -172,7 +172,7 @@
           ],
           "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.04,
-          "gainDb": 41.1,
+          "gainDb": 44,
           "inputSensitivityVrms": 0.25
         }
       },
@@ -420,9 +420,9 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 V; rated sensitivity 250 mV unbalanced (https://iear.be/docs/manual/190932.pdf) → 20·log10(28.28/0.25) = 41.1 dB. CONFLICT: manual voltage gains 15 dB (line→preamp out) + 29 dB (power amp) = 44 dB",
-      "confidence": "derived",
-      "status": "verify"
+      "source": "https://iear.be/docs/manual/190932.pdf: Voltage gain High level to preamp output 15 dB + Power amplifier 29 dB = 44 dB (max-volume line-in to speaker gain). These three figures are mutually consistent (power amp 1 V for 100 W/8 Ω = 28.28 V → 29.0 dB; 250 mV +15 dB = 1.4 V preamp out); the alternative derived from 250 mV sensitivity + 100 W/8 Ω is 20·log10(28.28/0.25) = 41.1 dB, which contradicts the stated stage gains (250 mV is the same boilerplate figure as the 200 W MA352/MA7200)",
+      "confidence": "rated",
+      "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
       "source": "https://iear.be/docs/manual/190932.pdf: 250 mV unbalanced for rated output",
@@ -484,5 +484,5 @@
     "https://audiot.co.uk/p-30020-ma5300.aspx",
     "https://www.soundandvision.com/content/mcintosh-unveils-its-smallest-solid-state-integrated-amp"
   ],
-  "notes": "Solid-state integrated with DA1 digital module (8-channel 32-bit Quad Balanced DAC, chip not named; DA2 upgrade adds HDMI ARC), direct-coupled outputs (no autoformer). Ports (Audio T counts, manual): inputs.0 XLR, inputs.1–4 RCA unbalanced 1–4, inputs.5 MM phono, inputs.6 RCA power amp in (jumpered to preamp out), inputs.7–8 coax, inputs.9–10 optical, inputs.11 USB-B. MCT input (proprietary McIntosh transport link: 16/44.1 PCM + DSD64) not modelled – no connector type. Outputs: outputs.0 speakers 4/8 Ω, outputs.1 RCA preamp out, outputs.2 6.35 mm headphone. Rated: 100 W/8 Ω, 160 W/4 Ω, THD 0.005%, headroom 1.8 dB, DF >200/8 Ω >100/4 Ω, line 250 mV/500 mV 20 kΩ, MM 2.5 mV 47 kΩ/50 pF 80 mV max, power amp in 1 V/8 V max, gains 15/55/29 dB, preamp out 1.4 V (8 V max) 220 Ω, headphone range 100–600 Ω, S/N 95/82/110 dB. CONFLICT: gain derived from 250 mV sensitivity = 41.1 dB vs manual 15 + 29 = 44 dB (and 1.4 V preamp out vs 1 V power amp sensitivity) – derived value stored per runbook. NOT FOUND: power amp input impedance, headphone Zout/max level, DAC DR/THD+N/chipset. No bench measurements found (StereoNET, Enjoy the Music, TAS reviews have no lab section)."
+  "notes": "Solid-state integrated with DA1 digital module (8-channel 32-bit Quad Balanced DAC, chip not named; DA2 upgrade adds HDMI ARC), direct-coupled outputs (no autoformer). Ports (Audio T counts, manual): inputs.0 XLR, inputs.1–4 RCA unbalanced 1–4, inputs.5 MM phono, inputs.6 RCA power amp in (jumpered to preamp out), inputs.7–8 coax, inputs.9–10 optical, inputs.11 USB-B. MCT input (proprietary McIntosh transport link: 16/44.1 PCM + DSD64) not modelled – no connector type. Outputs: outputs.0 speakers 4/8 Ω, outputs.1 RCA preamp out, outputs.2 6.35 mm headphone. Rated: 100 W/8 Ω, 160 W/4 Ω, THD 0.005%, headroom 1.8 dB, DF >200/8 Ω >100/4 Ω, line 250 mV/500 mV 20 kΩ, MM 2.5 mV 47 kΩ/50 pF 80 mV max, power amp in 1 V/8 V max, gains 15/55/29 dB, preamp out 1.4 V (8 V max) 220 Ω, headphone range 100–600 Ω, S/N 95/82/110 dB. Gain: manual stage gains 15 + 29 = 44 dB stored (rated); 41.1 dB derived from the 250 mV sensitivity contradicts the stage gains and 1 V power-amp sensitivity. Check (2026-12-04): gainDb changed 41.1 → 44 (rated, manual stage gains); all other values re-confirmed against manual, Audio T and Sound & Vision. NOT FOUND: power amp input impedance, headphone Zout/max level, DAC DR/THD+N/chipset. No bench measurements found (StereoNET, Enjoy the Music, TAS reviews have no lab section)."
 }
