@@ -1,0 +1,56 @@
+{
+  "id": "wharfedale-super-linton",
+  "name": "Super Linton",
+  "category": "speaker",
+  "manufacturer": "Wharfedale",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.9,
+          "sensitivityDb_2_83V_1m": 88.2,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/super-linton/ (\"Nominal impedance 6Ω (Compatible 8Ω )\"); same in https://audioholics.com/bookshelf-speaker-reviews/wharfedale-super-linton (\"Impedance: 6Ω nominal, 3.9Ω minimum\") and https://erinsaudiocorner.com/loudspeakers/wharfedale_super_linton/ (\"nominal impedance: 6 ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/super-linton/ (\"Minimum impedance 3.9Ω\"); same in https://audioholics.com/bookshelf-speaker-reviews/wharfedale-super-linton and https://erinsaudiocorner.com/loudspeakers/wharfedale_super_linton/ (\"minimum impedance: 3.9 ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.spinorama.org/speakers/Wharfedale%20Super%20Linton/ErinsAudioCorner/index_eac.html (computed from Erin's Audio Corner Klippel data: \"88.2 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)\"; Company: \"90 dB\"); rated 90 dB at 2.83V/1m (https://www.wharfedale.co.uk/super-linton/ \"Sensitivity (2.83V @ 1m) 90dB\") – not used, see notes",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Wharfedale publishes no power handling; upper end of Recommended amplifier power \"25 - 200W\" (https://www.wharfedale.co.uk/super-linton/; same in https://audioholics.com/bookshelf-speaker-reviews/wharfedale-super-linton)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.wharfedale.co.uk/super-linton/",
+    "https://www.spinorama.org/speakers/Wharfedale%20Super%20Linton/ErinsAudioCorner/index_eac.html",
+    "https://erinsaudiocorner.com/loudspeakers/wharfedale_super_linton/",
+    "https://audioholics.com/bookshelf-speaker-reviews/wharfedale-super-linton",
+    "https://www.stereophile.com/content/wharfedale-heritage-series-super-linton-loudspeaker-measurements"
+  ],
+  "notes": "Super Linton (Heritage 3-way standmount). Sensitivity measured: 88.2 dB/2.83 V/1 m = spinorama.org average 300 Hz–3 kHz on Erin's Audio Corner Klippel data; rated 90 dB (2.83V @ 1m) – measured kept. Impedance values rated (6 Ω nominal, 'compatible 8 Ω'; min 3.9 Ω), corroborated by Audioholics and Erin's spec lists (both restate maker figures). Stereophile published a measurements sidebar (URL in sources) but it could not be fetched (site blocked) – checker should read its sensitivity and impedance minimum and prefer them if they differ. Peak SPL 110 dB."
+}

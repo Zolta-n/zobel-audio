@@ -1,0 +1,56 @@
+{
+  "id": "wharfedale-evo-5-4",
+  "name": "EVO 5.4",
+  "category": "speaker",
+  "manufacturer": "Wharfedale",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/products/evo-5-4 (\"Nominal Impedance 4Ω (8Ω compatible)\"); same in https://petertyson.co.uk/wharfedale-evo-5-4-black",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.wharfedale.co.uk/products/evo-5-4 (\"Sensitivity (2.83V @ 1m) 90dB\"); same in https://petertyson.co.uk/wharfedale-evo-5-4-black – published at 2.83 V/1 m, no conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Wharfedale publishes no power handling (Peak Power Handling field blank); upper end of Recommended Amplifier Power \"30-200W\" (https://www.wharfedale.co.uk/products/evo-5-4; same in https://petertyson.co.uk/wharfedale-evo-5-4-black)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.wharfedale.co.uk/products/evo-5-4",
+    "https://petertyson.co.uk/wharfedale-evo-5-4-black",
+    "https://www.wharfedale.co.uk/cdn/shop/files/HFC_534_Wharfedale_Reprint.pdf",
+    "https://www.hifipig.com/wharfedale-evo-5-4-loudspeakers/"
+  ],
+  "notes": "No bench measurement of the EVO 5 range found (Dec 2026: searched Stereophile, Hi-Fi News, SoundStage!, Erin's Audio Corner, ASR, Audioholics; reviews found – AUDIO TEST 06/2025, HiFiClass 10/2025, Hi-Fi Choice 534, AREA DVD, Hi-Fi Pig – are listening tests quoting maker specs). EVO 5 is a new design (successor of EVO 4), so EVO 4 bench data is not reused. All values rated from the Wharfedale product page; Wharfedale states \"4Ω (8Ω compatible)\" – stored 4 Ω nominal. Sensitivity is published at 2.83V @ 1m (no 2.0 V or 1 W reference on the maker page) – no conversion. Peak Power Handling field is blank on the maker page. EVO 5.4: recommended amp 30–200 W, peak SPL 108 dB, 42 Hz–24 kHz ±3 dB. minImpedanceOhm left null: Wharfedale page (https://www.wharfedale.co.uk/products/evo-5-4) and Peter Tyson copy publish \"Minimum Impedance 4.3Ω\" alongside \"4Ω (8Ω compatible)\" nominal – contradictory (min above nominal), cannot tell which figure is wrong; needs a bench measurement or maker clarification. CHECK: Hi-Fi Choice 534 reprint quotes \"90dB/m/W (4ohm)\" – a 1 W reference at 4 Ω would equal ~93 dB at 2.83 V; the maker page explicitly says 2.83V @ 1m, so 90 dB/2.83 V is stored and HFC's per-watt label is assumed loose wording. Hi-Fi Pig quotes 90 dB without reference."
+}
