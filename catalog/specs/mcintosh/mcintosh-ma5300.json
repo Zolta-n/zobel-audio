@@ -1,0 +1,488 @@
+{
+  "id": "mcintosh-ma5300",
+  "name": "MA5300",
+  "category": "integrated",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.5,
+          "maxInputVrms": 16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.25,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.0,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 160
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 41.1,
+          "inputSensitivityVrms": 0.25
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 8
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {}
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Input impedance High level 20K ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity for rated output High level '500mV Balanced'; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input High level 16 V balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Input impedance High level 20K ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity for rated output High level '250mV Unbalanced'; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input High level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Input impedance High level 20K ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity for rated output High level '250mV Unbalanced'; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input High level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Input impedance High level 20K ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity for rated output High level '250mV Unbalanced'; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input High level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Input impedance High level 20K ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity for rated output High level '250mV Unbalanced'; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input High level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://iear.be/docs/manual/190932.pdf: PHONO MM input (moving magnet or high-output moving coil)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Phono MM 47K ohms, 50pF; https://audiot.co.uk/p-30020-ma5300.aspx '47k ohms / 50pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputCapacitancePf": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Phono MM 47K ohms, 50pF; https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.gainDb": {
+      "source": "derived: rated sensitivity 2.5 mV phono vs 250 mV high level for rated output (https://iear.be/docs/manual/190932.pdf) → 20·log10(250/2.5) = 40 dB; consistent with manual voltage gain Phono MM→preamp out 55 dB minus High level→preamp out 15 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Sensitivity Power Amp input '1V' (8-ohm load)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxInputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Maximum input Power Amp input 8 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Digital audio – Coaxial/Optical 'SPDIF (PCM) 44.1kHz to 192kHz, 24-bit'; https://audiot.co.uk/p-30020-ma5300.aspx (2 coax, 2 optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.11.formats": {
+      "source": "https://iear.be/docs/manual/190932.pdf: USB 44.1–384 kHz 32-bit PCM, DSD64/128/256, DXD 352.8/384 kHz; https://audiot.co.uk/p-30020-ma5300.aspx 'DSD up to DSD256'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxSampleRateKhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: USB 44.1–384 kHz 32-bit PCM, DSD64/128/256, DXD 352.8/384 kHz; https://audiot.co.uk/p-30020-ma5300.aspx 'DSD up to DSD256'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxBitDepth": {
+      "source": "https://iear.be/docs/manual/190932.pdf: USB 44.1–384 kHz 32-bit PCM, DSD64/128/256, DXD 352.8/384 kHz; https://audiot.co.uk/p-30020-ma5300.aspx 'DSD up to DSD256'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.dsdMaxRateMhz": {
+      "source": "https://iear.be/docs/manual/190932.pdf: USB 44.1–384 kHz 32-bit PCM, DSD64/128/256, DXD 352.8/384 kHz; https://audiot.co.uk/p-30020-ma5300.aspx 'DSD up to DSD256'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://iear.be/docs/manual/190932.pdf: 100 W per channel into 8 ohms, 160 W into 4 ohms, both channels driven 20 Hz–20 kHz; same on https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: 'Output load impedance 8 or 4 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated wide-band damping factor >200 at 8 Ω (https://iear.be/docs/manual/190932.pdf) → 8/200 = 0.04 Ω (upper bound; >100 at 4 Ω → 4/100 = 0.04 Ω)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 V; rated sensitivity 250 mV unbalanced (https://iear.be/docs/manual/190932.pdf) → 20·log10(28.28/0.25) = 41.1 dB. CONFLICT: manual voltage gains 15 dB (line→preamp out) + 29 dB (power amp) = 44 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: 250 mV unbalanced for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Preamp output impedance 220 ohms; https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://iear.be/docs/manual/190932.pdf: Preamp output 1.4 V unbalanced at rated input (8 V maximum); https://audiot.co.uk/p-30020-ma5300.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    }
+  ],
+  "sources": [
+    "https://iear.be/docs/manual/190932.pdf",
+    "https://audiot.co.uk/p-30020-ma5300.aspx",
+    "https://www.soundandvision.com/content/mcintosh-unveils-its-smallest-solid-state-integrated-amp"
+  ],
+  "notes": "Solid-state integrated with DA1 digital module (8-channel 32-bit Quad Balanced DAC, chip not named; DA2 upgrade adds HDMI ARC), direct-coupled outputs (no autoformer). Ports (Audio T counts, manual): inputs.0 XLR, inputs.1–4 RCA unbalanced 1–4, inputs.5 MM phono, inputs.6 RCA power amp in (jumpered to preamp out), inputs.7–8 coax, inputs.9–10 optical, inputs.11 USB-B. MCT input (proprietary McIntosh transport link: 16/44.1 PCM + DSD64) not modelled – no connector type. Outputs: outputs.0 speakers 4/8 Ω, outputs.1 RCA preamp out, outputs.2 6.35 mm headphone. Rated: 100 W/8 Ω, 160 W/4 Ω, THD 0.005%, headroom 1.8 dB, DF >200/8 Ω >100/4 Ω, line 250 mV/500 mV 20 kΩ, MM 2.5 mV 47 kΩ/50 pF 80 mV max, power amp in 1 V/8 V max, gains 15/55/29 dB, preamp out 1.4 V (8 V max) 220 Ω, headphone range 100–600 Ω, S/N 95/82/110 dB. CONFLICT: gain derived from 250 mV sensitivity = 41.1 dB vs manual 15 + 29 = 44 dB (and 1.4 V preamp out vs 1 V power amp sensitivity) – derived value stored per runbook. NOT FOUND: power amp input impedance, headphone Zout/max level, DAC DR/THD+N/chipset. No bench measurements found (StereoNET, Enjoy the Music, TAS reviews have no lab section)."
+}

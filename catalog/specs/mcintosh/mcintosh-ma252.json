@@ -1,0 +1,238 @@
+{
+  "id": "mcintosh-ma252",
+  "name": "MA252",
+  "category": "integrated",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.6,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.3,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.3,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 130
+            },
+            {
+              "ohm": 4,
+              "watts": 209
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 33.5,
+          "inputSensitivityVrms": 0.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 6,
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf specifications: 'Input impedance: High Level - 20K ohms'; site lists balanced/unbalanced '20K/20K' (https://mcintoshlabs.com/products/integrated-amplifiers/MA252)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Sensitivity (rated output/8 ohm load): High Level - 300mV unbalanced, 600mV balanced'; same 0.6 V/0.3 V on https://mcintoshlabs.com/products/integrated-amplifiers/MA252",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Maximum input signal: High Level - 4V unbalanced, 8V balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "Newport Test Labs report via https://www.everand.com/article/562445058/Laboratory-Test-Report: both channels driven, 1 kHz: 130 W (21.1 dBW)/8 Ω, 209 W (23.2 dBW)/4 Ω (at 20 Hz: 121 W/8 Ω, 182 W/4 Ω) – measured 1 kHz values kept. Rated 100 W/8 Ω, 160 W/4 Ω, both channels, 20 Hz–20 kHz (https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf, https://mcintoshlabs.com/products/integrated-amplifiers/MA252). Publication behind everand excerpt not named (Newport Test Labs → likely Australian Hi-Fi); HFN lab report https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier-lab-report not reachable",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Output load impedance: 8 or 4 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF; https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Wide band damping factor: Greater than 200 - 8 ohm' → 8/200 = 0.04 Ω (upper bound; '>100 - 4 ohm' gives the same 0.04 Ω)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 Vrms; rated balanced sensitivity 600 mV (https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf) → 20·log10(28.28/0.6) = 33.47 dB (balanced input). Unbalanced: 300 mV → 39.49 dB, matching rated 'Voltage gain High Level to Amp Output: 40dB' (https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 600 mV balanced for rated output/8 Ω (300 mV unbalanced)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'High Level - 20K ohms'; https://mcintoshlabs.com/products/integrated-amplifiers/MA252: balanced/unbalanced '20K/20K' (unbalanced input 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'High Level - 300mV unbalanced' for rated output/8 Ω; https://mcintoshlabs.com/products/integrated-amplifiers/MA252 0.3 V (unbalanced input 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Maximum input signal: High Level - 4V unbalanced' (unbalanced input 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'High Level - 20K ohms'; https://mcintoshlabs.com/products/integrated-amplifiers/MA252: balanced/unbalanced '20K/20K' (unbalanced input 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'High Level - 300mV unbalanced' for rated output/8 Ω; https://mcintoshlabs.com/products/integrated-amplifiers/MA252 0.3 V (unbalanced input 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Maximum input signal: High Level - 4V unbalanced' (unbalanced input 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: phono input for moving magnet (or high-output MC) cartridge; https://mcintoshlabs.com/products/integrated-amplifiers/MA252: '1 Moving Magnet (fixed loading)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Input impedance: Phono - 47K ohms; 50pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Phono - 47K ohms; 50pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.gainDb": {
+      "source": "derived: https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf voltage gain 'Phono to Amp Output: 80dB' minus 'High Level to Amp Output: 40dB' = 40 dB phono-stage gain (cross-check: 'Phono to Sub Output 55dB' − 'High Level to Sub 15dB' = 40 dB)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'SUB (Mono) output impedance: 200 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'SUB (Mono) output (rated input): 1.7V unbalanced (6V Maximum)' – 6 V stored. Website lists 'Maximum output 8V Unbalanced' (https://mcintoshlabs.com/products/integrated-amplifiers/MA252) – conflict, manual kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf: 'Voltage gain: High Level to Sub (Mono) Output: 15dB'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/ma252om01.pdf",
+    "https://mcintoshlabs.com/products/integrated-amplifiers/MA252",
+    "https://www.everand.com/article/562445058/Laboratory-Test-Report",
+    "https://www.hifinews.com/content/mcintosh-ma252-integrated-amplifier-lab-report"
+  ],
+  "notes": "Hybrid integrated: 12AX7A + 12AT7 tube preamp/driver, direct-coupled solid-state output – NO autoformer (manual mentions only the power transformer; rated 100 W/8 Ω vs 160 W/4 Ω confirms direct output), so no 2/4/8 Ω taps. Ports per manual: 1 XLR balanced, 2 unbalanced (RCA assumed – manual/site say 'Standard'), 1 MM phono (47 kΩ/50 pF, fixed; manual also allows high-output MC), outputs: one pair speaker binding posts per channel, SUB (mono) out (outputs.1, 200 Ω, 15 dB gain, 1.7 V at rated input / 6 V max – site says 8 V max), 1/4\" headphone jack (outputs.2, 'High Drive', for 20–600 Ω headphones – no Zout/voltage/power published → nulls), 12 V power control, data port. No pre-out, no DAC. Rated: 100 W/8 Ω, 160 W/4 Ω (both ch., 20 Hz–20 kHz, 0.03% THD), DF >200/8 Ω (→ Zout ≤0.04 Ω derived), sensitivity 0.6 V XLR/0.3 V RCA (→ gain 33.5 dB XLR, 39.5 dB RCA; rated 40 dB = RCA), phono 3.0 mV, S/N 97 dB line/80 dB phono, max in 8 V XLR/4 V RCA/40 mV phono. Measured (Newport Test Labs report excerpt on everand; publication not named): 130 W/8 Ω, 209 W/4 Ω at 1 kHz both ch. (121/182 W at 20 Hz) – kept over rated. Hi-Fi News MA252 lab report exists but was not reachable – checker should pull it (Zout, sensitivity, headphone figures). speaker_out gain/sensitivity are for the balanced input (RCA is +6 dB).",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ]
+}

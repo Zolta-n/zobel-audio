@@ -1,0 +1,61 @@
+{
+  "id": "mcintosh-mt5",
+  "name": "MT5",
+  "category": "turntable",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": 700,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.mcintoshlabs.com/products/turntables/MT5: included cartridge 'Sumiko Amethyst', moving magnet",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.mcintoshlabs.com/products/turntables/MT5: cartridge output 2.5 mV at 5 cm/s; https://www.audioadvisor.com/products/sumiko-amethyst-moving-magnet-phono-cartridge 'Output Voltage: 2.5mV/1KHz'; https://bloomaudio.com/collections/all-products/products/sumiko-amethyst-cartridge 2.5 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/sumiko-amethyst-moving-magnet-phono-cartridge: Sumiko Amethyst 'Internal Impedance: 700Ω'; https://bloomaudio.com/collections/all-products/products/sumiko-amethyst-cartridge 700 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.mcintoshlabs.com/products/turntables/MT5: load 47K ohms (preamp MM input); https://www.audioadvisor.com/products/sumiko-amethyst-moving-magnet-phono-cartridge 47 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Sumiko's recommended range 'Recommended load capacitance: 100-200pF' (https://www.audioadvisor.com/products/sumiko-amethyst-moving-magnet-phono-cartridge; https://bloomaudio.com/collections/all-products/products/sumiko-amethyst-cartridge '100pF – 200pF') → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.mcintoshlabs.com/products/turntables/MT5",
+    "https://www.audioadvisor.com/products/sumiko-amethyst-moving-magnet-phono-cartridge",
+    "https://bloomaudio.com/collections/all-products/products/sumiko-amethyst-cartridge"
+  ],
+  "notes": "MT5 Precision Turntable: belt drive, DC servo motor, magnetically suspended platter, 33/45/78 rpm, wow & flutter 0.15–0.20%, S/N 36–41 dB (as published). Factory cartridge per current mcintoshlabs.com page: Sumiko Amethyst MM (2.5 mV @5 cm/s, 47 kΩ, 2.0 g, compliance 12 µm/mN, 12 Hz–35 kHz); earlier MT5 production shipped with a Sumiko Blue Point No. 2 (high-output MC) – stored data is the Amethyst. Internal impedance and capacitance from Sumiko retailer copies (Audio Advisor, Bloom); recommended capacitance 100–200 pF range, 150 pF midpoint stored (verify). One unbalanced stereo output, no built-in phono stage mentioned (page: use with McIntosh phono/preamp) – phono_out only, no line_out. No bench measurement found."
+}

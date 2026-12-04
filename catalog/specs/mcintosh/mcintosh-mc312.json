@@ -1,0 +1,112 @@
+{
+  "id": "mcintosh-mc312",
+  "name": "MC312",
+  "category": "power_amp",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 3.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.7
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 300
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            },
+            {
+              "ohm": 2,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.2,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 1.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: Input impedance 22,000 ohms balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: Input sensitivity for rated output 3.4 V balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: Input impedance 22,000 ohms unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: Input sensitivity for rated output 1.7 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.mcintoshlabs.com/products/amplifiers/MC312: '300 W into 2, 4 or 8 ohms' (Autoformer); https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: 300 W per channel both driven into 2, 4 or 8 Ω – autoformer: same rated power on each matching tap",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: 2, 4 and 8 Ω output taps",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor >40 wideband (https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx, https://www.mcintoshlabs.com/products/amplifiers/MC312) → 8/40 = 0.2 Ω (upper bound, 8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 300 W/8 Ω → √(300·8) = 48.99 V; rated 1.7 V unbalanced sensitivity (https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx) → 20·log10(48.99/1.7) = 29.2 dB; manual voltage gain '29 dB (8 ohm)' agrees (26 dB 4 Ω tap, 23 dB 2 Ω tap). Balanced 3.4 V → 23.2 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx: 1.7 V unbalanced (3.4 V balanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc312om01.ashx",
+    "https://www.mcintoshlabs.com/products/amplifiers/MC312"
+  ],
+  "notes": "Solid-state stereo autoformer power amp, 300 W into 2/4/8 Ω taps (same rated power on each tap). Ports (manual): inputs.0 XLR, inputs.1 RCA (INPUT MODE switch selects balanced/unbalanced); outputs.0 speaker terminals with 2/4/8 Ω taps + COM. Balanced and unbalanced loop-through outputs for daisy-chaining (passive pass-through, no own specs) not modelled. Rated: THD 0.005% (typ. <0.002% mid-band), headroom 2.3 dB, DF >40, voltage gain 29/26/23 dB on 8/4/2 Ω taps, sensitivity 1.7 V RCA / 3.4 V XLR (balanced gain 6 dB lower), Zin 22 kΩ, S/N 120/118 dB below rated output, Power Guard <2% THD with 14 dB overdrive. gainDb stored for the unbalanced input (29.2 dB derived, matches 29 dB rated). Zout 0.2 Ω derived from DF >40 for the 8 Ω tap. No bench measurements found (no Stereophile/HFN/SoundStage lab test)."
+}

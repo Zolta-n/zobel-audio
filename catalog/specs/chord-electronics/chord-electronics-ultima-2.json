@@ -1,0 +1,149 @@
+{
+  "id": "chord-electronics-ultima-2",
+  "name": "ULTIMA 2",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.55
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.55
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.55
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.55
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 690
+            },
+            {
+              "ohm": 4,
+              "watts": 1285
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.093,
+          "gainDb": 29.7,
+          "inputSensitivityVrms": 2.55
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima2 spec table: 'Input impedance 100kΩ Unbalanced/Balanced' (HFN did not measure input impedance) (XLR non-inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: HFN measured 93 mV for 0 dBW (1 W/8 Ω) (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report) → for rated 750 W/8 Ω: 0.093·√750 = 2.547 Vrms. HFN does not say which input (XLR/RCA) (XLR non-inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima2 spec table: 'Input impedance 100kΩ Unbalanced/Balanced' (HFN did not measure input impedance) (XLR inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: HFN measured 93 mV for 0 dBW (1 W/8 Ω) (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report) → for rated 750 W/8 Ω: 0.093·√750 = 2.547 Vrms. HFN does not say which input (XLR/RCA) (XLR inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima2 spec table: 'Input impedance 100kΩ Unbalanced/Balanced' (HFN did not measure input impedance) (RCA non-inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: HFN measured 93 mV for 0 dBW (1 W/8 Ω) (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report) → for rated 750 W/8 Ω: 0.093·√750 = 2.547 Vrms. HFN does not say which input (XLR/RCA) (RCA non-inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima2 spec table: 'Input impedance 100kΩ Unbalanced/Balanced' (HFN did not measure input impedance) (RCA inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: HFN measured 93 mV for 0 dBW (1 W/8 Ω) (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report) → for rated 750 W/8 Ω: 0.093·√750 = 2.547 Vrms. HFN does not say which input (XLR/RCA) (RCA inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report: continuous power (<1% THD) 690 W/8 Ω, 1285 W/4 Ω (measured, kept). Rated 750 W/8 Ω, 1305 W/4 Ω (https://chordelectronics.co.uk/product/ultima2). HFN dynamic 810/1590/2963/4850 W into 8/4/2/1 Ω – not continuous, not stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report: output impedance 0.021–0.093 Ω (20 Hz–20 kHz) – worst in-band value stored (text: 0.018–0.020 Ω 20 Hz–1 kHz, 0.09 Ω/20 kHz, 0.91 Ω/100 kHz). Rated 0.04 Ω (https://chordelectronics.co.uk/product/ultima2)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from measurement: HFN input sensitivity 93 mV for 0 dBW (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report); 0 dBW/8 Ω = 2.828 Vrms → 20·log10(2.828/0.093) = 29.66 dB. Agrees with rated 'Gain 30dB' (https://chordelectronics.co.uk/product/ultima2) within 0.4 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: HFN measured 93 mV for 0 dBW (1 W/8 Ω) (https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report) → for rated 750 W/8 Ω: 0.093·√750 = 2.547 Vrms. HFN does not say which input (XLR/RCA)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://www.hifinews.com/content/chord-ultima-pre-2ultima-2-prepower-amplifier-lab-report",
+    "https://chordelectronics.co.uk/product/ultima2"
+  ],
+  "notes": "Mono power amp (Ultima feed-forward topology). Ports per Chord page: 1× XLR non-inverted, 1× XLR inverted, 1× RCA non-inverted, 1× RCA inverted (inputs.0–3), 2 pairs bi-wireable speaker terminals (one port), 12 V trigger in. Rated (Chord): 750 W/8 Ω, 1305 W/4 Ω, gain 30 dB, input 100 kΩ, Zout 0.04 Ω, THD 0.005%, S/N better than −89 dB. Measured (Hi-Fi News lab, with ULTIMA PRE 2): 690 W/8 Ω, 1285 W/4 Ω continuous; dynamic 810/1590/2963/4850 W into 8/4/2/1 Ω; 93 mV for 0 dBW (→ 29.7 dB gain); Zout 0.021–0.093 Ω (20 Hz–20 kHz; rated 0.04 conflicts at HF, measured kept); S/N 77.7 dB (A-wtd re 0 dBW); THD 0.0007–0.08% (10 W, 20 Hz–20 kHz). No minimum-load rating published (2 Ω/1 Ω only HFN dynamic) → ratedMinImpedanceOhm null. Input impedance rated only. Price row: verify per unit vs pair.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ]
+}

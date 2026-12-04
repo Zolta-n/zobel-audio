@@ -1,0 +1,111 @@
+{
+  "id": "chord-electronics-ultima-5",
+  "name": "ULTIMA 5",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.55
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.55
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 300
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.0016,
+          "gainDb": 30,
+          "inputSensitivityVrms": 1.55
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω → √(300·8) = 48.99 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima5) → 48.99/31.62 = 1.549 Vrms. Chord publishes no input sensitivity (Hi-Fi+ spec box: 'Sensitivity: Not specified', https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/); same figure applied to XLR and RCA (unverified per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω → √(300·8) = 48.99 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima5) → 48.99/31.62 = 1.549 Vrms. Chord publishes no input sensitivity (Hi-Fi+ spec box: 'Sensitivity: Not specified', https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/); same figure applied to XLR and RCA (unverified per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://chordelectronics.co.uk/product/ultima5 spec table: 'Output Power 300W RMS per channel into 8Ω / 500W RMS per channel into 4Ω'; same at https://chordelectronics.co.uk/?p=9491; Hi-Fi+ spec box 300 W/8 Ω @ 0.005% THD (https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF; Hi-Fi+ spec box 'Damping factor: between 5,000-12,000' (https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/) → 8/5000 = 0.0016 Ω (worst case of range; 8/12000 = 0.0007 Ω). Chord's own page gives no DF/Zout (https://chordelectronics.co.uk/product/ultima5)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://chordelectronics.co.uk/product/ultima5 spec table: 'Gain 30dB' (same at https://chordelectronics.co.uk/?p=9491); no sensitivity published, so not cross-checkable",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω → √(300·8) = 48.99 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima5) → 48.99/31.62 = 1.549 Vrms. Chord publishes no input sensitivity (Hi-Fi+ spec box: 'Sensitivity: Not specified', https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/); same figure applied to XLR and RCA (unverified per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://chordelectronics.co.uk/product/ultima5",
+    "https://chordelectronics.co.uk/?p=9491",
+    "https://chordelectronics.co.uk/wp-content/uploads/2020/02/A4-manual-ULTIMA-5-V1.4.pdf",
+    "https://hifiplus.com/articles/chord-electronics-ultima-5-stereo-power-amplifier/"
+  ],
+  "notes": "Class AB sliding-bias stereo power amp (Ultima/feed-forward topology), 2020. Ports per Chord page + manual V1.4: 1 stereo pair XLR + 1 stereo pair RCA inputs (not switchable – use only one set), one pair speaker terminals per channel, 12 V trigger in. Rated: 300 W/8 Ω, 500 W/4 Ω per channel, gain 30 dB, THD 0.005%, −1 dB 0.5 Hz–100 kHz, 2000 W max draw. Hi-Fi+ spec box: S/N −100 dB, damping factor 5,000–12,000, slew 300 V/µs. Not published: input impedance, input sensitivity, minimum load / 2 Ω rating, output impedance (derived from Hi-Fi+ DF). No bench measurements found (What Hi-Fi/Hi-Fi+ reviews only).",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "chord-electronics-ultima-3",
+  "name": "ULTIMA 3",
+  "category": "power_amp",
+  "manufacturer": "Chord Electronics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.96
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.96
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.96
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.96
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 480
+            },
+            {
+              "ohm": 4,
+              "watts": 1000
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 30,
+          "inputSensitivityVrms": 1.96
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Input impedance 100kΩ Unbalanced/Balanced'; same in Hi-Fi+ box https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/ and https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468 (XLR non-inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 480 W/8 Ω → √(480·8) = 61.97 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima3) → 1.960 Vrms. No sensitivity published (XLR non-inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Input impedance 100kΩ Unbalanced/Balanced'; same in Hi-Fi+ box https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/ and https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468 (XLR inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 480 W/8 Ω → √(480·8) = 61.97 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima3) → 1.960 Vrms. No sensitivity published (XLR inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Input impedance 100kΩ Unbalanced/Balanced'; same in Hi-Fi+ box https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/ and https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468 (RCA non-inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 480 W/8 Ω → √(480·8) = 61.97 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima3) → 1.960 Vrms. No sensitivity published (RCA non-inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Input impedance 100kΩ Unbalanced/Balanced'; same in Hi-Fi+ box https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/ and https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468 (RCA inverted input; single figure for all inputs)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 480 W/8 Ω → √(480·8) = 61.97 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima3) → 1.960 Vrms. No sensitivity published (RCA inverted input; not stated per connector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: '480W RMS per channel into 8Ω, 1000W RMS per channel into 4Ω'; same in Hi-Fi+ spec box (https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/); hifitest.de lists 480 W @ 0.05% into 8 Ω (https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Output impedance 0.04Ω' (no DF published; Zout given directly); same in https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/ and https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://chordelectronics.co.uk/product/ultima3 spec table: 'Gain 30dB'; same in Hi-Fi+ spec box (https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/); no sensitivity published, so not cross-checkable",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 480 W/8 Ω → √(480·8) = 61.97 Vrms; rated gain 30 dB (×31.62, https://chordelectronics.co.uk/product/ultima3) → 1.960 Vrms. No sensitivity published",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://chordelectronics.co.uk/product/ultima3",
+    "https://hifiplus.com/articles/chord-electronics-ultima-pre-3-and-ultima-3/",
+    "https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/chord-ultima-3-56468"
+  ],
+  "notes": "Mono power amp (Ultima feed-forward topology). Ports per Chord page: 1× XLR non-inverted, 1× XLR inverted, 1× RCA non-inverted, 1× RCA inverted (inputs.0–3; inverted inputs flip absolute polarity), 2 pairs bi-wireable speaker terminals (one port), 12 V trigger in. Rated: 480 W/8 Ω, 1000 W/4 Ω, gain 30 dB, input 100 kΩ, Zout 0.04 Ω, THD 0.005%, S/N better than −84 dB, separation >90 dB (hifitest.de), −1 dB 0.2 Hz–46 kHz (hifitest.de). Not published: input sensitivity (derived from 30 dB gain), 2 Ω rating/minimum load. No bench measurements found. Price row: verify per unit vs pair.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ]
+}

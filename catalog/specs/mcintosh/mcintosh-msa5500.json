@@ -1,0 +1,495 @@
+{
+  "id": "mcintosh-msa5500",
+  "name": "MSA5500",
+  "category": "integrated",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.179,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.179,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.179,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.179,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.357,
+          "maxInputVrms": 16
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.0,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 160
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 38.0,
+          "inputSensitivityVrms": 0.357
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 8,
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: high level input impedance 20K ohms; https://www.mcintoshlabs.com/products/wireless/MSA5500: '20K/20K' (RCA 1 of 4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: OM voltage gains high level→preamp out 15 dB + power amp 29 dB = 44 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf); 100 W/8 Ω → √800 = 28.28 Vrms → 28.28/10^(44/20) = 0.179 V for full power. McIntosh's '250 mV' rating is for the 1.4 V preamp rated output, while the power amp needs only 1 V (RCA 1 of 4)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: maximum input high level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: high level input impedance 20K ohms; https://www.mcintoshlabs.com/products/wireless/MSA5500: '20K/20K' (RCA 2 of 4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: OM voltage gains high level→preamp out 15 dB + power amp 29 dB = 44 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf); 100 W/8 Ω → √800 = 28.28 Vrms → 28.28/10^(44/20) = 0.179 V for full power. McIntosh's '250 mV' rating is for the 1.4 V preamp rated output, while the power amp needs only 1 V (RCA 2 of 4)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: maximum input high level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: high level input impedance 20K ohms; https://www.mcintoshlabs.com/products/wireless/MSA5500: '20K/20K' (RCA 3 of 4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: OM voltage gains high level→preamp out 15 dB + power amp 29 dB = 44 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf); 100 W/8 Ω → √800 = 28.28 Vrms → 28.28/10^(44/20) = 0.179 V for full power. McIntosh's '250 mV' rating is for the 1.4 V preamp rated output, while the power amp needs only 1 V (RCA 3 of 4)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: maximum input high level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: high level input impedance 20K ohms; https://www.mcintoshlabs.com/products/wireless/MSA5500: '20K/20K' (RCA 4 of 4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: OM voltage gains high level→preamp out 15 dB + power amp 29 dB = 44 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf); 100 W/8 Ω → √800 = 28.28 Vrms → 28.28/10^(44/20) = 0.179 V for full power. McIntosh's '250 mV' rating is for the 1.4 V preamp rated output, while the power amp needs only 1 V (RCA 4 of 4)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: maximum input high level 8 V unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: 'Input Impedance (Balanced / Unbalanced) 20K/20K'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: high level 20K ohms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "derived: rated balanced 500 mV for 1.4 V preamp rated output (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) and power amp 1 V for rated output → 0.5 × 1/1.4 = 0.357 V for full 100 W/8 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: maximum input high level 16 V balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: '1 Moving Magnet (fixed loading)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: phono MM 47K ohms in parallel with 50 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputCapacitancePf": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: phono MM 47K ohms in parallel with 50 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.gainDb": {
+      "source": "derived: OM voltage gains phono MM→preamp out 55 dB minus high level→preamp out 15 dB = 40 dB (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf); also 20·log10(250 mV/2.5 mV) = 40 dB from rated sensitivities",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: power amplifier input sensitivity 1 V for rated output into 8 ohms; https://www.mcintoshlabs.com/products/wireless/MSA5500: 'Sensitivity (Power Amp input) 1V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxInputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: power amplifier maximum input 8 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "optical (TOSLINK) input – inherently galvanically isolated",
+      "confidence": "inferred",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: Coaxial and Optical PCM 16/24-bit, 44.1–192 kHz (+ DD/DTS bitstream); https://www.mcintoshlabs.com/products/wireless/MSA5500: 24-bit/44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.galvanicIsolation": {
+      "source": "optical (TOSLINK) input – inherently galvanically isolated",
+      "confidence": "inferred",
+      "status": "filled"
+    },
+    "inputs.11.formats": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: USB 32-bit/44.1–384 kHz PCM, DSD64/128/256, DXD 352.8/384 kHz. OM (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) lists DSD512 and PCM to 192 kHz + DXD 384 – DSD256 stored (lower)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxSampleRateKhz": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: USB 32-bit/44.1–384 kHz PCM, DSD64/128/256, DXD 352.8/384 kHz. OM (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) lists DSD512 and PCM to 192 kHz + DXD 384 – DSD256 stored (lower)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxBitDepth": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: USB 32-bit/44.1–384 kHz PCM, DSD64/128/256, DXD 352.8/384 kHz. OM (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) lists DSD512 and PCM to 192 kHz + DXD 384 – DSD256 stored (lower)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.dsdMaxRateMhz": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: USB 32-bit/44.1–384 kHz PCM, DSD64/128/256, DXD 352.8/384 kHz. OM (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) lists DSD512 and PCM to 192 kHz + DXD 384 – DSD256 stored (lower)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: '100 W into 8 ohms; 160 W into 4 ohms'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: both channels driven 20 Hz–20 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.mcintoshlabs.com/products/wireless/MSA5500: rated into 8 and 4 ohms (no Autoformer; direct-coupled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>200' at 8 ohms (https://www.mcintoshlabs.com/products/wireless/MSA5500; https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf; >100 at 4 Ω) → 8/200 = 0.04 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 100 W/8 Ω → √800 = 28.28 Vrms; balanced input needs 0.357 V for full power (500 mV for 1.4 V preamp out, power amp 1 V for rated output, https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf) → 20·log10(28.28/0.357) = 38.0 dB (balanced input). RCA: OM gains 15 + 29 = 44 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 0.5 V × 1/1.4 = 0.357 V balanced for full power (https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: preamp output impedance 220 ohms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: preamp output 1.4 V unbalanced at rated input, 8 V maximum; https://www.mcintoshlabs.com/products/wireless/MSA5500: 'Maximum Output 8V Unbalanced'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf: voltage gain high level to preamp output 15 dB",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.mcintoshlabs.com/products/wireless/MSA5500",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/MSA5500%20OM%2024124800.pdf"
+  ],
+  "notes": "Compact solid-state streaming integrated (no Autoformer: 100 W/8 Ω, 160 W/4 Ω), Wi-Fi/Ethernet streaming (AirPlay, Google Cast, Roon Ready, Spotify/Tidal/Qobuz Connect, Bluetooth), 8-channel 32-bit quad-balanced DAC (chip not named). Ports per OM/product page: inputs.0–3 RCA line (4 unbalanced), inputs.4 XLR (1 balanced), inputs.5 MM phono (47 kΩ ∥ 50 pF, fixed; no MC), inputs.6 RCA PWR AMP IN (jumpered), inputs.7–8 coax, 9–10 optical, 11 USB-B. NOT modelled: MCT (PCM/SACD), HDMI ARC (PCM 24/192), network/Wi-Fi input (24/192), Bluetooth. Outputs: speaker, outputs.1 RCA variable pre-out, outputs.2 RCA mono subwoofer out (no specs), outputs.3 1/4\" HXD headphone front panel (100–600 Ω recommended, no Zout/voltage/power → nulls). Rated: 100/160 W 8/4 Ω, THD 0.005%, DF >200 (8 Ω)/>100 (4 Ω), high level 0.25/0.5 V RCA/XLR for 1.4 V preamp out, MM 2.5 mV, power amp 1 V for rated output, power amp gain 29 dB, pre gain 15 dB, phono 55 dB to pre-out, S/N 95 line/82 MM/110 power amp. Line-input sensitivities are derived for full power (0.179/0.357 V) because McIntosh's 250/500 mV are for the 1.4 V preamp rated output, which overdrives the 1 V power amp – checker please confirm. Conflict: USB DSD256 (product page) vs DSD512 (OM) – DSD256 stored, verify; USB PCM 384 kHz per product page (OM: PCM to 192 + DXD 352.8/384). No bench measurements found (TAS, AVForums, Crutchfield reviews have none in reach). DAC chip/DR/THD+N not published – dac section omitted."
+}
