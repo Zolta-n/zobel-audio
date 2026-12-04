@@ -57,24 +57,24 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile measured 'The balanced input impedance was twice the unbalanced' (unbalanced ≈22 kΩ) → ≈44 kΩ; no rated balanced value found",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile measured 'The balanced input impedance was twice the unbalanced, as expected' (unbalanced measured ≈22 kΩ) → ≈44 kΩ. McIntosh owner's manual (https://iear.be/docs/manual/192043.pdf; https://manualmachine.com/mcintosh/mc462/8114849-operation-manual) rates '22,000 ohms Balanced' – most likely per leg (differential ≈44 kΩ); measured kept per runbook, rated 22 kΩ noted",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: McIntosh spec '4.2V balanced' for rated output; Stereophile measured balanced gain 22.9 dB (8 Ω tap) (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements) → 60 V/13.96 = 4.3 V for 450 W/8 Ω, consistent",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: McIntosh spec '4.2V balanced' for rated output; Stereophile measured balanced gain 22.9 dB (8 Ω tap) (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements) → 60 V/13.96 = 4.3 V for 450 W/8 Ω, consistent; owner's manual (https://iear.be/docs/manual/192043.pdf) gives the same 4.2 V bal / 2.1 V unbal",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile 'unbalanced input impedance measured very close to the specified 22k ohms from 20Hz to 20kHz'",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile 'unbalanced input impedance measured very close to the specified 22k ohms from 20Hz to 20kHz'; manual (https://iear.be/docs/manual/192043.pdf) rates '22,000 ohms Unbalanced'",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: McIntosh spec '2.1V unbalanced' for rated output; Stereophile measured unbalanced gain 28.9 dB → 2.15 V for 450 W/8 Ω (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements), consistent",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: McIntosh spec '2.1V unbalanced' for rated output; Stereophile measured unbalanced gain 28.9 dB → 2.15 V for 450 W/8 Ω (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements), consistent; owner's manual (https://iear.be/docs/manual/192043.pdf) gives the same 4.2 V bal / 2.1 V unbal",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -95,13 +95,13 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile measured 22.9 dB balanced (8 Ω tap into 8 Ω) and 'gains using the unbalanced input were 6dB higher' → 28.9 dB unbalanced. Rated '29dB, 8 ohms' (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications); derived from rated 2.1 V for 450 W/8 Ω → 20·log10(60/2.1) = 29.1 dB",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-measurements: Stereophile measured 22.9 dB balanced (8 Ω tap into 8 Ω) and 'gains using the unbalanced input were 6dB higher' → 28.9 dB unbalanced. Rated '29dB, 8 ohms' (https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications); derived from rated 2.1 V for 450 W/8 Ω → 20·log10(60/2.1) = 29.1 dB; manual (https://iear.be/docs/manual/192043.pdf) voltage gain 29/26/23 dB on 8/4/2 Ω taps",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: 2.1 V unbalanced (4.2 V balanced) for rated output",
+      "source": "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications: 2.1 V unbalanced (4.2 V balanced) for rated output; owner's manual (https://iear.be/docs/manual/192043.pdf) gives the same 4.2 V bal / 2.1 V unbal",
       "confidence": "rated",
       "status": "filled"
     }
@@ -112,7 +112,9 @@
     "https://stereophile.com/content/mcintosh-laboratory-mc462-power-amplifier-specifications",
     "https://erinsaudiocorner.com/electronics/mcintosh_mc462/",
     "https://mcintoshlabs.com/products/amplifiers/MC462",
-    "https://www.audioholics.com/amplifier-reviews/mcintosh2019s-mc462-stereo-amplifier"
+    "https://www.audioholics.com/amplifier-reviews/mcintosh2019s-mc462-stereo-amplifier",
+    "https://iear.be/docs/manual/192043.pdf",
+    "https://manualmachine.com/mcintosh/mc462/8114849-operation-manual"
   ],
-  "notes": "Solid-state quad-balanced stereo autoformer power amp, rated 450 W/ch into 2/4/8 Ω taps. Ports (Stereophile spec: '1 pair single-ended (RCA), 1 pair balanced'): inputs.0 XLR, inputs.1 RCA; outputs.0 speaker terminals 2/4/8 Ω per channel. Measured – Stereophile: gain 22.9/20.4/17.4 dB balanced on 8/4/2 Ω taps (+6 dB unbalanced), Zin 22 kΩ RCA / ≈44 kΩ XLR, Zout 0.09 Ω (8 Ω tap, 1 kHz) to 0.185 Ω (2 Ω tap, 20 kHz), clipping 516 W/8 Ω (8 Ω tap), 536 W/2 Ω (2 Ω tap, one ch), S/N 99.6 dB A-wtd re 2.83 V. Erin: 538/546/605 W continuous at 1% (stored, verify). Rated: 450 W, THD 0.005%, DF 40, gain 29 dB, sensitivity 2.1 V RCA / 4.2 V XLR, S/N 122 dB below rated. Balanced Zin is Stereophile's 'twice the unbalanced' – no rated balanced Zin found (verify). Audioholics piece is a preview without measurements. Official manual not fetched (manualshive copy blocked)."
+  "notes": "Solid-state quad-balanced stereo autoformer power amp, rated 450 W/ch into 2/4/8 Ω taps. Ports (Stereophile spec: '1 pair single-ended (RCA), 1 pair balanced'): inputs.0 XLR, inputs.1 RCA; outputs.0 speaker terminals 2/4/8 Ω per channel. Measured – Stereophile: gain 22.9/20.4/17.4 dB balanced on 8/4/2 Ω taps (+6 dB unbalanced), Zin 22 kΩ RCA / ≈44 kΩ XLR, Zout 0.09 Ω (8 Ω tap, 1 kHz) to 0.185 Ω (2 Ω tap, 20 kHz), clipping 516 W/8 Ω (8 Ω tap), 536 W/2 Ω (2 Ω tap, one ch), S/N 99.6 dB A-wtd re 2.83 V. Erin: 538/546/605 W continuous at 1% (stored, verify). Rated: 450 W, THD 0.005%, DF 40, gain 29 dB, sensitivity 2.1 V RCA / 4.2 V XLR, S/N 122 dB below rated. Audioholics piece is a preview without measurements. Phase 3 check (2026-12-05): FIXED field_meta/notes – the owner's manual (iear.be and manualmachine copies) does rate balanced Zin: '22,000 ohms Balanced, 22,000 ohms Unbalanced'. Stored XLR Zin stays at Stereophile's measured ≈44 kΩ ('twice the unbalanced'; McIntosh's 22 kΩ is likely per leg), rated 22 kΩ noted; verify flag cleared. Manual also confirms 450 W 2/4/8 Ω both channels, 4.2/2.1 V, gain 29/26/23 dB, DF >40. Stereophile gain/Zout/clipping and Erin power (537.9/545.8/605.2 W left ch.) re-confirmed. OWNER POLICY OPEN (as MA352): powerW holds Erin's measured 1%-THD+N continuous maximum; the rated figure is 450 W/ch into 8, 4 and 2 Ω – replace with 450/450/450 if the policy becomes \"rated power\"."
 }
