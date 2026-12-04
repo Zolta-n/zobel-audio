@@ -1,0 +1,54 @@
+{
+  "id": "wharfedale-linton",
+  "name": "Linton",
+  "category": "speaker",
+  "manufacturer": "Wharfedale",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.4,
+          "sensitivityDb_2_83V_1m": 88.1,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/products/linton (\"Nominal Impedance: 6Ω\"); https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-specifications (\"Nominal impedance: 6 ohms\"); Stereophile measured magnitude \"close to 6 ohms for much of the audioband\" (https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-measurements (measured minimum 3.4 ohms at 130Hz); rated 3.5Ω at https://www.wharfedale.co.uk/products/linton and https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-measurements (measured \"88.1dB(B)/2.83V/m\"); rated figure is 90dB at 2.0V/1m (https://www.wharfedale.co.uk/products/linton, https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-specifications) – not used, see notes",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Wharfedale publishes no power handling (Peak Power Handling blank); upper end of Recommended Amplifier Power 25-200W (https://www.wharfedale.co.uk/products/linton; also https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-specifications \"25-200Wpc\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.wharfedale.co.uk/products/linton",
+    "https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-measurements",
+    "https://stereophile.com/content/wharfedale-linton-heritage-loudspeaker-specifications"
+  ],
+  "notes": "Linton Heritage (3-way standmount). Measured (Stereophile): 88.1 dB(B)/2.83 V/m; min 3.4 Ω at 130 Hz; 5 Ω / –46° at 83 Hz – Stereophile: works best with amps comfortable into 4 Ω. Rated: 6 Ω, min 3.5 Ω, 90 dB at 2.0 V/1 m (sic; converting that to 2.83 V would give ~93 dB, inconsistent with the measurement, so the measured value is stored), peak SPL 110 dB. Hi-Fi News lab report exists but could not be fetched."
+}

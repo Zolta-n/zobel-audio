@@ -1,0 +1,53 @@
+{
+  "id": "wharfedale-dovedale",
+  "name": "Dovedale",
+  "category": "speaker",
+  "manufacturer": "Wharfedale",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.37,
+          "sensitivityDb_2_83V_1m": 89.1,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/dovedale/ (spec table: \"Nominal Impedance 6Ω\"); note Stereophile specs sidebar https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-specifications lists \"Nominal impedance: 6.5 ohms\"",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-measurements (Stereophile measurements: \"minimum value of 3.37 ohms at 117Hz\"; rated minimum 3.6Ω per https://www.wharfedale.co.uk/dovedale/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-measurements (Stereophile: estimated \"89.1dB(B)/2.83V/m\"); rated \"89dB (2.83V @ 1m)\" per https://www.wharfedale.co.uk/dovedale/",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Wharfedale publishes no power handling; upper end of Recommended Amplifier Power \"25-250W\" (https://www.wharfedale.co.uk/dovedale/, same in https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-specifications)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-measurements",
+    "https://stereophile.com/content/wharfedale-heritage-series-90th-anniversary-dovedale-loudspeaker-specifications",
+    "https://www.wharfedale.co.uk/dovedale/"
+  ],
+  "notes": "Stereophile lab (measured): sensitivity 89.1 dB(B)/2.83V/m (rated 89 dB 2.83V/1m, already 2.83 V reference – no conversion); impedance 4–8 Ω over most of the band, min 3.37 Ω @117 Hz (rated min 3.6 Ω); phase −39° @62 Hz / +27° @313 Hz; EPDR below 3 Ω 65–362 Hz, min 1.76 Ω @81 Hz and 2.1 Ω @228 Hz – amp should be 4 Ω-capable. Rated nominal impedance conflicts: Wharfedale page 6 Ω vs Stereophile spec sidebar 6.5 Ω; 6 Ω (maker page) stored. Recommended amp 25–250 W, peak SPL 112 dB."
+}

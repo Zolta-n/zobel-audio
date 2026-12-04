@@ -1,0 +1,53 @@
+{
+  "id": "mcintosh-mt10",
+  "name": "MT10",
+  "category": "turntable",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 500,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://mcintoshlabs.com/products/turntables/MT10: 'Cartridge Type: Moving Coil, Low Output'; owner's manual (https://www.manualslib.com/manual/100859/Mcintosh-Mt10.html) 'comes with the McIntosh MCC10 High Performance Moving Coil Cartridge preinstalled'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://mcintoshlabs.com/products/turntables/MT10: 'Output Level: 0.5 mV at 5 cm/s'; https://www.iear.be/docs/spec-sheet/153680.pdf (McIntosh MT10 spec sheet): '0.5 mV at 5 cm/s'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.iear.be/docs/spec-sheet/153680.pdf (McIntosh MT10 spec sheet): 'Greater than 200 Ohms, 500 Ohms recommended'; current https://mcintoshlabs.com/products/turntables/MT10: 'Load Impedance: 400 to 500 Ohms recommended'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "internalImpedanceOhm" },
+    { "portType": "outputs", "index": 0, "field": "recommendedLoadCapacitancePf" }
+  ],
+  "sources": [
+    "https://mcintoshlabs.com/products/turntables/MT10",
+    "https://www.iear.be/docs/spec-sheet/153680.pdf",
+    "https://www.manualslib.com/manual/100859/Mcintosh-Mt10.html"
+  ],
+  "notes": "MT10 Precision Turntable: belt drive, DC brushless motor, magnetically suspended ceramic platter bearing, 33/45/78 rpm, S/N 41–44 dB, wow & flutter 0.10–0.15% (mcintoshlabs.com). Factory cartridge: McIntosh MCC10 low-output MC (0.5 mV @5 cm/s, 2.4 g VTF, compliance 6×10⁻⁶ cm/dyne, 20 Hz–50 kHz). Recommended load: older spec sheet '>200 Ω, 500 Ω recommended', current site '400 to 500 Ω recommended' – 500 Ω stored. MCC10 internal (coil) impedance and load capacitance not published anywhere found – null. One unbalanced stereo output, no built-in phono stage → phono_out only. No bench measurement found."
+}

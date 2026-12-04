@@ -1,0 +1,55 @@
+{
+  "id": "mcintosh-ml1-mk-ii",
+  "name": "ML1 Mk II",
+  "category": "speaker",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.77,
+          "sensitivityDb_2_83V_1m": 85,
+          "powerHandlingW": 600
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/products/speakers/ML1: '8 Ohms'; https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-specifications: 'Nominal impedance: 8 ohms.'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-measurements: 'The minimum impedances were 3.77 ohms at 55Hz and 4.3 ohms at 264Hz.' (McIntosh publishes no minimum)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://mcintoshlabs.com/products/speakers/ML1: '85dB' at '2.8V/1m'; https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-specifications 'Sensitivity: 85dB/2.83V/m'; corroborated by https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-measurements measured '85.4dB(B)/2.83V/m'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-specifications: 'Max. power handling: 600Wpc.'; https://mcintoshlabs.com/products/speakers/ML1: Power Rating '75 - 600 Watts', 'Engineered to handle up to 600 Watts'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mcintoshlabs.com/products/speakers/ML1",
+    "https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-specifications",
+    "https://stereophile.com/content/mcintosh-ml1-mkii-loudspeaker-measurements"
+  ],
+  "notes": "Four-way acoustic-suspension speaker (12\" woofer, 2×4\" lower mid, 2\" dome upper mid, ¾\" Ti tweeter), sold with matching stand (Stereophile calls it floorstanding; hifichoice/Audioholics call it a standmount). Stereophile measured 85.4 dB(B)/2.83 V/m, within error of the rated 85 dB → rated kept, corroborated. Measured impedance minima 3.77 Ω @55 Hz and 4.3 Ω @264 Hz; min EPDR 1.54 Ω @42 Hz and 2.15 Ω @332 Hz – amp should be comfortable into 4 Ω despite the 8 Ω nominal rating. Power handling 600 W is McIntosh's max rating (recommended amp range 75–600 W)."
+}

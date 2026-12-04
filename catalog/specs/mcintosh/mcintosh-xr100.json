@@ -1,0 +1,54 @@
+{
+  "id": "mcintosh-xr100",
+  "name": "XR100",
+  "category": "speaker",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.73,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 600
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/1123/6098/files/xr100om-01.pdf (XR100 owner's manual): '8 ohms Nominal'; https://mcintoshlabs.com/products/speakers/xr100: '8 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.soundandvision.com/content/dreaming-not-impossible-dream-ht-labs-measures (HT Labs, XR100 L/R): 'Impedance reaches a minimum of 3.73 ohms at 8.6 kHz.' (McIntosh publishes no minimum)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.soundandvision.com/content/dreaming-not-impossible-dream-ht-labs-measures (HT Labs, 2.83 V at 1 m): 'L/R Sensitivity: 88 dB from 500 Hz to 2 kHz.' Rated 87 dB: owner's manual '87 dB (2.83V/1m equivalent)' (https://cdn.shopify.com/s/files/1/1123/6098/files/xr100om-01.pdf), site 'Sound Pressure Level, 2.8V/1m: 87dB'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://cdn.shopify.com/s/files/1/1123/6098/files/xr100om-01.pdf: 'Maximum Power Handling' '600 Watts'; recommended amp '75 Watts to 600 Watts' (also https://mcintoshlabs.com/products/speakers/xr100 'Power Rating: 75 to 600 Watts')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/1123/6098/files/xr100om-01.pdf",
+    "https://mcintoshlabs.com/products/speakers/xr100",
+    "https://www.soundandvision.com/content/dreaming-not-impossible-dream-ht-labs-measures"
+  ],
+  "notes": "Sensitivity: HT Labs (Sound & Vision) measured 88 dB/2.83 V/1 m averaged 500 Hz–2 kHz; McIntosh rates 87 dB/2.83 V/1 m – measured kept per runbook (1 dB apart; the rated 87 dB would be the more conservative figure – checker may prefer it). Measured minimum 3.73 Ω at 8.6 kHz (HT Labs), not the bass region; no EPDR published. Power handling 600 W is McIntosh's max rating (recommended amp range 75–600 W). Note the HT Labs article measured the XR100 within a McIntosh XR surround system review."
+}
