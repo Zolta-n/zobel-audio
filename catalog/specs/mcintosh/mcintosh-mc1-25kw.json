@@ -1,0 +1,114 @@
+{
+  "id": "mcintosh-mc1-25kw",
+  "name": "MC1.25KW",
+  "category": "power_amp",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 4.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 1200
+            },
+            {
+              "ohm": 4,
+              "watts": 1200
+            },
+            {
+              "ohm": 2,
+              "watts": 1200
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.2,
+          "gainDb": 32.2,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf (McIntosh owner's manual, retailer-hosted): 'Input Impedance 10,000 ohms' – single value, not split balanced/unbalanced",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf: input sensitivity for rated output '4.8 Volt Balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf (McIntosh owner's manual, retailer-hosted): 'Input Impedance 10,000 ohms' – single value, not split balanced/unbalanced",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf: input sensitivity for rated output '2.4 Volt Unbalanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.mcintoshlabs.com/products/amplifiers/MC125KW: '1200 W into 2, 4 or 8 ohms'; https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf: 1,200 W into 2, 4 and 8 ohm loads; https://cdn.shopify.com/s/files/1/0478/4884/9576/files/MC125KWbrochure35107400.pdf same (autoformer, same rated power on each matching tap); https://www.soundstageultra.com/index.php/equipment-menu/922-mcintosh-laboratory-mc125kw-mono-amplifiers quotes 1200 W",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf: 2, 4 and 8 Ω output taps",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor >40 wideband (https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf; https://www.mcintoshlabs.com/products/amplifiers/MC125KW; https://cdn.shopify.com/s/files/1/0478/4884/9576/files/MC125KWbrochure35107400.pdf) → 8/40 = 0.2 Ω (upper bound, 8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 1200 W/8 Ω → √(1200·8) = 97.98 V; rated 2.4 V unbalanced sensitivity (https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf) → 20·log10(97.98/2.4) = 32.2 dB. Balanced 4.8 V → 26.2 dB. No rated voltage-gain figure published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf: 2.4 V unbalanced (4.8 V balanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.mcintoshlabs.com/products/amplifiers/MC125KW",
+    "https://www.audioadvice.com/pub/media/product-manuals/mc1p25kw.pdf",
+    "https://cdn.shopify.com/s/files/1/0478/4884/9576/files/MC125KWbrochure35107400.pdf",
+    "https://www.soundstageultra.com/index.php/equipment-menu/922-mcintosh-laboratory-mc125kw-mono-amplifiers"
+  ],
+  "notes": "Solid-state quad-balanced mono autoformer power amp, 1200 W into 2/4/8 Ω taps. Ports (manual): inputs.0 XLR balanced, inputs.1 unbalanced (manual doesn't name the connector; RCA assumed as on all McIntosh amps), INPUT MODE switch; outputs.0 speaker terminals 2/4/8 Ω taps. Balanced/unbalanced loop-through outputs (passive pass-through) not modelled. Rated: THD 0.005%, DF >40, S/N 124 dB bal / 120 dB unbal below rated output, sensitivity 2.4 V RCA / 4.8 V XLR, Zin 10 kΩ (single value – unusual vs 22 kΩ on sibling models; verify against current manual mc1p25kw-om-01.pdf on mcintoshlabs.com, which could not be fetched). gainDb 32.2 dB derived (unbalanced). Zout 0.2 Ω derived from DF >40. SoundStage! Ultra review has no measurements; no bench data found. A current 'MC1.25KW AC' (75th anniversary) variant is sold by some retailers – specs assumed identical, unconfirmed."
+}

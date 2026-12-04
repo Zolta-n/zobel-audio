@@ -1,0 +1,117 @@
+{
+  "id": "mcintosh-mc275",
+  "name": "MC275",
+  "category": "tube_amp_pp",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 3.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.7
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 4,
+              "watts": 75
+            },
+            {
+              "ohm": 8,
+              "watts": 75
+            },
+            {
+              "ohm": 16,
+              "watts": 75
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.36,
+          "gainDb": 23.2,
+          "inputSensitivityVrms": 1.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf (MC275 OM © 2012, Mk VI design) Specifications: Input Impedance '20,000 ohms Balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: Input Sensitivity (for rated output) '3.4 Volts Balanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: Input Impedance '47,000 ohms Unbalanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: Input Sensitivity (for rated output) '1.7 Volts Unbalanced'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://mcintoshlabs.com/products/amplifiers/MC275B: 'Power Output per Channel: 75 W into 4, 8 or 16 ohms' (stereo, output-transformer taps 4/8/16 Ω – same rating on each matching tap); https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: 75 W per channel both channels operating into 4, 8 or 16 Ω; https://kjwestone.co.uk/product/mcintosh-mc275 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: output load impedance 4, 8 or 16 Ω (Stereo Mode); 2 Ω only in Mono (parallel) mode – stereo lowest tap 4 Ω stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>22' wide band (https://mcintoshlabs.com/products/amplifiers/MC275B; https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf) → 8/22 = 0.36 Ω (upper bound, 8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 75 W/8 Ω → √(75·8) = 24.49 Vrms; rated unbalanced sensitivity 1.7 V for rated output (https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf) → 20·log10(24.49/1.7) = 23.2 dB (8 Ω tap, unbalanced input). Balanced 3.4 V → 17.2 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf: 1.7 V unbalanced (3.4 V balanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mcintoshlabs.com/products/amplifiers/MC275B",
+    "https://www.audioclassics.com/manual/MC275-MKVI_OM.pdf",
+    "https://kjwestone.co.uk/product/mcintosh-mc275",
+    "https://www.worldwidestereo.com/products/mcintosh-mc275-2-channel-vacuum-tube-power-amplifier",
+    "https://cdn.shopify.com/s/files/1/0003/3275/9084/files/MC275_Differences.pdf",
+    "https://stereophile.com/content/mcintosh-mc275-power-amplifier-measurements",
+    "https://www.stereophile.com/content/mcintosh-mc275-power-amplifier-specifications"
+  ],
+  "notes": "Current model = MC275 sixth generation (Mk VI design, 2012–present; mcintoshlabs.com product page slug 'MC275B', 'Now in its sixth generation', DF >22, 10 Hz–100 kHz −3 dB – matches the Mk VI spec in the MC275 Differences sheet; no newer MC275 VII found). Push-pull 4× KT88, 4× 12AT7, 3× 12AX7A, Unity Coupled output transformer with 4/8/16 Ω taps + COM. Ports (OM): inputs.0 XLR, inputs.1 unbalanced (RCA – OM says only 'UNBALanced INPUTS'; RCA per retailer photos/description 'balanced and unbalanced inputs'), selected by INPUT switch; outputs.0 speaker terminals. Mono (parallel) mode: 150 W into 2, 4 or 8 Ω (not modelled – stereo record). Rated: THD 0.5% max 250 mW–rated power 20 Hz–20 kHz (≤0.25% at 1 kHz), S/N 105 dB A-wtd below rated output, headroom 1.2 dB, DF >22. Input impedance as printed in the 2012 OM: 47 kΩ unbalanced, 20 kΩ balanced (balanced lower than unbalanced – unusual, verify). Zout 0.36 Ω derived from DF >22 (8 Ω tap); gainDb 23.2 dB derived for the unbalanced input/8 Ω tap. No bench measurement of the Mk VI found: Stereophile's MC275 lab test (SP_OLD) is an earlier version ($4,500, DF >14 spec, 1.2 V/90 kΩ unbalanced, 2.5 V/180 kΩ balanced) – measured 0.57 Ω (8 Ω tap), 85–92 W at 1% THD per tap, gain 20.5 dB bal/26.5 dB unbal (8 Ω tap) – NOT used because circuit/transformers changed in Mk VI. Current owner's manual (mc275bom01.pdf on mcintoshlabs.com) could not be fetched (blocked) – the 2012 MC275 OM was used instead; check that the current manual's input specs match."
+}

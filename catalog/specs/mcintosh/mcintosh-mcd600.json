@@ -1,0 +1,281 @@
+{
+  "id": "mcintosh-mcd600",
+  "name": "MCD600",
+  "category": "source",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 8.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 16.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 47,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: digital input format 'SPDIF (PCM)'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Coaxial: 16, 24-Bit/96kHz'; https://mcintoshlabs.com/products/cd-players/MCD600 '16, 24-bit/96kHz'; https://hometheaterhifi.com/reviews/audio-player/cd-players/mcintosh-mcd600-sacdcd-player-review/ '24-bit/96kHz coax'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Coaxial: 16, 24-Bit/96kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: digital input format 'SPDIF (PCM)'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Optical: 16, 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600; https://hometheaterhifi.com/reviews/audio-player/cd-players/mcintosh-mcd600-sacdcd-player-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Optical: 16, 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Output Impedance 600 ohms Unbalanced and Balanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Fixed Output level 2.0Vrms Unbalanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Output Impedance 600 ohms Unbalanced and Balanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Fixed Output level 4.0Vrms Balanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Output Impedance 600 ohms Unbalanced and Balanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Variable Output level 0 - 8.0Vrms Unbalanced' (max of variable range); https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Output Impedance 600 ohms Unbalanced and Balanced'; https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Variable Output level 0- 16.0Vrms Balanced' (max of variable range); https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: digital output format 'SPDIF (PCM)', '44.1kHz to 192KHz/24Bit'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Digital Output Sample Rate Up to 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Up to 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.formats": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: digital output format 'SPDIF (PCM)', '44.1kHz to 192KHz/24Bit'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Digital Output Sample Rate Up to 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Up to 24-Bit/192kHz'; https://mcintoshlabs.com/products/cd-players/MCD600",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.outputImpedanceOhm": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Headphone Output Impedance 47 ohms' (load 16–600 Ω); https://mcintoshlabs.com/products/cd-players/MCD600 1/4\" High Drive, 47 ohms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx: 'Dynamic Range Better than 100dB' (lower bound stored); https://mcintoshlabs.com/products/cd-players/MCD600 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 6,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 6,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mcd600om02.ashx",
+    "https://mcintoshlabs.com/products/cd-players/MCD600",
+    "https://hometheaterhifi.com/reviews/audio-player/cd-players/mcintosh-mcd600-sacdcd-player-review/"
+  ],
+  "notes": "SACD/CD player with DAC. Ports: inputs.0 coax (rated 24/96 only), inputs.1 Toslink (24/192); front USB-A is for flash drives only (manual: not for computers) – not modelled. Outputs: outputs.0 RCA fixed, outputs.1 XLR fixed, outputs.2 RCA variable (0–8 V), outputs.3 XLR variable (0–16 V), outputs.4 coax, outputs.5 Toslink, outputs.6 1/4\" headphone (High Drive, 47 Ω, 16–600 Ω loads; no voltage/current/power published → maxVrms, maxCurrentMa missing). Rated: THD 0.002% @1 kHz (THD only → thdPlusNPct missing), S/N >110 dB A-wtd, DR >100 dB, separation >98 dB, FR CD 4 Hz–20 kHz ±0.5 dB, SACD 4 Hz–40 kHz +0.5/−2 dB. DAC: '8-channel 32-bit, Stereo Quad Balanced' – chip model not named by McIntosh (chipset omitted). PCM upsampled to 32/384 (Secrets). DSD64–128 from data discs/USB. No bench measurement found."
+}

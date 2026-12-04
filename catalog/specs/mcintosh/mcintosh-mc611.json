@@ -1,0 +1,117 @@
+{
+  "id": "mcintosh-mc611",
+  "name": "MC611",
+  "category": "power_amp",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 4.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 829
+            },
+            {
+              "ohm": 4,
+              "watts": 845
+            },
+            {
+              "ohm": 2,
+              "watts": 617
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.12,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: input impedance 22,000 ohms balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: input sensitivity for rated output 4.8 V balanced; Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC611-Hi-Fi-World-July-2018.pdf) measured 5.4 V XLR for full output (its measured max 750 W/8 Ω → same 29 dB gain), consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: input impedance 22,000 ohms unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: input sensitivity for rated output 2.4 V unbalanced; Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC611-Hi-Fi-World-July-2018.pdf) measured 2.7 V RCA for full output (its measured max 750 W/8 Ω → same 29 dB gain), consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://erinsaudiocorner.com/electronics/mcintosh_mc611/: Erin's Audio Corner, 1% THD, 1 kHz, continuous, balanced input (tap not stated): 829 W/8 Ω, 845 W/4 Ω, 617 W/2 Ω (CEA-2006 burst 1059/1117/810 W). Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC611-Hi-Fi-World-July-2018.pdf): 750 W/8 Ω, 813 W/4 Ω. Rated 600 W into 2, 4 or 8 Ω (https://www.mcintoshlabs.com/products/amplifiers/MC611; https://manualmachine.com/mcintosh/mc611/2554800-user-manual; https://manualmachine.com/mcintosh/mc611/16680546-specification-sheet)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: 2, 4 and 8 Ω output terminals",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: Hi-Fi World measured damping factor 65 (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC611-Hi-Fi-World-July-2018.pdf) → 8/65 = 0.12 Ω (tap/frequency not stated); rated DF >40 wideband (https://www.mcintoshlabs.com/products/amplifiers/MC611; https://manualmachine.com/mcintosh/mc611/2554800-user-manual) → ≤0.2 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 600 W/8 Ω → √(600·8) = 69.3 V; rated 2.4 V unbalanced (https://manualmachine.com/mcintosh/mc611/2554800-user-manual) → 20·log10(69.3/2.4) = 29.2 dB; manual voltage gain '29 dB (8 ohm)' agrees (26/23 dB on 4/2 Ω taps). Hi-Fi World 2.7 V RCA for 750 W → 29.2 dB; Erin 410 mV XLR → 5.03 W/4 Ω = 20.8 dB balanced (rated balanced 4 Ω tap 20.2 dB) – consistent",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc611/2554800-user-manual: 2.4 V unbalanced (4.8 V balanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.mcintoshlabs.com/products/amplifiers/MC611",
+    "https://manualmachine.com/mcintosh/mc611/2554800-user-manual",
+    "https://manualmachine.com/mcintosh/mc611/16680546-specification-sheet",
+    "https://erinsaudiocorner.com/electronics/mcintosh_mc611/",
+    "https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC611-Hi-Fi-World-July-2018.pdf"
+  ],
+  "notes": "Solid-state quad-balanced mono autoformer power amp, rated 600 W into 2/4/8 Ω taps. Ports (manual): inputs.0 XLR, inputs.1 RCA (INPUT MODE switch); outputs.0 speaker terminals 2/4/8 Ω. Balanced/unbalanced loop-through outputs not modelled. powerW = Erin's Audio Corner 1% THD continuous (829/845/617 W; tap not stated, XLR input) – measured well above the 600 W rating (Hi-Fi World 750 W/8 Ω, 813 W/4 Ω); rated 600 W on all taps. Zout 0.12 Ω derived from Hi-Fi World measured DF 65 (rated DF >40 → 0.2 Ω). Rated: THD 0.005%, S/N 124/120 dB bal/unbal, voltage gain 29/26/23 dB, sensitivity 2.4 V RCA / 4.8 V XLR, Zin 22 kΩ. Manual read via manualmachine.com copy; official https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/DocumentMaster/us/mc611om02.pdf could not be fetched. Current retail model may be 'MC611 AC' – specs assumed identical."
+}

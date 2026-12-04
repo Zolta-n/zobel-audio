@@ -1,0 +1,116 @@
+{
+  "id": "mcintosh-mc152",
+  "name": "MC152",
+  "category": "power_amp",
+  "manufacturer": "McIntosh",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 150
+            },
+            {
+              "ohm": 2,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.2,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 1.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: input impedance 22,000 ohms balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: input sensitivity for rated output 2.4 V balanced; Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC152-Review-Hi-Fi-World-October-2015.pdf) measured 3.2 V XLR 'for full output' (its measured 253 W/8 Ω → same ≈29 dB gain), consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: input impedance 22,000 ohms unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: input sensitivity for rated output 1.2 V unbalanced; Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC152-Review-Hi-Fi-World-October-2015.pdf) measured 1.6 V RCA 'for full output' (its measured 253 W/8 Ω → same ≈29 dB gain), consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://mcintoshlabs.com/products/amplifiers/MC152: '150 W into 2, 4 or 8 ohms'; https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: 150 W per channel both driven into 2, 4 and 8 Ω (autoformer). Hi-Fi World lab (https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC152-Review-Hi-Fi-World-October-2015.pdf) measured 253 W/8 Ω, 225 W/4 Ω (tap/THD criterion not stated, no 2 Ω figure) – not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: 2, 4 and 8 Ω output terminals",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor >40 wideband (https://manualmachine.com/mcintosh/mc152/3276711-owners-manual; https://mcintoshlabs.com/products/amplifiers/MC152) → 8/40 = 0.2 Ω (upper bound, 8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 150 W/8 Ω → √(150·8) = 34.6 V; rated 1.2 V unbalanced (https://manualmachine.com/mcintosh/mc152/3276711-owners-manual) → 20·log10(34.6/1.2) = 29.2 dB; manual voltage gain 29 dB (8 Ω) agrees (26/23 dB on 4/2 Ω taps); Hi-Fi World 1.6 V RCA for 253 W/8 Ω → 29.0 dB. Balanced 2.4 V → 23.2 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual: 1.2 V unbalanced (2.4 V balanced) for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mcintoshlabs.com/products/amplifiers/MC152",
+    "https://manualmachine.com/mcintosh/mc152/3276711-owners-manual",
+    "https://www.mcintoshlabs.com/-/media/Files/mcintoshlabs/ReviewAwardDocuments/MC152-Review-Hi-Fi-World-October-2015.pdf"
+  ],
+  "notes": "Solid-state stereo autoformer power amp, 150 W/ch into 2/4/8 Ω taps. Ports (manual): inputs.0 XLR (L/R), inputs.1 unbalanced (RCA; manual doesn't name the connector) via INPUT MODE switch; outputs.0 speaker terminals 2/4/8 Ω per channel. Rated: THD 0.005%, DF >40, gain 29/26/23 dB, sensitivity 1.2 V RCA / 2.4 V XLR, Zin 22 kΩ, S/N 118/115 dB bal/unbal below rated, headroom 2.0 dB. Hi-Fi World lab (Oct 2015): 253 W/8 Ω, 225 W/4 Ω, sensitivity 1.6 V RCA / 3.2 V XLR for full output, THD 0.005% midband – power not stored (tap/criterion unstated, no 2 Ω), rated 150 W kept. Zout 0.2 Ω derived from DF >40 (no measured DF). Manual read via manualmachine.com copy; official mc152om01.pdf not fetched."
+}
