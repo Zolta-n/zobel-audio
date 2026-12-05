@@ -1,0 +1,117 @@
+{
+  "id": "rotel-michi-prestige-s430",
+  "name": "Michi Prestige S430",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 4.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 230
+            },
+            {
+              "ohm": 4,
+              "watts": 390
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.023,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/11504: 'Input Sensitivity / Impedance, Unbalanced: 2 V / 12 kohms'; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf, https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/11504: unbalanced 2 V (for rated output); https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf, https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf same; consistent with rated RCA gain 26.5 dB (√(230×8)=42.9 V / 2 V = 26.6 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/11504: 'Balanced: 4 V / 200 kohms'; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf, https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/11504: balanced 4 V; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf, https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf same; consistent with rated XLR gain 20.5 dB (42.9 V / 4 V = 20.6 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/11504: 'Continuous Power Output (Non FTC) 230 W/Ch (8 Ω)', 'Maximum Power Output (Non FTC) 390 W/Ch (4 Ω)', FTC 250 W/Ch (8 Ω); https://hometheaterhifi.com/press-releases/michi-prestige-series-expands-to-include-the-new-p430-pre-amplifier-and-s430-stereo-power-amplifier/: '390 watts per channel into 4 ohms (230 watts per channel into 8 ohms)'. The 4 Ω figure is Rotel's 'maximum' rating, not continuous; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf table layout scrambled (labels not pairable)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/11504: 'Speaker Impedance 4 ohms minimum'; https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf: '4 Ohm (Minimum)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 350 (1 kHz, 8 Ω) (https://rotel.com/node/11504; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf) → 8/350 = 0.023 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://rotel.com/node/11504: 'Gain, Unbalanced 26.5 dB, Balanced 20.5 dB' – RCA stored; https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf, https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf same; cross-check 42.9 V / 2 V = 26.6 dB. Not bench-verified",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/11504: unbalanced 2 V (balanced 4 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/node/11504",
+    "https://rotel.com/sites/default/files/product/infosheets/Michi_S430_Specification_English.pdf",
+    "https://www.audiotra.de/media/pdf/db/33/a9/Michi_Prestige_S430_info.pdf",
+    "https://hometheaterhifi.com/press-releases/michi-prestige-series-expands-to-include-the-new-p430-pre-amplifier-and-s430-stereo-power-amplifier/"
+  ],
+  "notes": "Michi Prestige Class AB stereo power amplifier (launched 2026 with P430 preamp). Ports: inputs.0 RCA, inputs.1 XLR (one stereo pair each per Rotel/press text; counts not stated explicitly); outputs.0 speaker_out (dual 5-way binding posts per channel, bi-wire per German info sheet). 12 V trigger in/out, IR remote not modelled; no bridging mentioned. speaker_out gainDb/inputSensitivity are the RCA figures; XLR 20.5 dB / 4 V (note the unusually low XLR gain). Rated: 230 W/8 Ω continuous, 390 W/4 Ω maximum, FTC 250 W/8 Ω, THD <0.03%, IMD <0.03%, DF 350 (1 kHz, 8 Ω), S/N >115 dB IHF-A, FR 10 Hz–100 kHz ±0.4 dB, crosstalk >70 dB. Rotel's gains and sensitivities agree with each other. No bench measurement found (no HFN/Stereophile/SoundStage!/ASR report yet)."
+}

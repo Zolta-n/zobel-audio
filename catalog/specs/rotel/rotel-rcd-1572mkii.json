@@ -1,0 +1,115 @@
+{
+  "id": "rotel-rcd-1572mkii",
+  "name": "RCD-1572MKII",
+  "category": "source",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 4.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Texas Instruments 32-bit/384 kHz (part number not published)",
+      "dynamicRangeDb": 99,
+      "thdPlusNPct": 0.0035
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: unbalanced output '2.2 V / 100 Ω' (0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: unbalanced output '2.2 V / 100 Ω' (0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: balanced output '4.5 V / 200 Ω' (0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: balanced output '4.5 V / 200 Ω' (0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player, coax output carries the unprocessed digital stream taken before the DAC (https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf); no digital inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD player, coax output carries the unprocessed digital stream taken before the DAC (https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf); no digital inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD player, coax output carries the unprocessed digital stream taken before the DAC (https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf); no digital inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: 'Texas Instruments' premium 32-bit/384kHz DAC; https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf: Texas Instruments 32-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: 'Dynamic range > 99 dB' (lower bound; S/N A-wtd >118 dB)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf; https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf: 'THD+N 0.0035% @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/sites/default/files/product/manuals/rcd1572mkii_om_fr.pdf",
+    "https://www.stassen.nl/images/RCD-1572MKII Specification_English.pdf",
+    "https://www.audioadvice.com/rotel-rcd-1572-mkii-cd-player"
+  ],
+  "notes": "CD player (no digital/USB inputs despite retailer 'CD player & DAC' wording; no headphone). Ports per owner's manual: outputs.0 RCA, outputs.1 XLR (manual: use RCA or XLR, not both), outputs.2 coax digital out (pre-DAC, stored as 16/44.1 PCM derived). 12 V trigger, EXT REM IN, RS232, Rotel Link (unused) not modelled. Rated: THD+N 0.0035% @1 kHz, IMD 0.0035%, FR 20 Hz–20 kHz ±0.5 dB, S/N >118 dB A-wtd, dynamic range >99 dB, separation >118 dB @10 kHz, RCA 2.2 V/100 Ω, XLR 4.5 V/200 Ω, digital out 0.5 V p-p/75 Ω. All values rated; no bench measurements found. Stassen spec-sheet table text is garbled (values mapped by order, consistent with the French manual). English manual (manualmachine mirror) not used."
+}

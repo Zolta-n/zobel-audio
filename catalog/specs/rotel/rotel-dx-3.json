@@ -1,0 +1,313 @@
+{
+  "id": "rotel-dx-3",
+  "name": "DX-3",
+  "category": "dac",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1.2,
+          "maxInputVrms": 5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 1.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 3.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.3,
+          "maxVrms": 3.5,
+          "maxCurrentMa": 219,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 765
+            },
+            {
+              "ohm": 32,
+              "mw": 383
+            },
+            {
+              "ohm": 300,
+              "mw": 41
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 6.7,
+          "maxCurrentMa": 418,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2800
+            },
+            {
+              "ohm": 32,
+              "mw": 1400
+            },
+            {
+              "ohm": 300,
+              "mw": 150
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028PRO",
+      "dynamicRangeDb": 112
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: analog (AUX RCA) input sensitivity/impedance '1.2 V / 10 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: analog section 'Input sensitivity / impedance 1.2 V / 10 kΩ' (output level in analog section rated 1 V RCA / 2 V XLR – Rotel sensitivity ratings unreliable on other models, verify)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: analog 'Input overload 5 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'S/PDIF LPCM up to 192 kHz, 24-bit', input 0 dBFS / 75 Ω; 1× coax + 1× optical per owner's manual rear panel",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit' (Windows driver required, Roon Tested), DSD up to 11.2 MHz, DoP up to 5.6 MHz; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: '32-bit/384 kHz PCM and 4X DSD'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit' (Windows driver required, Roon Tested), DSD up to 11.2 MHz, DoP up to 5.6 MHz; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: '32-bit/384 kHz PCM and 4X DSD'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit' (Windows driver required, Roon Tested), DSD up to 11.2 MHz, DoP up to 5.6 MHz; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: '32-bit/384 kHz PCM and 4X DSD'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit' (Windows driver required, Roon Tested), DSD up to 11.2 MHz, DoP up to 5.6 MHz; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: '32-bit/384 kHz PCM and 4X DSD' → DSD256 = 11.3 MHz in the engine's notation",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: analog section 'Output level / impedance RCA 1 V / 100 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: digital section 'Output level RCA 1.6 V' (0 dBFS); variable preamp output – maximum at full volume not published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: analog section 'Output level / impedance XLR 2 V / 200 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: digital section 'Output level XLR 3.5 V' (0 dBFS); variable preamp output – maximum at full volume not published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: single-ended output impedance '< 0.3 Ω' (upper bound stored)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(P·R) from rated SE power (https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: single-ended 6.35 mm '765 mW (16 Ω), 383 mW (32 Ω), 41 mW (300 Ω)' at THD+N <1%): √(0.041×300) = 3.51 V, √(0.383×32) = 3.50 V, √(0.765×16) = 3.50 V → 3.5 Vrms (High gain, THD+N <1%)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) at 16 Ω from rated SE power (https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: single-ended 6.35 mm '765 mW (16 Ω), 383 mW (32 Ω), 41 mW (300 Ω)' at THD+N <1%): √(0.765/16) = 0.219 A → 219 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: single-ended 6.35 mm '765 mW (16 Ω), 383 mW (32 Ω), 41 mW (300 Ω)' at THD+N <1%",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: balanced output impedance '< 0.6 Ω' (upper bound stored)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: √(P·R) from rated balanced power (https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: balanced 4.4 mm '2.8 W (16 Ω), 1.4 W (32 Ω), 150 mW (300 Ω)' at THD+N <1%): √(0.150×300) = 6.71 V, √(1.4×32) = 6.69 V, √(2.8×16) = 6.69 V → 6.7 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: √(P/R) at 16 Ω from rated balanced power (https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: balanced 4.4 mm '2.8 W (16 Ω), 1.4 W (32 Ω), 150 mW (300 Ω)' at THD+N <1%): √(2.8/16) = 0.418 A → 418 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: balanced 4.4 mm '2.8 W (16 Ω), 1.4 W (32 Ω), 150 mW (300 Ω)' at THD+N <1%",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://rotel.com/node/11139; https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf; https://audioholics.com/amplifier-reviews/rotel-dx-3-dac: 'ESS ES9028PRO' (32-bit/768 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf: digital section S/N (IHF A-weighted) '> 112 dB' – lower bound used as dynamic-range proxy; no dynamic-range figure published",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://rotel.com/node/11139",
+    "https://rotel.com/sites/default/files/product/manuals/dx3_om_en.pdf",
+    "https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-3_Specifications-English.pdf",
+    "https://audioholics.com/amplifier-reviews/rotel-dx-3-dac"
+  ],
+  "notes": "Compact (215 mm) DAC / headphone amp / preamp with ES9028PRO, Bluetooth aptX HD/AAC receiver (not modelled). Ports per owner's manual: inputs.0 RCA AUX (1.2 V / 10 kΩ, overload 5 V), inputs.1 coax, inputs.2 optical (LPCM ≤24/192), inputs.3 PC-USB (UAC2 ≤32/384, DSD ≤11.2 MHz, DoP ≤5.6 MHz). Outputs: outputs.0 RCA, outputs.1 XLR (variable preamp outs; rated 1.6 V RCA / 3.5 V XLR at 0 dBFS; analog section rates 1 V/100 Ω RCA, 2 V/200 Ω XLR), outputs.2 6.35 mm SE headphone, outputs.3 4.4 mm balanced headphone (connector enum has no 4.4 mm Pentaconn → stored as trs + balanced, as on other records). Headphone gain switch 0 / −6 / −12 dB (High/Med/Low, relative – gainDb not stored); recommended 16–300 Ω; HP THD <0.008% SE @70 mW / <0.004% bal @280 mW (32 Ω), HP S/N >100 dB SE / >110 dB bal. Digital THD (20 Hz–20 kHz) <0.005% RCA / <0.003% XLR – plain THD, not THD+N, so dac.thdPlusNPct left null. Analog S/N >107 dB, FR digital 10 Hz–20 kHz +0/−0.5 dB. All values rated (rotel.com page + owner's manual; Audioholics preview repeats the spec sheet). No bench measurements found (What Hi-Fi review has none)."
+}

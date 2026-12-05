@@ -1,0 +1,116 @@
+{
+  "id": "rotel-rb-1590",
+  "name": "RB-1590",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 3.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 350
+            },
+            {
+              "ohm": 4,
+              "watts": 648
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.027,
+          "gainDb": 27.5,
+          "inputSensitivityVrms": 2.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/185: 'Input Impedance RCA: 12k Ω'; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/185: 'Input Sensitivity RCA: 2.2 V' (for rated 350 W/8 Ω); https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same; consistent with rated RCA gain 27.5 dB (√(350×8)=52.9 V / 2.2 V = 27.6 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/185: 'Input Impedance XLR: 100k Ω'; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/185: 'Input Sensitivity XLR: 3.5 V'; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same; consistent with rated XLR gain 23.5 dB (52.9 V / 3.5 V = 23.6 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/185: 'Power Output 350 W/Ch (8 Ω), 648 W/Ch (4 Ω)', THD <0.03% 20 Hz–20 kHz; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf same; https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/: '350W/Ch x 2 (All channels driven, 8Ω)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/185: 'Speaker Impedance 4 Ω minimum'; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 300 (1 kHz, 8 Ω) (https://rotel.com/node/185; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf) → 8/300 = 0.027 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://rotel.com/node/185: 'Gain RCA: 27.5 dB, XLR: 23.5 dB' (RCA stored; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf: ±0.5 dB); https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same; matches 20·log10(52.9 V/2.2 V) = 27.6 dB. Not bench-verified",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/185: RCA input sensitivity 2.2 V (XLR 3.5 V) for rated output; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/node/185",
+    "https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf",
+    "https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/"
+  ],
+  "notes": "Class AB stereo power amplifier (toroidal transformer), sibling of RB-1582 MkII. Ports: inputs.0 RCA, inputs.1 XLR (one stereo pair each); outputs.0 speaker_out (two pairs of 5-way binding posts per Rotel page – bi-wire). 12 V trigger not modelled; no bridging mentioned. speaker_out gainDb/inputSensitivityVrms are the RCA figures; XLR: 23.5 dB / 3.5 V. Rated: 350 W/8 Ω, 648 W/4 Ω, THD <0.03%, IMD <0.03%, DF 300 (1 kHz, 8 Ω), S/N 120 dB IHF-A, FR 10 Hz–100 kHz ±0.5 dB, crosstalk >50 dB. Rotel's published gains and sensitivities agree with each other (as on RB-1582 MkII). No bench measurements found: HomeTheaterHifi reviewed it with the RC-1590 MkII but measured only the preamp; no Stereophile/HFN/SoundStage!/ASR test of the RB-1590."
+}

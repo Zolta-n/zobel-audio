@@ -1,0 +1,117 @@
+{
+  "id": "rotel-michi-m8",
+  "name": "Michi M8",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12500,
+          "inputSensitivityVrms": 1.85
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 3.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 1080
+            },
+            {
+              "ohm": 4,
+              "watts": 1800
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.024,
+          "gainDb": 34,
+          "inputSensitivityVrms": 1.85
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/5848: 'Input Impedance Unbalanced (RCA): 12.5k Ω'; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/5848: 'Input Sensitivity Unbalanced (RCA): 1.85 V'; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications same; consistent with rated RCA gain 34 dB (√(1080×8)=93.0 V / 1.85 V = 34.0 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/5848: 'Input Impedance Balanced (XLR): 100k Ω'; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/5848: 'Input Sensitivity Balanced (XLR): 3 V'; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications same; HFN measured 2930 mV for 1.05 kW/8 Ω (https://hifinews.com/content/rotel-michi-m8-mono-power-ampiifier-lab-report; input not named, matches XLR) → 91.7 V / 2.93 V = 29.9 dB ≈ rated XLR gain 30 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/5848: continuous (non-FTC) 1080 W (8 Ω), 1800 W (4 Ω), FTC 1170 W/8 Ω; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications: 'Continuous output power: 1080W into 8 ohms, 1800W into 4 ohms'. HFN (https://hifinews.com/content/rotel-michi-m8-mono-power-ampiifier-lab-report) measured 1322 W/8 Ω and 2250 W/4 Ω continuous at <1% THD, dynamic 1640 W/3130 W/1790 W/960 W into 8/4/2/1 Ω (HFN quotes rated 1050/1750 W) – rated kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/5848: 'Speaker Impedance 4 Ω minimum'; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications: '4 ohms, minimum'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/rotel-michi-m8-mono-power-ampiifier-lab-report: output impedance 0.024–0.14 Ω (20 Hz–20 kHz) – lower bound stored (S5 convention); rated DF 200 (https://rotel.com/node/5848; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications) → 8/200 = 0.04 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://rotel.com/node/5848: 'Gain Unbalanced (RCA) 34 dB, Balanced (XLR) 30 dB' – RCA stored; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications: 'Voltage gain, balanced (XLR): 30dB; unbalanced (RCA): 34dB'; cross-check 93.0 V / 1.85 V = 34.0 dB; HFN-measured sensitivity implies 29.9 dB on the (balanced) input, confirming the XLR rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/5848: unbalanced (RCA) 1.85 V; https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/node/5848",
+    "https://www.stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-specifications",
+    "https://hifinews.com/content/rotel-michi-m8-mono-power-ampiifier-lab-report",
+    "https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf"
+  ],
+  "notes": "Michi Class AB MONOBLOCK (one channel per unit; price per unit). Ports: inputs.0 RCA, inputs.1 XLR (one each, selectable); outputs.0 speaker_out (2 sets of Michi binding posts – bi-wire). powerW is per unit (= per channel). RS232, Ethernet, 12 V trigger, IR not modelled. speaker_out gainDb/inputSensitivity are the RCA figures; XLR 30 dB / 3 V. Rated: 1080 W/8 Ω, 1800 W/4 Ω continuous (FTC 1170 W/8 Ω), THD <0.018%, IMD <0.03%, DF 200, S/N 120 dB IHF-A, FR 20 Hz–20 kHz +0/−0.15 dB, 4 Ω minimum, power consumption 1200 W. HFN lab: Zout 0.024–0.14 Ω (1.05 Ω at 100 kHz), S/N 90.5 dB re 0 dBW (A-wtd), THD 0.004% (1 W)…0.0055% (1050 W) at 1 kHz, response −0.55 dB at 20 kHz into 2 Ω. Stereophile measured the M8 too (stereophile.com/content/rotel-michi-m8-monoblock-power-amplifier-measurements) but the fetch was blocked (permission not granted) – checker: confirm gain/Zout there. The shared S5/M8 owner's manual (rotel.com s5%26m8_om_en.pdf) was also blocked this run; listed as source because the S5 record uses it."
+}

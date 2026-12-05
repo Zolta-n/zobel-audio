@@ -1,0 +1,94 @@
+{
+  "id": "rotel-cd11mkii",
+  "name": "CD11MKII",
+  "category": "source",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Texas Instruments PCM5102A",
+      "dynamicRangeDb": 99,
+      "thdPlusNPct": 0.009
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf: analogue output impedance 470 Ω; https://listenup.com/products/rotel-cd11-mk2-cd-player, https://www.audioadvice.com/rotel-cd11-mkii-cd-transport: '470 ohms'; https://rotel.com/sites/default/files/product/infosheets/CD11MKII_Specification-French.pdf lists 470 Ω (label garbled)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD player, coax output carries the unprocessed CD data stream (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf, https://listenup.com/products/rotel-cd11-mk2-cd-player); no digital inputs or USB playback. (The spec table's 'LPCM up to 24-bit/192 kHz' line is a leftover and conflicts with the manual's output-only description)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD player, coax output carries the unprocessed CD data stream (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf, https://listenup.com/products/rotel-cd11-mk2-cd-player); no digital inputs or USB playback. (The spec table's 'LPCM up to 24-bit/192 kHz' line is a leftover and conflicts with the manual's output-only description)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD player, coax output carries the unprocessed CD data stream (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf) → Red Book PCM 44.1 kHz/16 bit; rated 0.5 V p-p / 75 Ω (https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf, https://listenup.com/products/rotel-cd11-mk2-cd-player); no digital inputs or USB playback. (The spec table's 'LPCM up to 24-bit/192 kHz' line is a leftover and conflicts with the manual's output-only description)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf; https://rotel.com/sites/default/files/product/infosheets/CD11MKII_Specification-French.pdf; https://listenup.com/products/rotel-cd11-mk2-cd-player: 'Texas Instruments PCM5102A' 32-bit/384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf; https://rotel.com/sites/default/files/product/infosheets/CD11MKII_Specification-French.pdf; https://listenup.com/products/rotel-cd11-mk2-cd-player: 'Dynamic range > 99 dB' (lower bound; S/N A-wtd >125 dB)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf; https://rotel.com/sites/default/files/product/infosheets/CD11MKII_Specification-French.pdf; https://listenup.com/products/rotel-cd11-mk2-cd-player: 'THD+N 0.009% @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.rotel.com/sites/default/files/product/manuals/cd11mkii_om_fr.pdf",
+    "https://rotel.com/sites/default/files/product/infosheets/CD11MKII_Specification-French.pdf",
+    "https://listenup.com/products/rotel-cd11-mk2-cd-player",
+    "https://www.audioadvice.com/rotel-cd11-mkii-cd-transport"
+  ],
+  "notes": "CD player (no digital inputs, no XLR, no headphone). Ports per owner's manual: outputs.0 RCA analogue, outputs.1 coax digital out (pre-DAC, stored as 16/44.1 PCM derived). 12 V trigger in, RS232 not modelled. Rated: THD+N 0.009% @1 kHz, IMD 0.009%, FR 20 Hz–20 kHz ±0.5 dB, S/N >125 dB A-wtd, dynamic range >99 dB, channel separation >115 dB @10 kHz, analogue Zout 470 Ω, digital out 0.5 V p-p/75 Ω, TI PCM5102A. NOT FOUND: analogue output level (manual, spec sheet and dealers give none) → maxOutputVrms null; chip datasheet value not used. No bench measurements found; HFN's CD11/A11 lab report (https://hifinews.com/content/rotel-cd11a11-cd-playeramplifier-lab-report) is the earlier CD11 (different DAC) – not used. English manual not located (French manual + French spec sheet used)."
+}
