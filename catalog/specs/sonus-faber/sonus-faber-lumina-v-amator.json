@@ -1,0 +1,56 @@
+{
+  "id": "sonus-faber-lumina-v-amator",
+  "name": "Lumina V Amator",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 2.8,
+          "sensitivityDb_2_83V_1m": 89.5,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-v-amator/tech-specs (\"Nominal impedance 4 Ohm\"); Hi-Fi News review (https://hifilounge.co.uk/wp-content/uploads/2023/11/Luminar-V-Amator-HiFi-News-Review.pdf) \"rated 89dB sensitivity, 4ohm nominal impedance\"",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Hi-Fi News lab report (https://hifinews.com/node/133874 = lab report page; reprint https://hifilounge.co.uk/wp-content/uploads/2023/11/Luminar-V-Amator-HiFi-News-Review.pdf): \"Impedance modulus: minimum & maximum (20Hz–20kHz) 2.8ohm @ 104Hz, 21ohm @ 27.2Hz\"; maker publishes no minimum",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report (https://hifinews.com/node/133874; reprint https://hifilounge.co.uk/wp-content/uploads/2023/11/Luminar-V-Amator-HiFi-News-Review.pdf): \"Sensitivity (SPL/1m/2.83V – 1kHz/Mean/IEC) 89.1dB / 89.5dB / 87.9dB\" – mean used; rated \"89 dB SPL (2.83V/1m)\" (https://www.sonusfaber.com/en/products/lumina-v-amator/tech-specs) – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of recommended amplifier power \"50W – 300W, undistorted signal\" (https://www.sonusfaber.com/en/products/lumina-v-amator/tech-specs)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/133874",
+    "https://hifilounge.co.uk/wp-content/uploads/2023/11/Luminar-V-Amator-HiFi-News-Review.pdf",
+    "https://www.hifinews.com/content/sonus-faber-lumina-v-amator-loudspeaker-lab-report",
+    "https://www.sonusfaber.com/en/products/lumina-v-amator/tech-specs"
+  ],
+  "notes": "Lumina V Amator 3-way floorstander (crossovers 260/2850 Hz). Hi-Fi News lab: 89.1/89.5/87.9 dB (1 kHz/mean/IEC) at 2.83 V/1 m vs rated 89 dB – mean kept (Sonus faber convention). Min 2.8 Ω at 104 Hz (well below 4 Ω nominal); tough EPDR 1.15 Ω at 85 Hz. www.hifinews.com lab-report URL returned an error; values read from hifinews.com/node/133874 and the HiFi Lounge reprint PDF (agree). Power handling = top of rated amp range 50–300 W (estimated_typical)."
+}

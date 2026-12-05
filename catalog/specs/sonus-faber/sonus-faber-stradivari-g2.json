@@ -1,0 +1,54 @@
+{
+  "id": "sonus-faber-stradivari-g2",
+  "name": "Stradivari G2",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 600
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/it/prodotti/stradivari/specifiche-tecniche (\"Nominal impedance 4 Ohm\"); same in https://listenup.com/products/sonus-faber-stradivari-g2-floorstanding-speakers (\"4 Ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.sonusfaber.com/it/prodotti/stradivari/specifiche-tecniche (\"92 dB SPL (2.83V/1 m)\"); same in https://listenup.com/products/sonus-faber-stradivari-g2-floorstanding-speakers (\"92 dB SPL (2.83V/1 m)\"). No bench measurement of this generation found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of recommended power amplifier \"100W - 600W, undistorted signal\" (https://www.sonusfaber.com/it/prodotti/stradivari/specifiche-tecniche)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.sonusfaber.com/it/prodotti/stradivari/specifiche-tecniche",
+    "https://listenup.com/products/sonus-faber-stradivari-g2-floorstanding-speakers"
+  ],
+  "notes": "Stradivari G2 (Homage collection). Rated values only: 4 Ω nominal, 92 dB/2.83 V/1 m. No published minimum impedance and no bench measurement of this generation found (Stereophile measured only the original Stradivari Homage – not reused; a Polish Audio magazine test PDF at audio.com.pl could not be fetched, robots-disallowed) – minImpedanceOhm left null. Power handling = top of rated amp range 100–600 W (estimated_typical)."
+}

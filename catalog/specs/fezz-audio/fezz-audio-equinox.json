@@ -1,0 +1,188 @@
+{
+  "id": "fezz-audio-equinox",
+  "name": "Equinox",
+  "category": "dac",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 9800,
+          "maxOutputVrms": 1.64
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Burr-Brown PCM1794 (NOS, Lampizator design), AK4118 receiver, 12AU7 tube output"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: PCM 32–192 kHz 16–24 bit, USB up to 384 kHz/32 bit; DSD not mentioned by maker or by https://stereophile.com/content/fezz-equinox-da-processor-measurements",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf and https://www.stereophile.com/content/fezz-equinox-da-processor-specifications: 'USB connection: up to 384 kHz and 32 bit'. https://stereophile.com/content/fezz-equinox-da-processor-measurements: 'accepts 32-bit integer data via USB sampled at rates from 44.1kHz to 192kHz' – 352.8/384 kHz not reported as tested",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: USB 32 bit; https://stereophile.com/content/fezz-equinox-da-processor-measurements: accepts 32-bit integer data via USB",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: PCM only listed",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/fezz-equinox-da-processor-measurements: coaxial S/PDIF locks to data up to 192 kHz; rated 32–192 kHz (https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: S/PDIF 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: PCM only listed",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/fezz-equinox-da-processor-measurements: TosLink inputs 'only worked with data sampled at 44.1kHz, and then only with one particular optical cable'; rated 32–192 kHz for S/PDIF (https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: S/PDIF 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "TosLink optical input (inherently isolated); 2 TosLink inputs per https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf and https://www.stereophile.com/content/fezz-equinox-da-processor-specifications",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: PCM only listed",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/fezz-equinox-da-processor-measurements: TosLink inputs 'only worked with data sampled at 44.1kHz, and then only with one particular optical cable'; rated 32–192 kHz for S/PDIF (https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: S/PDIF 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "TosLink optical input (inherently isolated); 2 TosLink inputs per https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf and https://www.stereophile.com/content/fezz-equinox-da-processor-specifications",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/fezz-equinox-da-processor-measurements: output impedance '11.7k ohms at 20Hz, 9.8k ohms at 1kHz, and 7.4k ohms at 20kHz' (unbuffered 12AU7 output stage); maker publishes none",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://stereophile.com/content/fezz-equinox-da-processor-measurements: 'I measured a maximum output level of 1.64V, which is 1.7dB lower than 2V'; maker publishes none",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.stereophile.com/content/fezz-equinox-da-processor-specifications: Burr-Brown PCM1794 (no oversampling), AKM AK4118 S/PDIF receiver, one 12AU7 output tube; https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf: 'Burr Brown PCM 1794', 'ECC82/12AU7'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/fezz-equinox-da-processor-measurements",
+    "https://www.stereophile.com/content/fezz-equinox-da-processor-specifications",
+    "https://stereophile.com/content/fezz-equinox-da-processor",
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Produktinformationen/Fezz-EVO-Equinox-Datenblatt-ENG.pdf"
+  ],
+  "notes": "Equinox tube DAC 'empowered by Lampizator' (unbalanced base model; the balanced Equinox Prestige is a different product, not modelled). Ports: inputs.0 USB-B, inputs.1 coax RCA, inputs.2–3 TosLink; outputs.0 one stereo pair RCA (datasheet '2x RCA' = L/R). Rated: PCM 32–192 kHz/16–24 bit S/PDIF, USB to 384 kHz/32 bit, THD <0.05%, PCM1794 NOS, ECC82/12AU7; no output level/impedance, S/N or DSD published. Stereophile (AP SYS2722/APx555, $2,995 sample): 1.64 V max output, very high output impedance 9.8 kΩ at 1 kHz (11.7 kΩ at 20 Hz) – needs a high-impedance (≥50–100 kΩ) input and short, low-capacitance cables; HF rolloff −2 dB at 20 kHz; resolution ~17–18 bits; 2nd harmonic ~0.3% at 0 dBFS/1 kHz (contradicts rated THD <0.05% – rated not stored); channel separation 57 dB; TosLink only locked at 44.1 kHz with one cable (stored measured 44.1, verify – may be sample-specific); USB tested only to 192 kHz (rated 384 stored, verify). dynamicRangeDb/thdPlusNPct not published or measured as single figures."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sonus-faber-aida",
+  "name": "Aida II",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 2.23,
+          "sensitivityDb_2_83V_1m": 90.5,
+          "powerHandlingW": 1000
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/aida/tech-specs (nominal impedance 4 Ohm); https://stereophile.com/content/sonus-faber-aida-loudspeaker-measurements \"Specified as a nominal 4 ohm load\"",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/sonus-faber-aida-loudspeaker-measurements: \"minimum magnitudes of 2.23 ohms at 35Hz\" (also 2.33 Ω at 11.3–14 kHz); maker publishes no minimum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://stereophile.com/content/sonus-faber-aida-loudspeaker-measurements: \"my B-weighted estimate was a little lower, at 90.5dB/2.83V/m\"; rated 92 dB SPL (2.83 V/1 m) (https://www.sonusfaber.com/en/products/aida/tech-specs; https://www.worldwidestereo.com/products/sonus-faber-aida-ii-floorstanding-speakers-pair-walnut) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of recommended amplifier power 100–1000 W (https://www.sonusfaber.com/en/products/aida/tech-specs; worldwidestereo Aida II page \"100-1000 W\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/sonus-faber-aida-loudspeaker-measurements",
+    "https://stereophile.com/content/sonus-faber-aida-loudspeaker-page-2",
+    "https://www.sonusfaber.com/en/products/aida/tech-specs",
+    "https://www.worldwidestereo.com/products/sonus-faber-aida-ii-floorstanding-speakers-pair-walnut"
+  ],
+  "notes": "Current generation = Aida II (2017 on; sonusfaber.com still names the page just 'Aida', but its spec – H28 XTR-04 tweeter, M18 XTR-04 mid, 2×220 mm W22XTR-12 woofers, 320 mm SW32XTR-08 sub, rear Sound Field Shaper array, crossovers 55/150/200/3000 Hz, 165 kg, manual filename dated 2017 – is identical to retailers' 'Aida II' listings, model DIF121AFI; Paragon lists it as Aida II). Stereophile's review ($130,000/pair) explicitly tested the Aida II ('the Aida II's rear panel', same crossover points). Measured: 90.5 dB(B)/2.83 V/m (rated 92 dB), min 2.23 Ω at 35 Hz and 2.33 Ω at 11.3–14 kHz, below 6 Ω across the whole audioband – a demanding, current-hungry load. Power handling = top of rated amp range 100–1000 W (estimated_typical). Original Aida (2011) is not modelled."
+}

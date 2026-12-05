@@ -1,0 +1,54 @@
+{
+  "id": "sonus-faber-lumina-ii-amator",
+  "name": "Lumina II Amator",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86.9,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-ii-amator/tech-specs (\"Nominal impedance 4 Ohm\"); same in Erin's Audio Corner spec list (https://erinsaudiocorner.com/loudspeakers/sonus_faber_luminaii_amator/) \"nominal impedance: 4 ohms\"",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner (https://erinsaudiocorner.com/loudspeakers/sonus_faber_luminaii_amator/): \"Measured sensitivity is approximately 86.9 dB\" (EAC standard 2.83 V/1 m); rated \"86dB SPL (2.83V/1m)\" (https://www.sonusfaber.com/en/products/lumina-ii-amator/tech-specs) – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of recommended power amplifier \"30W – 150W, undistorted signal\" (https://www.sonusfaber.com/en/products/lumina-ii-amator/tech-specs); Erin's spec list \"handles up to 150 watts\"",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/sonus_faber_luminaii_amator/",
+    "https://www.sonusfaber.com/en/products/lumina-ii-amator/tech-specs"
+  ],
+  "notes": "Lumina II Amator 2-way standmount (crossover 2600 Hz). Erin's Audio Corner measured ~86.9 dB/2.83 V/1 m vs rated 86 dB. Minimum impedance: EAC impedance plot is image-only (no value in text) and no other bench data found – null; checker could read the EAC graph. Power handling = top of rated amp range 30–150 W (estimated_typical)."
+}
