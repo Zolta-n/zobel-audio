@@ -1,0 +1,103 @@
+{
+  "id": "fezz-audio-gratia-prestige",
+  "name": "Gratia Prestige",
+  "category": "preamp",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "inputCapacitancePf": null,
+          "gainDb": 42
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf: rear panel 'MM source input', 'MC source input' (separate RCA), one audio output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf (manual 'Gratia Prestige mk2, Line: Evolution'): 'Gain MM/MC: 42 dB / 60 dB'; same on https://tmraudio.com/products/fezz-audio-gratia-prestige-mk2-tube-mm-mc-phono-preamplifier and https://www.hifiverse.io/components/vinyl/phonostages/gratia-prestige-mk2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf: rear panel separate 'MC source input'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf: 'MC load: 1 kΩ, 470 Ω, 220 Ω, 100 Ω' (user-selectable, no default named); same on https://tmraudio.com/products/fezz-audio-gratia-prestige-mk2-tube-mm-mc-phono-preamplifier, https://www.hifiverse.io/components/vinyl/phonostages/gratia-prestige-mk2. 100 Ω stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf (manual 'Gratia Prestige mk2, Line: Evolution'): 'Gain MM/MC: 42 dB / 60 dB'; same on https://tmraudio.com/products/fezz-audio-gratia-prestige-mk2-tube-mm-mc-phono-preamplifier and https://www.hifiverse.io/components/vinyl/phonostages/gratia-prestige-mk2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gratia-prestige-mkii-bedienungsanleitung-eng.pdf",
+    "https://tmraudio.com/products/fezz-audio-gratia-prestige-mk2-tube-mm-mc-phono-preamplifier",
+    "https://www.hifiverse.io/components/vinyl/phonostages/gratia-prestige-mk2"
+  ],
+  "notes": "Data is for the Gratia Prestige MK2 (Evolution line) – the current version; manual title 'Gratia Prestige mk2'. Original (MK1) Gratia Prestige specs not found. Tube phono stage, 2× ECC82/12AU7, stabilised toroidal PSU. Ports: separate RCA MM (inputs.0) and MC (inputs.1) inputs, one RCA output; no XLR. Rated: gain 42/60 dB, MM capacitance selectable 0/47/100/220 pF (added load – base input capacitance not stated, so null), MC load 1 k/470/220/100 Ω (100 Ω stored as setting choice), nominal output 0.5 V (not a max-output figure → maxOutputVrms null), input sensitivity MM/MC 0.5 mV/4 mV in manual but 4 mV/0.5 mV on tmraudio (manual looks swapped), THD <0.1%, S/N >90/>86 dB, crosstalk >88/>82 dB, 20 W. MM input impedance not published (47 kΩ likely but not stated → null). No output impedance/max output, no bench test. US $2,695 / UK £1,995 (hifiverse)."
+}

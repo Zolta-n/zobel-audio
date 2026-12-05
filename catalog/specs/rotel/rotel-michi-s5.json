@@ -1,0 +1,116 @@
+{
+  "id": "rotel-michi-s5",
+  "name": "Michi S5",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12500,
+          "inputSensitivityVrms": 2.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 4.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 500
+            },
+            {
+              "ohm": 4,
+              "watts": 800
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.016,
+          "gainDb": 28,
+          "inputSensitivityVrms": 2.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: unbalanced 2.6 V / 12.5k Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: unbalanced input sensitivity 2.6 V; consistent with rated gain 28 dB and 500 W/8 Ω (63.2 V / 2.6 V = 27.7 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: balanced 4.2 V / 100k Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: balanced input sensitivity 4.2 V (63.2 V / 4.2 V = 23.6 dB ≈ rated 24 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: continuous 500 W/ch (8 Ω), 800 W/ch (4 Ω) (FTC 580 W/8 Ω). HFN measured 670 W/8 Ω and 1170 W/4 Ω at <1% THD, dynamic 691 W/1.39 kW/1.78 kW/902 W into 8/4/2/1 Ω (https://hifinews.com/content/rotel-michi-p5s5-prepower-amplifier-lab-report) – rated kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/en-gb/node/5847: 'Speaker impedance 4Ω minimum'; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: recommends 4 Ω nominal or higher",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/rotel-michi-p5s5-prepower-amplifier-lab-report: output impedance 0.016–0.075 Ω (20 Hz–20 kHz) – lower bound stored; rated DF 350 (1 kHz, 8 Ω) (https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf) → 8/350 = 0.023 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://rotel.com/en-gb/node/5847; https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf: gain unbalanced 28 dB (balanced 24 dB) – RCA value stored; cross-check √(500×8)=63.2 V / 2.6 V = 27.7 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/en-gb/node/5847: unbalanced 2.6 V",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/en-gb/node/5847",
+    "https://rotel.com/sites/default/files/product/manuals/s5%26m8_om_en.pdf",
+    "https://www.rotel.com/sites/default/files/product/infosheets/S5_Specification-English.pdf",
+    "https://hifinews.com/content/rotel-michi-p5s5-prepower-amplifier-lab-report"
+  ],
+  "notes": "Michi Class AB stereo power amplifier. Ports: inputs.0 RCA (unbalanced), inputs.1 XLR (balanced) – one pair each, selectable; outputs.0 speaker_out (dual binding posts per channel for bi-wiring). 12 V trigger in/out, RS232, network, IR not modelled; manual does not mention bridging. speaker_out gainDb/inputSensitivity are the RCA figures; XLR gain 24 dB rated. Rated: 500 W/8 Ω, 800 W/4 Ω continuous, THD <0.008%, IMD <0.03%, DF 350 (1 kHz, 8 Ω), S/N 120 dB IHF-A, 4 Ω minimum. HFN lab: S/N 92.8 dB A-wtd re 0 dBW, THD 0.0015% (1 W) … 0.0037% (500 W) at 1 kHz. Stereophile measured the S5 too (stereophile.com/content/rotel-michi-s5-power-amplifier-measurements) but the page failed to load (client error) – checker: confirm gain/Zout from it."
+}

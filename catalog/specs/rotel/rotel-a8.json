@@ -1,0 +1,207 @@
+{
+  "id": "rotel-a8",
+  "name": "A8",
+  "category": "integrated",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 60000,
+          "inputSensitivityVrms": 0.18,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 60000,
+          "inputSensitivityVrms": 0.18,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 60000,
+          "inputSensitivityVrms": 0.18,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 40000,
+          "gainDb": 37.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 30
+            },
+            {
+              "ohm": 4,
+              "watts": 40
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 38.7,
+          "inputSensitivityVrms": 0.18
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level 180 mV / 60k Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level input sensitivity 180 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://rotel.com/node/10902: input overload, line level 4 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level 180 mV / 60k Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level input sensitivity 180 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://rotel.com/node/10902: input overload, line level 4 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level 180 mV / 60k Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: line level input sensitivity 180 mV",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://rotel.com/node/10902: input overload, line level 4 V",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://rotel.com/node/10902: one Moving Magnet phono input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: 'Phono 2.5 mV / 40k Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "derived: phono sensitivity 2.5 mV vs line sensitivity 180 mV for the same rated output (https://rotel.com/node/10902) → 20·log10(180/2.5) = 37.1 dB phono-stage gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf: '30 W/Ch (8 Ω)', '40 W/Ch (4 Ω)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/10902: power rated into 4 Ω (no explicit minimum load stated; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf only warns about very low/reactive loads)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 80 (20 Hz–20 kHz, 8 Ω) (https://rotel.com/node/10902; https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf) → 8/80 = 0.1 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 30 W/8 Ω → √(30×8) = 15.49 Vrms; rated line sensitivity 0.18 V (https://rotel.com/node/10902) → 20·log10(15.49/0.18) = 38.7 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/10902: line level 180 mV",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://rotel.com/node/10902",
+    "https://rotel.com/sites/default/files/product/manuals/a8_om_en.pdf",
+    "https://rotel.com/sites/default/files/product/infosheets/A8_Specification-English.pdf"
+  ],
+  "notes": "Entry Class AB integrated (no DAC/digital inputs) with MM phono and Bluetooth (not modelled). Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 MM phono (40 kΩ – Rotel figure, not 47 kΩ). Outputs: speaker binding posts (one pair), outputs.1 front 3.5 mm headphone (mutes speakers; no specs published). No pre-out/sub out, no 12 V trigger. Rated: 30 W/8 Ω, 40 W/4 Ω, THD <0.03%, IMD <0.03%, DF 80, S/N line 90 dB (max vol)/102 dB (min vol), phono 80 dB, phono overload 50 mV, tone ±6 dB. No bench test found. FOR THE CHECKER: gain/phono gain derived from Rotel sensitivities (verify against any measurement); 4 Ω minimum inferred from the 4 Ω power rating."
+}
