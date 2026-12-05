@@ -1,0 +1,177 @@
+{
+  "id": "fezz-audio-olympia-dual-mono",
+  "name": "Olympia Dual Mono",
+  "category": "tube_amp_pp",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.7
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 8,
+          "outputImpedanceOhm": 0.27,
+          "gainDb": 32.1,
+          "inputSensitivityVrms": 0.7
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 29.1,
+          "inputSensitivityVrms": 0.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input impedance: 50 kΩ'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Input impedance: 50 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input sensitivity: 0.7 V'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Sensitivity: 0.7 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input impedance: 50 kΩ'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Input impedance: 50 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input sensitivity: 0.7 V'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Sensitivity: 0.7 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input impedance: 50 kΩ'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Input impedance: 50 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input sensitivity: 0.7 V'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Sensitivity: 0.7 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en: 'Nominal output: 2×100 W'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Rated output: 2× 100 W'; https://www.stereonet.com/news/fezz-audio-olympia-integrated-and-power-amplifiers-released: '2x100 W nominal output' – rated per channel; maker gives one figure for both 4 Ω and 8 Ω taps (no separate 4 Ω rating)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en: 'Optimal speaker impedance: 4 or 8 Ω', separate speaker sockets for 4 Ω and 8 Ω; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: '4 Ω / 8 Ω' – lowest load for this tap = its nominal (8 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: √(100·8)=28.28 Vrms at rated power / rated sensitivity 0.7 V → 20·log10(28.28/0.7) = 32.1 dB. Sensitivity rated once (not per tap); assumes it means full rated power from each tap → verify. Sources: https://highfidelity.pl/@main-1476&lang=en, https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input sensitivity: 0.7 V'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Sensitivity: 0.7 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.powerW": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en: 'Nominal output: 2×100 W'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Rated output: 2× 100 W'; https://www.stereonet.com/news/fezz-audio-olympia-integrated-and-power-amplifiers-released: '2x100 W nominal output' – rated per channel; maker gives one figure for both 4 Ω and 8 Ω taps (no separate 4 Ω rating)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.ratedMinImpedanceOhm": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en: 'Optimal speaker impedance: 4 or 8 Ω', separate speaker sockets for 4 Ω and 8 Ω; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: '4 Ω / 8 Ω' – lowest load for this tap = its nominal (4 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: √(100·4)=20.00 Vrms at rated power / rated sensitivity 0.7 V → 20·log10(20.00/0.7) = 29.1 dB. Sensitivity rated once (not per tap); assumes it means full rated power from each tap → verify. Sources: https://highfidelity.pl/@main-1476&lang=en, https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.inputSensitivityVrms": {
+      "source": "https://highfidelity.pl/@main-1476&lang=en (manufacturer spec list): 'Input sensitivity: 0.7 V'; https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier: 'Sensitivity: 0.7 V'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / rated damping factor '>30' = 0.27 Ω (https://highfidelity.pl/@main-1476&lang=en, https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier). DF is published only as a lower bound and without reference tap/load, so 0.27 Ω is an upper bound → verify",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://highfidelity.pl/@main-1476&lang=en",
+    "https://tmraudio.com/products/fezz-olympia-dual-mono-tube-integrated-amplifier",
+    "https://www.stereonet.com/news/fezz-audio-olympia-integrated-and-power-amplifiers-released",
+    "https://hifiverse.io/components/amplifiers/integrated/olympia-dual"
+  ],
+  "notes": "Olympia (EVO) dual-mono integrated, 8× KT88 (parallel push-pull, 2 pairs per channel) + 2× 12AX7 + 2× 12AU7. Ports: inputs.0–2 = 3× RCA line; 'Direct' RCA input (power-amp bypass) not modelled; no XLR input (XLR only as a future expansion-card option); separate 4 Ω and 8 Ω speaker taps (outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap); no headphone jack listed. Rated (highfidelity.pl spec list, tmraudio): 2×100 W, sensitivity 0.7 V, Zin 50 kΩ, damping factor >30, THD <0.1% below 100 W / <1% at full power, 16 Hz–80 kHz, 350 W idle / 700 W full power; S/N not published. No bench test found. Output impedance of 8 Ω tap derived from DF>30 as an upper bound (0.27 Ω); 4 Ω tap null. Gain derived per tap from rated sensitivity and power (32.1 dB / 29.1 dB), verify. Not to be confused with the Olympia Mono power amps (separate row). fezzaudio.com not fetchable."
+}

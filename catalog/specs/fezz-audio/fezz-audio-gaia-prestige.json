@@ -1,0 +1,108 @@
+{
+  "id": "fezz-audio-gaia-prestige",
+  "name": "Gaia Prestige",
+  "category": "preamp",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": 42
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": null,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gaia-prestige-bedienungsanleitung-eng.pdf: 'Vacuum tube phonostage', 1x RCA input, GAIN switch for MC",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gaia-prestige-bedienungsanleitung-eng.pdf: 'Gain MM/MC: 42 dB / 60 dB'; same on https://www.audiohum.com/gb/hi-fi/analog/phono-preamplifiers/fezz-gaia-prestige, https://baybloorradio.com/fezz-gaia-prestige/, https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-prestige, https://www.klappav.com.au/?p=52057",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gaia-prestige-bedienungsanleitung-eng.pdf: 'Vacuum tube phonostage', 1x RCA input, 'Press the GAIN switch ... if the turntable has an MC cartridge'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gaia-prestige-bedienungsanleitung-eng.pdf: 'Gain MM/MC: 42 dB / 60 dB'; same on https://www.audiohum.com/gb/hi-fi/analog/phono-preamplifiers/fezz-gaia-prestige, https://baybloorradio.com/fezz-gaia-prestige/, https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-prestige, https://www.klappav.com.au/?p=52057",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Fezz/Anleitungen/fezz-gaia-prestige-bedienungsanleitung-eng.pdf",
+    "https://www.audiohum.com/gb/hi-fi/analog/phono-preamplifiers/fezz-gaia-prestige",
+    "https://baybloorradio.com/fezz-gaia-prestige/",
+    "https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-prestige",
+    "https://www.klappav.com.au/?p=52057"
+  ],
+  "notes": "Gaia Prestige: vacuum-tube phono stage, 2× ECC82/12AU7, toroidal PSU, 15 W (manual) / 20 W (retailers). One RCA input with MM/MC GAIN switch, modelled as two phono_in ports (inputs.0 MM, inputs.1 MC, same jack); one RCA output; ground-lift switch. Rated: gain 42/60 dB, sensitivity MM 4 mV / MC 0.5 mV (manual and klappav print it as 'MM/MC 0,5 mV / 4 mV' – swapped; 4 mV×42 dB and 0.5 mV×60 dB both give the rated 'nominal output level 0,5 V', so audiohum/baybloor order is right), THD <0.2%, crosstalk >86/>80 dB, S/N >90/>86 dB. Nominal output 0.5 V is NOT a max output, so maxOutputVrms left null. Input impedance (MM and MC), input capacitance, output impedance and overload are not published anywhere found – inputImpedanceOhm null (do not assume 47 kΩ / 100 Ω like the solid-state Gaia). No bench test found; fezzaudio.com page not fetched. tmraudio.com's Gaia Prestige page wrongly shows the solid-state Gaia specs (53/60 dB, Burson V5i) – ignored."
+}

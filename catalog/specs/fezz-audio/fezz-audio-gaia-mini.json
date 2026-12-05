@@ -1,0 +1,109 @@
+{
+  "id": "fezz-audio-gaia-mini",
+  "name": "Gaia mini",
+  "category": "preamp",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 53
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.klappav.com.au/?p=48790: 'Model: Gaia mini MM / MC', 'Input impedance: MC: 100Ω, MM: 47kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.klappav.com.au/?p=48790: 'MM: 47kΩ'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mini-mm-mc (copy of fezzaudio.com/en/produkt/fezz-gaia-mini-evolution/), https://www.kronosav.com/products/fezz-gaia-mini-mm-mc-vacuum-tube-phono-stage, https://www.audiohum.com/de/hi-fi-anlagen/analog/phono-vorab/fezz-gaia-mini-mmmc",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "single gain figure published: https://www.klappav.com.au/?p=48790 'Wzmocnienie: 53dB'; https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mini-mm-mc 'Gain (dB): 53'; https://www.kronosav.com/products/fezz-gaia-mini-mm-mc-vacuum-tube-phono-stage, https://www.audiohum.com/de/hi-fi-anlagen/analog/phono-vorab/fezz-gaia-mini-mmmc '53 dB' – no MM/MC split given, stored for MM only",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.klappav.com.au/?p=48790: 'Model: Gaia mini MM / MC', 'Input impedance: MC: 100Ω, MM: 47kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.klappav.com.au/?p=48790: 'MC: 100Ω'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mini-mm-mc, https://www.kronosav.com/products/fezz-gaia-mini-mm-mc-vacuum-tube-phono-stage, https://www.audiohum.com/de/hi-fi-anlagen/analog/phono-vorab/fezz-gaia-mini-mmmc",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.klappav.com.au/?p=48790",
+    "https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mini-mm-mc",
+    "https://www.kronosav.com/products/fezz-gaia-mini-mm-mc-vacuum-tube-phono-stage",
+    "https://www.audiohum.com/de/hi-fi-anlagen/analog/phono-vorab/fezz-gaia-mini-mmmc",
+    "https://www.theaudiotailor.com.au/blogs/reviews/fezz-gaia-mini-mc-mm-phono-amplifier-review-a-bespoke-phono-preamp-masterpiece"
+  ],
+  "notes": "Gaia mini MM/MC (Evolution), solid-state, op-amp OPA2132 (klappav), stabilised EI-transformer PSU, 5 W. One RCA input with MM/MC selection, modelled as two phono_in ports (inputs.0 MM, inputs.1 MC, same jack); one RCA output. Rated: gain '53 dB' (one figure only – every source omits an MC-specific gain, so MC gainDb left null; the big Gaia is 53/60 dB), Zin 47 kΩ / 100 Ω, S/N 90 dB, crosstalk >91 dB, THD MM <0.15% / MC <0.008% (as published), 20 Hz–20 kHz. No input capacitance, output impedance or max output published; no bench test found. English manual PDF on avcomfort.ru and fezzaudio.com product page could not be fetched."
+}

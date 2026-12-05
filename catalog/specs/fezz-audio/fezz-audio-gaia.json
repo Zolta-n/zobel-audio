@@ -1,0 +1,109 @@
+{
+  "id": "fezz-audio-gaia",
+  "name": "Gaia",
+  "category": "preamp",
+  "manufacturer": "Fezz Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 53
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: MM/MC phono stage, one 'MC/MM source input' (RCA) with MM/MC selection",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: 'Input impedance MM/MC: 47k Ω / 100Ω'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mm-mc (copy of fezzaudio.com/en/produkt/fezz-gaia-evolution/) and https://tmraudio.com/products/fezz-audio-gaia-prestige-mm-mc-phono-stage",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: 'Gain MM/MC: 53dB / 60dB'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mm-mc and https://tmraudio.com/products/fezz-audio-gaia-prestige-mm-mc-phono-stage",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: MM/MC phono stage, one 'MC/MM source input' (RCA) with MM/MC selection",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: 'Input impedance MM/MC: 47k Ω / 100Ω'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mm-mc and https://tmraudio.com/products/fezz-audio-gaia-prestige-mm-mc-phono-stage",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf: 'Gain MM/MC: 53dB / 60dB'; same on https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mm-mc and https://tmraudio.com/products/fezz-audio-gaia-prestige-mm-mc-phono-stage",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://avcomfort.ru/uploads/instructions/audio/142571/GAIA-ENG-.pdf",
+    "https://www.hifiverse.io/components/vinyl/phonostages/fezz-gaia-mm-mc",
+    "https://tmraudio.com/products/fezz-audio-gaia-prestige-mm-mc-phono-stage",
+    "https://www.theaudiotailor.com.au/products/fezz-gaia-mc-mm-phono-amplifier"
+  ],
+  "notes": "Gaia MM/MC (Evolution line; manual: 'New version of Fezz Gaia MM/MC phono stage'), solid-state, Burson Audio Supreme V5i op-amp, toroidal PSU. One RCA input with MM/MC switch, modelled as two phono_in ports (inputs.0 = MM setting, inputs.1 = MC setting, same physical jack); one RCA output. Rated: gain 53/60 dB, Zin 47 kΩ / 100 Ω, S/N >92/>90 dB, crosstalk >95 dB, THD 'MM <0.15%, MC <0.008%' (as published – looks swapped), 20 Hz–20 kHz, 10 W. No input capacitance, output impedance or max output/overload published; no bench test found (Audio (PL) magazine test PDF audio.com.pl 3218 robots-blocked; fezzaudio.com product page not fetched). tmraudio.com's 'Gaia Prestige' URL actually lists these Gaia specs (retailer mix-up). Older MM-only 'Gaia MM' (53 dB, 47 kΩ, bigtv.ru manual) is a different product."
+}
