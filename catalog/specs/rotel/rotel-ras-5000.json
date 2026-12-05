@@ -1,0 +1,293 @@
+{
+  "id": "rotel-ras-5000",
+  "name": "RAS-5000",
+  "category": "integrated",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 0.78,
+          "maxInputVrms": 4.1
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 160
+            },
+            {
+              "ohm": 4,
+              "watts": 245
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.036,
+          "gainDb": 32.4,
+          "inputSensitivityVrms": 0.78
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 360,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 108.5,
+      "intrinsicJitterPs": 45,
+      "chipset": "ESS ES9028 (variant not stated)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: line input sensitivity/impedance 0.78 V / 46 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 0.78 V. Consistent with HFN-measured gain +32.4 dB (https://hifinews.com/content/rotel-ras-5000-lab-report): √(140×8)=33.47 V / 10^(32.4/20) = 0.80 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: line input overload 4.1 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'S/PDIF LPCM up to 24-bit/192 kHz'; 1× COAX + 1× OPTICAL per manual; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'PC-USB USB Audio Class 2.0, up to 384 kHz / 24-bit (driver required)', MQA/MQA Studio; no DSD listed; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'PC-USB USB Audio Class 2.0, up to 384 kHz / 24-bit (driver required)', MQA/MQA Studio; no DSD listed; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 'PC-USB USB Audio Class 2.0, up to 384 kHz / 24-bit (driver required)', MQA/MQA Studio; no DSD listed; https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: 'Power output (<1% THD, 8/4ohm) 160W / 245W' (dynamic 221/422/758/336 W into 8/4/2/1 Ω). Rated: 140 W/8 Ω continuous, 220 W/4 Ω maximum (https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: power rated into 4 Ω (220 W); rear label 'SPEAKER IMPEDANCE 8 OHMS NOMINAL'; HFN (https://hifinews.com/content/rotel-ras-5000-lab-report) measured dynamic power into 2 Ω (758 W) and 1 Ω (protection)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: 'Output imp. (20Hz-20kHz, Pre/Amp) … 0.024-0.036ohm' – worst case stored; rated DF 290 (https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf) → 8/290 = 0.028 Ω",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: overall gain +32.4 dB; agrees with rated 0.78 V for 140 W/8 Ω (derived 32.6 dB)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf: 0.78 V (rated, for 140 W/8 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: 'Output imp. (20Hz-20kHz, Pre/Amp) 212-360ohm' – worst case stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: 'A-wtd S/N ratio (DAC/Amp) 108.5dB / 92.8dB' (DAC measured at 2 V via pre out). Rated digital S/N 105 dB (https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf; https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: 'Digital jitter (48kHz/96kHz) 45psec / 37psec' – worst case stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://hifinews.com/content/rotel-ras-5000-lab-report: ES9028 DAC with external upsampling filter; Rotel only says 'premium ESS 32-bit' (https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.rotel.com/sites/default/files/product/infosheets/RAS-5000_Specification-Spanish.pdf",
+    "https://www.rotel.com/sites/default/files/product/manuals/ras5000_om_de.pdf",
+    "https://hifinews.com/content/rotel-ras-5000-lab-report",
+    "https://rotel.com/sites/default/files/download/Rotel%20Streaming%20Products%20Leaflet.pdf",
+    "https://www.audioadvisor.com/products/rotel-ras-5000-integrated-amplifier-black"
+  ],
+  "notes": "Class AB streaming integrated (Roon Ready, AirPlay 2, Google Cast, Spotify/TIDAL Connect, Bluetooth aptX HD/AAC, USB-drive playback, HDMI eARC – network/Bluetooth/HDMI/USB-host not modelled; no HDMI connector in engine enum). Ports: inputs.0 RCA line (Aux, the only analogue input), inputs.1 coax, inputs.2 optical (LPCM ≤24/192), inputs.3 PC-USB (UAC2 ≤24/384, MQA; no DSD listed). No phono, no XLR. Outputs: speaker_out (one pair, 8 Ω nominal label), outputs.1 PRE OUT (RCA assumed, volume/tone-controlled), outputs.2 SUB OUT (full-range summed mono; RCA assumed, no specs), outputs.3 front headphone ('stereo mini plug' per manual, no specs). Measured (HFN lab report): 160/245 W 8/4 Ω, gain +32.4 dB, Zout 0.024–0.036 Ω, pre-out Zout 212–360 Ω, DAC S/N 108.5 dB, jitter ≤45 ps, DAC distortion 0 dBFS 0.0015–0.019% (THD, not stored as THD+N), amp S/N 92.8 dB. Rated: 140 W/8 Ω continuous, 220 W/4 Ω max, THD/IMD <0.03%, DF 290, line S/N 103 dB, digital S/N 105 dB, tone ±10 dB. Specs from Spanish info sheet + German manual (English versions not fetched)."
+}

@@ -1,0 +1,257 @@
+{
+  "id": "rotel-michi-q5",
+  "name": "Michi Q5",
+  "category": "source",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.9
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.0006,
+      "chipset": "ESS ES9028PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Coaxial/Optical SPDIF LPCM up to 192 kHz, 24-bit' (1× coax, 1× optical per manual)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit (driver required on Windows)', DSD native up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit (driver required on Windows)', DSD native up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit (driver required on Windows)', DSD native up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'PC-USB USB Audio Class 2.0 up to 384 kHz, 32-bit (driver required on Windows)', DSD native up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz) → DSD256 = 11.3 MHz in the engine's notation",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Analog output unbalanced (RCA) 2.3 V / 100 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: unbalanced RCA output 2.3 V (level at 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Analog output balanced (XLR) 4.9 V / 4K ohms' (level at 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'CD OUT' coax + optical digital outputs, 44.1 kHz / 16-bit, CD playback only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Signal to noise ratio (IHF A-weighted) >115 dB' (lower bound; Rotel's separate 'Dynamic range >99 dB' is the CD/16-bit figure)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'THD+N <0.0006%' (CD, coax, optical, PC-USB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: ESS ES9028PRO 8-channel 32-bit/768 kHz DAC, 4 channels per side",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf",
+    "https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf",
+    "https://hifinews.com/content/rotel-michi-q5-cd-playerdac-lab-report"
+  ],
+  "notes": "Top-loading CD transport + DAC (ES9028PRO, 4 ch/side). Ports: inputs.0 coax, inputs.1 optical (both LPCM ≤24/192), inputs.2 PC-USB (UAC2 ≤32/384, DSD native ≤DSD256/11.2 MHz, DoP ≤5.6 MHz, MQA/MQA Studio – MQA not modelled). Outputs: outputs.0 RCA 2.3 V/100 Ω, outputs.1 XLR 4.9 V, outputs.2–3 CD OUT coax/optical (16/44.1, CD only). Network (IP control), RS232, 12 V trigger, ext. IR and USB service port not modelled. No headphone out, no analogue inputs. All values rated (Michi brochure 2025 + Spanish owner's manual – English manual q5_om_en.pdf permission-blocked). XLR output impedance published as '4K ohms' in both sources – implausible for a balanced source output (likely misprint), left null. Rated: IMD <0.002%, channel separation >104 dB @10 kHz, FR 20–20k +0/−0.1 dB. FOR THE CHECKER: HFN lab report (https://hifinews.com/content/rotel-michi-q5-cd-playerdac-lab-report) exists but could not be fetched (client_error) – use it for measured output levels, output impedance (esp. XLR), A-wtd S/N and THD."
+}

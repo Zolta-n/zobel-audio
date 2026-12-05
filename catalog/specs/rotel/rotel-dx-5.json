@@ -1,0 +1,273 @@
+{
+  "id": "rotel-dx-5",
+  "name": "DX-5",
+  "category": "integrated",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.68,
+          "maxInputVrms": 4.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 25
+            },
+            {
+              "ohm": 4,
+              "watts": 33
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.057,
+          "gainDb": 26.4,
+          "inputSensitivityVrms": 0.68
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: analog 'Input Sensitivity / Impedance 680 mV / 100k Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: analog input sensitivity 680 mV (Rotel sensitivity ratings unreliable vs HFN on other models – verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'Input Overload 4.2V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'SPDIF LPCM (up to 24-bit/192 kHz)'; 1× coaxial + 1× optical per manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'PC-USB USB Audio Class 2.0 (up to 32-bit / 384k Hz), driver installation required'; DSD up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'PC-USB USB Audio Class 2.0 (up to 32-bit / 384k Hz), driver installation required'; DSD up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'PC-USB USB Audio Class 2.0 (up to 32-bit / 384k Hz), driver installation required'; DSD up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'PC-USB USB Audio Class 2.0 (up to 32-bit / 384k Hz), driver installation required'; DSD up to 4X (11.2 MHz), DoP up to 2X (5.6 MHz) → DSD256 = 11.3 MHz in the engine's notation",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 'Continuous Power Output (non-FTC) 25 W/ch (8 Ω)', 'Maximum Power Output (non-FTC) 33 W/ch (4 Ω)' – 4 Ω figure is Rotel 'maximum', no continuous 4 Ω rating",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: power rated into 4 Ω; manual gives no explicit minimum, warns about extremely low-impedance loads",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 140 (20 Hz–20 kHz, 8 Ω) (https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf) → 8/140 = 0.057 Ω",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 25 W/8 Ω → √(25×8) = 14.14 Vrms; rated analog sensitivity 0.68 V (https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf) → 20·log10(14.14/0.68) = 26.4 dB (no bench test found; Rotel sensitivity ratings unreliable – verify)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/11146; https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf; https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf: 680 mV",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://rotel.com/node/11146: 'premium ESS ES9039Q2M DAC'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://rotel.com/node/11146",
+    "https://rotel.com/sites/default/files/product/manuals/dx5_om_en.pdf",
+    "https://rotel.com/sites/default/files/product/infosheets/Rotel_DX-5_Specification-English.pdf",
+    "https://www.ecoustics.com/products/rotel-dx-5/"
+  ],
+  "notes": "Compact (215 mm) Class AB integrated with ES9039Q2M DAC, Bluetooth aptX HD/AAC (not modelled) and HDMI ARC/CEC (no HDMI connector in engine enum – not modelled). Ports: inputs.0 RCA line (Aux), inputs.1 coax, inputs.2 optical (LPCM ≤24/192), inputs.3 PC-USB (UAC2 ≤32/384, DSD ≤DSD256, DoP ≤5.6 MHz). No phono. Outputs: speaker_out (one pair), outputs.1 SUB OUT (full-range summed L+R; RCA assumed, no level/impedance published), outputs.2 front 6.35 mm headphone (no specs). All values rated (rotel.com page, owner's manual, info sheet); no bench test found. Rated: 25 W/8 Ω continuous, 33 W/4 Ω maximum, FTC 25 W, THD/IMD <0.03%, S/N analog & digital >100 dB, digital FR 10 Hz–80 kHz ±2 dB, digital input sensitivity −10.3 dBFS."
+}

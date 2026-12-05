@@ -1,0 +1,487 @@
+{
+  "id": "rotel-ra-1572-mkii",
+  "name": "RA-1572MKII",
+  "category": "integrated",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.27,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.27,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.27,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.44,
+          "maxInputVrms": 5.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 42.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 120
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.027,
+          "gainDb": 41.2,
+          "inputSensitivityVrms": 0.27
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Texas Instruments 32-bit/384 kHz (part not named)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs XLR 440 mV / 100k Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: XLR line input sensitivity 440 mV (doubtful, see RCA)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload XLR 5.5 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Phono Input (MM)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Phono (MM) 2.1 mV / 47k Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: phono sensitivity 2.1 mV vs RCA line sensitivity 270 mV for the same output (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) → 20·log10(270/2.1) = 42.2 dB phono-stage gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.5.formats": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'PC-USB … USB Audio Class 2.0 (up to 32-bit/384 kHz), driver installation required' (Class 1.0 up to 24/96), MQA/MQA Studio to 24/384; no DSD listed; 1× PC-USB (USB-B) per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'PC-USB … USB Audio Class 2.0 (up to 32-bit/384 kHz), driver installation required' (Class 1.0 up to 24/96), MQA/MQA Studio to 24/384; no DSD listed; 1× PC-USB (USB-B) per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'PC-USB … USB Audio Class 2.0 (up to 32-bit/384 kHz), driver installation required' (Class 1.0 up to 24/96), MQA/MQA Studio to 24/384; no DSD listed; 1× PC-USB (USB-B) per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Continuous Power Output 120 watts/ch (8 ohms)', 'Maximum Power Output 200 watts/ch (4 ohms)' – the 4 Ω figure is Rotel's 'maximum' (non-FTC) rating; rotel.com also gives FTC 135 W/ch into 4 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: power rated into 4 Ω; Rotel RA-15xx MKII manuals allow 4 Ω with one speaker pair, 8 Ω+ with A+B together (pattern from RA-1592MKII/RA-6000 manuals, not checked in the RA-1572MKII manual)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 300 (20 Hz–20 kHz, 8 Ω) (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) → 8/300 = 0.027 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 120 W/8 Ω → √(120×8) = 30.98 Vrms; rated RCA sensitivity 0.27 V (https://rotel.com/node/6243) → 20·log10(30.98/0.27) = 41.2 dB. No bench test reachable (SoundStage! measurements id=2536 blocked). Rotel sensitivities look unreliable (RA-6000: rated 340 mV implies 41.4 dB, Stereophile measured 27.8 dB RCA) – likely too high",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line 270 mV (doubtful, see gain)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Preamp Output 1.5 V / 470 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://rotel.com/node/6243: 'Texas Instruments premium 32-bit/384kHz' DAC",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://rotel.com/node/6243",
+    "https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf",
+    "https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
+    "https://soundandvision.com/node/121203"
+  ],
+  "notes": "Class AB integrated with MM phono, TI DAC, Bluetooth (aptX/AAC) and MQA – rated data only. Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 XLR balanced line, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 optical, inputs.9 PC-USB (UAC2 ≤32/384, no DSD) – counts from SoundStage! Hi-Fi review (3 RCA, 1 XLR pair, 2 coax, 2 optical). Front USB-A (iOS), Ethernet, RS232, triggers not modelled. Outputs: speaker_out (A/B pairs), outputs.1 RCA pre-out (rated 1.5 V level / 470 Ω; level is nominal, maxOutputVrms null), outputs.2–3 two mono RCA sub outs (no specs), outputs.4 front 3.5 mm headphone (no specs). Rated: 120 W/8 Ω continuous, 200 W/4 Ω maximum, FTC 135 W/4 Ω, THD <0.018%, IMD <0.03%, DF 300, S/N line/digital/phono 100/100/80 dB, phono overload 32 mV. FOR THE CHECKER: SoundStage! (NRC) measurements https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2536:rotel-ra-1572mkii-integrated-amplifier-dac-measurements&catid=97:amplifier-measurements&Itemid=154 were blocked (permission timeout) – use them to replace derived gain/Zout/phono gain. Sound & Vision specs page has no bench data."
+}

@@ -1,0 +1,284 @@
+{
+  "id": "rotel-s14",
+  "name": "S14",
+  "category": "integrated",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.2,
+          "maxInputVrms": 4.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 42.0,
+          "inputSensitivityVrms": 0.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS Sabre 32-bit (part not named)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Line Level Inputs 200 mV / 47k ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: line input sensitivity 200 mV (Rotel sensitivity ratings have measured far off on other models – doubtful)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: input overload line 4.5 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Digital Inputs SPDIF LPCM (up to 192k Hz/24 bit)'; 1× COAX + 1× OPTICAL per https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf and https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'PC-USB USB Audio Class 2.0 (up to 384k Hz/24 bit)', driver required; MQA/MQA Studio to 24/384; no DSD listed",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'PC-USB USB Audio Class 2.0 (up to 384k Hz/24 bit)', driver required; MQA/MQA Studio to 24/384; no DSD listed",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'PC-USB USB Audio Class 2.0 (up to 384k Hz/24 bit)', driver required; MQA/MQA Studio to 24/384; no DSD listed",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: 'Continuous Power Output 80 watts/ch, 8 ohms', 'Maximum Power Output 150 watts/ch, 4 ohms' – 4 Ω is Rotel's 'maximum' rating",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: power rated into 4 Ω; the manual gives no explicit minimum impedance",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 400 (20 Hz–20 kHz, 8 Ω) (https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf) → 8/400 = 0.02 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 80 W/8 Ω → √(80×8) = 25.30 Vrms; rated line sensitivity 0.2 V (https://www.rotel.com/product/s14) → 20·log10(25.30/0.2) = 42.0 dB. No bench test found; Rotel sensitivity ratings overstate gain by ~13 dB on the measured RA-6000 – likely too high",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/product/s14; https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf: line 200 mV (doubtful)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/ROTS14/ROTS14_Product Info Sheet.pdf: 'ESS 32-bit Sabre' DAC; https://www.rotel.com/product/s14: 'ESS premium 32-bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.rotel.com/product/s14",
+    "https://rotel.com/sites/default/files/product/manuals/S14_om_en.pdf",
+    "https://soundstagesimplifi.com/index.php/equipment-reviews/233-rotel-s14-streaming-integrated-amplifier",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/ROTS14/ROTS14_Product Info Sheet.pdf"
+  ],
+  "notes": "Class AB streaming integrated (Wi-Fi/Ethernet, Roon Ready, AirPlay 2, Google Cast, Spotify Connect, Tidal/Qobuz, Bluetooth aptX HD/AAC – streaming not modelled), ESS Sabre DAC, no phono, no balanced in. Rated data only; no bench test found (SoundStage! Simplifi review has no measurements). Ports: inputs.0 RCA AUX line, inputs.1 coax, inputs.2 optical, inputs.3 PC-USB (UAC2 ≤24/384). Rear USB-A (flash drive) not modelled. Outputs: speaker_out (one pair of posts), outputs.1 RCA PRE OUT (no specs), outputs.2 SUB OUT (mono summed, RCA per SoundStage!, no specs), outputs.3 front 3.5 mm headphone (no specs; mutes speakers/pre/sub). Rated: 80 W/8 Ω continuous, 150 W/4 Ω maximum, THD <0.04%, IMD <0.03%, DF 400, S/N line 100 dB / digital 98 dB, tone ±10 dB. Digital input 'sensitivity' printed as −20 dBFS (sic)."
+}

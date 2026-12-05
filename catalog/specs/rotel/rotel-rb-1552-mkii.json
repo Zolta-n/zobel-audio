@@ -1,0 +1,117 @@
+{
+  "id": "rotel-rb-1552-mkii",
+  "name": "RB-1552MKII",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": 1.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 130
+            },
+            {
+              "ohm": 4,
+              "watts": 185
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.018,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 1.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): 'Input Impedance/Sensitivity Unbalanced 12k Ohms / 1.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): unbalanced sensitivity 1.5 V – consistent with rated gain 26.5 dB (√(130×8) = 32.25 V / 10^(26.5/20) = 1.53 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): 'Balanced 100k Ohms / 2.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): balanced sensitivity 2.5 V – consistent with rated gain 22.5 dB (32.25/10^(22.5/20) = 2.42 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf: 'Continuous Power Output 130 watts/ch (20–20k Hz, <0.03%, 8 ohms)'; 185 W/ch (4 Ω) only on https://www.rotel.com/node/461, unlabelled (no continuous/maximum or THD condition)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): 'Speaker Impedance 4 ohms minimum'; manual: designed for 8–4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 450 (20 Hz–20 kHz, 8 Ω) (https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual)) → 8/450 = 0.018 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf: 'Gain Unbalanced 26.5 dB, Balanced 22.5 dB' – RCA value stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.rotel.com/node/461; https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf; https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf (owner's manual): unbalanced 1.5 V for rated output",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rotel.com/node/461",
+    "https://rotel.com/sites/default/files/product/infosheets/RB-1552MKII_Specification-English.pdf",
+    "https://www.digitalcinema.com.au/media/digitalcinema/product-manual/ROTEL-RB-1552-MK-II-stero-powe-amplifier/ROTEL-RB-1552-MK-II-stero-powe-amplifier-manual.pdf",
+    "https://audioadvisor.com/content/pdf/Rotel_RB_1552_MkII_Info_Sheet.pdf"
+  ],
+  "notes": "Class AB stereo power amp, rated data only (no bench test found; enjoythemusic/HFN reviews are of the 2009 RB-1552 Mk I). Ports: inputs.0 RCA, inputs.1 XLR (rear toggle selects RCA or XLR; don't connect both), outputs.0 speaker_out (one pair of binding posts per channel). 12 V trigger in/out not modelled; no line loop-through. Rated: 130 W/8 Ω continuous (20–20 kHz, <0.03% THD), 185 W/4 Ω (rotel.com only, unlabelled), THD/IMD <0.03%, DF 450, S/N 120 dB, response 10 Hz–100 kHz ±0.5 dB, gain 26.5 dB RCA / 22.5 dB XLR (self-consistent with the 1.5/2.5 V sensitivities). RCA input impedance only 12 kΩ."
+}

@@ -1,0 +1,198 @@
+{
+  "id": "rotel-dt-6000",
+  "name": "DT-6000",
+  "category": "source",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 10,
+          "maxOutputVrms": 2.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1800,
+          "maxOutputVrms": 4.2
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028PRO",
+      "dynamicRangeDb": 110.0,
+      "thdPlusNPct": 0.0012,
+      "intrinsicJitterPs": 250
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://rotel.com/node/10563: coax/optical 'LPCM (Up to 24-bit/192kHz)'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–192 kHz, 16/24-bit; one coax + one optical (front DIGITAL button toggles coax/optical, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://rotel.com/node/10563: PC-USB 'USB Audio Class 2.0 (up to 32-bit/384kHz)', DSD up to 11.2M + DoP, MQA/MQA Studio up to 24/384; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–384 kHz, 16/24/32-bit, DSD64/128/256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://rotel.com/node/10563: PC-USB 'USB Audio Class 2.0 (up to 32-bit/384kHz)', DSD up to 11.2M + DoP, MQA/MQA Studio up to 24/384; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–384 kHz, 16/24/32-bit, DSD64/128/256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://rotel.com/node/10563: PC-USB 'USB Audio Class 2.0 (up to 32-bit/384kHz)', DSD up to 11.2M + DoP, MQA/MQA Studio up to 24/384; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–384 kHz, 16/24/32-bit, DSD64/128/256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://rotel.com/node/10563: PC-USB 'USB Audio Class 2.0 (up to 32-bit/384kHz)', DSD up to 11.2M + DoP, MQA/MQA Studio up to 24/384; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: 44.1–384 kHz, 16/24/32-bit, DSD64/128/256 → DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://rotel.com/node/10563: 'Unbalanced (RCA): 10Ω'; https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf same. Not measured – HFN measured ~1.8 kΩ on the XLR output vs rated 20 Ω (https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report), so the RCA rating is doubtful",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report: '4.2V balanced (2.1V unbalanced) maximum output'; rated 2.1 V (https://rotel.com/node/10563, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report: 'Maximum output level / Impedance 4.2Vrms / 1.7-1.9kohm (XLR)', text '~1.8kohm source impedance'; rated 20 Ω (https://rotel.com/node/10563, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf) – large disagreement, measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report: 4.2 Vrms (XLR) at 0 dBFS; rated 4.3 V (https://rotel.com/node/10563, https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://rotel.com/node/10563: 8-channel ESS Sabre ES9028PRO ('ESS 32-Bit/768kHz DAC'); https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report: A-wtd S/N 111.9 dB (CD) / 110.0 dB (USB) – worse (USB) value stored as dynamic-range proxy; rated S/N >115 dB, dynamic range >99 dB (https://rotel.com/node/10563)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf: THD+N <0.0007% (optical/coax), <0.0012% (CD/PC-USB) – worse value stored; https://rotel.com/node/10563 same. HFN measured THD 0.00013% (1 kHz, 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report: jitter 119 ps (CD) / 250 ps (USB), 48 kHz – worse value stored",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/node/10563",
+    "https://hifinews.com/content/rotel-dt-6000ra-6000-cd-playeramplifier-lab-report",
+    "https://rotel.com/sites/default/files/product/manuals/dt6000_om_fr.pdf",
+    "https://www.rotel.com/sites/default/files/product/infosheets/DT6000_Specification_Spanish.pdf"
+  ],
+  "notes": "Diamond Series CD player/transport with DAC (ES9028PRO). Ports per owner's manual: inputs.0 coax, inputs.1 optical (one each; counts inferred from the single coax/optical toggle), inputs.2 PC-USB (UAC2 ≤32/384, DSD256/DoP, MQA); outputs.0 RCA, outputs.1 XLR (manual: do not use RCA and XLR at the same time). No digital output, no headphone. Rear USB (power/updates), RS232, 12 V trigger, EXT REM not modelled. Rated: 2.1 V RCA / 4.3 V XLR, Zout 10 Ω / 20 Ω, THD+N <0.0007% (S/PDIF) / <0.0012% (CD/USB), S/N >115 dB, DR >99 dB, FR 20 Hz–20 kHz +0/−0.15 dB. HFN lab (DT-6000/RA-6000): 4.2 V XLR / 2.1 V unbalanced, output phase-inverting, Zout 1.7–1.9 kΩ (XLR), S/N 111.9 (CD)/110.0 (USB) dB, THD 0.00013% 1 kHz 0 dBFS, jitter 119/250 ps, minimum-phase filter. FOR THE CHECKER: XLR Zout stored as HFN's ~1.8 kΩ (rated 20 Ω) – verify; RCA Zout stays rated 10 Ω (verify, not measured). Lineup: audioadvisor marks DT-6000 no longer available."
+}

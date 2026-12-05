@@ -1,0 +1,117 @@
+{
+  "id": "rotel-rb-1582-mkii",
+  "name": "RB-1582 MkII",
+  "category": "power_amp",
+  "manufacturer": "Rotel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": 1.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 3.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 323
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 1.9
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/186: 'Input Impedance Line Level Inputs (RCA): 12k Ω'; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/186: 'Input Sensitivity Line Level Inputs (RCA): 1.9 V' (for rated 200 W/8 Ω); https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same; consistent with rated RCA gain 26.5 dB (40 V/1.9 V)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://rotel.com/node/186: 'Input Impedance Line Level Inputs (XLR): 100k Ω'; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/186: 'Input Sensitivity Line Level Inputs (XLR): 3.0 V'; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same; consistent with rated XLR gain 22.5 dB (40 V/3.0 V = 22.5 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://rotel.com/node/186: 'Power Output 200 W/Ch (8 Ω), 323 W/Ch (4 Ω)', THD <0.03% 20 Hz–20 kHz; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf and https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same. https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ bench: 217.78 W/8 Ω both channels driven, 403.80 W/4 Ω one channel driven (not stored – 4 Ω figure is single-channel)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://rotel.com/node/186: 'Speaker Impedance 4 Ω minimum'; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf, https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 800 (20 Hz–20 kHz, 8 Ω) (https://rotel.com/node/186; https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf) → 8/800 = 0.01 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://rotel.com/node/186: 'Gain RCA: 26.5 dB, XLR: 22.5 dB' (RCA figure stored; matches 20·log10(40 V/1.9 V) = 26.5 dB for 200 W/8 Ω); https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf, https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/ same. Not bench-verified",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://rotel.com/node/186: RCA input sensitivity 1.9 V (XLR 3.0 V) for rated output",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://rotel.com/node/186",
+    "https://rotel.com/sites/default/files/product/infosheets/RB-1582MKII_Specification-Spanish.pdf",
+    "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/rotel-rb-1582-mkii-stereo-amplifier/",
+    "https://www.rotel.com/sites/default/files/product/infosheets/RB1582_InfoSheet.pdf"
+  ],
+  "notes": "Class AB stereo power amplifier (toroidal transformer). Ports: inputs.0 RCA, inputs.1 XLR (one stereo pair each; Rotel page: 'both balanced XLR and unbalanced RCA'); outputs.0 speaker_out (stereo). 12 V trigger in not modelled; bridging/loop-through outputs not mentioned. speaker_out gainDb/inputSensitivityVrms are the RCA figures; XLR: 22.5 dB / 3.0 V. Rated: 200 W/8 Ω, 323 W/4 Ω, THD <0.03%, IMD <0.03%, DF 800, S/N 116 dB IHF-A, FR 10 Hz–100 kHz ±0.5 dB. Rotel's published gain and sensitivity agree with each other (unlike Rotel integrateds/Michi where HFN found large deviations). Only bench data found: HomeTheaterHifi power test (217.78 W/8 Ω 2ch, 403.80 W/4 Ω 1ch). The original RB-1582 (Mk I) info sheet (rotel.com RB1582_InfoSheet.pdf) gives DF 1000 and FR 15 Hz–100 kHz ±1 dB – not used for this MkII record."
+}
