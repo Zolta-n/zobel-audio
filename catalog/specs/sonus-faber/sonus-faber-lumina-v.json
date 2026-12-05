@@ -1,0 +1,55 @@
+{
+  "id": "sonus-faber-lumina-v",
+  "name": "Lumina V",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-v/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://www.audioadvice.com/sonus-faber-lumina-v-floorstanding-speaker-pair (\"4 ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-v/tech-specs (\"Sensitivity 89 dB SPL (2.83V/1m)\"); same in https://www.audioadvice.com/sonus-faber-lumina-v-floorstanding-speaker-pair (\"89dB SPL (2.83V/1m)\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of Suggested amplifier power \"50W – 300W, undistorted signal\" (https://www.sonusfaber.com/en/products/lumina-v/tech-specs; same in https://www.audioadvice.com/sonus-faber-lumina-v-floorstanding-speaker-pair)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.sonusfaber.com/en/products/lumina-v/tech-specs",
+    "https://www.audioadvice.com/sonus-faber-lumina-v-floorstanding-speaker-pair",
+    "https://www.hifiverse.io/components/loudspeakers/floorstanding/lumina-v"
+  ],
+  "notes": "Lumina V (3-way floorstander). Values rated (Sonus faber tech specs, 2.83V/1m reference – no conversion), corroborated by Audio Advice. Minimum impedance not published and no measurement found (Hi-Fi News measured only the Lumina V Amator, a different model). hifiverse spec table mislabels 89 dB as 1W/1m. Frequency response 38 Hz – 24 kHz."
+}

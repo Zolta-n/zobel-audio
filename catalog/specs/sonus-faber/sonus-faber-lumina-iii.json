@@ -1,0 +1,53 @@
+{
+  "id": "sonus-faber-lumina-iii",
+  "name": "Lumina III",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-iii/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-specifications (\"Nominal impedance: 4 ohms\") and https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-measurements (impedance \"remains between 4 ohms and 8 ohms in the midrange\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Stereophile measurements (https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-measurements): \"minimum values of 3.3 ohms at 123Hz and 3 ohms between 450Hz and 560Hz\" – lower value stored; maker publishes no minimum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Stereophile measurements (https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-measurements): \"My estimate was even higher, at 91dB(B)/2.83V/m\"; rated \"89 dB SPL (2.83V/1m)\" (https://www.sonusfaber.com/en/products/lumina-iii/tech-specs; Stereophile spec sidebar https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-specifications \"Sensitivity: 89dB/2.83/m\") – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of \"Recommended power amplifier 50W – 250W, undistorted signal\" (https://www.sonusfaber.com/en/products/lumina-iii/tech-specs; Stereophile spec sidebar https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-specifications lists it as \"Power handling: 50–250W\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-measurements",
+    "https://stereophile.com/content/sonus-faber-lumina-iii-loudspeaker-specifications",
+    "https://www.sonusfaber.com/en/products/lumina-iii/tech-specs"
+  ],
+  "notes": "Lumina III 3-way floorstander (29 mm DAD tweeter, 150 mm mid, 2×150 mm woofers). Stereophile measured 91 dB(B)/2.83 V/m vs rated 89 dB – measured kept. Measured minimum 3 Ω (450–560 Hz) and 3.3 Ω at 123 Hz; Stereophile notes EPDR down to 1.25 Ω at 111 Hz and recommends amps comfortable with 4 Ω loads. Power handling = top of rated amp range 50–250 W (estimated_typical)."
+}

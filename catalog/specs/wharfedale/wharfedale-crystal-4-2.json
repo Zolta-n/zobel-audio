@@ -1,0 +1,54 @@
+{
+  "id": "wharfedale-crystal-4-2",
+  "name": "Crystal 4.2",
+  "category": "speaker",
+  "manufacturer": "Wharfedale",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.4,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/crystal4-2/ (\"Nominal impedance 80Ω Compatible\" – evident typo for 8Ω); https://www.hifiverse.io/components/loudspeakers/bookshelf/vrystal-4-2 (\"Nominal impedance is 8 ohms compatible\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.wharfedale.co.uk/crystal4-2/ (\"Minimum impedance 4.4Ω\"); same in https://www.hifiverse.io/components/loudspeakers/bookshelf/vrystal-4-2 (\"minimum impedance 4.4 ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.wharfedale.co.uk/crystal4-2/ (\"Sensitivity (2.83V @ 1m) 88dB\"); same in https://www.hifiverse.io/components/loudspeakers/bookshelf/vrystal-4-2 (\"Sensitivity is 88 dB (2.83 V/1 m)\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Wharfedale publishes no power handling; upper end of Recommended amplifier power \"20 - 100W\" (https://www.wharfedale.co.uk/crystal4-2/; same in https://www.hifiverse.io/components/loudspeakers/bookshelf/vrystal-4-2)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.wharfedale.co.uk/crystal4-2/",
+    "https://www.hifiverse.io/components/loudspeakers/bookshelf/vrystal-4-2"
+  ],
+  "notes": "Crystal 4.2 (2-way standmount). All values rated (Wharfedale spec table, 2.83V/1m reference – no conversion). Wharfedale page prints nominal as '80Ω Compatible' – typo, 8 Ω per hifiverse and Crystal 4.1/4.3 pages. hifiverse spec table mislabels 88 dB as 1W/1m; its text and Wharfedale say 2.83V/1m. No bench measurements found. Peak SPL 96 dB."
+}

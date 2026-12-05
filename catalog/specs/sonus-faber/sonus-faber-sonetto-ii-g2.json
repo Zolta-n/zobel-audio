@@ -1,0 +1,56 @@
+{
+  "id": "sonus-faber-sonetto-ii-g2",
+  "name": "Sonetto II G2",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86.8,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/sonetto-ii/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://www.ecoustics.com/products/sonus-faber-sonetto-g2/ (\"Nominal Impedance 4 ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner measurement (https://erinsaudiocorner.com/loudspeakers/sonus_faber_sonetto_ii_g2/) as reduced by spinorama.org (https://www.spinorama.org/speakers/Sonus%20Faber%20Sonetto%20II%20G2/ErinsAudioCorner/index_eac.html): \"86.8 dB\" \"avg. 300Hz-3kHz for 2.83V measured at 1m\"; rated \"87 dB SPL (2.83 V/1m)\" (https://www.sonusfaber.com/en/products/sonetto-ii/tech-specs)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of Recommended power amplifier \"30 W - 200 W\" (https://www.sonusfaber.com/en/products/sonetto-ii/tech-specs; same in https://www.ecoustics.com/products/sonus-faber-sonetto-g2/: \"30 – 200 watts\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.sonusfaber.com/en/products/sonetto-ii/tech-specs",
+    "https://www.sonusfaber.com/en/products/sonetto-ii",
+    "https://www.ecoustics.com/products/sonus-faber-sonetto-g2/",
+    "https://erinsaudiocorner.com/loudspeakers/sonus_faber_sonetto_ii_g2/",
+    "https://www.spinorama.org/speakers/Sonus%20Faber%20Sonetto%20II%20G2/ErinsAudioCorner/index_eac.html"
+  ],
+  "notes": "Sonetto II G2 (2024 G2 generation, 2-way standmount). Rated values from the Sonus faber G2 tech-specs page (2.83 V/1m reference – no conversion), corroborated by eCoustics G2 spec table. Sonus faber publishes no minimum impedance or power handling; power handling = top of recommended amp range. Sensitivity measured 86.8 dB/2.83V/1m (Erin's Audio Corner data via spinorama, 300 Hz–3 kHz avg); rated 87 dB. Erin's impedance curve exists only as an image – min impedance not extracted."
+}

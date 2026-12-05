@@ -1,0 +1,56 @@
+{
+  "id": "sonus-faber-lumina-ii",
+  "name": "Lumina II",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Manufacturer spec quoted in https://erinsaudiocorner.com/loudspeakers/sonus_faber_lumina_ii/ (\"4 ohm\"); same in https://audiot.co.uk/p-29715-sonus-faber-lumina-ii-standmount-speakers-audio-t.aspx (\"4Ω\") and https://hifiplus.com/articles/sonus-faber-lumina-ii-stand-mount-loudspeaker/3/ (\"Impedance: 4 Ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Manufacturer spec quoted in https://erinsaudiocorner.com/loudspeakers/sonus_faber_lumina_ii/ (\"86dB SPL (2.83V/1m)\"); same in https://audiot.co.uk/p-29715-sonus-faber-lumina-ii-standmount-speakers-audio-t.aspx (\"86dB SPL (2.83V/1m)\") and https://hifiplus.com/articles/sonus-faber-lumina-ii-stand-mount-loudspeaker/3/ (\"86dB/2.83V/1m\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of Suggested amplifier power \"30W – 150W undistorted signal\" (https://erinsaudiocorner.com/loudspeakers/sonus_faber_lumina_ii/; same in https://audiot.co.uk/p-29715-sonus-faber-lumina-ii-standmount-speakers-audio-t.aspx \"30–150W per channel\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/sonus_faber_lumina_ii/",
+    "https://audiot.co.uk/p-29715-sonus-faber-lumina-ii-standmount-speakers-audio-t.aspx",
+    "https://hifiplus.com/articles/sonus-faber-lumina-ii-stand-mount-loudspeaker/3/",
+    "https://www.spinorama.org/speakers/Sonus%20Faber%20Lumina%20II/ErinsAudioCorner/index_eac.html"
+  ],
+  "notes": "Lumina II (2-way standmount). Values rated (Sonus faber specs as quoted by Erin's Audio Corner, Audio T, hi-fi+; 2.83V/1m reference – no conversion). sonusfaber.com Lumina II tech-specs page could not be fetched this run. Erin's Audio Corner measured the speaker (impedance graph, compression to 102 dB @1m) but no numeric min impedance or measured sensitivity is stated in text – minImpedanceOhm left null."
+}

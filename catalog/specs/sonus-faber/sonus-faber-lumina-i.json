@@ -1,0 +1,55 @@
+{
+  "id": "sonus-faber-lumina-i",
+  "name": "Lumina I",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 84,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-i/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://audiot.co.uk/p-29499-sonus-faber-lumina-i-standmount-speakers-audio-t.aspx (\"Nominal impedance: 4Ω\") and https://audioholics.com/tower-speaker-reviews/sonus-faber-lumina (\"Nominal Impedance: 4 ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.sonusfaber.com/en/products/lumina-i/tech-specs (\"Sensitivity 84 db SPL (2.83V/1 m)\"); same in https://audiot.co.uk/p-29499-sonus-faber-lumina-i-standmount-speakers-audio-t.aspx (\"84dB SPL (2.83V/1m)\") and https://audioholics.com/tower-speaker-reviews/sonus-faber-lumina",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of Suggested amplifier power \"30W - 100W, undistorted signal\" (https://www.sonusfaber.com/en/products/lumina-i/tech-specs; same in https://audiot.co.uk/p-29499-sonus-faber-lumina-i-standmount-speakers-audio-t.aspx \"30–100W\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.sonusfaber.com/en/products/lumina-i/tech-specs",
+    "https://audiot.co.uk/p-29499-sonus-faber-lumina-i-standmount-speakers-audio-t.aspx",
+    "https://audioholics.com/tower-speaker-reviews/sonus-faber-lumina"
+  ],
+  "notes": "Lumina I (2-way standmount). Values rated (Sonus faber tech specs, 2.83V/1m reference – no conversion), corroborated by Audio T and Audioholics preview (manufacturer specs only, no measurements). Minimum impedance not published, no bench data found. Frequency response 65 Hz – 24 kHz."
+}

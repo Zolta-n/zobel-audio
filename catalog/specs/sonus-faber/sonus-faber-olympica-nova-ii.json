@@ -1,0 +1,53 @@
+{
+  "id": "sonus-faber-olympica-nova-ii",
+  "name": "Olympica Nova II",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.5,
+          "sensitivityDb_2_83V_1m": 86.5,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/olympica-nova-ii/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://www.worldwidestereo.com/products/sonus-faber-olympica-nova-ii-floorstanding-speakers-pair-walnut; Australian HiFi/Newport Test Labs (https://distributors.sonusfaber.com/wp-content/uploads/2020/06/AustralianHiFi_review_OlyNovaII_May2020_AU.pdf) \"most definitely nominally a 4Ω design\"",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Australian HiFi review, Newport Test Labs lab report (https://distributors.sonusfaber.com/wp-content/uploads/2020/06/AustralianHiFi_review_OlyNovaII_May2020_AU.pdf): impedance \"mostly hovers between 4Ω and 8Ω, with a very sharp dip at the port's resonant frequency to just 3.5Ω\"; maker publishes no minimum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Australian HiFi review, Newport Test Labs (https://distributors.sonusfaber.com/wp-content/uploads/2020/06/AustralianHiFi_review_OlyNovaII_May2020_AU.pdf): \"measured the sensitivity of the Sonus faber Olympica Nova II as 86.5dBSPL at one metre for a 2.83Veq input\"; rated \"88 db SPL (2.83V/1 m)\" (https://www.sonusfaber.com/en/products/olympica-nova-ii/tech-specs; https://www.worldwidestereo.com/products/sonus-faber-olympica-nova-ii-floorstanding-speakers-pair-walnut) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of recommended power amplifier \"50W - 250W, undistorted signal\" (https://www.sonusfaber.com/en/products/olympica-nova-ii/tech-specs; same in https://www.worldwidestereo.com/products/sonus-faber-olympica-nova-ii-floorstanding-speakers-pair-walnut)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://distributors.sonusfaber.com/wp-content/uploads/2020/06/AustralianHiFi_review_OlyNovaII_May2020_AU.pdf",
+    "https://www.sonusfaber.com/en/products/olympica-nova-ii/tech-specs",
+    "https://www.worldwidestereo.com/products/sonus-faber-olympica-nova-ii-floorstanding-speakers-pair-walnut"
+  ],
+  "notes": "Olympica Nova II 3-way floorstander. Bench data from Newport Test Labs (Australian HiFi, May 2020, distributor-hosted PDF): 86.5 dB/2.83 V/1 m vs rated 88 dB – measured kept; min 3.5 Ω sharp dip at port resonance (frequency not stated in text). No Stereophile/HFN/SoundStage! measurement found. Power handling = top of rated amp range 50–250 W (estimated_typical)."
+}

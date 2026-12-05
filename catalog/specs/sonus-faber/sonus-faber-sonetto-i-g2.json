@@ -1,0 +1,55 @@
+{
+  "id": "sonus-faber-sonetto-i-g2",
+  "name": "Sonetto I G2",
+  "category": "speaker",
+  "manufacturer": "Sonus faber",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sonusfaber.com/en/products/sonetto-i/tech-specs (\"Nominal impedance 4 Ohm\"); same in https://www.ecoustics.com/products/sonus-faber-sonetto-g2/ (\"Nominal Impedance 4 ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.sonusfaber.com/en/products/sonetto-i/tech-specs (\"Sensitivity 86 dB SPL (2.83 V/1m)\"); same in https://www.ecoustics.com/products/sonus-faber-sonetto-g2/ (\"Sensitivity @2V83 86 dB\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Sonus faber publishes no power handling; upper end of Recommended power amplifier \"30 W - 150 W\" (https://www.sonusfaber.com/en/products/sonetto-i/tech-specs; same in https://www.ecoustics.com/products/sonus-faber-sonetto-g2/: \"30 – 150 Watts\")",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.sonusfaber.com/en/products/sonetto-i/tech-specs",
+    "https://www.sonusfaber.com/en/products/sonetto-i",
+    "https://www.ecoustics.com/products/sonus-faber-sonetto-g2/"
+  ],
+  "notes": "Sonetto I G2 (2024 G2 generation, 2-way standmount). Rated values from the Sonus faber G2 tech-specs page (2.83 V/1m reference – no conversion), corroborated by eCoustics G2 spec table. Sonus faber publishes no minimum impedance or power handling; power handling = top of recommended amp range."
+}
