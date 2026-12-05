@@ -150,7 +150,7 @@
           "kind": "line_out",
           "outputImpedanceOhm": null,
           "maxOutputVrms": null,
-          "gainDb": 14.0
+          "gainDb": 14
         }
       },
       {
@@ -403,14 +403,14 @@
       "status": "verify"
     },
     "outputs.2.connector": {
-      "source": "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf: two mono subwoofer outputs (L+R sum), RCA (sub 1); no specs",
+      "source": "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf: two mono subwoofer outputs (L+R sum) (sub 1); connector type not stated in the manual or https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/ROTRC1572/ROTRC1572_Product Info Sheet.pdf – RCA assumed; no specs",
       "confidence": "rated",
-      "status": "filled"
+      "status": "verify"
     },
     "outputs.3.connector": {
-      "source": "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf: two mono subwoofer outputs (L+R sum), RCA (sub 2); no specs",
+      "source": "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf: two mono subwoofer outputs (L+R sum) (sub 2); connector type not stated in the manual or https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/ROTRC1572/ROTRC1572_Product Info Sheet.pdf – RCA assumed; no specs",
       "confidence": "rated",
-      "status": "filled"
+      "status": "verify"
     },
     "outputs.4.connector": {
       "source": "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf: front-panel 3.5 mm (1/8\") stereo headphone jack; no specs published",
@@ -506,7 +506,8 @@
     "https://manualmachine.com/rotel/rc1572mkii/16696678-specification-sheet",
     "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/ROTRC1572/ROTRC1572_Product Info Sheet.pdf",
     "https://rotel.com/sites/default/files/product/manuals/rc1572mkii_om_fr.pdf",
-    "https://www.audioadvice.com/shop-by-brand/rotel/rotel-rc-1572-mkii-stereo-preamplifier"
+    "https://www.audioadvice.com/shop-by-brand/rotel/rotel-rc-1572-mkii-stereo-preamplifier",
+    "https://rotel.com/sites/default/files/product/infosheets/RC-1572MKII_Specification-Germany.pdf"
   ],
-  "notes": "Stereo preamp with MM phono, TI DAC, Bluetooth aptX/AAC (not modelled). Ports per French owner's manual: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 XLR, inputs.4 MM phono (+GND), inputs.5–6 coax 1–2, inputs.7–8 optical 1–2, inputs.9 rear PC-USB (UAC2 ≤32/384, MQA), inputs.10 front USB for Apple devices (rate unpublished). Outputs: outputs.0 RCA pre-out, outputs.1 XLR pre-out (rated levels 1 V RCA / 2 V XLR are nominal, not max – maxOutputVrms null; output impedance not published), outputs.2–3 two mono sub outs (RCA, no specs), outputs.4 front 3.5 mm headphone jack (no specs). No digital output. 12 V trigger, RS232, Ethernet, EXT REM not modelled. Rated: THD <0.004%, IMD <0.004%, S/N line 118 / phono 80 / digital 100 dB, overload phono 63 mV / RCA 4 V / XLR 5 V, FR line 10 Hz–100 kHz +0/−0.2 dB; spec also lists 'Preamplifier Output Level 1.44 V (at −20 dB)' for the digital section (unclear, not used). No bench measurements found (no HFN/Stereophile/SoundStage! test of the MkII). FOR THE CHECKER: line sensitivities and all derived gains are verify (Rotel sensitivity ratings vs HFN measurements diverge on Michi P5 S2/X3/X5)."
+  "notes": "Stereo preamp with MM phono, TI DAC, Bluetooth aptX/AAC (not modelled). Ports per French owner's manual: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 XLR, inputs.4 MM phono (+GND), inputs.5–6 coax 1–2, inputs.7–8 optical 1–2, inputs.9 rear PC-USB (UAC2 ≤32/384, MQA), inputs.10 front USB for Apple devices (rate unpublished). Outputs: outputs.0 RCA pre-out, outputs.1 XLR pre-out (rated levels 1 V RCA / 2 V XLR are nominal, not max – maxOutputVrms null; output impedance not published), outputs.2–3 two mono sub outs (RCA, no specs), outputs.4 front 3.5 mm headphone jack (no specs). No digital output. 12 V trigger, RS232, Ethernet, EXT REM not modelled. Rated: THD <0.004%, IMD <0.004%, S/N line 118 / phono 80 / digital 100 dB, overload phono 63 mV / RCA 4 V / XLR 5 V, FR line 10 Hz–100 kHz +0/−0.2 dB; spec also lists 'Preamplifier Output Level 1.44 V (at −20 dB)' for the digital section (unclear, not used). No bench measurements found (no HFN/Stereophile/SoundStage! test of the MkII). FOR THE CHECKER: line sensitivities and all derived gains are verify (Rotel sensitivity ratings vs HFN measurements diverge on Michi P5 S2/X3/X5). CHECK 2026-12-06: manualmachine spec sheet, rotel.com German spec sheet (RC-1572MKII_Specification-Germany.pdf), Henley info sheet and French manual re-opened – MM 3 mV/47 kΩ, RCA 200 mV/100 kΩ, XLR 300 mV/100 kΩ, overload 63 mV/4 V/5 V, output level 1 V/2 V, S/PDIF 24/192, USB UAC2 32/384, TI DAC, digital S/N 100 dB confirmed; port counts (3 RCA, 1 XLR, MM, 2 coax, 2 optical, front + rear USB, RCA + XLR pre-out, 2 sub outs, 3.5 mm jack) confirmed. Fixed: sub-out connector RCA was cited as from the manual but no source names it → status verify. Derived line/phono gains stay verify (Rotel sensitivity ratings diverge from HFN-measured gains on Michi/RA-6000)."
 }

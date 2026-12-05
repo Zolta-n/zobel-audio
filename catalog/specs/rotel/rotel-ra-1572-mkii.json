@@ -11,8 +11,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.27,
+          "inputImpedanceOhm": 90500,
+          "inputSensitivityVrms": 1.29,
           "maxInputVrms": 4
         }
       },
@@ -22,8 +22,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.27,
+          "inputImpedanceOhm": 90500,
+          "inputSensitivityVrms": 1.29,
           "maxInputVrms": 4
         }
       },
@@ -33,8 +33,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.27,
+          "inputImpedanceOhm": 90500,
+          "inputSensitivityVrms": 1.29,
           "maxInputVrms": 4
         }
       },
@@ -44,8 +44,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.44,
+          "inputImpedanceOhm": 99300,
+          "inputSensitivityVrms": 2.05,
           "maxInputVrms": 5.5
         }
       },
@@ -56,7 +56,7 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "mm",
-          "inputImpedanceOhm": 47000,
+          "inputImpedanceOhm": 67000,
           "gainDb": 42.2
         }
       },
@@ -146,9 +146,9 @@
             }
           ],
           "ratedMinImpedanceOhm": 4,
-          "outputImpedanceOhm": 0.027,
-          "gainDb": 41.2,
-          "inputSensitivityVrms": 0.27
+          "outputImpedanceOhm": 0.033,
+          "gainDb": 27.6,
+          "inputSensitivityVrms": 1.29
         }
       },
       {
@@ -157,7 +157,7 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 470,
+          "outputImpedanceOhm": 454,
           "maxOutputVrms": null
         }
       },
@@ -187,28 +187,41 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 465,
           "maxVrms": null,
-          "maxCurrentMa": null
+          "maxCurrentMa": null,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 190
+            },
+            {
+              "ohm": 300,
+              "mw": 852
+            },
+            {
+              "ohm": 600,
+              "mw": 885
+            }
+          ]
         }
       }
     ],
     "dac": {
-      "chipset": "Texas Instruments 32-bit/384 kHz (part not named)"
+      "chipset": "Texas Instruments 32-bit/384 kHz (part not named)",
+      "dynamicRangeDb": 101.4
     }
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: SoundStage! lab 'Input impedance (line level, RCA)' 90.5k ohms; rated 100 kΩ (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived from measured: SoundStage! max-volume gain 23.6 dB (balanced) and 'the balanced input offers 4dB less gain than the unbalanced inputs' (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) → RCA gain 27.6 dB; rated 120 W/8 Ω → √960 = 30.98 Vrms / 10^(27.6/20) = 1.29 V. Rotel rates 270 mV (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) – not the full-output sensitivity",
+      "confidence": "derived",
+      "status": "filled"
     },
     "inputs.0.maxInputVrms": {
       "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
@@ -217,16 +230,14 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: SoundStage! lab 'Input impedance (line level, RCA)' 90.5k ohms; rated 100 kΩ (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived from measured: SoundStage! max-volume gain 23.6 dB (balanced) and 'the balanced input offers 4dB less gain than the unbalanced inputs' (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) → RCA gain 27.6 dB; rated 120 W/8 Ω → √960 = 30.98 Vrms / 10^(27.6/20) = 1.29 V. Rotel rates 270 mV (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) – not the full-output sensitivity",
+      "confidence": "derived",
+      "status": "filled"
     },
     "inputs.1.maxInputVrms": {
       "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
@@ -235,16 +246,14 @@
       "corroborated": true
     },
     "inputs.2.inputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs RCA 270 mV / 100k Ohms'",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: SoundStage! lab 'Input impedance (line level, RCA)' 90.5k ohms; rated 100 kΩ (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.2.inputSensitivityVrms": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line input sensitivity 270 mV (Rotel sensitivity; RA-6000 with the same-style rating measured ~13 dB less gain than its rating implies – Stereophile – so doubtful)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived from measured: SoundStage! max-volume gain 23.6 dB (balanced) and 'the balanced input offers 4dB less gain than the unbalanced inputs' (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) → RCA gain 27.6 dB; rated 120 W/8 Ω → √960 = 30.98 Vrms / 10^(27.6/20) = 1.29 V. Rotel rates 270 mV (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) – not the full-output sensitivity",
+      "confidence": "derived",
+      "status": "filled"
     },
     "inputs.2.maxInputVrms": {
       "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload RCA 4 V",
@@ -253,16 +262,15 @@
       "corroborated": true
     },
     "inputs.3.inputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Line Level Inputs XLR 440 mV / 100k Ohms'",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: SoundStage! lab 'Input impedance (line level, XLR)' 99.3k ohms; rated 100 kΩ (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.3.inputSensitivityVrms": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: XLR line input sensitivity 440 mV (doubtful, see RCA)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived from measured: SoundStage! max-volume gain 23.6 dB (balanced input) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article); rated 120 W/8 Ω → 30.98 Vrms / 10^(23.6/20) = 2.05 V. Rotel rates 440 mV (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
     },
     "inputs.3.maxInputVrms": {
       "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: input overload XLR 5.5 V",
@@ -277,15 +285,15 @@
       "corroborated": true
     },
     "inputs.4.inputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Phono (MM) 2.1 mV / 47k Ohms'",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: phono input impedance measured 68k ohms (L) / 67k ohms (R) – lower value stored; rated 47 kΩ (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "verify"
     },
     "inputs.4.gainDb": {
-      "source": "derived: phono sensitivity 2.1 mV vs RCA line sensitivity 270 mV for the same output (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) → 20·log10(270/2.1) = 42.2 dB phono-stage gain",
-      "confidence": "derived",
-      "status": "verify"
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: 'Gain (default phono preamplifier)' 42.2 dB (L and R); matches 20·log10(270/2.1) = 42.2 dB from the rated phono/line sensitivities (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.5.formats": {
       "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Coaxial/Optical SPDIF LPCM (up to 24-bit/192 kHz)'; 2× coax + 2× optical per https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
@@ -388,9 +396,9 @@
       "corroborated": true
     },
     "outputs.0.powerW": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Continuous Power Output 120 watts/ch (8 ohms)', 'Maximum Power Output 200 watts/ch (4 ohms)' – the 4 Ω figure is Rotel's 'maximum' (non-FTC) rating; rotel.com also gives FTC 135 W/ch into 4 Ω",
+      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Continuous Power Output 120 watts/ch (8 ohms)', 'Maximum Power Output 200 watts/ch (4 ohms)' – the 4 Ω figure is Rotel's 'maximum' (non-FTC) rating; rotel.com also gives FTC 135 W/ch into 4 Ω. SoundStage! measured 143 W/8 Ω and 226 W/4 Ω at 1% THD+N (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) – rated kept, both exceeded",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
@@ -399,29 +407,44 @@
       "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: rated damping factor 300 (20 Hz–20 kHz, 8 Ω) (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf) → 8/300 = 0.027 Ω",
+      "source": "derived from measured: SoundStage! damping factor (20 Hz–20 kHz, 8 Ω) 243–250 (L 284 / R 254 at 1 kHz) (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) → 8/243 = 0.033 Ω (worst case). Rated DF 300 → 0.027 Ω (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
       "confidence": "derived",
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: rated 120 W/8 Ω → √(120×8) = 30.98 Vrms; rated RCA sensitivity 0.27 V (https://rotel.com/node/6243) → 20·log10(30.98/0.27) = 41.2 dB. No bench test reachable (SoundStage! measurements id=2536 blocked). Rotel sensitivities look unreliable (RA-6000: rated 340 mV implies 41.4 dB, Stereophile measured 27.8 dB RCA) – likely too high",
+      "source": "derived from measured: SoundStage! 'Gain (maximum volume)' 23.6 dB with balanced input, plus 'the balanced input offers 4dB less gain than the unbalanced inputs' (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) → 27.6 dB RCA (stored; XLR 23.6 dB). Replaces the earlier 41.2 dB derived from Rotel's 270 mV rating",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: RCA line 270 mV (doubtful, see gain)",
-      "confidence": "rated",
-      "status": "verify"
+      "source": "derived: 30.98 Vrms (120 W/8 Ω rated) / 10^(27.6/20) = 1.29 V (RCA, from SoundStage! measured gain https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article); rated 270 mV",
+      "confidence": "derived",
+      "status": "filled"
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf: 'Preamp Output 1.5 V / 470 Ohms'",
-      "confidence": "rated",
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: pre-out output impedance 453.7 ohms (L) / 453.3 ohms (R); rated 470 Ω (https://rotel.com/node/6243; https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "dac.chipset": {
       "source": "https://rotel.com/node/6243: 'Texas Instruments premium 32-bit/384kHz' DAC",
       "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: headphone output impedance 465 ohms",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: maximum output power at 1% THD+N, unweighted: 190 mW/32 Ω, 852 mW/300 Ω, 885 mW/600 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article: dynamic range 24/96, A-weighted 101.4 dB (L and R) (16/44.1: 95.0 dB); SNR digital A-wtd at rated power 101.4 dB vs rated 100 dB – measured at the speaker output",
+      "confidence": "measured",
       "status": "filled"
     }
   },
@@ -454,11 +477,6 @@
     {
       "portType": "outputs",
       "index": 4,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 4,
       "field": "maxVrms"
     },
     {
@@ -469,19 +487,15 @@
     {
       "portType": "dac",
       "index": 0,
-      "field": "dynamicRangeDb"
-    },
-    {
-      "portType": "dac",
-      "index": 0,
       "field": "thdPlusNPct"
     }
   ],
   "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article",
     "https://rotel.com/node/6243",
     "https://audioadvisor.com/content/pdf/Rotel_RA-1572MKII_Info_Sheet.pdf",
     "https://www.soundstagehifi.com/index.php/equipment-reviews/1558-rotel-ra-1572mkii-integrated-amplifier-dac",
     "https://soundandvision.com/node/121203"
   ],
-  "notes": "Class AB integrated with MM phono, TI DAC, Bluetooth (aptX/AAC) and MQA – rated data only. Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 XLR balanced line, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 optical, inputs.9 PC-USB (UAC2 ≤32/384, no DSD) – counts from SoundStage! Hi-Fi review (3 RCA, 1 XLR pair, 2 coax, 2 optical). Front USB-A (iOS), Ethernet, RS232, triggers not modelled. Outputs: speaker_out (A/B pairs), outputs.1 RCA pre-out (rated 1.5 V level / 470 Ω; level is nominal, maxOutputVrms null), outputs.2–3 two mono RCA sub outs (no specs), outputs.4 front 3.5 mm headphone (no specs). Rated: 120 W/8 Ω continuous, 200 W/4 Ω maximum, FTC 135 W/4 Ω, THD <0.018%, IMD <0.03%, DF 300, S/N line/digital/phono 100/100/80 dB, phono overload 32 mV. FOR THE CHECKER: SoundStage! (NRC) measurements https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2536:rotel-ra-1572mkii-integrated-amplifier-dac-measurements&catid=97:amplifier-measurements&Itemid=154 were blocked (permission timeout) – use them to replace derived gain/Zout/phono gain. Sound & Vision specs page has no bench data."
+  "notes": "Class AB integrated with MM phono, TI DAC, Bluetooth (aptX/AAC) and MQA – rated data only. Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 XLR balanced line, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 optical, inputs.9 PC-USB (UAC2 ≤32/384, no DSD) – counts from SoundStage! Hi-Fi review (3 RCA, 1 XLR pair, 2 coax, 2 optical). Front USB-A (iOS), Ethernet, RS232, triggers not modelled. Outputs: speaker_out (A/B pairs), outputs.1 RCA pre-out (rated 1.5 V level / 470 Ω; level is nominal, maxOutputVrms null), outputs.2–3 two mono RCA sub outs (no specs), outputs.4 front 3.5 mm headphone (no specs). Rated: 120 W/8 Ω continuous, 200 W/4 Ω maximum, FTC 135 W/4 Ω, THD <0.018%, IMD <0.03%, DF 300, S/N line/digital/phono 100/100/80 dB, phono overload 32 mV. CHECK 2026-12-06: SoundStage! (NRC/APx555) measurements now readable (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2536%3Arotel-ra-1572mkii-integrated-amplifier-dac-measurements&option=com_content&view=article) and applied: speaker gain 27.6 dB RCA / 23.6 dB XLR (was 41.2 dB derived from the 270 mV rating – ~13.6 dB too high, as on the RA-6000), line sensitivities re-derived from measured gain (1.29 V RCA / 2.05 V XLR vs rated 270/440 mV), Zin 90.5 kΩ RCA / 99.3 kΩ XLR, phono Zin 67–68 kΩ (rated 47 kΩ), phono gain 42.2 dB measured (= rated-ratio value), DF 243–250 → Zout 0.033 Ω, pre-out Zout 454 Ω, headphone Zout 465 Ω and 190/852/885 mW into 32/300/600 Ω (headphone max gain 23.6 dB, input not stated – not stored), DAC DR 101.4 dB (24/96 A-wtd), THD+N <0.008% A-wtd at 10 W (not stored as DAC THD+N). Measured power 143 W/8 Ω, 226 W/4 Ω (rated kept). Headphone maxVrms/maxCurrentMa not derivable reliably (resistor-fed output). Rated values re-confirmed on rotel.com and the Audio Advisor info sheet."
 }

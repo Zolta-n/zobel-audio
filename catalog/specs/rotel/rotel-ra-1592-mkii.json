@@ -57,7 +57,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
-          "gainDb": 36.3
+          "gainDb": null
         }
       },
       {
@@ -308,8 +308,8 @@
       "corroborated": true
     },
     "inputs.4.gainDb": {
-      "source": "derived: phono sensitivity 5.2 mV vs RCA line sensitivity 340 mV (https://rotel.com/node/6244; https://www.audiotra.de/media/pdf/0d/36/d6/rot_ra1592mkii_anl.pdf (German owner's manual)) → 20·log10(340/5.2) = 36.3 dB phono-stage gain (ratio of two rated sensitivities; RA-6000 with identical ratings measured 48.3 dB phono-vs-line, Stereophile)",
-      "confidence": "derived",
+      "source": "not published; the ratio of rated sensitivities 20·log10(340/5.2) = 36.3 dB (https://rotel.com/node/6244) is not reliable: the RA-6000 with identical 5.2 mV / 340 mV ratings measured 48.3 dB phono-stage gain (https://www.stereophile.com/content/rotel-ra-6000-integrated-amplifier-measurements) – nulled at check",
+      "confidence": "rated",
       "status": "verify"
     },
     "inputs.5.formats": {
@@ -537,6 +537,11 @@
       "portType": "dac",
       "index": 0,
       "field": "thdPlusNPct"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "gainDb"
     }
   ],
   "sources": [
@@ -544,5 +549,5 @@
     "https://www.audiotra.de/media/pdf/0d/36/d6/rot_ra1592mkii_anl.pdf",
     "https://www.hifinews.com/content/rotel-ra-1592mkii-integrated-amplifier"
   ],
-  "notes": "Class AB integrated with MM phono, TI DAC, Bluetooth (aptX/AAC), MQA. Ports: inputs.0–2 RCA line (CD, TUNER, AUX), inputs.3 XLR balanced (manual says '2' XLR = L+R jacks; HFN: 1 pair), inputs.4 MM phono, inputs.5–7 coax, inputs.8–10 optical, inputs.11 PC-USB (UAC2 ≤32/384, no DSD). Front USB (iOS), Ethernet, RS232, Rotel Link, triggers not modelled. Outputs: speaker_out (A/B pairs), outputs.1 RCA pre-out (rated 1.9 V level / 100 Ω; level nominal → maxOutputVrms null), outputs.2–3 two mono sub outs (parallel; RCA assumed, no specs), outputs.4 front 3.5 mm headphone (no specs; does not mute speakers per HFN). Rated: 200 W/8 Ω continuous, 350 W/4 Ω maximum, THD <0.008%, IMD <0.03%, DF 600, S/N line/digital/phono 103/102/80 dB, phono overload 52 mV. speaker_out gainDb deliberately null: rated 340 mV implies 41.4 dB, but HFN states gain is close to the Michi X3 (X3 S2 measured 21.2 dB bal) and the RA-6000 with identical ratings measured 27.8 dB RCA / 22.1 dB XLR (Stereophile). FOR THE CHECKER: HFN lab report https://www.hifinews.com/content/rotel-ra-1592mkii-integrated-amplifier-lab-report blocked (client_error on www. and bare host) – it should give gain, Zout, DAC S/N."
+  "notes": "Class AB integrated with MM phono, TI DAC, Bluetooth (aptX/AAC), MQA. Ports: inputs.0–2 RCA line (CD, TUNER, AUX), inputs.3 XLR balanced (manual says '2' XLR = L+R jacks; HFN: 1 pair), inputs.4 MM phono, inputs.5–7 coax, inputs.8–10 optical, inputs.11 PC-USB (UAC2 ≤32/384, no DSD). Front USB (iOS), Ethernet, RS232, Rotel Link, triggers not modelled. Outputs: speaker_out (A/B pairs), outputs.1 RCA pre-out (rated 1.9 V level / 100 Ω; level nominal → maxOutputVrms null), outputs.2–3 two mono sub outs (parallel; RCA assumed, no specs), outputs.4 front 3.5 mm headphone (no specs; does not mute speakers per HFN). Rated: 200 W/8 Ω continuous, 350 W/4 Ω maximum, THD <0.008%, IMD <0.03%, DF 600, S/N line/digital/phono 103/102/80 dB, phono overload 52 mV. speaker_out gainDb deliberately null: rated 340 mV implies 41.4 dB, but HFN states gain is close to the Michi X3 (X3 S2 measured 21.2 dB bal) and the RA-6000 with identical ratings measured 27.8 dB RCA / 22.1 dB XLR (Stereophile). CHECK 2026-12-06: all rated values re-confirmed on rotel.com/node/6244 (200 W/8 Ω, 350 W/4 Ω max, DF 600, RCA 340 mV/100 kΩ/3.5 V, XLR 540 mV/100 kΩ/5.5 V, MM 5.2 mV/47 kΩ, pre-out 1.9 V/100 Ω, coax/opt 24/192, USB UAC2 32/384); port counts (3 RCA, 1 XLR, MM, 3 coax, 3 optical, PC-USB, 2 parallel mono RCA sub outs, front 3.5 mm headphone; A/B 4 Ω single pair, 8 Ω with A+B) confirmed by Audio T spec page (https://audiot.co.uk/p-32463-rotel-ra-1592mkii-integrated-amplifier-audio-t.aspx). Phono gain 36.3 dB (rated-ratio) nulled – the RA-6000 with identical ratings measured 48.3 dB, while the RA-1572MKII rated ratio matched SoundStage! exactly, so it can't be settled without a measurement. Speaker gain stays null (sibling RA-1572MKII measured 27.6 dB RCA, RA-6000 27.8 dB). HFN lab report (https://www.hifinews.com/content/rotel-ra-1592mkii-integrated-amplifier-lab-report) still blocked – it would give gain/Zout."
 }

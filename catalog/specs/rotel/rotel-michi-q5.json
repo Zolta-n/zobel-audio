@@ -65,8 +65,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": null,
-          "maxOutputVrms": 4.9
+          "outputImpedanceOhm": 625,
+          "maxOutputVrms": 4.78
         }
       },
       {
@@ -97,8 +97,9 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 115,
+      "dynamicRangeDb": 115.5,
       "thdPlusNPct": 0.0006,
+      "intrinsicJitterPs": 180,
       "chipset": "ESS ES9028PRO"
     }
   },
@@ -181,8 +182,8 @@
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Analog output balanced (XLR) 4.9 V / 4K ohms' (level at 0 dBFS)",
-      "confidence": "rated",
+      "source": "https://rotel.com/sites/default/files/HFN%20Apr%20Rotel%20Michi%20Q5_Reprint.pdf: measured 4.78 Vrms balanced at 0 dBFS; rated 4.9 V (https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
@@ -223,9 +224,9 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf; https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf: 'Signal to noise ratio (IHF A-weighted) >115 dB' (lower bound; Rotel's separate 'Dynamic range >99 dB' is the CD/16-bit figure)",
-      "confidence": "rated",
-      "status": "verify",
+      "source": "https://rotel.com/sites/default/files/HFN%20Apr%20Rotel%20Michi%20Q5_Reprint.pdf: A-wtd S/N 115.5 dB (CD/USB-B, re 0 dBFS); rated >115 dB IHF-A (https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf)",
+      "confidence": "measured",
+      "status": "filled",
       "corroborated": true
     },
     "dac.thdPlusNPct": {
@@ -239,19 +240,25 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://rotel.com/sites/default/files/HFN%20Apr%20Rotel%20Michi%20Q5_Reprint.pdf (Hi-Fi News lab report, Apr, reprinted by Rotel): XLR output \"4.78Vrms / 418-625ohm\", impedance rises below 100 Hz to 625 Ω – worst case stored. Rated \"4K ohms\" (Michi brochure 2025, German spec sheet) not used",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://rotel.com/sites/default/files/HFN%20Apr%20Rotel%20Michi%20Q5_Reprint.pdf: digital jitter 135 ps (CD) / 75 ps (USB 48 kHz) / 180 ps (USB 96 kHz) – worst case stored",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
+    "https://rotel.com/sites/default/files/HFN%20Apr%20Rotel%20Michi%20Q5_Reprint.pdf",
     "https://rotel.com/sites/default/files/download/MICHI%20Brochure%202025.pdf",
     "https://rotel.com/sites/default/files/product/manuals/q5_om_es.pdf",
+    "https://rotel.com/sites/default/files/product/infosheets/Michi_Q5_Specification-Germany.pdf",
     "https://hifinews.com/content/rotel-michi-q5-cd-playerdac-lab-report"
   ],
-  "notes": "Top-loading CD transport + DAC (ES9028PRO, 4 ch/side). Ports: inputs.0 coax, inputs.1 optical (both LPCM ≤24/192), inputs.2 PC-USB (UAC2 ≤32/384, DSD native ≤DSD256/11.2 MHz, DoP ≤5.6 MHz, MQA/MQA Studio – MQA not modelled). Outputs: outputs.0 RCA 2.3 V/100 Ω, outputs.1 XLR 4.9 V, outputs.2–3 CD OUT coax/optical (16/44.1, CD only). Network (IP control), RS232, 12 V trigger, ext. IR and USB service port not modelled. No headphone out, no analogue inputs. All values rated (Michi brochure 2025 + Spanish owner's manual – English manual q5_om_en.pdf permission-blocked). XLR output impedance published as '4K ohms' in both sources – implausible for a balanced source output (likely misprint), left null. Rated: IMD <0.002%, channel separation >104 dB @10 kHz, FR 20–20k +0/−0.1 dB. FOR THE CHECKER: HFN lab report (https://hifinews.com/content/rotel-michi-q5-cd-playerdac-lab-report) exists but could not be fetched (client_error) – use it for measured output levels, output impedance (esp. XLR), A-wtd S/N and THD."
+  "notes": "Top-loading CD transport + DAC (ES9028PRO, 4 ch/side). Ports: inputs.0 coax, inputs.1 optical (both LPCM ≤24/192), inputs.2 PC-USB (UAC2 ≤32/384, DSD native ≤DSD256/11.2 MHz, DoP ≤5.6 MHz, MQA/MQA Studio – MQA not modelled). Outputs: outputs.0 RCA 2.3 V/100 Ω, outputs.1 XLR 4.9 V, outputs.2–3 CD OUT coax/optical (16/44.1, CD only). Network (IP control), RS232, 12 V trigger, ext. IR and USB service port not modelled. No headphone out, no analogue inputs. All values rated (Michi brochure 2025 + Spanish owner's manual – English manual q5_om_en.pdf permission-blocked). XLR output impedance published as '4K ohms' (brochure, spec sheets) – replaced by HFN-measured 418–625 Ω (625 Ω worst case, rises below 100 Hz). Rated: IMD <0.002%, channel separation >104 dB @10 kHz, FR 20–20k +0/−0.1 dB. CHECK 2026-12-06: rated values re-confirmed (brochure 2025 + German spec sheet; German sheet labels 0.0006% as THD, not THD+N); HFN lab report read via Rotel reprint PDF → XLR 4.78 V/625 Ω, S/N 115.5 dB, jitter 180 ps stored as measured; HFN THD 0.0003% (0 dBFS, 1 kHz) is THD only, rated THD+N <0.0006% kept. RCA output not measured by HFN (rated 2.3 V/100 Ω kept)."
 }

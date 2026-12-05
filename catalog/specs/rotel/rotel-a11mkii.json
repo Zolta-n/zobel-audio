@@ -96,7 +96,7 @@
           ],
           "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.067,
-          "gainDb": 43.7,
+          "gainDb": null,
           "inputSensitivityVrms": 0.13
         }
       },
@@ -246,11 +246,6 @@
       "status": "filled",
       "corroborated": true
     },
-    "outputs.0.gainDb": {
-      "source": "derived: rated 50 W/8 Ω → √(50×8) = 20.00 Vrms; rated line sensitivity 0.13 V (https://rotel.com/product/a11mkii; https://rotel.com/sites/default/files/product/manuals/a11mkii_om_en.pdf) → 20·log10(20.00/0.13) = 43.7 dB (no bench test found; unusually high for an integrated and Rotel sensitivity ratings are unreliable – verify)",
-      "confidence": "derived",
-      "status": "verify"
-    },
     "outputs.0.inputSensitivityVrms": {
       "source": "https://rotel.com/product/a11mkii; https://rotel.com/sites/default/files/product/manuals/a11mkii_om_en.pdf: line level 130 mV",
       "confidence": "rated",
@@ -265,6 +260,11 @@
     }
   },
   "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
     {
       "portType": "outputs",
       "index": 1,
@@ -297,5 +297,5 @@
     "https://rotel.com/sites/default/files/product/infosheets/A11MKII_Specification-English.pdf",
     "https://audio.com.pl/files/osx/3391-Rotel A11 MkII.pdf"
   ],
-  "notes": "Class AB integrated with MM phono, S/PDIF DAC (TI PCM5102A per manual) and Bluetooth aptX HD/AAC (not modelled). Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 MM phono, inputs.4 coax, inputs.5 optical (LPCM ≤24/192; no USB audio input). Outputs: speaker_out (one pair), front 3.5 mm headphone ('dedicated headphone amplifier circuit', no specs). No pre/sub out (none in manual). All values rated (rotel.com + owner's manual); no bench test of the MKII found – HFN 'CD11/A11' lab report is the earlier A11, not reused; audio.com.pl (Polish Audio) A11 MkII test PDF exists but robots-blocked. Rated: THD/IMD <0.03%, S/N line 90/95 dB (max/min vol), phono 85 dB, digital 20–20k −0.15 dB, digital input sensitivity −20 dBFS. Derived gain 43.7 dB from 130 mV sensitivity is implausibly high (validator WARN) – verify."
+  "notes": "Class AB integrated with MM phono, S/PDIF DAC (TI PCM5102A per manual) and Bluetooth aptX HD/AAC (not modelled). Ports: inputs.0–2 RCA line (CD, Tuner, Aux), inputs.3 MM phono, inputs.4 coax, inputs.5 optical (LPCM ≤24/192; no USB audio input). Outputs: speaker_out (one pair), front 3.5 mm headphone ('dedicated headphone amplifier circuit', no specs). No pre/sub out (none in manual). All values rated (rotel.com + owner's manual); no bench test of the MKII found – HFN 'CD11/A11' lab report is the earlier A11, not reused; audio.com.pl (Polish Audio) A11 MkII test PDF exists but robots-blocked. Rated: THD/IMD <0.03%, S/N line 90/95 dB (max/min vol), phono 85 dB, digital 20–20k −0.15 dB, digital input sensitivity −20 dBFS. CHECK 2026-12-06: all rated values re-confirmed on rotel.com page / spec sheet. Speaker gain 43.7 dB (derived from rated 130 mV line sensitivity) nulled and listed in missing_fields: Stereophile measured the RA-6000 at 27.8 dB vs ~41 dB implied by its rated 340 mV, so Rotel line-sensitivity ratings are not usable for gain; no bench test of this model found. Phono gain (ratio of rated sensitivities) stays derived/verify for the same reason."
 }
