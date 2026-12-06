@@ -1,0 +1,116 @@
+{
+  "id": "yamaha-cd-s303",
+  "name": "CD-S303",
+  "category": "source",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 96
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 (owner's manual Specifications): analogue output level '2.0 ± 0.3 V' (1 kHz, 0 dB, Fs 44.1 kHz) – nominal 2.0 V stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21: dynamic range '96 dB or higher'; https://usa.yamaha.com/products/audio_visual/hifi_components/cd-s303/specs.html: 'Dynamic Range 96 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD player with no digital inputs; coax/optical output rate and bit depth not published (https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21 lists only 'Digital audio COAXIAL x 1, OPTICAL x 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM, the guaranteed minimum; whether USB-memory files (up to 96 kHz per the frequency-response spec) leave the digital output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    }
+  ],
+  "sources": [
+    "https://www.manualowl.com/m/Yamaha/CD-S303/Manual/648051?page=21",
+    "https://usa.yamaha.com/products/audio_visual/hifi_components/cd-s303/specs.html",
+    "https://europe.yamaha.com/en/audio/home-audio/products/hifi-components/cd-s303/"
+  ],
+  "notes": "CD player (CD/CD-R/RW incl. MP3/WMA data discs; not SACD despite devices.csv product_type 'CD / SACD player'). No USB DAC input: the front USB-A port (USB 2.0, mass-storage, FAT16/32) plays MP3/WMA/AAC/LPCM/FLAC files from memory only – not modelled; no digital inputs. Ports: outputs.0 fixed RCA analogue out, outputs.1 coaxial digital out, outputs.2 optical digital out (Pure Direct turns the digital output off). No headphone jack. Rated (owner's manual Specifications / Yamaha US specs): output 2.0 ± 0.3 V, FR 2 Hz–20 kHz (CD), 2 Hz–22 kHz (48 kHz files), 2 Hz–44 kHz −3 dB (96 kHz files), S/N 105 dB (IHF-A), DR 96 dB, THD 0.003% (THD only, not THD+N – not stored). Yamaha EU page: '192 kHz/24-bit DAC', chip model not published. No bench measurement found. NOT FOUND: analogue output impedance, THD+N, DAC chip. Digital-out 16/44.1 derived from CD (verify)."
+}

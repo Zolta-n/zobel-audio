@@ -1,0 +1,401 @@
+{
+  "id": "yamaha-a-s3200",
+  "name": "A-S3200",
+  "category": "integrated",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39000,
+          "inputSensitivityVrms": 0.191,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39000,
+          "inputSensitivityVrms": 0.191,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39000,
+          "inputSensitivityVrms": 0.191,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39000,
+          "inputSensitivityVrms": 0.191,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 78000,
+          "inputSensitivityVrms": 0.192,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 78000,
+          "inputSensitivityVrms": 0.192,
+          "maxInputVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 45000,
+          "gainDb": 35.9
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 48,
+          "gainDb": 59.9
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.026,
+          "gainDb": 43.4,
+          "inputSensitivityVrms": 0.191
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1440,
+          "maxOutputVrms": null,
+          "gainDb": 13.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1500,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 4,
+          "maxVrms": 1.26,
+          "maxCurrentMa": 39.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 50
+            }
+          ],
+          "gainDb": 17.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: unbalanced line input impedance 39 kΩ at low/mid frequencies (28 kΩ at 20 kHz); rated 47 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(100 W·8 Ω) = 28.28 V / 10^(43.4/20) (Stereophile measured RCA line→speaker gain 43.4 dB, https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements) = 0.191 V for rated 100 W/8 Ω; rated 200 mVrms for 100 W/8 Ω (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input signal CD etc. 2.80 Vrms (1 kHz, 0.5% THD) – rated for CD jack, applied to all RCA line inputs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: unbalanced line input impedance 39 kΩ at low/mid frequencies (28 kΩ at 20 kHz); rated 47 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(100 W·8 Ω) = 28.28 V / 10^(43.4/20) (Stereophile measured RCA line→speaker gain 43.4 dB, https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements) = 0.191 V for rated 100 W/8 Ω; rated 200 mVrms for 100 W/8 Ω (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input signal CD etc. 2.80 Vrms (1 kHz, 0.5% THD) – rated for CD jack, applied to all RCA line inputs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: unbalanced line input impedance 39 kΩ at low/mid frequencies (28 kΩ at 20 kHz); rated 47 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: √(100 W·8 Ω) = 28.28 V / 10^(43.4/20) (Stereophile measured RCA line→speaker gain 43.4 dB, https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements) = 0.191 V for rated 100 W/8 Ω; rated 200 mVrms for 100 W/8 Ω (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input signal CD etc. 2.80 Vrms (1 kHz, 0.5% THD) – rated for CD jack, applied to all RCA line inputs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: unbalanced line input impedance 39 kΩ at low/mid frequencies (28 kΩ at 20 kHz); rated 47 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: √(100 W·8 Ω) = 28.28 V / 10^(43.4/20) (Stereophile measured RCA line→speaker gain 43.4 dB, https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements) = 0.191 V for rated 100 W/8 Ω; rated 200 mVrms for 100 W/8 Ω (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input signal CD etc. 2.80 Vrms (1 kHz, 0.5% THD) – rated for CD jack, applied to all RCA line inputs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: balanced input impedance twice the unbalanced values (2 × 39 kΩ = 78 kΩ at low/mid frequencies; 71 kΩ at 20 kHz); rated 100 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report: input sensitivity 192 mV for 100 W (balanced in, gain +43.5 dB); Stereophile balanced gain 43.5 dB → 0.189 V (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); rated 200 mVrms/100 W (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input BAL 2.80 Vrms in BYPASS (5.60 Vrms with ATT −6 dB engaged)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: balanced input impedance twice the unbalanced values (2 × 39 kΩ = 78 kΩ at low/mid frequencies; 71 kΩ at 20 kHz); rated 100 kΩ (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report: input sensitivity 192 mV for 100 W (balanced in, gain +43.5 dB); Stereophile balanced gain 43.5 dB → 0.189 V (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); rated 200 mVrms/100 W (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxInputVrms": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: maximum input BAL 2.80 Vrms in BYPASS (5.60 Vrms with ATT −6 dB engaged)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.inputImpedanceOhm": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): MAIN IN 1 Vrms / 47 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): MAIN IN 1 Vrms for 100 W/8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.cartridgeType": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): single PHONO input with MM/MC switch – MM mode",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: MM input impedance 45 kΩ at 20 Hz and 1 kHz (35 kΩ at 20 kHz); rated 47 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.7.gainDb": {
+      "source": "derived from measured: Stereophile MM→preamp out 49.4 dB − line→preamp out 13.5 dB = 35.9 dB phono-stage gain (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); rated ratio 20·log10(200 mV/3.5 mV) = 35.1 dB (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.cartridgeType": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): same PHONO jack, MC mode",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: MC input impedance 48 Ω across the audioband; rated 50 Ω (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.gainDb": {
+      "source": "derived from measured: Stereophile MC is 24 dB above MM → MC→preamp 73.4 dB − line→preamp 13.5 dB = 59.9 dB (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); rated ratio 20·log10(200 mV/0.15 mV) = 62.5 dB (https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual))",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): rated 100 W + 100 W (8 Ω), 150 W + 150 W (4 Ω), 20 Hz–20 kHz, 0.07% THD, 2ch (Asia model 90/145 W). Measured: Stereophile 110 W/8 Ω, 168 W/4 Ω at 1% (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); HFN 120/195 W (https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html; https://www.adorama.com/col/productManuals/YAAS3200SL.pdf (owner's manual): continuous ratings down to 4 Ω (2 Ω only as 300 W dynamic power); manual: A+B together needs ≥8 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report: output impedance 0.026–0.068 Ω (20 Hz–20 kHz), 0.42 Ω at 100 kHz – low end stored; Stereophile 0.09 Ω incl. 6 ft cable (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); rated DF ≥250 → 8/250 = 0.032 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: line (RCA) → speaker gain 43.4 dB max into 8 Ω (balanced 43.5 dB; HFN +43.5 dB balanced, https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 28.28 V (100 W/8 Ω) / 10^(43.4/20) = 0.191 V (https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements); HFN measured 192 mV balanced (https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: preamp output impedance 1440 Ω mid/high (1570 Ω low bass); rated PRE OUT 1 Vrms / 1.5 kΩ (https://www.adorama.com/col/productManuals/YAAS3200SL.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: line → preamp output 13.5 dB (both input types)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: LINE 2 OUT (record out) 200 mVrms / 1.5 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: headphone output impedance 4 Ω at 20 Hz and 1 kHz (6.9 Ω at 20 kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: √(P·R) from rated 50 mW/32 Ω (1 kHz, 0.2% THD, https://www.adorama.com/col/productManuals/YAAS3200SL.pdf) = √(0.05×32) = 1.26 Vrms – loaded figure at 0.2% THD, not a clipping/no-load maximum",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: 1.26 V / 32 Ω = 39.5 mA from rated 50 mW/32 Ω (https://www.adorama.com/col/productManuals/YAAS3200SL.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf: headphone rated output 50 mW + 50 mW (1 kHz, 32 Ω, 0.2% THD)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements: line → headphone gain 17.8 dB max with headphone trim at 0 dB (trim −6/+6/+12 dB available)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/yamaha-s3200-integrated-amplifier-measurements",
+    "https://www.hifinews.com/content/yamaha-s3200-integrated-amplifier-lab-report",
+    "https://usa.yamaha.com/audio/home-audio/products/hifi-components/a-s3200/specs.html",
+    "https://www.adorama.com/col/productManuals/YAAS3200SL.pdf"
+  ],
+  "notes": "Flagship class-AB floating-balanced integrated. Bench data from Stereophile (measurements sidebar) and Hi-Fi News lab report; rated data from Yamaha USA spec page and owner's manual (Adorama-hosted PDF). Ports (manual): inputs.0–3 RCA TUNER, CD, LINE 1, LINE 2 (LINE 2 is in/out); inputs.4–5 XLR BAL 1/BAL 2 (ATT −6 dB switch); inputs.6 RCA MAIN IN; inputs.7/8 the single PHONO jack in MM / MC mode. Outputs: speakers A/B, outputs.1 PRE OUT (rated 1 V nominal, maxOutputVrms null), outputs.2 LINE 2 OUT (rec, 200 mV/1.5 kΩ), outputs.3 front 6.3 mm PHONES. Measured values kept over rated: RCA Zin 39 kΩ (rated 47 kΩ), XLR ~78 kΩ (rated 100 kΩ), MM 45 kΩ, MC 48 Ω, phono gains from Stereophile (MM 35.9 / MC 59.9 dB vs rated-ratio 35.1 / 62.5 dB – MC differs by 2.6 dB). Stereophile MM overload margin 17 dB re 5 mV, MC 12.5 dB re 0.5 mV (rated max input 50 mV MM / 2.0 mV MC). Rated: 100 W/8 Ω, 150 W/4 Ω; dynamic 120/150/200/300 W (8/6/4/2 Ω); DF ≥250; S/N CD 110 dB, BAL 114 dB, MM 96 dB, MC 90 dB. Headphone maxVrms/maxCurrent derived from the 50 mW/32 Ω rating (verify). Blocked URLs during collection: data.yamaha.com manual PDF (redirect target of ca.yamaha.com), usa.yamaha.com/products/.../a-s3200/specs.html (old path)."
+}
