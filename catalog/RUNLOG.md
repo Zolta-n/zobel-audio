@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-06 20:55 (Asia/Shanghai) – batch 33, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (luxman-da-07x, p-100-centennial, e-07, e-250; yamaha-a-s501, a-s801, a-s1200, a-s2200, a-s301, a-s3200, r-n1000a, r-n2000a, r-n600a, r-n800a, cd-s303); needs_review: 0. Measured: E-07 (Stereophile gains/Zout), A-S3200 (Stereophile + HFN: gain 43.4 dB, Zout 0.026 Ω), R-N2000A (SoundStage!/HFN/Audioholics), A-S501/A-S1200 (Audio PL DF/power), R-N1000A (Audioholics power); rest rated/derived. Luxman queue done; Yamaha continues after yamaha-cd-s303.
+- For the checker / owner: DA-07X luxman.com text vs spec table USB rates (table kept); P-100 sensitivity matrix translated from JP manual, Zout unpublished, "Limited" variant unverified; E-07 rated MC-L 66 vs 68 dB, MC load setting choice; E-250 per-input MM/MC switching inferred; Yamaha line-sensitivity reference (rated vs 100 W) unstated on A-S801/A-S301/A-S2200 → derived gains verify; A-S1200/A-S2200 MC gain 62.5 dB rated-ratio vs A-S3200 measured 59.9; R-N2000A benches disagree on power (lowest kept), Yamaha I/O table not loaded; R-N600A headphone row ambiguous; CD-S303 is CD-only – product_type "CD / SACD player" should be renamed.
+- Checked: 15 (all batch-32 Monitor Audio + Luxman): 14 checked – 4 fixed (luxman-l-507z: SoundStage! lab id=2951 found → measured Zin/phono gain/gain 43.7/Zout 0.025/pre-out 692 Ω replace rated/derived; b-100-centennial min load 4 Ω verify→filled per manual; d-10x/d-07x digital-out 192/24 derived→rated per manual DD-converter clause), 10 OK; 1 needs_review (luxman-d-03r – digital-out formats contradict between luxman.com and manual). Still not readable: Stereophile M-10X measurements.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept).
+- Validator: 0 errors, 112 warnings (477 files; new 17 mostly Yamaha gains ~42.3–43.4 dB and 470 Ω headphone resistors, E-250 2.5 Ω MC-L Zin, L-507Z MM Zin 50.3 kΩ measured).
+
 ## 2026-12-06 16:38 (Asia/Shanghai) – batch 32, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (monitor-audio-hyphn; luxman-l-505z, l-507z, l-509z, l-100-centennial, c-10x, m-10x, b-100-centennial, mq-88uc, cl-38uc, d-100-centennial, d-10x, d-07x, d-03r, nt-07); needs_review: 0. Measured: Hyphn (HFN 86.0 dB, 3.61 Ω), L-509Z (Stereophile + HFN: gain 43.7/43.5 dB, Zout 0.021 Ω), L-100 (Stereophile: gain 43.6/37.5 dB, Zout 0.028 Ω), D-100 (HFN: XLR 2.33 V/288 Ω); rest rated/derived. Monitor Audio queue done; Luxman continues at luxman-da-07x.
