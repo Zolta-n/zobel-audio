@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-07 00:53 (Asia/Shanghai) – batch 34, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (yamaha-a-s701, tt-s303, c-5000, m-5000, r200a, wxa-70a, wxc-70a, cd-c603, musiccast-vinyl-500, ha-l7a, yh-5000se, yh-4000, yh-c3000, ns-5000); skipped: 1 (yamaha-gt-5000 – no factory cartridge); needs_review: 0. Measured: A-S701 (Audio PL power/DF), C-5000 (HFN gain), M-5000 (HFN power/gain/Zout), HA-L7A (HFN headphone power/Zout/gain); rest rated/derived. Yamaha continues at yamaha-ns-3000 (1137 todo rows left).
+- For the checker / owner: A-S701 Zout measured 0.068 vs rated DF 240 (0.033); M-5000 Zout 0.0026 Ω low-end stored verify; C-5000 HFN Zout 74–92 Ω connector unknown (rated 150 kept); R200A gain ref JP 80 W/6 Ω vs US 100 W/8 Ω, 10 mV phono; WXC-70A digital outs "48 kHz"; HA-L7A HFN jack unstated (applied to both balanced jacks); NS-5000 88 dB 2.83 V vs 1 W basis; YH headphones rated only, no bench.
+- Checked: 15 (batch-33 Luxman + Yamaha): 15 checked – 4 fixed (luxman-e-07 MC-Low Zin 100 → 40 Ω; yamaha-a-s3200 power → Stereophile measured 110/168 W, Zout 0.068 Ω; r-n600a added LINE 3 OUT; r-n2000a THD+N condition wording), 11 OK. Yamaha 200 mV input-sensitivity reference settled ≈ rated output (via 470 Ω PHONES math + Audio PL benches) → A-S801/A-S301 gains verify→filled. CD-S303 product_type renamed "CD player". A-S1200/A-S2200 MC 62.5 dB kept derived/verify (A-S3200 bench ≈2.6 dB lower).
+- Owner ideas: A-S501 stores EU 4 Ω max-power as powerW while A-S301/A-S801 don't (inconsistent); older checked records may store rated power where a bench exists (A-S3200 rule).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept).
+- Validator: 0 errors, 119 warnings (491 files; new 7 all explained – 470 Ω resistor-fed headphone jacks, ~43 dB gains, TT line-out 0.14/0.45 V nominal, C-5000 BAL phono 52 kΩ).
+
 ## 2026-12-06 20:55 (Asia/Shanghai) – batch 33, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (luxman-da-07x, p-100-centennial, e-07, e-250; yamaha-a-s501, a-s801, a-s1200, a-s2200, a-s301, a-s3200, r-n1000a, r-n2000a, r-n600a, r-n800a, cd-s303); needs_review: 0. Measured: E-07 (Stereophile gains/Zout), A-S3200 (Stereophile + HFN: gain 43.4 dB, Zout 0.026 Ω), R-N2000A (SoundStage!/HFN/Audioholics), A-S501/A-S1200 (Audio PL DF/power), R-N1000A (Audioholics power); rest rated/derived. Luxman queue done; Yamaha continues after yamaha-cd-s303.
