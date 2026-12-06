@@ -89,7 +89,7 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: rated damping factor 300 (1 kHz, 8 Ω) (https://rotel.com/node/185; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf) → 8/300 = 0.027 Ω",
+      "source": "derived: rated damping factor 300 (1 kHz, 8 Ω) (https://rotel.com/node/185; https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf) → 8/300 = 0.027 Ω; DF test conditions '1k Hz, 8 Ohm' confirmed on https://rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Germany.pdf (rotel.com/node/185 shows DF 300 without conditions)",
       "confidence": "derived",
       "status": "filled"
     },
@@ -110,7 +110,8 @@
   "sources": [
     "https://rotel.com/node/185",
     "https://www.rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Spanish.pdf",
-    "https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/"
+    "https://hometheaterhifi.com/reviews/rotel-rc-1590-mkii-stereo-preamplifier-and-rb-1590-stereo-amplifier-review/",
+    "https://rotel.com/sites/default/files/product/infosheets/RB-1590_Specification-Germany.pdf"
   ],
-  "notes": "Class AB stereo power amplifier (toroidal transformer), sibling of RB-1582 MkII. Ports: inputs.0 RCA, inputs.1 XLR (one stereo pair each); outputs.0 speaker_out (two pairs of 5-way binding posts per Rotel page – bi-wire). 12 V trigger not modelled; no bridging mentioned. speaker_out gainDb/inputSensitivityVrms are the RCA figures; XLR: 23.5 dB / 3.5 V. Rated: 350 W/8 Ω, 648 W/4 Ω, THD <0.03%, IMD <0.03%, DF 300 (1 kHz, 8 Ω), S/N 120 dB IHF-A, FR 10 Hz–100 kHz ±0.5 dB, crosstalk >50 dB. Rotel's published gains and sensitivities agree with each other (as on RB-1582 MkII). No bench measurements found: HomeTheaterHifi reviewed it with the RC-1590 MkII but measured only the preamp; no Stereophile/HFN/SoundStage!/ASR test of the RB-1590."
+  "notes": "Class AB stereo power amplifier (toroidal transformer), sibling of RB-1582 MkII. Ports: inputs.0 RCA, inputs.1 XLR (one stereo pair each); outputs.0 speaker_out (two pairs of 5-way binding posts per Rotel page – bi-wire). 12 V trigger not modelled; no bridging mentioned. speaker_out gainDb/inputSensitivityVrms are the RCA figures; XLR: 23.5 dB / 3.5 V. Rated: 350 W/8 Ω, 648 W/4 Ω, THD <0.03%, IMD <0.03%, DF 300 (1 kHz, 8 Ω), S/N 120 dB IHF-A, FR 10 Hz–100 kHz ±0.5 dB, crosstalk >50 dB. Rotel's published gains and sensitivities agree with each other (as on RB-1582 MkII). No bench measurements found: HomeTheaterHifi reviewed it with the RC-1590 MkII but measured only the preamp; no Stereophile/HFN/SoundStage!/ASR test of the RB-1590. CHECK 2026-12-06 (batch 30): all values re-confirmed on rotel.com/node/185, Spanish and German spec sheets and HomeTheaterHifi; maths re-run (√(350·8)=52.9 V → 27.6 dB RCA / 23.6 dB XLR; 8/300=0.027 Ω). No changes to values."
 }
