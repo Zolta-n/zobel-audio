@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-06 16:38 (Asia/Shanghai) – batch 32, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (monitor-audio-hyphn; luxman-l-505z, l-507z, l-509z, l-100-centennial, c-10x, m-10x, b-100-centennial, mq-88uc, cl-38uc, d-100-centennial, d-10x, d-07x, d-03r, nt-07); needs_review: 0. Measured: Hyphn (HFN 86.0 dB, 3.61 Ω), L-509Z (Stereophile + HFN: gain 43.7/43.5 dB, Zout 0.021 Ω), L-100 (Stereophile: gain 43.6/37.5 dB, Zout 0.028 Ω), D-100 (HFN: XLR 2.33 V/288 Ω); rest rated/derived. Monitor Audio queue done; Luxman continues at luxman-da-07x.
+- For the checker / owner: M-10X Stereophile measurements not readable (fetch them); L-505Z/L-507Z gains 43.9 dB derived (verify, matches measured siblings); L-507Z 210 vs 220 W/4 Ω (spec table 220 kept); L-509Z Rec Out/Monitor in Stereophile sidebar only (not modelled); L-100 headphone Zout 819 Ω measured > validator limit (null); D-10X/D-07X/D-03R digital-out 192/24 derived (verify); NT-07 LAN/HDMI not modellable (inputs empty); Luxman catalogue comparison PDFs have misaligned columns – don't use; M-10X BTL power and B-100 1 Ω instantaneous power in notes only (no schema field); L-509Z BE Centennial may deserve a lineup row.
+- Checked: 15 (all batch-31 Meze + Monitor Audio): 14 checked – 2 fixed (silver-500-8g nominal 8 → 4 Ω per HFN lab + maker's own 3.6 Ω minimum; studio-89 sensitivity 86.0 → 85.4 dB HFN mean for consistency), 12 OK; 1 needs_review (platinum-200-3g – Audio (PL) lab 86 dB half-space vs rated 88 dB, measured stored with verify). Bronze 50 7G HFN lab still unreachable. Owner idea: 8 Ω-rated speakers whose own minimum is < 6.4 Ω (IEC 80% rule) could be reviewed catalog-wide.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept).
+- Validator: 0 errors, 95 warnings (462 files; new 14 all in Luxman records – high derived/measured gains ~43.6–43.9 dB, C-10X max out 14.1/28.7 V rated, L-100 low sensitivity 0.084 V, MQ-88uC 16 Ω tap).
+
 ## 2026-12-06 12:47 (Asia/Shanghai) – batch 31, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (meze-astru; monitor-audio-gold-100-6g, gold-300-6g, platinum-100-3g, studio-89, bronze-50-7g, bronze-300-7g, silver-50-8g, silver-100-8g, silver-300-8g, silver-500-8g, gold-50-6g, gold-500-6g, platinum-200-3g, platinum-300-3g); needs_review: 0. Measured: Gold 100 6G (Stereophile 87 dB), Gold 300 6G (Stereophile/HFN reprint: 4.1 Ω, 88.0 dB), Studio 89 (HFN 86.0 dB, 4.37 Ω), Silver 500 8G (HFN 89.9 dB, 3.84 Ω), Platinum 300 3G (Stereophile 88 dB, 4.2 Ω); rest rated (corroborated). All MA power handling = published CTA 426-B continuous. Monitor Audio continues at monitor-audio-hyphn.
