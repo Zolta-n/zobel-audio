@@ -1,0 +1,116 @@
+{
+  "id": "luxman-m-10x",
+  "name": "M-10X",
+  "category": "power_amp",
+  "manufacturer": "Luxman",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 51000,
+          "inputSensitivityVrms": 1.24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 1.24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.013,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: 'Input impedance Unbalanced 51kΩ'; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf: LINE (RCA) 51 kΩ; https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications: '51k ohms (unbalanced)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: 'Input sensitivity 1.24V/150W (8Ω)'; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf and https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: 'Balanced 28kΩ'; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf: BAL LINE (XLR) 28 kΩ; https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications: '28k ohms (balanced)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.luxman.com/product/detail.php?id=41, https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf, https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications: one input sensitivity '1.24V/150W (8Ω)' given without connector qualification – assumed to apply to XLR too (single gain figure 29 dB); not separately rated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: '150W + 150W (8Ω)', '300W + 300W (4Ω)' at stereo; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf and https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications same; BTL 600 W/8 Ω not stored (schema has no bridged mode)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf: speaker load 4–16 Ω in stereo mode (8–16 Ω in BTL)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 600 (EIAJ current-injection method) (https://www.luxman.com/product/detail.php?id=41; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf; https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications; https://www.hifireport.com/luxman-m-10x-review/) → 8/600 = 0.013 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: 'GAIN 29.0dB'; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf and https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications: voltage gain 29 dB; consistent with 20·log10(√(150·8)=34.6 V / 1.24 V) = 28.9 dB. Not bench-verified (Stereophile measurements page not readable)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.luxman.com/product/detail.php?id=41: '1.24V/150W (8Ω)'; https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf and https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.luxman.com/product/detail.php?id=41",
+    "https://cdn.shopify.com/s/files/1/2475/2780/files/Luxman-M10x-user-manual.pdf",
+    "https://www.stereophile.com/content/luxman-m-10x-power-amplifier-specifications",
+    "https://www.hifireport.com/luxman-m-10x-review/"
+  ],
+  "notes": "Flagship stereo Class AB power amp (class A to 12 W/8 Ω per Stereophile spec box), LIFES 1.0 feedback, 3-stage Darlington 4-parallel push-pull. Ports: inputs.0 RCA LINE, inputs.1 XLR BAL LINE (one pair each, selectable); outputs.0 speaker_out (one pair binding posts + separate red BTL terminals). Trigger in/out (3.5 mm) not modelled. BRIDGED (BTL) MODE NOT MODELLED – schema has no mode field: rated 600 W/8 Ω BTL, 8–16 Ω load in BTL, 2400 W instantaneous into 2 Ω BTL. Rated stereo: 150 W/8 Ω, 300 W/4 Ω, 1200 W instantaneous into 1 Ω; THD ≤0.003% (1 kHz, 150 W/8 Ω), ≤0.04% 20 Hz–20 kHz; S/N 117 dB IHF-A; FR 20 Hz–20 kHz +0/−0.1 dB, 1 Hz–130 kHz −3 dB; DF 600 (EIAJ; predecessor M-900u 710). Luxman publishes one input sensitivity (1.24 V) and one gain (29 dB) – XLR sensitivity therefore verify. All values rated (luxman.com, owner's manual, Stereophile spec box agree). Stereophile (J. Atkinson, 2022) DID measure the M-10X (https://www.stereophile.com/content/luxman-m-10x-power-amplifier-measurements) but the page failed to load (client error) and the Everand reprint is paywalled – CHECKER: pull measured gain/Zout/clipping from there. hifireport.com review has no bench data."
+}

@@ -1,0 +1,202 @@
+{
+  "id": "luxman-mq-88uc",
+  "name": "MQ-88uC",
+  "category": "tube_amp_pp",
+  "manufacturer": "Luxman",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 0.89
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 0.89
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 25
+            }
+          ],
+          "ratedMinImpedanceOhm": 8,
+          "outputImpedanceOhm": null,
+          "gainDb": 24.0,
+          "inputSensitivityVrms": 0.89
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 4,
+              "watts": 25
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 21.0,
+          "inputSensitivityVrms": 0.89
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 16,
+              "watts": 25
+            }
+          ],
+          "ratedMinImpedanceOhm": 16,
+          "outputImpedanceOhm": null,
+          "gainDb": 27.0,
+          "inputSensitivityVrms": 0.89
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input impedance 32kΩ'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier ('32k ohms'), https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input sensitivity 890mV/25W'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input (VARIABLE input at maximum volume – assumption, manual gives one figure)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input impedance 32kΩ'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier ('32k ohms'), https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input sensitivity 890mV/25W'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input (DIRECT input, bypasses volume)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://luxman.com/product/detail.php?id=28: rated output '25W + 25W (4Ω, 8Ω, 16Ω)'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – 8 Ω tap",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf: separate 4/8/16 Ω terminals, connect speaker to the terminal matching its impedance (4–16 Ω overall) – 8 Ω tap stored as its own rating",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(√(25 W·8 Ω) = 14.14 V / 0.89 V) = 24.0 dB at the 8 Ω tap, from rated 890 mV/25 W (https://luxman.com/product/detail.php?id=28; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf) – assumes the 890 mV figure holds on every tap (rated 25 W on all taps)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input sensitivity 890mV/25W'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.powerW": {
+      "source": "https://luxman.com/product/detail.php?id=28: rated output '25W + 25W (4Ω, 8Ω, 16Ω)'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – 4 Ω tap",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.ratedMinImpedanceOhm": {
+      "source": "https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf: separate 4/8/16 Ω terminals, connect speaker to the terminal matching its impedance (4–16 Ω overall) – 4 Ω tap stored as its own rating",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(√(25 W·4 Ω) = 10.00 V / 0.89 V) = 21.0 dB at the 4 Ω tap, from rated 890 mV/25 W (https://luxman.com/product/detail.php?id=28; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf) – assumes the 890 mV figure holds on every tap (rated 25 W on all taps)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input sensitivity 890mV/25W'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.powerW": {
+      "source": "https://luxman.com/product/detail.php?id=28: rated output '25W + 25W (4Ω, 8Ω, 16Ω)'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – 16 Ω tap",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.ratedMinImpedanceOhm": {
+      "source": "https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf: separate 4/8/16 Ω terminals, connect speaker to the terminal matching its impedance (4–16 Ω overall) – 16 Ω tap stored as its own rating",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: 20·log10(√(25 W·16 Ω) = 20.00 V / 0.89 V) = 27.0 dB at the 16 Ω tap, from rated 890 mV/25 W (https://luxman.com/product/detail.php?id=28; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf) – assumes the 890 mV figure holds on every tap (rated 25 W on all taps)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=28: 'Input sensitivity 890mV/25W'; https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf, https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier, https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049 same – single figure, not listed per input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://luxman.com/product/detail.php?id=28",
+    "https://hifi-regler.de/fm/products/luxman/downloads/luxman_mq-88uc_manual.pdf",
+    "https://www.theabsolutesound.com/articles/luxman-mq-88uc-stereo-power-amplifier",
+    "https://www.hifitest.de/test/ausstattungsliste/roehrenverstaerker/luxman-mq-88uc_52049"
+  ],
+  "notes": "KT88 push-pull stereo tube power amp (4× KT88 triode-connected, 2× ECC83S, 2× ECC82; Mullard-type driver). Ports: inputs.0 RCA VARIABLE (through front volume control), inputs.1 RCA DIRECT (bypasses volume), selector between them; no XLR. outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap, outputs.2 = 16 Ω tap (common black + red 4/8/16 Ω terminals per channel). Rated: 25 W + 25 W into 4/8/16 Ω, input sensitivity 890 mV/25 W, Zin 32 kΩ, THD 0.1% (1 kHz/1 W) / 0.5% (20 Hz–20 kHz/1 W), S/N 105 dB A-wtd, FR 10 Hz–100 kHz −3 dB (20 Hz–20 kHz: −0.5 dB on luxman.com/TAS, −0.2 dB in manual). Luxman publishes NO damping factor → outputImpedanceOhm null on all taps (TAS reviewer only calls damping 'excellent'). Gains are derived per tap from 890 mV/25 W. No bench test of the uC found; Stereophile measured the predecessor MQ-88uSE (https://stereophile.com/content/listening-189-luxman-mq-88use-measurements) – different model, not used; checker could use it only as a plausibility guide for Zout. Single published sensitivity/impedance applied to both inputs (VARIABLE sensitivity at max volume = verify)."
+}

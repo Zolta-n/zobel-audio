@@ -1,0 +1,112 @@
+{
+  "id": "luxman-b-100-centennial",
+  "name": "B-100 CENTENNIAL",
+  "category": "power_amp",
+  "manufacturer": "Luxman",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 51000,
+          "inputSensitivityVrms": 1.12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 55000,
+          "inputSensitivityVrms": 1.12
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 125
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://luxman.com/product/detail.php?id=60: 'Input impedance Unbalanced 51 kΩ'; https://dougbradyhifi.com/products/luxman-b-100-centennial-mono-power-amplifier: '51kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=60: 'Input sensitivity 1.12 V / 125 W (8 Ω)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://luxman.com/product/detail.php?id=60: 'Balanced 55 kΩ'; https://dougbradyhifi.com/products/luxman-b-100-centennial-mono-power-amplifier: '55kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=60: one input sensitivity '1.12 V / 125 W (8 Ω)' without connector qualification – assumed to apply to XLR too (single gain figure 29.0 dB)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://luxman.com/product/detail.php?id=60: '125 W (8 Ω), 250 W (4 Ω)' (per unit = per channel), instantaneous max 1,000 W (1 Ω) not stored; https://dougbradyhifi.com/products/luxman-b-100-centennial-mono-power-amplifier, https://darko.audio/2026/10/luxmans-b-100-centennial-is-a-60kg-high-bias-class-a-b-monoblock/, https://www.areadvd.de/tests/luxman-b-100-centennial/ same 125/250 W",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://luxman.com/product/detail.php?id=60: no load range published; 4 Ω is the lowest load with a continuous rating (250 W/4 Ω; 1 Ω only as instantaneous 1,000 W). Not an explicit minimum – verify against owner's manual",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 1,000 at 1 kHz (2,300 at 50 Hz), EIAJ current-injection method (https://luxman.com/product/detail.php?id=60) → 8/1000 = 0.008 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://luxman.com/product/detail.php?id=60: 'GAIN 29.0 dB'; consistent with 20·log10(√(125·8)=31.6 V / 1.12 V) = 29.0 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://luxman.com/product/detail.php?id=60: '1.12 V / 125 W (8 Ω)'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://luxman.com/product/detail.php?id=60",
+    "https://dougbradyhifi.com/products/luxman-b-100-centennial-mono-power-amplifier",
+    "https://darko.audio/2026/10/luxmans-b-100-centennial-is-a-60kg-high-bias-class-a-b-monoblock/",
+    "https://www.areadvd.de/tests/luxman-b-100-centennial/"
+  ],
+  "notes": "Mono Class AB monoblock (pure class A to 25 W/8 Ω), one channel per unit; powerW per unit. Ports: inputs.0 RCA, inputs.1 XLR (Neutrik); outputs.0 speaker_out (Y-lug terminals). Rated (luxman.com): 125 W/8 Ω, 250 W/4 Ω, 1,000 W instantaneous into 1 Ω (doug brady hifi lists the 1 Ω figure as 'bridged' – Luxman says instantaneous; not stored); sensitivity 1.12 V/125 W; gain 29.0 dB; Zin 51 kΩ RCA / 55 kΩ XLR; DF 1,000 (1 kHz) / 2,300 (50 Hz) EIAJ; THD ≤0.0014% (1 kHz/8 Ω), ≤0.04% 20 Hz–20 kHz; S/N 119 dB IHF-A; FR 1 Hz–180 kHz −3 dB; idle draw 230 W, 59.5 kg. No bench measurements found (new Oct 2026; AREA DVD and Darko are announcements). ratedMinImpedanceOhm 4 and XLR sensitivity are verify (not explicitly rated). What Hi-Fi article from devices.csv notes was not fetchable (permission timeout)."
+}

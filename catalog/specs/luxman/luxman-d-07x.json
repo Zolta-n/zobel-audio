@@ -1,0 +1,249 @@
+{
+  "id": "luxman-d-07x",
+  "name": "D-07X",
+  "category": "source",
+  "manufacturer": "Luxman",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 300,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 600,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ROHM BD34301EKV x2 (dual mono)",
+      "dynamicRangeDb": 121
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX x1, OPT x1, PCM 44.1–192 kHz 16/20/24-bit (no DSD listed); https://luxman.com/product/detail.php?id=43 same; https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf: USB x1, COAX x1, OPT x1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: USB-B PCM 44.1–768 kHz 16/24/32-bit, DSD 2.8/5.6/11.2/22.4 MHz (DSD512 → 22.6); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: USB-B PCM 44.1–768 kHz 16/24/32-bit, DSD 2.8/5.6/11.2/22.4 MHz (DSD512 → 22.6); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: USB-B PCM 44.1–768 kHz 16/24/32-bit, DSD 2.8/5.6/11.2/22.4 MHz (DSD512 → 22.6); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: USB-B PCM 44.1–768 kHz 16/24/32-bit, DSD 2.8/5.6/11.2/22.4 MHz (DSD512 → 22.6); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: UNBALANCE 2.4 Vrms/300 Ω, BALANCE 2.4 Vrms/600 Ω (SACD/DSD 2.3 Vrms); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: UNBALANCE 2.4 Vrms/300 Ω, BALANCE 2.4 Vrms/600 Ω (SACD/DSD 2.3 Vrms); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: UNBALANCE 2.4 Vrms/300 Ω, BALANCE 2.4 Vrms/600 Ω (SACD/DSD 2.3 Vrms); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: UNBALANCE 2.4 Vrms/300 Ω, BALANCE 2.4 Vrms/600 Ω (SACD/DSD 2.3 Vrms); https://luxman.com/product/detail.php?id=43 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX OUT 0.5 Vp-p/75 Ω, OPT OUT −15…−21 dBm; no digital output during SACD HD layer, DSD files or PCM 352.8–768 kHz → PCM only; https://luxman.com/product/detail.php?id=43: coax + optical outputs",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "Derived: https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf lists no output rates but blocks only PCM ≥352.8 kHz, SACD and DSD; highest PCM that can reach the output is the 192 kHz/24-bit S/PDIF-input maximum. Checker: confirm",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "Derived: https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf lists no output rates but blocks only PCM ≥352.8 kHz, SACD and DSD; highest PCM that can reach the output is the 192 kHz/24-bit S/PDIF-input maximum. Checker: confirm",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: COAX OUT 0.5 Vp-p/75 Ω, OPT OUT −15…−21 dBm; no digital output during SACD HD layer, DSD files or PCM 352.8–768 kHz → PCM only; https://luxman.com/product/detail.php?id=43: coax + optical outputs",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "Derived: https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf lists no output rates but blocks only PCM ≥352.8 kHz, SACD and DSD; highest PCM that can reach the output is the 192 kHz/24-bit S/PDIF-input maximum. Checker: confirm",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "Derived: https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf lists no output rates but blocks only PCM ≥352.8 kHz, SACD and DSD; highest PCM that can reach the output is the 192 kHz/24-bit S/PDIF-input maximum. Checker: confirm",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf (features: BD34301EKV L/R independent mono); https://luxman.com/product/detail.php?id=43: ROHM BD34301EKV x2 monaural mode",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf: dynamic range USB 121 dB (COAX/OPT 122, SACD 107, CD 100 – format-limited); USB figure stored. S/N 122 dB (CD/COAX/USB), 125 dB SACD (https://luxman.com/product/detail.php?id=43 same S/N)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://www.luxman.co.jp/asset/manual/D-07X_AG00987E98A_20220526.pdf",
+    "https://luxman.com/product/detail.php?id=43",
+    "https://www.luxman.com/asset/catalog/cd_hikaku_2024.pdf"
+  ],
+  "notes": "SACD/CD player + USB DAC, ROHM BD34301EKV x2 dual mono. Ports per owner's manual: inputs.0 COAX, inputs.1 OPT, inputs.2 USB-B; outputs.0 RCA, outputs.1 XLR (phase invert), outputs.2–3 COAX/OPT out; 3.5 mm trigger in/out not modelled. All values rated (Japanese manual + luxman.com); no bench measurement found. Rated: THD (not THD+N) CD 0.0016 % / SACD 0.0007 % / COAX-OPT-USB 0.001 %; S/N 122 dB (SACD 125); DR CD 100 / SACD 107 / COAX 122 / USB 121 dB; ch. sep. 119–122 dB; FR CD 5–20k −1 dB, SACD 5–38k −3 dB, USB 5–47k −3 dB; SACD/DSD output 2.3 Vrms. FOR THE CHECKER: digital-out max rate/bit depth (192/24) derived from manual restrictions (status verify). luxman.com cd_hikaku_2025.pdf columns are misaligned (shows D-07X with 2 optical / BD34302EKV) – the manual, product page and 2024 table say 1 optical and BD34301EKV."
+}
