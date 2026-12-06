@@ -1,0 +1,129 @@
+{
+  "id": "yamaha-m-5000",
+  "name": "M-5000",
+  "category": "power_amp",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.0,
+          "maxInputVrms": 1.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0026,
+          "gainDb": 23.1,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: BAL 2.0 Vrms / 47 kΩ (1 kHz, 100 W/8 Ω); https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: BAL 2.0 Vrms for 100 W/8 Ω; https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same; HFN measured 199 mV for 0 dBW → 1.99 V for 100 W (https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report, input type not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: BAL max input 2.20 Vrms (1 kHz, 0.5% THD); https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: LINE 1.0 Vrms / 47 kΩ; https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: LINE (RCA) 1.0 Vrms for 100 W/8 Ω; https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: LINE max input 1.10 Vrms; https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: rated 100 W + 100 W (8 Ω), 200 W + 200 W (4 Ω), 20 Hz–20 kHz, 0.07% THD; 400 W mono bridged (8 Ω); https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf same. Measured HFN 145 W/8 Ω, 256 W/4 Ω continuous; dynamic 167/317/590/995 W (8/4/2/1 Ω) (https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: speakers 4 Ω or higher (A or B / bi-wire / bi-amp); A+B 8 Ω or higher; bridge 8 Ω+ (16 Ω+ in some regions). 2 Ω only as 500 W dynamic power",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report: power-amp output impedance 0.0026–0.070 Ω (20 Hz–20 kHz) – low end stored; rated DF ≥300 (8 Ω, 1 kHz, https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf) → 8/300 = 0.027 Ω",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from measured: 20·log10(2.83 V (0 dBW/8 Ω) / 0.199 V HFN input sensitivity) = 23.1 dB (https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report); rated BAL 20·log10(28.28 V / 2.0 V) = 23.0 dB (https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf); RCA LINE input is 6 dB hotter (28.28 V / 1.0 V = 29.0 dB)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf: BAL 2.0 Vrms for 100 W/8 Ω (LINE RCA 1.0 Vrms); HFN 199 mV for 0 dBW ≈ 1.99 V for 100 W (https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://kr.yamaha.com/files/download/other_assets/2/1228262/web_VCV2410_M-5000_om_AB_En_c0.pdf",
+    "https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf",
+    "https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report"
+  ],
+  "notes": "Flagship floating-balanced stereo power amp (bridgeable via DUAL MONO/BRIDGE mode). Rated data from the owner's manual (Yamaha Korea PDF) and 5000-series brochure; bench data from Hi-Fi News lab report: 145 W/8 Ω and 256 W/4 Ω continuous, dynamic 167/317/590/995 W (8/4/2/1 Ω), sensitivity 199 mV for 0 dBW (input type not stated; matches rated BAL 2.0 V/100 W), output impedance 0.0026–0.070 Ω, S/N 99 dB. Ports: inputs.0 XLR BAL (2.0 Vrms/47 kΩ, max 2.2 V), inputs.1 RCA LINE (1.0 Vrms/47 kΩ, max 1.1 V) – front INPUT selector LINE/BAL. outputs.0 speakers A/B (A+B needs 8 Ω+). speaker_out gain/sensitivity refer to the BAL input (23.1 dB); via RCA the gain is 29.0 dB. Output impedance stored is HFN low-end 0.0026 Ω, 10× below rated DF ≥300 (0.027 Ω) and 0.070 Ω at 20 kHz – checker: confirm figure/consider midband value. Rated: 100 W/8 Ω, 200 W/4 Ω (0.07%), 400 W mono/8 Ω, dynamic 125/170/250/500 W (8/6/4/2 Ω), EU max 220 W/4 Ω. Not fetched (permission timeout): usa.yamaha.com M-5000 spec page, data.yamaha.com manual redirect."
+}

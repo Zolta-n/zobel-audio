@@ -1,0 +1,88 @@
+{
+  "id": "yamaha-tt-s303",
+  "name": "TT-S303",
+  "category": "turntable",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": null,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.14,
+          "gainDb": 35.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://usa.yamaha.com/products/audio_visual/hifi_components/tt-s303/specs.html: Cartridge Type 'MM type'; https://cdn.shopify.com/s/files/1/1404/0077/files/TTS303_NPB.pdf: MM cartridge attached (headshell with cartridge in accessories); https://manualmachine.com/yamaha/tts303/16685697-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://usa.yamaha.com/products/audio_visual/hifi_components/tt-s303/specs.html: Output Voltage 2.5 mV (1 kHz, 3.54 cm/sec), output level 2.5 mV ±3 dBV without RIAA EQ; https://manualmachine.com/yamaha/tts303/16685697-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://usa.yamaha.com/products/audio_visual/hifi_components/tt-s303/specs.html: Output Level 140 mV (−17 dBV, with RIAA EQ) at 1 kHz, 3.54 cm/sec; https://manualmachine.com/yamaha/tts303/16685697-specifications same – this is the NOMINAL line-mode output at the reference groove velocity, not a maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(140 mV line-mode output / 2.5 mV cartridge output) = 35.0 dB built-in phono EQ gain (https://usa.yamaha.com/products/audio_visual/hifi_components/tt-s303/specs.html)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://usa.yamaha.com/products/audio_visual/hifi_components/tt-s303/specs.html",
+    "https://cdn.shopify.com/s/files/1/1404/0077/files/TTS303_NPB.pdf",
+    "https://manualmachine.com/yamaha/tts303/16685697-specifications"
+  ],
+  "notes": "Belt-drive turntable with factory-fitted MM cartridge on a 10 g headshell (model not named by Yamaha) and a built-in RIAA phono EQ. One RCA output pair with a PHONO/LINE switch: outputs.0 = phono mode (cartridge direct, 2.5 mV ±3 dB at 1 kHz, 3.54 cm/s), outputs.1 = line mode (same RCA jacks, 140 mV / −17 dBV with RIAA EQ). Rated data only (Yamaha USA spec page, Yamaha product brochure PDF, manualmachine spec copy); no bench measurements found. outputs.1.maxOutputVrms holds the nominal 140 mV at 3.54 cm/s, not a clipping maximum (validator WARN expected) – verify. Not published: cartridge recommended load (47 kΩ would be the MM norm but is not stated), load capacitance, internal impedance, line-mode output impedance. Tracking force 3.5 ±0.5 g, cartridge 5.0 g."
+}

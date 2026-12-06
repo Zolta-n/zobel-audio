@@ -1,0 +1,357 @@
+{
+  "id": "yamaha-ha-l7a",
+  "name": "HA-L7A",
+  "category": "headphone_amp",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.4,
+          "maxInputVrms": 3.1
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 214,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 8.8,
+          "maxCurrentMa": 227,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1655
+            },
+            {
+              "ohm": 600,
+              "mw": 129
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 8.8,
+          "maxCurrentMa": 227,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1655
+            },
+            {
+              "ohm": 600,
+              "mw": 129
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 5.66,
+          "maxCurrentMa": 176.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1000
+            }
+          ],
+          "gainDb": 12
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118.6,
+      "thdPlusNPct": 0.0019,
+      "intrinsicJitterPs": 7,
+      "chipset": "ES9038PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (spec table: analog RCA input impedance 50 kΩ)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (input sensitivity 1.4 V for HP OUT; 0.2 V for PRE OUT, 2.0 V for LINE OUT)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://hifinews.com/node/134497 (HFN: analogue input feeds ES9842QPRO ADC 'with a limit of 3.1V'); rated max input 2.8 V in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Optical: PCM 32–96 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Optical: PCM 32–96 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Optical: PCM 32–96 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Coaxial: PCM 32–192 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Coaxial: PCM 32–192 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (Coaxial: PCM 32–192 kHz, 16/24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (USB Type-B: PCM 44.1–384 kHz, 16/24/32-bit; DSD 2.8/5.6/11.2 MHz (ASIO Native, DoP) – 11.2 MHz = DSD256 stored as 11.3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (USB Type-B: PCM 44.1–384 kHz, 16/24/32-bit; DSD 2.8/5.6/11.2 MHz (ASIO Native, DoP) – 11.2 MHz = DSD256 stored as 11.3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (USB Type-B: PCM 44.1–384 kHz, 16/24/32-bit; DSD 2.8/5.6/11.2 MHz (ASIO Native, DoP) – 11.2 MHz = DSD256 stored as 11.3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html; https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (USB Type-B: PCM 44.1–384 kHz, 16/24/32-bit; DSD 2.8/5.6/11.2 MHz (ASIO Native, DoP) – 11.2 MHz = DSD256 stored as 11.3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (PRE/LINE OUT RCA output impedance 470 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (LINE OUT rated level RCA 2 V with 2 V analog input / fixed line mode; PRE OUT is variable – max in pre mode not published for RCA)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/134498 (HFN lab: balanced output impedance 214 Ω, 225 Ω at 20 Hz); rated XLR 440 Ω in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (LINE OUT rated level XLR 4 V, fixed line mode); HFN lab https://hifinews.com/node/134498 measured 14.3 V max (clipping) on balanced out in variable pre mode at volume −3.5 dB",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); √(0.129 W × 600 Ω) = 8.80 V consistent",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) = √(1.655 W / 32 Ω) = 227 mA from HFN measured 1655 mW/32 Ω (https://hifinews.com/node/134497); HFN 420 mW/8 Ω protection-limited → √(0.42/8) = 229 mA consistent",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); rated 1000 mW/32 Ω (0.01% THD) in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); rated High 12 dB / Low 0 dB in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); √(0.129 W × 600 Ω) = 8.80 V consistent",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: √(P/R) = √(1.655 W / 32 Ω) = 227 mA from HFN measured 1655 mW/32 Ω (https://hifinews.com/node/134497); HFN 420 mW/8 Ω protection-limited → √(0.42/8) = 229 mA consistent",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); rated 1000 mW/32 Ω (0.01% THD) in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://hifinews.com/node/134497 (HFN: 1655 mW/32 Ω Hi gain, 129 mW/600 Ω, 'maximum 8.8V', '700mohm output impedance', Hi gain +11.5 dB; jack not stated – applied to both balanced outputs); rated High 12 dB / Low 0 dB in https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: √(P·R) = √(1.0 W × 32 Ω) = 5.66 V from rated 1000 mW + 1000 mW (1 kHz, 0.01% THD, 32 Ω) for unbalanced output (https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf; https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html) – single-load rating, true swing into high Z may be higher",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: √(P/R) = √(1.0 W / 32 Ω) = 176.8 mA from rated 1000 mW/32 Ω (https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf; https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf; https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html (1000 mW + 1000 mW, 1 kHz, 0.01% THD, 32 Ω, same rating for balanced and unbalanced)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.gainDb": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (gain switch High: 12 dB, Low: 0 dB – device-level, High stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/134498 (A-wtd S/N 118.6 dB S/PDIF / 118.7 dB USB, stored as dynamic range); rated S/N >120 dB in https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/134498 (distortion & noise 1 kHz 0 dBFS: 0.0019%; 0.0002% at −30 dBFS)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/134498 (digital jitter 7 / 6 / 5 ps at 48 / 96 / 192 kHz; 48 kHz stored)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf (DAC ESS ES9038PRO; ADC ES9842PRO for analog input); ES9842QPRO ADC also named by https://hifinews.com/node/134497",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://au.yamaha.com/files/download/other_assets/0/1592320/web_AV21-0192_HA-L7A_ug_UAGL_En_A0.pdf",
+    "https://usa.yamaha.com/audio/headphones/products/headphone-amplifiers/ha-l7a/specs.html",
+    "https://hifinews.com/node/134497",
+    "https://hifinews.com/node/134498",
+    "https://usa.yamaha.com/products/audio_visual/headphones/ha-l7a/index.html",
+    "https://test.alpha-audio.net/review/review-yamaha-ha-l7a-headphone-amplifier/4/"
+  ],
+  "notes": "DAC / headphone amp / preamp, ES9038PRO DAC; analog RCA input is digitised by ES9842PRO ADC (max 2.8 V rated, 3.1 V HFN). Ports per user guide: inputs.0 RCA analog (50 kΩ, sens 1.4 V HP / 0.2 V PRE / 2.0 V LINE), inputs.1 optical ≤96/24, inputs.2 coax ≤192/24, inputs.3 USB-B ≤384/32 + DSD256. Outputs: outputs.0 RCA and outputs.1 XLR3 PRE/LINE OUT (switchable fixed LINE or variable PRE; rated LINE 2 V/470 Ω RCA, 4 V/440 Ω XLR; PRE 1 V/2 V at 0.2 V in). HFN lab measured balanced output 214 Ω (rated 440 Ω kept in notes) and 14.3 V max in variable mode at −3.5 dB volume – stored max is rated 4 V fixed-line level. Headphone: outputs.2 4-pin XLR, outputs.3 4.4 mm Pentaconn (connector enum has no 4.4 mm → trs + balanced), outputs.4 6.3 mm SE. Rated 1000 mW/32 Ω for all jacks (0.01% THD); HFN measured 1655 mW/32 Ω Hi gain (280 mW Lo, ADC-input-limited), 129 mW/600 Ω, 420 mW/8 Ω (protection), 8.8 V max, Zout 0.7 Ω, gain −0.2/+11.5 dB (rated 0/12 dB) – HFN did not say which jack; applied to both balanced jacks; SE jack left at rated/derived, Zout unpublished. Recommended headphone impedance 32–600 Ω (US spec) / 8–600 Ω (user guide). DAC: HFN A-wtd S/N 118.6 dB, THD+N 0.0019% 1 kHz 0 dBFS, jitter 7 ps; rated S/N >120 dB, THD ≤0.003% (300 mW/32 Ω). US overview page also mentions ES9842QPRO (ADC) – not the DAC. Alpha Audio measurements are graphs only."
+}

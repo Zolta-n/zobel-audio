@@ -1,0 +1,82 @@
+{
+  "id": "yamaha-musiccast-vinyl-500",
+  "name": "MusicCast VINYL 500 (TT-N503)",
+  "category": "turntable",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": null,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.45
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://th.yamaha.com/files/download/other_assets/4/1218844/AV21-0075_TT-N503_owners_manual_EnFrEs_UCABLP_D0.pdf (owner's manual, Cartridge section): 'Type . . . MM type'; https://asia-oceania.yamaha.com/en/audio/home-audio/products/hifi-components/musiccast-vinyl-500/specs.html: 'MM type'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://th.yamaha.com/files/download/other_assets/4/1218844/AV21-0075_TT-N503_owners_manual_EnFrEs_UCABLP_D0.pdf: cartridge 'Output voltage . . . 2.5 mV (1 kHz, 3.54 cm/sec)' and 'PHONO OUT (1 kHz, 3.54 cm/sec) 2.5 mV ±3 dBV'; https://asia-oceania.yamaha.com/en/audio/home-audio/products/hifi-components/musiccast-vinyl-500/specs.html: same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://th.yamaha.com/files/download/other_assets/4/1218844/AV21-0075_TT-N503_owners_manual_EnFrEs_UCABLP_D0.pdf: Phono audio section 'LINE OUT 450 mV (–7 dBV)' (1 kHz, 3.54 cm/s reference groove, via built-in RIAA EQ); https://asia-oceania.yamaha.com/en/audio/home-audio/products/hifi-components/musiccast-vinyl-500/specs.html: '450 mV (-7 dBV, with RIAA EQ, 1 kHz, 3.54 cm/sec)'. Reference-groove programme level as in rega-planar-1-plus, not a clipping point; network/Bluetooth audio leaves the same jack at 2.0 ± 0.3 V (0 dBFS)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://th.yamaha.com/files/download/other_assets/4/1218844/AV21-0075_TT-N503_owners_manual_EnFrEs_UCABLP_D0.pdf",
+    "https://asia-oceania.yamaha.com/en/audio/home-audio/products/hifi-components/musiccast-vinyl-500/specs.html",
+    "https://manualmachine.com/yamaha/ttn503/16685763-specifications"
+  ],
+  "notes": "Belt-drive turntable with factory-fitted MM cartridge (model not named; 2.5 mV, VTF 3.5 ± 0.5 g), built-in phono EQ, Wi-Fi/Ethernet MusicCast, AirPlay, Spotify Connect, Bluetooth 4.2 (SBC/AAC) – network/BT not modellable. Ports (owner's manual): outputs.0 PHONO OUT (raw cartridge, for an external phono stage; network functions unavailable in this mode), outputs.1 LINE OUT (record via built-in phono EQ, 450 mV at 3.54 cm/s; also carries network/BT audio at 2.0 ± 0.3 V, 1 kHz 0 dB). A rear audio-output select switch chooses LINE OUT (default) or PHONO OUT, so only one is live at a time. Rated: phono S/N 67 dB (A-wtd, 20 kHz LPF), network S/N 110 dB IHF-A, DR 100 dB, THD 0.003% (network path), wow & flutter 0.2%. NOT PUBLISHED: cartridge internal impedance, recommended load R/C, LINE OUT output impedance, A/D details. LINE OUT maxOutputVrms 0.45 V is the reference-groove level (verify; expect <0.5 V WARN). No bench measurement found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

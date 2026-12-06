@@ -1,0 +1,202 @@
+{
+  "id": "yamaha-wxc-70a",
+  "name": "WXC-70A",
+  "category": "preamp",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 700,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/ (User Guide EN, Specifications): maximum allowable input 'AUX IN 2.4 V or more' (1 kHz, 0.5% THD); same in https://data.yamaha.com/download/files/3224946",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: OPT IN 'PCM 2ch only'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: OPT IN 32/44.1/48/88.2/96/176.4/192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "derived: user guide lists only supported sample rates for the optical input (PCM 2ch only); S/PDIF (IEC 60958) carries at most 24-bit audio words, so 24-bit is the interface maximum (https://data.yamaha.com/en/download/files/3224938/)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: rated output/output impedance 'PRE OUT L/R (1 kHz) 2.0 V/700 Ω'; same in https://data.yamaha.com/download/files/3224946",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: maximum output 'PRE OUT (0.9% THD) Preamp mode/Player mode (Gain offset: +6 dB) 4.0 V' (rated output 2.0 V)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: 'PRE OUT SUBWOOFER (30 Hz L=R) 4.0 V/470 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: PRE OUT SUBWOOFER rated output 4.0 V (30 Hz, L=R) – rated level, not a stated clipping point",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: digital output (optical/coaxial) '2-channel PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: digital output 'supported sampling frequency: 48 kHz' (single fixed rate stated; same in https://data.yamaha.com/download/files/3224946)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: bit depth not published; S/PDIF (IEC 60958) carries at most 24-bit words (https://data.yamaha.com/en/download/files/3224938/)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: digital output (optical/coaxial) '2-channel PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://data.yamaha.com/en/download/files/3224938/: digital output 'supported sampling frequency: 48 kHz' (single fixed rate stated; same in https://data.yamaha.com/download/files/3224946)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: bit depth not published; S/PDIF (IEC 60958) carries at most 24-bit words (https://data.yamaha.com/en/download/files/3224938/)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/hifi-components/wxc-70a/: 'ESS SABRE ES9039Q2M DAC with 384 kHz / 32-bit processing'; https://www.audioadvice.com/blogs/expert-advice/yamaha-wxa-70a-and-wxc-70a-review: ES9039Q2M",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://data.yamaha.com/en/download/files/3224938/",
+    "https://data.yamaha.com/download/files/3224946",
+    "https://uk.yamaha.com/en/audio/home-audio/products/hifi-components/wxc-70a/",
+    "https://www.audioadvice.com/blogs/expert-advice/yamaha-wxa-70a-and-wxc-70a-review"
+  ],
+  "notes": "Compact streaming preamp/streamer (no power amp, no phono, no headphone jack). Ports: inputs.0 AUX IN RCA, inputs.1 optical; outputs.0 PRE OUT L/R RCA, outputs.1 mono SUBWOOFER PRE OUT, outputs.2 coaxial out, outputs.3 optical out. Preamp mode = variable PRE OUT/digital out; Player mode = volume disabled (fixed output; +6 dB gain offset option). Not modellable: HDMI eARC/ARC (2ch PCM 192/24), USB-A memory playback (to 384/32, DSD 11.2 MHz), Wi-Fi/Ethernet streaming, Bluetooth 5.3 SBC/AAC, 12 V trigger, YPAO. Rated (EN user guide): PRE OUT 2.0 V/700 Ω (1 kHz), max 4.0 V (0.9% THD); SUB 4.0 V/470 Ω; THD 0.003% PRE OUT (AES-17, 20 Hz–20 kHz – THD, not THD+N, so not stored as dac.thdPlusNPct); S/N 112 dB digital / 98 dB AUX (IHF-A; S/N, not stored as dynamic range); FR 10 Hz–38 kHz −3 dB. Digital outputs are stated as 2ch PCM 48 kHz only (likely resampled) – checker confirm. NOT PUBLISHED: AUX input impedance/sensitivity, gain, DAC DR/THD+N. No bench measurement found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "yamaha-cd-c603",
+  "name": "CD-C603",
+  "category": "source",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 96
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25 (owner's manual Specifications): output level '2.0±0.3 V' (1 kHz, 0 dB, Fs 44.1 kHz) – nominal 2.0 V stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25: dynamic range '96 dB or higher' (1 kHz, 0 dB, Fs 44.1 kHz); https://cdn.shopify.com/s/files/1/1404/0077/files/CDC603.pdf (Yamaha brochure): 'Dynamic Range 96 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: digital output rate/bit depth not published (https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25 lists only 'OPTICAL x 1'); Red Book CD-DA = 16-bit/44.1 kHz PCM; whether USB-memory files (WAV/FLAC to 96 kHz/24-bit per https://cdn.shopify.com/s/files/1/1404/0077/files/CDC603.pdf) leave the optical output at native rate is not stated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: digital output rate/bit depth not published (https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25 lists only 'OPTICAL x 1'); Red Book CD-DA = 16-bit/44.1 kHz PCM; whether USB-memory files (WAV/FLAC to 96 kHz/24-bit per https://cdn.shopify.com/s/files/1/1404/0077/files/CDC603.pdf) leave the optical output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: digital output rate/bit depth not published (https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25 lists only 'OPTICAL x 1'); Red Book CD-DA = 16-bit/44.1 kHz PCM; whether USB-memory files (WAV/FLAC to 96 kHz/24-bit per https://cdn.shopify.com/s/files/1/1404/0077/files/CDC603.pdf) leave the optical output at native rate is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.manualowl.com/m/Yamaha/CD-C603/Manual/723013?page=25",
+    "https://cdn.shopify.com/s/files/1/1404/0077/files/CDC603.pdf"
+  ],
+  "notes": "5-disc CD changer (CD/CD-R/RW incl. MP3/WMA data discs) with front USB-A (USB 2.0) for MP3/WMA/AAC/WAV/FLAC playback (WAV/FLAC to 96/24) – not modelled; no digital inputs, no headphone jack. Ports: outputs.0 fixed RCA analogue out, outputs.1 optical digital out (no coaxial). Rated (owner's manual p.25 + Yamaha brochure): output 2.0 ± 0.3 V, FR 2 Hz–20 kHz (CD), 2 Hz–44 kHz −3 dB (96 kHz files), S/N 105 dB (IHF-A), DR 96 dB, THD 0.003% (THD only, not THD+N – not stored). No bench measurement found. NOT FOUND: analogue output impedance, THD+N, DAC chip. Digital-out 16/44.1 derived from CD (verify). Same electrical spec as CD-S303.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "chipset"
+    }
+  ]
+}
