@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": 4.0,
-          "sensitivityDb_2_83V_1m": 88,
+          "sensitivityDb_2_83V_1m": 86,
           "powerHandlingW": 300
         }
       }
@@ -28,16 +28,15 @@
       "corroborated": true
     },
     "inputs.0.minImpedanceOhm": {
-      "source": "https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/ (\"Minimum Impedance (20 Hz to 20 kHz) 4.0 Ohms @ 2.5 kHz\"); same in https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/; Alpha Audio impedance measurement https://alpha-audio.net/review/review-monitor-audio-platinum-200-gen3-platinum-slab/4/ also reports a 4 Ω minimum (no frequency given)",
+      "source": "https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/ (\"Minimum Impedance (20 Hz to 20 kHz) 4.0 Ohms @ 2.5 kHz\"); same in https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/; Alpha Audio impedance measurement https://alpha-audio.net/review/review-monitor-audio-platinum-200-gen3-platinum-slab/4/ also reports a 4 Ω minimum (no frequency given); Audio (PL) lab https://audio.com.pl/files/els/3117-Monitor Audio PLATINUM 200 G3.pdf measured ~4 Ω at 3.5 kHz",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/ (\"Sensitivity (2.83 Vrms @ 1m, Free-Field) 88 dB\"); same in https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://audio.com.pl/files/els/3117-Monitor Audio PLATINUM 200 G3.pdf (Audio (PL) lab test: 'Czułość (2,83 V/1 m) [dB] 86', measured in half-space; the reviewers add that free-field would be ~3 dB lower). Rated \"Sensitivity (2.83 Vrms @ 1m, Free-Field) 88 dB\" on https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/, https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/ and the MA Platinum 3G spec sheet https://audiotehnika.ee/media/wysiwyg/files/MA_Platinum-3G.pdf",
+      "confidence": "measured",
+      "status": "verify"
     },
     "inputs.0.powerHandlingW": {
       "source": "https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/ (\"Continuous Power Handling (RMS into 4 Ohms, Pink Noise with 6dB Crest Factor) 300 W\"); same in https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/",
@@ -50,7 +49,9 @@
   "sources": [
     "https://www.monitoraudio.com/en/product-ranges/platinum-series-3g/platinum-200-3g/",
     "https://www.musicdirect.com/speakers/monitor-audio-platinum-200-3g-floor-standing-speakers-pair/",
-    "https://alpha-audio.net/review/review-monitor-audio-platinum-200-gen3-platinum-slab/4/"
+    "https://alpha-audio.net/review/review-monitor-audio-platinum-200-gen3-platinum-slab/4/",
+    "https://audio.com.pl/files/els/3117-Monitor Audio PLATINUM 200 G3.pdf",
+    "https://audiotehnika.ee/media/wysiwyg/files/MA_Platinum-3G.pdf"
   ],
-  "notes": "3-way floorstander. All values rated (Monitor Audio spec table, 2.83 Vrms/1m, no conversion), corroborated by Music Direct. Alpha Audio measured impedance minimum ~4 Ω, consistent with rated 4.0 Ω @ 2.5 kHz (Alpha gives no sensitivity). Recommended amp 150–600 W RMS into 4 Ω. FR in-room 23 Hz–60 kHz (-6 dB)."
+  "notes": "3-way floorstander. Impedance and power handling rated (Monitor Audio spec table), corroborated by Music Direct and the MA Platinum 3G spec sheet. Alpha Audio measured impedance minimum ~4 Ω, consistent with rated 4.0 Ω @ 2.5 kHz (Alpha gives no sensitivity). Recommended amp 150–600 W RMS into 4 Ω. FR in-room 23 Hz–60 kHz (-6 dB). Check 2026-12-06: FIXED sensitivity 88 dB (rated) -> 86 dB measured (Audio (PL) lab, 2.83 V/1 m, half-space; status verify) per keep-measured rule. Doubt: Audio measured half-space and says free-field would be ~3 dB lower still (~83 dB) vs rated 88 dB free-field, while Stereophile confirmed the rated 88 dB on the sibling Platinum 300 3G – owner to decide. Audio also measured min ~4 Ω at 3.5 kHz (rated @ 2.5 kHz) and agrees with 4 Ω nominal. Other values re-confirmed on maker page, Music Direct, spec sheet, Alpha Audio."
 }

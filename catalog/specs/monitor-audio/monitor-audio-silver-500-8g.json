@@ -11,7 +11,7 @@
         "balanced": false,
         "specs": {
           "kind": "speaker_load",
-          "nominalImpedanceOhm": 8,
+          "nominalImpedanceOhm": 4,
           "minImpedanceOhm": 3.84,
           "sensitivityDb_2_83V_1m": 89.9,
           "powerHandlingW": 250
@@ -22,9 +22,9 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://www.sevenoakssoundandvision.co.uk/p-129313-monitor-audio-silver-500-8g-floorstanding-speakers.aspx (retailer copy of Monitor Audio spec table: \"Nominal Impedance 8Ω\"; eCoustics \"8 Ohms\"); same in https://www.ecoustics.com/products/monitor-audio-silver-series-8g-loudspeakers/. CONFLICT: HFN lab report https://hifinews.com/node/135269 calls it \"a 4ohm nominal speaker, not 8ohm\" (measured min 3.84 ohm/151 Hz, EPDR 1.8 ohm/97 Hz)",
-      "confidence": "rated",
-      "status": "verify"
+      "source": "https://hifinews.com/node/135269 (Hi-Fi News lab report: \"this is a 4ohm nominal speaker, not 8ohm\"; measured min 3.84 ohm @ 151 Hz, EPDR 1.8 ohm/97 Hz). Maker rating is \"Nominal Impedance 8 Ohms\" (https://www.monitoraudio.com/en/product-ranges/silver-series-8g/silver-500-8g/, https://www.sevenoakssoundandvision.co.uk/p-129313-monitor-audio-silver-500-8g-floorstanding-speakers.aspx, https://www.audioadvisor.com/products/monitor-audio-silver-500-8g-speaker, eCoustics), but the same tables give \"Minimum Impedance 3.6 Ohms @ 2 kHz\" - below the IEC 60268-5 floor of 80% of nominal (6.4 ohm for 8 ohm), so the 8 ohm rating contradicts the maker's own minimum; maker also lists recommended amp power into 4 ohm (125-500 W) first. Stored 4 ohm per HFN.",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.minImpedanceOhm": {
       "source": "https://hifinews.com/node/135269 (Hi-Fi News lab report: minimum impedance 3.84 ohm @ 151 Hz, 20 Hz-20 kHz). Rated: \"Minimum Impedance 3.6Ω @ 2 kHz\" on https://www.sevenoakssoundandvision.co.uk/p-129313-monitor-audio-silver-500-8g-floorstanding-speakers.aspx and eCoustics",
@@ -49,7 +49,8 @@
     "https://hifinews.com/node/135269",
     "https://www.sevenoakssoundandvision.co.uk/p-129313-monitor-audio-silver-500-8g-floorstanding-speakers.aspx",
     "https://www.ecoustics.com/products/monitor-audio-silver-series-8g-loudspeakers/",
-    "https://www.monitoraudio.com/en/product-ranges/silver-series-8g/silver-500-8g/"
+    "https://www.monitoraudio.com/en/product-ranges/silver-series-8g/silver-500-8g/",
+    "https://www.audioadvisor.com/products/monitor-audio-silver-500-8g-speaker"
   ],
-  "notes": "Silver 500 8G (3-way floorstander). Sensitivity 89.9 dB and min impedance 3.84 ohm/151 Hz MEASURED by Hi-Fi News lab (rated 90 dB free-field; rated min 3.6 ohm @ 2 kHz - lower than measured, kept measured per rule). Nominal 8 ohm is the maker rating but HFN states it is effectively a 4 ohm nominal speaker (EPDR min 1.8 ohm/97 Hz) - nominal marked verify for checker. Power handling 250 W CTA 426-B continuous (rated). Recommended amp 60-250 W/8 ohm, 125-500 W/4 ohm. HFN: LF -6 dB 31 Hz, response error +/-1.7 dB, pair match 0.45 dB."
+  "notes": "Silver 500 8G (3-way floorstander). Sensitivity 89.9 dB and min impedance 3.84 ohm/151 Hz MEASURED by Hi-Fi News lab (rated 90 dB free-field; rated min 3.6 ohm @ 2 kHz - lower than measured, kept measured per rule). Nominal stored as 4 ohm per HFN lab (\"a 4ohm nominal speaker, not 8ohm\"; EPDR min 1.8 ohm/97 Hz); maker rates 8 ohm, but its own published minimum 3.6 ohm @ 2 kHz is incompatible with an 8 ohm rating (IEC 60268-5 80% rule), so the engine should treat it as a 4 ohm load (sens/W and amp power looked up at 4 ohm). Power handling 250 W CTA 426-B continuous (rated). Recommended amp 60-250 W/8 ohm, 125-500 W/4 ohm. HFN: LF -6 dB 31 Hz, response error +/-1.7 dB, pair match 0.45 dB. Check 2026-12-06: all values re-confirmed on HFN lab report, maker page, Sevenoaks, Audio Advisor (added) and eCoustics; FIXED nominalImpedanceOhm 8 (rated) -> 4 (HFN, measured-based). eCoustics' table mislabels the 3.6 ohm figure 'Maximum Impedance' and its 90 dB 'Installed' - maker page/Sevenoaks/Audio Advisor carry the correct labels."
 }
