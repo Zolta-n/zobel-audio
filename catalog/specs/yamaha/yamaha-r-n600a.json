@@ -164,6 +164,16 @@
           "maxVrms": null,
           "maxCurrentMa": null
         }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1000,
+          "maxOutputVrms": null
+        }
       }
     ],
     "dac": {
@@ -342,7 +352,7 @@
       "status": "filled"
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html (Specifications): Rated output voltage/output impedance 'LINE OUT 200 mV/1.0 kΩ' (CD input 1 kHz 200 mV)",
+      "source": "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html (Specifications): Rated output voltage/output impedance (CD etc. input 1 kHz, 200 mV) 'LINE OUT 200 mV/1.0 kΩ'; jack = LINE 2 OUT per https://cdn.shopify.com/s/files/1/1404/0077/files/RN600A_roon.pdf ('Analog Audio :2 (LINE 2, LINE 3)')",
       "confidence": "rated",
       "status": "filled"
     },
@@ -352,15 +362,20 @@
       "status": "filled"
     },
     "outputs.3.outputImpedanceOhm": {
-      "source": "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html (Specifications): headphone row '(1 kHz, 200 mV, 8 Ω load) 410 mV/470 Ω' – Yamaha's usual 'rated output voltage/output impedance' format (cf. A-S501 PHONES 430 mV/470 Ω)",
+      "source": "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html (Specifications): headphone row '(1 kHz, 200 mV, 8 Ω load) 410 mV/470 Ω' – Yamaha's usual 'rated output voltage/output impedance' format (cf. A-S501 PHONES 430 mV/470 Ω). Check: consistent with Yamaha's resistor-fed headphone jack – 200 mV in at 42 dB gain ≈ 25.3 V at the speaker terminals, 25.3 V × 8/(470+8) = 0.42 V ≈ the published 410 mV, so 470 Ω is the source impedance",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "dac.chipset": {
       "source": "https://usa.yamaha.com/products/audio_visual/hifi_components/r-n600a: ESS SABRE ES9010K2M 32-bit/384 kHz; https://www.hifireport.com/yamaha-r-n600a-review/ same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html (Specifications): 'LINE OUT 200 mV/1.0 kΩ' (single row covering both outputs); jack = LINE 3 OUT per https://cdn.shopify.com/s/files/1/1404/0077/files/RN600A_roon.pdf ('Outputs ... Analog Audio :2 (LINE 2, LINE 3)')",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -398,13 +413,19 @@
       "portType": "dac",
       "index": 0,
       "field": "thdPlusNPct"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxOutputVrms"
     }
   ],
   "sources": [
     "https://manual.yamaha.com/av/22/rn600a/en-US/9938559755.html",
     "https://manual.yamaha.com/av/22/rn600a/en-US/10045303563.html",
     "https://usa.yamaha.com/products/audio_visual/hifi_components/r-n600a",
-    "https://www.hifireport.com/yamaha-r-n600a-review/"
+    "https://www.hifireport.com/yamaha-r-n600a-review/",
+    "https://cdn.shopify.com/s/files/1/1404/0077/files/RN600A_roon.pdf"
   ],
-  "notes": "MusicCast streaming stereo receiver, 80 W/8 Ω, MM phono, ES9010K2M DAC. No USB DAC input: the front USB-A port plays files from USB memory only (hifireport: R-N600A omits the R-N800A's USB-B input) – not modelled; network/Wi-Fi/Bluetooth (SBC/AAC)/AirPlay 2/tuner not modellable; no HDMI. Ports (manual Specifications): inputs.0–3 RCA CD/LINE1/LINE2/LINE3 ('Audio x 5 including PHONO'), inputs.4 PHONO MM, inputs.5–6 optical 1/2, inputs.7–8 coaxial 1/2 (PCM only, 32–192 kHz). Outputs: speaker A/B (one port), outputs.1 LINE OUT (200 mV/1.0 kΩ, fed from the selected input), outputs.2 mono SUBWOOFER OUT, outputs.3 headphone. No PRE OUT. OPEN DOUBT: manual lists 'Audio x 2' analogue outputs but only one LINE OUT row in the voltage table – the second (maybe SUBWOOFER counted, or a 2nd line/rec out) unconfirmed; only one line_out modelled besides the sub out. Rated: 80 W+80 W/8 Ω (20–20k, 0.07% THD), IEC 85 W (UK/EU), JEITA 115 W, dynamic 105/125/150/175 W 8/6/4/2 Ω, DF ≥150, PHONO 3.5 mV/47 kΩ max 60 mV, line 200 mV/47 kΩ max 2.2 V, LINE OUT 200 mV/1.0 kΩ, SUB OUT 4.0 V/1.2 kΩ, PHONES 410 mV/470 Ω (1 kHz, 200 mV in, 8 Ω load), S/N 87 dB phono / 100 dB line, THD+N 0.015% line→SP 40 W, 0.025% phono→LINE OUT, residual noise 30 µV. No bench measurement found. Headphone 470 Ω stored as rated/verify (row label in the web manual reads 'Rated Output Power' but the value format is Yamaha's voltage/impedance pair). DAC DR/THD+N not published."
+  "notes": "MusicCast streaming stereo receiver, 80 W/8 Ω, MM phono, ES9010K2M DAC. No USB DAC input: the front USB-A port plays files from USB memory only (hifireport: R-N600A omits the R-N800A's USB-B input) – not modelled; network/Wi-Fi/Bluetooth (SBC/AAC)/AirPlay 2/tuner not modellable; no HDMI. Ports (manual Specifications): inputs.0–3 RCA CD/LINE1/LINE2/LINE3 ('Audio x 5 including PHONO'), inputs.4 PHONO MM, inputs.5–6 optical 1/2, inputs.7–8 coaxial 1/2 (PCM only, 32–192 kHz). Outputs: speaker A/B (one port), outputs.1 LINE OUT (200 mV/1.0 kΩ, fed from the selected input), outputs.2 mono SUBWOOFER OUT, outputs.3 headphone. No PRE OUT. Analogue outputs 'Audio x 2' = LINE 2 OUT (outputs.1) and LINE 3 OUT (outputs.4), both 200 mV/1.0 kΩ (resolved at check). Rated: 80 W+80 W/8 Ω (20–20k, 0.07% THD), IEC 85 W (UK/EU), JEITA 115 W, dynamic 105/125/150/175 W 8/6/4/2 Ω, DF ≥150, PHONO 3.5 mV/47 kΩ max 60 mV, line 200 mV/47 kΩ max 2.2 V, LINE OUT 200 mV/1.0 kΩ, SUB OUT 4.0 V/1.2 kΩ, PHONES 410 mV/470 Ω (1 kHz, 200 mV in, 8 Ω load), S/N 87 dB phono / 100 dB line, THD+N 0.015% line→SP 40 W, 0.025% phono→LINE OUT, residual noise 30 µV. No bench measurement found. Headphone 470 Ω stored as rated/verify (row label in the web manual reads 'Rated Output Power' but the value format is Yamaha's voltage/impedance pair). DAC DR/THD+N not published. CHECK 2026-12-07: all manual values re-confirmed; added outputs.4 LINE 3 OUT (Yamaha sheet https://cdn.shopify.com/s/files/1/1404/0077/files/RN600A_roon.pdf lists analogue outputs LINE 2 + LINE 3); headphone 470 Ω confirmed by 410 mV/8 Ω arithmetic → filled."
 }

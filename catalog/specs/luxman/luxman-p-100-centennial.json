@@ -12,7 +12,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 14000,
-          "inputSensitivityVrms": 1.0
+          "inputSensitivityVrms": 1
         }
       },
       {
@@ -22,7 +22,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 2.0
+          "inputSensitivityVrms": 2
         }
       },
       {
@@ -32,7 +32,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 2.0
+          "inputSensitivityVrms": 2
         }
       }
     ],
@@ -247,7 +247,7 @@
     "https://www.luxman.co.jp/asset/manual/P-100_AG00238G26A_20240930.pdf",
     "https://headphones.com/products/luxman-p-100-centennial-headphone-amplifier"
   ],
-  "notes": "Analogue headphone amp (no DAC), successor to P-750u. No bench measurement found. Ports per manual: inputs.0 RCA LINE, inputs.1–2 XLR BAL LINE-1/2 (phase switch); outputs.0 PHONES-1 6.3 mm unbalanced, outputs.1 PHONES-2 4.4 mm balanced (trs, balanced:true – no 4.4 mm connector type), outputs.2 PHONES-3 4-pin XLR balanced, outputs.3 PHONES-4 pair of 3-pin XLR jacks (one per channel, parallel BTL mode – modelled as one port; no separate rating published, all null), outputs.4 RCA THROUGH OUT (loop-through of LINE input, not volume controlled – no level/impedance; nulls). 3.5 mm control in/out not modelled. Recommended loads 8–600 Ω unbal, 16–600 Ω bal (8–600 Ω in G-DIV mode). Rated: THD 0.0025 % (unbal 4 W/8 Ω) / 0.0015 % (bal 8 W/16 Ω), S/N 117/119 dB IHF-A, FR 20 Hz–20 kHz +0/−0.1 dB, 10 Hz–170 kHz −3 dB (headphones.com copy says 175 kHz), instantaneous max 5 W/8 Ω unbal, 20 W/8 Ω bal. NOT PUBLISHED: headphone output impedance (null). SENSITIVITY switch is attenuation (0/−6/−12 dB) – gains stored are at HIGH (0 dB). FOR THE CHECKER: Japanese manual read via summary/translation – confirm the sensitivity matrix (LINE→UNBAL 1 V, BAL→BAL 2 V, LINE→BAL 1 V, BAL→UNBAL 1 V); luxman.com id=52 fetch was blocked in this run.",
+  "notes": "Analogue headphone amp (no DAC), successor to P-750u. No bench measurement found. Ports per manual: inputs.0 RCA LINE, inputs.1–2 XLR BAL LINE-1/2 (phase switch); outputs.0 PHONES-1 6.3 mm unbalanced, outputs.1 PHONES-2 4.4 mm balanced (trs, balanced:true – no 4.4 mm connector type), outputs.2 PHONES-3 4-pin XLR balanced, outputs.3 PHONES-4 pair of 3-pin XLR jacks (one per channel, parallel BTL mode – modelled as one port; no separate rating published, all null), outputs.4 RCA THROUGH OUT (loop-through of LINE input, not volume controlled – no level/impedance; nulls). 3.5 mm control in/out not modelled. Recommended loads 8–600 Ω unbal, 16–600 Ω bal (8–600 Ω in G-DIV mode). Rated: THD 0.0025 % (unbal 4 W/8 Ω) / 0.0015 % (bal 8 W/16 Ω), S/N 117/119 dB IHF-A, FR 20 Hz–20 kHz +0/−0.1 dB, 10 Hz–170 kHz −3 dB (headphones.com copy says 175 kHz), instantaneous max 5 W/8 Ω unbal, 20 W/8 Ω bal. NOT PUBLISHED: headphone output impedance (null). SENSITIVITY switch is attenuation (0/−6/−12 dB) – gains stored are at HIGH (0 dB). FOR THE CHECKER: Japanese manual read via summary/translation – confirm the sensitivity matrix (LINE→UNBAL 1 V, BAL→BAL 2 V, LINE→BAL 1 V, BAL→UNBAL 1 V); luxman.com id=52 fetch was blocked in this run. CHECK 2026-12-07: sensitivity matrix confirmed in JP manual 仕様 (LINE→UNBAL 1 V, BAL LINE→BAL 2 V, LINE→BAL 1 V, BAL LINE→UNBAL 1 V, all at SENSITIVITY HIGH); 14 kΩ (THROUGH OUT off) / 28 kΩ, 4 W/8 Ω, 1 W/32 Ω unbal, 8 W/16 Ω, 4 W/32 Ω bal confirmed in manual; 2 W/16 Ω, 53 mW/600 Ω unbal and 213 mW/600 Ω bal from luxman.com id=52 (prints \"213W\", typo) and headphones.com; derived V/mA/gain maths re-checked (15.05 dB). Correction to port description: PHONES-4 3-pin XLR is BTL-only for two P-100 units used as mono amps in parallel BTL (one channel per unit, ≥16 Ω per manual) – outputs.3 stays all-null. Zout still unpublished (manual + luxman.com). \"Limited\" appears to be the centenary limited-edition package (What Hi-Fi), no separate electrical spec found.",
   "missing_fields": [
     {
       "portType": "outputs",
