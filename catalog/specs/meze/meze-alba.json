@@ -1,0 +1,45 @@
+{
+  "id": "meze-alba",
+  "name": "Alba",
+  "category": "headphone",
+  "manufacturer": "Meze Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 32,
+          "sensitivity": {
+            "value": 109,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://mezeaudio.com/products/alba?utm_id=85 ('32 Ω'); https://www.thomannmusic.com/meze_audio_alba.htm ('Impedance 32 Ohms'); https://techpowerup.com/review/meze-audio-alba-in-ear-monitors ('32 Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://mezeaudio.com/products/alba?utm_id=85 ('109 dB SPL/mW at 1 kHz'); https://www.thomannmusic.com/meze_audio_alba.htm ('109 dB SPL (1 kHz/1 mW)'); https://techpowerup.com/review/meze-audio-alba-in-ear-monitors ('109 dB/mW @1 kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mezeaudio.com/products/alba?utm_id=85",
+    "https://www.thomannmusic.com/meze_audio_alba.htm",
+    "https://techpowerup.com/review/meze-audio-alba-in-ear-monitors"
+  ],
+  "notes": "In-ear monitor (single dynamic driver). Record covers the IEM only: rated 32 Ω, 109 dB SPL/mW at 1 kHz, 15 Hz-25 kHz (mezeaudio.com). Sold with a custom USB-C-to-3.5 mm adapter with built-in DAC/AMP – Meze publishes no electrical specs for it, so it is not modelled (would be a separate dac/headphone_out record). Alba S = same IEM without the dongle (same specs). Rated only – no bench impedance/sensitivity found. Detachable 0.78 mm 2-pin cable with 3.5 mm plug (TechPowerUp also mentions 4.4 mm balanced plug option – not confirmed on maker page); modelled as unbalanced TRS."
+}
