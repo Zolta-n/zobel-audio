@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-06 12:47 (Asia/Shanghai) – batch 31, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (meze-astru; monitor-audio-gold-100-6g, gold-300-6g, platinum-100-3g, studio-89, bronze-50-7g, bronze-300-7g, silver-50-8g, silver-100-8g, silver-300-8g, silver-500-8g, gold-50-6g, gold-500-6g, platinum-200-3g, platinum-300-3g); needs_review: 0. Measured: Gold 100 6G (Stereophile 87 dB), Gold 300 6G (Stereophile/HFN reprint: 4.1 Ω, 88.0 dB), Studio 89 (HFN 86.0 dB, 4.37 Ω), Silver 500 8G (HFN 89.9 dB, 3.84 Ω), Platinum 300 3G (Stereophile 88 dB, 4.2 Ω); rest rated (corroborated). All MA power handling = published CTA 426-B continuous. Monitor Audio continues at monitor-audio-hyphn.
+- For the checker / owner: Gold 100 6G Stereophile min Z 4.4 Ω > 4 Ω nominal is rejected by the validator, so rated 3.9 Ω stored (rule conflict: keep-measured vs validator); Silver 500 8G rated 8 Ω nominal but HFN calls it a 4 Ω load (EPDR 1.8 Ω) – nominal status verify; Studio 89 sensitivity uses HFN 1 kHz figure (mean 85.4); monitoraudio.com pages partly blocked – Gold 6G from dealer-hosted spec sheet PDF, Silver 8G from Sevenoaks/eCoustics copies; Bronze 50 7G HFN review not loaded (lab data may exist); Astru 4.4 mm cable modelled as TRS.
+- Checked: 15 (all batch-30 Audeze + Meze): 14 checked – 1 fixed (meze-109-pro: SoundStage! measurements re-opened, impedance 43 Ω measured replaces rated 40), 13 OK (Elite confirmed on current Tungsten page, Poet on mezeaudio.eu page); 1 needs_review (audeze-lcd-5s – audeze.com 35 Ω vs 30 Ω on five dealer/launch sources). No bench data found for the others. Headphone xlr4 vs trs modelling remains a catalog-wide owner decision.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept).
+- Validator: 0 errors, 81 warnings (447 files; none new).
+
 ## 2026-12-06 08:59 (Asia/Shanghai) – batch 30, scheduled
 - Lineup: Audio Physic verified (Classic 3 → discontinued per official site, entry successor STREAM 1; Tempo Plus → discontinued, successor Tempo CK; +13: STREAM 1, STREAM 3, Classic 15/25 Last Edition, Step CK, Tempo CK, Spark, Avanti RQ, Midex RQ, Codex RQ, Avantera RQ, Cardeas RQ, Medeos (flagship €159,900/pr)). Apple verified (USB-C to 3.5 mm adapter $9 current; +3 wired EarPods USB-C / Lightning / 3.5 mm at $19).
 - Lineup caveats: Audio Physic – no maker prices, all € incl. VAT from auditorium.de (Reference Line prices raised 1 Nov 2026); Step CK, Cardeas RQ, Medeos prices from listing only (per pair assumed); passive inferred for STREAM 1/3, Spark, Medeos; Classic 8/35 discontinued (not in csv); on-wall/centre/architectural/subs out. Apple – Lightning 3.5 mm adapter gone from apple.com; EarPods typed 'Headphones'. No to_verify brands left.
