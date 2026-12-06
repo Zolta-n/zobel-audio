@@ -1,0 +1,55 @@
+{
+  "id": "monitor-audio-gold-500-6g",
+  "name": "Gold 500 6G",
+  "category": "speaker",
+  "manufacturer": "Monitor Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 4.0,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Nominal impedance 4 Ohms'); same in https://www.audioadvisor.com/collections/monitor-audio/products/monitor-audio-gold-500-6g-floorstanding-speakers-high-gloss-black-pair ('Nominal Impedance: 4 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('4.0 Ohms @ 150 Hz'); https://www.audioadvisor.com/collections/monitor-audio/products/monitor-audio-gold-500-6g-floorstanding-speakers-high-gloss-black-pair ('4 Ohms @ 165 Hz') – same value, frequency differs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Sensitivity (2.83V @ 1m) free-field 88.5 dB'); same in https://www.audioadvisor.com/collections/monitor-audio/products/monitor-audio-gold-500-6g-floorstanding-speakers-high-gloss-black-pair ('Sensitivity (2.83v @ 1m, Free-Field): 88.5 dB')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Continuous power handling 300 W'); same in https://www.audioadvisor.com/collections/monitor-audio/products/monitor-audio-gold-500-6g-floorstanding-speakers-high-gloss-black-pair ('Continuous Power Handling (CTA 426-B): 300 W')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf",
+    "https://www.audioadvisor.com/collections/monitor-audio/products/monitor-audio-gold-500-6g-floorstanding-speakers-high-gloss-black-pair"
+  ],
+  "notes": "Gold 500 6G flagship 3-way floorstander. All rated (spec sheet, 2.83V/1m free-field – no conversion), corroborated by Audio Advisor: 4 Ω nominal, min 4.0 Ω (spec sheet @ 150 Hz vs Audio Advisor @ 165 Hz – frequency conflict only), 88.5 dB, 300 W continuous (CTA 426-B), rec. amp 130–600 W into 4 Ω, max peak SPL 122 dB. No bench measurements found. Official product page could not be fetched."
+}

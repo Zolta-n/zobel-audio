@@ -1,0 +1,44 @@
+{
+  "id": "meze-astru",
+  "name": "Astru",
+  "category": "headphone",
+  "manufacturer": "Meze Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 32,
+          "sensitivity": {
+            "value": 111,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://mezeaudio.com/products/astru ('32 Ω'); https://www.thomannmusic.com/meze_audio_astru.htm ('Impedance 32 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://mezeaudio.com/products/astru ('111 dB SPL/mW at 1 kHz'); https://www.thomannmusic.com/meze_audio_astru.htm ('111 dB SPL/mW @ 1 kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://mezeaudio.com/products/astru",
+    "https://www.thomannmusic.com/meze_audio_astru.htm"
+  ],
+  "notes": "Astru flagship IEM (2026), single 10 mm dynamic driver. Rated 32 Ω, 111 dB SPL/mW at 1 kHz, 5 Hz–35 kHz (mezeaudio.com), corroborated by Thomann (Thomann main list also says 20 Hz–20 kHz – inconsistent, freq. range not stored). No bench impedance/sensitivity found (no ASR/squig/Crinacle data located). Stock 1.2 m cable with 0.78 mm 2-pin connectors and 4.4 mm balanced plug plus 4.4→3.5 mm adapter; no 4.4 mm connector type in src/types.ts, modelled as unbalanced TRS like other Meze records."
+}

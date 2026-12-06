@@ -1,0 +1,57 @@
+{
+  "id": "monitor-audio-gold-300-6g",
+  "name": "Gold 300 6G",
+  "category": "speaker",
+  "manufacturer": "Monitor Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 4.1,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Nominal impedance 4 Ohms'); same in https://www.musicdirect.com/speakers/monitor-audio-gold-300-6g-floor-standing-speakers-pair/ ('Nominal Impedance: 4 Ohms'); Stereophile https://stereophile.com/content/monitor-audio-gold-300-6g-loudspeaker-jas-measurements quotes 4 Ω spec",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Stereophile JA measurements https://stereophile.com/content/monitor-audio-gold-300-6g-loudspeaker-jas-measurements ('a minimum value of 4.1 ohms between 157Hz and 175Hz'); HFN lab report reprint https://img.audiomania.ru/images/content/hfn_oct_monitor_audio_gold_300_6g_reprint-low.pdf ('4.09ohm @ 163Hz'); rated 3.9 Ω @ 165 Hz (https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf, https://www.musicdirect.com/speakers/monitor-audio-gold-300-6g-floor-standing-speakers-pair/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "HFN lab report reprint https://img.audiomania.ru/images/content/hfn_oct_monitor_audio_gold_300_6g_reprint-low.pdf (SPL/1m/2.83Vrms 1kHz/mean/IEC: 87.6/88.0/86.5 dB – mean used); Stereophile JA https://stereophile.com/content/monitor-audio-gold-300-6g-loudspeaker-jas-measurements (B-weighted estimate ~1 dB above the 87 dB spec, i.e. ~88 dB); rated 87 dB (https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf, https://www.musicdirect.com/speakers/monitor-audio-gold-300-6g-floor-standing-speakers-pair/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Continuous power handling 250 W', CTA 426-B); Music Direct lists no power handling, only rec. amp 130–500 W",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/monitor-audio-gold-300-6g-loudspeaker-jas-measurements",
+    "https://stereophile.com/content/monitor-audio-gold-300-6g-loudspeaker-martins-measurements",
+    "https://img.audiomania.ru/images/content/hfn_oct_monitor_audio_gold_300_6g_reprint-low.pdf",
+    "https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf",
+    "https://www.musicdirect.com/speakers/monitor-audio-gold-300-6g-floor-standing-speakers-pair/"
+  ],
+  "notes": "Gold 300 6G 3-way floorstander. Measured: min 4.1 Ω @ 157–175 Hz (Stereophile) / 4.09 Ω @ 163 Hz (HFN) – corroborated; sensitivity 88.0 dB mean (HFN; 87.6 @1 kHz, 86.5 IEC), Stereophile JA ~88 dB (estimate), Martin ~88.5 dB (estimate); Stereophile min EPDR 2.13 Ω @ 106 Hz. Rated (spec sheet, Music Direct): 4 Ω, min 3.9 Ω @ 165 Hz (Stereophile quotes an older spec 3.8 Ω @ 365 Hz), 87 dB free-field, 250 W continuous, rec. amp 130–500 W into 4 Ω, max peak SPL 117 dB. Power handling only on spec sheet (single source). HFN page hifinews.com failed to load; reprint PDF used."
+}

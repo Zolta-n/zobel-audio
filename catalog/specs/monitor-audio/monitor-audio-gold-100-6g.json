@@ -1,0 +1,55 @@
+{
+  "id": "monitor-audio-gold-100-6g",
+  "name": "Gold 100 6G",
+  "category": "speaker",
+  "manufacturer": "Monitor Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.9,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Nominal impedance 4 Ohms'); same in https://audiot.co.uk/p-32689-monitor-audio-gold-100-6g-bookshelf-speakers-audio-t.aspx ('4 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('3.9 Ohms @ 140 Hz'); same in https://audiot.co.uk/p-32689-monitor-audio-gold-100-6g-bookshelf-speakers-audio-t.aspx ('3.9 ohms at 140Hz'). Stereophile https://www.stereophile.com/content/monitor-audio-gold-100-6g-loudspeaker-measurements measured 4.4 Ω min – not stored because it exceeds the 4 Ω nominal (validator rejects min > nominal)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Stereophile measurements https://www.stereophile.com/content/monitor-audio-gold-100-6g-loudspeaker-measurements ('average sensitivity, measured between 100Hz and 10kHz, was 87dB/2.83V/m'); rated 86.5 dB (2.83V @ 1m, free-field) in https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf and https://audiot.co.uk/p-32689-monitor-audio-gold-100-6g-bookshelf-speakers-audio-t.aspx",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Monitor Audio Gold 6G spec sheet https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf ('Continuous power handling 250 W'); same in https://audiot.co.uk/p-32689-monitor-audio-gold-100-6g-bookshelf-speakers-audio-t.aspx ('250W (CTA 426-B)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/monitor-audio-gold-100-6g-loudspeaker-measurements",
+    "https://data.heimkinowelt.at/d/dat/m/monitor-audio-6g-gold-100-dat-a37592.pdf",
+    "https://audiot.co.uk/p-32689-monitor-audio-gold-100-6g-bookshelf-speakers-audio-t.aspx"
+  ],
+  "notes": "Gold 100 6G 3-way standmount. Measured (Stereophile): 87 dB/2.83V/m (avg 100 Hz–10 kHz), min impedance 4.4 Ω, 'easy load'. Rated (spec sheet + Audio T): 4 Ω nominal, min 3.9 Ω @ 140 Hz, 86.5 dB free-field, 250 W continuous (CTA 426-B), rec. amp 130–500 W into 4 Ω, max peak SPL 119 dB. Measured min (4.4 Ω) is above the 4 Ω nominal, which the validator rejects, so rated 3.9 Ω @ 140 Hz is stored (conservative); measured 4.4 Ω noted for checker. HFN 'Gold 100' lab report (hifinews.com, 2.7 Ω @ 3.5 kHz, 85.4 dB) is a previous generation (£1,400) – not used. Official product page could not be fetched."
+}
