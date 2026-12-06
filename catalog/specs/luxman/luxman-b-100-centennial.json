@@ -70,7 +70,7 @@
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://luxman.com/product/detail.php?id=60: one input sensitivity '1.12 V / 125 W (8 Ω)' without connector qualification – assumed to apply to XLR too (single gain figure 29.0 dB)",
+      "source": "https://luxman.com/product/detail.php?id=60: one input sensitivity '1.12 V / 125 W (8 Ω)' without connector qualification – assumed to apply to XLR too (single gain figure 29.0 dB); owner's manual https://www.luxman.co.jp/asset/manual/B-100C_AG00238G35A_20260515.pdf also gives only one figure '入力感度 1.12V / 125W 負荷 8Ω' (no separate BAL LINE value)",
       "confidence": "rated",
       "status": "verify"
     },
@@ -81,9 +81,10 @@
       "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
-      "source": "https://luxman.com/product/detail.php?id=60: no load range published; 4 Ω is the lowest load with a continuous rating (250 W/4 Ω; 1 Ω only as instantaneous 1,000 W). Not an explicit minimum – verify against owner's manual",
+      "source": "https://www.luxman.co.jp/asset/manual/B-100C_AG00238G35A_20260515.pdf (Japanese owner's manual): 'バイワイヤリング接続に対応したスピーカーの場合は 4 Ω～16 Ωのものがご使用になれます' (speakers of 4–16 Ω can be used; with both terminal pairs in parallel each speaker must be 8–16 Ω); https://luxman.com/product/detail.php?id=60: lowest continuous rating 250 W/4 Ω",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "derived: rated damping factor 1,000 at 1 kHz (2,300 at 50 Hz), EIAJ current-injection method (https://luxman.com/product/detail.php?id=60) → 8/1000 = 0.008 Ω",
@@ -106,7 +107,8 @@
     "https://luxman.com/product/detail.php?id=60",
     "https://dougbradyhifi.com/products/luxman-b-100-centennial-mono-power-amplifier",
     "https://darko.audio/2026/10/luxmans-b-100-centennial-is-a-60kg-high-bias-class-a-b-monoblock/",
-    "https://www.areadvd.de/tests/luxman-b-100-centennial/"
+    "https://www.areadvd.de/tests/luxman-b-100-centennial/",
+    "https://www.luxman.co.jp/asset/manual/B-100C_AG00238G35A_20260515.pdf"
   ],
-  "notes": "Mono Class AB monoblock (pure class A to 25 W/8 Ω), one channel per unit; powerW per unit. Ports: inputs.0 RCA, inputs.1 XLR (Neutrik); outputs.0 speaker_out (Y-lug terminals). Rated (luxman.com): 125 W/8 Ω, 250 W/4 Ω, 1,000 W instantaneous into 1 Ω (doug brady hifi lists the 1 Ω figure as 'bridged' – Luxman says instantaneous; not stored); sensitivity 1.12 V/125 W; gain 29.0 dB; Zin 51 kΩ RCA / 55 kΩ XLR; DF 1,000 (1 kHz) / 2,300 (50 Hz) EIAJ; THD ≤0.0014% (1 kHz/8 Ω), ≤0.04% 20 Hz–20 kHz; S/N 119 dB IHF-A; FR 1 Hz–180 kHz −3 dB; idle draw 230 W, 59.5 kg. No bench measurements found (new Oct 2026; AREA DVD and Darko are announcements). ratedMinImpedanceOhm 4 and XLR sensitivity are verify (not explicitly rated). What Hi-Fi article from devices.csv notes was not fetchable (permission timeout)."
+  "notes": "Mono Class AB monoblock (pure class A to 25 W/8 Ω), one channel per unit; powerW per unit. Ports: inputs.0 RCA, inputs.1 XLR (Neutrik); outputs.0 speaker_out (Y-lug terminals). Rated (luxman.com): 125 W/8 Ω, 250 W/4 Ω, 1,000 W instantaneous into 1 Ω (doug brady hifi lists the 1 Ω figure as 'bridged' – Luxman says instantaneous; not stored); sensitivity 1.12 V/125 W; gain 29.0 dB; Zin 51 kΩ RCA / 55 kΩ XLR; DF 1,000 (1 kHz) / 2,300 (50 Hz) EIAJ; THD ≤0.0014% (1 kHz/8 Ω), ≤0.04% 20 Hz–20 kHz; S/N 119 dB IHF-A; FR 1 Hz–180 kHz −3 dB; idle draw 230 W, 59.5 kg. No bench measurements found (new Oct 2026; AREA DVD and Darko are announcements). XLR sensitivity is verify (not separately rated; manual gives one figure). What Hi-Fi article from devices.csv notes was not fetchable (permission timeout). Check 2026-12-06: owner's manual (B-100C_AG00238G35A) states 4–16 Ω speakers (8–16 Ω each when two pairs are connected in parallel) → ratedMinImpedanceOhm 4 now explicitly rated (verify → filled); all other values re-confirmed against luxman.com id=60 and the manual (sensitivity, gain 29 dB, Zin 51/55 kΩ, DF 1000/2300). dougbradyhifi's '1,000 W (1 Ω, bridged)' contradicts Luxman's 'instantaneous' wording – not stored either way."
 }
