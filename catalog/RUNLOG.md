@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-07 20:40 (Asia/Shanghai) – batch 39, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 Schiit (aegir-2, vidar-2, yggdrasil (LIM), mjolnir-3, tyr, kara, modi-5, bifrost-3, gungnir-2, yggdrasil-singular, magni-6, lyr-5, valhalla-3, vali-3, midgard); added 1 row schiit-magni-6-dac as needs_review (no Mesh 2 DAC figures published). Measured: Tyr only (Stereophile gain/Zout/Zin on original Tyr); rest rated/derived. Schiit continues at schiit-fulla.
+- For the checker / owner: Aegir 2/Vidar 2 Zout from "DF >10/>100" (upper bounds); Tyr Zin measured 43.2k/21.5k vs rated 47k (measured kept); Modi 5 chip ES9018 vs ES9028; Gungnir 2 S/N 112 vs 124 dB, AES port from manual only; Magni 6/Valhalla 3/Vali 3 port counts assumed, Magni high gain 5x = 14.0 dB vs Schiit "15 dB"; Vali 3 which gain is high; Midgard ASR thread 48654 not openable (pull Zout/power); BNC stored as coax, 4.4 mm as trs balanced; DAC SNR stored as dynamicRangeDb.
+- Checked: 15 (all batch-37 PMC/Harbeth/Klipsch): 13 checked – 2 fixed (klipsch-rp-500m-ii sensitivity 84.5 → 85.2 dB measured; rp-8000f-ii power source wording), 11 OK; 2 needs_review (pmc-bb5-se 91 vs 92 dB and 1W basis; klipsch-cornwall-iv in-room 102 dB with no bench). Batch-38 Klipsch/Schiit records remain to be checked.
+- Owner ideas: still open – rule for in-room/half-space sensitivity (Cornwall IV, Klipschorn AK7), PMC "1W" basis, 4.4 mm and BNC connector enums, a mono/bridged mode for stereo power amps.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). schiit.com pages fetchable only after a WebSearch surfaced them.
+- Validator: 0 errors, 129 warnings (565 files; no new warnings).
+
 ## 2026-12-07 16:45 (Asia/Shanghai) – batch 38, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 14 (klipsch-la-scala-al6, rebellion, rf-7-iii, rp-8203f, rp-6203f, rp-6103m, rp-5103m, r-800f, r-600f, r-50m, r-40m; schiit-asgard-x, jotunheim-3, mimir); needs_review: 1 (klipsch-klipschorn-80th-anniversary – 2-way driven only via included outboard DSP crossover, needs 4 amp channels; single speaker_load would mis-model it). Measured: RF-7 III (HFN lab min Z 3.5 Ω, 93.6 dB mean); rest rated/derived. Klipsch queue done; Schiit continues at schiit-aegir-2.
