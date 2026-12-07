@@ -1,0 +1,57 @@
+{
+  "id": "klipsch-rp-500m-ii",
+  "name": "RP-500M II",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 84.5,
+          "powerHandlingW": 75
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "UK distributor (Henley) Klipsch sheet https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRP500M2/KLIKRP500M2_Product Info Sheet.pdf (\"NOMINAL IMPEDANCE 8 Ohms Compatible\"); same in https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker-ebony-pair (\"Nominal Impedance 8 Ohms Compatible\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner measurement (https://erinsaudiocorner.com/loudspeakers/klipsch_rp_500m_ii/) as reduced by spinorama.org (https://www.spinorama.org/speakers/Klipsch%20RP-500M%20II/ErinsAudioCorner/index_eac.html): \"Sensitivity: 84.5dB (avg. 100Hz-1kHz for 2.83V estimated at 1m)\" – note different averaging band/'estimated' wording than spinorama's usual 300 Hz–3 kHz; retailer https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker-ebony-pair independently cites \"Erin's Audio Corner measured about 85 dB anechoic\". Rated \"92dB @ 2.83V / 1m\" footnoted \"SPL at 1M, half-space anechoic with 2.83V input, in-room sensitivity\" (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRP500M2/KLIKRP500M2_Product Info Sheet.pdf) – not used",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRP500M2/KLIKRP500M2_Product Info Sheet.pdf (\"POWER HANDLING (CONT/PEAK) 75W/300W\"); https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker-ebony-pair (\"75W/300W\"); https://www.audioadvisor.com/collections/klipsch/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker (\"75 watts continuous and 300 peak\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/klipsch_rp_500m_ii/",
+    "https://www.spinorama.org/speakers/Klipsch%20RP-500M%20II/ErinsAudioCorner/index_eac.html",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRP500M2/KLIKRP500M2_Product Info Sheet.pdf",
+    "https://www.audioadvisor.com/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker-ebony-pair",
+    "https://www.audioadvisor.com/collections/klipsch/products/klipsch-reference-premiere-rp-500m-ii-bookshelf-speaker"
+  ],
+  "notes": "Reference Premiere II 2-way standmount (5.25\" Cerametallic woofer, 1\" titanium tweeter on Tractrix horn), rated 50 Hz–25 kHz ±3 dB. Sensitivity measured 84.5 dB/2.83V/1m (spinorama on Erin's data, but averaged 100 Hz–1 kHz and labelled 'estimated' → status verify; retailer quotes Erin ~85 dB anechoic); Klipsch rates 92 dB/2.83V/1m in-room – measured kept, ~7.5 dB lower. Power 75 W continuous / 300 W peak (rated). Min impedance not published; Erin's impedance curve image-only → missing."
+}

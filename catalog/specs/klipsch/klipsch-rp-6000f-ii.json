@@ -1,0 +1,58 @@
+{
+  "id": "klipsch-rp-6000f-ii",
+  "name": "RP-6000F II",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90.1,
+          "powerHandlingW": 125
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/RP-6000F-II_Spec-Sheet_v02.pdf?v=1718394359 (linked from https://www.klipsch.com/products/rp-6000f-ii-floorstanding-speaker): \"NOMINAL IMPEDANCE 8 Ohms Compatible\"; same in https://www.audioadvice.com/collections/speakers/products/klipsch-rp-6000f-ii-floorstanding-speaker-ebony and https://www.audioadvisor.com/collections/klipsch/products/klipsch-reference-premiere-rp-6000f-ii-floorstanding-speaker-ebony-each",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner measurement (https://erinsaudiocorner.com/loudspeakers/klipsch_rp_6000f_ii/) as reduced by spinorama.org (https://www.spinorama.org/speakers/Klipsch%20RP-6000F%20II/ErinsAudioCorner/index_eac.html): \"90.1 dB\" \"avg. 300Hz-3kHz for 2.83V measured at 1m\". Rated \"96dB @ 2.83V / 1m\" footnoted \"SPL at 1M, half-space anechoic with 2.83V input, in-room sensitivity\" (https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/RP-6000F-II_Spec-Sheet_v02.pdf?v=1718394359; https://www.audioadvice.com/collections/speakers/products/klipsch-rp-6000f-ii-floorstanding-speaker-ebony) – not used, measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Klipsch spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/RP-6000F-II_Spec-Sheet_v02.pdf?v=1718394359 (\"POWER HANDLING (CONT/PEAK) 125W/500W\"); same in https://www.audioadvice.com/collections/speakers/products/klipsch-rp-6000f-ii-floorstanding-speaker-ebony (\"125W / 500W\"). Note https://www.audioadvisor.com/collections/klipsch/products/klipsch-reference-premiere-rp-6000f-ii-floorstanding-speaker-ebony-each spec list says \"120W/500W\" but its own description says 125 W – maker sheet followed",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/klipsch_rp_6000f_ii/",
+    "https://www.spinorama.org/speakers/Klipsch%20RP-6000F%20II/ErinsAudioCorner/index_eac.html",
+    "https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/RP-6000F-II_Spec-Sheet_v02.pdf?v=1718394359",
+    "https://www.klipsch.com/products/rp-6000f-ii-floorstanding-speaker",
+    "https://www.audioadvice.com/collections/speakers/products/klipsch-rp-6000f-ii-floorstanding-speaker-ebony",
+    "https://www.audioadvisor.com/collections/klipsch/products/klipsch-reference-premiere-rp-6000f-ii-floorstanding-speaker-ebony-each"
+  ],
+  "notes": "Reference Premiere II 2.5-way floorstander (dual 6.5\" Cerametallic woofers, 1\" titanium tweeter on Tractrix horn), rated 38 Hz–25 kHz ±3 dB. Sensitivity measured 90.1 dB/2.83V/1m (spinorama 300 Hz–3 kHz avg on Erin's data); Klipsch rates 96 dB/2.83V/1m in-room – measured kept, no conversion (2.83 V quoted, 8 Ω). Power 125 W continuous / 500 W peak per Klipsch sheet (Audio Advisor table typo 120 W). Min impedance not published; Erin's impedance curve image-only → missing."
+}

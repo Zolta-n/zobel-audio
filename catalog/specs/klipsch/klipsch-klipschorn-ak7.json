@@ -1,0 +1,59 @@
+{
+  "id": "klipsch-klipschorn-ak7",
+  "name": "Klipschorn AK7",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.0,
+          "sensitivityDb_2_83V_1m": 103,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch AK7 spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Klipschorn-AK7-Spec-Sheet.pdf?v=1742835657 (linked from https://www.klipsch.com/products/klipschorn-ak7; dealer copy https://gibbyselectronicsupermarket.ca/cdn/shop/files/Klipsch-Klipschorn-AK7-Spec-Sheet.pdf): \"NOMINAL IMPEDANCE 8 ohms, 4 ohm minimum at 50Hz\"; same in https://www.musicdirect.com/equipment/speakers/klipsch-klipschorn-ak7-floor-standing-speakers-pair and https://www.listenup.com/products/klipsch-klipschorn-ak7-3-way-horn-loaded-loudspeaker",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Klipsch AK7 spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Klipschorn-AK7-Spec-Sheet.pdf?v=1742835657 / https://gibbyselectronicsupermarket.ca/cdn/shop/files/Klipsch-Klipschorn-AK7-Spec-Sheet.pdf: \"4 ohm minimum at 50Hz\"; same in https://www.musicdirect.com/equipment/speakers/klipsch-klipschorn-ak7-floor-standing-speakers-pair and https://www.listenup.com/products/klipsch-klipschorn-ak7-3-way-horn-loaded-loudspeaker (\"Minimum impedance: 4 ohms at 50Hz\"). No AK7 bench data found; Stereophile measured the predecessor AK6 at 2.7 ohms in the upper bass (https://www.stereophile.com/content/klipsch-klipschorn-ak6-loudspeaker-measurements) – not used (different crossover generation)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Klipsch AK7 spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Klipschorn-AK7-Spec-Sheet.pdf?v=1742835657 / https://gibbyselectronicsupermarket.ca/cdn/shop/files/Klipsch-Klipschorn-AK7-Spec-Sheet.pdf: \"103dB, Pink noise, 2.83V, 1m. 34 Hz-19kHz\", footnote \"Sensitivity in average listening room\"; same in https://www.musicdirect.com/equipment/speakers/klipsch-klipschorn-ak7-floor-standing-speakers-pair and https://www.listenup.com/products/klipsch-klipschorn-ak7-3-way-horn-loaded-loudspeaker. In-room rating, no bench measurement of AK7 found; for reference Stereophile measured AK6 at 101.1 dB(B)/2.83V/m vs its 105 dB spec (https://www.stereophile.com/content/klipsch-klipschorn-ak6-loudspeaker-measurements)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Klipsch AK7 spec sheet https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Klipschorn-AK7-Spec-Sheet.pdf?v=1742835657 / https://gibbyselectronicsupermarket.ca/cdn/shop/files/Klipsch-Klipschorn-AK7-Spec-Sheet.pdf: \"POWER HANDLING (CONT/PEAK) 100W/400W\"; same in https://www.musicdirect.com/equipment/speakers/klipsch-klipschorn-ak7-floor-standing-speakers-pair and https://www.listenup.com/products/klipsch-klipschorn-ak7-3-way-horn-loaded-loudspeaker (\"100W continuous / 400W peak\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://d2um2qdswy1tb0.cloudfront.net/spec-sheets/Klipschorn-AK7-Spec-Sheet.pdf?v=1742835657",
+    "https://gibbyselectronicsupermarket.ca/cdn/shop/files/Klipsch-Klipschorn-AK7-Spec-Sheet.pdf",
+    "https://www.klipsch.com/products/klipschorn-ak7",
+    "https://www.musicdirect.com/equipment/speakers/klipsch-klipschorn-ak7-floor-standing-speakers-pair",
+    "https://www.listenup.com/products/klipsch-klipschorn-ak7-3-way-horn-loaded-loudspeaker",
+    "https://www.stereophile.com/content/klipsch-klipschorn-ak6-loudspeaker-measurements"
+  ],
+  "notes": "Heritage fully horn-loaded 3-way corner speaker (15\" woofer in folded corner horn, K-401 mid horn, K-107-TI tweeter), passive network as standard (optional Heritage active crossover not modelled). Rated 34 Hz–19 kHz ±4 dB (1/8 space anechoic), max SPL 120 dB. All values rated from Klipsch AK7 spec sheet, corroborated by Music Direct and ListenUp. Sensitivity 103 dB/2.83V/1m is an in-room pink-noise figure (no conversion, 8 Ω) → verify; no AK7 bench test found – Stereophile's AK6 measured 101.1 dB vs 105 dB rated and min impedance 2.7 Ω vs rated, so the AK7's rated 4 Ω min @50 Hz may be optimistic. Power 100 W continuous / 400 W peak."
+}

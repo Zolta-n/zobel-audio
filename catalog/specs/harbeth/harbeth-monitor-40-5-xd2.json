@@ -1,0 +1,56 @@
+{
+  "id": "harbeth-monitor-40-5-xd2",
+  "name": "Monitor 40.5 XD2",
+  "category": "speaker",
+  "manufacturer": "Harbeth",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 650
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://harbeth.co.uk/monitor-40-5-xd2-loudspeaker/ ('Impedance 6-8 ohms, easy to drive'); Harbeth technical information sheet via dealer https://www.stassen.nl/images/M40.5-XD2-Technical-Information-sheet.pdf ('6-8 ohms, easy to drive'); retailer https://audiot.co.uk/p-33263-harbeth-m405xd2-speakers-harbeth-audio-t.aspx ('6–8 ohms'). Lower bound of the rated 6–8 Ω range stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://harbeth.co.uk/monitor-40-5-xd2-loudspeaker/ ('86dB/2.83V/1m axial'); https://www.stassen.nl/images/M40.5-XD2-Technical-Information-sheet.pdf ('86dB/2.83V/1m axial'); https://audiot.co.uk/p-33263-harbeth-m405xd2-speakers-harbeth-audio-t.aspx ('86dB/2.83V/1m axial') – already 2.83 V/1 m, no conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://harbeth.co.uk/monitor-40-5-xd2-loudspeaker/ and https://www.stassen.nl/images/M40.5-XD2-Technical-Information-sheet.pdf ('Power handling: 650W programme'); https://audiot.co.uk/p-33263-harbeth-m405xd2-speakers-harbeth-audio-t.aspx ('650W programme'; dealer note: 'Not specified as 650W continuous'). Programme rating, not continuous; no continuous figure and no upper amp limit published (amp 'suggested from 35W/channel')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://harbeth.co.uk/monitor-40-5-xd2-loudspeaker/",
+    "https://www.stassen.nl/images/M40.5-XD2-Technical-Information-sheet.pdf",
+    "https://audiot.co.uk/p-33263-harbeth-m405xd2-speakers-harbeth-audio-t.aspx"
+  ],
+  "notes": "Harbeth flagship 3-way standmount (successor to 40.3 XD). Rated 6–8 Ω (6 stored), 86 dB/2.83V/1m axial, 35 Hz–20 kHz ±3 dB free-space, amp suggested from 35 W/ch. Power handling only published as '650W programme' (not continuous) → stored rated/verify. No bench measurement found (HFN/Stereophile/SoundStage!/Erin searched; Positive Feedback review has no lab data) → min impedance null."
+}

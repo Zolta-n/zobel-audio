@@ -1,0 +1,57 @@
+{
+  "id": "klipsch-cornwall-iv",
+  "name": "Cornwall IV",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 102,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch product info sheet via UK distributor https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIHCORN4/KLIHCORN4_Product Info Sheet.pdf ('NOMINAL IMPEDANCE 8 ohms Compatible'); Klipsch 2019 spec sheet via dealer https://audiocinema-art.hr/pdf/klipsch/cornwall-IV/Cornwall-2019-Spec-Sheet-v03.pdf ('8 ohms Compatible'); https://www.henleyaudio.co.uk/products/Cornwall-IV ('Speaker Impedance 8 Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIHCORN4/KLIHCORN4_Product Info Sheet.pdf ('SENSITIVITY 102dB @ 2.83V / 1m', footnote 'Sensitivity in average listening room'); https://audiocinema-art.hr/pdf/klipsch/cornwall-IV/Cornwall-2019-Spec-Sheet-v03.pdf (same); https://www.henleyaudio.co.uk/products/Cornwall-IV ('Speaker Sensitivity (@ 2.83V / 1m) 102 dB') – already 2.83 V/1 m, no conversion. In-room rating, likely optimistic vs anechoic (HFN measured sibling Heresy IV 2.3 dB under its in-room rating at 1 kHz) – Klipsch in-room rating (optimistic vs anechoic labs on sibling models), status verify for consistency with klipsch-klipschorn-ak7",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIHCORN4/KLIHCORN4_Product Info Sheet.pdf ('POWER HANDLING (CONT/PEAK) 100W/400W'); https://audiocinema-art.hr/pdf/klipsch/cornwall-IV/Cornwall-2019-Spec-Sheet-v03.pdf ('100W/400W'); https://www.henleyaudio.co.uk/products/Cornwall-IV ('100 / 400 W') – continuous figure used",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIHCORN4/KLIHCORN4_Product Info Sheet.pdf",
+    "https://audiocinema-art.hr/pdf/klipsch/cornwall-IV/Cornwall-2019-Spec-Sheet-v03.pdf",
+    "https://www.henleyaudio.co.uk/products/Cornwall-IV",
+    "https://audioreview.frieve.com/products/en/klipsch-cornwall-iv/"
+  ],
+  "notes": "3-way horn-loaded floorstander (15in woofer, K-702/K-704 mid horn, K-107-TI tweeter), front-ported; rated 34 Hz–20 kHz ±4 dB, 8 Ω, 102 dB/2.83V in-room, 119 dB max SPL continuous, 100 W cont / 400 W peak. No bench measurement found (HFN/Stereophile/Erin/Audioholics searched; frieve compilation confirms none) → min impedance null; sensitivity is Klipsch's in-room figure, likely a few dB optimistic."
+}

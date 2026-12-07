@@ -1,0 +1,57 @@
+{
+  "id": "klipsch-rp-8000f-ii",
+  "name": "RP-8000F II",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92.2,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch spec as quoted by Audioholics https://www.audioholics.com/tower-speaker-reviews/klipsch-rp-8000f-ii ('8 ohms') and Secrets of Home Theater https://hometheaterhifi.com/reviews/speaker/floor-standing/klipsch-rp-8000f-ii-floor-standing-loudspeakers-review/ ('Nominal impedance: 8 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Audioholics bench test https://www.audioholics.com/tower-speaker-reviews/klipsch-rp-8000f-ii (anechoic sensitivity 92.2 dB for 2.83V at 1 m; reviewer: +6 dB half-space ≈ Klipsch spec); Erin's Audio Corner data via spinorama.org https://spinorama.org/speakers/Klipsch%20RP-8000F%20II/ErinsAudioCorner/index_eac.html ('Measured: 91.7 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)') – agree within 0.5 dB. Rated '98dB @ 2.83V / 1m' (half-space, in-room) per https://www.audioholics.com/tower-speaker-reviews/klipsch-rp-8000f-ii and https://hometheaterhifi.com/reviews/speaker/floor-standing/klipsch-rp-8000f-ii-floor-standing-loudspeakers-review/ – not used, measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Klipsch rating quoted by https://hometheaterhifi.com/reviews/speaker/floor-standing/klipsch-rp-8000f-ii-floor-standing-loudspeakers-review/ ('150 W (continuous) / 600 W (peak)') and https://www.audioholics.com/tower-speaker-reviews/klipsch-rp-8000f-ii ('up to 150 watts RMS') – continuous figure used",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audioholics.com/tower-speaker-reviews/klipsch-rp-8000f-ii",
+    "https://spinorama.org/speakers/Klipsch%20RP-8000F%20II/ErinsAudioCorner/index_eac.html",
+    "https://erinsaudiocorner.com/loudspeakers/klipsch_rp_8000f_ii/",
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/klipsch-rp-8000f-ii-floor-standing-loudspeakers-review/"
+  ],
+  "notes": "2.5-way floorstander, 2x 8in Cerametallic woofers, Tractrix horn. Sensitivity measured 92.2 dB/2.83V/1m anechoic (Audioholics), Erin 91.7 dB → corroborated; Klipsch rates 98 dB half-space/in-room. Power 150 W cont / 600 W peak (rated). Min impedance not published as a number (Audioholics: impedance 'stays well below 8 ohms' through mid/upper bass; Erin's plot image-only) → null; expect a ~4 Ω-ish dip, verify."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "pmc-bb5-se",
+  "name": "BB5 SE",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 95.0,
+          "powerHandlingW": 700
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "PMC SE brochure 2017 mirror https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1 (BB5 se passive: '4 Ohm'); https://www.worldwidestereo.com/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut ('4 Ohm nominal'); https://skybygramophone.com/collections/pmc/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut ('4 Ohm nominal'); https://analogueseduction.net/pmc/pmc-bb5-se-loudspeakers.html ('Impedance: 4 Ohm nominal'); Phile-web launch news https://www.phileweb.com/sp/news/audio/201310/01/13726.html ('インピーダンスは4Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '92dB 1w 1m' (PMC SE brochure 2017 mirror https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1; https://www.worldwidestereo.com/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut; https://skybygramophone.com/collections/pmc/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut) at 4 Ω nominal: 92 + 10·log10(8.0089/4) = 92 + 3.02 = 95.0 dB/2.83V/1m. CONFLICT: https://analogueseduction.net/pmc/pmc-bb5-se-loudspeakers.html and 2013 launch news https://www.phileweb.com/sp/news/audio/201310/01/13726.html ('入力感度（1W,1m）：91dB') state 91 dB/1W → 94.0 dB/2.83V. Newer brochure value used; no bench measurement found.",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of recommended amplifier power '10–700W' (https://www.worldwidestereo.com/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut; https://skybygramophone.com/collections/pmc/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1",
+    "https://www.worldwidestereo.com/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut",
+    "https://skybygramophone.com/collections/pmc/products/pmc-bb5-se-passive-speakers-with-stands-pair-grand-walnut",
+    "https://analogueseduction.net/pmc/pmc-bb5-se-loudspeakers.html",
+    "https://www.phileweb.com/sp/news/audio/201310/01/13726.html"
+  ],
+  "notes": "Passive 3-way ATL standmount (15in Radial bass, PMC75 SE 75 mm mid, 27 mm SONOLEX tweeter), XO 380 Hz/3.8 kHz, 17 Hz–25 kHz, ATL 4 m, rec. amp 10–700 W. Rated 4 Ω nominal; sensitivity rated 92 dB/1W/1m (2017 brochure, US dealers) → 95.0 dB/2.83V derived; older sources (2013 launch, Analogue Seduction) say 91 dB/1W (→94.0) – verify. No bench data found; min impedance unknown (4 Ω nominal, 15in woofer – likely dips near/below 4 Ω, not stored). Power handling not published → 700 W (top of rec. amp range) estimated/verify."
+}
