@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 2026-12-07 12:54 (Asia/Shanghai) – batch 37, run by hand
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (pmc-bb5-se; harbeth-p3esr-xd2, c7es-3-xd2, monitor-30-3-xd2, super-hl5plus-xd2, monitor-40-5-xd2; klipsch-rp-600m-ii, rp-8000f-ii, heresy-iv, cornwall-iv, forte-iv, rp-5000f-ii, rp-500m-ii, rp-6000f-ii, klipschorn-ak7); needs_review: 0. Measured: Heresy IV (HFN sensitivity + min Z), RP-8000F II (Audioholics/Erin's), RP-600M II/Forte IV/RP-5000F II/RP-500M II/RP-6000F II (Erin's via spinorama); rest rated/derived. Klipsch continues at klipsch-la-scala-al6 (1091 todo rows left).
+- For the checker / owner: min Z null on 13/15 (no bench; Erin's impedance plots are image-only); Klipsch in-room sensitivity ratings (Cornwall IV 102, Klipschorn AK7 103) stored rated/verify – labs read 2–8.5 dB lower on siblings; RP-500M II spinorama 100 Hz–1 kHz estimate (verify); BB5 SE 91 vs 92 dB/1W sources (92 used, verify); Harbeth power = "programme" rating, M40.5 650 W verify.
+- Checked: 15 (all batch-36 Technics + PMC): 14 checked – 4 fixed (pmc-prodigy-5/prophecy-7/prophecy-1/prophecy-5 sensitivity +0.1 dB: 6 Ω conversion now uses units.ts 2.83² = 8.0089), 10 OK (sl-50c manual added as source); 1 needs_review (pmc-prophecy-9 – 4 Ω 1W→2.83 V +3 dB doubtful, PMC 1W figures run ~3 dB above benches, Audio PL bench blocked).
+- Owner ideas: older records converting with 10·log10(8/Z) may be 0.1 dB low; decide whether PMC "1W/1m" is true 1 W or 2.83 V (affects prophecy-9, ib2-se, bb5-se, prophecy-c); fact-fenestria nominal stored 6 Ω (HFN) vs rated 4 Ω; one rule for in-room/half-space sensitivity ratings.
+- Note: batch 36 committed its collection at 12:48 but no check/RUNLOG of its own reached the branch, so the batch-35 Yamaha/Technics records are still unchecked; this run checked batch 36's records to avoid overlap with a possibly still-running batch 36.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF briefly lost in one commit, restored in the next).
+- Validator: 0 errors, 128 warnings (536 files; no new warnings).
+
 ## 2026-12-07 13:10 (Asia/Shanghai) – batch 35, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (yamaha-ns-3000, ns-2000a, ns-800a, ns-600a; technics-sb-g90m2, sb-c600, sl-1500c, sl-100c, sl-40cbt, sl-g700m2, sa-c600, su-g700m2, su-gx70, su-r1000, sa-c100); skipped: 1 (technics-sl-1200gr2 – no factory cartridge); needs_review: 0. Measured: NS-2000A/NS-800A (Audioholics sensitivity), SL-G700M2 (SoundStage!), SU-G700M2 + SU-R1000 (Stereophile); rest rated/derived. Technics continues at technics-sl-1500cs (1121 todo rows left).
