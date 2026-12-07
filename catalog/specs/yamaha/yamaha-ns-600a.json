@@ -12,7 +12,7 @@
         "specs": {
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
-          "minImpedanceOhm": 3.9,
+          "minImpedanceOhm": 3.6,
           "sensitivityDb_2_83V_1m": 85.5,
           "powerHandlingW": 40
         }
@@ -22,30 +22,35 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "Yamaha NS-600A product sheet via dealer https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('6 ohms (Minimum 3.9 ohms)')",
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-600a/specs.html ('6 ohms (minimum 3.6 ohms)'); Yamaha product sheet via dealer https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('6 ohms (Minimum 3.9 ohms)'); https://www.musicdirect.com/equipment/speakers/yamaha-ns-600a-bookshelf-speaker-pair (same as product sheet)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.minImpedanceOhm": {
-      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('Minimum 3.9 ohms')",
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-600a/specs.html ('minimum 3.6 ohms'). Conflicting rated 3.9 Ω in https://www.stassen.nl/images/NPB_NS600A_fin.pdf and https://www.musicdirect.com/equipment/speakers/yamaha-ns-600a-bookshelf-speaker-pair. No bench measurement found. Conservative (lower) official-site figure stored",
       "confidence": "rated",
-      "status": "filled"
+      "status": "verify"
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('85.5 dB/2.83 V/1 m') – published at 2.83 V, no conversion",
+      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('85.5 dB/2.83 V/1 m'); https://www.musicdirect.com/equipment/speakers/yamaha-ns-600a-bookshelf-speaker-pair ('85.5 dB/2.83 V/1 m'); https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-600a/specs.html ('85.5 dB', no condition stated) – published at 2.83 V, no conversion",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf (nominal input power 40 W, maximum 120 W); nominal rating stored",
+      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('Nominal Input Power 40 W', 'Maximum Input Power 120 W'); https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-600a/specs.html (same); https://www.musicdirect.com/equipment/speakers/yamaha-ns-600a-bookshelf-speaker-pair (same); nominal rating stored",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [],
   "sources": [
     "https://www.stassen.nl/images/NPB_NS600A_fin.pdf",
+    "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-600a/specs.html",
+    "https://www.musicdirect.com/equipment/speakers/yamaha-ns-600a-bookshelf-speaker-pair",
     "https://vn.yamaha.com/files/download/other_assets/6/2164576/web_VFZ4750_NS-800A_NS-600A_om_TG_12multi_A0.pdf"
   ],
-  "notes": "Compact 2-way bass-reflex standmount (13 cm Zylon woofer, 3 cm dome tweeter), XO 2.6 kHz, 47 Hz–65 kHz (−10 dB). All values rated from Yamaha's product sheet (dealer-hosted PDF): 6 Ω nominal, 3.9 Ω min, 85.5 dB/2.83 V/1 m, 40 W nominal / 120 W max. Single source – Yamaha official spec page (es.yamaha.com) did not render; owner's manual PDF listed but not read. No bench measurements found."
+  "notes": "Compact 2-way bass-reflex standmount (13 cm Zylon woofer, 3 cm dome tweeter), XO 2.6 kHz, 47 Hz–65 kHz (−10 dB). All values rated: 6 Ω nominal, 85.5 dB/2.83 V/1 m, 40 W nominal / 120 W max (Yamaha product sheet, Yamaha UK spec page and Music Direct agree). Checker 2026-12-07: minImpedanceOhm changed 3.9 → 3.6 – Yamaha's official UK spec page says 'minimum 3.6 ohms' while the dealer-hosted product sheet and Music Direct say 3.9; lower official figure stored, status verify. Owner's manual PDF (vn.yamaha.com) could not be fetched to break the tie. No bench measurements found."
 }
