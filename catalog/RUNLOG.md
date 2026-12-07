@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-07 13:10 (Asia/Shanghai) – batch 35, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (yamaha-ns-3000, ns-2000a, ns-800a, ns-600a; technics-sb-g90m2, sb-c600, sl-1500c, sl-100c, sl-40cbt, sl-g700m2, sa-c600, su-g700m2, su-gx70, su-r1000, sa-c100); skipped: 1 (technics-sl-1200gr2 – no factory cartridge); needs_review: 0. Measured: NS-2000A/NS-800A (Audioholics sensitivity), SL-G700M2 (SoundStage!), SU-G700M2 + SU-R1000 (Stereophile); rest rated/derived. Technics continues at technics-sl-1500cs (1121 todo rows left).
+- For the checker / owner: SB-G90M2/SB-C600 min impedance unpublished (null); NS-800A min 3.8 vs 4 Ω (Erin's plot unread); NS-600A single dealer-hosted source; Yamaha power handling = "nominal input" (40–60 W, low); SL-G700M2 headphone 110 mW vs "110 mV" typo, Stereophile page unread; AT-VM95C internal Z stored as DC 485 Ω (vs 3.3 kΩ @1 kHz – owner decision); SA-C600 manuals vs US catalog disagree (manuals kept); SU-R1000 Zout 0.09 Ω incl. cable, SoundStage! lab unread; GX70/SA-C600/SA-C100 gains derived (verify), Zout null.
+- Checked: 14 (all batch-34 Yamaha): 13 checked – 1 fixed (yamaha-c-5000 phono gains MM 38.1 → 35.6 / MC 66.0 → 63.5 dB: manual refs 150 mV out), 12 OK; 1 needs_review (yamaha-r200a – JP spec page, sole source for DF/phono/HP, unreachable; gain ref JP vs US unresolved). NS-5000 sensitivity basis settled as 2.83 V.
+- Owner ideas: check other preamp/receiver phono gains for the 200 mV-reference assumption (C-5000 used 150 mV); one rule for turntable line-out gainDb and reference-groove maxOutputVrms status; 4.4 mm connector enum; Zout convention for multi-value measurements.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Several sources blocked (jp.yamaha.com, us.technics.com, soundstagenetwork.com fetch approvals timed out).
+- Validator: 0 errors, 124 warnings (506 files; new 5 all explained – TT reference-groove line outs/phono-EQ gains on SL-1500C/SL-40CBT, SU-R1000 measured gain 46.5 dB).
+
 ## 2026-12-07 00:53 (Asia/Shanghai) – batch 34, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 14 (yamaha-a-s701, tt-s303, c-5000, m-5000, r200a, wxa-70a, wxc-70a, cd-c603, musiccast-vinyl-500, ha-l7a, yh-5000se, yh-4000, yh-c3000, ns-5000); skipped: 1 (yamaha-gt-5000 – no factory cartridge); needs_review: 0. Measured: A-S701 (Audio PL power/DF), C-5000 (HFN gain), M-5000 (HFN power/gain/Zout), HA-L7A (HFN headphone power/Zout/gain); rest rated/derived. Yamaha continues at yamaha-ns-3000 (1137 todo rows left).
