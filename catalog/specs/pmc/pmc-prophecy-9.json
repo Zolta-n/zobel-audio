@@ -1,0 +1,56 @@
+{
+  "id": "pmc-prophecy-9",
+  "name": "prophecy9",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 94.5,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://pmc-speakers.com/home-audio/prophecy/prophecy9/ ('Impedance 4 Ohm'); PMC brochure via dealer https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf ('Impedance 4 Ohm'); StereoNET review https://www.stereonet.com/reviews/pmc-prophecy9-prophecyc-loudspeaker-review ('4-ohm nominal impedance')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '91.5dB SPL 1W 1m' (https://pmc-speakers.com/home-audio/prophecy/prophecy9/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.ecoustics.com/products/pmc-prophecy; https://www.stereonet.com/reviews/pmc-prophecy9-prophecyc-loudspeaker-review) at 4 Ω nominal: 91.5 + 10·log10(8/4) = 94.5 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Rec. amp power 30 - 300W' (https://pmc-speakers.com/home-audio/prophecy/prophecy9/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://pmc-speakers.com/home-audio/prophecy/prophecy9/",
+    "https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf",
+    "https://www.ecoustics.com/products/pmc-prophecy",
+    "https://www.stereonet.com/reviews/pmc-prophecy9-prophecyc-loudspeaker-review"
+  ],
+  "notes": "3-way ATL flagship floorstander, twin bass drivers (Prophecy range). 4 Ω nominal: StereoNET advises an amp good at driving low loads. Audio PL lab test exists but PDF blocked by robots. Rated 35 Hz–20 kHz (−3 dB), peak SPL 125 dB, rec. amp 30–300 W. Sensitivity rated 91.5 dB 1W/1m → 94.5 dB/2.83V at 4 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+}

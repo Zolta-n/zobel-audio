@@ -1,0 +1,56 @@
+{
+  "id": "pmc-prophecy-5",
+  "name": "prophecy5",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.2,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "PMC brochure via dealer https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf ('Impedance 6 Ohm'); retailer copy https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut ('6 Ohm'); SECRETS spec table https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/ ('6 Ohms'); https://www.ecoustics.com/products/pmc-prophecy",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '87dB SPL 1W 1m' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut; https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 87 + 10·log10(8/6) = 88.2 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Rec. amp power 20 - 200W' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf",
+    "https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut",
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/",
+    "https://www.ecoustics.com/products/pmc-prophecy"
+  ],
+  "notes": "2-way ATL slim floorstander (Prophecy range); maker product page not fetchable, specs from PMC brochure mirror + retailer copy. Audio PL lab test exists but PDF blocked by robots. Rated 40 Hz–20 kHz (−3 dB), peak SPL 121 dB, rec. amp 20–200 W. Sensitivity rated 87 dB 1W/1m → 88.2 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+}

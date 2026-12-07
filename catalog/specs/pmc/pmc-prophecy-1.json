@@ -1,0 +1,55 @@
+{
+  "id": "pmc-prophecy-1",
+  "name": "prophecy1",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86.2,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://pmc-speakers.com/home-audio/prophecy/prophecy1/ ('Impedance 6 Ohm'); PMC brochure via dealer https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf ('Impedance 6 Ohm'); https://www.ecoustics.com/products/pmc-prophecy (6 Ohm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '85dB SPL 1W 1m' (https://pmc-speakers.com/home-audio/prophecy/prophecy1/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 85 + 10·log10(8/6) = 86.2 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Rec. amp power 20 - 200W' (https://pmc-speakers.com/home-audio/prophecy/prophecy1/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://pmc-speakers.com/home-audio/prophecy/prophecy1/",
+    "https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf",
+    "https://www.ecoustics.com/products/pmc-prophecy"
+  ],
+  "notes": "2-way ATL standmount (Prophecy range, 2024). Rated 50 Hz–20 kHz (−3 dB), peak SPL 120 dB, rec. amp 20–200 W. Sensitivity rated 85 dB 1W/1m → 86.2 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+}

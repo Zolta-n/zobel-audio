@@ -1,0 +1,55 @@
+{
+  "id": "pmc-ib2-se",
+  "name": "IB2 SE",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92.0,
+          "powerHandlingW": 500
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "PMC SE brochure 2017 mirror https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1 ('4 Ohm'); https://www.worldwidestereo.com/products/pmc-ib2-se-passive-speakers-with-stands-pair-grand-walnut ('Impedance: 4 Ohm'); https://shop.martinshifi.co.uk/products/pmc-ib2-se.oembed ('4 Ohm nominal')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '89dB 1W/1m' (https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1; https://www.worldwidestereo.com/products/pmc-ib2-se-passive-speakers-with-stands-pair-grand-walnut '89dB 1w 1m'; https://shop.martinshifi.co.uk/products/pmc-ib2-se.oembed '89dB 1W/1m') at 4 Ω nominal: 89 + 10·log10(8/4) = 89 + 3.01 = 92.0 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC SE brochure lists no power handling for passive models (https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1); upper end of retailer 'Recommended amplifier power 15 – 500W' (https://shop.martinshifi.co.uk/products/pmc-ib2-se.oembed, whose description also says it 'will accept up to 500W')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://manualmachine.com/pmc/mb2seoak/27764784-se-brochure-web-2017_1",
+    "https://www.worldwidestereo.com/products/pmc-ib2-se-passive-speakers-with-stands-pair-grand-walnut",
+    "https://shop.martinshifi.co.uk/products/pmc-ib2-se.oembed"
+  ],
+  "notes": "Passive 3-way ATL (10in piston bass, PMC75 SE 3in dome mid, 27 mm SONOLEX), XO 380 Hz/3.8 kHz, 25 Hz–25 kHz, tri-wire 4 mm. Rated 89 dB/1 W/1 m at 4 Ω (92.0 dB/2.83 V derived). Rec. amp 15–500 W only in one retailer copy (Martins); power = 500 W verify. No bench data; min Z unknown."
+}

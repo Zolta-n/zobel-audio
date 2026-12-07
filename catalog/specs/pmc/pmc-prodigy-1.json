@@ -1,0 +1,54 @@
+{
+  "id": "pmc-prodigy-1",
+  "name": "prodigy1",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 5.0,
+          "sensitivityDb_2_83V_1m": 85.8,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://pmc-speakers.com/home-audio/prodigy/prodigy1 ('Impedance 6 Ohm'); PMC brochure via dealer https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf ('Impedance 6 Ohm'); PMC manual via dealer https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Manual.pdf ('6 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/133658 (minimum impedance 5.0 ohm at 13.7kHz; max 49.8 ohm @ 1.93kHz; EPDR 2.3 ohm @ 6.1kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/133658 (sensitivity 85.8 dB SPL at 1kHz, 2.83V/1m; 84.3 dB mean 500Hz–8kHz; 82.8 dB IEC; reviewer notes PMC claims 87.5 dB). Rated '87.5dB SPL 1W 1m' at https://pmc-speakers.com/home-audio/prodigy/prodigy1 and https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf would convert to 88.7 dB/2.83 V at 6 Ω (+10·log10(8/6) = +1.25 dB) – not used, measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Rec. amp power 20 - 250W' (https://pmc-speakers.com/home-audio/prodigy/prodigy1; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/133658",
+    "https://pmc-speakers.com/home-audio/prodigy/prodigy1",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Manual.pdf"
+  ],
+  "notes": "2-way ATL standmount, rated 50 Hz–25 kHz (−3 dB), peak SPL 123 dB, rec. amp 20–250 W. HFN lab: 85.8 dB/2.83V/1m @1kHz (PMC rated 87.5 dB 1W/1m ≈ 88.7 dB/2.83V at 6 Ω – measured ~3 dB lower), min impedance 5.0 Ω @13.7 kHz, EPDR 2.3 Ω @6.1 kHz (fairly demanding in treble). Bass ext. 68 Hz (−6 dB). Power handling not published → 250 W estimated/verify."
+}

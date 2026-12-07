@@ -1,0 +1,88 @@
+{
+  "id": "technics-sl-1500cs",
+  "name": "SL-1500CS",
+  "category": "turntable",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5.5,
+          "internalImpedanceOhm": 1300,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.39,
+          "gainDb": 37
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500cs/sl_1500csp_dvqx2907za_x1_basic_eng_frca_s.pdf (SL-1500CS owner's manual): Cartridge 'Model name ortofon 2M Red'; 'This unit is for use with MM type cartridges'; https://www.bhphotovideo.com/c/product/1958786-REG/technics_sl_1500cs_direct_drive_turntable_system.html: 'Cartridge Type: Moving Magnet (MM)', 'Ortofon 2M Red phono cartridge'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://ortofon.com/products/2m-red: 2M Red 'Output voltage at 1 kHz, 5cm/sec 5.5 mV'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Internal impedance, DC resistance 1.3 kOhm' (internal inductance 700 mH)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load resistance 47 kOhm'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load capacitance 150-300 pF' – lower bound stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500cs/sl_1500csp_dvqx2907za_x1_basic_eng_frca_s.pdf (SL-1500CS owner's manual Specifications): Phono equalizer 'Gain 37 dB'; https://www.bhphotovideo.com/c/product/1958786-REG/technics_sl_1500cs_direct_drive_turntable_system.html: 'Pre-amp Gain: 37 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 5.5 mV 2M Red output (1 kHz, 5 cm/s; https://ortofon.com/products/2m-red) × 10^(37/20) phono-EQ gain (SL-1500CS manual, https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500cs/sl_1500csp_dvqx2907za_x1_basic_eng_frca_s.pdf: 'Gain 37 dB') = 5.5 × 70.8 = 389 mV → 0.39 V. Nominal LINE-out level at reference groove velocity, not a clipping maximum; Technics publishes no LINE output level",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500cs/sl_1500csp_dvqx2907za_x1_basic_eng_frca_s.pdf",
+    "https://www.bhphotovideo.com/c/product/1958786-REG/technics_sl_1500cs_direct_drive_turntable_system.html",
+    "https://www.technics.com/au/products/turntables/sl-1500cs.specs.html",
+    "https://ortofon.com/products/2m-red"
+  ],
+  "notes": "ΔΣ-Drive update of SL-1500C; factory Ortofon 2M Red (MM) on supplied headshell and built-in phono EQ – CS manual gives the same 37 dB gain as the SL-1500C (no other phono-EQ specs published). Rear: PHONO and LINE RCA pairs + earth (technics.com/au spec page); an External output switch selects LINE (ON) or PHONO (OFF) – one live at a time. outputs.0 = Ortofon 2M Red data (5.5 mV @1 kHz 5 cm/s, 47 kΩ, 150–300 pF lower bound stored, DCR 1.3 kΩ, 700 mH). outputs.1 LINE 0.39 V derived from 5.5 mV + 37 dB (reference-groove level, not max – validator WARN <0.5 V expected; gainDb WARN >30 dB expected because LINE gain is phono-EQ gain from cartridge level). NOT PUBLISHED: LINE output impedance. No bench measurement found. B&H lists the outputs as 'Input' (retailer wording)."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "pmc-prodigy-5",
+  "name": "prodigy5",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "PMC brochure via dealer https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf ('Impedance 6 Ohm'); PMC manual via dealer https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Manual.pdf ('6 Ohm'); retailer copy https://www.worldwidestereo.com/products/pmc-prodigy5-floorstanding-speakers-pair-black ('6 Ohm'); L&B https://www.lbtechreviews.com/test/pmc-prodigy5 ('nominal system impedance is rated at 6 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '87.3dB SPL 1W 1m' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Manual.pdf; https://www.worldwidestereo.com/products/pmc-prodigy5-floorstanding-speakers-pair-black) at 6 Ω nominal: 87.3 + 10·log10(8/6) = 87.3 + 1.25 = 88.5 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Rec. amp power 20 - 250W' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf; https://www.worldwidestereo.com/products/pmc-prodigy5-floorstanding-speakers-pair-black; https://www.lbtechreviews.com/test/pmc-prodigy5)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Brochure.pdf",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Prodigy-Manual.pdf",
+    "https://www.worldwidestereo.com/products/pmc-prodigy5-floorstanding-speakers-pair-black",
+    "https://www.lbtechreviews.com/test/pmc-prodigy5"
+  ],
+  "notes": "2-way ATL floorstander, rated 35 Hz–25 kHz (−3 dB), peak SPL 124 dB, rec. amp 20–250 W. Sensitivity rated 87.3 dB 1W/1m → 88.5 dB/2.83V at 6 Ω (derived); note HFN measured the sibling prodigy1 ~3 dB below its rating. No bench data reachable (Audio PL test PDF blocked by robots) → min impedance missing. Power handling estimated/verify."
+}

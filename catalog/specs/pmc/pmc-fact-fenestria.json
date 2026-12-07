@@ -1,0 +1,53 @@
+{
+  "id": "pmc-fact-fenestria",
+  "name": "fact fenestria",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 4.7,
+          "sensitivityDb_2_83V_1m": 82.0,
+          "powerHandlingW": 1000
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/132072 (from its impedance measurement: 'a complex but not especially tough 6ohm nominal load to drive'; min 4.7ohm @ 81Hz). Rated '4 Ohms' in https://www.addictedtoaudio.com.au/products/pmc-fact-fenestria-floor-standing-speakers, https://manualmachine.com/pmc/factfenestria/20592095-user-manual and https://www.worldwidestereo.com/products/pmc-fact-fenestria-floorstanding-speakers-pair-rich-walnut ('Nominal Impedance: 4 Ω') – not stored because the measured minimum (4.7 Ω) sits above it",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/132072 ('Impedance modulus: min/max (20Hz–20kHz) 4.7ohm @ 81Hz, 11.6ohm @ 255Hz'; phase –32° @ 29Hz / +25° @ 160Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/132072 ('Sensitivity (SPL/1m/2.83V – 1kHz/Mean/IEC) 82.0dB / 82.7dB / 81.3dB'; text: rated 86dB 'turns out to be substantially lower on test at 82dB/1kHz'). Rated '86dB @ 1W, 1m' at 4 Ω (https://www.addictedtoaudio.com.au/products/pmc-fact-fenestria-floor-standing-speakers; https://manualmachine.com/pmc/factfenestria/20592095-user-manual; https://www.worldwidestereo.com/products/pmc-fact-fenestria-floorstanding-speakers-pair-rich-walnut) would derive to 86 + 3.01 = 89.0 dB/2.83V/1m, not used",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling; upper end of 'Recommended amplifier power 200W - 1kW' (https://manualmachine.com/pmc/factfenestria/20592095-user-manual; https://www.worldwidestereo.com/products/pmc-fact-fenestria-floorstanding-speakers-pair-rich-walnut '200 – 1000 W')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/132072",
+    "https://www.worldwidestereo.com/products/pmc-fact-fenestria-floorstanding-speakers-pair-rich-walnut",
+    "https://www.addictedtoaudio.com.au/products/pmc-fact-fenestria-floor-standing-speakers",
+    "https://manualmachine.com/pmc/factfenestria/20592095-user-manual"
+  ],
+  "notes": "Flagship 3-way ATL (4×6.5in bass, 75 mm dome mid, 19.5 mm SONOMEX), XO 380 Hz/3.8 kHz, 23 Hz–25 kHz. Measured (HFN): 82.0 dB/2.83 V/1 m, min 4.7 Ω @ 81 Hz, '6 ohm nominal'. Rated 4 Ω, 86 dB/1 W/1 m (=89.0 dB/2.83 V) – 7 dB above bench. No Stereophile measurements found."
+}

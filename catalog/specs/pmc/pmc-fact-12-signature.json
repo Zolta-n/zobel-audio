@@ -1,0 +1,55 @@
+{
+  "id": "pmc-fact-12-signature",
+  "name": "fact.12 Signature",
+  "category": "speaker",
+  "manufacturer": "PMC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 84,
+          "powerHandlingW": 500
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.worldwidestereo.com/products/pmc-fact-12-signature-floorstanding-speakers-pair-walnut ('Nominal Impedance: 8 Ω'); https://addictedtoaudio.com.au/products/pmc-fact-12-signature-floorstanding-speakers ('Impedance: 8 Ohms'); hi-fi+ review https://hifiplus.com/articles/pmc-fact-12-signature-floorstanding-loudspeaker/ ('8 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated '84dB 1W1m' (https://addictedtoaudio.com.au/products/pmc-fact-12-signature-floorstanding-speakers; https://www.worldwidestereo.com/products/pmc-fact-12-signature-floorstanding-speakers-pair-walnut 'Sensitivity (1 W/1 m): 84 dB'; https://hifiplus.com/articles/pmc-fact-12-signature-floorstanding-loudspeaker/ '84dB') at 8 Ω nominal: 1 W = 2.83 V, so 84 + 10·log10(8/8) = 84.0 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "PMC publishes no power handling (hi-fi+ https://hifiplus.com/articles/pmc-fact-12-signature-floorstanding-loudspeaker/: 'not specified'); upper end of 'Recommended Amp Power: 40 - 500W' (https://addictedtoaudio.com.au/products/pmc-fact-12-signature-floorstanding-speakers; https://www.worldwidestereo.com/products/pmc-fact-12-signature-floorstanding-speakers-pair-walnut '40 – 500 W')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.worldwidestereo.com/products/pmc-fact-12-signature-floorstanding-speakers-pair-walnut",
+    "https://addictedtoaudio.com.au/products/pmc-fact-12-signature-floorstanding-speakers",
+    "https://hifiplus.com/articles/pmc-fact-12-signature-floorstanding-loudspeaker/"
+  ],
+  "notes": "3-way ATL floorstander (2×140 mm bass, 50 mm soft-dome mid, 19 mm SONOMEX tweeter), XO 400 Hz/4 kHz, 26 Hz–30 kHz. Signature specs (84 dB/1 W/1 m, 8 Ω, rec. amp 40–500 W) from two retailer copies + hi-fi+ review; no bench data found, min impedance unknown. Power handling = top of rec. amp range (verify). pmc-speakers.com not fetchable (robots)."
+}
