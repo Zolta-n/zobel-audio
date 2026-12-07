@@ -102,19 +102,22 @@
       "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Preamplifier Output Impedance: 75 ohms')",
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Preamplifier Output Impedance: 75 ohms'); https://www.schiit.com/products/magni-unity (redirects to Magni 6: 'Preamp output: 75 ohms')",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Less than 0.1 ohms (6.35mm)') – upper bound stored",
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Less than 0.1 ohms (6.35mm)') – upper bound stored; https://www.schiit.com/products/magni-unity (redirects to Magni 6: 'SE ¼” TRS output: less than 0.1 ohms')",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.outputImpedanceOhm": {
-      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('less than 2 ohms (4.4mm Halo)') – upper bound stored",
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('less than 2 ohms (4.4mm Halo)') – upper bound stored; https://www.schiit.com/products/magni-unity (redirects to Magni 6: '4.4mm Halo: less than 2 ohms')",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxVrms": {
       "source": "derived: Vrms = sqrt(P×R) = sqrt(0.25 W × 600 Ω) = 12.25 V from rated 250 mW @ 600 Ω (300 Ω rating gives sqrt(0.5×300)=12.25 V, consistent); https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks)",
@@ -164,7 +167,7 @@
     "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/",
     "https://www.gearpatrol.com/audio/schiit-audio-magni-6/"
   ],
-  "notes": "Fully discrete DC-coupled current-feedback headphone amp & preamp, launched Nov 2026, $99 amp-only / $169 with Mesh 2 DAC card. Amp-only modelled. DAC version: same amp; adds USB-C input via Mesh 2 card and -10 dB gain on DAC path; Mesh 2 format/sample rate/chipset/output level NOT published (Mesh card page doesn't list Magni 6) – not modelled, see report. PORT DOUBT: rear RCA input + RCA preamp out (counts not stated; one each modelled; gearpatrol: 'RCA input and output ports'); preamp out switchable; checker confirm from rear photo. Headphone: outputs.1 6.35 mm SE (<0.1 Ω), outputs.2 4.4 mm Halo (<2 Ω; no 4.4 mm enum → trs + balanced, as Asgard X precedent). Power table not split per jack – applied to both. Gain 1x/5x (Schiit says 0/15 dB; 5x = 14.0 dB stored). Rated THD+N <0.0001% low / <0.0003% high @2 V/300 Ω; SNR >122/112 dB ref 2 V; FR 20–20k ±0.01 dB. Preamp max output not published. No bench measurements (ASR/Stereophile etc.) found.",
+  "notes": "Fully discrete DC-coupled current-feedback headphone amp & preamp, announced 30 Oct 2026 (Schiit news), reviewed Nov 2026, $99 amp-only / $169 with Mesh 2 DAC card. Amp-only modelled. DAC version: same amp; adds USB-C input via Mesh 2 card and -10 dB gain on DAC path; Mesh 2 format/sample rate/chipset/output level NOT published (Mesh card page doesn't list Magni 6) – not modelled, see report. PORT DOUBT: rear RCA input + RCA preamp out (counts not stated; one each modelled; gearpatrol: 'RCA input and output ports'); preamp out switchable; checker confirm from rear photo. Headphone: outputs.1 6.35 mm SE (<0.1 Ω), outputs.2 4.4 mm Halo (<2 Ω; no 4.4 mm enum → trs + balanced, as Asgard X precedent). Power table not split per jack – applied to both. Gain 1x/5x (Schiit says 0/15 dB; 5x = 14.0 dB stored). Rated THD+N <0.0001% low / <0.0003% high @2 V/300 Ω; SNR >122/112 dB ref 2 V; FR 20–20k ±0.01 dB. Preamp max output not published. No bench measurements (ASR/Stereophile etc.) found. CHECK 2026-12-08: re-read Schiit Magni 6 page (magni-unity URL) and ecoustics – 50 kΩ input, Zout <0.1 Ω (¼\") / <2 Ω (4.4 mm) / 75 Ω pre-out, power 3.5 W/16, 3 W/32, 2 W/50, 500 mW/300, 250 mW/600 RMS per channel (W vs mW, per channel) confirmed; derived maxVrms 12.25 V, maxCurrent 467.7 mA, sensitivity 2.45 V recomputed OK. Gain: Schiit states '5 (15db)'; 20·log10(5)=13.98 dB – 14.0 kept (verify; Schiit's own figures disagree by 1 dB). 'Halo' (per Schiit Midgard page) = separate ground returns for mixed-mode feedback, gain stage single-ended – 4.4 mm kept as trs/balanced per Asgard X precedent, consistent with identical power on both jacks. Port counts: no Magni 6 manual published; Schiit image alt text 'rear RCA inputs and outputs' – one pair each kept. No ASR/Stereophile data (ASR has Magni Unity/Mesh, not Magni 6).",
   "missing_fields": [
     {
       "portType": "outputs",

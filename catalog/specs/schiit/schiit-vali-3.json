@@ -50,7 +50,7 @@
               "mw": 200
             }
           ],
-          "gainDb": 14.0
+          "gainDb": 14
         }
       }
     ]
@@ -90,9 +90,9 @@
       "corroborated": true
     },
     "outputs.1.gainDb": {
-      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 5 (14 dB) or 1 (0 dB)' – page doesn't map values to low/high explicitly; 5x assumed high https://www.schiit.com/products/vali-3; https://www.ecoustics.com/products/schiit-audio-vali-3/",
+      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 5 (14 dB) or 1 (0 dB)' – page doesn't map values to low/high explicitly; 5x assumed high https://www.schiit.com/products/vali-3; https://www.ecoustics.com/products/schiit-audio-vali-3/; checker: manual names gain switch high/low with only two settings, so 5x = high",
       "confidence": "derived",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     }
   },
@@ -102,7 +102,7 @@
     "https://www.schiit.com/public/upload/PDF/vali 3 manual.pdf",
     "https://www.stereonet.com/hi/reviews/schiit-vali-3-headphone-amplifier-review"
   ],
-  "notes": "Hybrid Coherence tube (6N3P, 100 V plate) / bipolar class AB headphone amp & preamp, launched Mar 2024, $149. PORT DOUBT: manual shows RCA input jacks and preamp output jacks (counts not stated) + one 1/4\" front jack; one RCA in + one RCA preamp out modelled, checker confirm. Preamp outs mute with headphones in. Preamp output impedance and max level NOT published (null). Power rated at <10% THD; no 16 Ω rating. Zout 0.5 Ω low / 1.8 Ω high (high stored). Rated THD <0.007% low / <0.35% high @1 V/300 Ω; SNR A-wtd >117/105 dB ref 2 V. No bench measurements found.",
+  "notes": "Hybrid Coherence tube (6N3P, 100 V plate) / bipolar class AB headphone amp & preamp, launched Mar 2024, $149. PORT DOUBT: manual shows RCA input jacks and preamp output jacks (counts not stated) + one 1/4\" front jack; one RCA in + one RCA preamp out modelled, checker confirm. Preamp outs mute with headphones in. Preamp output impedance and max level NOT published (null). Power rated at <10% THD; no 16 Ω rating. Zout 0.5 Ω low / 1.8 Ω high (high stored). Rated THD <0.007% low / <0.35% high @1 V/300 Ω; SNR A-wtd >117/105 dB ref 2 V. No bench measurements found. CHECK 2026-12-08: values re-confirmed vs schiit.com/products/vali-3. Gain mapping resolved: only two settings (5x/1x) and the manual names the switch high/low, so 5x (14 dB) = high (consistent with higher THD/lower SNR in high gain). Manual lists 'Input jacks' + 'Preamp output jacks' with no input selector → 1 stereo RCA in, 1 RCA preamp out confirmed. No independent measurements found.",
   "missing_fields": [
     {
       "portType": "outputs",

@@ -15,7 +15,8 @@
             "pcm"
           ],
           "maxSampleRateKhz": 384,
-          "maxBitDepth": 32
+          "maxBitDepth": 32,
+          "galvanicIsolation": true
         }
       },
       {
@@ -172,6 +173,12 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.0.galvanicIsolation": {
+      "source": "https://www.schiit.com/products/bifrost-3 (Unison 384 input 'fully isolated'; FAQ: 'complete electrostatic and electromagnetic isolation from the source'); https://darko.audio/2026/09/schiits-bifrost-3-goes-mesh-gains-forkbeard-and-sheds-100/ ('the first Unison card to swap pulse transformers for an Analog Devices silicon isolator')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [],
@@ -181,5 +188,5 @@
     "https://www.schiit.com/about/news/forkin-bifrost",
     "https://darko.audio/2026/09/schiits-bifrost-3-goes-mesh-gains-forkbeard-and-sheds-100/"
   ],
-  "notes": "Modular Mesh DAC launched Sept 2026 ($699 black/$729 silver), successor to Bifrost 2/64; Forkbeard (preamp/EQ/control) optional; slide-in replaceable DAC and input cards. Inputs: USB Unison 384 (PCM 32/384), coax + optical S/PDIF (24/192, AK4118 receiver); no AES; DSD not claimed – PCM only stored. Outputs XLR 4.0 V / RCA 2.0 V, 75 Ω both. Rated THD+N <0.00015% (−118 dB typ), IMD <0.0003% CCIF, S/N >125 dB ref full output, crosstalk −128 dB, FR 20–20k ±0.06 dB. Mesh filter on SHARC DSP + ES9039 modulator; OPA1656/LME49724 analog stage. All rated (schiit.com, corroborated by ecoustics); no independent bench measurements found. Manual PDF returned no text. usbMode not stated."
+  "notes": "Modular Mesh DAC launched Sept 2026 ($699 black/$729 silver), successor to Bifrost 2/64; Forkbeard (preamp/EQ/control) included; slide-in replaceable DAC and input cards. Inputs: USB Unison 384 (PCM 32/384), coax + optical S/PDIF (24/192, AK4118 receiver); no AES; DSD not claimed – PCM only stored. Outputs XLR 4.0 V / RCA 2.0 V, 75 Ω both. Rated THD+N <0.00015% (−118 dB typ), IMD <0.0003% CCIF, S/N >125 dB ref full output, crosstalk −128 dB, FR 20–20k ±0.06 dB. Mesh filter on SHARC DSP + ES9039 modulator; OPA1656/LME49724 analog stage. All rated (schiit.com, corroborated by ecoustics); no independent bench measurements found. Manual PDF returned no text. usbMode not stated. CHECK 2026-12-08: re-read schiit.com/products/bifrost-3, ecoustics, darko – all values/units confirmed (2.0 V RCA / 4.0 V XLR RMS, 75 Ω, THD+N <0.00015%, S/N >125 dB, 32/384 USB, 24/192 S/PDIF, ES9039). FIXES: added inputs.0 galvanicIsolation=true (Schiit: Unison 384 'fully isolated'; Darko: AD silicon isolator); notes corrected – Forkbeard is INCLUDED ('Use the included Forkbeard module…'), not optional. Analog stage OPA1656/LME49724 per Schiit (ecoustics' 'AD4898' is wrong, likely copied from Gungnir 2). Manual PDF still unreadable; no ASR/Stereophile measurements."
 }
