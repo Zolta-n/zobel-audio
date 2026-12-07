@@ -13,7 +13,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
-          "gainDb": 38.1
+          "gainDb": 35.6
         }
       },
       {
@@ -24,7 +24,7 @@
           "kind": "phono_in",
           "cartridgeType": "mc",
           "inputImpedanceOhm": 300,
-          "gainDb": 66.0
+          "gainDb": 63.5
         }
       },
       {
@@ -35,7 +35,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 52000,
-          "gainDb": 38.1
+          "gainDb": 35.6
         }
       },
       {
@@ -46,7 +46,7 @@
           "kind": "phono_in",
           "cartridgeType": "mc",
           "inputImpedanceOhm": 300,
-          "gainDb": 66.0
+          "gainDb": 63.5
         }
       },
       {
@@ -215,9 +215,9 @@
       "corroborated": true
     },
     "inputs.0.gainDb": {
-      "source": "derived: 20·log10(200 mV line sensitivity / 2.5 mV MM sensitivity) = 38.1 dB (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf)",
+      "source": "derived: 20·log10(150 mV / 2.5 mV MM sensitivity) = 35.6 dB – manual rates phono sensitivity at LINE 2 OUT (recording) 150 mV, 1 kHz (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf); cross-check: MM max input 50 mV × gain = 3.0 V = rated LINE 2 OUT max output 3 Vrms. Gain to the line bus (REC OUT, 0 dB from line in); main outs add the line-stage gain. Check 2026-12-07: corrected from 38.1 dB (200 mV reference was wrong)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.1.cartridgeType": {
       "source": "https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf: same PHONO jacks (RCA), MC mode",
@@ -231,9 +231,9 @@
       "corroborated": true
     },
     "inputs.1.gainDb": {
-      "source": "derived: 20·log10(200 mV line sensitivity / 0.1 mV MC sensitivity) = 66.0 dB (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf)",
+      "source": "derived: 20·log10(150 mV / 0.1 mV (100 µV) MC sensitivity) = 63.5 dB – manual rates phono sensitivity at LINE 2 OUT (recording) 150 mV, 1 kHz (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf); cross-check: MC max input 2 mV × gain = 3.0 V = rated LINE 2 OUT max output 3 Vrms. Gain to the line bus (REC OUT, 0 dB from line in); main outs add the line-stage gain. Check 2026-12-07: corrected from 66.0 dB (200 mV reference was wrong)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.2.cartridgeType": {
       "source": "https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf: PHONO jacks (XLR) with MM/MC selector – MM mode",
@@ -247,9 +247,9 @@
       "corroborated": true
     },
     "inputs.2.gainDb": {
-      "source": "derived: 20·log10(200 mV line sensitivity / 2.5 mV MM sensitivity) = 38.1 dB (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf)",
+      "source": "derived: 20·log10(150 mV / 2.5 mV MM sensitivity) = 35.6 dB – manual rates phono sensitivity at LINE 2 OUT (recording) 150 mV, 1 kHz (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf); cross-check: MM max input 50 mV × gain = 3.0 V = rated LINE 2 OUT max output 3 Vrms. Gain to the line bus (REC OUT, 0 dB from line in); main outs add the line-stage gain. Check 2026-12-07: corrected from 38.1 dB (200 mV reference was wrong)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.3.cartridgeType": {
       "source": "https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf: same PHONO jacks (XLR), MC mode",
@@ -263,9 +263,9 @@
       "corroborated": true
     },
     "inputs.3.gainDb": {
-      "source": "derived: 20·log10(200 mV line sensitivity / 0.1 mV MC sensitivity) = 66.0 dB (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf)",
+      "source": "derived: 20·log10(150 mV / 0.1 mV (100 µV) MC sensitivity) = 63.5 dB – manual rates phono sensitivity at LINE 2 OUT (recording) 150 mV, 1 kHz (https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf); cross-check: MC max input 2 mV × gain = 3.0 V = rated LINE 2 OUT max output 3 Vrms. Gain to the line bus (REC OUT, 0 dB from line in); main outs add the line-stage gain. Check 2026-12-07: corrected from 66.0 dB (200 mV reference was wrong)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.4.inputImpedanceOhm": {
       "source": "https://ca.yamaha.com/files/download/other_assets/4/1228234/VGC8790_C-5000_OM_EnFr_U_E0_web.pdf: TUNER/CD/LINE 1/LINE 2 IN 200 mVrms / 47 kΩ; https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf 200 mVrms / 47 kΩ",
@@ -500,5 +500,5 @@
     "https://it.yamaha.com/files/download/brochure/3/1267063/Flagship_HiFi_5000_cat_EN.pdf",
     "https://hifinews.com/content/yamaha-c-5000m-5000-prepower-amplifier-lab-report"
   ],
-  "notes": "Flagship floating-balanced preamp with MM/MC phono. Rated data from the owner's manual (Yamaha Canada PDF) and the 5000-series brochure; bench data from Hi-Fi News lab report (pre sensitivity 98 mV for 0 dBV at max gain = 20.2 dB, output impedance 74–92 Ω (connector not stated, rated 150 Ω kept), overload 3.2 V, S/N 101.5 dB). Ports: inputs.0/1 PHONO RCA in MM / MC mode, inputs.2/3 PHONO XLR (balanced) MM / MC; inputs.4–7 RCA TUNER, CD, LINE 1, LINE 2 IN; inputs.8–9 XLR BAL 1/BAL 2; inputs.10–11 EXT. IN RCA/XLR (1 Vrms/20 kΩ). Outputs: outputs.0 BAL XLR, outputs.1–2 RCA LINE 1/LINE 2 (main outs), outputs.3 LINE 2 OUT (REC), outputs.4 PHONES. Gains stored at GAIN selector 0 dB and ATTENUATOR BYPASS (GAIN −6/−12 dB and BAL ATT −6 dB available). MC load selectable 300/100/30/10 Ω – 300 Ω stored. Phono gains derived from rated sensitivities (MM 2.5 mV, MC 100 µV vs line 200 mV) – verify; phono max input MM 50 mV, MC 2 mV. Headphone output impedance not published; maxVrms/maxCurrent derived from 35 mW/32 Ω. Not fetched (permission timeout): usa.yamaha.com C-5000 spec page, data.yamaha.com manual redirect."
+  "notes": "Flagship floating-balanced preamp with MM/MC phono. Rated data from the owner's manual (Yamaha Canada PDF) and the 5000-series brochure; bench data from Hi-Fi News lab report (pre sensitivity 98 mV for 0 dBV at max gain = 20.2 dB, output impedance 74–92 Ω (connector not stated, rated 150 Ω kept), overload 3.2 V, S/N 101.5 dB). Ports: inputs.0/1 PHONO RCA in MM / MC mode, inputs.2/3 PHONO XLR (balanced) MM / MC; inputs.4–7 RCA TUNER, CD, LINE 1, LINE 2 IN; inputs.8–9 XLR BAL 1/BAL 2; inputs.10–11 EXT. IN RCA/XLR (1 Vrms/20 kΩ). Outputs: outputs.0 BAL XLR, outputs.1–2 RCA LINE 1/LINE 2 (main outs), outputs.3 LINE 2 OUT (REC), outputs.4 PHONES. Gains stored at GAIN selector 0 dB and ATTENUATOR BYPASS (GAIN −6/−12 dB and BAL ATT −6 dB available). MC load selectable 300/100/30/10 Ω – 300 Ω stored. Phono gains derived from rated sensitivities MM 2.5 mV / MC 100 µV, which the manual rates at LINE 2 OUT (recording) 150 mV → MM 35.6 dB, MC 63.5 dB (gain to the line bus); phono max input MM 50 mV, MC 2 mV. Headphone output impedance not published; maxVrms/maxCurrent derived from 35 mW/32 Ω. Not fetched (permission timeout): usa.yamaha.com C-5000 spec page, data.yamaha.com manual redirect. Check 2026-12-07: FIXED phono gainDb MM 38.1 → 35.6, MC 66.0 → 63.5 dB (manual phono sensitivity is referenced to 150 mV at LINE 2 OUT, not 200 mV; corroborated by max input 50 mV/2 mV → 3 V REC max out). Rest re-confirmed against manual (Yamaha CA PDF), 5000 brochure and HFN lab report; HFN pre Zout 74–92 Ω (connector not stated) → rated 150 Ω kept. Line sensitivity row condition reads 'BAL/LINE 1/LINE 2, 1 V' while rated-output table gives BAL 2 V at 200 mV in; HFN 20.2 dB supports BAL 20 dB."
 }
