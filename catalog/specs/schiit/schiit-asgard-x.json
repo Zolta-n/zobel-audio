@@ -1,0 +1,179 @@
+{
+  "id": "schiit-asgard-x",
+  "name": "Asgard X",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.43
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 10.95,
+          "maxCurrentMa": 461.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3400
+            },
+            {
+              "ohm": 32,
+              "mw": 2800
+            },
+            {
+              "ohm": 300,
+              "mw": 380
+            },
+            {
+              "ohm": 600,
+              "mw": 200
+            }
+          ],
+          "gainDb": 13.1
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 3.5,
+          "maxVrms": 10.95,
+          "maxCurrentMa": 461.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3400
+            },
+            {
+              "ohm": 32,
+              "mw": 2800
+            },
+            {
+              "ohm": 300,
+              "mw": 380
+            },
+            {
+              "ohm": 600,
+              "mw": 200
+            }
+          ],
+          "gainDb": 13.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/asgard-x ('Input Impedance: 50k ohms'); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 10.95 V / 4.5 = 2.43 V at high gain (maxVrms derived from rated 200 mW @ 600 Ω); https://www.schiit.com/products/asgard-x",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/asgard-x ('Preamp output: 75 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/asgard-x (Output impedance: '1/4\" TRS: 0.7 ohms'); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.2 W × 600 Ω) = 10.95 V from rated 200 mW @ 600 Ω (300 Ω rating gives sqrt(0.38×300)=10.68 V, consistent); https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(3.4 W / 16 Ω) = 461.0 mA from rated 3.4 W @ 16 Ω; https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/ (50 Ω point 1.9 W omitted from array – engine uses 32/300/600 reference loads; kept 16 Ω)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(4.5) = 13.1 dB from rated 'Gain: 1x or 4.5x' (high gain stored; low = 0 dB) https://www.schiit.com/products/asgard-x; same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/asgard-x (Output impedance: '4.4mm: 3.5 ohms'); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.2 W × 600 Ω) = 10.95 V from rated 200 mW @ 600 Ω (300 Ω rating gives sqrt(0.38×300)=10.68 V, consistent); https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(3.4 W / 16 Ω) = 461.0 mA from rated 3.4 W @ 16 Ω; https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.schiit.com/products/asgard-x (Max power 16Ω 3.4W, 32Ω 2.8W, 50Ω 1.9W, 300Ω 380mW, 600Ω 200mW RMS per channel – not split per jack, applied to both jacks); same in https://www.ecoustics.com/products/schiit-asgard-x/ (50 Ω point 1.9 W omitted from array – engine uses 32/300/600 reference loads; kept 16 Ω)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: 20·log10(4.5) = 13.1 dB from rated 'Gain: 1x or 4.5x' (high gain stored; low = 0 dB) https://www.schiit.com/products/asgard-x; same in https://www.ecoustics.com/products/schiit-asgard-x/",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.schiit.com/products/asgard-x",
+    "https://www.ecoustics.com/products/schiit-asgard-x/",
+    "https://www.schiit.com/news/news/asgard-x-class-aplus",
+    "https://musewire.com/?p=17500",
+    "https://www.gearpatrol.com/?p=901981"
+  ],
+  "notes": "Zero-feedback Class A (Continuity A) headphone amp & preamp, launched June 2025, $399 base. Base amp modelled; optional Mesh/Forkbeard DAC card (+$150; Unison 384 USB up to 32/384, ES9028, S/N >122 dB) NOT modelled as ports – card slot also accepts older RCA/DAC cards. PORT DOUBT: Schiit lists rear-panel inputs only in photos; one RCA line input and one RCA preamp output assumed from the single-ended 50 kΩ input spec and Asgard lineage – checker please confirm connector type/count from the rear-panel photo or manual (manual PDF https://www.schiit.com/public/upload/PDF/asgard X manual 1_1.pdf returned no text). Headphone jacks: outputs.1 1/4\" SE (0.7 Ω), outputs.2 4.4 mm 'balanced' with Halo X feedback (3.5 Ω; connector enum has no 4.4 mm → trs + balanced). Schiit's power table (3.4 W/16, 2.8 W/32, 1.9 W/50, 380 mW/300, 200 mW/600) is not split per jack – applied to both (verify). Gain 1x/4.5x (0/13.1 dB). Rated THD+N <0.002% @1 V/300 Ω low gain, <0.015% @1 V/32 Ω high gain; SNR >110/108 dB ref 2 V; preamp out 75 Ω (max level not published). No bench measurements (ASR/Stereophile/etc.) found."
+}

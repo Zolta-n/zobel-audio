@@ -1,0 +1,56 @@
+{
+  "id": "klipsch-r-50m",
+  "name": "R-50M",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 75
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch product info sheet via UK distributor https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKR50M/KLIKR50M_Product Info Sheet.pdf (\"NOMINAL IMPEDANCE 8 ohms Compatible\"); https://www.parts-express.com/Klipsch-R-50M-Reference-Series-5.25-Bookshelf-Speaker-Pair-247-2043 (\"8 ohms Compatible\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKR50M/KLIKR50M_Product Info Sheet.pdf (\"SENSITIVITY* 92 dB (In-Room)\", footnote \"*SPL at 1M, half-space anechoic with 2.83V input\"); https://www.parts-express.com/Klipsch-R-50M-Reference-Series-5.25-Bookshelf-Speaker-Pair-247-2043 (\"92 dB (In-Room)\") – quoted at 2.83 V/1 m, so no 1 W conversion applied. Klipsch figure is in-room/half-space, no bench measurement found (sibling RP-series models measured 6–8 dB lower anechoic)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKR50M/KLIKR50M_Product Info Sheet.pdf (\"POWER HANDLING (CONT/PEAK) 75W/300W\"); https://www.parts-express.com/Klipsch-R-50M-Reference-Series-5.25-Bookshelf-Speaker-Pair-247-2043 (\"75W/300W\") – continuous figure used",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKR50M/KLIKR50M_Product Info Sheet.pdf",
+    "https://www.parts-express.com/Klipsch-R-50M-Reference-Series-5.25-Bookshelf-Speaker-Pair-247-2043",
+    "https://www.henleyaudio.co.uk/brands/klipsch/products/r-50m-bookshelf-speakers/"
+  ],
+  "notes": "Reference series (2023 refresh) 2-way standmount, single 5.25\" spun-copper TCP woofer, 1\" aluminium LTS tweeter on 90x90 square Tractrix horn, crossover 1560 Hz, rated 58 Hz–21 kHz ±3 dB. All values Klipsch-rated (Henley Audio distributor sheet), corroborated by Parts Express. Sensitivity 92 dB/2.83V/1m is Klipsch's in-room (half-space) figure – likely optimistic vs anechoic (status verify). Minimum impedance not published and no bench measurement found (no ASR/Erin/Audioholics/Stereophile/S&V test located) → missing. Henley product page also lists 'Speaker Sensitivity (@ 2.83V / 1m) 92 dB', '75 / 300 W', 8 Ω. Klipsch.com product page (https://www.klipsch.com/products/r-50m-bookshelf-speakers/) could not be fetched this session."
+}

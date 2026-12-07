@@ -1,0 +1,55 @@
+{
+  "id": "klipsch-rf-7-iii",
+  "name": "RF-7 III",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.5,
+          "sensitivityDb_2_83V_1m": 93.6,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch product info sheet via UK distributor https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_Product Info Sheet.pdf ('8 ohms compatible'); https://listenup.com/products/rf-7-iii-floorstanding-speakers ('8 ohms compatible'). Hi-Fi News lab report https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_HiFi News.pdf: 'minimum modulus of 3.5ohm indicates a 4ohm nominal figure'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Hi-Fi News lab report (distributor reprint) https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_HiFi News.pdf: impedance modulus minimum '3.5ohm @ 146Hz' (max 63.3 ohm @ 3.1kHz; phase −61° @ 66Hz). Not published by Klipsch",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_HiFi News.pdf: specs box sensitivity (SPL/1m/2.83V, Mean/IEC/Music) '93.6dB/92.8dB/92.6dB' – Mean column used (same column as heresy-iv record); text: 'our measured 92.8dB on pink noise'. Rated '100 dB @ 2.83V / 1M' with footnote 'Sensitivity in average listening room' (https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_Product Info Sheet.pdf; https://listenup.com/products/rf-7-iii-floorstanding-speakers) – not used, measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Klipsch product info sheet https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_Product Info Sheet.pdf ('250W / 1000W peak'); https://listenup.com/products/rf-7-iii-floorstanding-speakers ('250W / 1000W peak') – 250 W not explicitly labelled continuous but paired with a peak figure; used as continuous",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_HiFi News.pdf",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/KLIKRF7/KLIKRF7_Product Info Sheet.pdf",
+    "https://listenup.com/products/rf-7-iii-floorstanding-speakers",
+    "https://www.klipsch.com/floor-standing-speakers"
+  ],
+  "notes": "Reference-series flagship floorstander (Tractrix horn-loaded). Rated 32 Hz–25 kHz ±3 dB, '8 ohms compatible', 100 dB @2.83V in-room, 250 W / 1000 W peak. HFN lab: 93.6 dB mean (92.8 dB IEC, 92.6 dB music) @2.83V/1m, min impedance 3.5 Ω @146 Hz, phase −61° @66 Hz – HFN says 4 Ω nominal would be more accurate. Kept 8 Ω rated nominal (consistent with heresy-iv practice); the engine should rely on the measured 3.5 Ω minimum."
+}

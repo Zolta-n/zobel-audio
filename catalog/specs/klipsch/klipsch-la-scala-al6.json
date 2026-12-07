@@ -1,0 +1,58 @@
+{
+  "id": "klipsch-la-scala-al6",
+  "name": "La Scala AL6",
+  "category": "speaker",
+  "manufacturer": "Klipsch",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.2,
+          "sensitivityDb_2_83V_1m": 103,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Klipsch La Scala AL6 spec sheet (distributor copy) https://doc.av-connection.com/Products/Klipsch/La-Scala-AL6-Spec-Sheet.pdf: 'NOMINAL IMPEDANCE 8 ohms, 3.2 ohm minimum at 70Hz' (passive network); same in https://www.musicdirect.com/equipment/speakers/klipsch-la-scala-al6-floor-standing-speakers-pair and https://www.klappav.com.au/shop/speakers/loudspeakers/klipsch-la-scala-al6-premium-fully-horn-loaded-loudspeaker/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Klipsch La Scala AL6 spec sheet https://doc.av-connection.com/Products/Klipsch/La-Scala-AL6-Spec-Sheet.pdf: '3.2 ohm minimum at 70Hz'; same in https://www.musicdirect.com/equipment/speakers/klipsch-la-scala-al6-floor-standing-speakers-pair and https://www.klappav.com.au/shop/speakers/loudspeakers/klipsch-la-scala-al6-premium-fully-horn-loaded-loudspeaker/. No AL6 bench measurement found (HFN measured predecessor AL5 at 3.9 ohm min https://www.hifinews.com/content/klipsch-la-scala-al5-loudspeaker-lab-report – not used, different crossover/drivers)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Klipsch La Scala AL6 spec sheet https://doc.av-connection.com/Products/Klipsch/La-Scala-AL6-Spec-Sheet.pdf: '103dB, Pink noise, 2.83V, 1m, 40 Hz-19kHz', footnote 'Sensitivity in average listening room'; same in https://www.musicdirect.com/equipment/speakers/klipsch-la-scala-al6-floor-standing-speakers-pair and https://www.klappav.com.au/shop/speakers/loudspeakers/klipsch-la-scala-al6-premium-fully-horn-loaded-loudspeaker/. In-room rating, quoted at 2.83V so no 1W conversion; no AL6 bench measurement found (HFN measured AL5 at 101.6 dB pink noise vs 105 dB claimed, https://www.hifinews.com/content/klipsch-la-scala-al5-loudspeaker-lab-report)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Klipsch La Scala AL6 spec sheet https://doc.av-connection.com/Products/Klipsch/La-Scala-AL6-Spec-Sheet.pdf: 'POWER HANDLING (CONT/PEAK) 100W/400W'; same in https://www.musicdirect.com/equipment/speakers/klipsch-la-scala-al6-floor-standing-speakers-pair and https://www.klappav.com.au/shop/speakers/loudspeakers/klipsch-la-scala-al6-premium-fully-horn-loaded-loudspeaker/ – continuous figure used",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://doc.av-connection.com/Products/Klipsch/La-Scala-AL6-Spec-Sheet.pdf",
+    "https://www.musicdirect.com/equipment/speakers/klipsch-la-scala-al6-floor-standing-speakers-pair",
+    "https://www.klappav.com.au/shop/speakers/loudspeakers/klipsch-la-scala-al6-premium-fully-horn-loaded-loudspeaker/",
+    "https://www.klipsch.com/heritage-premium-audio",
+    "https://www.hifinews.com/content/klipsch-la-scala-al5-loudspeaker-lab-report"
+  ],
+  "notes": "Heritage 3-way fully horn-loaded floorstander; passive network as standard, optional Heritage active crossover not modelled. Rated 40 Hz–19 kHz ±4 dB (1/4 space anechoic, passive), 8 Ω nominal / 3.2 Ω min @70 Hz, 100 W cont / 400 W peak. All values Klipsch-rated (spec sheet + Music Direct + Klapp AV). Sensitivity 103 dB/2.83V/1m is an in-room pink-noise figure → status verify; no AL6 bench test found. For reference HFN's AL5 lab measured 101.6 dB vs 105 dB rated."
+}
