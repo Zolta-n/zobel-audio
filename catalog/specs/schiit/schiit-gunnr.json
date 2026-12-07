@@ -1,0 +1,173 @@
+{
+  "id": "schiit-gunnr",
+  "name": "Gunnr",
+  "category": "dac",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.25,
+          "maxVrms": 8.5,
+          "maxCurrentMa": 353.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2000
+            },
+            {
+              "ohm": 32,
+              "mw": 1500
+            },
+            {
+              "ohm": 300,
+              "mw": 200
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114,
+      "chipset": "ES9018 (C-Media CM6635 USB receiver)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://schiit.com/products/gunnr (USB playback PCM rates only; DSD not mentioned) – PCM only stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://schiit.com/products/gunnr ('USB Playback: 16/44.1 to 32/384 supported without drivers…'); same in https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://schiit.com/products/gunnr ('16/44.1 to 32/384'); same in https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://schiit.com/products/gunnr (optical PCM rates only; DSD not mentioned) – PCM only stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://schiit.com/products/gunnr ('Optical Input: 16/44.1 to 24/192'); same in https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://schiit.com/products/gunnr ('Optical Input: 16/44.1 to 24/192'); same in https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://schiit.com/products/gunnr ('Output Impedance (line out): 75 ohms'); same in https://www.extremehifi.com/product/schiit-gunnr-307t; https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://schiit.com/products/gunnr FAQ: use as DAC at low gain, volume fully up – 'Use the supplied wall adapter to get 2V out' via the back-panel line out. Line out is variable (follows volume/gain); 2 V = DAC-mode level, not the absolute max (high gain may be higher)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://schiit.com/products/gunnr ('Output Impedance (headphones): 0.25 ohms'); same in https://www.extremehifi.com/product/schiit-gunnr-307t; https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://schiit.com/products/gunnr ('Negative has maximum output of 0.67V RMS, Low… 2V RMS, high has maximum output of 8.5VRMS') – high gain, wall adapter; USB power -10 dB",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(2 W / 16 Ω) = 353.6 mA from rated 2000 mW @ 16 Ω; https://schiit.com/products/gunnr",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://schiit.com/products/gunnr ('Maximum Power, 16 Ohms: 2000mW RMS', '32 ohms: 1500mW RMS', '50 ohms: 800mW RMS', '300 ohms: 200mW RMS' – with wall adapter; USB power reduces max output by 10 dB); same in https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac; https://www.extremehifi.com/product/schiit-gunnr-307t (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://schiit.com/products/gunnr ('SNR: >114dB, A-weighted, referenced to 2V RMS') – rated SNR stored as dynamic range; same in https://www.extremehifi.com/product/schiit-gunnr-307t",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://schiit.com/products/gunnr (ESS ES9018 DAC, 'USB Receiver: C-Media CM6635 with custom firmware'); https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://schiit.com/products/gunnr",
+    "https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
+    "https://www.extremehifi.com/product/schiit-gunnr-307t",
+    "https://www.schiit.com/about/news/game-ender-gunnr",
+    "https://www.ecoustics.com/products/schiit-gunnr/"
+  ],
+  "notes": "Gaming DAC/amp, $219 (schiit.com; launch $229 incl. 'Linear Override' wall adapter, -$15 without). Ratings assume wall adapter; on USB power alone max output drops 10 dB. Gain Negative/Low/High = max 0.67/2/8.5 Vrms (no dB figure published; gainDb omitted). PORT DOUBTS (no explicit jack sizes on any page): headphone jack = 'Neutrik headphone jack', stored as 1/4\" trs because a 1/4\"-to-1/8\" adapter is bundled (addictedtoaudio inclusions); line out stored as one 1/8\" trs SE because Schiit says to use a '1/8\" to dual RCA or dual XLR cable' – checker confirm from rear-panel photo. Line out max stored 2 V (FAQ DAC-mode level, verify). Stereo mic input (manual gain) not modelled (no engine domain). Rated THD <0.0004% 20–20k @2 V (THD only → thdPlusNPct empty), IMD <0.0006%, crosstalk >75 dB, FR ±0.2 dB. Output stage OPA1656 ×4/ch; I/V LM4562. Width/Presence 'soundstage' DSP-free controls, bypassable. Schiit mentions an APx555 report but no URL/text available; no ASR/Stereophile measurements found."
+}

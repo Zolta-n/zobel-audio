@@ -1,0 +1,286 @@
+{
+  "id": "topping-a90-discrete",
+  "name": "A90 Discrete",
+  "category": "headphone_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 40,
+          "maxOutputVrms": 17.32
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": 8.84
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 17.32,
+          "maxCurrentMa": 782.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 9800
+            },
+            {
+              "ohm": 32,
+              "mw": 6700
+            },
+            {
+              "ohm": 64,
+              "mw": 4000
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            },
+            {
+              "ohm": 600,
+              "mw": 500
+            }
+          ],
+          "gainDb": 15.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 17.32,
+          "maxCurrentMa": 782.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 9800
+            },
+            {
+              "ohm": 32,
+              "mw": 6700
+            },
+            {
+              "ohm": 64,
+              "mw": 4000
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            },
+            {
+              "ohm": 600,
+              "mw": 500
+            }
+          ],
+          "gainDb": 15.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 8.66,
+          "maxCurrentMa": 454.1,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3300
+            },
+            {
+              "ohm": 32,
+              "mw": 2000
+            },
+            {
+              "ohm": 64,
+              "mw": 1100
+            },
+            {
+              "ohm": 300,
+              "mw": 250
+            }
+          ],
+          "gainDb": 9.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html (input sensitivity BAL in: 9.3 Vrms low gain / 3 Vrms high gain; high-gain value stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html (input sensitivity SE in: 9.1 Vrms low gain / 3 Vrms high gain; high-gain value stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (preamp output impedance 20 Ω SE / 40 Ω balanced); audiophonics table lists 20 Ω for all modes but its text says 40 Ω balanced https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: 49 Vpp / (2·√2) = 17.32 Vrms from rated balanced preamp max output 49 Vpp https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html (headphonezone says ~25 Vpp for both – conflict; 49 Vpp consistent with 500 mW/600 Ω balanced = 17.3 Vrms) https://headphonezone.in/products/topping-a90-discrete",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (preamp Zout 20 Ω SE); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 25 Vpp / (2·√2) = 8.84 Vrms from rated SE preamp output 25 Vpp https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; same 25 Vpp in https://headphonezone.in/products/topping-a90-discrete",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (headphone Zout <0.2 Ω balanced, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(9.8 W / 16 Ω) = 782.6 mA from rated balanced 9800 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (gain BAL in/BAL out 5.8 dB low / 15.3 dB high; SE in/BAL out 6.0/15.5 dB; high, BAL-in value stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (headphone Zout <0.2 Ω balanced, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(9.8 W / 16 Ω) = 782.6 mA from rated balanced 9800 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (gain BAL in/BAL out 5.8 dB low / 15.3 dB high; SE in/BAL out 6.0/15.5 dB; high, BAL-in value stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (headphone Zout <0.1 Ω SE, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: Vrms = √(P·R) = √(0.25 W × 300 Ω) = 8.66 V from rated SE 250 mW @ 300 Ω (≈ 25 Vpp preamp max); https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.3 W / 16 Ω) = 454.1 mA from rated SE 3300 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a90-discrete (gain SE in/SE out 0 dB low / 9.5 dB high; high stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://headphonezone.in/products/topping-a90-discrete",
+    "https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+    "https://manuals.plus/m/366ada6a9a17a6fc1fea39d2216ad88e16377551ceb286d551b8170591999520",
+    "https://www.audiosciencereview.com/forum/index.php?threads/topping-a90-discrete-review-headphone-amp-preamp.35114/"
+  ],
+  "notes": "Fully discrete (NFCA modules) balanced headphone amp/preamp, 2 gain settings, relay volume. Values rated from Topping spec table via headphonezone + audiophonics (agree on power, Zout, gain). ASR review exists (thread 35114) but ASR was not reachable from this session – measured values NOT used; checker should pull SINAD/power from it. Ports: XLR + RCA in; XLR + RCA preamp out; 4-pin XLR, 4.4 mm (trs balanced) and 6.35 mm SE headphone. Balanced power table assumed to apply to both XLR4 and 4.4 mm (headphonezone says so). Input impedance not published on the retailer copies; manuals.plus 'A90 Discrete' manual lists 10 kΩ XLR / 20 kΩ RCA but its power/gain table (3 gains, 7 W/32 Ω) does not match the A90D → left null. Preamp max: 25 Vpp SE / 49 Vpp BAL (audiophonics; headphonezone ~25 Vpp both – conflict, verify). Rated SNR 141 dB SE/SE, 138 dB BAL/BAL; THD+N <0.00008%."
+}

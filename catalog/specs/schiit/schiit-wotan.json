@@ -1,0 +1,112 @@
+{
+  "id": "schiit-wotan",
+  "name": "Wotan",
+  "category": "power_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 400
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.16,
+          "gainDb": 26.0,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://schiit.com/products/wotan ('Input impedance: 47k ohms'); https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan lists 47 kΩ on RCA and XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(200 W × 8 Ω) = 40 V; 40 V / gain 20 (feedback on) = 2.0 V (Schiit: 'input sensitivity = 40 V / gain'); https://schiit.com/products/wotan",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://schiit.com/products/wotan ('Input impedance: 47k ohms', single figure for SE and balanced); https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan lists 47 kΩ on XLR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 40 V / gain 20 = 2.0 V; Schiit gives one gain for both inputs (differential amp, XLR not a bridging input per manual https://www.schiit.com/public/upload/PDF/wotan%20manual%201_1.pdf); https://schiit.com/products/wotan",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://schiit.com/products/wotan ('200W RMS per channel into 8 ohms, 400W RMS per channel into 4 ohms'; no 2 Ω rating); https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://schiit.com/products/wotan (lowest rated load 4 Ω; manual https://www.schiit.com/public/upload/PDF/wotan%20manual%201_1.pdf mentions 4 Ω Magneplanars as heavy load, no 2 Ω statement)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 50 = 0.16 Ω from rated 'Damping factor: >50 into 8 ohms with feedback, >30 without, 20-20kHz' (upper bound; feedback-off mode → 0.27 Ω); https://schiit.com/products/wotan; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(20) = 26.0 dB from rated 'Gain: 20 (26dB) feedback on, 40 (32dB) feedback off' – feedback-on stored; https://schiit.com/products/wotan; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan (also lists '40 dBu' typo)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 40 V / 20 = 2.0 V (feedback on; 1.0 V feedback off); https://schiit.com/products/wotan",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://schiit.com/products/wotan",
+    "https://www.schiit.com/public/upload/PDF/wotan%20manual%201_1.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan"
+  ],
+  "notes": "Flagship stereo dual-mono Class AB power amp (Nexus differential), switchable global feedback; Forkbeard optional ($1,949 without/$2,049 with, same electrical specs). Rated 200 W/8 Ω, 400 W/4 Ω per ch; no 2 Ω rating; not bridgeable (manual). Feedback-on mode stored: gain 20× (26.0 dB), Zout 0.16 Ω from DF >50 (upper bound); feedback-off: gain 40× (32 dB), DF >30 → 0.27 Ω. Inputs: manual says 'two stereo inputs', RCA or XLR, front-panel select – modelled as 1 RCA + 1 XLR pair (counts from manual text, not photos); 47 kΩ rated as one figure for both. Rated THD <0.02% @200 W/8 Ω (FB on), IMD <0.03% CCIR, SNR >124 dB A, crosstalk >90 dB, FR ±0.03 dB 20–20k. No bench measurements (ASR/Stereophile/SoundStage) found."
+}

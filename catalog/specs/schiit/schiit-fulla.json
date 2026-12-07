@@ -1,0 +1,169 @@
+{
+  "id": "schiit-fulla",
+  "name": "Fulla",
+  "category": "dac",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 3.46,
+          "maxCurrentMa": 136.9,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 300
+            },
+            {
+              "ohm": 32,
+              "mw": 200
+            },
+            {
+              "ohm": 300,
+              "mw": 40
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 108,
+      "chipset": "ES9018 (C-Media CM6635 USB receiver)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.schiit.com/products/fulla-2 (UAC2 USB; DSD not mentioned) – PCM only stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/fulla-2 ('Sample Rates and Bit Depths: 16/44.1 to 24/192 supported without drivers… (UAC 2 device)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.schiit.com/products/fulla-2 ('16/44.1 to 24/192'); same in https://hifihub.ai/products/schiit-audio-fulla",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.schiit.com/products/fulla-2 ('Fulla E adds an optical input'; no format data) – PCM only stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/fulla-2 ('Output Impedance (line out): 75 ohms'); same in https://hifihub.ai/products/schiit-audio-fulla",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/fulla-2 ('Output Impedance (headphones): 0.5 ohms'); same in https://hifihub.ai/products/schiit-audio-fulla",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.04 W × 300 Ω) = 3.46 V from rated 40 mW @ 300 Ω; https://www.schiit.com/products/fulla-2",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.3 W / 16 Ω) = 136.9 mA from rated 300 mW @ 16 Ω; https://www.schiit.com/products/fulla-2",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/fulla-2 ('Maximum Power, 16 ohms: 300mW RMS', '32 ohms: 200mW RMS', '50 ohms: 150mW RMS', '300 ohms: 40mW RMS'); same in https://hifihub.ai/products/schiit-audio-fulla (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.schiit.com/products/fulla-2 ('SNR: >108dB, A-weighted, referenced to 1V RMS') – rated SNR stored as dynamic range; reference is 1 V, not full output",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.schiit.com/products/fulla-2 ('ESS ES9018' DAC, 'C-Media CM6635' USB receiver); https://hifihub.ai/products/schiit-audio-fulla",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.schiit.com/products/fulla-2",
+    "https://hifihub.ai/products/schiit-audio-fulla"
+  ],
+  "notes": "Current $109 'Fulla' gaming DAC/amp; schiit.com page (slug fulla-2) is titled 'Fulla' but body copy calls it Fulla E throughout – treated as one product (no variant selector on page). Analog input dropped ('We did have to drop the analog input'); spec sheet still lists 'Input Impedance (rear 1/8\" jack): 10k ohms' – likely stale/mislabelled, NOT modelled as a line input (checker: confirm rear panel). Ports per page text: USB-C data (24/192 UAC2), USB-C power-only (not modelled), optical input (rate not stated → null), 1/8\" variable preamp/line out (trs, 75 Ω, max level not published), 1/4\" headphone out (0.5 Ω) + 1/8\" adapter, 1/8\" mono electret mic input (ADC TI PCM1808; no engine domain, not modelled). Rated THD <0.001% @1 V (THD only, not THD+N → dac.thdPlusNPct left empty), IMD <0.001%, crosstalk >80 dB, FR 20–20k ±0.5 dB. SNR >108 dB A-wt ref 1 V stored as dynamicRangeDb (verify). Output stage OPA1656; volume Alps RK09 pot. No gain figure published. No independent bench measurements found; reference-audio-analyzer has an old user report on the original Fulla (different product, not used)."
+}

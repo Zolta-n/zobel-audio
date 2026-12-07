@@ -1,0 +1,152 @@
+{
+  "id": "schiit-vestri",
+  "name": "Vestri",
+  "category": "dac",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 32
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 3.46,
+          "maxCurrentMa": 79.1,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 200
+            },
+            {
+              "ohm": 300,
+              "mw": 40
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 6.0,
+          "maxCurrentMa": 111.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 400
+            },
+            {
+              "ohm": 300,
+              "mw": 120
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "chipset": "ES9018 (Schiit Mesh filter, Unison USB)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.schiit.com/products/vestri (PCM rates only; DSD not mentioned) – PCM only stored; same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/vestri ('16/44.1 to 32/192'); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.schiit.com/products/vestri ('16/44.1 to 32/192'); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/vestri ('less than 0.5 ohms' – single figure, applied to both jacks; upper bound stored); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vrms = sqrt(0.04 W × 300 Ω) = 3.46 V from rated 40 mW @ 300 Ω SE; consistent with THD test level '3V RMS SE' on https://www.schiit.com/products/vestri",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(0.2 W / 32 Ω) = 79.1 mA from rated 200 mW @ 32 Ω SE; https://www.schiit.com/products/vestri",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.schiit.com/products/vestri (1/8\" SE: 'Maximum Power, 32 ohms: 200mW RMS', '300 ohms: 40mW RMS'); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/ (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/vestri ('less than 0.5 ohms' – single figure, applied to both jacks; upper bound stored); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(0.12 W × 300 Ω) = 6.0 V from rated 120 mW @ 300 Ω balanced; matches THD test level '6V RMS balanced' on https://www.schiit.com/products/vestri",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(0.4 W / 32 Ω) = 111.8 mA from rated 400 mW @ 32 Ω balanced; https://www.schiit.com/products/vestri",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/vestri (4.4 mm balanced: 'Maximum Power, 32 ohms: 400mW RMS', '300 ohms: 120mW RMS'); same in https://www.ecoustics.com/products/schiit-vestri-dongle-dac/ (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.schiit.com/products/vestri ('SNR: >118db, A-weighted, referenced to 2V RMS') – rated SNR stored as dynamic range; https://www.ecoustics.com/products/schiit-vestri-dongle-dac/ ('greater than 118dB, A weighted')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.schiit.com/products/vestri ('Schiit Mesh™… standard delta-sigma modulator, in this case an ES9018'; 'Schiit Unison USB™')",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.schiit.com/products/vestri",
+    "https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
+    "https://www.gearpatrol.com/audio/schiit-audio-vestri/"
+  ],
+  "notes": "USB-C dongle DAC/amp, $99, bus-powered (0.9 W typ). USB-C input (Unison USB, 32/192 PCM; DSD not mentioned); outputs 1/8\" (3.5 mm) SE and 4.4 mm balanced (no 4.4 mm enum → trs + balanced, as Asgard X/Magni 6 precedent). Power: SE 200/150/40 mW @32/50/300 Ω; balanced 400/320/120 mW. Output impedance '<0.5 Ω' given once – applied to both jacks (verify). maxVrms/maxCurrent derived from power and consistent with Schiit's THD test levels (3 V SE / 6 V bal). No gain figure. Rated THD <0.0002% @3 V SE / 6 V bal (THD only → thdPlusNPct empty), IMD <0.0003%, crosstalk >80 dB, FR ±0.05 dB, SNR >118 dB A-wt ref 2 V (stored as dynamic range, verify). Schiit APx Test Suite PDF (https://www.schiit.com/public/upload/PDF/Schiit APx Test Suite_ Vestri.pdf) exists but returned no text and download was blocked; no ASR/Stereophile measurements found."
+}

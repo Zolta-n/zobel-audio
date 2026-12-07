@@ -1,0 +1,111 @@
+{
+  "id": "schiit-gjallarhorn-f",
+  "name": "Gjallarhorn F",
+  "category": "power_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.89
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 10
+            },
+            {
+              "ohm": 4,
+              "watts": 15
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 20.0,
+          "inputSensitivityVrms": 0.89
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://schiit.com/products/gjallarhorn-f ('Input impedance: 20k ohms SE, 40k ohms balanced')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(10 W × 8 Ω) = 8.94 V; 8.94 V / gain 10 = 0.89 V; https://schiit.com/products/gjallarhorn-f",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://schiit.com/products/gjallarhorn-f ('40k ohms balanced'; XLR is the mono-mode input per page and manual https://www.schiit.com/public/upload/PDF/gjallarhorn%20f%20manual.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://schiit.com/products/gjallarhorn-f ('10W RMS per channel into 8 ohms, 15W RMS per channel into 4 ohms' stereo; 30 W mono into 8 Ω); https://speakerdecision.com/amplifiers/Schiit-Gjallarhorn-F",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://schiit.com/products/gjallarhorn-f (lowest rated stereo load 4 Ω; FAQ: 4 Ω in mono ~30 W before protection); https://speakerdecision.com/amplifiers/Schiit-Gjallarhorn-F lists no minimum",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 100 = 0.08 Ω from rated 'Damping factor: >100 into 8 ohms, 20-20kHz' (upper bound); https://schiit.com/products/gjallarhorn-f; https://speakerdecision.com/amplifiers/Schiit-Gjallarhorn-F",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(10) = 20.0 dB from rated 'Gain: 10 (20dB)'; https://schiit.com/products/gjallarhorn-f",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(10 W × 8 Ω) / 10 = 0.89 V; https://schiit.com/products/gjallarhorn-f",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://schiit.com/products/gjallarhorn-f",
+    "https://www.schiit.com/public/upload/PDF/gjallarhorn%20f%20manual.pdf",
+    "https://speakerdecision.com/amplifiers/Schiit-Gjallarhorn-F"
+  ],
+  "notes": "Compact desktop stereo/mono power amp with Forkbeard port. Rated 10 W/8 Ω, 15 W/4 Ω per ch stereo; 30 W/8 Ω mono (bridged via single XLR) – mono mode not modelled; XLR sensitivity null (bridged gain not rated). Gain 10× (20.0 dB); Zout 0.08 Ω from DF >100 (upper bound). Rated THD <0.004% 20–20k @1 V/8 Ω, SNR >117 dB unweighted ref full output. Speaker outputs are banana jacks per manual (stored as speaker_binding, no enum for banana). Port counts (1 RCA pair, 1 XLR) from page/manual text. No bench measurements found."
+}

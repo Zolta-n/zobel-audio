@@ -1,0 +1,122 @@
+{
+  "id": "topping-l30-ii",
+  "name": "L30 II",
+  "category": "headphone_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": 13.08
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 13.08,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 2700
+            },
+            {
+              "ohm": 64,
+              "mw": 2000
+            },
+            {
+              "ohm": 300,
+              "mw": 560
+            }
+          ],
+          "gainDb": 16.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://headphonezone.in/products/topping-l30-ii (input sensitivity 25 Vrms low / 11.2 Vrms medium / 2.0 Vrms high gain; high stored – consistent with 37 Vpp = 13.1 Vrms at +16.5 dB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-l30-ii (preamp output impedance 20 Ω) – single source",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: 37 Vpp / (2·√2) = 13.08 Vrms from rated preamp output 37 Vpp (high gain) https://headphonezone.in/products/topping-l30-ii; 37 Vpp also in https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-l30-ii (Zout <0.1 Ω, upper bound stored); same in https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: 37 Vpp / (2·√2) = 13.08 Vrms (high gain) from https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0, https://headphonezone.in/products/topping-l30-ii, https://www.linsoul.com/products/topping-l30ii; cross-check √(0.56 W × 300 Ω) = 12.96 V",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.5 W / 16 Ω) = 467.7 mA from rated 3500 mW @ 16 Ω; https://headphonezone.in/products/topping-l30-ii (3500 mW/16, 2700/32, 2000/64, 560 mW/300 Ω, THD+N<0.1%); same in https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0 and https://www.linsoul.com/products/topping-l30ii; headfonics cites 1.4 A peak output current https://headfonics.com/topping-l30-ii-review/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://headphonezone.in/products/topping-l30-ii (3500 mW/16, 2700/32, 2000/64, 560 mW/300 Ω, THD+N<0.1%); same in https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0 and https://www.linsoul.com/products/topping-l30ii",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://headphonezone.in/products/topping-l30-ii (gain -14 / 0 / +16.5 dB; high stored); same in https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0 and https://www.linsoul.com/products/topping-l30ii",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://headphonezone.in/products/topping-l30-ii",
+    "https://manuals.plus/m/cb016b137158db621a8832f50adadfeaa94dc6c7f9d054efd46381a535aa39b0",
+    "https://www.linsoul.com/products/topping-l30ii",
+    "https://headfonics.com/topping-l30-ii-review/"
+  ],
+  "notes": "NFCA single-ended headphone amp/preamp: RCA in, RCA preamp out, 6.35 mm out; 3 gains (-14/0/+16.5 dB, high stored). Rated values (Topping spec via headphonezone, manuals.plus, linsoul – agree). No bench review reachable (ASR not reachable from this session). Power 3.5 W/16, 2.7 W/32, 2.0 W/64, 560 mW/300 Ω (no 600 Ω rating); Zout <0.1 Ω; max 37 Vpp (13.1 Vrms) high / 31 Vpp mid / 14 Vpp low. SNR/DNR 144 dB; THD+N <0.00006% @500 mW/32 Ω. Input impedance not published → null. Preamp Zout 20 Ω only from headphonezone."
+}
