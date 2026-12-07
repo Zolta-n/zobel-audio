@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 88.2,
+          "sensitivityDb_2_83V_1m": 88.3,
           "powerHandlingW": 200
         }
       }
@@ -28,7 +28,7 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Derived from rated '87dB SPL 1W 1m' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut; https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 87 + 10·log10(8/6) = 88.2 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "source": "Derived from rated '87dB SPL 1W 1m' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.worldwidestereo.com/products/pmc-prophecy5-floorstanding-speakers-pair-natural-walnut; https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 87 + 10·log10(2.83²/6) = 87 + 1.254 = 88.3 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -52,5 +52,5 @@
     "https://hometheaterhifi.com/reviews/speaker/floor-standing/pmc-prophecy5-floor-standing-loudspeaker-review/",
     "https://www.ecoustics.com/products/pmc-prophecy"
   ],
-  "notes": "2-way ATL slim floorstander (Prophecy range); maker product page not fetchable, specs from PMC brochure mirror + retailer copy. Audio PL lab test exists but PDF blocked by robots. Rated 40 Hz–20 kHz (−3 dB), peak SPL 121 dB, rec. amp 20–200 W. Sensitivity rated 87 dB 1W/1m → 88.2 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+  "notes": "2-way ATL slim floorstander (Prophecy range); maker product page not fetchable, specs from PMC brochure mirror + retailer copy. Audio PL lab test exists but PDF blocked by robots. Rated 40 Hz–20 kHz (−3 dB), peak SPL 121 dB, rec. amp 20–200 W. Sensitivity rated 87 dB 1W/1m → 88.3 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify. Check 2026-12-07: sensitivity 88.2→88.3 dB (conversion now uses units.ts 2.83²=8.0089 W·Ω, not 8; rounding). Rated figures re-confirmed against PMC brochure mirror + labelled retailer copy."
 }

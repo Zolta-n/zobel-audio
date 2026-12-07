@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 86.2,
+          "sensitivityDb_2_83V_1m": 86.3,
           "powerHandlingW": 200
         }
       }
@@ -28,7 +28,7 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Derived from rated '85dB SPL 1W 1m' (https://pmc-speakers.com/home-audio/prophecy/prophecy1/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 85 + 10·log10(8/6) = 86.2 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "source": "Derived from rated '85dB SPL 1W 1m' (https://pmc-speakers.com/home-audio/prophecy/prophecy1/; https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 85 + 10·log10(2.83²/6) = 85 + 1.254 = 86.3 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -51,5 +51,5 @@
     "https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf",
     "https://www.ecoustics.com/products/pmc-prophecy"
   ],
-  "notes": "2-way ATL standmount (Prophecy range, 2024). Rated 50 Hz–20 kHz (−3 dB), peak SPL 120 dB, rec. amp 20–200 W. Sensitivity rated 85 dB 1W/1m → 86.2 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+  "notes": "2-way ATL standmount (Prophecy range, 2024). Rated 50 Hz–20 kHz (−3 dB), peak SPL 120 dB, rec. amp 20–200 W. Sensitivity rated 85 dB 1W/1m → 86.3 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify. Check 2026-12-07: sensitivity 86.2→86.3 dB (conversion now uses units.ts 2.83²=8.0089 W·Ω, not 8; rounding). Rated figures re-confirmed against PMC brochure mirror + labelled retailer copy."
 }

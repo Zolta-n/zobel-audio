@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 89.2,
+          "sensitivityDb_2_83V_1m": 89.3,
           "powerHandlingW": 250
         }
       }
@@ -28,7 +28,7 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Derived from rated '88dB SPL 1W 1m' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://audiot.co.uk/p-33040-pmc-prophecy7-floorstanding-speakers-pmc-audio-t.aspx; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 88 + 10·log10(8/6) = 89.2 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
+      "source": "Derived from rated '88dB SPL 1W 1m' (https://hifilounge.co.uk/wp-content/uploads/2024/12/prophecy-brochure-web.pdf; https://audiot.co.uk/p-33040-pmc-prophecy7-floorstanding-speakers-pmc-audio-t.aspx; https://www.ecoustics.com/products/pmc-prophecy) at 6 Ω nominal: 88 + 10·log10(2.83²/6) = 88 + 1.254 = 89.3 dB/2.83V/1m (inverse of units.ts sensitivityDbPer1W)",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -51,5 +51,5 @@
     "https://audiot.co.uk/p-33040-pmc-prophecy7-floorstanding-speakers-pmc-audio-t.aspx",
     "https://www.ecoustics.com/products/pmc-prophecy"
   ],
-  "notes": "3-way ATL floorstander with soft-dome midrange (Prophecy range); maker product page not fetchable, specs from PMC brochure mirror + retailer copy. Rated 40 Hz–20 kHz (−3 dB), peak SPL 123 dB, rec. amp 25–250 W. Sensitivity rated 88 dB 1W/1m → 89.2 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify."
+  "notes": "3-way ATL floorstander with soft-dome midrange (Prophecy range); maker product page not fetchable, specs from PMC brochure mirror + retailer copy. Rated 40 Hz–20 kHz (−3 dB), peak SPL 123 dB, rec. amp 25–250 W. Sensitivity rated 88 dB 1W/1m → 89.3 dB/2.83V at 6 Ω (derived; HFN measured the sibling prodigy1 ~3 dB below its rating, so treat as optimistic). No bench data found/reachable → min impedance missing. Power handling estimated/verify. Check 2026-12-07: sensitivity 89.2→89.3 dB (conversion now uses units.ts 2.83²=8.0089 W·Ω, not 8; rounding). Rated figures re-confirmed against PMC brochure mirror + labelled retailer copy."
 }
