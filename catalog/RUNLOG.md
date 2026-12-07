@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 00:45 (Asia/Shanghai) – batch 40, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (schiit-fulla, gunnr, vestri, saga-2, freya-2, wotan, gjallarhorn-f, mani-3, skoll-f, hati; topping-e50-ii, e70-velvet, a90-discrete, dx5-ii, l30-ii); needs_review: 0. All rated/derived – no bench data reachable (ASR threads for A90 Discrete 35114 and DX5 II 60996 exist but the host is blocked; checker should add measured values). Schiit queue done; Topping continues at topping-d90-iii-sabre (1234 todo rows left).
+- For the checker / owner: Fulla rear 1/8" input listed in spec sheet but text says dropped (not modelled); Gunnr/Mani 3/Skoll F/Hati port counts and jack types inferred (verify); Saga 2 headphone out only "150 mW typical" (no load, fields null), max ">10 V" lower bound; Freya 2 max output unpublished; Hati XLR max 35 Vrms left null (above validator 30 V hard limit); phono gains stored 40 MM / 60 MC, Skoll F MC load 100 Ω picked from options; Wotan feedback-on mode stored; Topping selectable levels stored at highest setting (E50 II U-H, E70 Velvet 5V mode); E50 II balanced outs are 6.35 mm TRS; DX5 II "gain" is dBV at FS (gainDb omitted); A90D preamp bal max 49 vs 25 Vpp conflict.
+- Checked: 15 (batch 38 Klipsch R/RP III/Heritage + Schiit Asgard X/Jotunheim 3/Mimir, batch 39 Aegir 2): 5 checked (klipsch-rf-7-iii, rp-6103m; schiit-asgard-x, jotunheim-3, mimir), 0 value fixes (RF-7 III source wording only; Asgard X I/O confirmed by manual); 10 needs_review – 9 Klipsch in-room/half-space sensitivities without bench and/or "preliminary" specs (la-scala-al6, rebellion, rp-8203f, rp-6203f, rp-5103m, r-800f, r-600f, r-50m, r-40m), schiit-aegir-2 (single XLR is mono/bridged only but modelled as stereo balanced input).
+- Owner ideas: settle the Klipsch in-room rule – klipschorn-ak7 and rp-6103m were set checked (rated/verify, published min Z) while cornwall-iv and 9 others are needs_review; heresy-iv stores HFN 1 kHz (96.7) vs Mean (95.4) used elsewhere; validator maxOutputVrms hard limit 30 V vs Hati 35 V; convention for selectable output levels/gains (highest stored); mono/bridged-only inputs on stereo power amps; 4.4 mm and BNC enums still open.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). ASR, toppingaudio.com direct URLs and Klipsch spec PDFs blocked.
+- Validator: 0 errors, 133 warnings (580 files; new 4: skoll-f 20 V / hati 17.5 V phono line outs, A90D 17.3 V / L30 II 13.1 V preamp outs – all rated).
+
 ## 2026-12-07 20:40 (Asia/Shanghai) – batch 39, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 Schiit (aegir-2, vidar-2, yggdrasil (LIM), mjolnir-3, tyr, kara, modi-5, bifrost-3, gungnir-2, yggdrasil-singular, magni-6, lyr-5, valhalla-3, vali-3, midgard); added 1 row schiit-magni-6-dac as needs_review (no Mesh 2 DAC figures published). Measured: Tyr only (Stereophile gain/Zout/Zin on original Tyr); rest rated/derived. Schiit continues at schiit-fulla.
