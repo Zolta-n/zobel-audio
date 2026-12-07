@@ -1,0 +1,294 @@
+{
+  "id": "topping-a70-pro",
+  "name": "A70 Pro",
+  "category": "headphone_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 19.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 9.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 19.8,
+          "maxCurrentMa": 1030.8,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 17000
+            },
+            {
+              "ohm": 32,
+              "mw": 12600
+            },
+            {
+              "ohm": 64,
+              "mw": 6000
+            },
+            {
+              "ohm": 300,
+              "mw": 1370
+            },
+            {
+              "ohm": 600,
+              "mw": 670
+            }
+          ],
+          "gainDb": 19.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 19.8,
+          "maxCurrentMa": 1030.8,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 17000
+            },
+            {
+              "ohm": 32,
+              "mw": 12600
+            },
+            {
+              "ohm": 64,
+              "mw": 6000
+            },
+            {
+              "ohm": 300,
+              "mw": 1370
+            },
+            {
+              "ohm": 600,
+              "mw": 670
+            }
+          ],
+          "gainDb": 19.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 9.9,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6000
+            },
+            {
+              "ohm": 32,
+              "mw": 3000
+            },
+            {
+              "ohm": 64,
+              "mw": 1550
+            },
+            {
+              "ohm": 300,
+              "mw": 330
+            },
+            {
+              "ohm": 600,
+              "mw": 165
+            }
+          ],
+          "gainDb": 13.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (balanced input impedance 20 kΩ, feature text); same in https://linsoul.com/products/topping-a70-pro ('up to 20k' balanced)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (input sensitivity BAL in 9.8 Vrms low / 2.0 Vrms high gain; high stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html (2.0 Vrms G=H)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (input sensitivity SE in 10.3 Vrms low / 2.0 Vrms high gain; high stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (preamp out Zout 100 Ω balanced); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html, https://linsoul.com/products/topping-a70-pro",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: 56 Vpp / (2·√2) = 19.8 Vrms from rated preamp XLR max output 56 Vpp (low gain; 54 Vpp high gain) https://headphonezone.in/products/topping-a70-pro; same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (preamp out Zout 50 Ω SE); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html, https://linsoul.com/products/topping-a70-pro",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 28 Vpp / (2·√2) = 9.9 Vrms from rated preamp RCA max output 28 Vpp (low gain; 27.6 Vpp high gain) https://headphonezone.in/products/topping-a70-pro; same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (headphone output resistance <0.2 Ω balanced, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: 56 Vpp / (2·√2) = 19.8 Vrms from rated max output voltage SE-in/BAL-out 56 Vpp (BAL/BAL 54 Vpp = 19.09 Vrms; √(0.67 W·600 Ω) = 20.05 V from power table) https://headphonezone.in/products/topping-a70-pro; same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(17 W / 16 Ω) = 1030.8 mA from rated balanced 17000 mW @ 16 Ω; https://headphonezone.in/products/topping-a70-pro (balanced out, BAL in: 17000 mW/16, 12600/32, 6000/64, 1370/300, 670 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (balanced out, BAL in: 17000 mW/16, 12600/32, 6000/64, 1370/300, 670 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (gain BAL in/BAL out 6 dB low / 19.9 dB high; SE in/BAL out 6/19.8 dB; high, BAL-in stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (headphone output resistance <0.2 Ω balanced, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: 56 Vpp / (2·√2) = 19.8 Vrms from rated max output voltage SE-in/BAL-out 56 Vpp (BAL/BAL 54 Vpp = 19.09 Vrms; √(0.67 W·600 Ω) = 20.05 V from power table) https://headphonezone.in/products/topping-a70-pro; same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(17 W / 16 Ω) = 1030.8 mA from rated balanced 17000 mW @ 16 Ω; https://headphonezone.in/products/topping-a70-pro (balanced out, BAL in: 17000 mW/16, 12600/32, 6000/64, 1370/300, 670 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (balanced out, BAL in: 17000 mW/16, 12600/32, 6000/64, 1370/300, 670 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (gain BAL in/BAL out 6 dB low / 19.9 dB high; SE in/BAL out 6/19.8 dB; high, BAL-in stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (headphone output resistance <0.1 Ω SE, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: 28 Vpp / (2·√2) = 9.9 Vrms from rated max output voltage SE-in/SE-out 28 Vpp (low gain; 27.6 Vpp high; √(0.165 W·600 Ω) = 9.95 V from power table) https://headphonezone.in/products/topping-a70-pro; same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(6 W / 16 Ω) = 612.4 mA from rated SE 6000 mW @ 16 Ω; https://headphonezone.in/products/topping-a70-pro (SE out: 6000 mW/16, 3000/32, 1550/64, 330/300, 165 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (SE out: 6000 mW/16, 3000/32, 1550/64, 330/300, 165 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.gainDb": {
+      "source": "https://headphonezone.in/products/topping-a70-pro (gain SE in/SE out 0 dB low / 13.8 dB high; BAL in/SE out 0/13.9 dB; high, SE-in stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://headphonezone.in/products/topping-a70-pro",
+    "https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a70-pro-headphone-amplifier-preamp-balanced-volume-r2r-black-p-17729.html",
+    "https://linsoul.com/products/topping-a70-pro",
+    "https://techpowerup.com/review/topping-d70-pro-sabre-dac-a70-pro-amplifier-desktop-stack/6.html"
+  ],
+  "notes": "Fully balanced headphone amp/preamp (NFCA, R2R relay volume), 2 gain settings. All values rated from the Topping spec table via headphonezone + audiophonics (agree). ASR reviewed the A70 Pro but ASR was not fetchable – no measured values; checker should pull SINAD/power. Ports: XLR + RCA in; XLR + RCA preamp out; 4-pin XLR, 4.4 mm (trs balanced) and 6.35 mm SE headphone. Balanced power table assumed to apply to both XLR4 and 4.4 mm (headphonezone groups them; its table also mislabels a '3.5 mm' jack – front panel is 4.4 mm). maxVrms / preamp maxOutputVrms from rated max output voltage (56 Vpp BAL / 28 Vpp SE at low gain; 54 / 27.6 Vpp at high gain). RCA input impedance not published (only balanced 20 kΩ) → null. SNR rated 143 dB SE/SE, 142 dB BAL/BAL; THD+N <0.000065% @500 mW/32 Ω. Recommended load ≥8 Ω (headphonezone/audiophonics print '<8 Ω', typo)."
+}

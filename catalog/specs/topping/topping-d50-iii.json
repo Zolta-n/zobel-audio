@@ -1,0 +1,193 @@
+{
+  "id": "topping-d50-iii",
+  "name": "D50 III",
+  "category": "dac",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 5.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 132,
+      "thdPlusNPct": 6e-05,
+      "chipset": "2× ESS ES9039Q2M (XMOS XU316 USB)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (USB-C up to PCM 32-bit/768 kHz, native DSD512); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://www.headfonia.com/topping-d50-iii-a50-iii-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (USB-C up to PCM 32-bit/768 kHz, native DSD512); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://www.headfonia.com/topping-d50-iii-a50-iii-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (USB-C up to PCM 32-bit/768 kHz, native DSD512); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://www.headfonia.com/topping-d50-iii-a50-iii-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (USB-C up to PCM 32-bit/768 kHz, native DSD512); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://www.headfonia.com/topping-d50-iii-a50-iii-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "S/PDIF carries PCM by definition; DSD/DoP support on coax/optical not published – input list from https://headphonezone.in/products/topping-d50-iii and https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "S/PDIF carries PCM by definition; DSD/DoP support on coax/optical not published – input list from https://headphonezone.in/products/topping-d50-iii and https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (6.35 mm TRS balanced output impedance 100 Ω); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audioreviews.org/topping-d50-iii-dac-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (TRS 4.0 Vrms 4V mode / 5.0 Vrms 5V mode @0 dBFS; 5V-mode stored); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audioreviews.org/topping-d50-iii-dac-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (RCA output impedance 50 Ω); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audioreviews.org/topping-d50-iii-dac-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (RCA 2.0 Vrms 4V mode / 2.5 Vrms 5V mode; 5V-mode stored); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html, https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audioreviews.org/topping-d50-iii-dac-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (balanced dynamic range A-wt 132 dB; RCA 127 dB; balanced stored); same in https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (balanced THD+N <0.00006 % @1 kHz A-wt; RCA <0.00008 %); same in https://apos.audio/products/topping-d50-iii-desktop-dac, https://linsoul.com/products/topping-d50iii, https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://headphonezone.in/products/topping-d50-iii (dual ES9039Q2M, XMOS XU316, QCC5125 BT); same in https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://headphonezone.in/products/topping-d50-iii",
+    "https://www.audiophonics.fr/en/dac-with-volume/topping-d50-iii-silver-p-19015.html",
+    "https://apos.audio/products/topping-d50-iii-desktop-dac",
+    "https://linsoul.com/products/topping-d50iii",
+    "https://www.audioreviews.org/topping-d50-iii-dac-review/",
+    "https://www.headfonia.com/topping-d50-iii-a50-iii-review/"
+  ],
+  "notes": "Compact dual-ES9039Q2M DAC with volume/preamp function. All values rated (Topping spec table via headphonezone, audiophonics, apos, linsoul, audioreviews.org – agree); no independent bench measurements found (audioreviews.org/headfonia reviews quote spec only). Balanced outputs are 6.35 mm TRS (headphonezone, audiophonics, apos/linsoul feature text) – apos/linsoul spec tables label the column 'XLR' (table label only) → stored trs + balanced. Output level switchable: 4V mode 2.0 RCA / 4.0 TRS, 5V mode 2.5 / 5.0 Vrms (stored). Zout 50/100 Ω. SNR = DNR 127 dB RCA / 132 dB TRS. Coax/optical per-input rates not published (all sources give only device-wide PCM 768/DSD512) → null. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD/AAC/SBC, 24/96) not modelled. USB-C power input. Official toppingaudio.com page not fetchable from this session."
+}

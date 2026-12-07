@@ -1,0 +1,222 @@
+{
+  "id": "topping-d70-pro-octo",
+  "name": "D70 Pro OCTO",
+  "category": "dac",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 5.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.6
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 134,
+      "thdPlusNPct": 7e-05,
+      "chipset": "8× Cirrus Logic CS43198 (XMOS XU316 USB)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://apos.audio/products/topping-d70pro-octo-dac (decoding up to PCM 768 kHz/32-bit and DSD512); same in https://linsoul.com/products/topping-d70-pro-octo, https://www.headphonezone.in/products/topping-d70-pro-octo and https://www.newegg.com/p/0TP-0335-00G53 (USB PCM768kHz/32bit, DSD512)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://apos.audio/products/topping-d70pro-octo-dac (decoding up to PCM 768 kHz/32-bit and DSD512); same in https://linsoul.com/products/topping-d70-pro-octo, https://www.headphonezone.in/products/topping-d70-pro-octo and https://www.newegg.com/p/0TP-0335-00G53 (USB PCM768kHz/32bit, DSD512)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://apos.audio/products/topping-d70pro-octo-dac (decoding up to PCM 768 kHz/32-bit and DSD512); same in https://linsoul.com/products/topping-d70-pro-octo, https://www.headphonezone.in/products/topping-d70-pro-octo and https://www.newegg.com/p/0TP-0335-00G53 (USB PCM768kHz/32bit, DSD512)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/topping-d70pro-octo-dac (decoding up to PCM 768 kHz/32-bit and DSD512); same in https://linsoul.com/products/topping-d70-pro-octo, https://www.headphonezone.in/products/topping-d70-pro-octo and https://www.newegg.com/p/0TP-0335-00G53 (USB PCM768kHz/32bit, DSD512)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "S/PDIF and AES3 carry PCM by definition; DSD-over-DoP support on these inputs not published (ecoustics: 'likely 24/192 + DSD64 DoP like predecessor, not listed') – input list from https://www.headphonezone.in/products/topping-d70-pro-octo / https://bloomaudio.com/products/topping-d70-pro-octo",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "S/PDIF and AES3 carry PCM by definition; DSD-over-DoP support on these inputs not published (ecoustics: 'likely 24/192 + DSD64 DoP like predecessor, not listed') – input list from https://www.headphonezone.in/products/topping-d70-pro-octo / https://bloomaudio.com/products/topping-d70-pro-octo",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "S/PDIF and AES3 carry PCM by definition; DSD-over-DoP support on these inputs not published (ecoustics: 'likely 24/192 + DSD64 DoP like predecessor, not listed') – input list from https://www.headphonezone.in/products/topping-d70-pro-octo / https://bloomaudio.com/products/topping-d70-pro-octo",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (XLR output impedance 100 Ω); same in https://www.headphonezone.in/products/topping-d70-pro-octo, https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2, https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (XLR 4.2 Vrms @0 dBFS 4V mode / 5.2 Vrms 5V mode; 5V-mode value stored); same in https://apos.audio/products/topping-d70pro-octo-dac, https://www.headphonezone.in/products/topping-d70-pro-octo, https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2, https://www.newegg.com/p/0TP-0335-00G53; https://www.ecoustics.com/products/topping-d70-pro-octo-dac/ lists 5.0 Vrms (minority, typo?)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (RCA output impedance 50 Ω); same in https://www.headphonezone.in/products/topping-d70-pro-octo, https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2, https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (RCA 2.1 Vrms 4V mode / 2.6 Vrms 5V mode @0 dBFS; 5V-mode value stored); same in https://apos.audio/products/topping-d70pro-octo-dac, https://www.headphonezone.in/products/topping-d70-pro-octo, https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2, https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (XLR dynamic range A-wt 134 dB; RCA 128 dB; balanced value stored); same in https://apos.audio/products/topping-d70pro-octo-dac, https://www.headphonezone.in/products/topping-d70-pro-octo, https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (XLR THD+N <0.00007 % @1 kHz A-wt; RCA <0.00008 %); same in https://apos.audio/products/topping-d70pro-octo-dac, https://www.headphonezone.in/products/topping-d70-pro-octo, https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://linsoul.com/products/topping-d70-pro-octo (8× Cirrus Logic CS43198); XMOS XU316 per https://apos.audio/products/topping-d70pro-octo-dac and https://www.headphonezone.in/products/topping-d70-pro-octo",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/products/topping-d70pro-octo-dac",
+    "https://linsoul.com/products/topping-d70-pro-octo",
+    "https://www.headphonezone.in/products/topping-d70-pro-octo",
+    "https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2",
+    "https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
+    "https://www.newegg.com/p/0TP-0335-00G53",
+    "https://bloomaudio.com/products/topping-d70-pro-octo"
+  ],
+  "notes": "Fully balanced DAC/preamp with 8× CS43198. All values rated (Topping spec table via apos, linsoul, headphonezone, addictedtoaudio, newegg, ecoustics – agree); no independent bench review found (frieve aggregator lists only maker figures). Output level switchable 4V/5V mode: RCA 2.1/2.6 Vrms, XLR 4.2/5.2 Vrms (5V-mode stored; ecoustics alone lists XLR 5.0 V). Zout 50 Ω RCA / 100 Ω XLR. SNR = DNR 128 dB RCA / 134 dB XLR; THD+N <0.00008 % RCA / <0.00007 % XLR. Digital inputs USB-C, coax, optical, AES (headphonezone, bloomaudio); per-input sample rates for coax/optical/AES not published anywhere found → null. Bluetooth 5.1 receiver (LDAC/aptX Adaptive/HD/AAC/SBC) and 12V trigger not modelled. Has a volume-controlled preamp mode (gain not published). Official toppingaudio.com page not fetchable from this session."
+}

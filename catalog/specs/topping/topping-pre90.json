@@ -1,0 +1,120 @@
+{
+  "id": "topping-pre90",
+  "name": "Pre90",
+  "category": "preamp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9900,
+          "inputSensitivityVrms": 2.69
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 2000,
+          "inputSensitivityVrms": 2.69
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 40,
+          "maxOutputVrms": 17,
+          "gainDb": 16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 21.5,
+          "maxOutputVrms": 8.84,
+          "gainDb": 10
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (unbalanced input impedance 9.9 kΩ at 20 Hz and 1 kHz, 9.6 kΩ at 20 kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: 17 V (measured balanced-output clipping, https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements) / 10^(16/20) = 2.69 Vrms for full output at max gain (+16 dB measured to balanced out from both input types, https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (balanced input impedance 2 kΩ, 20 Hz–20 kHz); rated 2 kΩ in https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 17 V (measured balanced-output clipping, https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements) / 10^(16/20) = 2.69 Vrms for full output at max gain (+16 dB measured to balanced out from both input types, https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (balanced output impedance 40 Ω at all audio frequencies); rated 40 Ω in https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications and https://headphonezone.in/products/topping-pre90-ext90",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (balanced out into 100 kΩ: abrupt rise in distortion at 17 V, protection circuit); rated 50 Vpp = 17.68 Vrms in https://headphonezone.in/products/topping-pre90-ext90 and https://magzter.com/stories/Technology/Stereophile/Topping-Pre90",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (max gain 16 dB to balanced outputs, both input types); rated +16 dB in https://headphonezone.in/products/topping-pre90-ext90 and https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (unbalanced output impedance 21.5 Ω, 20 Hz–20 kHz); rated 20 Ω in https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications and https://headphonezone.in/products/topping-pre90-ext90",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 25 Vpp / (2·√2) = 8.84 Vrms from rated SE max output 25 Vpp https://headphonezone.in/products/topping-pre90-ext90; Stereophile sidebar prints '25V' without unit type https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications; Stereophile measurement shows same protection behaviour on unbalanced out but gives no voltage https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements (max gain 10 dB to unbalanced outputs, both input types); rated +10 dB (SE in/SE out) in https://headphonezone.in/products/topping-pre90-ext90 and https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/topping-pre90-line-preamplifier-measurements",
+    "https://www.stereophile.com/content/topping-pre90-line-preamplifier-specifications",
+    "https://headphonezone.in/products/topping-pre90-ext90",
+    "https://magzter.com/stories/Technology/Stereophile/Topping-Pre90"
+  ],
+  "notes": "Line preamp (remote, relay resistor-ladder volume −99 dB…+16 dB). One RCA + one XLR input, one RCA + one XLR output (Ext90 input extender sold separately, not modelled). Measured (Stereophile, J. Atkinson): input Z 9.9 kΩ RCA / 2 kΩ XLR (balanced input is LOW – flag for sources with high Zout); output Z 40 Ω XLR / 21.5 Ω RCA (rated 20 Ω); max gain 16 dB balanced out / 10 dB unbalanced out; balanced output clips abruptly at 17 V (rated 50 Vpp = 17.7 Vrms), protection circuit then reduces output. Unit check: Stereophile sidebar says '25V/50V' but headphonezone and Rubinson's text say Vpp; 17 V measured clip confirms Vpp. Headphonezone mentions input sensitivity ≈9.2–9.3 Vrms 'at 0 dB' (likely at unity volume) – not used; inputSensitivityVrms derived from 17 V / +16 dB = 2.69 V (applies to balanced output; for RCA out: 8.84 V / 10 dB = 2.80 V). THD+N <0.00007% rated; S/N 137–145 dB rated. ASR review (thread 18283) not reachable."
+}

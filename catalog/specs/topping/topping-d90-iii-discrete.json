@@ -1,0 +1,259 @@
+{
+  "id": "topping-d90-iii-discrete",
+  "name": "D90 III Discrete",
+  "category": "dac",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": 5.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.6
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 130,
+      "thdPlusNPct": 6e-05,
+      "chipset": "Discrete 1-bit PSRM, 16-phase per channel (no DAC chip)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (USB up to PCM 768 kHz/32-bit and DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac; techpowerup says native DSD https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (USB up to PCM 768 kHz/32-bit and DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac; techpowerup says native DSD https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (USB up to PCM 768 kHz/32-bit and DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac; techpowerup says native DSD https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (USB up to PCM 768 kHz/32-bit and DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac; techpowerup says native DSD https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.linsoul.com/products/d90-iii-discrete (IIS up to 768 kHz/32-bit PCM, native DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac, https://headphones.com/products/topping-d90iii-discrete-dac, https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.linsoul.com/products/d90-iii-discrete (IIS up to 768 kHz/32-bit PCM, native DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac, https://headphones.com/products/topping-d90iii-discrete-dac, https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.linsoul.com/products/d90-iii-discrete (IIS up to 768 kHz/32-bit PCM, native DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac, https://headphones.com/products/topping-d90iii-discrete-dac, https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.linsoul.com/products/d90-iii-discrete (IIS up to 768 kHz/32-bit PCM, native DSD512); same in https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac, https://headphones.com/products/topping-d90iii-discrete-dac, https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (XLR output impedance 150 Ω); same in https://www.linsoul.com/products/d90-iii-discrete, https://headphones.com/products/topping-d90iii-discrete-dac; addictedtoaudio prints 1500 Ω (typo) https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (XLR 4.2 Vrms 4V mode / 5.2 Vrms 5V mode @0 dBFS; 5V stored); same in https://www.linsoul.com/products/d90-iii-discrete, https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (RCA output impedance 50 Ω); same in https://www.linsoul.com/products/d90-iii-discrete, https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac, https://headphones.com/products/topping-d90iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (RCA 2.1 Vrms 4V mode / 2.6 Vrms 5V mode @0 dBFS; 5V stored); same in https://www.linsoul.com/products/d90-iii-discrete, https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (DNR A-wt 130 dB XLR / 126 dB RCA @1 kHz, Topping lab 5V; XLR stored; SNR 131/127 dB); same in https://www.linsoul.com/products/d90-iii-discrete, https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (THD+N A-wt <0.00006% XLR / <0.00007% RCA @1 kHz; XLR stored); same in https://www.linsoul.com/products/d90-iii-discrete, https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac (fully discrete 1-bit PSRM DAC, 16-phase modules per channel); same in https://www.linsoul.com/products/d90-iii-discrete",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
+    "https://www.linsoul.com/products/d90-iii-discrete",
+    "https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
+    "https://headphones.com/products/topping-d90iii-discrete-dac",
+    "https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html"
+  ],
+  "notes": "Fully discrete 1-bit PSRM DAC/pre (16-phase per channel). All values rated (Topping lab figures via apos/linsoul/addictedtoaudio/headphones.com – agree). No bench measurements found/reachable. Output level switchable 4V mode (XLR 4.2 / RCA 2.1 Vrms) or 5V mode (XLR 5.2 / RCA 2.6 Vrms; stored). XLR Zout 150 Ω (addictedtoaudio '1500 Ω' typo). Coax, optical and AES inputs exist (techpowerup, apos) but no retailer copy publishes their sample-rate/bit-depth/DoP limits → maxSampleRateKhz/maxBitDepth null; formats set to pcm (inferred, verify). Checker: try the Topping D90 III Discrete manual (sister D900 manual lists S/PDIF/AES 192 kHz/24-bit + DSD64 DoP, NOT copied here). USB DSD native vs DoP split not published. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD, ≤96 kHz/24-bit) not modelled."
+}
