@@ -1,0 +1,154 @@
+{
+  "id": "schiit-modi-5",
+  "name": "Modi 5",
+  "category": "dac",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 1.5
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "thdPlusNPct": 0.0003,
+      "chipset": "ES9018 (Schiit Mesh filter)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.schiit.com/products/modi-5 (Unison 384 USB; DSD not mentioned) – PCM only stored; https://www.schiit.com/about/news/mesh-achievement-unlocked",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/modi-5 ('Unison 384… up to 32-bit/384 kHz, fully UAC2 compliant'); input labelled Unison 384 in https://www.schiit.com/public/upload/PDF/modi 5 manual.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.schiit.com/products/modi-5 ('Unison 384… up to 32-bit/384 kHz, fully UAC2 compliant'); input labelled Unison 384 in https://www.schiit.com/public/upload/PDF/modi 5 manual.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.schiit.com/products/modi-5 (S/PDIF inputs; DSD not mentioned) – PCM only stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/modi-5 ('Optical and coaxial S/PDIF, up to 24/192')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.schiit.com/products/modi-5 ('Optical and coaxial S/PDIF, up to 24/192')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.schiit.com/products/modi-5 (S/PDIF inputs; DSD not mentioned) – PCM only stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/modi-5 ('Optical and coaxial S/PDIF, up to 24/192')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.schiit.com/products/modi-5 ('Optical and coaxial S/PDIF, up to 24/192')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/modi-5 ('Output Impedance: 75 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.schiit.com/products/modi-5 ('Maximum Output: 1.5V RMS' USB-powered; 2.0V RMS with optional Linear Override wall-wart). USB-powered value stored – wall-wart optional per https://www.schiit.com/public/upload/PDF/modi 5 manual.pdf. Schiit APx555 report https://www.schiit.com/public/upload/PDF/APx555 Measurements_ Modi 5.pdf shows 1.924 Vrms at 0 dBFS (power mode not stated)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.schiit.com/products/modi-5 ('S/N: 118dB, referenced to full output, with or without external power') – rated S/N stored as dynamic range; Schiit's own APx555 report https://www.schiit.com/public/upload/PDF/APx555 Measurements_ Modi 5.pdf gives SNR A-wt 118.1/117.7 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.schiit.com/products/modi-5 ('THD+N: 0.0003%'); Schiit APx555 report https://www.schiit.com/public/upload/PDF/APx555 Measurements_ Modi 5.pdf shows 0.000217%/0.000205% A-wt at 0 dBFS (better than rated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.schiit.com/products/modi-5 ('D/A Conversion: Schiit Mesh… standard delta-sigma modulator, in this case an ES9018'); FAQ says modulator is from ESS",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.schiit.com/products/modi-5",
+    "https://www.schiit.com/public/upload/PDF/modi 5 manual.pdf",
+    "https://www.schiit.com/public/upload/PDF/APx555 Measurements_ Modi 5.pdf",
+    "https://www.schiit.com/about/news/mesh-achievement-unlocked"
+  ],
+  "notes": "Entry Mesh DAC announced 3 Dec 2025 ($149 black/$159 silver; successor to Modi+). Inputs per manual: USB-C Unison 384 (PCM 32/384, UAC2), optical, coax (S/PDIF 24/192); DSD not claimed – PCM only stored. Single RCA output. Output level depends on power: USB-powered 1.5 V RMS – stored (wall-wart is optional per manual); with optional 16 VAC Linear Override wall-wart 2.0 V RMS. Output impedance 75 Ω. Rated THD+N 0.0003%, IMD 0.0004% CCIR, S/N 118 dB ref full output, crosstalk −125 dB, FR 20–20k ±0.04 dB. Schiit's own APx555 report (manufacturer, not independent): THD+N A-wt 0.000217/0.000205%, SNR A-wt 118.1/117.7 dB, 1.924 V out at 0 dBFS (suggests wall-wart power – mode not stated), crosstalk −134/−131 dB @10 kHz. CHIPSET DOUBT: product page names ES9018 as the Mesh modulator (Mimir, same family, uses ES9028) – checker confirm. No independent bench measurements (ASR/Stereophile) found. usbMode not stated."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "schiit-valhalla-3",
+  "name": "Valhalla 3",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.44
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 40,
+          "maxVrms": 8.66,
+          "maxCurrentMa": 153.1,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 750
+            },
+            {
+              "ohm": 300,
+              "mw": 250
+            }
+          ],
+          "gainDb": 15.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/valhalla-3 ('Input impedance: 50k ohms'); same in https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 8.66 V / 6 = 1.44 V at high gain (maxVrms derived from rated 250 mW @ 300 Ω, 10% THD); https://www.schiit.com/products/valhalla-3",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/valhalla-3 ('less than 200 ohms' – upper bound stored); same in https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/valhalla-3 (25 Ω low gain, 40 Ω high gain, 60 Ω no-feedback – high-gain value stored to match gainDb); same in https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.25 W × 300 Ω) = 8.66 V from rated 250 mW @ 300 Ω (multiplier off, <10% THD); https://www.schiit.com/products/valhalla-3; https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.75 W / 32 Ω) = 153.1 mA from rated 750 mW @ 32 Ω (impedance multiplier on, <10% THD); https://www.schiit.com/products/valhalla-3; https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/valhalla-3 (750 mW @ 32 Ω multiplier on; 250 mW @ 300 Ω multiplier off; RMS per channel at 10% THD); same in https://www.ecoustics.com/products/schiit-valhalla-3/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(6) = 15.6 dB from rated gain 'High 6x' (low 1.25x, no-feedback 10x = 20 dB) https://www.schiit.com/products/valhalla-3; https://www.ecoustics.com/products/schiit-valhalla-3/. Schiit's own APx report https://www.schiit.com/public/upload/PDF/APx Report_ Valhalla 3.pdf shows ~5.6–5.7x (15.0 dB) at high gain",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.schiit.com/products/valhalla-3",
+    "https://www.ecoustics.com/products/schiit-valhalla-3/",
+    "https://www.schiit.com/public/upload/PDF/valhalla 3 manual 1_1.pdf",
+    "https://www.schiit.com/public/upload/PDF/APx Report_ Valhalla 3.pdf"
+  ],
+  "notes": "OTL tube headphone amp & preamp (6N1P input, 6N6P output per channel), released May 2025, $499. PORT DOUBT: manual shows RCA input jacks, preamp output jacks and one 1/4\" headphone jack – counts not stated; one RCA in + one RCA preamp out modelled, checker confirm from rear photo. Preamp out passes through tube stage, muted with headphones in. Power only rated at 2 points (10% THD): 750 mW/32 Ω (impedance multiplier ON) and 250 mW/300 Ω (multiplier OFF) – maxVrms/maxCurrent derived from different modes, verify. Zout 25/40/60 Ω (low/high/no-feedback); 40 Ω + 6x (15.6 dB) high gain stored; no-feedback 10x mode not modelled. Preamp Zout <200 Ω (bound stored), max level not published. Rated THD+N <0.05% low / <0.2% high @1 V/300 Ω; SNR A-wtd >110/95 dB ref 2 V. Only measurement found is Schiit's own APx production report (gain ~5.6x high, THD+N 0.157% @1 V/300 Ω, 0.049% @1 V/32 Ω) – manufacturer data, not independent.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

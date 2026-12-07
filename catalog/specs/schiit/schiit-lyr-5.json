@@ -1,0 +1,195 @@
+{
+  "id": "schiit-lyr-5",
+  "name": "Lyr 5",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.53
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.53
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 16.43,
+          "maxCurrentMa": 750.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 9000
+            },
+            {
+              "ohm": 32,
+              "mw": 6000
+            },
+            {
+              "ohm": 300,
+              "mw": 900
+            },
+            {
+              "ohm": 600,
+              "mw": 450
+            }
+          ],
+          "gainDb": 16.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 16.43,
+          "maxCurrentMa": 750.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 9000
+            },
+            {
+              "ohm": 32,
+              "mw": 6000
+            },
+            {
+              "ohm": 300,
+              "mw": 900
+            },
+            {
+              "ohm": 600,
+              "mw": 450
+            }
+          ],
+          "gainDb": 16.3
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 16.43 V / 6.5 = 2.53 V at high gain (maxVrms derived from rated 450 mW @ 600 Ω); https://www.schiit.com/products/lyr-5",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 16.43 V / 6.5 = 2.53 V at high gain (maxVrms derived from rated 450 mW @ 600 Ω); https://www.schiit.com/products/lyr-5",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/lyr-5 (preamp outputs 75 ohms in tube and solid-state mode); one RCA preamp out per manual https://www.schiit.com/public/upload/PDF/lyr 5 manual 1_3.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/lyr-5 (output impedance '2 ohms with Halo' – applies to 4.4 mm jack)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/lyr-5 (0.4 Ω low gain, 0.6 Ω high gain – high-gain value stored for 1/4\" jack); https://www.ecoustics.com/products/schiit-lyr-5/ ('around 0.4 to 0.6 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.45 W × 600 Ω) = 16.43 V from rated 450 mW @ 600 Ω (300 Ω: sqrt(0.9×300)=16.43 V, consistent); https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks); https://www.ecoustics.com/products/schiit-lyr-5/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(9.0 W / 16 Ω) = 750.0 mA from rated 9.0 W @ 16 Ω; https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks) (50 Ω point omitted); 32/300/600 Ω points same in https://www.ecoustics.com/products/schiit-lyr-5/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(6.5) = 16.3 dB from rated 'High gain 6.5 (16 dB), low 1.2 (1.35 dB)' (high stored) https://www.schiit.com/products/lyr-5",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.45 W × 600 Ω) = 16.43 V from rated 450 mW @ 600 Ω (300 Ω: sqrt(0.9×300)=16.43 V, consistent); https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks); https://www.ecoustics.com/products/schiit-lyr-5/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(9.0 W / 16 Ω) = 750.0 mA from rated 9.0 W @ 16 Ω; https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.schiit.com/products/lyr-5 (16Ω 9.0W, 32Ω 6.0W, 50Ω 4.0W, 300Ω 900mW, 600Ω 450mW RMS per channel – not split per jack, applied to both jacks) (50 Ω point omitted); 32/300/600 Ω points same in https://www.ecoustics.com/products/schiit-lyr-5/",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: 20·log10(6.5) = 16.3 dB from rated 'High gain 6.5 (16 dB), low 1.2 (1.35 dB)' (high stored) https://www.schiit.com/products/lyr-5",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://www.schiit.com/products/lyr-5",
+    "https://www.ecoustics.com/products/schiit-lyr-5/",
+    "https://www.schiit.com/public/upload/PDF/lyr 5 manual 1_3.pdf"
+  ],
+  "notes": "Hybrid 6SN7/bipolar headphone amp & preamp with switchable depletion-mode-MOSFET solid-state mode, launched Mar 2026, $799. Ports per manual: 2 RCA inputs, 1 RCA preamp out, front 4.4 mm TRRRS (Halo, no 4.4 enum → trs + balanced) + 1/4\" TRS; no XLR; Forkbeard port not modelled. Input impedance NOT published (null). Power table (9 W/16, 6 W/32, 4 W/50, 900 mW/300, 450 mW/600) not split per jack – applied to both, checker verify. Zout 0.4 Ω low / 0.6 Ω high gain (1/4\", high stored), 2 Ω with Halo (4.4 mm). Same specs quoted for tube and SS modes. Gain 1.2x/6.5x (1.35/16 dB). Rated THD SS <0.002–0.003%, tube <0.003–0.004%; SNR unweighted ref 2 V >114/102 dB SS, >110/95 dB tube (low/high gain). Preamp max output not published. No bench measurements found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "schiit-mjolnir-3",
+  "name": "Mjolnir 3",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.25,
+          "maxVrms": 17.32,
+          "maxCurrentMa": 250.0,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2000
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.13,
+          "maxVrms": 12.25,
+          "maxCurrentMa": 176.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 500
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/mjolnir-3 ('Input Impedance: 50K ohms' – single figure, applied to XLR and RCA); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/mjolnir-3 ('Input Impedance: 50K ohms' – single figure, applied to XLR and RCA); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/mjolnir-3 (balanced: 'less than 0.25 ohms' – upper bound stored); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1 W × 300 Ω) = 17.32 V from rated balanced 1W RMS @300 Ω; https://www.schiit.com/products/mjolnir-3; https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(2 W / 32 Ω) = 250.0 mA from rated balanced 2W RMS @32 Ω; https://www.schiit.com/products/mjolnir-3; https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.schiit.com/products/mjolnir-3 (balanced: 'Maximum Power, 32 ohms: 2W RMS per channel', '300 ohms: 1W RMS per channel'); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/mjolnir-3 (single-ended: 'less than 0.13 ohms' – upper bound stored); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: Vrms = sqrt(0.5 W × 300 Ω) = 12.25 V from rated SE 500mW RMS @300 Ω; https://www.schiit.com/products/mjolnir-3; https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = sqrt(1 W / 32 Ω) = 176.8 mA from rated SE 1W RMS @32 Ω; https://www.schiit.com/products/mjolnir-3; https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.schiit.com/products/mjolnir-3 (single-ended: 'Maximum Power, 32 ohms: 1W RMS per channel', '300 ohms: 500mW RMS per channel'); same in https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.schiit.com/products/mjolnir-3",
+    "https://www.ecoustics.com/products/schiit-audio-mjolnir-3-heaphone-amplifier/"
+  ],
+  "notes": "Fully discrete Equipoise zero-feedback class A headphone amp & preamp (solid-state, no tubes – unlike Mjolnir 2). Inputs XLR + RCA (relay switched, one each modelled); preamp outs switchable XLR + RCA – preamp Zout and max level not published → missing. Headphone: outputs.2 4-pin XLR balanced (<0.25 Ω; 2 W/32, 1 W/300), outputs.3 1/4\" SE (<0.13 Ω; 1 W/32, 500 mW/300). Gain is rated per INPUT: balanced in 2× (6 dB) or 8× (18 dB), SE in 1× (0 dB) or 4× (12 dB) – output-path gain ambiguous, so gainDb omitted and inputSensitivityVrms left null. Rated THD <0.015% bal @4 V/300 Ω, <0.025% SE @2 V/300 Ω; SNR >110 dB A ref 4 V bal, >98 dB A ref 2 V SE; crosstalk >-90/-85 dB; FR ±0.01 dB 20–20k. Manual PDF (https://www.schiit.com/public/upload/PDF/mjolnir 3 manual 1_4.pdf) returned no text. No bench measurements (ASR/Stereophile) found."
+}

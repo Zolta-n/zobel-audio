@@ -1,0 +1,112 @@
+{
+  "id": "schiit-aegir-2",
+  "name": "Aegir 2F",
+  "category": "power_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.29
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 44000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 30
+            },
+            {
+              "ohm": 4,
+              "watts": 50
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.8,
+          "gainDb": 21.6,
+          "inputSensitivityVrms": 1.29
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/aegir-2f ('Input Impedance: 22k ohms SE, 44k ohms balanced'); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: V(8 Ω) = sqrt(30 W × 8 Ω) = 15.49 V; 15.49 V / gain 12 = 1.29 V (Schiit: 'Input sensitivity = rated output / rated gain'); https://www.schiit.com/products/aegir-2f",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/aegir-2f ('Input Impedance: 22k ohms SE, 44k ohms balanced' – balanced figure; XLR is the mono-mode input); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.schiit.com/products/aegir-2f ('30W RMS per channel into 8 ohms, 50W RMS per channel into 4 ohms' stereo; mono 100W into 8 ohms; no 2 Ω rating); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.schiit.com/products/aegir-2f (lowest rated load 4 Ω; FAQ: 2 Ω loads may trip protection)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 10 = 0.8 Ω from rated 'Damping factor: >10 into 8 ohms, 20-20kHz' (upper bound); https://www.schiit.com/products/aegir-2f; same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(12) = 21.6 dB from rated 'Gain: 12 (22dB)'; https://www.schiit.com/products/aegir-2f; same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(30 W × 8 Ω) / 12 = 1.29 V; https://www.schiit.com/products/aegir-2f",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.schiit.com/products/aegir-2f",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/aegir-2f"
+  ],
+  "notes": "Stereo/mono Continuity+Halo class AB power amp (Aegir 2F = Aegir 2 with optional Forkbeard control module; electrical specs identical, Forkbeard adds monitoring/remote standby only). Rated 30 W/8 Ω, 50 W/4 Ω per ch stereo; 100 W/8 Ω mono. Mono is not a switch: a true differential balanced signal into the single XLR drives the two channels bridged (needs balanced preamp) – mono mode not modelled as a separate speaker port. XLR input sensitivity left null (gain in mono/bridged mode not rated). Gain 12× (21.6 dB; Schiit rounds to 22 dB). Zout 0.8 Ω derived from DF >10 (upper bound – checker note this is unusually high, by design of Halo/Continuity). Rated THD <0.005% 20–20k @20 W/8 Ω, IMD <0.005% CCIR, SNR >122 dB A ref full output, crosstalk >95 dB. Stereophile measured the original Aegir (20 W/8 Ω) – different version, not used. No bench measurements of Aegir 2 found; hifiverse lists gain unit as 'dBu' (typo)."
+}

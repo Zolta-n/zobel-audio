@@ -1,0 +1,217 @@
+{
+  "id": "schiit-midgard",
+  "name": "Midgard",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 3.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 3.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 15.0,
+          "maxCurrentMa": 586.3,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 5500
+            },
+            {
+              "ohm": 32,
+              "mw": 4800
+            },
+            {
+              "ohm": 300,
+              "mw": 750
+            },
+            {
+              "ohm": 600,
+              "mw": 375
+            }
+          ],
+          "gainDb": 14.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 15.0,
+          "maxCurrentMa": 586.3,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 5500
+            },
+            {
+              "ohm": 32,
+              "mw": 4800
+            },
+            {
+              "ohm": 300,
+              "mw": 750
+            },
+            {
+              "ohm": 600,
+              "mw": 375
+            }
+          ],
+          "gainDb": 14.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard ('Input impedance: 50k ohms' – single figure, applied to XLR and RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 15.0 V / 5 = 3.0 V at high gain (maxVrms derived from rated 375 mW @ 600 Ω); https://www.schiit.com/products/midgard",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard ('Preamp output impedance: 75 ohms' – single figure, applied to XLR and RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard ('Input impedance: 50k ohms' – single figure, applied to XLR and RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 15.0 V / 5 = 3.0 V at high gain (maxVrms derived from rated 375 mW @ 600 Ω); https://www.schiit.com/products/midgard",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard ('Preamp output impedance: 75 ohms' – single figure, applied to XLR and RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard (4-pin XLR: 'about 2 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/midgard (1/4\" TRS: 'less than 0.1 ohm' – upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.375 W × 600 Ω) = 15.0 V from rated 375 mW @ 600 Ω (300 Ω: sqrt(0.75×300)=15.0 V, consistent); https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(5.5 W / 16 Ω) = 586.3 mA from rated 5.5 W @ 16 Ω; https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced) (50 Ω point omitted); same table in https://www.pragmaticaudio.com/reviews/2023/12/schiit-midgard/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 1 (0 dB) or 5 (14 dB)' (high stored) https://www.schiit.com/products/midgard; https://www.pragmaticaudio.com/reviews/2023/12/schiit-midgard/ ('adds 14 dB')",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.375 W × 600 Ω) = 15.0 V from rated 375 mW @ 600 Ω (300 Ω: sqrt(0.75×300)=15.0 V, consistent); https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(5.5 W / 16 Ω) = 586.3 mA from rated 5.5 W @ 16 Ω; https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.schiit.com/products/midgard (16Ω 5.5W, 32Ω 4.8W, 50Ω 3.2W, 300Ω 750mW, 600Ω 375mW RMS per channel; FAQ: same power SE and balanced) (50 Ω point omitted); same table in https://www.pragmaticaudio.com/reviews/2023/12/schiit-midgard/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 1 (0 dB) or 5 (14 dB)' (high stored) https://www.schiit.com/products/midgard; https://www.pragmaticaudio.com/reviews/2023/12/schiit-midgard/ ('adds 14 dB')",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.schiit.com/products/midgard",
+    "https://www.pragmaticaudio.com/reviews/2023/12/schiit-midgard/",
+    "https://www.schiit.com/public/upload/PDF/midgard manual.pdf",
+    "https://www.audiosciencereview.com/forum/index.php?threads/schiit-midgard-headphone-amp-review-video.48654/"
+  ],
+  "notes": "Discrete balanced-input headphone amp & preamp (Halo on 4-pin), launched late 2023, $219. Ports per Pragmatic Audio review: rear 1 XLR + 1 RCA input (front selector), 1 XLR + 1 RCA preamp out; front 4-pin XLR + 1/4\" TRS. Rated power same for SE and balanced (Schiit FAQ) – applied to both jacks. Zout <0.1 Ω SE, ~2 Ω 4-pin XLR; preamp 75 Ω (max level not published). Gain 1x/5x (0/14 dB). Rated THD+N <0.0001% low / <0.0003% high @4 V/300 Ω; SNR >128/118 dB ref 4 V. ASR measured it (video review thread 48654) – page not retrievable here; Pragmatic Audio cites ASR 822 mW @ 300 Ω (above rated 750 mW, jack not stated) – checker try ASR for measured Zout/power. Schiit APx555 test PDF also exists (not read). manual.pdf returned no text.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

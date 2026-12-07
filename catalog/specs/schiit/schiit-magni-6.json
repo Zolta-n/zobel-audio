@@ -1,0 +1,175 @@
+{
+  "id": "schiit-magni-6",
+  "name": "Magni 6",
+  "category": "headphone_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.45
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 12.25,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 3000
+            },
+            {
+              "ohm": 300,
+              "mw": 500
+            },
+            {
+              "ohm": 600,
+              "mw": 250
+            }
+          ],
+          "gainDb": 14.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 12.25,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 3000
+            },
+            {
+              "ohm": 300,
+              "mw": 500
+            },
+            {
+              "ohm": 600,
+              "mw": 250
+            }
+          ],
+          "gainDb": 14.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page) ('Input impedance: 50k ohms'); same in https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / gain = 12.25 V / 5 = 2.45 V at high gain (maxVrms derived from rated 250 mW @ 600 Ω); https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Preamplifier Output Impedance: 75 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('Less than 0.1 ohms (6.35mm)') – upper bound stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ ('less than 2 ohms (4.4mm Halo)') – upper bound stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.25 W × 600 Ω) = 12.25 V from rated 250 mW @ 600 Ω (300 Ω rating gives sqrt(0.5×300)=12.25 V, consistent); https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(3.5 W / 16 Ω) = 467.7 mA from rated 3.5 W @ 16 Ω; https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks) (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 1 (0db) or 5 (15db)' (high stored; Schiit/ecoustics round to 15 dB – checker note 0.98 dB discrepancy) https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.25 W × 600 Ω) = 12.25 V from rated 250 mW @ 600 Ω (300 Ω rating gives sqrt(0.5×300)=12.25 V, consistent); https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(3.5 W / 16 Ω) = 467.7 mA from rated 3.5 W @ 16 Ω; https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/ (16Ω 3.5W, 32Ω 3W, 50Ω 2W, 300Ω 500mW, 600Ω 250mW RMS per channel – not split per jack, applied to both jacks) (50 Ω point omitted)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "derived: 20·log10(5) = 14.0 dB from rated 'Gain: 1 (0db) or 5 (15db)' (high stored; Schiit/ecoustics round to 15 dB – checker note 0.98 dB discrepancy) https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page); https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.schiit.com/products/magni-unity (now redirects to Magni 6 product page)",
+    "https://www.ecoustics.com/products/schiit-magni-6-headphone-amplifier/",
+    "https://www.gearpatrol.com/audio/schiit-audio-magni-6/"
+  ],
+  "notes": "Fully discrete DC-coupled current-feedback headphone amp & preamp, launched Nov 2026, $99 amp-only / $169 with Mesh 2 DAC card. Amp-only modelled. DAC version: same amp; adds USB-C input via Mesh 2 card and -10 dB gain on DAC path; Mesh 2 format/sample rate/chipset/output level NOT published (Mesh card page doesn't list Magni 6) – not modelled, see report. PORT DOUBT: rear RCA input + RCA preamp out (counts not stated; one each modelled; gearpatrol: 'RCA input and output ports'); preamp out switchable; checker confirm from rear photo. Headphone: outputs.1 6.35 mm SE (<0.1 Ω), outputs.2 4.4 mm Halo (<2 Ω; no 4.4 mm enum → trs + balanced, as Asgard X precedent). Power table not split per jack – applied to both. Gain 1x/5x (Schiit says 0/15 dB; 5x = 14.0 dB stored). Rated THD+N <0.0001% low / <0.0003% high @2 V/300 Ω; SNR >122/112 dB ref 2 V; FR 20–20k ±0.01 dB. Preamp max output not published. No bench measurements (ASR/Stereophile etc.) found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

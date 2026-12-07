@@ -1,0 +1,113 @@
+{
+  "id": "schiit-vidar-2",
+  "name": "Vidar 2F",
+  "category": "power_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.41
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 44000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 26.0,
+          "inputSensitivityVrms": 1.41
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/vidar-2f ('Input Impedance: 22k ohms SE, 44k ohms balanced'); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: V(8 Ω) = sqrt(100 W × 8 Ω) = 28.28 V; 28.28 V / gain 20 = 1.41 V (Schiit: 'Input sensitivity = rated output / rated gain'); https://www.schiit.com/products/vidar-2f",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/vidar-2f ('Input Impedance: 22k ohms SE, 44k ohms balanced' – balanced figure; XLR is the mono-mode input); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.schiit.com/products/vidar-2f ('100W RMS per channel into 8 ohms, 200W RMS per channel into 4 ohms' stereo; mono 400W into 8 ohms; no 2 Ω rating); same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.schiit.com/products/vidar-2f (lowest rated load 4 Ω; FAQ: 2 Ω loads may trip protection)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 100 = 0.08 Ω from rated 'Damping factor: >100 into 8 ohms, 20-20kHz' (upper bound); https://www.schiit.com/products/vidar-2f; same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(20) = 26.0 dB from rated 'Gain: 20 (26dB)'; https://www.schiit.com/products/vidar-2f; same in https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(100 W × 8 Ω) / 20 = 1.41 V; https://www.schiit.com/products/vidar-2f",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.schiit.com/products/vidar-2f",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/vidar-2f",
+    "https://hometheaterhifi.com/?p=118596"
+  ],
+  "notes": "Stereo/mono class AB power amp (Vidar 2F = Vidar 2 with optional Forkbeard module; same electrical specs). Rated 100 W/8 Ω, 200 W/4 Ω per ch stereo; 400 W/8 Ω mono (bridged via single XLR, needs true balanced preamp) – mono mode not modelled as separate port. No 2 Ω rating (FAQ: may trip protection). XLR input sensitivity null (bridged gain not rated). Gain 20× (26.0 dB). Zout 0.08 Ω derived from DF >100 (upper bound). Rated THD <0.004% 20–20k @100 W/8 Ω, IMD <0.005% CCIR, SNR >123 dB A ref full output, crosstalk >90 dB. Secrets (hometheaterhifi, Apr 2026) reviewed Vidar 2 but published no bench data. No ASR/Stereophile measurements of Vidar 2 found."
+}

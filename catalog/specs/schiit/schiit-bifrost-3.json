@@ -1,0 +1,185 @@
+{
+  "id": "schiit-bifrost-3",
+  "name": "Bifrost 3",
+  "category": "dac",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 2.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 125,
+      "thdPlusNPct": 0.00015,
+      "chipset": "ES9039 (Schiit Mesh filter on SHARC DSP)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.schiit.com/products/bifrost-3 (inputs 'Coaxial SPDIF, Optical SPDIF, USB'; DSD not mentioned) – PCM only stored; https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 32/384 for Unison 384'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (USB up to 32-bit/384 kHz PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 32/384 for Unison 384'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (USB up to 32-bit/384 kHz PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.schiit.com/products/bifrost-3 (inputs 'Coaxial SPDIF, Optical SPDIF, USB'; DSD not mentioned) – PCM only stored; https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 24/192 for other inputs', S/PDIF receiver AK4118); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (coax/optical up to 24-bit/192 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 24/192 for other inputs', S/PDIF receiver AK4118); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (coax/optical up to 24-bit/192 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.schiit.com/products/bifrost-3 (inputs 'Coaxial SPDIF, Optical SPDIF, USB'; DSD not mentioned) – PCM only stored; https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 24/192 for other inputs', S/PDIF receiver AK4118); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (coax/optical up to 24-bit/192 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Up to 24/192 for other inputs', S/PDIF receiver AK4118); https://www.ecoustics.com/products/schiit-bifrost-3-dac/ (coax/optical up to 24-bit/192 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Output Impedance: 75 ohms for both'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Maximum Output: 2.0V RMS single-ended, 4.0V RMS balanced'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Output Impedance: 75 ohms for both'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Maximum Output: 2.0V RMS single-ended, 4.0V RMS balanced'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('S/N: > 125dB, referenced to full output') – rated S/N stored as dynamic range, weighting not stated; https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('THD+N: <0.00015%, -118dB typ'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.schiit.com/products/bifrost-3 ('Schiit Mesh… ESS ES9039 used as delta-sigma modulator'); https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.schiit.com/products/bifrost-3",
+    "https://www.ecoustics.com/products/schiit-bifrost-3-dac/",
+    "https://www.schiit.com/about/news/forkin-bifrost",
+    "https://darko.audio/2026/09/schiits-bifrost-3-goes-mesh-gains-forkbeard-and-sheds-100/"
+  ],
+  "notes": "Modular Mesh DAC launched Sept 2026 ($699 black/$729 silver), successor to Bifrost 2/64; Forkbeard (preamp/EQ/control) optional; slide-in replaceable DAC and input cards. Inputs: USB Unison 384 (PCM 32/384), coax + optical S/PDIF (24/192, AK4118 receiver); no AES; DSD not claimed – PCM only stored. Outputs XLR 4.0 V / RCA 2.0 V, 75 Ω both. Rated THD+N <0.00015% (−118 dB typ), IMD <0.0003% CCIF, S/N >125 dB ref full output, crosstalk −128 dB, FR 20–20k ±0.06 dB. Mesh filter on SHARC DSP + ES9039 modulator; OPA1656/LME49724 analog stage. All rated (schiit.com, corroborated by ecoustics); no independent bench measurements found. Manual PDF returned no text. usbMode not stated."
+}

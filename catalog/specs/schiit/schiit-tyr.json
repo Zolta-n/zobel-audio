@@ -1,0 +1,112 @@
+{
+  "id": "schiit-tyr",
+  "name": "Tyr F",
+  "category": "power_amp",
+  "manufacturer": "Schiit",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 21500,
+          "inputSensitivityVrms": 1.68
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 43200,
+          "inputSensitivityVrms": 1.68
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 350
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.09,
+          "gainDb": 27.55,
+          "inputSensitivityVrms": 1.68
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements (unbalanced input impedance 21.5 kΩ at 20 Hz and 1 kHz); rated 47k ohms on https://www.schiit.com/products/tyr-f and https://www.hifiverse.io/components/amplifiers/power-amps-mono/tyr – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40 V; measured gain 27.55 dB = 23.85× (https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements); 40 / 23.85 = 1.68 V (rated '40V/22' = 1.82 V on https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-specifications and https://www.schiit.com/products/tyr-f)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements (balanced input impedance 43.2 kΩ at low and middle frequencies); rated 47k ohms on https://www.schiit.com/products/tyr-f – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 40 V / 23.85 = 1.68 V; Stereophile measured identical 27.55 dB gain from balanced and unbalanced inputs (https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.schiit.com/products/tyr-f ('200W RMS per channel max into 8 ohms, 350W into 4 ohms'); same in https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-specifications and https://www.hifiverse.io/components/amplifiers/power-amps-mono/tyr. Stereophile measured clipping (1% THD+N, 1 kHz) 252 W/8 Ω, 360 W/4 Ω (https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements) – rated continuous kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.schiit.com/products/tyr-f (rated loads 8 and 4 Ω; FAQ: will run 2 Ω but protection may engage)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements (0.09 Ω at 20 Hz and 1 kHz, 0.124 Ω at 20 kHz, including 6 ft of speaker cable); rated DF >200 into 8 Ω (→ <0.04 Ω) on https://www.schiit.com/products/tyr-f",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements (27.55 dB into 8 Ω, balanced and unbalanced); Schiit APx555 report https://www.schiit.com/public/upload/PDF/Schiit Amp APx555 Standard Test Suite_ Tyr.pdf: 42.00 mV in → 1.010 V out = 27.6 dB; rated 22× (28 dB) on https://www.schiit.com/products/tyr-f",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 40 V (200 W/8 Ω) / 23.85 (27.55 dB measured) = 1.68 V; https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.schiit.com/products/tyr-f",
+    "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-measurements",
+    "https://www.stereophile.com/content/schiit-audio-tyr-monoblock-power-amplifier-specifications",
+    "https://www.schiit.com/public/upload/PDF/Schiit Amp APx555 Standard Test Suite_ Tyr.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-mono/tyr"
+  ],
+  "notes": "Fully differential class AB mono power amp, price per unit; Tyr F = Tyr + optional Forkbeard module (same rated specs on tyr-f page). Inputs RCA and XLR, rear-panel switch. Bench: Stereophile (measured original Tyr, pre-Forkbeard): gain 27.55 dB both inputs, Zin 43.2 kΩ bal / 21.5 kΩ unbal (rated 47 kΩ both – checker note the disagreement; measured kept), Zout 0.09 Ω incl. 6 ft cable (rated DF >200), clipping 252 W/8 Ω, 360 W/4 Ω, 0.0033% THD+N @50 W/8 Ω, S/N 101.4 dB A ref 1 W. Schiit APx555 report: gain 27.6 dB, THD+N 0.0047% (8 Ω)/0.0093% (4 Ω) @1 kHz low level, SNR 119.5 dB A. powerW kept at rated 200/350 W. Rated THD <0.01% 20–20k @200 W/8 Ω, SNR >120 dB A. inputSensitivity derived from measured gain (1.68 V; rated 40/22 = 1.82 V)."
+}
