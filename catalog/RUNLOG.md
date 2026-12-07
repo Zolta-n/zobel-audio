@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 04:45 (Asia/Shanghai) – batch 41, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 Topping (d90-iii-sabre, b200, la90-discrete, pre90, centaurus, d70-pro-sabre, e30-ii, a70-pro, d900, d90-iii-discrete, d70-pro-octo, d50-iii, d10s, e30-ii-lite, a900); needs_review: 0. Measured: Pre90 (Stereophile Zin/Zout/gain), D900 (HFN XLR level/Zout), D10s (Secrets level/SNR/THD+N), Centaurus DR (headphones.com, verify); rest rated/derived. Topping continues at topping-a50-iii (1031 todo rows left).
+- For the checker / owner: DAC outputs stored in 5V mode; coax/optical/AES rates or bit depths unpublished on D90 III Sabre/Discrete, D70 Pro OCTO, D50 III (null); B200 rated 3.9 V sensitivity implies 20.2 dB vs rated 22 dB, 3 combo inputs modelled as 3 XLR; LA90 Discrete input Z unpublished, 4 Ω power single source; Pre90 RCA max 8.84 V derived from "25 V" read as Vpp; Centaurus THD+N 0.0005 vs 0.00005 %; D10s THD+N Secrets vs Archimago conflict; A70 Pro/A900 headphone maxVrms from Vpp (slightly above power-table values), A900 combo inputs as XLR+TRS ports, input Z null; D900 HFN S/N 117.4 dB not stored as DR (different metric); E30 II Lite only THD published. ASR reviews exist for B200, D70 Pro Sabre, E30 II, D10s, Pre90 but ASR is blocked.
+- Checked: 15 (batch 39 Schiit + batch 40 schiit-fulla): 14 checked – 2 fixed (bifrost-3 USB galvanic isolation added + Forkbeard note; magni-6 extra source/launch date), 12 OK (modi-5 chip ES9018 confirmed; gungnir-2 S/N 112 dB confirmed, 124 dB is an ecoustics outlier; vali-3 5x = high gain confirmed); 1 needs_review (schiit-fulla – rear 1/8" input in spec sheet vs omitted in record, rear panel unconfirmable). Batch-40 records (gunnr … hati, Topping E50 II … L30 II) remain to be checked.
+- Owner ideas: still open – Schiit "gain N (x dB)" figures don't match 20·log10(N) (Tyr, Magni 6); combo XLR/TRS jacks (one port or two?); line_out soft max 12 V vs Topping preamp outs 13–21 V; 4.4 mm and BNC enums; Bluetooth inputs not modelled.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). ASR and toppingaudio.com blocked; schiit.com fetchable after WebSearch.
+- Validator: 0 errors, 140 warnings (595 files; new 7: B200 sensitivity 3.9 V, LA90D gain 19.4 dB, Pre90 bal Zin 2 kΩ + 17 V out, A70 Pro 19.8 V / D900 13 V / A900 21.2 V preamp outs – all rated/measured).
+
 ## 2026-12-08 00:45 (Asia/Shanghai) – batch 40, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (schiit-fulla, gunnr, vestri, saga-2, freya-2, wotan, gjallarhorn-f, mani-3, skoll-f, hati; topping-e50-ii, e70-velvet, a90-discrete, dx5-ii, l30-ii); needs_review: 0. All rated/derived – no bench data reachable (ASR threads for A90 Discrete 35114 and DX5 II 60996 exist but the host is blocked; checker should add measured values). Schiit queue done; Topping continues at topping-d90-iii-sabre (1234 todo rows left).
