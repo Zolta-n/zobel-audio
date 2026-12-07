@@ -1,0 +1,87 @@
+{
+  "id": "technics-sl-40cbt",
+  "name": "SL-40CBT",
+  "category": "turntable",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4.0,
+          "internalImpedanceOhm": 485,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 100
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.27,
+          "gainDb": 36.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://help.na.panasonic.com/?p=425145: Cartridge Model Name 'audio-technica AT-VM95C'; https://www.richersounds.com/content/product_files/33836268_01e8_4e1b_ad90_45869b398ad9.pdf (owner's manual Specifications): 'Model name audio-technica AT-VM95C'; https://audio-technica.com/AT-VM95C: AT-VM95C dual moving magnet (MM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://audio-technica.com/AT-VM95C: AT-VM95C 'Output voltage 4.0 mV (1 kHz, 5 cm/sec.)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://audio-technica.com/AT-VM95C: 'DC resistance 485 ohms' stored (coil impedance '3.3 k ohms (1 kHz)', inductance '550 mH (1 kHz)') – DC resistance used for consistency with Ortofon/NAD records",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://audio-technica.com/AT-VM95C: 'Recommended load impedance 47,000 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://audio-technica.com/AT-VM95C: 'Recommended load capacitance 100 to 200 pF' – lower bound stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://help.na.panasonic.com/?p=425145: Phono equalizer 'Gain: 36.5dB'; https://www.richersounds.com/content/product_files/33836268_01e8_4e1b_ad90_45869b398ad9.pdf (owner's manual): 'Gain 36.5 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 4.0 mV AT-VM95C output (1 kHz, 5 cm/s; https://audio-technica.com/AT-VM95C) × 10^(36.5/20) phono-EQ gain (https://help.na.panasonic.com/?p=425145, https://www.richersounds.com/content/product_files/33836268_01e8_4e1b_ad90_45869b398ad9.pdf) = 4.0 × 66.8 = 267 mV → 0.27 V. Nominal LINE-out level at reference groove velocity, not a clipping maximum; Technics publishes no LINE output level",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://help.na.panasonic.com/?p=425145",
+    "https://www.richersounds.com/content/product_files/33836268_01e8_4e1b_ad90_45869b398ad9.pdf",
+    "https://audio-technica.com/AT-VM95C"
+  ],
+  "notes": "Direct-drive turntable with factory-fitted Audio-Technica AT-VM95C (MM), built-in phono EQ (36.5 dB) and Bluetooth 5.4 transmitter (A2DP, aptX Adaptive/SBC – not modellable). Rear has separate PHONO and LINE RCA pairs + earth; a rear PHONO – LINE/Bluetooth switch selects the mode and the manual says not to connect both sets at once (Bluetooth works only in LINE mode). outputs.0 = AT-VM95C maker data: 4.0 mV @1 kHz 5 cm/s, 47 kΩ, 100–200 pF (lower bound stored), DC resistance 485 Ω (coil impedance 3.3 kΩ @1 kHz – verify). outputs.1 LINE: 0.27 V derived from 4.0 mV + 36.5 dB (reference-groove level, not max – verify; validator WARN <0.5 V expected). NOT PUBLISHED: LINE output impedance. Rated only; no bench measurement found. Gain 36.5 dB confirmed by US spec page and EU owner's manual."
+}

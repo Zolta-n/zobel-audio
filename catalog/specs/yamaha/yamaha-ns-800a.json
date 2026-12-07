@@ -1,0 +1,55 @@
+{
+  "id": "yamaha-ns-800a",
+  "name": "NS-800A",
+  "category": "speaker",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.8,
+          "sensitivityDb_2_83V_1m": 86.2,
+          "powerHandlingW": 40
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-800a/specs.html ('6 ohms (minimum 3.8 ohms)'); Yamaha product sheet via dealer https://www.stassen.nl/images/NPB_NS800A_fin.pdf ('6 ohms (Minimum 4 ohms)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-800a/specs.html ('minimum 3.8 ohms'). Conflicting rated figure 4 Ω in https://www.stassen.nl/images/NPB_NS800A_fin.pdf; Audioholics https://www.audioholics.com/bookshelf-speaker-reviews/yamaha-ns-800a measured 'doesn't even reach below 4-ohms' below 20 kHz; Erin's Audio Corner https://www.erinsaudiocorner.com/loudspeakers/yamaha_ns800a/ impedance plot (image, not read). Conservative 3.8 Ω stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Audioholics measurements https://www.audioholics.com/bookshelf-speaker-reviews/yamaha-ns-800a (measured 86.2 dB, '1 meter at 2.83v'); rated 86.5 dB/2.83 V/1 m in https://www.stassen.nl/images/NPB_NS800A_fin.pdf and https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-800a/specs.html ('86.5 dB')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-800a/specs.html ('Nominal Input Power 40 W', 'Maximum Input Power 120 W'); https://www.stassen.nl/images/NPB_NS800A_fin.pdf (same); nominal rating stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audioholics.com/bookshelf-speaker-reviews/yamaha-ns-800a",
+    "https://www.erinsaudiocorner.com/loudspeakers/yamaha_ns800a/",
+    "https://uk.yamaha.com/en/audio/home-audio/products/speakers/ns-800a/specs.html",
+    "https://www.stassen.nl/images/NPB_NS800A_fin.pdf"
+  ],
+  "notes": "2-way bass-reflex standmount (16 cm Zylon woofer, 3 cm Zylon dome tweeter), XO 2.6 kHz, 40 Hz–65 kHz (−10 dB). Measured (Audioholics): 86.2 dB/2.83 V/1 m, no dip below 4 Ω in audio band. Rated: 6 Ω nominal, min 3.8 Ω (Yamaha UK spec) vs 4 Ω (Yamaha product sheet) – 3.8 stored; 86.5 dB/2.83 V/1 m; 40 W nominal / 120 W max. Erin's Audio Corner has full spinorama/impedance graphs – checker may read the minimum off the plot."
+}

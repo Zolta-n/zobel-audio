@@ -1,0 +1,55 @@
+{
+  "id": "technics-sb-c600",
+  "name": "SB-C600",
+  "category": "speaker",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 83,
+          "powerHandlingW": 60
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Technics/Panasonic US catalog https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-C600_US_Catelogue.pdf ('4 Ω'); Music Direct https://www.musicdirect.com/equipment/speakers/technics-sb-c600-bookshelf-speakers-pair/ ('4Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-C600_US_Catelogue.pdf ('83 dB / 2.83 V (m)', '80 dB / W(m)') – published at 2.83 V, no conversion; https://www.musicdirect.com/equipment/speakers/technics-sb-c600-bookshelf-speakers-pair/ (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-C600_US_Catelogue.pdf (Input Power IEC: '60 W (Rated), 120 W (Max)'; rec. amp 40–120 W); https://www.musicdirect.com/equipment/speakers/technics-sb-c600-bookshelf-speakers-pair/ (same); rated figure stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-C600_US_Catelogue.pdf",
+    "https://www.musicdirect.com/equipment/speakers/technics-sb-c600-bookshelf-speakers-pair/"
+  ],
+  "notes": "Premium Class 2-way coaxial bass-reflex standmount (15 cm woofer with coaxial 2.5 cm dome tweeter), XO 2 kHz, 40 Hz–100 kHz (−10 dB). Rated (Technics US catalog + Music Direct): 4 Ω, 83 dB/2.83 V/1 m (80 dB/W/m), 60 W rated / 120 W max IEC, rec. amp 40–120 W. Low sensitivity – needs a capable amp. Minimum impedance not published, no bench measurement found (Stereophile measured the sibling SB-C700, not this model) – left null."
+}

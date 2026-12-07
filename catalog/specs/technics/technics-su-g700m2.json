@@ -1,0 +1,450 @@
+{
+  "id": "technics-su-g700m2",
+  "name": "SU-G700M2",
+  "category": "integrated",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 0.188
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 0.188
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 0.568
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 39000,
+          "gainDb": 36.4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 120,
+          "gainDb": 57.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.2,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 70
+            },
+            {
+              "ohm": 4,
+              "watts": 140
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 42.0,
+          "inputSensitivityVrms": 0.188
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 781,
+          "maxOutputVrms": null,
+          "gainDb": 21.3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 66,
+          "maxVrms": null,
+          "maxCurrentMa": null,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 0.75
+            }
+          ],
+          "gainDb": 26.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: line input impedance 32 kΩ at 20 Hz and 1 kHz (28.3 kΩ at 20 kHz); rated 22 kΩ (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(70 W·8 Ω) = 23.66 V / 10^(42/20) (Stereophile measured line→speaker max gain 42 dB, https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) = 0.188 V; rated 200 mV / 22 kΩ (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf) → 41.5 dB, agrees",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: line input impedance 32 kΩ at 20 Hz and 1 kHz (28.3 kΩ at 20 kHz); rated 22 kΩ (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(70 W·8 Ω) = 23.66 V / 10^(42/20) (Stereophile measured line→speaker max gain 42 dB, https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) = 0.188 V; rated 200 mV / 22 kΩ (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf) → 41.5 dB, agrees",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: input impedance at both the line inputs and the power amplifier inputs 32 kΩ at 20 Hz and 1 kHz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: 23.66 V (70 W/8 Ω) / 10^(32.4/20) (Stereophile measured MAIN IN fixed gain 32.4 dB, https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) = 0.568 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: PHONO (MM/MC) single RCA input, MM 2.5 mV / 47 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: MM input impedance 39 kΩ at 20 Hz and 1 kHz (32 kΩ at 20 kHz); rated 47 kΩ (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.gainDb": {
+      "source": "derived from measured: MM phono→speaker 78.4 dB minus line→speaker 42 dB (https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) = 36.4 dB (preamp out 57.7 − 21.3 = 36.4 dB). Rated 200 mV/2.5 mV implies 38.1 dB (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: same RCA PHONO jack in MC mode, 300 µV / 100 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: MC-mode input impedance 120 Ω across the audioband; rated 100 Ω (https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.gainDb": {
+      "source": "derived from measured: MC phono→speaker 99.4 dB minus line→speaker 42 dB (https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) = 57.4 dB (preamp out 78.7 − 21.3 = 57.4 dB). Rated 200 mV/300 µV implies 56.5 dB (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: digital inputs linear PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: optical input locked to S/PDIF data up to 96 kHz; rated 32–96 kHz (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: OPT 16/24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (TosLink) interface is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: digital inputs linear PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: optical input locked to S/PDIF data up to 96 kHz; rated 32–96 kHz (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: OPT 16/24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (TosLink) interface is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: digital inputs linear PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: coaxial input locked to data up to 192 kHz; rated 32–192 kHz (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: COAX 16/24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: digital inputs linear PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: coaxial input locked to data up to 192 kHz; rated 32–192 kHz (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: COAX 16/24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: USB-B PCM + DSD (ASIO Native / DoP)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: PCM 32–384 kHz. Stereophile measured USB accepting 24/32-bit data up to 705.6 kHz (https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements) – rated kept as spec limit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: 16/24/32 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.dsdMaxRateMhz": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: DSD 2.8/5.6/11.2 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.usbMode": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf: USB Audio Class 2.0 (asynchronous)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: 70 W + 70 W (8 Ω), 140 W + 140 W (4 Ω) (1 kHz, THD 0.5 %, 20 kHz LPF). Measured at 1 % THD: 80 W/8 Ω, 148 W/4 Ω (https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements); 71/141 W (https://test.alpha-audio.net/review/technics-su-g700m2-integrated-amplifier-technical-ingenuity/4/) – rated kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf; https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: load impedance 4–16 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: maximum gain at the loudspeaker outputs 42 dB (line input). Rated 200 mV for 70 W/8 Ω implies 41.5 dB (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 23.66 V (70 W/8 Ω) / 10^(42/20) = 0.188 V (https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements); rated 200 mV (https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf)",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: preamp output impedance 781 Ω at 20 Hz to 707 Ω at 20 kHz (worst case stored)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: line→preamp output gain 21.3 dB at max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: headphone output impedance 66 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf: ヘッドホン ステレオ Φ6.3 mm 0.75 mW, 32 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements: line→headphone output gain 26.7 dB",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/technics-su-g700m2-integrated-amplifier-measurements",
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SU-G700M2_US_catelog.pdf",
+    "https://jp.technics.com/support/download/operating-instructions/su_g700m2.pdf",
+    "https://test.alpha-audio.net/review/technics-su-g700m2-integrated-amplifier-technical-ingenuity/4/",
+    "https://www.stereophile.com/content/technics-su-g700m2-integrated-amplifier-associated-equipment"
+  ],
+  "notes": "Grand Class digital integrated (JENO engine, LAPC). Measured by Stereophile (Zin, gains, pre/headphone Zout, power, digital lock); Alpha Audio power; rest rated (US catalog, JP owner's manual). Ports: inputs.0 RCA LINE1, inputs.1 RCA LINE2, inputs.2 MAIN IN (same RCA jack as LINE2, switchable in menu – listed separately like switchable phono modes), inputs.3/4 single RCA PHONO jack in MM / MC modes, inputs.5/6 optical, inputs.7/8 coax, inputs.9 USB-B. No XLR. Outputs: speaker, outputs.1 PRE OUT (rated 1 V in 'On (Speaker:Off)' mode per JP manual), outputs.2 LINE OUT (fixed), outputs.3 φ6.3 mm headphone. Measured vs rated: power 80/148 W @1 % vs 70/140 W @0.5 % – rated kept; line Zin 32 kΩ vs rated 22 kΩ; MM Zin 39 kΩ vs 47 kΩ; MC 120 Ω vs 100 Ω (measured kept). Speaker Zout/DF not published and Stereophile could not measure it reliably ('close to a low 0.1 Ω', estimate only) – left null. USB rated 384 kHz, Stereophile saw 705.6 kHz accepted. Headphone rated 0.75 mW/32 Ω; maxVrms/current, pre/line-out max level and LINE OUT Zout not published. audio.com.pl lab PDF exists (robots-blocked) – CHECKER: possible source for speaker Zout."
+}

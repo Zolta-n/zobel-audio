@@ -1,0 +1,91 @@
+{
+  "id": "technics-sl-1500c",
+  "name": "SL-1500C",
+  "category": "turntable",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5.5,
+          "internalImpedanceOhm": 1300,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.39,
+          "gainDb": 37
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500c/sl_1500ceb_tqbm0414-2_basic_eng_s.pdf (owner's manual Specifications): Cartridge 'Type MM type'; accessories: head shell with cartridge 'equivalent to \"ortofon 2M Red\"'; https://help.na.panasonic.com/wp-content/uploads/2024/11/SL-1500C_4pg_Catalog_US_0418.pdf: 'Ortofon 2M RED cartridge', 'MM cartridge'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500c/sl_1500ceb_tqbm0414-2_basic_eng_s.pdf: Cartridge 'Output voltage 5.5 mV'; https://ortofon.com/products/2m-red: 2M Red 'Output voltage at 1 kHz, 5cm/sec 5.5 mV'; https://www.musicdirect.com/content/pdfs/AORTO2M.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 2M Red 'Internal impedance, DC resistance 1.3 kOhm' (internal inductance 700 mH); https://www.musicdirect.com/content/pdfs/AORTO2M.pdf '1,3 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load resistance 47 kOhm'; https://www.musicdirect.com/content/pdfs/AORTO2M.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load capacitance 150-300 pF' – lower bound stored (range 150–300 pF); https://www.musicdirect.com/content/pdfs/AORTO2M.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: 5.5 mV cartridge output (1 kHz, 5 cm/s; https://ortofon.com/products/2m-red) × 10^(37/20) phono-EQ gain (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500c/sl_1500ceb_tqbm0414-2_basic_eng_s.pdf: Phono equalizer 'Gain 37 dB') = 5.5 × 70.8 = 389 mV → 0.39 V. Nominal LINE-out level at the reference groove velocity, not a clipping maximum; Technics publishes no LINE output level",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500c/sl_1500ceb_tqbm0414-2_basic_eng_s.pdf: Specifications, Phono equalizer 'Gain 37 dB'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_1500c/sl_1500ceb_tqbm0414-2_basic_eng_s.pdf",
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SL-1500C_4pg_Catalog_US_0418.pdf",
+    "https://ortofon.com/products/2m-red",
+    "https://www.musicdirect.com/content/pdfs/AORTO2M.pdf"
+  ],
+  "notes": "Direct-drive turntable with factory-fitted Ortofon 2M Red (MM) on the supplied headshell and a built-in phono EQ (37 dB). Rear panel has separate PHONO and LINE (external output) RCA pairs plus earth terminal; an external output switch selects LINE (ON) or PHONO (OFF) and the manual warns not to connect both at once – only one is live. outputs.0 = 2M Red via PHONO terminals (Ortofon data: 5.5 mV @1 kHz 5 cm/s, 47 kΩ, 150–300 pF – lower bound stored, DC resistance 1.3 kΩ, 700 mH); Technics' manual agrees on 5.5 mV/MM. outputs.1 = LINE terminals: 0.39 V derived from 5.5 mV + 37 dB (reference-groove level, not max output – verify; validator WARN <0.5 V expected). NOT PUBLISHED: LINE output impedance, phono-EQ S/N/overload. No bench measurement found (What Hi-Fi/TechRadar/AnalogPlanet reviews have no lab data). W&F 0.025% WRMS, 33/45/78 rpm, 230 mm arm. Newer SL-1500CS is a separate row."
+}

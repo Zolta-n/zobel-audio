@@ -1,0 +1,54 @@
+{
+  "id": "technics-sb-g90m2",
+  "name": "SB-G90M2",
+  "category": "speaker",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Technics/Panasonic US catalog https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-G90M2_UScatalog.pdf ('4 Ω'); L&B Tech Reviews spec list https://www.lbtechreviews.com/test/technics-sb-g90m2 ('4 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-G90M2_UScatalog.pdf ('86 dB / 2.83 V (m)', '83 dB / W (m)') – published at 2.83 V, no conversion; https://www.lbtechreviews.com/test/technics-sb-g90m2 ('86 dB')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-G90M2_UScatalog.pdf (Input Power IEC: 100 W rated, 200 W max; recommended amp 40–200 W); rated continuous figure stored. L&B https://www.lbtechreviews.com/test/technics-sb-g90m2 lists 'Maximum power handling: 200 W'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SB-G90M2_UScatalog.pdf",
+    "https://www.lbtechreviews.com/test/technics-sb-g90m2"
+  ],
+  "notes": "Grand Class 3-way 4-driver bass-reflex floorstander (2×16 cm woofers, 16 cm coaxial mid with 2.5 cm dome tweeter), XO 500 Hz / 3.4 kHz, 33 Hz–90 kHz (−10 dB). Rated (Technics US catalog): 4 Ω, 86 dB/2.83 V/1 m (83 dB/W/m), 100 W rated / 200 W max IEC, rec. amp 40–200 W. Minimum impedance not published and no bench measurement found – left null. Price is per speaker."
+}

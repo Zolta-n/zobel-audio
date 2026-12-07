@@ -1,0 +1,286 @@
+{
+  "id": "technics-sl-g700m2",
+  "name": "SL-G700M2",
+  "category": "source",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.2,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 253,
+          "maxOutputVrms": 2.14
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 503,
+          "maxOutputVrms": 2.14
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 1.88,
+          "maxCurrentMa": 59,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 110
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9026PRO x2 (dual mono)",
+      "dynamicRangeDb": 124.0,
+      "thdPlusNPct": 0.0002
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (owner's manual, digital input): Coaxial 'Sampling frequency 32/44.1/48/88.2/96/176.4/192 kHz', 'Quantization bit 16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: Optical 'Sampling frequency 32/44.1/48/88.2/96 kHz', '16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): USB-B 'USB Audio Class 2.0, Asynchronous mode', 'PCM 32/44.1/48/88.2/96/176.4/192/352.8/384 kHz', '16/24/32 bit', DSD '2.8/5.6/11.2 MHz' (ASIO Native mode, DoP mode); https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: USB-B PCM to 384 kHz/32 bit, DSD 2.8/5.6/11.2 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (owner's manual, digital input): Coaxial 'Sampling frequency 32/44.1/48/88.2/96/176.4/192 kHz', 'Quantization bit 16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: Optical 'Sampling frequency 32/44.1/48/88.2/96 kHz', '16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): USB-B 'USB Audio Class 2.0, Asynchronous mode', 'PCM 32/44.1/48/88.2/96/176.4/192/352.8/384 kHz', '16/24/32 bit', DSD '2.8/5.6/11.2 MHz' (ASIO Native mode, DoP mode); https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: USB-B PCM to 384 kHz/32 bit, DSD 2.8/5.6/11.2 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (owner's manual, digital input): Coaxial 'Sampling frequency 32/44.1/48/88.2/96/176.4/192 kHz', 'Quantization bit 16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: Optical 'Sampling frequency 32/44.1/48/88.2/96 kHz', '16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): USB-B 'USB Audio Class 2.0, Asynchronous mode', 'PCM 32/44.1/48/88.2/96/176.4/192/352.8/384 kHz', '16/24/32 bit', DSD '2.8/5.6/11.2 MHz' (ASIO Native mode, DoP mode); https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: USB-B PCM to 384 kHz/32 bit, DSD 2.8/5.6/11.2 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: Optical 'Sampling frequency 32/44.1/48/88.2/96 kHz', '16/24 bit', format LPCM; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Optical Digital x 1' – optical (TosLink) input, inherently galvanically isolated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): USB-B 'USB Audio Class 2.0, Asynchronous mode', 'PCM 32/44.1/48/88.2/96/176.4/192/352.8/384 kHz', '16/24/32 bit', DSD '2.8/5.6/11.2 MHz' (ASIO Native mode, DoP mode); https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: USB-B PCM to 384 kHz/32 bit, DSD 2.8/5.6/11.2 MHz – 11.2 MHz (DSD256) stored as published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.usbMode": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): USB-B 'USB Audio Class 2.0, Asynchronous mode', 'PCM 32/44.1/48/88.2/96/176.4/192/352.8/384 kHz', '16/24/32 bit', DSD '2.8/5.6/11.2 MHz' (ASIO Native mode, DoP mode); https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: USB-B PCM to 384 kHz/32 bit, DSD 2.8/5.6/11.2 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article (SoundStage! / Diego Estan, APx555, 15 Sep 2023): RCA output impedance 253 Ω (L) / 252 Ω (R) – higher channel stored; Technics publishes none",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article: XLR output impedance 503 Ω both channels; Technics publishes none",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article: RCA max output 2.115 V (L) / 2.162 V (R) at 0 dBFS, analog output level 'fixed' → mean 2.14 V stored; rated 'UNBALANCED 2.2 Vrms (Super Audio CD) / 2.2 Vrms (CD)' (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf Specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article: XLR max output 2.117 V (L) / 2.164 V (R) at 0 dBFS, level 'fixed' → mean 2.14 V stored; rated 'BALANCED 2.2 Vrms' (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf Specifications) – balanced output is NOT 6 dB hotter than RCA",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: digital outputs Coaxial and Optical, format 'LPCM'; setting 'D.Output fs' upper limit '96 kHz or 192 kHz' (default 32kHz-192kHz) → 192 kHz stored for both; Super Audio CD audio 'cannot be output from the digital audio output terminal'; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1, Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: digital outputs Coaxial and Optical, format 'LPCM'; setting 'D.Output fs' upper limit '96 kHz or 192 kHz' (default 32kHz-192kHz) → 192 kHz stored for both; Super Audio CD audio 'cannot be output from the digital audio output terminal'; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1, Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: digital outputs Coaxial and Optical, format 'LPCM'; setting 'D.Output fs' upper limit '96 kHz or 192 kHz' (default 32kHz-192kHz) → 192 kHz stored for both; Super Audio CD audio 'cannot be output from the digital audio output terminal'; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1, Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf: digital outputs Coaxial and Optical, format 'LPCM'; setting 'D.Output fs' upper limit '96 kHz or 192 kHz' (default 32kHz-192kHz) → 192 kHz stored for both; Super Audio CD audio 'cannot be output from the digital audio output terminal'; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'Coaxial Digital x 1, Optical Digital x 1'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf (Specifications): Headphones 'φ6.3 mm', '110 mW, 32 Ω (VOL MAX)'; https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2 and https://help.na.panasonic.com/wp-content/uploads/2024/11/SL-G700M2_US_Catelog.pdf print '110 mV, 32 Ω VOL MAX' (likely typo for mW) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: √(P·R) = √(0.110 W × 32 Ω) = 1.88 Vrms from rated 110 mW/32 Ω (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf); single-load figure, true open-circuit max unknown",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: √(P/R) = √(0.110/32) = 0.0586 A → 59 mA from rated 110 mW/32 Ω (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf); single-load figure",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2: 'High-performance D/A Converter ESS ES9026PRO in Dual Monaural Configuration'; https://help.na.panasonic.com/wp-content/uploads/2024/11/SL-G700M2_US_Catelog.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article: dynamic range 24/96 A-weighted 124.0 dB (L) / 124.5 dB (R) – lower stored (16/44.1: 96.1 dB A-wtd). Rated DR (IHF-A) SACD 110 dB, CD 98 dB; S/N (IHF-A) 121 dB balanced / 118 dB unbalanced (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf, https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article: THD+N 1 kHz 0 dBFS balanced, 24/96 unweighted '<0.0002%' (A-wtd <0.00019%; 16/44.1 <0.002% unwtd) – upper bound stored. Rated 'Super Audio CD 0.0006% / CD 0.0015% (1 kHz, 0 dB)' (https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf, https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=577&catid=434&id=2957%3Atechnics-grand-class-sl-g700m2-streaming-sacd-player-dac-measurements&option=com_content&view=article",
+    "https://eww.pavc.panasonic.co.jp/audiooi/technics/sl_g700m2/full/sl_g700m2pp_dvqp3474za_x1_eng_full_s.pdf",
+    "https://help.na.panasonic.com/answers/features-and-specifications-technics-network-audio-cd-player-sl-g700m2",
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SL-G700M2_US_Catelog.pdf"
+  ],
+  "notes": "Network/SACD player with streaming (LAN, Roon Ready, Chromecast etc. – not modelled), USB-A x2 (mass storage, PCM to 384/32, DSD 11.2 MHz – not a modellable port), MQA. Ports: inputs.0 coax S/PDIF PCM 192/24, inputs.1 optical PCM 96/24, inputs.2 USB-B (UAC2 async, PCM 384/32, DSD to 11.2 MHz native/DoP); outputs.0 RCA, outputs.1 XLR, outputs.2/3 coax/optical out (LPCM, 'D.Output fs' limit 96 or 192 kHz; SACD not output digitally; bit depth not published), outputs.4 6.3 mm headphone (110 mW/32 Ω). Analog outputs default 'Fixed' 2.2 Vrms rated; 'Variable' mode (−99…0 dB) for driving a power amp directly – line_out stored at fixed level. Measured (SoundStage!, Diego Estan, APx555, Sep 2023): RCA 2.115/2.162 V, 253 Ω; XLR 2.117/2.164 V, 503 Ω; DR 124.0 dB A-wtd (24/96), THD+N <0.0002% (24/96), 96.1 dB DR at 16/44.1; coax and optical J-Test 'average to mediocre', lost sync above 600 ns jitter. Rated: THD+N SACD 0.0006%/CD 0.0015%, S/N IHF-A 121 dB bal/118 dB unbal, DR 110 dB (SACD)/98 dB (CD), FR 2 Hz–50 kHz (SACD). Headphone: manual says 110 mW/32 Ω, US help page and US catalogue print '110 mV' – verify; Vrms/current derived from 110 mW. NOT FOUND: headphone output impedance, digital-out bit depth. Stereophile measurements page (https://www.stereophile.com/content/technics-slg700m2-networksacd-player-measurements) could not be fetched – checker should compare."
+}

@@ -1,0 +1,222 @@
+{
+  "id": "technics-sa-c100",
+  "name": "SA-C100",
+  "category": "integrated",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 31000,
+          "inputSensitivityVrms": 0.65
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 40.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 20
+            },
+            {
+              "ohm": 4,
+              "watts": 50
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 26.8,
+          "inputSensitivityVrms": 0.65
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: LINE 650 mV / 31 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: LINE 650 mV / 31 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: PHONO (MM) 6.5 mV / 47 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: PHONO (MM) 6.5 mV / 47 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.gainDb": {
+      "source": "derived from rated: 20·log10(650 mV LINE / 6.5 mV PHONO) = 40.0 dB (https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: digital input format support LPCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: 'The digital audio input terminal of this unit can only detect the following linear PCM signals' 32/44.1/48/88.2/96 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: 16/24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (TosLink) interface is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: coaxial digital input (pin jack), format support LPCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: 'The digital audio input terminal of this unit can only detect the following linear PCM signals' 32/44.1/48/88.2/96 kHz – statement not explicitly split by input; applied to coax too (sibling SA-C600 manual lists coax to 192 kHz)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: 16/24 bit (generic digital-input statement)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: FTC 20 W + 20 W (20 Hz–20 kHz, THD+N 1.0 %, 8 Ω); 50 W + 50 W (1 kHz, THD 1.0 %, 4 Ω, 20 kHz LPF) – different test conditions per load (only ratings published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: load impedance 4–16 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: √(50 W·4 Ω) = 14.14 V / 0.65 V (rated LINE sensitivity, https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf) → 26.8 dB (assumes 650 mV is referenced to the 50 W/4 Ω rating; reference not stated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf: LINE 650 mV",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://eww.pavc.panasonic.co.jp/audiooi/technics/sa_c100/basic/sa_c100pp_tqbm0916-3_eng_fra_basic_s.pdf",
+    "https://technics.com/uk/products/premium-class/c100-series/sa-c100.html"
+  ],
+  "notes": "Premium Class C100 network CD receiver (JENO digital amp, LAPC; CD, FM, streaming). No bench measurements found – all rated (US/CA basic owner's manual). Ports: inputs.0 RCA LINE, inputs.1 PHONO (MM), inputs.2 optical, inputs.3 coax. No USB-B (only front USB-A for file playback, up to 384 kHz/DSD 11.2 MHz – not a digital_in port). Outputs: speaker, outputs.1 RCA SUBWOOFER OUT (no pre-out), outputs.2 φ3.5 mm headphone. Power: FTC 20 W/8 Ω (20 Hz–20 kHz) and 50 W/4 Ω (1 kHz) – different conditions, as published. Coax max rate 96 kHz from a generic manual statement (verify; SA-C600 coax goes to 192 kHz). Gain 26.8 dB derived assuming 650 mV ↔ 50 W/4 Ω (verify). Speaker Zout/DF, subwoofer-out data and all headphone output data not published."
+}

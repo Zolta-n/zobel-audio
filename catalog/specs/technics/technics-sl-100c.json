@@ -1,0 +1,58 @@
+{
+  "id": "technics-sl-100c",
+  "name": "SL-100C",
+  "category": "turntable",
+  "manufacturer": "Technics",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4.0,
+          "internalImpedanceOhm": 485,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 100
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://help.na.panasonic.com/wp-content/uploads/2024/11/SL100C_Specifications_US.pdf: 'comes preinstalled with an Audio-Technica AT-VM95C cartridge'; accessories 'Head shell, Cartridge(Audio-Technica AT-VM95C)'; https://audio-technica.com/AT-VM95C: AT-VM95C dual moving magnet (MM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://audio-technica.com/AT-VM95C: AT-VM95C 'Output voltage 4.0 mV (1 kHz, 5 cm/sec.)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://audio-technica.com/AT-VM95C: 'DC resistance 485 ohms' stored (coil impedance '3.3 k ohms (1 kHz)', inductance '550 mH (1 kHz)') – DC resistance used for consistency with Ortofon/NAD records",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://audio-technica.com/AT-VM95C: 'Recommended load impedance 47,000 ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://audio-technica.com/AT-VM95C: 'Recommended load capacitance 100 to 200 pF' – lower bound stored",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://help.na.panasonic.com/wp-content/uploads/2024/11/SL100C_Specifications_US.pdf",
+    "https://audio-technica.com/AT-VM95C"
+  ],
+  "notes": "Direct-drive turntable, phono-only output (US spec: 'Audio Output PHONO (Pin Jack) x 1', earth terminal; no built-in phono EQ, so no line_out). Factory-fitted Audio-Technica AT-VM95C (MM, conical) per Technics US spec sheet and accessory list. phono_out = AT-VM95C maker data (audio-technica.com): 4.0 mV @1 kHz 5 cm/s, 47 kΩ, 100–200 pF (lower bound stored), DC resistance 485 Ω stored as internalImpedanceOhm (coil impedance 3.3 kΩ @1 kHz, 550 mH – verify which the engine expects). Technics itself publishes no cartridge electrical data. Rated only; no bench measurement found. W&F 0.025% WRMS, 33/45/78 rpm, 230 mm arm."
+}

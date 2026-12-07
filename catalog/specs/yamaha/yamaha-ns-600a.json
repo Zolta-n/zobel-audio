@@ -1,0 +1,51 @@
+{
+  "id": "yamaha-ns-600a",
+  "name": "NS-600A",
+  "category": "speaker",
+  "manufacturer": "Yamaha",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.9,
+          "sensitivityDb_2_83V_1m": 85.5,
+          "powerHandlingW": 40
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Yamaha NS-600A product sheet via dealer https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('6 ohms (Minimum 3.9 ohms)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('Minimum 3.9 ohms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf ('85.5 dB/2.83 V/1 m') – published at 2.83 V, no conversion",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.stassen.nl/images/NPB_NS600A_fin.pdf (nominal input power 40 W, maximum 120 W); nominal rating stored",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stassen.nl/images/NPB_NS600A_fin.pdf",
+    "https://vn.yamaha.com/files/download/other_assets/6/2164576/web_VFZ4750_NS-800A_NS-600A_om_TG_12multi_A0.pdf"
+  ],
+  "notes": "Compact 2-way bass-reflex standmount (13 cm Zylon woofer, 3 cm dome tweeter), XO 2.6 kHz, 47 Hz–65 kHz (−10 dB). All values rated from Yamaha's product sheet (dealer-hosted PDF): 6 Ω nominal, 3.9 Ω min, 85.5 dB/2.83 V/1 m, 40 W nominal / 120 W max. Single source – Yamaha official spec page (es.yamaha.com) did not render; owner's manual PDF listed but not read. No bench measurements found."
+}
