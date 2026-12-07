@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-07 16:45 (Asia/Shanghai) – batch 38, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (klipsch-la-scala-al6, rebellion, rf-7-iii, rp-8203f, rp-6203f, rp-6103m, rp-5103m, r-800f, r-600f, r-50m, r-40m; schiit-asgard-x, jotunheim-3, mimir); needs_review: 1 (klipsch-klipschorn-80th-anniversary – 2-way driven only via included outboard DSP crossover, needs 4 amp channels; single speaker_load would mis-model it). Measured: RF-7 III (HFN lab min Z 3.5 Ω, 93.6 dB mean); rest rated/derived. Klipsch queue done; Schiit continues at schiit-aegir-2.
+- For the checker / owner: all Klipsch in-room/half-space sensitivities stored rated/verify (RP III launch figures 92–98 dB, siblings bench 6–8 dB lower); R-800F/R-600F/R-50M/R-40M min Z unpublished (null); RP III specs from retailer copies only (klipsch.com/spec PDFs blocked), RP-8203F/RP-5103M marked "preliminary"; RF-7 III HFN Mean vs IEC column choice; Schiit I/O counts inferred from photos (schiit.com/products blocked, manual PDF no text), 4.4 mm stored as trs balanced, Jotunheim 3 input sensitivity + pre-out Zout null; Mimir levels stored USB-powered 3.0/1.5 V (4.0/2.0 V if LO adapter is in the box).
+- Checked: 15 (all batch-35 Yamaha + Technics): 13 checked – 2 fixed (technics-su-r1000 speaker Zout 0.09 → 0.024 Ω from SoundStage! DF 334, pre-out Zout 706 → 728 Ω, headphone gain 33.1 dB added; technics-sa-c100 coax 96 → 192 kHz per full manual), 11 OK (SL-G700M2 headphone 110 mW confirmed – "110 mV" is a typo; SA-C600/SA-C100 manual 650 mV/31 kΩ confirmed vs US-template 200 mV/22 kΩ); 2 needs_review (yamaha-ns-600a min Z 3.6 vs 3.9 Ω, 3.6 stored; technics-sl-g700m2 SoundStage!/Stereophile bench values not re-openable). Batch-37 PMC/Harbeth/Klipsch records remain to be checked.
+- Owner ideas: a modelling rule for speakers with mandatory outboard active crossovers (Klipschorn 80th); Yamaha power handling = "nominal input" vs max – pick one; a 4.4 mm connector enum.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept).
+- Validator: 0 errors, 129 warnings (550 files; new: su-r1000 measured gains 46.5/33.1 dB).
+
 ## 2026-12-07 12:54 (Asia/Shanghai) – batch 37, run by hand
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (pmc-bb5-se; harbeth-p3esr-xd2, c7es-3-xd2, monitor-30-3-xd2, super-hl5plus-xd2, monitor-40-5-xd2; klipsch-rp-600m-ii, rp-8000f-ii, heresy-iv, cornwall-iv, forte-iv, rp-5000f-ii, rp-500m-ii, rp-6000f-ii, klipschorn-ak7); needs_review: 0. Measured: Heresy IV (HFN sensitivity + min Z), RP-8000F II (Audioholics/Erin's), RP-600M II/Forte IV/RP-5000F II/RP-500M II/RP-6000F II (Erin's via spinorama); rest rated/derived. Klipsch continues at klipsch-la-scala-al6 (1091 todo rows left).
