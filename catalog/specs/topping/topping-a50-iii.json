@@ -1,0 +1,180 @@
+{
+  "id": "topping-a50-iii",
+  "name": "A50 III",
+  "category": "headphone_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 2500,
+          "inputSensitivityVrms": 1.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 2000,
+          "inputSensitivityVrms": 1.9
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 7.42,
+          "maxCurrentMa": 366.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2150
+            },
+            {
+              "ohm": 32,
+              "mw": 1400
+            },
+            {
+              "ohm": 300,
+              "mw": 190
+            },
+            {
+              "ohm": 600,
+              "mw": 100
+            }
+          ],
+          "gainDb": 11.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 14.85,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 2700
+            },
+            {
+              "ohm": 300,
+              "mw": 760
+            },
+            {
+              "ohm": 600,
+              "mw": 395
+            }
+          ],
+          "gainDb": 17.9
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (RCA input impedance 10 kΩ low / 2.5 kΩ medium / 2.5 kΩ high gain; high stored) – single source, unusually low and differs from the 2 kΩ balanced figure",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (RCA in: 13 / 8.0 / 1.9 Vrms L/M/H; high stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://headphones.com/products/topping-a50-iii-headphone-amplifier (input impedance 2 kΩ at all gains, balanced-in spec block); same in https://apos.audio/products/topping-a50-iii-desktop-headphone-amp and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (balanced inputs 2.0 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://headphones.com/products/topping-a50-iii-headphone-amplifier (9.2 / 8 / 1.9 Vrms L/M/H; high stored); same in https://apos.audio/products/topping-a50-iii-desktop-headphone-amp and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (6.35 mm Zout <0.1 Ω, upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: 21 Vpp / (2·√2) = 7.42 Vrms from rated 6.35 mm max output 21 Vpp (all gains) https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html; 21 Vpp also in https://headphones.com/products/topping-a50-iii-headphone-amplifier and https://apos.audio/products/topping-a50-iii-desktop-headphone-amp; cross-check √(0.19 W × 300 Ω) = 7.55 V",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(2.15 W / 16 Ω) = 366.6 mA from rated 2150 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (6.35 mm: 2150 mW/16, 1400/32, 190/300, 100 mW/600 Ω, THD+N<0.1%); 2150 mW/16 Ω also in https://www.headfonia.com/topping-d50-iii-a50-iii-review/2/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (6.35 mm: 2150 mW/16, 1400/32, 190/300, 100 mW/600 Ω, THD+N<0.1%); 1400 mW/32 Ω and 2150 mW/16 Ω also in https://www.headfonia.com/topping-d50-iii-a50-iii-review/2/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (RCA in → 6.35 mm: -12.0 / 0 / 11.9 dB; bal in → 6.35 mm: -12 / 0 / 11.7 dB; high RCA-in value stored); 11.7 dB bal-in also in https://headphones.com/products/topping-a50-iii-headphone-amplifier and https://apos.audio/products/topping-a50-iii-desktop-headphone-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (4.4 mm Zout <0.2 Ω, upper bound stored); <0.2 Ω also in https://headphones.com/products/topping-a50-iii-headphone-amplifier and https://apos.audio/products/topping-a50-iii-desktop-headphone-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: 42 Vpp / (2·√2) = 14.85 Vrms from rated 4.4 mm max output 42 Vpp (medium/high gain; 18 Vpp low) https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html; cross-check √(0.76 W × 300 Ω) = 15.1 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.5 W / 16 Ω) = 467.7 mA from rated 3500 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (4.4 mm: 3500 mW/16, 2700/32, 760/300, 395 mW/600 Ω, THD+N<0.1%); 3500 mW/16 Ω also in https://www.headfonia.com/topping-d50-iii-a50-iii-review/2/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (4.4 mm: 3500 mW/16, 2700/32, 760/300, 395 mW/600 Ω, THD+N<0.1%); 2700 mW/32 Ω, 3500 mW/16 Ω and 395 mW/600 Ω also in https://www.headfonia.com/topping-d50-iii-a50-iii-review/2/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html (RCA or bal in → 4.4 mm: -6.0 / 6.0 / 17.9 dB L/M/H; high stored)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-a50-iii-black-p-19016.html",
+    "https://headphones.com/products/topping-a50-iii-headphone-amplifier",
+    "https://apos.audio/products/topping-a50-iii-desktop-headphone-amp",
+    "https://www.headfonia.com/topping-d50-iii-a50-iii-review/2/",
+    "https://audioreview.frieve.com/products/en/topping-a50iii/"
+  ],
+  "notes": "NFCA headphone amp, 3 gains, no preamp output (12 V trigger out only). Inputs: RCA + balanced 6.35 mm TRS; outputs: 6.35 mm SE + 4.4 mm balanced. Rated values from the Topping spec table via audiophonics (full per-jack table), headphones.com/apos (balanced-in/6.35 mm block) and headfonia (per-jack power). No bench measurement found (frieve says no ASR review of A50 III exists). headphones.com/apos list '3500 mW x2 @32 Ω' – contradicts their own 21 Vpp max (= 1.7 W/32 Ω); the per-jack table (3500 mW/16 Ω on 4.4 mm) is used. Max output: 6.35 mm 21 Vpp all gains; 4.4 mm 18/42/42 Vpp L/M/H. Input impedance: balanced 2 kΩ (all gains); RCA 10 kΩ low / 2.5 kΩ med+high per audiophonics only – verify. No 64 Ω power rating. SNR 141–144 dB, THD+N <0.00006%."
+}

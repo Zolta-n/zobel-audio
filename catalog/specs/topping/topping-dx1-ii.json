@@ -1,0 +1,311 @@
+{
+  "id": "topping-dx1-ii",
+  "name": "DX1 II",
+  "category": "dac",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 5.1
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 4.17,
+          "maxCurrentMa": 223.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 800
+            },
+            {
+              "ohm": 32,
+              "mw": 510
+            },
+            {
+              "ohm": 64,
+              "mw": 260
+            },
+            {
+              "ohm": 300,
+              "mw": 58
+            },
+            {
+              "ohm": 600,
+              "mw": 29
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 8.31,
+          "maxCurrentMa": 213.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 730
+            },
+            {
+              "ohm": 32,
+              "mw": 1000
+            },
+            {
+              "ohm": 64,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 230
+            },
+            {
+              "ohm": 600,
+              "mw": 115
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 128,
+      "thdPlusNPct": 7e-05,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (USB up to 32-bit/384 kHz PCM, DSD256); https://linsoul.com/products/topping-dx1-ii (USB PCM 32/384, DSD256 (DoP)); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://linsoul.com/products/topping-dx1-ii ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)'); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (optical 24/192 PCM, DSD64 DoP); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (USB up to 32-bit/384 kHz PCM, DSD256); https://linsoul.com/products/topping-dx1-ii (USB PCM 32/384, DSD256 (DoP)); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://linsoul.com/products/topping-dx1-ii ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)'); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (optical 24/192 PCM, DSD64 DoP); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (USB up to 32-bit/384 kHz PCM, DSD256); https://linsoul.com/products/topping-dx1-ii (USB PCM 32/384, DSD256 (DoP)); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://linsoul.com/products/topping-dx1-ii ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)'); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (optical 24/192 PCM, DSD64 DoP); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (USB up to 32-bit/384 kHz PCM, DSD256); https://linsoul.com/products/topping-dx1-ii (USB PCM 32/384, DSD256 (DoP)); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://linsoul.com/products/topping-dx1-ii ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)'); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (optical 24/192 PCM, DSD64 DoP); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.formats": {
+      "source": "https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)' – I/O read as applying to the optical output too); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html lists optical out without rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)' – I/O read as applying to the optical output too); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html lists optical out without rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)' – I/O read as applying to the optical output too); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html lists optical out without rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier ('Optical I/O: PCM up to 24-bit/192kHz, DSD64 (DoP)' – I/O read as applying to the optical output too); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html lists optical out without rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (RCA line out Zout 50 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (RCA line out 2.4 Vrms @ 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm line out Zout 100 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm line out 5.1 Vrms @ 0 dBFS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm Zout ≤1 Ω, upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: √(0.058 W × 300 Ω) = 4.17 Vrms (= √(0.029 × 600)); matches Topping's high-gain '12.4 dB' read as dBV at 0 dBFS (4.17 V); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm: ~800 mW/16, 510/32, 260/64, 58/300, 29 mW/600 Ω; 'gain' −1.6/12.4 dB)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.8 W / 16 Ω) = 223.6 mA from rated ~800 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm: ~800 mW/16, 510/32, 260/64, 58/300, 29 mW/600 Ω; 'gain' −1.6/12.4 dB); 800 mW/16 Ω also in https://linsoul.com/products/topping-dx1-ii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm: ~800 mW/16, 510/32, 260/64, 58/300, 29 mW/600 Ω; 'gain' −1.6/12.4 dB); 800 mW @16 Ω (THD+N<1%) also in https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm Zout ≤2 Ω, upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: √(0.23 W × 300 Ω) = 8.31 Vrms (= √(0.115 × 600)); matches '18.4 dB' read as dBV at 0 dBFS (8.32 V); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm: ~730 mW/16, 1000/32, 1000/64, 230/300, 115 mW/600 Ω; 'gain' 4.4/18.4 dB)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = √(0.73 W / 16 Ω) = 213.6 mA from rated ~730 mW @ 16 Ω (larger than √(1 W/32 Ω) = 176.8 mA); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm: ~730 mW/16, 1000/32, 1000/64, 230/300, 115 mW/600 Ω; 'gain' 4.4/18.4 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm: ~730 mW/16, 1000/32, 1000/64, 230/300, 115 mW/600 Ω; 'gain' 4.4/18.4 dB); 1000 mW @32 Ω (THD+N<1%) also in https://linsoul.com/products/topping-dx1-ii and https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm line out SNR/DNR 128 dB; RCA 125 dB); https://linsoul.com/products/topping-dx1-ii (SNR 128 dB DAC line out balanced); https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (DR 128 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm line out THD+N 0.00007% @1 kHz A-wt; RCA 0.00009%); https://linsoul.com/products/topping-dx1-ii (<0.00007% balanced line out)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html; https://linsoul.com/products/topping-dx1-ii; https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier (ESS ES9039Q2M, XMOS XU316 USB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html",
+    "https://linsoul.com/products/topping-dx1-ii",
+    "https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier"
+  ],
+  "notes": "Compact USB-C-powered (5 V) DAC/headphone amp, single ES9039Q2M, XMOS XU316. Ports: USB-C (inputs.0), optical in (inputs.1), optical out (outputs.0), RCA line out 2.4 Vrms/50 Ω (outputs.1), 4.4 mm balanced line out 5.1 Vrms/100 Ω (outputs.2, trs balanced), 3.5 mm SE headphone (outputs.3), 4.4 mm balanced headphone (outputs.4). Rated (audiophonics full Topping table; linsoul/addictedtoaudio summary agrees on 800 mW/16 Ω SE, 1000 mW/32 Ω BAL, 128 dB, <0.00007%). Topping 'gain' SE −1.6/12.4 dB, BAL 4.4/18.4 dB are output level at 0 dBFS in dBV (12.4 dBV = 4.17 V = √(58 mW×300 Ω)) → gainDb left out; maxVrms at high gain. Power figures marked '~' by audiophonics. Optical out rate taken from 'Optical I/O' wording (status verify). 3.5 mm TRRS mic input (24/192, UAC1/UAC2 switchable) and 10-band PEQ not modelled. No measurements found (no ASR/Stereophile review located)."
+}

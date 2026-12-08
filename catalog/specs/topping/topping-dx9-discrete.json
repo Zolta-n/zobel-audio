@@ -1,0 +1,483 @@
+{
+  "id": "topping-dx9-discrete",
+  "name": "DX9 Discrete",
+  "category": "dac",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 5.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 16.97,
+          "maxCurrentMa": 790.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 10000
+            },
+            {
+              "ohm": 32,
+              "mw": 7080
+            },
+            {
+              "ohm": 64,
+              "mw": 4250
+            },
+            {
+              "ohm": 300,
+              "mw": 1060
+            },
+            {
+              "ohm": 600,
+              "mw": 540
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 16.97,
+          "maxCurrentMa": 790.6,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 10000
+            },
+            {
+              "ohm": 32,
+              "mw": 7080
+            },
+            {
+              "ohm": 64,
+              "mw": 4250
+            },
+            {
+              "ohm": 300,
+              "mw": 1060
+            },
+            {
+              "ohm": 600,
+              "mw": 540
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 8.49,
+          "maxCurrentMa": 454.1,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3300
+            },
+            {
+              "ohm": 32,
+              "mw": 2120
+            },
+            {
+              "ohm": 64,
+              "mw": 1190
+            },
+            {
+              "ohm": 300,
+              "mw": 270
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 131,
+      "thdPlusNPct": 6e-05,
+      "chipset": "Topping PSRM discrete DAC (16-element 1-bit PSRM modulator + R2R ladder hybrid)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (USB XMOS XU-316: PCM 768 kHz/32 bit, DSD512); same in https://bloomaudio.com/products/topping-dx9-discrete (PCM up to 768 kHz/32 bit, DSD512) and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (USB XMOS XU-316: PCM 768 kHz/32 bit, DSD512); same in https://bloomaudio.com/products/topping-dx9-discrete (PCM up to 768 kHz/32 bit, DSD512) and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (USB XMOS XU-316: PCM 768 kHz/32 bit, DSD512); same in https://bloomaudio.com/products/topping-dx9-discrete (PCM up to 768 kHz/32 bit, DSD512) and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (USB XMOS XU-316: PCM 768 kHz/32 bit, DSD512); same in https://bloomaudio.com/products/topping-dx9-discrete (PCM up to 768 kHz/32 bit, DSD512) and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (IIS: up to 768 kHz PCM and DSD512) – single explicit source; https://bloomaudio.com/products/topping-dx9-discrete lists IIS among inputs with PCM 768/32, DSD512 overall",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (IIS: up to 768 kHz PCM and DSD512) – single explicit source; https://bloomaudio.com/products/topping-dx9-discrete lists IIS among inputs with PCM 768/32, DSD512 overall",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (IIS: up to 768 kHz PCM and DSD512) – single explicit source; https://bloomaudio.com/products/topping-dx9-discrete lists IIS among inputs with PCM 768/32, DSD512 overall",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (IIS: up to 768 kHz PCM and DSD512) – single explicit source; https://bloomaudio.com/products/topping-dx9-discrete lists IIS among inputs with PCM 768/32, DSD512 overall (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (inputs OPT1/OPT2/COAX1/COAX2/AES); PCM assumed only by S/PDIF/AES nature; apos/manuals.plus claim AK4118 receiver handles 'up to 768 kHz PCM and DSD512' for coax/opt/AES – not plausible for AK4118/Toslink, so rate and bit depth left null https://apos.audio/products/topping-dx9-discrete-dac-amp",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (inputs OPT1/OPT2/COAX1/COAX2/AES); PCM assumed only by S/PDIF/AES nature; apos/manuals.plus claim AK4118 receiver handles 'up to 768 kHz PCM and DSD512' for coax/opt/AES – not plausible for AK4118/Toslink, so rate and bit depth left null https://apos.audio/products/topping-dx9-discrete-dac-amp",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (inputs OPT1/OPT2/COAX1/COAX2/AES); PCM assumed only by S/PDIF/AES nature; apos/manuals.plus claim AK4118 receiver handles 'up to 768 kHz PCM and DSD512' for coax/opt/AES – not plausible for AK4118/Toslink, so rate and bit depth left null https://apos.audio/products/topping-dx9-discrete-dac-amp",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (inputs OPT1/OPT2/COAX1/COAX2/AES); PCM assumed only by S/PDIF/AES nature; apos/manuals.plus claim AK4118 receiver handles 'up to 768 kHz PCM and DSD512' for coax/opt/AES – not plausible for AK4118/Toslink, so rate and bit depth left null https://apos.audio/products/topping-dx9-discrete-dac-amp",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.formats": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (inputs OPT1/OPT2/COAX1/COAX2/AES); PCM assumed only by S/PDIF/AES nature; apos/manuals.plus claim AK4118 receiver handles 'up to 768 kHz PCM and DSD512' for coax/opt/AES – not plausible for AK4118/Toslink, so rate and bit depth left null https://apos.audio/products/topping-dx9-discrete-dac-amp",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated; inputs listed in https://bloomaudio.com/products/topping-dx9-discrete",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated; inputs listed in https://bloomaudio.com/products/topping-dx9-discrete",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (XLR output impedance 100 Ω); same in https://apos.audio/products/topping-dx9-discrete-dac-amp and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (XLR output level 5.2 Vrms @ 0 dBFS, DAC mode); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; apos rounds to 5 Vrms https://apos.audio/products/topping-dx9-discrete-dac-amp. Preamp mode reaches 15 Vpp low / 48 Vpp (16.97 Vrms) high gain – not stored (category dac = 0 dBFS level)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (RCA output impedance 50 Ω); same in https://apos.audio/products/topping-dx9-discrete-dac-amp and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (RCA output level 2.5 Vrms @ 0 dBFS); same in https://apos.audio/products/topping-dx9-discrete-dac-amp and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html. Preamp mode 15 Vpp low / 24 Vpp (8.49 Vrms) high gain – not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (headphone Zout <0.1 Ω, upper bound stored); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: 48 Vpp / (2·√2) = 16.97 Vrms from rated balanced max output 48 Vpp (high gain) https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; 48 Vpp also in https://apos.audio/products/topping-dx9-discrete-dac-amp (pre-amp); note √(0.54 W × 600 Ω) = 18.0 V at the 1%-THD power rating – Vpp figure used",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(10 W / 16 Ω) = 790.6 mA from rated balanced 10000 mW @ 16 Ω (THD+N<1%); https://bloomaudio.com/products/topping-dx9-discrete (balanced (4.4 mm + XLR4): 10000 mW/16, 7080/32, 4250/64, 1060/300, 540 mW/600 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.powerMw": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (balanced (4.4 mm + XLR4): 10000 mW/16, 7080/32, 4250/64, 1060/300, 540 mW/600 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; 7080 mW/32 Ω also in https://apos.audio/products/topping-dx9-discrete-dac-amp, https://petertyson.co.uk/topping-dx9-black, https://manuals.plus/asin/B0FX8FJQYW",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (headphone Zout <0.1 Ω, upper bound stored); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: 48 Vpp / (2·√2) = 16.97 Vrms from rated balanced max output 48 Vpp (high gain) https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; 48 Vpp also in https://apos.audio/products/topping-dx9-discrete-dac-amp (pre-amp); note √(0.54 W × 600 Ω) = 18.0 V at the 1%-THD power rating – Vpp figure used",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(10 W / 16 Ω) = 790.6 mA from rated balanced 10000 mW @ 16 Ω (THD+N<1%); https://bloomaudio.com/products/topping-dx9-discrete (balanced (4.4 mm + XLR4): 10000 mW/16, 7080/32, 4250/64, 1060/300, 540 mW/600 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.powerMw": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (balanced (4.4 mm + XLR4): 10000 mW/16, 7080/32, 4250/64, 1060/300, 540 mW/600 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; 7080 mW/32 Ω also in https://apos.audio/products/topping-dx9-discrete-dac-amp, https://petertyson.co.uk/topping-dx9-black, https://manuals.plus/asin/B0FX8FJQYW",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-dx9-discrete-dac-amp (headphone Zout <0.1 Ω, upper bound stored); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxVrms": {
+      "source": "derived: 24 Vpp / (2·√2) = 8.49 Vrms from rated SE max output 24 Vpp (high gain) https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html; note √(0.27 W × 300 Ω) = 9.0 V at the 1%-THD rating – Vpp figure used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.3 W / 16 Ω) = 454.1 mA from rated SE 3300 mW @ 16 Ω (THD+N<1%); https://bloomaudio.com/products/topping-dx9-discrete (6.35 mm SE: 3300 mW/16, 2120/32, 1190/64, 270 mW/300 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.powerMw": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (6.35 mm SE: 3300 mW/16, 2120/32, 1190/64, 270 mW/300 Ω, THD+N<1%); same in https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (dynamic range 131 dB XLR / 128 dB RCA, A-wt); 131 dB also in https://bloomaudio.com/products/topping-dx9-discrete, https://apos.audio/products/topping-dx9-discrete-dac-amp, https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://petertyson.co.uk/topping-dx9-black (THD+N @1 kHz A-wt <0.00006% XLR / <0.00007% RCA; XLR stored); same in https://apos.audio/products/topping-dx9-discrete-dac-amp and https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://bloomaudio.com/products/topping-dx9-discrete (16-Element PSRM, AK4118 receiver, XMOS XU-316); https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html (hybrid 1-bit PSRM + R2R ladder)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.audiophonics.fr/en/dac-with-volume/topping-dx9-discrete-black-p-21212.html",
+    "https://apos.audio/products/topping-dx9-discrete-dac-amp",
+    "https://bloomaudio.com/products/topping-dx9-discrete",
+    "https://petertyson.co.uk/topping-dx9-black",
+    "https://manuals.plus/asin/B0FX8FJQYW"
+  ],
+  "notes": "Flagship DAC/headphone amp/preamp with Topping's discrete PSRM (1-bit + R2R hybrid) converter. Inputs: USB, 2× coax, 2× optical, AES, I2S (HDMI) each modelled; Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive) not modelled. No analogue input listed. Rated values (audiophonics, apos, Bloom, Peter Tyson spec table agree); no bench review found/fetchable. Line out XLR 5.2 Vrms/100 Ω, RCA 2.5 Vrms/50 Ω at 0 dBFS (DAC mode stored); preamp high gain 48 Vpp XLR / 24 Vpp RCA. Headphone: balanced (4.4 mm + XLR4) 10 W/16 Ω … 540 mW/600 Ω, SE 3.3 W/16 Ω … 270 mW/300 Ω at THD+N<1%; Zout <0.1 Ω. Topping 'gain' figures (12.5/18.5 dB SE, 12.5/24.5 dB BAL) are output level at 0 dBFS in dBV (24 Vpp = 18.6 dBV) → gainDb omitted. Coax/opt/AES rate+bit depth null: sellers claim 768 kHz/DSD512 via AK4118, implausible – verify with manual."
+}

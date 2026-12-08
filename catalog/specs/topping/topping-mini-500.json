@@ -1,0 +1,117 @@
+{
+  "id": "topping-mini-500",
+  "name": "Mini 500",
+  "category": "power_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 1000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 6800,
+          "inputSensitivityVrms": 4.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 120
+            },
+            {
+              "ohm": 4,
+              "watts": 220
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 25.7,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (SE input impedance 1.0 kΩ); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html – unusually low for RCA, possibly a Topping typo for 10 kΩ",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (SE 2.0 Vrms); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (BAL input impedance 6.8 kΩ); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (BAL 4.0 Vrms); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (stereo 120 W ×2 @8 Ω, 220 W ×2 @4 Ω THD+N<1%; 150/250 W @<10%); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html; https://www.linsoul.com/products/topping-mini-500 lists the <10% figures",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (stereo load 4–8 Ω; mono 2–8 Ω); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (gain SE 25.7 dB / BAL 19.8 dB; SE = highest stored); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier (SE 2.0 Vrms, matching stored SE gain); same in https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html – inconsistent with gain/power, see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/products/topping-mini-500-fully-balanced-desktop-power-amplifier",
+    "https://www.audiophonics.fr/en/integrated-amplifiers/topping-mini-500-black-p-22617.html",
+    "https://www.linsoul.com/products/topping-mini-500"
+  ],
+  "notes": "Compact class D stereo/mono-bridgeable power amp (native BTL), 53 V external adapter, analogue volume pot with rear BYPASS (fixed max gain), 12 V trigger in; no remote, no digital/Bluetooth. Topping calls it a power amp (audiophonics files it as integrated) – modelled as power_amp per devices.csv. Inputs: RCA (inputs.0), XLR/6.35 mm TRS combo balanced (inputs.1, modelled XLR). Stereo mode stored: 120 W ×2 @8 Ω, 220 W ×2 @4 Ω (THD+N<1%), 150/250 W @10%; mono: 120/240/450 W @8/4/2 Ω (<1%), min 2 Ω. Output 92 Vpp @8 Ω / 85 Vpp @4 Ω. Gain SE 25.7 / BAL 19.8 dB (SE stored). CHECKER: rated sensitivity looks inconsistent – 2.0 V × 10^(25.7/20) = 38.6 V (≈186 W/8 Ω) vs 120 W = 31 V and 92 Vpp = 32.5 V; true full-power sensitivity is ≈1.6–1.7 V SE / ≈3.3 V BAL. SE input Z 1.0 kΩ (both sources) looks like a possible typo. NOT FOUND: output impedance/damping factor. No bench review found. THD+N 0.0004–0.0006% @5 W; SNR 126 dB BAL / 123 dB SE."
+}

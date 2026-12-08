@@ -1,0 +1,194 @@
+{
+  "id": "topping-l50",
+  "name": "L50",
+  "category": "headphone_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.7
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 13.08,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 2800
+            },
+            {
+              "ohm": 64,
+              "mw": 2000
+            },
+            {
+              "ohm": 300,
+              "mw": 540
+            },
+            {
+              "ohm": 600,
+              "mw": 290
+            }
+          ],
+          "gainDb": 13.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 13.08,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 3500
+            },
+            {
+              "ohm": 32,
+              "mw": 2800
+            },
+            {
+              "ohm": 64,
+              "mw": 2000
+            },
+            {
+              "ohm": 300,
+              "mw": 540
+            },
+            {
+              "ohm": 600,
+              "mw": 290
+            }
+          ],
+          "gainDb": 13.9
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (SE in: 60 / 12 / 2.7 Vrms L/M/H; high stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (BAL in: 12.7 / 12 / 2.7 Vrms L/M/H; high stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (Zout <0.1 Ω SE and balanced, upper bound stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp, https://www.linsoul.com/products/topping-l50, https://techpowerup.com/review/topping-e50-dac-l50-amplifier-stack/5.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: 37 Vpp / (2·√2) = 13.08 Vrms from rated max output 37 Vpp at high gain https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html; same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50; cross-check √(0.29 W × 600 Ω) = 13.19 V",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.5 W / 16 Ω) = 467.7 mA from rated 3500 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (3500 mW/16, 2800/32, 2000/64, 540/300, 290 mW/600 Ω, THD+N<0.1%); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp, https://www.linsoul.com/products/topping-l50",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (3500 mW/16, 2800/32, 2000/64, 540/300, 290 mW/600 Ω, THD+N<0.1%); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50; 6.35 mm assumed to share the table (TechPowerUp: XLR uses same circuitry and power)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (SE in: -14.3 / -0.1 / 13.9 dB; BAL in: -14.5 / -0.3 / 13.7 dB; high SE-in stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (Zout <0.1 Ω SE and balanced, upper bound stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp, https://www.linsoul.com/products/topping-l50, https://techpowerup.com/review/topping-e50-dac-l50-amplifier-stack/5.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: 37 Vpp / (2·√2) = 13.08 Vrms from rated max output 37 Vpp at high gain https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html; same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50; cross-check √(0.29 W × 600 Ω) = 13.19 V",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.5 W / 16 Ω) = 467.7 mA from rated 3500 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (3500 mW/16, 2800/32, 2000/64, 540/300, 290 mW/600 Ω, THD+N<0.1%); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp, https://www.linsoul.com/products/topping-l50",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (3500 mW/16, 2800/32, 2000/64, 540/300, 290 mW/600 Ω, THD+N<0.1%); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50; 4-pin XLR (SE-wired) assumed to share the table (TechPowerUp: XLR uses same circuitry and power)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html (SE in: -14.3 / -0.1 / 13.9 dB; BAL in: -14.5 / -0.3 / 13.7 dB; high SE-in stored); same in https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp and https://www.linsoul.com/products/topping-l50",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-l50-balanced-headphone-amplifier-nfca-silver-p-15590.html",
+    "https://apos.audio/collections/headphone-amps-preamps/products/topping-l50-headphone-amp",
+    "https://www.linsoul.com/products/topping-l50",
+    "https://techpowerup.com/review/topping-e50-dac-l50-amplifier-stack/5.html",
+    "https://audioreview.frieve.com/products/en/topping-l50/"
+  ],
+  "notes": "NFCA headphone amp, 3 gains (high stored). Inputs: RCA + balanced 6.35 mm TRS. Outputs: 6.35 mm SE and 4-pin XLR headphone; the XLR4 is driven by the same single-ended circuit ('not a balanced connector' per TechPowerUp) → balanced=false, same specs. RCA and TRS line outs are passive pass-through only when the unit is OFF (no gain stage, specs = upstream source) → not modelled as line_out ports. Rated values from the Topping spec via audiophonics, apos, linsoul (agree). ASR reviewed the L50 (frieve summary: SINAD 125 dB, 3500 mW/16 Ω, 540 mW/300 Ω, Zout <0.1 Ω) but ASR not fetchable – no measured values stored; checker should add. Gain SE -14.3/-0.1/13.9 dB, BAL -14.5/-0.3/13.7 dB; max 37 Vpp high gain. Input impedance not published → null. SNR 145 dB SE / 140 dB BAL."
+}

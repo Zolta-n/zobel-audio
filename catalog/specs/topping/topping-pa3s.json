@@ -1,0 +1,116 @@
+{
+  "id": "topping-pa3s",
+  "name": "PA3s",
+  "category": "power_amp",
+  "manufacturer": "Topping",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.75
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 37
+            },
+            {
+              "ohm": 4,
+              "watts": 65
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 25.2,
+          "inputSensitivityVrms": 0.92
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier (input sensitivity SE 0.92 Vrms / BAL 1.75 Vrms); same in https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html; https://linsoul.com/products/topping-pa3s prints SE as '-96dB' (garbled)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier (BAL 1.75 Vrms); same in https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html and https://linsoul.com/products/topping-pa3s",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier (37 W ×2 @8 Ω, 65 W ×2 @4 Ω THD+N<1%; 45/80 W @<10%); same in https://linsoul.com/products/topping-pa3s; https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html (65 W/4 Ω, 8 Ω row garbled as '37W @4Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier ('Adapter impedance 4-8Ω' = suitable speaker load); same in https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html and https://linsoul.com/products/topping-pa3s",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier (gain SE 25.2 dB / BAL 19.5 dB; SE = highest stored); same in https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html and https://linsoul.com/products/topping-pa3s; cross-check 0.92 V × 10^(25.2/20) = 16.7 V ≈ √(37 W × 8 Ω) = 17.2 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier (SE 0.92 Vrms, matching stored SE gain); same in https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/collections/our-products/products/topping-pa3s-fully-balanced-class-d-amplifier",
+    "https://www.audiophonics.fr/en/integrated-amplifier/topping-pa3s-amplifier-class-d-balanced-2x-ma12070-2x65w-4-ohm-black-p-15658.html",
+    "https://linsoul.com/products/topping-pa3s",
+    "https://audioreview.frieve.com/products/en/topping-pa3s/"
+  ],
+  "notes": "Stereo class D power amp, 2× Infineon MA12070 (Merus), 26 V DC adapter, front-panel volume knob, input selector. Inputs: RCA (inputs.0) and 6.35 mm TRS balanced (inputs.1). Rated 37 W ×2 @8 Ω / 65 W ×2 @4 Ω (THD+N<1%), 45/80 W @10%; output level 48 Vpp @8 Ω / 46 Vpp @4 Ω; load 4–8 Ω. Gain SE 25.2 dB / BAL 19.5 dB (SE stored; sens 0.92 / 1.75 Vrms). THD+N <0.004–0.005% @5 W; SNR 107 dB SE / 112 dB BAL. NOT FOUND: input impedance, output impedance/damping factor (no published figure; parts-express/scan/linsoul silent). ASR measured it (thread 27079, per frieve aggregator) but ASR not reachable – checker should add measured Zout/power/Zin if accessible. Topping manual PDF (manuals.plus B09GXC7MLG) failed to load."
+}
