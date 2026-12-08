@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 16:45 (Asia/Shanghai) – batch 44, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (beyerdynamic-dt-700-pro-x, dt-900-pro-x, dt-270-pro, dt-275-pro, dt-30-ie, dt-70-ie, dt-71-ie, dt-72-ie, dt-73-ie; wiim-amp, amp-pro, amp-ultra, vibelink-amp, ultra, pro-plus); needs_review: 0. Measured: WiiM Amp (HFN via Henley PDF + Stereophile: 64/125 W, gain 20.5 dB, Zin 6.25 kΩ, Zout 0.1 Ω), Amp Ultra (Erin power 100/200 W, THD+N), Pro Plus (HFN line out 1.97 V/10 Ω, S/N 109.2 dB); rest rated. Beyerdynamic queue done; WiiM continues at wiim-pro (1174 todo rows left).
+- For the checker / owner: DT 275 Pro 105 dB/mW @1 kHz (beyer page/GC/LDLC) vs Thomann "96 dB" – sheet 1942 unreachable; DT 70/72/73 IE manual dB/V figures 2 dB below the dB/mW figures (dB/mW stored); WiiM "Line In 2 Vrms" stored as maxInputVrms (not sensitivity); streaming amps have digital volume → gainDb null except measured WiiM Amp; Amp Ultra DF 282 (wiimhome) vs 94 (Erin) → Zout verify; Vibelink min load 3 vs 2.67 Ω, RCA-in power 60/120 W in notes; WiiM Ultra line/sub-out levels retailer-only, phono MC 59 dB in notes only; HDMI ARC/USB/Wi-Fi/BT not modelled.
+- Checked: 15 (batch-42 Topping l70 … b100 + DT 770 Pro 32/80/250, batch-43 DT 770 Pro X): 14 checked – 1 fixed (topping-dx1-ii HP maxVrms SE 4.17 → 4.07 V, BAL 8.31 → 8.13 V from published Vpp), DT 770 Pro sheet 865 (01.23) added as source (96 dB still unreferenced → dB/mW verify), 13 OK; 1 needs_review (topping-mini-500: SE Zin 1.0 kΩ and 2.0 V sens vs 25.7 dB gain/120 W ~2 dB gap unresolvable). No new bench data for Topping. Batch-43 beyerdynamic records (dt-990-pro-80 … dt-990-edition-600) remain to be checked.
+- Owner ideas: earlier open items unchanged (AES balanced rule, validator 600 Ω soft max, 4.4 mm/BNC enums); add HDMI ARC / USB-audio connector enums for streaming amps; rule for digital-volume amps (no fixed gain).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Blocked: ASR, soundstagenetwork.com, toppingaudio.com, audio.com.pl; api.beyerdynamic.de via curl 403 and WebFetch only for URLs surfaced by search (sheets 1561/1894/1937/1942 unreachable); hifinews.com lab pages (Henley reprint PDFs used).
+- Validator: 0 errors, 146 warnings (640 files; no new warnings).
+
 ## 2026-12-08 12:44 (Asia/Shanghai) – batch 43, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 beyerdynamic (dt-770-pro-x, dt-990-pro-80/250, dt-990-pro-x, dt-1990-pro-mkii, dt-1770-pro-mkii, dt-880-pro-250, dt-880-edition-32/250/600, t1-3rd-gen, t5-3rd-gen, dt-990-edition-32/250/600); needs_review: 0. Measured (Reference Audio Analyzer): DT 990 Pro 250 (267.6 Ω band avg, 93.4 dB/mW), DT 880 Pro 250 (253.1 Ω, 95.6 dB/mW), DT 990 Edition 600 (659 Ω band avg, 98.0 dB/mW); rest rated. Beyerdynamic continues at beyerdynamic-dt-700-pro-x (1001 todo rows left).
