@@ -122,7 +122,7 @@
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://schiit.com/products/gunnr FAQ: use as DAC at low gain, volume fully up – 'Use the supplied wall adapter to get 2V out' via the back-panel line out. Line out is variable (follows volume/gain); 2 V = DAC-mode level, not the absolute max (high gain may be higher)",
+      "source": "https://schiit.com/products/gunnr FAQ: use as DAC at low gain, volume fully up – 'Use the supplied wall adapter to get 2V out' via the back-panel line out. Line out is variable (follows volume/gain); 2 V = DAC-mode level, not the absolute max (high gain may be higher); manual https://schiit.com/public/upload/PDF/gunnr manual 1_2.pdf calls this jack the 'Preamp output' (variable, 1/8\" TRS) – 2 V is the DAC-mode level at Low gain/full volume, not an absolute max",
       "confidence": "rated",
       "status": "verify"
     },
@@ -133,9 +133,9 @@
       "corroborated": true
     },
     "outputs.1.maxVrms": {
-      "source": "https://schiit.com/products/gunnr ('Negative has maximum output of 0.67V RMS, Low… 2V RMS, high has maximum output of 8.5VRMS') – high gain, wall adapter; USB power -10 dB",
+      "source": "https://schiit.com/products/gunnr ('Negative has maximum output of 0.67V RMS, Low… 2V RMS, high has maximum output of 8.5VRMS') – high gain, wall adapter; USB power -10 dB – re-confirmed on schiit.com/products/gunnr 2026-12-08",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.1.maxCurrentMa": {
       "source": "derived: I = sqrt(P/R) = sqrt(2 W / 16 Ω) = 353.6 mA from rated 2000 mW @ 16 Ω; https://schiit.com/products/gunnr",
@@ -167,7 +167,8 @@
     "https://addictedtoaudio.com.au/collections/dacs/products/schiit-audio-gunnr-gaming-headphone-amplifier-dac",
     "https://www.extremehifi.com/product/schiit-gunnr-307t",
     "https://www.schiit.com/about/news/game-ender-gunnr",
-    "https://www.ecoustics.com/products/schiit-gunnr/"
+    "https://www.ecoustics.com/products/schiit-gunnr/",
+    "https://schiit.com/public/upload/PDF/gunnr manual 1_2.pdf"
   ],
-  "notes": "Gaming DAC/amp, $219 (schiit.com; launch $229 incl. 'Linear Override' wall adapter, -$15 without). Ratings assume wall adapter; on USB power alone max output drops 10 dB. Gain Negative/Low/High = max 0.67/2/8.5 Vrms (no dB figure published; gainDb omitted). PORT DOUBTS (no explicit jack sizes on any page): headphone jack = 'Neutrik headphone jack', stored as 1/4\" trs because a 1/4\"-to-1/8\" adapter is bundled (addictedtoaudio inclusions); line out stored as one 1/8\" trs SE because Schiit says to use a '1/8\" to dual RCA or dual XLR cable' – checker confirm from rear-panel photo. Line out max stored 2 V (FAQ DAC-mode level, verify). Stereo mic input (manual gain) not modelled (no engine domain). Rated THD <0.0004% 20–20k @2 V (THD only → thdPlusNPct empty), IMD <0.0006%, crosstalk >75 dB, FR ±0.2 dB. Output stage OPA1656 ×4/ch; I/V LM4562. Width/Presence 'soundstage' DSP-free controls, bypassable. Schiit mentions an APx555 report but no URL/text available; no ASR/Stereophile measurements found."
+  "notes": "Gaming DAC/amp, $219 (schiit.com; launch $229 incl. 'Linear Override' wall adapter, -$15 without). Ratings assume wall adapter; on USB power alone max output drops 10 dB. Gain Negative/Low/High = max 0.67/2/8.5 Vrms (no dB figure published; gainDb omitted). PORT DOUBTS (no explicit jack sizes on any page): headphone jack = 'Neutrik headphone jack', stored as 1/4\" trs because a 1/4\"-to-1/8\" adapter is bundled (addictedtoaudio inclusions); line out stored as one 1/8\" trs SE because Schiit says to use a '1/8\" to dual RCA or dual XLR cable' – checker confirm from rear-panel photo. Line out max stored 2 V (FAQ DAC-mode level, verify). Stereo mic input (manual gain) not modelled (no engine domain). Rated THD <0.0004% 20–20k @2 V (THD only → thdPlusNPct empty), IMD <0.0006%, crosstalk >75 dB, FR ±0.2 dB. Output stage OPA1656 ×4/ch; I/V LM4562. Width/Presence 'soundstage' DSP-free controls, bypassable. Schiit mentions an APx555 report but no URL/text available; no ASR/Stereophile measurements found. CHECK b42 (2026-12-08): all values re-confirmed on schiit.com/products/gunnr. Manual 1.2 confirms line out = 1/8\" TRS 'Preamp output' (connector settled) and suggests a 1/4\" headphone jack ('may also need a 1/4\" to 1/8\" adapter'). Schiit 'APx Report_ Gunnr.pdf' exists but returned no text; no independent measurements found."
 }

@@ -323,9 +323,10 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://addictedtoaudio.com.au/products/topping-dx5-ii-dac-headphone-amplifier (line out DNR A-wt 132 dB XLR / 128 dB RCA, USB @96 kHz); https://cdn.shopify.com/s/files/1/0153/8863/files/Headphone-zone-Topping-dx5II-user-manual.pdf (values ~128–132 dB, table garbled in text)",
+      "source": "https://addictedtoaudio.com.au/products/topping-dx5-ii-dac-headphone-amplifier (line out DNR A-wt 132 dB XLR / 128 dB RCA, USB @96 kHz); https://cdn.shopify.com/s/files/1/0153/8863/files/Headphone-zone-Topping-dx5II-user-manual.pdf (line out dynamic range A-wt 128 dB RCA / 132 dB XLR)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "dac.thdPlusNPct": {
       "source": "https://addictedtoaudio.com.au/products/topping-dx5-ii-dac-headphone-amplifier (line out THD+N <0.00006% XLR / <0.00008% RCA @1 kHz A-wt; upper bound stored); https://www.linsoul.com/products/topping-dx5-ii (<0.00006% summary)",
@@ -347,5 +348,5 @@
     "https://www.linsoul.com/products/topping-dx5-ii",
     "https://www.audiosciencereview.com/forum/index.php?threads%2Ftopping-dx5-ii.60996%2F="
   ],
-  "notes": "DAC/headphone amp/preamp, dual ES9039Q2M. Rated values from the Topping user manual (Headphone Zone PDF) + addictedtoaudio/linsoul copies. ASR has a DX5 II thread (60996) but ASR not reachable from this session – no measured values used. Line out XLR 5.0 Vrms/100 Ω, RCA 2.5 Vrms/50 Ω, DNR 132/128 dB. Headphone: 6.35 mm SE (outputs.2), 4.4 mm (outputs.3, trs balanced) and 4-pin XLR (outputs.4) share the balanced table (7.6 W/16, 6.4 W/32, 990 mW/300, 490 mW/600; THD+N<1% rating). Topping's 'gain' figures (SE 8.6/18.7 dB, BAL 14.6/24.7 dB) are output level at 0 dBFS in dBV, not voltage gain → gainDb left out; low gain 7.2 Vpp SE / 15 Vpp BAL. Bluetooth receiver (LDAC, aptX Adaptive/HD, AAC, SBC) – no port enum, not modelled. Linsoul lists headphone Zout as 50 Ω (line-out figure, ignored)."
+  "notes": "DAC/headphone amp/preamp, dual ES9039Q2M. Rated values from the Topping user manual (Headphone Zone PDF) + addictedtoaudio/linsoul copies. ASR has a DX5 II thread (60996) but ASR not reachable from this session – no measured values used. Line out XLR 5.0 Vrms/100 Ω, RCA 2.5 Vrms/50 Ω, DNR 132/128 dB. Headphone: 6.35 mm SE (outputs.2), 4.4 mm (outputs.3, trs balanced) and 4-pin XLR (outputs.4) share the balanced table (7.6 W/16, 6.4 W/32, 990 mW/300, 490 mW/600; THD+N<1% rating). Topping's 'gain' figures (SE 8.6/18.7 dB, BAL 14.6/24.7 dB) are output level at 0 dBFS in dBV, not voltage gain → gainDb left out; low gain 7.2 Vpp SE / 15 Vpp BAL. Bluetooth receiver (LDAC, aptX Adaptive/HD, AAC, SBC) – no port enum, not modelled. Linsoul lists headphone Zout as 50 Ω (line-out figure, ignored). | Check b42: all values re-confirmed against the Topping manual PDF and addictedtoaudio (line out 5.0/2.5 Vrms, 100/50 Ω, DR 132/128 dB, power tables, 24.2/48.0 Vpp, <0.1 Ω). Vpp→Vrms and √(P/R) maths OK. Coax/opt '16–32 bit' is as printed in the manual (kept verify). No bench figures found (ASR blocked; hometheaterhifi/TechRadar have none)."
 }

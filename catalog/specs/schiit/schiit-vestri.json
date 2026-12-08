@@ -27,7 +27,7 @@
         "specs": {
           "kind": "headphone_out",
           "outputImpedanceOhm": 0.5,
-          "maxVrms": 3.46,
+          "maxVrms": 3.09,
           "maxCurrentMa": 79.1,
           "powerMw": [
             {
@@ -93,8 +93,8 @@
       "corroborated": true
     },
     "outputs.0.maxVrms": {
-      "source": "derived: Vrms = sqrt(0.04 W × 300 Ω) = 3.46 V from rated 40 mW @ 300 Ω SE; consistent with THD test level '3V RMS SE' on https://www.schiit.com/products/vestri",
-      "confidence": "derived",
+      "source": "Schiit APx555 report for Vestri (dated 2026-05-08, 300 Ω load) as quoted by https://audiomatome.com/en/reviews/schiit-vestri/: max output SE 3.086/3.089 Vrms (Ch1/Ch2). PDF https://www.schiit.com/public/upload/PDF/Schiit APx Test Suite_ Vestri.pdf not text-readable. Replaces earlier derived 3.46 V (sqrt(40 mW × 300 Ω) from rated power)",
+      "confidence": "measured",
       "status": "verify"
     },
     "outputs.0.maxCurrentMa": {
@@ -115,9 +115,10 @@
       "corroborated": true
     },
     "outputs.1.maxVrms": {
-      "source": "derived: Vrms = sqrt(0.12 W × 300 Ω) = 6.0 V from rated 120 mW @ 300 Ω balanced; matches THD test level '6V RMS balanced' on https://www.schiit.com/products/vestri",
+      "source": "derived: Vrms = sqrt(0.12 W × 300 Ω) = 6.0 V from rated 120 mW @ 300 Ω balanced; matches THD test level '6V RMS balanced' on https://www.schiit.com/products/vestri; Schiit APx555 report (via https://audiomatome.com/en/reviews/schiit-vestri/) measured 6.156/6.147 Vrms balanced into 300 Ω – corroborates (stored value kept, slightly conservative)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.1.maxCurrentMa": {
       "source": "derived: I = sqrt(0.4 W / 32 Ω) = 111.8 mA from rated 400 mW @ 32 Ω balanced; https://www.schiit.com/products/vestri",
@@ -146,7 +147,8 @@
   "sources": [
     "https://www.schiit.com/products/vestri",
     "https://www.ecoustics.com/products/schiit-vestri-dongle-dac/",
-    "https://www.gearpatrol.com/audio/schiit-audio-vestri/"
+    "https://www.gearpatrol.com/audio/schiit-audio-vestri/",
+    "https://audiomatome.com/en/reviews/schiit-vestri/"
   ],
-  "notes": "USB-C dongle DAC/amp, $99, bus-powered (0.9 W typ). USB-C input (Unison USB, 32/192 PCM; DSD not mentioned); outputs 1/8\" (3.5 mm) SE and 4.4 mm balanced (no 4.4 mm enum → trs + balanced, as Asgard X/Magni 6 precedent). Power: SE 200/150/40 mW @32/50/300 Ω; balanced 400/320/120 mW. Output impedance '<0.5 Ω' given once – applied to both jacks (verify). maxVrms/maxCurrent derived from power and consistent with Schiit's THD test levels (3 V SE / 6 V bal). No gain figure. Rated THD <0.0002% @3 V SE / 6 V bal (THD only → thdPlusNPct empty), IMD <0.0003%, crosstalk >80 dB, FR ±0.05 dB, SNR >118 dB A-wt ref 2 V (stored as dynamic range, verify). Schiit APx Test Suite PDF (https://www.schiit.com/public/upload/PDF/Schiit APx Test Suite_ Vestri.pdf) exists but returned no text and download was blocked; no ASR/Stereophile measurements found."
+  "notes": "USB-C dongle DAC/amp, $99, bus-powered (0.9 W typ). USB-C input (Unison USB, 32/192 PCM; DSD not mentioned); outputs 1/8\" (3.5 mm) SE and 4.4 mm balanced (no 4.4 mm enum → trs + balanced, as Asgard X/Magni 6 precedent). Power: SE 200/150/40 mW @32/50/300 Ω; balanced 400/320/120 mW. Output impedance '<0.5 Ω' given once – applied to both jacks (verify). maxVrms/maxCurrent derived from power and consistent with Schiit's THD test levels (3 V SE / 6 V bal). No gain figure. Rated THD <0.0002% @3 V SE / 6 V bal (THD only → thdPlusNPct empty), IMD <0.0003%, crosstalk >80 dB, FR ±0.05 dB, SNR >118 dB A-wt ref 2 V (stored as dynamic range, verify). Schiit APx Test Suite PDF (https://www.schiit.com/public/upload/PDF/Schiit APx Test Suite_ Vestri.pdf) exists but returned no text and download was blocked; no ASR/Stereophile measurements found. CHECK b42 (2026-12-08): FIXED SE maxVrms 3.46 V (derived from 40 mW/300 Ω) → 3.09 V per Schiit's own APx555 report (3.086/3.089 Vrms SE @300 Ω, quoted by audiomatome; PDF unreadable here) – implies ~32 mW @300 Ω vs rated 40 mW. Balanced 6.0 V corroborated (APx 6.15 V). APx also: THD+N bal 1 kHz −1 dBFS 0.000244–0.000268%, SNR unweighted ~122.8 dB (not stored: secondary source). Other specs re-confirmed on schiit.com/products/vestri."
 }

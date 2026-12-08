@@ -13,7 +13,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
-          "inputCapacitancePf": null,
+          "inputCapacitancePf": 50,
           "gainDb": 40
         }
       },
@@ -37,7 +37,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
-          "inputCapacitancePf": null,
+          "inputCapacitancePf": 50,
           "gainDb": 40
         }
       },
@@ -169,22 +169,22 @@
       "source": "https://www.schiit.com/products/skoll-f (MM/MC selectable; one port per cartridge type on the same physical XLR input)",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.schiit.com/products/skoll-f (capacitive loading 50/100/150/200 pF selectable; 50 pF = lowest setting; FAQ: typical MM setup '47k ohms with 50pF'); https://addictedtoaudio.com.au/products/schiit-audio-skoll-mm-mc-phono-preamplifier; https://www.hifiverse.io/components/vinyl/phonostages/skoll-f",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.schiit.com/products/skoll-f (capacitive loading 50/100/150/200 pF selectable; 50 pF = lowest setting; FAQ: typical MM setup '47k ohms with 50pF'); https://addictedtoaudio.com.au/products/schiit-audio-skoll-mm-mc-phono-preamplifier; https://www.hifiverse.io/components/vinyl/phonostages/skoll-f",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
   "missing_fields": [
     {
       "portType": "inputs",
-      "index": 0,
-      "field": "inputCapacitancePf"
-    },
-    {
-      "portType": "inputs",
       "index": 1,
-      "field": "inputCapacitancePf"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
       "field": "inputCapacitancePf"
     },
     {
@@ -198,5 +198,5 @@
     "https://addictedtoaudio.com.au/products/schiit-audio-skoll-mm-mc-phono-preamplifier",
     "https://www.hifiverse.io/components/vinyl/phonostages/skoll-f"
   ],
-  "notes": "Balanced, fully discrete zero-feedback MM/MC phono with remote; Forkbeard optional ($399/$429). Gain 40/50/60/70 dB (40 stored MM, 60 stored MC). Loading 10/50/100/150 Ω or 47k, caps 50/100/150/200 pF (no base input capacitance published → null). Max out 20 V bal / 10 V SE, Zout 10 Ω (one figure). Rated THD <0.006% @40 dB, SNR >102 dB A @40 dB. Inputs: page says two relay-switched turntable inputs, SE and balanced; hifiverse lists 1 balanced + 1 SE → modelled as 1 RCA + 1 XLR input, each with MM and MC port (count/connector inferred, verify). SE output connector assumed RCA (not named in text). 15 Hz LF filter on XLR outs only. No bench measurements found."
+  "notes": "Balanced, fully discrete zero-feedback MM/MC phono with remote; Forkbeard optional ($399/$429). Gain 40/50/60/70 dB (40 stored MM, 60 stored MC). Loading 10/50/100/150 Ω or 47k, caps 50/100/150/200 pF (no base input capacitance published; check b42: 50 pF lowest selectable load stored, matches FAQ typical MM setup 47k/50 pF – verify). Max out 20 V bal / 10 V SE, Zout 10 Ω (one figure). Rated THD <0.006% @40 dB, SNR >102 dB A @40 dB. Inputs: page says two relay-switched turntable inputs, SE and balanced; hifiverse lists 1 balanced + 1 SE → modelled as 1 RCA + 1 XLR input, each with MM and MC port (count/connector inferred, verify). SE output connector assumed RCA (not named in text). 15 Hz LF filter on XLR outs only. No bench measurements found. Check b42: all values re-confirmed on schiit.com, addictedtoaudio, hifiverse; no bench measurements found. Check b42 (orchestrator): MC input capacitance reverted to null – no MC default published, lowest-setting pick is not a sourced value; MM 50 pF kept per Schiit FAQ typical MM setup (verify)."
 }

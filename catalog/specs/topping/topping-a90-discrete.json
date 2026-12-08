@@ -159,14 +159,16 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://headphonezone.in/products/topping-a90-discrete (preamp output impedance 20 Ω SE / 40 Ω balanced); audiophonics table lists 20 Ω for all modes but its text says 40 Ω balanced https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "source": "https://headphonezone.in/products/topping-a90-discrete (preamp output impedance 20 Ω SE / 40 Ω BAL); same 40 Ω XLR in https://soundnews.net/amplifiers/headphone-amps/topping-a90-discrete-review-forging-ahead/, https://linsoul.com/products/topping-a90-discrete (20 Ω SE / 40 Ω balanced) and the marketing text of https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black; audiophonics' preamp table '20 Ω' row is labelled load impedance",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "derived: 49 Vpp / (2·√2) = 17.32 Vrms from rated balanced preamp max output 49 Vpp https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html (headphonezone says ~25 Vpp for both – conflict; 49 Vpp consistent with 500 mW/600 Ω balanced = 17.3 Vrms) https://headphonezone.in/products/topping-a90-discrete",
+      "source": "derived: 49 Vpp / (2·√2) = 17.32 Vrms from rated balanced preamp output level 49 Vpp – https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html (preamp table: 25 Vpp SE-out / 49 Vpp BAL-out); same split 25/49 Vpp in https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black and https://amp.apos.audio/blogs/news/topping-a90-vs-topping-a90d-comparison-chart; https://soundnews.net/amplifiers/headphone-amps/topping-a90-discrete-review-forging-ahead/ (preamp 'up to 49Vpp'). Cross-check from Topping's own gain table: 3.0 Vrms high-gain sensitivity × 10^(15.3/20) = 17.5 Vrms ≈ 49.5 Vpp. Check b42: headphonezone's '25 Vpp' for all four preamp combos contradicts its own gain/sensitivity rows → copy error, conflict settled at 49 Vpp",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://headphonezone.in/products/topping-a90-discrete (preamp Zout 20 Ω SE); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
@@ -175,9 +177,10 @@
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "derived: 25 Vpp / (2·√2) = 8.84 Vrms from rated SE preamp output 25 Vpp https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; same 25 Vpp in https://headphonezone.in/products/topping-a90-discrete",
+      "source": "derived: 25 Vpp / (2·√2) = 8.84 Vrms from rated SE preamp output 25 Vpp https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; same 25 Vpp in https://headphonezone.in/products/topping-a90-discrete; also https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black and https://amp.apos.audio/blogs/news/topping-a90-vs-topping-a90d-comparison-chart (25 Vpp SE)",
       "confidence": "derived",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.outputImpedanceOhm": {
       "source": "https://headphonezone.in/products/topping-a90-discrete (headphone Zout <0.2 Ω balanced, upper bound stored); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
@@ -186,9 +189,10 @@
       "corroborated": true
     },
     "outputs.2.maxVrms": {
-      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; Check b42: equals rated BAL output level 49 Vpp / (2·√2) = 17.32 Vrms (https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html, https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black, https://amp.apos.audio/blogs/news/topping-a90-vs-topping-a90d-comparison-chart)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.maxCurrentMa": {
       "source": "derived: I = √(P/R) = √(9.8 W / 16 Ω) = 782.6 mA from rated balanced 9800 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
@@ -214,9 +218,10 @@
       "corroborated": true
     },
     "outputs.3.maxVrms": {
-      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "source": "derived: Vrms = √(P·R) = √(0.5 W × 600 Ω) = 17.32 V from rated balanced 500 mW @ 600 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; Check b42: equals rated BAL output level 49 Vpp / (2·√2) = 17.32 Vrms (https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html, https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black, https://amp.apos.audio/blogs/news/topping-a90-vs-topping-a90d-comparison-chart)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.maxCurrentMa": {
       "source": "derived: I = √(P/R) = √(9.8 W / 16 Ω) = 782.6 mA from rated balanced 9800 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (balanced 4-pin XLR and 4.4 mm: 9800 mW/16, 6700/32, 4000/64, 1000/300, 500 mW/600 Ω, THD+N<0.1%); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
@@ -242,9 +247,9 @@
       "corroborated": true
     },
     "outputs.4.maxVrms": {
-      "source": "derived: Vrms = √(P·R) = √(0.25 W × 300 Ω) = 8.66 V from rated SE 250 mW @ 300 Ω (≈ 25 Vpp preamp max); https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
+      "source": "derived: Vrms = √(P·R) = √(0.25 W × 300 Ω) = 8.66 V from rated SE 250 mW @ 300 Ω (≈ 25 Vpp preamp max); https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html; Check b42: rated SE output level 25 Vpp = 8.84 Vrms (https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html, https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black) – the lower power-derived 8.66 V kept (conservative, 2% apart)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.4.maxCurrentMa": {
       "source": "derived: I = √(P/R) = √(3.3 W / 16 Ω) = 454.1 mA from rated SE 3300 mW @ 16 Ω; https://headphonezone.in/products/topping-a90-discrete (6.35 mm SE: 3300 mW/16, 2000/32, 1100/64, 250 mW/300 Ω); same in https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
@@ -280,7 +285,10 @@
     "https://headphonezone.in/products/topping-a90-discrete",
     "https://www.audiophonics.fr/en/sedentary-headphone-amplifier/topping-a90-discrete-discrete-balanced-headphone-amplifier-preamplifier-black-p-16594.html",
     "https://manuals.plus/m/366ada6a9a17a6fc1fea39d2216ad88e16377551ceb286d551b8170591999520",
-    "https://www.audiosciencereview.com/forum/index.php?threads/topping-a90-discrete-review-headphone-amp-preamp.35114/"
+    "https://www.audiosciencereview.com/forum/index.php?threads/topping-a90-discrete-review-headphone-amp-preamp.35114/",
+    "https://soundnews.net/amplifiers/headphone-amps/topping-a90-discrete-review-forging-ahead/",
+    "https://petertyson.co.uk/topping-a90d-balanced-headphone-amplifier-black",
+    "https://amp.apos.audio/blogs/news/topping-a90-vs-topping-a90d-comparison-chart"
   ],
-  "notes": "Fully discrete (NFCA modules) balanced headphone amp/preamp, 2 gain settings, relay volume. Values rated from Topping spec table via headphonezone + audiophonics (agree on power, Zout, gain). ASR review exists (thread 35114) but ASR was not reachable from this session – measured values NOT used; checker should pull SINAD/power from it. Ports: XLR + RCA in; XLR + RCA preamp out; 4-pin XLR, 4.4 mm (trs balanced) and 6.35 mm SE headphone. Balanced power table assumed to apply to both XLR4 and 4.4 mm (headphonezone says so). Input impedance not published on the retailer copies; manuals.plus 'A90 Discrete' manual lists 10 kΩ XLR / 20 kΩ RCA but its power/gain table (3 gains, 7 W/32 Ω) does not match the A90D → left null. Preamp max: 25 Vpp SE / 49 Vpp BAL (audiophonics; headphonezone ~25 Vpp both – conflict, verify). Rated SNR 141 dB SE/SE, 138 dB BAL/BAL; THD+N <0.00008%."
+  "notes": "Fully discrete (NFCA modules) balanced headphone amp/preamp, 2 gain settings, relay volume. Values rated from Topping spec table via headphonezone + audiophonics (agree on power, Zout, gain). ASR review exists (thread 35114) but ASR was not reachable from this session – measured values NOT used; checker should pull SINAD/power from it. Ports: XLR + RCA in; XLR + RCA preamp out; 4-pin XLR, 4.4 mm (trs balanced) and 6.35 mm SE headphone. Balanced power table assumed to apply to both XLR4 and 4.4 mm (headphonezone says so). Input impedance not published on the retailer copies; manuals.plus 'A90 Discrete' manual lists 10 kΩ XLR / 20 kΩ RCA but its power/gain table (3 gains, 7 W/32 Ω) does not match the A90D → left null. Preamp max: 25 Vpp SE / 49 Vpp BAL (audiophonics; headphonezone ~25 Vpp both – conflict, verify). Rated SNR 141 dB SE/SE, 138 dB BAL/BAL; THD+N <0.00008%. | Check b42: power/Zout/gain re-confirmed on headphonezone, audiophonics, scan.co.uk, petertyson. Preamp max settled: 25 Vpp SE / 49 Vpp BAL (audiophonics, petertyson, apos chart, soundnews; matches 3.0 Vrms × 15.3 dB) – headphonezone's 25 Vpp-for-all is a copy error. Preamp Zout 40 Ω BAL corroborated (soundnews, linsoul). Input Z still unpublished for the A90D. No ASR figures reachable (ASR blocked; no exact figures quoted elsewhere)."
 }

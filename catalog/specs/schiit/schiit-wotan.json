@@ -59,7 +59,7 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: sqrt(200 W × 8 Ω) = 40 V; 40 V / gain 20 (feedback on) = 2.0 V (Schiit: 'input sensitivity = 40 V / gain'); https://schiit.com/products/wotan",
+      "source": "derived: sqrt(200 W × 8 Ω) = 40 V; 40 V / gain 20 (feedback on) = 2.0 V (Schiit: 'input sensitivity = 40 V / gain'); https://schiit.com/products/wotan – Schiit page itself states 'Input sensitivity: 40V/20 with feedback, or 40V/40 with no feedback'",
       "confidence": "derived",
       "status": "filled"
     },
@@ -91,13 +91,13 @@
       "status": "verify"
     },
     "outputs.0.gainDb": {
-      "source": "derived: 20·log10(20) = 26.0 dB from rated 'Gain: 20 (26dB) feedback on, 40 (32dB) feedback off' – feedback-on stored; https://schiit.com/products/wotan; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan (also lists '40 dBu' typo)",
+      "source": "derived: 20·log10(20) = 26.0 dB from rated 'Gain: 20 (26dB) feedback on, 40 (32dB) feedback off' – feedback-on stored; https://schiit.com/products/wotan; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan (also lists '40 dBu' typo); Schiit APx report https://www.schiit.com/public/upload/PDF/APx Test--Wotan.pdf: 110 mV in → 2.242/2.244 V out into 8 Ω feedback on (20.4×, 26.2 dB); feedback off 4.728 V (32.7 dB)",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "derived: 40 V / 20 = 2.0 V (feedback on; 1.0 V feedback off); https://schiit.com/products/wotan",
+      "source": "derived: 40 V / 20 = 2.0 V (feedback on; 1.0 V feedback off); https://schiit.com/products/wotan – Schiit page itself states 'Input sensitivity: 40V/20 with feedback, or 40V/40 with no feedback'",
       "confidence": "derived",
       "status": "filled"
     }
@@ -106,7 +106,8 @@
   "sources": [
     "https://schiit.com/products/wotan",
     "https://www.schiit.com/public/upload/PDF/wotan%20manual%201_1.pdf",
-    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan"
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/wotan",
+    "https://www.schiit.com/public/upload/PDF/APx Test--Wotan.pdf"
   ],
-  "notes": "Flagship stereo dual-mono Class AB power amp (Nexus differential), switchable global feedback; Forkbeard optional ($1,949 without/$2,049 with, same electrical specs). Rated 200 W/8 Ω, 400 W/4 Ω per ch; no 2 Ω rating; not bridgeable (manual). Feedback-on mode stored: gain 20× (26.0 dB), Zout 0.16 Ω from DF >50 (upper bound); feedback-off: gain 40× (32 dB), DF >30 → 0.27 Ω. Inputs: manual says 'two stereo inputs', RCA or XLR, front-panel select – modelled as 1 RCA + 1 XLR pair (counts from manual text, not photos); 47 kΩ rated as one figure for both. Rated THD <0.02% @200 W/8 Ω (FB on), IMD <0.03% CCIR, SNR >124 dB A, crosstalk >90 dB, FR ±0.03 dB 20–20k. No bench measurements (ASR/Stereophile/SoundStage) found."
+  "notes": "Flagship stereo dual-mono Class AB power amp (Nexus differential), switchable global feedback; Forkbeard optional ($1,949 without/$2,049 with, same electrical specs). Rated 200 W/8 Ω, 400 W/4 Ω per ch; no 2 Ω rating; not bridgeable (manual). Feedback-on mode stored: gain 20× (26.0 dB), Zout 0.16 Ω from DF >50 (upper bound); feedback-off: gain 40× (32 dB), DF >30 → 0.27 Ω. Inputs: manual says 'two stereo inputs', RCA or XLR, front-panel select – modelled as 1 RCA + 1 XLR pair (counts from manual text, not photos); 47 kΩ rated as one figure for both. Rated THD <0.02% @200 W/8 Ω (FB on), IMD <0.03% CCIR, SNR >124 dB A, crosstalk >90 dB, FR ±0.03 dB 20–20k. No bench measurements (ASR/Stereophile/SoundStage) found. CHECK b42 (2026-12-08): all values re-confirmed on schiit.com/products/wotan and hifiverse. Schiit's own APx report corroborates gain (26.2 dB FB on / 32.7 dB FB off @8 Ω); it gives no max power or output impedance. Measured SNR A-wt ~120 dB FB on (1 V gen) vs rated >124. No independent bench tests found."
 }
