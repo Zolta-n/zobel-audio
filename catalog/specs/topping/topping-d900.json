@@ -100,13 +100,13 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 100,
-          "maxOutputVrms": 13.0
+          "maxOutputVrms": 13
         }
       }
     ],
     "dac": {
       "dynamicRangeDb": 131,
-      "thdPlusNPct": 5.5e-05,
+      "thdPlusNPct": 0.000055,
       "intrinsicJitterPs": 8,
       "chipset": "Discrete 1-bit PSRM (no DAC chip)"
     }
@@ -278,5 +278,5 @@
     "https://www.whathifi.com/hi-fi/dacs/topping-audio-d900",
     "https://www.stereoindex.com/dac/topping-d900-flagship-discrete-psrm-dac-preamplifier/"
   ],
-  "notes": "Flagship DAC/preamp, fully discrete 1-bit PSRM. Rated from the Topping D900 manual (manuals.plus copy, model TP335 v1.0) + apos/audiophonics. Measured by Hi-Fi News (lab report): XLR line max 5.1 Vrms (rated 5.2), Zout 101–93 Ω (rated 100), A-wt S/N 117.4 dB, THD 0.00004% @1 kHz 0 dBFS, 0.00015% @−30 dBFS, jitter 5–8 ps, FR −0.26 dB @20 kHz. dynamicRangeDb kept at rated 131 dB because HFN's 117.4 dB S/N is a different metric (checker: decide). Outputs: XLR only – XLR Line Out (outputs.0, 4.2/5.2 Vrms) and XLR PRE variable (outputs.1, 10.5/13.0 Vrms); What Hi-Fi confirms no RCA. stereoindex lists RCA 2.6/6.5 V and Zout 200 Ω – contradicts manual, ignored. Inputs: USB-B and USB-C (one usb port, identical specs), 2× coax, 2× optical (one port each type), AES, I2S (HDMI/LVDS). Coax/opt/AES DSD64 DoP per manual only. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD/AAC/SBC, ≤96 kHz/24-bit) not modelled. Official toppingaudio.com and hifinews.com/content page not fetchable."
+  "notes": "Flagship DAC/preamp, fully discrete 1-bit PSRM. Rated from the Topping D900 manual (manuals.plus copy, model TP335 v1.0) + apos/audiophonics. Measured by Hi-Fi News (lab report): XLR line max 5.1 Vrms (rated 5.2), Zout 101–93 Ω (rated 100), A-wt S/N 117.4 dB, THD 0.00004% @1 kHz 0 dBFS, 0.00015% @−30 dBFS, jitter 5–8 ps, FR −0.26 dB @20 kHz. dynamicRangeDb kept at rated 131 dB because HFN's 117.4 dB S/N is a different metric (checker: decide). Outputs: XLR only – XLR Line Out (outputs.0, 4.2/5.2 Vrms) and XLR PRE variable (outputs.1, 10.5/13.0 Vrms); What Hi-Fi confirms no RCA. stereoindex lists RCA 2.6/6.5 V and Zout 200 Ω – contradicts manual, ignored. Inputs: USB-B and USB-C (one usb port, identical specs), 2× coax, 2× optical (one port each type), AES, I2S (HDMI/LVDS). Coax/opt/AES DSD64 DoP per manual only. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD/AAC/SBC, ≤96 kHz/24-bit) not modelled. Official toppingaudio.com and hifinews.com/content page not fetchable. Checker 2026-12-08: manual (manuals.plus) and Hi-Fi News lab report re-opened – all values and units confirmed (Line Out 4.2/5.2 Vrms, PRE 10.5/13.0 Vrms, 100 Ω both XLR, no RCA; HFN 5.1 Vrms / 101–93 Ω, jitter 8/6/5 ps). DR kept at rated 131 dB: HFN 117.4 dB A-wt S/N is HFN's own method (ref. 0 dBFS at its level), not comparable to AES17 DNR; THD 0.00004% is THD only, rated THD+N kept."
 }

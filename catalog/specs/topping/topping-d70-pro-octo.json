@@ -29,8 +29,8 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
         }
       },
       {
@@ -42,8 +42,8 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null,
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
           "galvanicIsolation": true
         }
       },
@@ -56,8 +56,8 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
         }
       }
     ],
@@ -85,7 +85,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 134,
-      "thdPlusNPct": 7e-05,
+      "thdPlusNPct": 0.00007,
       "chipset": "8× Cirrus Logic CS43198 (XMOS XU316 USB)"
     }
   },
@@ -175,40 +175,45 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://zococity.es/en/products/topping-d70-pro-octo (Coaxial, optical, AES: PCM up to 24-bit/192 kHz; no DSD listed); same in https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
-  "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "maxBitDepth"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "maxBitDepth"
-    },
-    {
-      "portType": "inputs",
-      "index": 3,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 3,
-      "field": "maxBitDepth"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://apos.audio/products/topping-d70pro-octo-dac",
     "https://linsoul.com/products/topping-d70-pro-octo",
@@ -216,7 +221,9 @@
     "https://addictedtoaudio.com.au/products/topping-d70-pro-octo-dac-2",
     "https://www.ecoustics.com/products/topping-d70-pro-octo-dac/",
     "https://www.newegg.com/p/0TP-0335-00G53",
-    "https://bloomaudio.com/products/topping-d70-pro-octo"
+    "https://bloomaudio.com/products/topping-d70-pro-octo",
+    "https://zococity.es/en/products/topping-d70-pro-octo",
+    "https://www.stereoindex.com/hifi/topping-d70-pro-octo-dac/"
   ],
-  "notes": "Fully balanced DAC/preamp with 8× CS43198. All values rated (Topping spec table via apos, linsoul, headphonezone, addictedtoaudio, newegg, ecoustics – agree); no independent bench review found (frieve aggregator lists only maker figures). Output level switchable 4V/5V mode: RCA 2.1/2.6 Vrms, XLR 4.2/5.2 Vrms (5V-mode stored; ecoustics alone lists XLR 5.0 V). Zout 50 Ω RCA / 100 Ω XLR. SNR = DNR 128 dB RCA / 134 dB XLR; THD+N <0.00008 % RCA / <0.00007 % XLR. Digital inputs USB-C, coax, optical, AES (headphonezone, bloomaudio); per-input sample rates for coax/optical/AES not published anywhere found → null. Bluetooth 5.1 receiver (LDAC/aptX Adaptive/HD/AAC/SBC) and 12V trigger not modelled. Has a volume-controlled preamp mode (gain not published). Official toppingaudio.com page not fetchable from this session."
+  "notes": "Fully balanced DAC/preamp with 8× CS43198. All values rated (Topping spec table via apos, linsoul, headphonezone, addictedtoaudio, newegg, ecoustics – agree); no independent bench review found (frieve aggregator lists only maker figures). Output level switchable 4V/5V mode: RCA 2.1/2.6 Vrms, XLR 4.2/5.2 Vrms (5V-mode stored; ecoustics alone lists XLR 5.0 V). Zout 50 Ω RCA / 100 Ω XLR. SNR = DNR 128 dB RCA / 134 dB XLR; THD+N <0.00008 % RCA / <0.00007 % XLR. Digital inputs USB (USB-B per zococity/stereoindex; collector had USB-C), coax, optical, AES (headphonezone, bloomaudio); coax/optical/AES PCM up to 24-bit/192 kHz (zococity, stereoindex; DoP not listed → formats pcm, verify). Bluetooth 5.1 receiver (LDAC/aptX Adaptive/HD/AAC/SBC) and 12V trigger not modelled. Has a volume-controlled preamp mode (gain not published). Official toppingaudio.com page not fetchable from this session. Checker 2026-12-08: coax/optical/AES maxSampleRateKhz/maxBitDepth null → 192 kHz / 24 bit (zococity + stereoindex spec lists, which also confirm 1× each of optical, USB-B, coax, AES in and 1× XLR + 1× RCA out); all other values re-confirmed (headphonezone, petertyson, ecoustics – its 5.0 Vrms XLR is a minority typo vs 5.2). No bench data found."
 }

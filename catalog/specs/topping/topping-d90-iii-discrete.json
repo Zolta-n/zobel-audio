@@ -27,10 +27,12 @@
         "specs": {
           "kind": "digital_in",
           "formats": [
-            "pcm"
+            "pcm",
+            "dsd"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
         }
       },
       {
@@ -40,11 +42,13 @@
         "specs": {
           "kind": "digital_in",
           "formats": [
-            "pcm"
+            "pcm",
+            "dsd"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null,
-          "galvanicIsolation": true
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true,
+          "dsdMaxRateMhz": 2.8
         }
       },
       {
@@ -54,10 +58,12 @@
         "specs": {
           "kind": "digital_in",
           "formats": [
-            "pcm"
+            "pcm",
+            "dsd"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
         }
       },
       {
@@ -100,7 +106,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 130,
-      "thdPlusNPct": 6e-05,
+      "thdPlusNPct": 0.00006,
       "chipset": "Discrete 1-bit PSRM, 16-phase per channel (no DAC chip)"
     }
   },
@@ -130,13 +136,13 @@
       "corroborated": true
     },
     "inputs.1.formats": {
-      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
-      "confidence": "inferred",
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
       "status": "verify"
     },
     "inputs.2.formats": {
-      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
-      "confidence": "inferred",
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
       "status": "verify"
     },
     "inputs.2.galvanicIsolation": {
@@ -145,8 +151,8 @@
       "status": "filled"
     },
     "inputs.3.formats": {
-      "source": "S/PDIF/AES carry PCM; input listed in https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html and https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac but no rate/DSD published – DoP support unknown",
-      "confidence": "inferred",
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
       "status": "verify"
     },
     "inputs.4.formats": {
@@ -214,46 +220,61 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.headphonezone.in/products/topping-d90-iii-discrete (Topping spec table: COAX/OPT/AES IN PCM 44.1–192 kHz/16–24 bit, DSD64 (DoP); USB/IIS 768 kHz/32-bit, DSD512 native, DSD256 DoP) – single source; same structure and values as the sister D900 manual https://manuals.plus/m/409fd8f20147c96c554165e8a207d4ed918521331840074b1e249762e6cc4d0e",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "maxBitDepth"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "maxBitDepth"
-    },
-    {
-      "portType": "inputs",
-      "index": 3,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 3,
-      "field": "maxBitDepth"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://apos.audio/products/topping-d90-iii-discrete-1-bit-fully-balanced-desktop-dac",
     "https://www.linsoul.com/products/d90-iii-discrete",
     "https://addictedtoaudio.com.au/products/topping-d90-iii-discrete-dac",
     "https://headphones.com/products/topping-d90iii-discrete-dac",
-    "https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html"
+    "https://techpowerup.com/review/topping-d90-iii-discrete-dac-a90-discrete-amplifier-desktop-stack/4.html",
+    "https://www.headphonezone.in/products/topping-d90-iii-discrete"
   ],
-  "notes": "Fully discrete 1-bit PSRM DAC/pre (16-phase per channel). All values rated (Topping lab figures via apos/linsoul/addictedtoaudio/headphones.com – agree). No bench measurements found/reachable. Output level switchable 4V mode (XLR 4.2 / RCA 2.1 Vrms) or 5V mode (XLR 5.2 / RCA 2.6 Vrms; stored). XLR Zout 150 Ω (addictedtoaudio '1500 Ω' typo). Coax, optical and AES inputs exist (techpowerup, apos) but no retailer copy publishes their sample-rate/bit-depth/DoP limits → maxSampleRateKhz/maxBitDepth null; formats set to pcm (inferred, verify). Checker: try the Topping D90 III Discrete manual (sister D900 manual lists S/PDIF/AES 192 kHz/24-bit + DSD64 DoP, NOT copied here). USB DSD native vs DoP split not published. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD, ≤96 kHz/24-bit) not modelled."
+  "notes": "Fully discrete 1-bit PSRM DAC/pre (16-phase per channel). All values rated (Topping lab figures via apos/linsoul/addictedtoaudio/headphones.com – agree). No bench measurements found/reachable. Output level switchable 4V mode (XLR 4.2 / RCA 2.1 Vrms) or 5V mode (XLR 5.2 / RCA 2.6 Vrms; stored). XLR Zout 150 Ω (addictedtoaudio '1500 Ω' typo). Coax, optical and AES inputs (one each) confirmed by techpowerup, headfonia, headphonezone. USB DSD native vs DoP split not published. Bluetooth 5.1 (QCC5125, LDAC/aptX Adaptive/HD, ≤96 kHz/24-bit) not modelled. Checker 2026-12-08: coax/optical/AES maxSampleRateKhz/maxBitDepth null → 192 kHz / 24 bit and formats pcm → pcm+dsd (DSD64 DoP, dsdMaxRateMhz 2.8) from the headphonezone Topping spec table (single source, status verify); all other values re-confirmed (apos, addictedtoaudio, petertyson, headphonezone). No bench data found."
 }
