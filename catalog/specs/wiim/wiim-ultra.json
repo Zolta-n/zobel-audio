@@ -127,9 +127,10 @@
     "https://faq.wiimhome.com/en/support/solutions/articles/72000641302-how-to-connect-a-turntable-with-your-wiim-ultra",
     "https://faq.wiimhome.com/en/support/solutions/articles/72000630074-wiim-ultra-questions-answers",
     "https://soundstagesimplifi.com/index.php/equipment-reviews/282-wiim-ultra-streaming-preamplifier",
-    "https://www.pragmaticaudio.com/reviews/2026/02/wiim-ultra/"
+    "https://www.pragmaticaudio.com/reviews/2026/02/wiim-ultra/",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMULTRA1/WIIMULTRA1_Compressed User Manual.pdf"
   ],
-  "notes": "WiiM Ultra (2024) streamer/preamp with 3.5\" touchscreen. ES9038Q2M DAC (limited to 24/192), TI PCM1861 ADC (line and phono inputs are digitised, ADC SNR 110 dB), TPA6120A2 headphone amp. Ports: inputs.0 RCA line in (2 Vrms), inputs.1 RCA phono MM/MC (gain 41 dB MM / 59 dB MC, MM THD+N -75 dB, SNR 76 dB @5 mV; MC -58 dB / 56 dB @0.5 mV; RIAA ±0.5 dB), inputs.2 Toslink; HDMI ARC (192/24 PCM+DD) not modelled; no coax in and no USB audio in (WiiM FAQ). Outputs: outputs.0 RCA line out fixed/variable (max 2.1 Vrms), outputs.1 RCA mono sub out (2.0 Vrms), outputs.2 coax, outputs.3 Toslink, outputs.4 USB audio out (all 192/24), outputs.5 3.5 mm headphone (SNR 119 dB, THD+N -92 dB @32 Ω / -99 dB @300 Ω; no power or output impedance published); 12 V trigger, USB storage, Ethernet, Wi-Fi, Bluetooth not modelled. No native DSD (converted to PCM). Line/sub-out levels come from retailer copy (Audio T) only. NOT FOUND: output impedances, phono input impedance/capacitance, line-in impedance, headphone power. Bench: SoundStage! NRC measurements exist on soundstagenetwork.com (blocked); ASR ~115 dB SINAD cited second-hand by pragmaticaudio (not used); audio.com.pl lab PDF robots-blocked.",
+  "notes": "WiiM Ultra (2024) streamer/preamp with 3.5\" touchscreen. ES9038Q2M DAC (limited to 24/192), TI PCM1861 ADC (line and phono inputs are digitised, ADC SNR 110 dB), TPA6120A2 headphone amp. Ports: inputs.0 RCA line in (2 Vrms), inputs.1 RCA phono MM/MC (gain 41 dB MM / 59 dB MC, MM THD+N -75 dB, SNR 76 dB @5 mV; MC -58 dB / 56 dB @0.5 mV; RIAA ±0.5 dB), inputs.2 Toslink; HDMI ARC (192/24 PCM+DD) not modelled; no coax in and no USB audio in (WiiM FAQ). Outputs: outputs.0 RCA line out fixed/variable (max 2.1 Vrms), outputs.1 RCA mono sub out (2.0 Vrms), outputs.2 coax, outputs.3 Toslink, outputs.4 USB audio out (all 192/24), outputs.5 3.5 mm headphone (SNR 119 dB, THD+N -92 dB @32 Ω / -99 dB @300 Ω; no power or output impedance published); 12 V trigger, USB storage, Ethernet, Wi-Fi, Bluetooth not modelled. No native DSD (converted to PCM). Line/sub-out levels from the WiiM user manual (Henley-hosted PDF) and Audio T. NOT FOUND: output impedances, phono input impedance/capacitance, line-in impedance, headphone power. Bench: SoundStage! NRC measurements exist on soundstagenetwork.com (blocked); ASR ~115 dB SINAD cited second-hand by pragmaticaudio (not used); audio.com.pl lab PDF robots-blocked. Check 2026-12-09: all values re-confirmed; line out 2.1 Vrms and sub out 2.0 Vrms now confirmed by the WiiM user manual (no longer retailer-only); phono 41/59 dB, Line In 2 Vrms, 121 dB, ES9038Q2M, digital I/O 192/24 OK. THD+N: manual/chart/Audio T 0.00018% (-115 dB) kept; wiimhome specs page now shows -116 dB (0.00015%) – negligible.",
   "field_meta": {
     "inputs.0.maxInputVrms": {
       "source": "https://www.wiimhome.com/wiimultra/specs: 'Line In: 2 Vrms', converted via ADC up to 192 kHz/24-bit; https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx 'Analogue line input: Stereo RCA, 2Vrms' – read as ADC full-scale input level",
@@ -170,14 +171,16 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx (retailer copy of maker spec): 'Line output: Stereo RCA, fixed or variable, maximum 2.1Vrms' – not on wiimhome specs page",
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMULTRA1/WIIMULTRA1_Compressed User Manual.pdf: WiiM Ultra user manual spec table 'Line Out (RCA): Maximum output 2.1 V RMS'; https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx 'maximum 2.1Vrms' – not on wiimhome specs page",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx (retailer copy of maker spec): 'Subwoofer output: Mono RCA, 2.0Vrms' – not on wiimhome specs page",
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMULTRA1/WIIMULTRA1_Compressed User Manual.pdf: WiiM Ultra user manual 'Sub Out: 2.0 Vrms'; https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx 'Mono RCA, 2.0Vrms' – not on wiimhome specs page",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.formats": {
       "source": "https://www.wiimhome.com/wiimultra/specs: '1 x Coax Out (up to 192 kHz/24-bit)' (stereo PCM)",
@@ -231,7 +234,7 @@
       "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf: '-115dB (0.00018%)'; https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx '0.00018%, -115dB at 1kHz'; https://soundstagesimplifi.com/index.php/equipment-reviews/282-wiim-ultra-streaming-preamplifier 0.00018%. wiimhome specs page shows '-116 dB (0.00015%)' – minor conflict",
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMULTRA1/WIIMULTRA1_Compressed User Manual.pdf: user manual 'THD+N 0.00018% (-115 dB) at 1 kHz'; https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf: '-115dB (0.00018%)'; https://audiot.co.uk/p-32359-WiiM-Ultra-Streamer-DAC-Pre-Amp.aspx '0.00018%, -115dB at 1kHz'; https://soundstagesimplifi.com/index.php/equipment-reviews/282-wiim-ultra-streaming-preamplifier 0.00018%. wiimhome specs page shows '-116 dB (0.00015%)' – minor conflict",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true

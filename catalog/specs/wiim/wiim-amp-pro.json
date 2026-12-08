@@ -89,9 +89,10 @@
     "https://data.heimkinowelt.at/d/dat/w/wiim-amp-pro-dat-a37204.pdf",
     "https://www.nubert.de/en/wiim-amp-pro/a045428",
     "https://www.henleyaudio.co.uk/brands/wiim/products/amp-pro-amplifiers/",
-    "https://www.stereonet.com/hi/reviews/wiim-amp-pro-amplifier-review"
+    "https://www.stereonet.com/hi/reviews/wiim-amp-pro-amplifier-review",
+    "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp"
   ],
-  "notes": "WiiM Amp Pro (2024/25), Class D TI TPA3255 with six OPA1612, ESS ES9038Q2M DAC, ADC for line in (analogue input is digitised; volume is digital so no fixed line→speaker gain is published). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink; HDMI ARC (192/24, PCM+DD) not modelled (no hdmi connector); USB-A storage, Ethernet, Wi-Fi 6, Bluetooth 5.3 not modelled. Outputs: outputs.0 speaker terminals (2 pairs), outputs.1 RCA sub out (2.0 Vrms, 30–250 Hz crossover), outputs.2 USB-A audio out UAC 2.0. No headphone jack (WiiM FAQ). Rated 60 W/8 Ω, 120 W/4 Ω (THD condition not stated), min impedance 2.67 Ω; SNR 120 dB, THD+N -105 dB @5 W, -100 dB @60 W/8 Ω (Nubert). Manual intro claims SNR 135 dB / THD+N -120 dB – conflicts with its own spec table; table values kept. NOT FOUND: damping factor/output impedance, gain, line-in impedance, sub-out impedance. No bench measurement readable: audio.com.pl lab PDF robots-blocked; ASR blocked; only forum user measurements (not used). Wi-Fi/Bluetooth/Ethernet streaming not modelled.",
+  "notes": "WiiM Amp Pro (2024/25), Class D TI TPA3255 with six OPA1612, ESS ES9038Q2M DAC, ADC for line in (analogue input is digitised; volume is digital so no fixed line→speaker gain is published). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink; HDMI ARC (192/24, PCM+DD) not modelled (no hdmi connector); USB-A storage, Ethernet, Wi-Fi 6, Bluetooth 5.3 not modelled. Outputs: outputs.0 speaker terminals (2 pairs), outputs.1 RCA sub out (2.0 Vrms, 30–250 Hz crossover), outputs.2 USB-A audio out UAC 2.0. No headphone jack (WiiM FAQ). Rated 60 W/8 Ω, 120 W/4 Ω (THD condition not stated), min impedance 2.67 Ω; SNR 120 dB, THD+N -105 dB @5 W, -100 dB @60 W/8 Ω (Nubert). Manual intro claims SNR 135 dB / THD+N -120 dB – conflicts with its own spec table; table values kept. NOT FOUND: damping factor/output impedance, gain, line-in impedance, sub-out impedance. No bench measurement readable: audio.com.pl lab PDF robots-blocked; ASR blocked; only forum user measurements (not used). Wi-Fi/Bluetooth/Ethernet streaming not modelled. Check 2026-12-09: all values and units re-confirmed – wiimhome.com product page (60/120 W per channel 8/4 Ω, min impedance 2.67 Ω, ES9038Q2M, SNR 120 dB, THD+N −105 dB/0.0005 %, USB audio out UAC 2.0 192/24), heimkinowelt data sheet (Line In 2 Vrms, Sub Out 2.0 Vrms, optical 192/24 PCM+DD), WiiM FAQ spec table, Henley (SNR 120 dB A-weighted), Nubert (−105 dB @5 W/8 Ω, −100 dB @60 W/8 Ω). THD+N stored as WiiM publishes it (0.0005 %; −105 dB is strictly 0.00056 %). Sub crossover range: WiiM 30–250 Hz, Nubert 30–200 Hz (not modelled). manualslib copy of the manual is truncated; the '135 dB/−120 dB' intro claim was not re-verified (not stored anyway). Gain, Zout, Zin still unpublished; no readable bench measurement.",
   "field_meta": {
     "inputs.0.maxInputVrms": {
       "source": "https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf: spec table 'Entrée Ligne: 2 Vrms' (analogue line in, digitised by ADC up to 192 kHz/24-bit); https://data.heimkinowelt.at/d/dat/w/wiim-amp-pro-dat-a37204.pdf 'Line In: 2 Vrms' – read as the ADC full-scale input level, not a sensitivity",
@@ -123,7 +124,7 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://wiimhome.com/products/wiim-amp-pro/: '60 Watts/channel at 8 ohms', '120 Watts/channel at 4 ohms' (no THD condition stated); https://www.nubert.de/en/wiim-amp-pro/a045428 and https://www.henleyaudio.co.uk/brands/wiim/products/amp-pro-amplifiers/ same",
+      "source": "https://wiimhome.com/products/wiim-amp-pro/: '60 Watts/channel at 8 ohms', '120 Watts/channel at 4 ohms' (no THD condition stated); https://www.nubert.de/en/wiim-amp-pro/a045428 and https://www.henleyaudio.co.uk/brands/wiim/products/amp-pro-amplifiers/ same; WiiM FAQ spec table https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -158,19 +159,19 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://wiimhome.com/products/wiim-amp-pro/: 'SNR: 120 dB' (analog out; S/N used as DR proxy, A-weighted per https://www.henleyaudio.co.uk/brands/wiim/products/amp-pro-amplifiers/); https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf and https://www.nubert.de/en/wiim-amp-pro/a045428 same",
+      "source": "https://wiimhome.com/products/wiim-amp-pro/: 'SNR: 120 dB' (analog out; S/N used as DR proxy, A-weighted per https://www.henleyaudio.co.uk/brands/wiim/products/amp-pro-amplifiers/); https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf and https://www.nubert.de/en/wiim-amp-pro/a045428 same; WiiM FAQ spec table https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://wiimhome.com/products/wiim-amp-pro/: 'THD+N: -105 dB (0.0005%)' at 5 W (amp output); https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf same; https://www.nubert.de/en/wiim-amp-pro/a045428 adds -100 dB at 60 W/8 Ω",
+      "source": "https://wiimhome.com/products/wiim-amp-pro/: 'THD+N: -105 dB (0.0005%)' at 5 W (amp output); https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf same; https://www.nubert.de/en/wiim-amp-pro/a045428 adds -100 dB at 60 W/8 Ω; WiiM FAQ spec table https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "dac.chipset": {
-      "source": "https://wiimhome.com/products/wiim-amp-pro/: ESS ES9038Q2M SABRE; https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf same",
+      "source": "https://wiimhome.com/products/wiim-amp-pro/: ESS ES9038Q2M SABRE; https://easylounge.com/pdf/Produits/404f4abf-0105-423c-bb74-d58d8bdbfc45/WiiM%20Amp%20Pro%20UM.pdf same; WiiM FAQ spec table https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true

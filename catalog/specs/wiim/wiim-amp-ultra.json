@@ -87,9 +87,11 @@
     "https://www.wiimhome.com/wiim-amp-ultra/specs",
     "https://erinsaudiocorner.com/electronics/wiim_amp_ultra/",
     "https://www.stereonet.com/news/wiim-amp-ultra-launches-at-high-end-munich-2025",
-    "https://www.wiimhome.com/wiimAmpUltra/overview"
+    "https://www.wiimhome.com/wiimAmpUltra/overview",
+    "https://manuals.plus/m/d3d079fc3c04e206b7dad628ca81fed455db5e13a3efaef49f05b5249189f750",
+    "https://soundstageaccess.com/index.php/equipment-reviews/1358-wiim-amp-ultra-streaming-integrated-amplifier"
   ],
-  "notes": "WiiM Amp Ultra (2025), dual TI TPA3255 Class D with PFFB, ES9039Q2M DAC, OPA1612 op-amps, ADC for line in (analogue in digitised, digital volume → no fixed gain published). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink; HDMI ARC (192/24) not modelled; USB storage, Ethernet, Wi-Fi, Bluetooth not modelled. Outputs: outputs.0 speaker binding posts, outputs.1 RCA sub out (no level published), outputs.2 USB audio out UAC 2.0. No headphone jack listed. Bench (Erin's Audio Corner): 100/200 W at 0.1% THD+N into 8/4 Ω, 112/219/243 W @1% (8/4/2 Ω), SINAD ~87 dB @5 W/4 Ω, ~70 dB at 200 W; input 2.18 Vrms for 112 W/8 Ω (volume setting not stated, so gain not derived). Rated: 100/200 W (0.08%), THD+N -106 dB @5 W, SNR/DR 121 dB, DF 282 @8 Ω / 146 @4 Ω (wiimhome), FR 20 Hz–20 kHz ±0.5 dB. NOT FOUND: gain, line-in impedance, sub-out level/impedance. Damping factor conflict (282 wiimhome vs 94 quoted by Erin) – flag for checker. ASR blocked.",
+  "notes": "WiiM Amp Ultra (2025), dual TI TPA3255 Class D with PFFB, ES9039Q2M DAC, OPA1612 op-amps, ADC for line in (analogue in digitised, digital volume → no fixed gain published). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink; HDMI ARC (192/24) not modelled; USB storage, Ethernet, Wi-Fi, Bluetooth not modelled. Outputs: outputs.0 speaker binding posts, outputs.1 RCA sub out (no level published), outputs.2 USB audio out UAC 2.0. No headphone jack listed. Bench (Erin's Audio Corner): 100/200 W at 0.1% THD+N into 8/4 Ω, 112/219/243 W @1% (8/4/2 Ω), SINAD ~87 dB @5 W/4 Ω, ~70 dB at 200 W; input 2.18 Vrms for 112 W/8 Ω (volume setting not stated, so gain not derived). Rated: 100/200 W (0.08%), THD+N -106 dB @5 W, SNR/DR 121 dB, DF 282 @8 Ω / 146 @4 Ω (wiimhome), FR 20 Hz–20 kHz ±0.5 dB. NOT FOUND: gain, line-in impedance, sub-out level/impedance. Damping factor conflict (282 wiimhome vs 94 quoted by Erin) – flag for checker. ASR blocked. Check 2026-12-09: power 100/200 W, 2–8 Ω, 121 dB DR, ES9039Q2M, Line In 2 Vrms, optical/USB 192/24 and Erin's bench figures (SINAD ~87 dB @5 W = 0.0044%) re-confirmed. Damping factor unresolved: current wiimhome spec page 282 @8 Ω/146 @4 Ω (1 kHz) vs WiiM user manual 94 (no condition, also Erin and SoundStage Access) → Zout 0.028 vs 0.085 Ω; 0.028 kept with status verify, needs owner decision or a bench Zout.",
   "field_meta": {
     "inputs.0.maxInputVrms": {
       "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: 'Line In: 2 Vrms', analog converted by ADC up to 192 kHz/24-bit – read as ADC full-scale input level",
@@ -129,9 +131,9 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: 8 Ω / damping factor 282 (rated @8 Ω, 1 kHz, https://www.wiimhome.com/wiim-amp-ultra/specs; 146 @4 Ω → 0.027 Ω) = 0.028 Ω. Note https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ quotes a maker DF of 94 (→ 0.085 Ω) – conflict, checker to confirm",
+      "source": "derived: 8 Ω / damping factor 282 (rated @8 Ω, 1 kHz; 146 @4 Ω → 0.027 Ω) from https://www.wiimhome.com/wiimAmpUltra/overview = 0.028 Ω. CONFLICT (check 2026-12-09): WiiM's own user manual (https://manuals.plus/m/d3d079fc3c04e206b7dad628ca81fed455db5e13a3efaef49f05b5249189f750) lists 'Damping Factor: 94' (→ 8/94 = 0.085 Ω), also quoted by https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ and https://soundstageaccess.com/index.php/equipment-reviews/1358-wiim-amp-ultra-streaming-integrated-amplifier; no bench measurement of DF/Zout found",
       "confidence": "derived",
-      "status": "filled"
+      "status": "verify"
     },
     "outputs.2.formats": {
       "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: USB Out 'up to 192 kHz/24-bit, UAC 2.0 compliant' (stereo PCM)",
