@@ -1,0 +1,310 @@
+{
+  "id": "ifi-idsd-gr-2",
+  "name": "iDSD GR 2",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.4,
+          "maxVrms": 8.6,
+          "maxCurrentMa": 216.9,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1513
+            },
+            {
+              "ohm": 600,
+              "mw": 119
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 4.27,
+          "maxCurrentMa": 133.1,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 567
+            },
+            {
+              "ohm": 600,
+              "mw": 30
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.0005,
+      "chipset": "Burr-Brown PCM1795"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (PCM up to 768 kHz; DSD512 = 22.6 MHz); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp (same); https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html ('lossless PCM 768kHz and DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (PCM up to 768 kHz; DSD512 = 22.6 MHz); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp (same); https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html ('lossless PCM 768kHz and DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (PCM up to 768 kHz; DSD512 = 22.6 MHz); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp (same); https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html ('lossless PCM 768kHz and DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (Balanced ≤0.4 Ω; ≤4.5 Ω with iEMatch – upper bound stored, iEMatch off); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (Balanced 4.4 mm RMS: 6.94 V/1513 mW @ 32 Ω; 8.60 V/119 mW @ 600 Ω); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = V/R = 6.94 V / 32 Ω = 216.9 mA (√(1.513 W/32 Ω) = 217.4 mA) from rated BAL RMS 6.94 V/1513 mW @ 32 Ω, https://ifi-audio.com/products/idsd-gr-2; https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (BAL RMS 1513 mW @ 32 Ω, 119 mW @ 600 Ω; peak 2173 mW per https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (S-Bal ≤0.2 Ω; ≤4.4 Ω with iEMatch – upper bound stored, iEMatch off); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (S-Bal 3.5 mm RMS: 4.26 V/567 mW @ 32 Ω; 4.27 V/30 mW @ 600 Ω); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = V/R = 4.26 V / 32 Ω = 133.1 mA (√(0.567 W/32 Ω) = 133.1 mA) from rated S-Bal RMS 4.26 V/567 mW @ 32 Ω, https://ifi-audio.com/products/idsd-gr-2; https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (S-Bal RMS 567 mW @ 32 Ω, 30 mW @ 600 Ω); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 ('SNR & DNR 115dBA (all outputs)'); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (THD+N 0.0005% @ 0 dBFS line outputs; 0.006% @ 16 Ω headphone outputs); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/idsd-gr-2 (Burr Brown PCM1795); https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp; https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/idsd-gr-2",
+    "https://listenup.com/products/ifi-audio-idsd-gr-2-portable-dac-preamp-and-headphone-amp",
+    "https://www.thomann.co.uk/ifi_audio_idsd_gr_2.htm",
+    "https://www.notebookcheck.net/iFi-iDSD-GR-2-portable-DAC-debuts-with-high-impedance-headphone-support-LDAC-and-aptX-Lossless.1321060.0.html"
+  ],
+  "notes": "Portable battery DAC/headphone amp, successor to xDSD Gryphon (NOT the GR 2 MT variant, separate row). Bluetooth 5.4 (aptX Lossless/Adaptive, LDAC, LHDC/HWA, AAC, SBC) not modelled. Ports per iFi spec: USB-C in; S/PDIF optical/coaxial (modelled as coax inputs.1 + optical inputs.2 – likely one combo jack, no rates published); analogue in 4.4 mm BAL (inputs.3) + 3.5 mm SE (inputs.4); analogue out 4.4 mm BAL (outputs.0) + 3.5 mm SE (outputs.1) – ListenUp calls these 'line in/out' (possibly shared jacks, checker confirm); headphone 4.4 mm BAL (outputs.2) and 3.5 mm S-Balanced (outputs.3, balanced=false). All values rated (iFi product page, ListenUp/Thomann copies); no bench measurements found. Line in/out level and impedance, S/PDIF formats/rates and USB bit depth not published → missing. maxVrms = published 600 Ω voltage; currents derived from 32 Ω RMS figures. dac section: SNR & DNR 115 dBA (single figure for all outputs), THD+N 0.0005% line out. Thomann mislabels PCM1795 as the Bluetooth chip. Note: a Moon Audio hip-dac-3 URL served these same GR 2 specs (site mix-up) – not used as source."
+}

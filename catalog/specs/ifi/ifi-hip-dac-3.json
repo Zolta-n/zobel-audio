@@ -1,0 +1,158 @@
+{
+  "id": "ifi-hip-dac-3",
+  "name": "hip-dac 3",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 3.2,
+          "maxCurrentMa": 93.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 280
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 6.3,
+          "maxCurrentMa": 111.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 400
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109,
+      "chipset": "Burr-Brown (model not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/collections/dacs/products/hip-dac-3 (USB-C up to 32-bit/384 kHz; DSD256, DSD 2.8–11.3 MHz); https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf (DSD256, PCM 384kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/collections/dacs/products/hip-dac-3 (USB-C up to 32-bit/384 kHz; DSD256, DSD 2.8–11.3 MHz); https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf (DSD256, PCM 384kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://ifi-audio.com/collections/dacs/products/hip-dac-3 (USB-C up to 32-bit/384 kHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/collections/dacs/products/hip-dac-3 (USB-C up to 32-bit/384 kHz; DSD256, DSD 2.8–11.3 MHz); https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf (DSD256, PCM 384kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf (S-BAL 3.5 mm ≤1 Ω; ≤4.5 Ω with iEMatch – upper bound stored, iEMatch off)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 (S-BAL 3.5 mm: 280 mW @ 32 Ω; 3.2 V @ 600 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.280 W / 32 Ω) = 93.5 mA from rated 280 mW @ 32 Ω (S-BAL), https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf; https://ifi-audio.com/collections/dacs/products/hip-dac-3",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 (S-BAL 280 mW @ 32 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf (Balanced 4.4 mm ≤1 Ω; ≤4.5 Ω with iEMatch – upper bound stored, iEMatch off)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 (Balanced 4.4 mm: 400 mW @ 32 Ω; 6.3 V @ 600 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.400 W / 32 Ω) = 111.8 mA from rated 400 mW @ 32 Ω (BAL), https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf; https://ifi-audio.com/collections/dacs/products/hip-dac-3",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 (Balanced 400 mW @ 32 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 (Balanced SNR '<109dB(A) @ 0dBFS', DNR '<109dB(A)'; S-BAL <103 dB(A)) – printed with '<', read as iFi's usual ≥ typo; headphone output, no line out",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf and https://ifi-audio.com/collections/dacs/products/hip-dac-3 ('Bit-Perfect DSD & DXD DAC by Burr Brown', no part number)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/collections/dacs/products/hip-dac-3",
+    "https://media.ifi-audio.com/wp-content/uploads/2023/10/hip-dac_3_Media_Deck.pdf"
+  ],
+  "notes": "Battery portable USB-C DAC/headphone amp (no line out). Ports: USB-C in; 3.5 mm S-Balanced headphone (outputs.0, works with SE plugs, balanced=false); 4.4 mm balanced headphone (outputs.1). All values rated (iFi product page + iFi media deck PDF); no bench measurements found. maxVrms = published 600 Ω voltage (6.3 V BAL / 3.2 V S-BAL); maxCurrentMa derived from 32 Ω power. Doubtful for checker: iFi prints SNR/DNR as '<109dB(A)' BAL / '<103dB(A)' S-BAL (stored 109 as ≥, status verify) and THD+N BAL as '<0.006X%' (garbled; S-BAL <0.01% @ 100 mW/1.27 V/16 Ω) → thdPlusNPct left null. Output impedance ≤1 Ω (≤4.5 Ω with iEMatch) stored as 1. Full MQA decoding not modelled."
+}

@@ -1,0 +1,340 @@
+{
+  "id": "ifi-ican-phantom-1-5",
+  "name": "iCAN Phantom 1.5",
+  "category": "headphone_amp",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 14.0,
+          "maxCurrentMa": 530.3,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 14.0,
+          "maxCurrentMa": 530.3,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 27.0,
+          "maxCurrentMa": 625.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6250
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 27.0,
+          "maxCurrentMa": 625.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6250
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 27.0,
+          "maxCurrentMa": 625.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6250
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.2.maxVrms": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 (iCAN PHANTOM 1.5 spec table) 'Output Voltage Single-Ended: >14.0V (@ 600Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(4.5 W / 16 Ω) = 530.3 mA from rated 'Single-Ended: >4,500mW (RMS @ 16Ω)' (https://ifi-audio.com/products/ican-phantom-1-5; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier, https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same) – rated per mode (balanced/SE), not per jack; applied to this jack; the '>5,760mW (Max. @ 16Ω)' peak figure not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 'Single-Ended: >4,500mW (RMS @ 16Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 (iCAN PHANTOM 1.5 spec table) 'Output Voltage Single-Ended: >14.0V (@ 600Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(4.5 W / 16 Ω) = 530.3 mA from rated 'Single-Ended: >4,500mW (RMS @ 16Ω)' (https://ifi-audio.com/products/ican-phantom-1-5; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier, https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same) – rated per mode (balanced/SE), not per jack; applied to this jack; the '>5,760mW (Max. @ 16Ω)' peak figure not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 'Single-Ended: >4,500mW (RMS @ 16Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.maxVrms": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 (iCAN PHANTOM 1.5 spec table) 'Output Voltage Balanced: >27.0V (@ 600Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(6.25 W / 16 Ω) = 625.0 mA from rated 'Balanced: >6,250mW (RMS @ 16Ω)' (https://ifi-audio.com/products/ican-phantom-1-5; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier, https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same) – rated per mode (balanced/SE), not per jack; applied to this jack; the '>15,000mW (Max. @ 16Ω)' peak figure not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 'Balanced: >6,250mW (RMS @ 16Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.5.maxVrms": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 (iCAN PHANTOM 1.5 spec table) 'Output Voltage Balanced: >27.0V (@ 600Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.5.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(6.25 W / 16 Ω) = 625.0 mA from rated 'Balanced: >6,250mW (RMS @ 16Ω)' (https://ifi-audio.com/products/ican-phantom-1-5; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier, https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same) – rated per mode (balanced/SE), not per jack; applied to this jack; the '>15,000mW (Max. @ 16Ω)' peak figure not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.5.powerMw": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 'Balanced: >6,250mW (RMS @ 16Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.6.maxVrms": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 (iCAN PHANTOM 1.5 spec table) 'Output Voltage Balanced: >27.0V (@ 600Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.6.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(6.25 W / 16 Ω) = 625.0 mA from rated 'Balanced: >6,250mW (RMS @ 16Ω)' (https://ifi-audio.com/products/ican-phantom-1-5; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier, https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same) – rated per mode (balanced/SE), not per jack; applied to this jack; the '>15,000mW (Max. @ 16Ω)' peak figure not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.6.powerMw": {
+      "source": "https://ifi-audio.com/products/ican-phantom-1-5 'Balanced: >6,250mW (RMS @ 16Ω)'; https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier and https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review same – rated per mode (balanced/SE), not per jack; applied to this jack",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 6,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/ican-phantom-1-5",
+    "https://www.worldwidestereo.com/products/ifi-audio-ican-phantom-1-5-analog-headphone-amplifier",
+    "https://www.thomann.co.uk/ifi_audio_ican_phantom_15.htm",
+    "https://www.moon-audio.com/blogs/expert-advice/ifi-audio-ican-phantom-electrostatic-amp-review",
+    "https://www.ecoustics.com/products/ifi-ican-phantom-1-5-headphone-amplifier/",
+    "https://www.stereonet.com/news/ifi-ican-phantom-1.5-refines-flagship-headphone-amplifier"
+  ],
+  "notes": "Flagship fully balanced analogue headphone amp/preamp + electrostatic energiser, launched Sep 2026 (StereoNET news 14 Sep 2026). Only figures published for the 1.5 itself are used (ifi-audio.com/products/ican-phantom-1-5 spec table, corroborated by WWS and Moon Audio); NO values copied from the original iCAN Phantom (HFN lab report of the original not used). Changes vs original: gain 0/12/24 dB (was 0/9/18), IEMatch up to 12 dB SE/24 dB bal, VU meter, UI, Nexis app. Rated 1.5: balanced >15,000 mW max / >6,250 mW RMS @16 Ω, >27.0 V @600 Ω; SE >5,760 mW max / >4,500 mW RMS @16 Ω, >14.0 V @600 Ω; SNR >145 dB(A) bal / >130 dB(A) SE; THD+N SS ≤0.0015% bal / ≤0.007% SE; FR 0.5 Hz–500 kHz −3 dB. maxCurrentMa derived from RMS power @16 Ω (bal 625.0 mA, SE 530.3 mA). Note: maxVrms figures are identical to the original Phantom's spec (ecoustics: power not substantially changed), RMS-power rows differ from the original's (original quoted 9,030/3,120 mW RMS @32 Ω; WWS/ecoustics body text still quotes 9,000/9,030 mW RMS – inconsistent with the 1.5 table, checker please verify). Ports per Thomann + Moon Audio: rear 3× RCA in, 1× XLR in, 1× XLR out, 1× RCA out (preamp); front 2× XLR-3/6.3 mm combo (6.3 mm SE = outputs.2, XLR L/R balanced = outputs.6), 3.5 mm SE (outputs.3), 4.4 mm Pentaconn bal (enum has no 4.4 mm → trs + balanced, outputs.4), 4-pin XLR (outputs.5; listed by Thomann only, Moon Audio omits it – verify). Electrostatic 5-pin Pro/Custom (500–640 V bias) and 6-pin Normal (230 V bias) outputs not modelled (no connector/kind). Gain not stored (relative 0/12/24 dB; reference SE vs bal unclear). NOT published for the 1.5: headphone output impedance, input impedance, input sensitivity, preamp output level/impedance. Music Direct's 1.5 page lists gain 0/9/18 dB in its spec table (copied from the original) – not used."
+}

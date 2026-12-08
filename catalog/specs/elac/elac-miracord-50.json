@@ -1,0 +1,92 @@
+{
+  "id": "elac-miracord-50",
+  "name": "Miracord 50",
+  "category": "turntable",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 3.5,
+          "internalImpedanceOhm": 410,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.14,
+          "gainDb": 35.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://elac.com/mrc501-gb: factory-fitted Audio-Technica AT91 moving magnet; https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf: AT91 dual moving magnet cartridge",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf: 'Output voltage: 3.5 mV (1 kHz, 5 cm/sec.)'; https://audio-technica.com/en-ca/at91 same; ELAC Miracord 50 sell sheet https://audiomonkey.ro/cdn/shop/files/Miracord-50-Turntable-Sell-Sheet.pdf and https://www.worldwidestereo.com/products/elac-mrc501-miracord-50-turntable-gloss-black: phono output '2.5 mV (1 kHz, 3.54 cm/sec)' = 3.5 mV × 3.54/5 = 2.48 mV, consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf: 'DC resistance: 410 ohms' (coil impedance 2.8 kΩ at 1 kHz, coil inductance 400 mH) – DC resistance stored, as for other MM records",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf: 'Recommended load impedance: 47 k ohms'; https://audio-technica.com/en-ca/at91 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Audio-Technica's 'Recommended load capacitance: 100 to 200 pF' (https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf) → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audiomonkey.ro/cdn/shop/files/Miracord-50-Turntable-Sell-Sheet.pdf (ELAC Miracord 50 sell sheet): line output '140 mV (-17 dBV)' with built-in phono preamp; https://www.worldwidestereo.com/products/elac-mrc501-miracord-50-turntable-gloss-black same – this is the NOMINAL line-mode output at the 3.54 cm/s reference groove velocity, not a maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(140 mV line output / 2.5 mV phono output, both at 1 kHz 3.54 cm/s) = 34.96 → 35.0 dB built-in phono EQ gain (https://audiomonkey.ro/cdn/shop/files/Miracord-50-Turntable-Sell-Sheet.pdf; https://www.worldwidestereo.com/products/elac-mrc501-miracord-50-turntable-gloss-black)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://elac.com/mrc501-gb",
+    "https://audiomonkey.ro/cdn/shop/files/Miracord-50-Turntable-Sell-Sheet.pdf",
+    "https://www.worldwidestereo.com/products/elac-mrc501-miracord-50-turntable-gloss-black",
+    "https://docs.audio-technica.com/eu/AT91_Manual_10-LAN_112301313V1_V170720.pdf",
+    "https://audio-technica.com/en-ca/at91"
+  ],
+  "notes": "MRC501 Miracord 50: belt drive, 33⅓/45 rpm, factory-mounted Audio-Technica AT91 MM (bonded conical stylus, ½\" mount) – confirmed AT91 by elac.com/mrc501-gb, ELAC sell sheet and WWS (not AT91R/AT95E). Built-in defeatable MM RIAA phono preamp, switchable PHONO/LINE on one RCA pair: outputs.0 = phono mode (cartridge direct), outputs.1 = line mode (same jacks). Cartridge: Audio-Technica AT91 manual (docs.audio-technica.com) + audio-technica.com/en-ca/at91: 3.5 mV @1 kHz 5 cm/s, 47 kΩ, 100–200 pF (150 pF midpoint, derived), DC resistance 410 Ω, coil impedance 2.8 kΩ, 400 mH, VTF 1.5–2.5 g (2.0 std). ELAC rates the phono output as 2.5 mV at 3.54 cm/s (equivalent to AT's 3.5 mV at 5 cm/s) – the 5 cm/s figure is stored for consistency with other cartridge records. Line output 140 mV (−17 dBV) is nominal at reference groove velocity, not a clipping maximum (validator WARN expected); gain 35.0 dB derived. Line-mode output impedance not published. Sell sheet is a retailer-hosted (audiomonkey.ro) copy of ELAC's PDF; data-sheet copy also at data.heimkinowelt.at (not fetched). No bench measurements found."
+}

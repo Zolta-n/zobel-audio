@@ -1,0 +1,127 @@
+{
+  "id": "ifi-go-link-2",
+  "name": "GO link 2",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.4,
+          "maxVrms": 2.0,
+          "maxCurrentMa": 49.7,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 79
+            },
+            {
+              "ohm": 300,
+              "mw": 14
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 125,
+      "thdPlusNPct": 0.0015,
+      "chipset": "ESS (model not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/go-link-2 ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 and https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/go-link-2 ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 and https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/go-link-2 ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 and https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/go-link-2 (output impedance <0.4 Ω – upper bound stored); https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 ('<0.4Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://ifi-audio.com/products/go-link-2 (RMS output ≥2.0 V/14 mW @ 300 Ω – lower bound, highest published voltage); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2; https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = V/R = 1.59 V / 32 Ω = 49.7 mA (= √(0.079 W/32 Ω)) from rated ≥1.59 V/79 mW @ 32 Ω, https://ifi-audio.com/products/go-link-2; https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://ifi-audio.com/products/go-link-2 (≥1.59 V/79 mW @ 32 Ω; ≥2.0 V/14 mW @ 300 Ω, RMS); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2; https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ifi-audio.com/products/go-link-2 (DNR ≥125 dBA @ 0 dBFS; SNR ≥125 dBA @ 2.05 V); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/go-link-2 (THD+N ≤0.0015% @ 1.27 V into 32 Ω – headphone output, the only output); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/go-link-2 and https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 ('Bit-Perfect DSD & DXD DAC by ESS', no part number)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/go-link-2",
+    "https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2",
+    "https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2"
+  ],
+  "notes": "USB-C dongle DAC/amp, single 3.5 mm 'S-Balanced' headphone output (works with standard SE 3.5 mm plugs; modelled balanced=false). All values rated (iFi product page, corroborated by Bloom Audio and Audio46 copies); no bench measurements found. Power figures are lower bounds (≥); maxVrms is the 300 Ω figure (2.0 V), maxCurrentMa derived from 1.59 V @ 32 Ω. USB bit depth not published (only 'PCM 384kHz') → missing. ESS chip part number not published. Output impedance '<0.4 Ω' stored as 0.4 (upper bound)."
+}

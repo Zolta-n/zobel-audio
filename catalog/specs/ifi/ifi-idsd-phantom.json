@@ -1,0 +1,470 @@
+{
+  "id": "ifi-idsd-phantom",
+  "name": "iDSD Phantom",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 9.3,
+          "maxCurrentMa": 268.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2311
+            },
+            {
+              "ohm": 600,
+              "mw": 144
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 9.3,
+          "maxCurrentMa": 268.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2311
+            },
+            {
+              "ohm": 600,
+              "mw": 144
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 9.3,
+          "maxCurrentMa": 268.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2311
+            },
+            {
+              "ohm": 600,
+              "mw": 144
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 18.4,
+          "maxCurrentMa": 343.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 3781
+            },
+            {
+              "ohm": 64,
+              "mw": 4676
+            },
+            {
+              "ohm": 600,
+              "mw": 564
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 18.4,
+          "maxCurrentMa": 343.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 3781
+            },
+            {
+              "ohm": 64,
+              "mw": 4676
+            },
+            {
+              "ohm": 600,
+              "mw": 564
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 18.4,
+          "maxCurrentMa": 343.75,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 3781
+            },
+            {
+              "ohm": 64,
+              "mw": 4676
+            },
+            {
+              "ohm": 600,
+              "mw": 564
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 116,
+      "chipset": "4x Burr-Brown DSD1793"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/idsd-phantom and https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf (PCM up to 768 kHz, DSD512 native; DSD2048 only via internal Remastering); bit depth 32 from https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html ('PCM up to 32-bit/768kHz') – retailer, bit depth not on iFi page/manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/idsd-phantom and https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf (PCM up to 768 kHz, DSD512 native; DSD2048 only via internal Remastering); bit depth 32 from https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html ('PCM up to 32-bit/768kHz') – retailer, bit depth not on iFi page/manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://ifi-audio.com/products/idsd-phantom and https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf (PCM up to 768 kHz, DSD512 native; DSD2048 only via internal Remastering); bit depth 32 from https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html ('PCM up to 32-bit/768kHz') – retailer, bit depth not on iFi page/manual",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/idsd-phantom and https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf (PCM up to 768 kHz, DSD512 native; DSD2048 only via internal Remastering); bit depth 32 from https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html ('PCM up to 32-bit/768kHz') – retailer, bit depth not on iFi page/manual",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf: 'S/PDIF inputs limited to 192kHz PCM and DSD64 via DoP' (bit depth not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf: 'S/PDIF inputs limited to 192kHz PCM and DSD64 via DoP' (bit depth not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf: 'S/PDIF inputs limited to 192kHz PCM and DSD64 via DoP' (bit depth not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/: galvanic isolation applied to Ethernet, S/PDIF and AES/EBU inputs (press article quoting iFi)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/: galvanic isolation applied to Ethernet, S/PDIF and AES/EBU inputs (press article quoting iFi)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom: Balanced XLR line out '0–4.5V RMS (Hi-Fi)', 0–18 V (Pro); https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html same; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf: HiFi Fixed ~4.6 V – Hi-Fi level stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom: RCA line out '0–2.2V RMS (Hi-Fi)', 0–9 V (Pro); https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html same – Hi-Fi level stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Single-ended (<1 ohms)' – upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: SE RMS '≥144mW/9.3V @600Ω', '≥2,311mW/8.6V @32Ω' – 9.3 V (600 Ω) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = V/R = 8.6 V / 32 Ω = 268.75 mA from rated SE RMS ≥2,311 mW / 8.6 V @ 32 Ω (https://ifi-audio.com/products/idsd-phantom; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review, https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: SE RMS ≥2,311 mW @32 Ω, ≥144 mW @600 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Single-ended (<1 ohms)' – upper bound stored – second 6.3 mm socket (inverted phase); SE figures assumed to apply",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: SE RMS '≥144mW/9.3V @600Ω', '≥2,311mW/8.6V @32Ω' – 9.3 V (600 Ω) stored – second 6.3 mm socket (inverted phase); SE figures assumed to apply",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = V/R = 8.6 V / 32 Ω = 268.75 mA from rated SE RMS ≥2,311 mW / 8.6 V @ 32 Ω (https://ifi-audio.com/products/idsd-phantom; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf) – second 6.3 mm socket (inverted phase); SE figures assumed to apply",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review, https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: SE RMS ≥2,311 mW @32 Ω, ≥144 mW @600 Ω – second 6.3 mm socket (inverted phase); SE figures assumed to apply",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Single-ended (<1 ohms)' – upper bound stored – 3.5 mm 'S-Balanced' socket; iFi publishes no separate figures, SE figures assumed",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: SE RMS '≥144mW/9.3V @600Ω', '≥2,311mW/8.6V @32Ω' – 9.3 V (600 Ω) stored – 3.5 mm 'S-Balanced' socket; iFi publishes no separate figures, SE figures assumed",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived: I = V/R = 8.6 V / 32 Ω = 268.75 mA from rated SE RMS ≥2,311 mW / 8.6 V @ 32 Ω (https://ifi-audio.com/products/idsd-phantom; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf) – 3.5 mm 'S-Balanced' socket; iFi publishes no separate figures, SE figures assumed",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review, https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: SE RMS ≥2,311 mW @32 Ω, ≥144 mW @600 Ω – 3.5 mm 'S-Balanced' socket; iFi publishes no separate figures, SE figures assumed",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.5.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Balanced (<2 ohms)' – upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: Balanced RMS '≥564mW/18.4V @600Ω' – 18.4 V stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxCurrentMa": {
+      "source": "derived: I = V/R = 11 V / 32 Ω = 343.75 mA from rated BAL RMS >3,781 mW / 11 V @ 32 Ω (https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf; https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review); 'Max' rating 7,747 mW/15.7 V @32 Ω would give 490.6 mA – not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.5.powerMw": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: BAL RMS >3,781 mW/11 V @32 Ω, >564 mW/18.4 V @600 Ω; https://ifi-audio.com/products/idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: ≥4,676 mW/17.3 V @64 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Balanced (<2 ohms)' – upper bound stored – 4-pin XLR; balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.6.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: Balanced RMS '≥564mW/18.4V @600Ω' – 18.4 V stored – 4-pin XLR; balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.6.maxCurrentMa": {
+      "source": "derived: I = V/R = 11 V / 32 Ω = 343.75 mA from rated BAL RMS >3,781 mW / 11 V @ 32 Ω (https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf; https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review); 'Max' rating 7,747 mW/15.7 V @32 Ω would give 490.6 mA – not used – 4-pin XLR; balanced figures assumed to apply to all balanced sockets",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.6.powerMw": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: BAL RMS >3,781 mW/11 V @32 Ω, >564 mW/18.4 V @600 Ω; https://ifi-audio.com/products/idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: ≥4,676 mW/17.3 V @64 Ω – 4-pin XLR; balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.7.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Balanced (<2 ohms)' – upper bound stored – dual 3-pin XLR (L/R); balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.7.maxVrms": {
+      "source": "https://ifi-audio.com/products/idsd-phantom, https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: Balanced RMS '≥564mW/18.4V @600Ω' – 18.4 V stored – dual 3-pin XLR (L/R); balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.7.maxCurrentMa": {
+      "source": "derived: I = V/R = 11 V / 32 Ω = 343.75 mA from rated BAL RMS >3,781 mW / 11 V @ 32 Ω (https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf; https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review); 'Max' rating 7,747 mW/15.7 V @32 Ω would give 490.6 mA – not used – dual 3-pin XLR (L/R); balanced figures assumed to apply to all balanced sockets",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.7.powerMw": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: BAL RMS >3,781 mW/11 V @32 Ω, >564 mW/18.4 V @600 Ω; https://ifi-audio.com/products/idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html: ≥4,676 mW/17.3 V @64 Ω – dual 3-pin XLR (L/R); balanced figures assumed to apply to all balanced sockets",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf, https://ifi-audio.com/products/idsd-phantom, https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: DNR '≥116dBA' balanced at 600 Ω (headphone output, 10–20 kHz); SE ≥115 dBA. Headphone-output figure used as DR proxy – no separate line-out DNR published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/idsd-phantom ('Four Burr-Brown DSD1793s'); https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/ and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html (4x Burr-Brown DSD1793)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/idsd-phantom",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf",
+    "https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review",
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html",
+    "https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom",
+    "https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/"
+  ],
+  "notes": "Flagship DAC/streamer/headphone amp (Jan 2026, $4,499), solid-state and NOS GE5670 tube modes, Class A headphone stage, quad Burr-Brown DSD1793 interleaved, Chrysopoeia FPGA DSD remastering to DSD2048. Ports: inputs.0 USB-B 3.0 (audio), inputs.1 coax S/PDIF, inputs.2 AES3 XLR; outputs.0 XLR line, outputs.1 RCA line, outputs.2/3 two 6.3 mm SE (positive and inverted phase), outputs.4 3.5 mm S-Balanced, outputs.5 4.4 mm BAL, outputs.6 4-pin XLR, outputs.7 dual 3-pin XLR. Not modelled: RJ45/M12/SC-optical network (iFi page calls it 'Optical (SC)' = fibre network; audiophonics lists 'optical Toslink' – checker confirm whether a Toslink audio input exists), Wi-Fi, 2x USB-A + USB-C host (storage/USB out), BNC sync/word-clock in. Line outs are variable: Hi-Fi range 0–4.5 V XLR / 0–2.2 V RCA stored as max; Pro range 0–18 V / 0–9 V (manual gives Pro Fixed ~11.2 V XLR – conflicts with 18 V on page). Gain 0/9/18 dB (manual) not stored (ambiguous reference). Headphone: iFi gives SE and BAL tables only, applied to all SE / all BAL sockets (status verify). maxCurrent derived from RMS rows (not the 'Max' 7,747 mW peak rating). THD+N <0.005% BAL / <0.01% SE are headphone figures at 16 Ω, 20–20k, so dac.thdPlusNPct left out. SNR ≥116 dBA BAL / ≥114 SE. Manual (projekt-akustik copy) differs from current page on power draw (30/60 W vs 27/75 W) and weight – may be an earlier revision. NOT FOUND: line-out output impedances, USB/S-PDIF bit depth from iFi (32-bit USB from audiophonics only), AES rate limits. No bench measurements found."
+}

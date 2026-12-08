@@ -1,0 +1,254 @@
+{
+  "id": "ifi-neo-stream-3",
+  "name": "NEO Stream 3",
+  "category": "source",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 74,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 37,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 106,
+      "thdPlusNPct": 0.0025,
+      "chipset": "Burr-Brown (part no. not published)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'Balanced ≤74Ω'; https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'Balanced 4V RMS'; https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf: 'SE ≤37Ω'; https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'Single-Ended ≤36Ω' – higher upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'Single-Ended 2V RMS'; https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Coaxial (PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Coaxial (PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Coaxial (PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.formats": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Optical (≤192kHz/24bit)' (PCM assumed – S/PDIF; DSD/DoP not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Optical (≤192kHz/24bit)' (PCM assumed – S/PDIF; DSD/DoP not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'S/PDIF Optical (≤192kHz/24bit)' (PCM assumed – S/PDIF; DSD/DoP not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.6.formats": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'AES/EBU (XLR - single link, PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.6.maxSampleRateKhz": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'AES/EBU (XLR - single link, PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.6.maxBitDepth": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'AES/EBU (XLR - single link, PCM ≤192kHz/24bit)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.7.formats": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'I2S via HDMI connector', pinout has DSD Enable pin ('L=PCM, H=DSD') – rates not stated",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'DNR ≥106dBA @ -60dBFS'; SNR ≥106 dBA @0 dBFS also on https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: 'THD+N <0.0025% @ 0dBFS'; https://ifi-audio.com/products/neo-stream-3 and https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf: ≤0.0025% @0dBFS",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/neo-stream-3, https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf, https://ifi-audio.com/blogs/press-release/the-next-generation-introducing-the-neo-stream-3-and-zen-stream-3: DAC stage 'built around a Burr-Brown chipset' – part no. not published; https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf: uses 'the advanced DAC circuitry of our NEO iDSD 2'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 7,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/neo-stream-3",
+    "https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf",
+    "https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf",
+    "https://ifi-audio.com/blogs/press-release/the-next-generation-introducing-the-neo-stream-3-and-zen-stream-3"
+  ],
+  "notes": "Network streamer with Burr-Brown DAC (2025/26, successor to NEO Stream). No audio inputs modelled: Wi-Fi, Ethernet (RJ45 / M12-X / optical via OptiBox isolation) and 2x USB-A + USB-C (front) are network/storage inputs. Outputs: outputs.0 4.4 mm BAL line 4 Vrms/≤74 Ω, outputs.1 RCA 2 Vrms/≤37 Ω (manual ≤36 Ω), outputs.2/3 2x USB-A audio out, outputs.4 coax, outputs.5 optical, outputs.6 AES/EBU XLR (all S/PDIF/AES PCM ≤192/24), outputs.7 I2S on HDMI connector. Analogue outs fixed or variable not stated. Device-wide hi-res support PCM 768 kHz / DSD512 ('native 32Bit/768kHz … over Wi-Fi, LAN, and USB'), but the press release also says '384kHz PCM and DSD512' – USB-out and I2S rates left null (not stated per output). S/PDIF outputs have iPurifier2, USB outputs ANC. NOT FOUND: USB-out and I2S format/rate limits. No bench measurements found."
+}
