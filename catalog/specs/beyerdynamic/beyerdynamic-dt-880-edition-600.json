@@ -1,0 +1,50 @@
+{
+  "id": "beyerdynamic-dt-880-edition-600",
+  "name": "DT 880 Edition 600 Ω",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 600,
+          "sensitivity": {
+            "value": 96,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/872 (DT 880 Edition sheet: 600 Ω version order # 491.322); same on https://global.beyerdynamic.com/p/dt-880-edition and https://europe.beyerdynamic.com/p/dt-880-edition-600-ohms ('600 ohms'), https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/872 (DT 880 Edition sheet, all variants: 'Nominal SPL 96 dB', EN 60268-7); same in https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet and https://global.beyerdynamic.com/p/dt-880-edition, https://europe.beyerdynamic.com/p/dt-880-edition-600-ohms ('Nominal sound pressure level 96 dB'). Reference not printed; stored as dB/mW per beyerdynamic convention (DT 1770 PRO MKII sheet https://api.beyerdynamic.de/amfile/file/download/file/1792 states 'SPL 95 dB @ 1 mW/500 Hz'), and the RAA bench test of the same-family DT 880 Pro 250 Ω measured 95.6 dB/mW (https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564), which rules out a dB/V reading",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://api.beyerdynamic.de/amfile/file/download/file/872",
+    "https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet",
+    "https://global.beyerdynamic.com/p/dt-880-edition",
+    "https://north-america.beyerdynamic.com/p/dt-880-edition",
+    "https://europe.beyerdynamic.com/p/dt-880-edition-600-ohms",
+    "https://www.headphonecheck.com/test/beyerdynamic-dt-880-edition-600-ohm",
+    "https://api.beyerdynamic.de/amfile/file/download/file/1792",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564"
+  ],
+  "notes": "Rated only: 600 Ω, 96 dB SPL (stored as 96 dB/mW = 98.2 dB/V at 600 Ω), 100 mW power handling, THD <0.2%, 5–35,000 Hz. Sensitivity status verify: reference not printed; the sheet gives one SPL for all three impedances. Headphonecheck.com lab lists 567.4 Ω and '89.33 dB' SPL without stated test conditions – not used (not an approved bench source; conditions unknown). 3 m straight single-sided cable, 3.5 mm plug + 6.35 mm adapter (unbalanced TRS). No approved bench measurement of the 600 Ω version found."
+}

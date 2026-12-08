@@ -1,0 +1,48 @@
+{
+  "id": "beyerdynamic-dt-990-edition-32",
+  "name": "DT 990 Edition 32 Ω",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 32,
+          "sensitivity": {
+            "value": 96,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://north-america.beyerdynamic.com/p/dt-990-edition (impedance marked on plug: '32 Ω' = 32 ohm variant) and https://api.beyerdynamic.de/amfile/file/download/file/1180 (DT 990 Edition data sheet: DT 990 32 Ω, order # 483.958, nominal impedance 32 Ω); same in https://www.bax-shop.co.uk/all-headphones/beyerdynamic-dt-990-edition-32-ohm-hi-fi-headphones, https://www.ldlc.com/en/product/PB00535972.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/1180 (nominal SPL '96 dB', shared by all variants, EN 60268-7); same in https://www.bax-shop.co.uk/all-headphones/beyerdynamic-dt-990-edition-32-ohm-hi-fi-headphones ('nominal SPL: 96 dB'). Reference not printed; stored as dB/mW per beyerdynamic convention (sibling sheets state 'SPL (1 mW / 500 Hz)', https://api.beyerdynamic.de/amfile/file/download/file/857) and the RAA bench test of the 600 Ω DT 990 measured 98.0 dB/mW (https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=1961), which rules out a dB/V reading",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://north-america.beyerdynamic.com/p/dt-990-edition",
+    "https://api.beyerdynamic.de/amfile/file/download/file/1180",
+    "https://www.bax-shop.co.uk/all-headphones/beyerdynamic-dt-990-edition-32-ohm-hi-fi-headphones",
+    "https://www.ldlc.com/en/product/PB00535972.html",
+    "https://api.beyerdynamic.de/amfile/file/download/file/857",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=1961"
+  ],
+  "notes": "Rated only: 32 Ω, 96 dB SPL (stored as 96 dB/mW = 111.0 dB/V at 32 Ω; status verify, reference not printed), THD <0.2%, 100 mW power handling, 5–35,000 Hz, 290 g (data sheet, EN 60268-7). 3 m straight cable, 3.5 mm gold plug + 6.35 mm adapter → unbalanced TRS. No bench measurement of the 32 Ω Edition found (RAA has only DT 990 600 Ω and DT 990 PRO 250 Ω – PRO is a different model, not used). bax-shop/LDLC mark it discontinued at retail but it is still listed on north-america.beyerdynamic.com."
+}

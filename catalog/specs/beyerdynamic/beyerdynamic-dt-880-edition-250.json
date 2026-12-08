@@ -1,0 +1,48 @@
+{
+  "id": "beyerdynamic-dt-880-edition-250",
+  "name": "DT 880 Edition 250 Ω",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 250,
+          "sensitivity": {
+            "value": 96,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/872 (DT 880 Edition sheet: 250 Ω version order # 481.793); same in https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet and https://global.beyerdynamic.com/p/dt-880-edition (250 ohm variant)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/872 (DT 880 Edition sheet, all variants: 'Nominal SPL 96 dB', EN 60268-7); same in https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet and https://global.beyerdynamic.com/p/dt-880-edition. Reference not printed; stored as dB/mW per beyerdynamic convention (DT 1770 PRO MKII sheet https://api.beyerdynamic.de/amfile/file/download/file/1792 states 'SPL 95 dB @ 1 mW/500 Hz'), and the RAA bench test of the same-family DT 880 Pro 250 Ω measured 95.6 dB/mW (https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564), which rules out a dB/V reading",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://api.beyerdynamic.de/amfile/file/download/file/872",
+    "https://manualmachine.com/beyerdynamic/dt88032ohm/27738361-data-sheet",
+    "https://global.beyerdynamic.com/p/dt-880-edition",
+    "https://north-america.beyerdynamic.com/p/dt-880-edition",
+    "https://api.beyerdynamic.de/amfile/file/download/file/1792",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564"
+  ],
+  "notes": "Rated only: 250 Ω, 96 dB SPL (stored as 96 dB/mW = 102.0 dB/V at 250 Ω), 100 mW power handling, THD <0.2%, 5–35,000 Hz. Sensitivity status verify: reference not printed; dB/mW per brand convention. Likely shares the DT 880 Pro 250 Ω driver (RAA measured 253.1 Ω / 95.6 dB/mW on the Pro), but the Pro measurement was not transferred to this record. 3 m straight single-sided cable, 3.5 mm plug + 6.35 mm adapter (unbalanced TRS). No bench measurement of the Edition 250 Ω found (RAA's DT 880 250 Ω entry id=1816 is a modded unit)."
+}

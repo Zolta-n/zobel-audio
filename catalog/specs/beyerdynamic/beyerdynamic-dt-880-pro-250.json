@@ -1,0 +1,46 @@
+{
+  "id": "beyerdynamic-dt-880-pro-250",
+  "name": "DT 880 Pro 250 Ω",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 253.1,
+          "sensitivity": {
+            "value": 95.6,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564 (DT 880 Pro, measured band average 40 Hz–15 kHz 252.9/253.3 Ω L/R → 253.1 Ω; 234.5/234.3 Ω at 1 kHz). Rated 250 Ω (https://api.beyerdynamic.de/amfile/file/download/file/861 DT 880 PRO sheet order # 490.970; https://global.beyerdynamic.com/p/dt-880-pro)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564 (measured average 100 Hz–10 kHz 94.9/96.2 dB/mW SPL = 100.8/102.2 dB/V L/R → mean 95.6 dB/mW; 1 kHz 99.1/100.4 dB/V). Rated 'Nominal SPL 96 dB', reference not printed (https://api.beyerdynamic.de/amfile/file/download/file/861, https://global.beyerdynamic.com/p/dt-880-pro) – agrees within 0.5 dB as dB/mW",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=564",
+    "https://api.beyerdynamic.de/amfile/file/download/file/861",
+    "https://global.beyerdynamic.com/p/dt-880-pro",
+    "https://north-america.beyerdynamic.com/p/dt-880-pro"
+  ],
+  "notes": "Measured values kept (Reference Audio Analyzer bench report 'DT 880 Pro Default'): 253.1 Ω band average (≈234 Ω at 1 kHz), 95.6 dB/mW (101.5 dB/V); L/R channel imbalance 1.3 dB in that unit. Rated 250 Ω / 96 dB SPL (reference not printed; beyerdynamic convention 1 mW/500 Hz), 100 mW power handling, THD <0.2%, 5–35,000 Hz. Only offered in 250 Ω. 3 m coiled cable, 3.5 mm plug + 6.35 mm adapter → unbalanced TRS. RAA does not state unit/production year."
+}

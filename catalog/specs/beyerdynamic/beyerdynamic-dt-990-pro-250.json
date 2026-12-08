@@ -1,0 +1,45 @@
+{
+  "id": "beyerdynamic-dt-990-pro-250",
+  "name": "DT 990 Pro 250 Ω",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 267.6,
+          "sensitivity": {
+            "value": 93.4,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=565 (measured band average 40 Hz–15 kHz 268.7/266.5 Ω L/R → 267.6 Ω; 235.9/234.0 Ω at 1 kHz). Rated 250 Ω (https://api.beyerdynamic.de/amfile/file/download/file/863 DT 990 PRO data sheet; https://global.beyerdynamic.com/p/dt-990-pro variant list)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=565 (measured average 100 Hz–10 kHz 94.2/92.5 dB/mW SPL = 99.9/98.2 dB/V L/R → 93.4 dB/mW; 1 kHz 97.8/95.6 dB/V). Rated 96 dB SPL, reference not printed (https://api.beyerdynamic.de/amfile/file/download/file/863; https://global.beyerdynamic.com/p/dt-990-pro) – 2.6 dB above the measured average",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=565",
+    "https://api.beyerdynamic.de/amfile/file/download/file/863",
+    "https://global.beyerdynamic.com/p/dt-990-pro",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=1817"
+  ],
+  "notes": "Measured values kept (Reference Audio Analyzer 'Default' report id=565): 267.6 Ω band average (≈235 Ω at 1 kHz), 93.4 dB/mW (≈99.1 dB/V); note 1.7 dB L/R sensitivity imbalance in the tested unit. Rated 250 Ω / 96 dB SPL (reference not printed; beyerdynamic convention 1 mW/500 Hz), 100 mW power handling, THD <0.2%, 5–35,000 Hz. 3 m coiled cable, 3.5 mm plug + 6.35 mm adapter → unbalanced TRS. RAA also has an 'Old Cushions' report (id=1817), not used. RAA does not state unit/production year."
+}

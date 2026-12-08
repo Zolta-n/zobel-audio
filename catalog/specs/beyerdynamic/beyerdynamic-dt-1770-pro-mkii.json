@@ -1,0 +1,46 @@
+{
+  "id": "beyerdynamic-dt-1770-pro-mkii",
+  "name": "DT 1770 Pro MKII",
+  "category": "headphone",
+  "manufacturer": "Beyerdynamic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 30,
+          "sensitivity": {
+            "value": 95,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/1792 (DT 1770 PRO MKII sheet, order # 1000310: 'Nominal impedance 30 Ω'); same on https://global.beyerdynamic.com/p/dt-1770-pro ('30 ohms', MKII page)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://api.beyerdynamic.de/amfile/file/download/file/1792 ('Sound pressure level 95 dB @ 1 mW/500 Hz; 110 dB @ 1 V/500 Hz' – consistent: 1 V into 30 Ω = 33.3 mW → +15.2 dB); same on https://global.beyerdynamic.com/p/dt-1770-pro ('95 dBSPL (1mW/500Hz)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://api.beyerdynamic.de/amfile/file/download/file/1792",
+    "https://global.beyerdynamic.com/p/dt-1770-pro",
+    "https://north-america.beyerdynamic.com/p/dt-1770-pro-mk-2",
+    "https://www.headphonecheck.com/test/beyerdynamic-dt-1770-pro-mkii/"
+  ],
+  "notes": "Rated only (no bench test of the MKII in the approved sources; Rtings/RAA cover only the original DT 1770 PRO, ASR blocked): 30 Ω, 95 dB SPL @ 1 mW/500 Hz = 110 dB @ 1 V/500 Hz, 5–40,000 Hz, THD 0.20% @ 100 Hz / 0.04% @ 500 Hz / 0.1% @ 1 kHz, power handling 30 mW continuous / 100 mW short-term. Headphonecheck.com lab lists 31.3 Ω measured (agrees) and '96.06 dB' SPL without stated conditions – not used. Detachable single-sided 3-pin mini-XLR cables (3 m straight, 5 m coiled) terminated in 3.5 mm stereo jack + 6.35 mm adapter → unbalanced TRS at the amp end (global page table says 6.35 mm jack plug)."
+}
