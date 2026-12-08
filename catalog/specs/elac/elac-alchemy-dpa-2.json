@@ -1,0 +1,110 @@
+{
+  "id": "elac-alchemy-dpa-2",
+  "name": "Alchemy DPA-2",
+  "category": "power_amp",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 11900,
+          "inputSensitivityVrms": 4.76
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 4.76
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 202
+            },
+            {
+              "ohm": 4,
+              "watts": 339
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.078,
+          "gainDb": 18.7,
+          "inputSensitivityVrms": 4.76
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements: single-ended input 11.9 kΩ at 20 Hz and 1 kHz (10.7 kΩ at 20 kHz). Rated 'RCA=12K' (https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(210 W × 8 Ω) = 40.99 V rated stereo output (https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-specifications) ÷ 10^(18.7/20) = 8.61 (Stereophile measured gain, stereo, Normal gain setting) = 4.76 Vrms; not published by ELAC. High-gain setting (+5.9 dB) would need ~2.4 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements: balanced input impedance 18 kΩ from 20 Hz to 20 kHz (9 kΩ per phase). Rated 'XLR=19K' (https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(210 W × 8 Ω) = 40.99 V ÷ 10^(18.7/20) = 4.76 Vrms (rated 210 W/8 Ω stereo; Stereophile measured 18.7 dB gain 'with both types of inputs', Normal gain)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements: stereo mode clipping (1% THD+N) 202 W into 8 Ω; 339 W into 4 Ω with ONE channel driven. Rated stereo 210 W/8 Ω, 325 W/4 Ω (1 kHz, 1% THD; https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-specifications; sell sheet https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf 'Stereo 325W/ch @ 4Ohms')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Lowest load ELAC rates power into (4 Ω, https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf; https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-specifications); no explicit minimum load or 2 Ω rating published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements: stereo output impedance 0.078 Ω at 20 Hz and 1 kHz, 0.095 Ω at 20 kHz. Rated '0.03 Ohms @ 1KHz' (https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf); no damping factor published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements: 'voltage gain of 18.7dB into 8 ohms with both types of inputs' (stereo, Normal gain; High gain +5.9 dB). Sell sheet (https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf) says 'Stereo 24dB/30dB - Mono 18dB/24dB' – appears swapped vs measured (mono measured 24.6/30.4 dB)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(210 W × 8 Ω) = 40.99 V ÷ 10^(18.7/20) = 4.76 Vrms (rated 210 W/8 Ω, Stereophile measured gain 18.7 dB, Normal gain)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-measurements",
+    "https://stereophile.com/content/elac-alchemy-series-dpa-2-power-amplifier-specifications",
+    "https://elac.com/download/dpa-2/alchemydpa-2-sell-sheet.pdf",
+    "https://www.areadvd.de/tests/xxl-test-elac-alchemy-stereoverstaerker-dpa-2-plus-vorverstaerker-streamer-ddp-2/"
+  ],
+  "notes": "Alchemy DPA-2 (current model; Stereophile reviewed this exact model at $1495). Class D output with discrete FET / class-A input stage. Ports: RCA (inputs.0) and XLR (inputs.1), two pairs of binding posts (one stereo speaker_out modelled), 12 V trigger. Stereo/Normal-gain configuration is modelled; switchable High gain (+5.9 dB measured) and MONO/BRIDGED mode are NOT modelled (would need a separate record): mono rated 625 W/8 Ω (sell sheet; Stereophile spec also lists 420 W/4 Ω mono), measured mono 590 W/8 Ω and 550 W/4 Ω clipping, gain 24.6/30.4 dB, Zout 0.105 Ω. Measured S/N (Stereophile, ref 1 W/8 Ω, RCA shorted) 82 dB wideband, 95.4 dB audio band, 98.1 dB A-wtd; rated >94 dB. Rated THD+N 0.003% @1 W/8 Ω, 0.1% @300 W/4 Ω; 5 Hz–20 kHz ±0.2 dB; separation 70 dB. powerW: 8 Ω measured both-channels clipping 202 W (rated 210 W); 4 Ω measured 339 W with only ONE channel driven (rated 325 W both channels) – checker may prefer rated 325 W. Rated vs measured gain/Zout disagree (sell sheet gain figures look swapped; rated Zout 0.03 Ω) – measured kept."
+}

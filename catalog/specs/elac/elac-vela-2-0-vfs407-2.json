@@ -1,0 +1,56 @@
+{
+  "id": "elac-vela-2-0-vfs407-2",
+  "name": "Vela 2.0 VFS407.2",
+  "category": "speaker",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.2,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 130
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://elac.com/vfs407-2 ('Nominal | Minimum Impedance 4Ω | 3.2Ω at 200 Hz'); https://www.kirstein.de/en/HiFi/HiFi-Speakers/ELAC-Vela-2-0-VFS407-2-Floorstand-Gloss-Black.html ('Nominal Impedance: 4 Ohm'); https://fidelity-hh.de/en/products/vela-fs-407-2-stuck ('4 ohms'); https://elac.com/download/vbs403-2/elac-vela-2-factsheet-en.pdf ('4 Ω')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://elac.com/vfs407-2 ('4Ω | 3.2Ω at 200 Hz'); https://www.kirstein.de/en/HiFi/HiFi-Speakers/ELAC-Vela-2-0-VFS407-2-Floorstand-Gloss-Black.html ('Minimum Impedance: 3.2 Ohm at 200 Hz'). CONFLICT: https://fidelity-hh.de/en/products/vela-fs-407-2-stuck gives 'min. 3.5 ohms' and the ELAC Vela 2 factsheet https://elac.com/download/vbs403-2/elac-vela-2-factsheet-en.pdf column read as FS 407 gives '3,5 Ω at 200 Hz'; lower (official product page) value kept",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://elac.com/vfs407-2 ('88 dB at 2.83 V/m'); https://www.kirstein.de/en/HiFi/HiFi-Speakers/ELAC-Vela-2-0-VFS407-2-Floorstand-Gloss-Black.html ('88 dB at 2.83 V/m'); https://fidelity-hh.de/en/products/vela-fs-407-2-stuck ('88 dB (2.83 V/1 m)'); https://elac.com/download/vbs403-2/elac-vela-2-factsheet-en.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://elac.com/vfs407-2 ('Nominal | Peak Power Handling 130 W | 170 W'); https://www.kirstein.de/en/HiFi/HiFi-Speakers/ELAC-Vela-2-0-VFS407-2-Floorstand-Gloss-Black.html ('Nominal Power Handling: 130 watts'); https://elac.com/download/vbs403-2/elac-vela-2-factsheet-en.pdf ('130 W | 170 W')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://elac.com/vfs407-2",
+    "https://www.kirstein.de/en/HiFi/HiFi-Speakers/ELAC-Vela-2-0-VFS407-2-Floorstand-Gloss-Black.html",
+    "https://fidelity-hh.de/en/products/vela-fs-407-2-stuck",
+    "https://elac.com/download/vbs403-2/elac-vela-2-factsheet-en.pdf"
+  ],
+  "notes": "2.5-way bass reflex floorstander, JET 6 tweeter + 2 × 150 mm AS-XR cones, crossover 450 | 2400 Hz, 30–50,000 Hz (IEC 268-5), recommended amp 40–300 W/ch, peak power 170 W (ELAC). All values rated; no bench test of the .2 version found (Hi-Fi News lab report https://hifinews.com/content/elac-vela-fs-407-loudspeaker-lab-report is for the original 2018 Vela FS 407, not used). Min impedance conflict 3.2 Ω (elac.com, Kirstein) vs 3.5 Ω (Fidelity, factsheet) – 3.2 Ω stored, checker please review."
+}
