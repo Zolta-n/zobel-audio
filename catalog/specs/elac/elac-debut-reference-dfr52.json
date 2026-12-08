@@ -1,0 +1,53 @@
+{
+  "id": "elac-debut-reference-dfr52",
+  "name": "Debut Reference DFR52",
+  "category": "speaker",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 140
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://elac.com/dfr52 (Nominal Impedance 6 Ω); ELAC Debut Reference operating manual https://www.kirstein.de/docs/manuals/00123285/manual_F_concat_298b0e919fa5464987ade29bee75ba3081fd52462164d15bb06dd7c6b8e11680.pdf (6 Ohms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://elac.com/dfr52 ('87dB @ 2.83v/1m'); ELAC Debut Reference operating manual https://www.kirstein.de/docs/manuals/00123285/manual_F_concat_298b0e919fa5464987ade29bee75ba3081fd52462164d15bb06dd7c6b8e11680.pdf ('87db @ 2.83v/1m')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://elac.com/dfr52 ('Max Power Input 140 Watts'); ELAC Debut Reference operating manual https://www.kirstein.de/docs/manuals/00123285/manual_F_concat_298b0e919fa5464987ade29bee75ba3081fd52462164d15bb06dd7c6b8e11680.pdf ('Max Power Input 140 Watts')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://elac.com/dfr52",
+    "https://www.kirstein.de/docs/manuals/00123285/manual_F_concat_298b0e919fa5464987ade29bee75ba3081fd52462164d15bb06dd7c6b8e11680.pdf",
+    "https://fidelity-hh.de/en/products/debut-reference-dfr52-stuck",
+    "https://www.areadvd.de/tests/test-elac-debut-reference-dfr52-attraktive-schlanke-standbox-mit-erstaunlichen-klanglichen-faehigkeiten/"
+  ],
+  "notes": "Rated: 3-way bass reflex, 42 Hz–35 kHz, crossover 90/2,200 Hz, 1\" soft dome + 3× 5¼\" aramid-fibre woofers, 3 front ports, single-wire terminals. ELAC states 'Max Power Input' (no separate continuous/peak or recommended amplifier range), stored as rated power handling. ELAC publishes no minimum impedance; no bench measurement found (Erin's measured the DBR62 bookshelf only; areaDVD review has no lab data), so minImpedanceOhm is null. Retailers fidelity-hh.de and kirstein.de repeat 6 Ω / 87 dB @ 2.83 V/1 m / 140 W."
+}

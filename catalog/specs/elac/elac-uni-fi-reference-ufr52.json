@@ -1,0 +1,52 @@
+{
+  "id": "elac-uni-fi-reference-ufr52",
+  "name": "Uni-Fi Reference UFR52",
+  "category": "speaker",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 140
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://elac.com/ufr52 (Nominal impedance 6 Ω); ELAC Uni-Fi Reference manual https://manuals.online/elac/speakers/uni-fi-reference-ubr62/user-manual/142ls (UFR52 6 Ohms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://elac.com/ufr52 ('86db'); ELAC Uni-Fi Reference manual https://manuals.online/elac/speakers/uni-fi-reference-ubr62/user-manual/142ls (86 dB). ELAC states NO measurement condition for the Uni-Fi Reference line; stored as 2.83 V/1 m because ELAC quotes 2.83 V/1 m for its other current lines (Debut Reference, Debut 3.0, Uni-Fi UB5/UF5). At 6 Ω a 1 W/1 m figure would be ~1.2 dB lower at 2.83 V. Sister UBR62 (rated 85 dB) measured ~83 dB @ 2.83 V (Erin's Audio Corner), so the rating may be optimistic",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://elac.com/ufr52 ('Maximum power input 140 Watts'); ELAC Uni-Fi Reference manual https://manuals.online/elac/speakers/uni-fi-reference-ubr62/user-manual/142ls (140 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://elac.com/ufr52",
+    "https://manuals.online/elac/speakers/uni-fi-reference-ubr62/user-manual/142ls",
+    "https://audioholics.com/tower-speaker-reviews/elac-uni-fi",
+    "https://speakerdecision.com/review/ELAC-Uni-Fi-Reference-UFR52"
+  ],
+  "notes": "Rated: 3-way bass reflex, 40 Hz–35 kHz, crossover 220/1,800 Hz, 4\" aluminium midrange concentric with 1\" soft dome + 3× 5¼\" aluminium woofers, bi-wire 5-way posts. Sensitivity condition not published by ELAC for this line (see field_meta; status verify). No bench measurement of the UFR52 found (Audioholics page is a preview with specs only; Erin measured only the UBR62), and ELAC publishes no minimum impedance, so minImpedanceOhm is null. ELAC gives 'Maximum power input 140 W', no recommended amplifier range."
+}

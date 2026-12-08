@@ -1,0 +1,129 @@
+{
+  "id": "wiim-mini",
+  "name": "Mini",
+  "category": "source",
+  "manufacturer": "WiiM",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 33,
+          "maxOutputVrms": 2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 106,
+      "thdPlusNPct": 0.0025,
+      "chipset": "TI PCM5121"
+    }
+  },
+  "sources": [
+    "https://www.wiimhome.com/wiimmini/specs",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf",
+    "https://www.stereophile.com/content/wiim-mini-streaming-da-preamplifier-specifications",
+    "https://everand.com/article/581898770/Measurements",
+    "https://www.hifireport.com/wiim-mini-review/",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMPRO/WIIMPRO_Which WiiM streamer is best for me.pdf",
+    "https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf"
+  ],
+  "notes": "WiiM Mini (2022) puck streamer. TI Burr-Brown PCM5121 DAC. Ports: inputs.0 3.5 mm aux in (1 Vrms, ADC 48 kHz/16-bit), outputs.0 3.5 mm aux line out, outputs.1 Toslink (bit-perfect 192/24). connector 'trs' = 3.5 mm stereo jack. No coax and no optical in (WiiM comparison charts wrap columns – wiimhome specs list Aux In only). USB-C power only; Wi-Fi/Bluetooth not modelled. Bench: Stereophile (John Atkinson, 2022, measurements sidebar seen via Everand preview, stereophile.com measurements page not fetchable) source impedance 33 Ω 20 Hz–20 kHz (hifireport review cites the same). Max output: Sevenoaks spec sheet 'Power Output=2Vrms' (aux in/BT in to aux out); Stereophile spec sidebar says max output '1V or 2V RMS' (selectable level?) – 2 V stored, checker may confirm. Rated (wiimhome): SNR 106 dB, THD+N -92 dB (0.0025%), FR 20 Hz–20 kHz ±0.1 dB. Spec-sheet path figures differ (aux out SNR 102–103 dB, THD+N 0.009%/0.05%; Stereophile sidebar S/N 102–105 dB, THD+N 0.005–0.05%) – wiimhome DAC figures kept. NOT FOUND: aux-in impedance/sensitivity, measured output level, measured S/N/THD (Everand preview cut off).",
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: 'Aux In: 1 Vrms' (ADC 48 kHz/16-bit); https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf '1 x 3.5 mm Analog Aux input, 1Vrms'; https://www.stereophile.com/content/wiim-mini-streaming-da-preamplifier-specifications line input 'max 1V' – read as ADC full-scale input level",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://everand.com/article/581898770/Measurements (Stereophile measurements sidebar, Everand reprint): 'the source impedance was a low 33 ohms from 20Hz to 20kHz'; https://www.hifireport.com/wiim-mini-review/ cites the same 33 ohms",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf: Aux in to Aux out / BT in to Aux out 'Power Output=2Vrms'; https://www.stereophile.com/content/wiim-mini-streaming-da-preamplifier-specifications 'Max output 1V or 2V RMS' – 2 V upper setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: Analog Out SNR '106 dB' (S/N as DR proxy); https://henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMPRO/WIIMPRO_Which WiiM streamer is best for me.pdf and https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf 'SNR 106dB'; https://www.hifireport.com/wiim-mini-review/ 106 dB SNR. https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf aux-out path SNR 102–103 dB – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: THD+N (Analog Out) '-92 dB (0.0025%)'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMPRO/WIIMPRO_Which WiiM streamer is best for me.pdf and https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf '-92 dB (0.0025%)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: 'TI Burr-Brown PCM5121'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/WIIMPRO/WIIMPRO_Which WiiM streamer is best for me.pdf and https://cdn.abicart.com/shop/1785/art89/211571989-4426a8-WiiM_Product_Comparison_Chart_and_Specs_Ultra.pdf 'TI PCM 5121'; https://www.hifireport.com/wiim-mini-review/ 'Burr-Brown PCM5121'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: Optical (SPDIF) Out 'Bit-perfect output, up to 192 kHz, 24-bit'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf 'bit perfect output, up to 192 kHz, 24-bit' (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: Optical (SPDIF) Out 'Bit-perfect output, up to 192 kHz, 24-bit'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf 'bit perfect output, up to 192 kHz, 24-bit' (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.wiimhome.com/wiimmini/specs: Optical (SPDIF) Out 'Bit-perfect output, up to 192 kHz, 24-bit'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/Wiim Mini Spec Sheet.pdf 'bit perfect output, up to 192 kHz, 24-bit' (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "elac-elegant-bs305",
+  "name": "Elegant BS305",
+  "category": "speaker",
+  "manufacturer": "ELAC",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "ELAC Elegant BS305 sales sheet https://elac.com/download/bs305/elegant-bs305-sales-sheet-en_1.0.0.pdf ('Nominal Impedance 4 Ω'); German sheet https://elac.com/download/bs305/elegant-bs305-sales-sheet-de_1.0.0_1.pdf; https://addictedtoaudio.com.au/products/elac-elegant-305-bookshelf-speakers ('4Ω'); https://fidelity-hh.de/en/products/elegant-bs-305-stuck ('4 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://elac.com/download/bs305/elegant-bs305-sales-sheet-en_1.0.0.pdf ('Sensitivity @2.83 v/1m 86 dB'); https://addictedtoaudio.com.au/products/elac-elegant-305-bookshelf-speakers ('Sensitivity (2.83 V/1m) 86 dB'); https://fidelity-hh.de/en/products/elegant-bs-305-stuck ('86 dB (@2.83 V/1m)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "ELAC publishes no nominal power handling (only 'Peak Power Handling 120 W'); upper end of recommended amplifier power 50–150 W / channel (https://elac.com/download/bs305/elegant-bs305-sales-sheet-en_1.0.0.pdf; https://fidelity-hh.de/en/products/elegant-bs-305-stuck)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://elac.com/download/bs305/elegant-bs305-sales-sheet-en_1.0.0.pdf",
+    "https://elac.com/download/bs305/elegant-bs305-sales-sheet-de_1.0.0_1.pdf",
+    "https://addictedtoaudio.com.au/products/elac-elegant-305-bookshelf-speakers",
+    "https://fidelity-hh.de/en/products/elegant-bs-305-stuck",
+    "https://www.sound-advice.online/product-reviews/elac-elegant-bs-305"
+  ],
+  "notes": "2-way bass reflex standmount, 25 mm fabric dome + 115 mm AS-cone woofer; crossover 3500 Hz; rated 42 Hz–23 kHz; recommended amp 50–150 W. Power handling: no continuous rating published; 150 W is the top of the recommended amp range (estimated_typical) and is ABOVE ELAC's 120 W peak rating – treat with caution. Minimum impedance not published and no bench measurement found (sound-advice.online review has listening only)."
+}
