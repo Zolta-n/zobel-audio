@@ -1,0 +1,176 @@
+{
+  "id": "wiim-vibelink-amp",
+  "name": "Vibelink Amp",
+  "category": "power_amp",
+  "manufacturer": "WiiM",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 3,
+          "outputImpedanceOhm": null,
+          "gainDb": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 120,
+      "thdPlusNPct": 0.0005,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "sources": [
+    "https://www.wiimhome.com/wiimvibelink/specs",
+    "https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf",
+    "https://www.nubert.de/en/wiim-vibelink-amp/a044701",
+    "https://www.audioholics.com/amplifier-reviews/wiim-vibelink-amp",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/wiims-compact-and-affordable-vibelink-amp-stereo-amplifier-officially-launches-with-confirmed-prices"
+  ],
+  "notes": "WiiM Vibelink Amp (2025), non-streaming stereo power amp with built-in DAC: TI TPA3255 Class D with PFFB, ES9039Q2M, six OPA1612. Ports: inputs.0 RCA line in ('pure analog signal path, no ADC'), inputs.1 Toslink, inputs.2 coax S/PDIF (both 192/24 PCM); 12 V trigger in not modelled. Output: outputs.0 gold-plated binding posts (stereo or dual-mono). No pre-out, sub-out or headphone jack. Rated 100 W/8 Ω, 200 W/4 Ω via digital inputs; WiiM FAQ says the RCA input reaches only 60 W/8 Ω, 120 W/4 Ω (gain-limited analogue path) – stored powerW is the digital-input rating. THD+N 0.0005%, SNR/DR ≥120 dB, FR 20 Hz–20 kHz ±0.5 dB. Impedance range 3–8 Ω (wiimhome) vs 2.67–8 Ω (Audioholics) – status verify. NOT FOUND: gain, input sensitivity, input impedance, damping factor/output impedance. No bench measurement found (Audioholics: 'haven't measured'; only forum user tests). DAC section applies to digital inputs only.",
+  "field_meta": {
+    "inputs.1.formats": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Optical (TOSLINK) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same (stereo PCM only, no DD/DTS); https://www.nubert.de/en/wiim-vibelink-amp/a044701 (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Optical (TOSLINK) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same (stereo PCM only, no DD/DTS); https://www.nubert.de/en/wiim-vibelink-amp/a044701 ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Optical (TOSLINK) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same (stereo PCM only, no DD/DTS); https://www.nubert.de/en/wiim-vibelink-amp/a044701 ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Coaxial (S/PDIF) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same; https://www.nubert.de/en/wiim-vibelink-amp/a044701 (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Coaxial (S/PDIF) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same; https://www.nubert.de/en/wiim-vibelink-amp/a044701 ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '1x Coaxial (S/PDIF) – Up to 192kHz/24-bit'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf same; https://www.nubert.de/en/wiim-vibelink-amp/a044701 ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: '100W per channel at 8Ω', '200W per channel at 4Ω' (FAQ: via optical/coax; RCA input 60 W/8 Ω, 120 W/4 Ω); https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf, https://www.nubert.de/en/wiim-vibelink-amp/a044701 and https://www.audioholics.com/amplifier-reviews/wiim-vibelink-amp same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: 'Impedance range: 3~8 ohms'. https://www.audioholics.com/amplifier-reviews/wiim-vibelink-amp summary box gives 'Terminating Impedance: 2.67~8 Ohms' – conflict, wiimhome value kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: 'Dynamic range: ≥120dB', SNR ≥120 dB; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf 'SNR (Analog Out): 120 dB'; https://www.audioholics.com/amplifier-reviews/wiim-vibelink-amp 120 dB A-weighted",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: THD+N '≤0.0005%'; https://www.richersounds.com/content/product_files/WiiMVibelinkAmpManual.pdf '-105 dB (0.0005%)'; https://www.nubert.de/en/wiim-vibelink-amp/a044701 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.wiimhome.com/wiimvibelink/specs: 'ESS 9039Q2M' (FAQ: ES9039Q2M)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    }
+  ]
+}

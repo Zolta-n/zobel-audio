@@ -1,0 +1,172 @@
+{
+  "id": "wiim-amp",
+  "name": "Amp",
+  "category": "integrated",
+  "manufacturer": "WiiM",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 6250,
+          "inputSensitivityVrms": 2.07
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 64
+            },
+            {
+              "ohm": 4,
+              "watts": 125
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 20.5,
+          "inputSensitivityVrms": 2.07
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 55,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 98,
+      "thdPlusNPct": 0.0025,
+      "chipset": "ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1: line input (single-ended RCA) impedance 6250 Ω at 20 Hz and 1 kHz, 6050 Ω at 20 kHz (1 kHz value stored); not published by WiiM",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(60 W × 8 Ω) = 21.91 V rated output ÷ 10^(20.5/20) (Stereophile measured gain 20.5 dB, https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1) = 2.07 Vrms for rated 60 W/8 Ω at maximum volume; not published by WiiM or measured directly",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp / https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-specifications: TosLink optical input; WiiM lists PCM formats only for optical (DSD not listed)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-2: optical input locked to S/PDIF data up to 192 kHz (frequency response measured at 44.1/96/192 kHz); WiiM/Audioholics (https://www.audioholics.com/gadget-reviews/wiim-amp) 'up to 24-bit/192kHz' device-wide",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.audioholics.com/gadget-reviews/wiim-amp: 'high-res audio up to 24-bit/192kHz' (device-wide); https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp: 192 kHz/24-bit (listed for ADC/analogue input)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/WIIMAMP/WIIMAMP_Hi-Fi News Review.pdf (Hi-Fi News lab report): continuous power <1% THD 64 W/8 Ω, 125 W/4 Ω (lower of the two bench reports stored); Stereophile https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1: clipping (1% THD+N, both channels driven) 66 W/8 Ω, 129 W/4 Ω. Rated 60 W/8 Ω, 120 W/4 Ω (https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp; https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-specifications). HFN dynamic: 59/110/194/135 W into 8/4/2/1 Ω",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp: power rated at 8 and 4 Ω only; no explicit minimum impedance published – lowest rated load (4 Ω) stored. HFN measured 194 W dynamic into 2 Ω (https://henleyaudio.co.uk/Media/downloads/products/WIIMAMP/WIIMAMP_Hi-Fi News Review.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1: loudspeaker output impedance 0.1 Ω at 20 Hz and 1 kHz, 1.1 Ω at 20 kHz (includes 6 ft cable); HFN https://henleyaudio.co.uk/Media/downloads/products/WIIMAMP/WIIMAMP_Hi-Fi News Review.pdf: 0.064–1.74 Ω (20 Hz–20 kHz). 1 kHz value stored; rises strongly at HF (output filter). No damping factor published by WiiM",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1: voltage gain 20.5 dB at 1 kHz into 8 Ω, line input → speaker out, volume at maximum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(60 W × 8 Ω) = 21.91 V ÷ 10^(20.5/20) = 2.07 Vrms (rated 60 W/8 Ω, Stereophile measured gain 20.5 dB)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1: subwoofer output source impedance 55 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp: SNR (analog out) 98 dB; same 98 dB in https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-specifications and https://www.audioholics.com/gadget-reviews/wiim-amp. HFN measured A-wtd S/N re 0 dBW 97.7 dB optical / 88.3 dB line (https://henleyaudio.co.uk/Media/downloads/products/WIIMAMP/WIIMAMP_Hi-Fi News Review.pdf); Stereophile S/N re 1 W/8 Ω, line input shorted, max volume: 90 dB A-wtd (https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp: THD+N (analog out, at 5 W) −92 dB (0.0025%); Stereophile spec/Audioholics quote '0.002% (−92 dB)' (https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-specifications, https://www.audioholics.com/gadget-reviews/wiim-amp) – −92 dB = 0.0025%, stored. Measured at 5 W, NOT near full scale. HFN measured 0.00045–0.013% optical, 0.005–0.10% line (20 Hz–20 kHz re 1 W); Stereophile 0.01% at 20 W/8 Ω 1 kHz (line)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp: DAC 'ESS 9018 K2M'; https://www.audioholics.com/gadget-reviews/wiim-amp: 'ESS Sabre DAC ES9018'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-1",
+    "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-measurements-page-2",
+    "https://www.stereophile.com/content/wiim-amp-streaming-da-integrated-amplifier-specifications",
+    "https://henleyaudio.co.uk/Media/downloads/products/WIIMAMP/WIIMAMP_Hi-Fi News Review.pdf",
+    "https://faq.wiimhome.com/support/solutions/articles/72000616467-technical-specification-of-the-wiim-amp",
+    "https://www.audioholics.com/gadget-reviews/wiim-amp",
+    "https://www.erinsaudiocorner.com/electronics/wiim_amp"
+  ],
+  "notes": "WiiM Amp (original, 2023; ES9018K2M) – current alongside Amp Pro/Amp Ultra. Compact Class D streaming amp. Ports: RCA line in (inputs.0; digitised by ADC at 48 kHz per Stereophile's response cut-off above 22 kHz, WiiM lists ADC up to 192/24), TosLink optical (inputs.1), HDMI ARC (no HDMI connector in types.ts – not modelled), USB-C (WiiM FAQ: USB disk input + USB audio out; Stereophile spec calls it a digital input – not modelled), Ethernet, Wi-Fi, Bluetooth 5.1, AirPlay 2/Chromecast/Spotify/Tidal Connect/Roon Ready (streaming not modelled). Outputs: binding posts (outputs.0), mono RCA sub out with 30–200 Hz crossover (outputs.1). No headphone jack. Measured: Stereophile (66/129 W clipping 8/4 Ω, gain 20.5 dB, Zin 6.25 kΩ, Zout 0.1 Ω/1.1 Ω @20 kHz, sub out 55 Ω with −6 dB at 100 Hz with crossover at 100 Hz – passband sub gain not stated so gainDb omitted; S/N 90 dBA re 1 W; separation 67 dB; optical ~17–18 bit resolution, 19.1 kHz FS 3rd harmonic 0.05%); Hi-Fi News lab report via Henley Audio PDF (hifinews.com page itself failed to fetch): 64/125 W cont., dynamic 59/110/194/135 W 8/4/2/1 Ω, Zout 0.064–1.74 Ω, S/N 88.3/97.7 dB line/opt, power 11 W idle. Erin's Audio Corner has output-impedance / power / sub-voltage charts only as images (not readable). Rated: 60 W/8 Ω, 120 W/4 Ω, SNR 98 dB, THD+N 0.0025% @5 W. dac fields are rated whole-chain (speaker out) figures. Input sensitivity derived from rated 60 W and measured gain. NOT FOUND: sub-out maximum level; Audio Science Review review exists but site blocked here."
+}

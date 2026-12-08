@@ -1,0 +1,186 @@
+{
+  "id": "wiim-pro-plus",
+  "name": "Pro Plus",
+  "category": "source",
+  "manufacturer": "WiiM",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 10,
+          "maxOutputVrms": 1.97
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109.2,
+      "thdPlusNPct": 0.00023,
+      "intrinsicJitterPs": 20,
+      "chipset": "AKM AK4493SEQ"
+    }
+  },
+  "sources": [
+    "https://wiimhome.com/products/wiim-pro-plus/",
+    "https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf",
+    "https://hifinews.com/content/wiim-pro-plus",
+    "https://hifinews.com/content/wiim-pro-plus-lab-report"
+  ],
+  "notes": "WiiM Pro Plus (2023) streamer. AKM AK4493SEQ DAC, TI PCM1861 ADC for line in (digitised). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink (192/24 PCM, no DD/DTS); outputs.0 RCA line out fixed/variable, outputs.1 Toslink, outputs.2 coax (192/24 bit-perfect). USB-C is power only (no USB audio); Ethernet, Wi-Fi, Bluetooth, 12 V trigger not modelled. Bench (Hi-Fi News lab, via Henley Audio PDF reprint; hifinews.com lab page failed to load): 1.97 Vrms fixed / 10 Ω, A-wtd S/N 109.2 dB, THD 0.00005% (1 kHz 0 dBFS) / 0.00025% (-30 dBFS), 20 kHz THD+N 0.0006%, jitter 20/15/10 ps (48/96/192 kHz), FR -0.7 dB @40 kHz. Rated: SNR 121 dB, THD+N -113 dB (0.00023%), FR 20 Hz–20 kHz ±0.1 dB. dac.dynamicRangeDb = measured S/N (rated 121 dB). NOT FOUND: line-in impedance/sensitivity.",
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: 'Line In: 2 Vrms', converted by ADC (TI PCM1861, 192 kHz/24-bit) – read as ADC full-scale input level",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF In (optical) 'Up to 192 kHz/24-bit', stereo PCM only (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF In (optical) 'Up to 192 kHz/24-bit', stereo PCM only ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF In (optical) 'Up to 192 kHz/24-bit', stereo PCM only ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf: Hi-Fi News lab 'Maximum output level / Impedance 1.97Vrms (fixed) / 10ohm'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf: Hi-Fi News lab 1.97 Vrms (fixed output); wiimhome gives no line-out level",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF Out (optical) 'Up to 192 kHz/24-bit', bit-perfect (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF Out (optical) 'Up to 192 kHz/24-bit', bit-perfect ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: SPDIF Out (optical) 'Up to 192 kHz/24-bit', bit-perfect ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: Coax Out 'Up to 192 kHz/24-bit', bit-perfect (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: Coax Out 'Up to 192 kHz/24-bit', bit-perfect ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: Coax Out 'Up to 192 kHz/24-bit', bit-perfect ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf: Hi-Fi News lab 'A-wtd S/N ratio (S/PDIF / Network) 109.2dB / 109.1dB'. Rated SNR 121 dB (https://wiimhome.com/products/wiim-pro-plus/) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: THD+N analog out '-113 dB (0.00023%)'. HFN lab (https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf) measured THD 0.00005% @1 kHz 0 dBFS (THD only, not THD+N) and THD+N 0.0006% @20 kHz – rated THD+N kept",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/WIIMPROPLUS/WIIMPROPLUS_Hi-Fi News Review.pdf: Hi-Fi News lab 'Digital jitter (48kHz / 96kHz / 192kHz) 20psec / 15psec / 10psec' – 48 kHz figure stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://wiimhome.com/products/wiim-pro-plus/: 'Internal DAC IC' AKM AK4493SEQ; https://hifinews.com/content/wiim-pro-plus same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    }
+  ]
+}

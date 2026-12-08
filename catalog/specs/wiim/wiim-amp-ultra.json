@@ -1,0 +1,195 @@
+{
+  "id": "wiim-amp-ultra",
+  "name": "Amp Ultra",
+  "category": "integrated",
+  "manufacturer": "WiiM",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.028,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 121,
+      "thdPlusNPct": 0.0044,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "sources": [
+    "https://www.wiimhome.com/wiim-amp-ultra/specs",
+    "https://erinsaudiocorner.com/electronics/wiim_amp_ultra/",
+    "https://www.stereonet.com/news/wiim-amp-ultra-launches-at-high-end-munich-2025",
+    "https://www.wiimhome.com/wiimAmpUltra/overview"
+  ],
+  "notes": "WiiM Amp Ultra (2025), dual TI TPA3255 Class D with PFFB, ES9039Q2M DAC, OPA1612 op-amps, ADC for line in (analogue in digitised, digital volume → no fixed gain published). Ports: inputs.0 RCA line in (2 Vrms), inputs.1 Toslink; HDMI ARC (192/24) not modelled; USB storage, Ethernet, Wi-Fi, Bluetooth not modelled. Outputs: outputs.0 speaker binding posts, outputs.1 RCA sub out (no level published), outputs.2 USB audio out UAC 2.0. No headphone jack listed. Bench (Erin's Audio Corner): 100/200 W at 0.1% THD+N into 8/4 Ω, 112/219/243 W @1% (8/4/2 Ω), SINAD ~87 dB @5 W/4 Ω, ~70 dB at 200 W; input 2.18 Vrms for 112 W/8 Ω (volume setting not stated, so gain not derived). Rated: 100/200 W (0.08%), THD+N -106 dB @5 W, SNR/DR 121 dB, DF 282 @8 Ω / 146 @4 Ω (wiimhome), FR 20 Hz–20 kHz ±0.5 dB. NOT FOUND: gain, line-in impedance, sub-out level/impedance. Damping factor conflict (282 wiimhome vs 94 quoted by Erin) – flag for checker. ASR blocked.",
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: 'Line In: 2 Vrms', analog converted by ADC up to 192 kHz/24-bit – read as ADC full-scale input level",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: Optical In 'up to 192 kHz/24-bit', stereo PCM and Dolby Digital (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: Optical In 'up to 192 kHz/24-bit', stereo PCM and Dolby Digital ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: Optical In 'up to 192 kHz/24-bit', stereo PCM and Dolby Digital ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://erinsaudiocorner.com/electronics/wiim_amp_ultra/: measured 100 W/ch 8 Ω and 200 W/ch 4 Ω at 0.10% THD+N (1 kHz); continuous at 1% THD 112 W/8 Ω, 219 W/4 Ω, 243 W/2 Ω. Rated https://www.wiimhome.com/wiim-amp-ultra/specs: 100 W/8 Ω, 200 W/4 Ω (THD 0.08%, 2 ch driven) – agree",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: 'Impedance range: 2–8 Ω'; https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ quotes the same maker range; Erin ran 2 Ω (243 W @1%, protection ~256 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / damping factor 282 (rated @8 Ω, 1 kHz, https://www.wiimhome.com/wiim-amp-ultra/specs; 146 @4 Ω → 0.027 Ω) = 0.028 Ω. Note https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ quotes a maker DF of 94 (→ 0.085 Ω) – conflict, checker to confirm",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: USB Out 'up to 192 kHz/24-bit, UAC 2.0 compliant' (stereo PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: USB Out 'up to 192 kHz/24-bit, UAC 2.0 compliant' ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: USB Out 'up to 192 kHz/24-bit, UAC 2.0 compliant' ('up to 192 kHz/24-bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: 'Dynamic range: 121 dB', SNR 121 dB (comparison table 120 dB analog out); https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ maker spec ≥120 dB. Erin multitone DR ~100 dB (different metric, not stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://erinsaudiocorner.com/electronics/wiim_amp_ultra/: measured SINAD ~87 dB ≈ 0.00442% THD+N at 5 W/4 Ω, 1 kHz (amp speaker output). Rated https://www.wiimhome.com/wiim-amp-ultra/specs: -106 dB (0.0005%) at 5 W (load unstated) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.wiimhome.com/wiim-amp-ultra/specs: 'ESS 9039Q2M'; https://erinsaudiocorner.com/electronics/wiim_amp_ultra/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ]
+}
