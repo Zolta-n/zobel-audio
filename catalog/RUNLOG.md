@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 12:44 (Asia/Shanghai) – batch 43, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 beyerdynamic (dt-770-pro-x, dt-990-pro-80/250, dt-990-pro-x, dt-1990-pro-mkii, dt-1770-pro-mkii, dt-880-pro-250, dt-880-edition-32/250/600, t1-3rd-gen, t5-3rd-gen, dt-990-edition-32/250/600); needs_review: 0. Measured (Reference Audio Analyzer): DT 990 Pro 250 (267.6 Ω band avg, 93.4 dB/mW), DT 880 Pro 250 (253.1 Ω, 95.6 dB/mW), DT 990 Edition 600 (659 Ω band avg, 98.0 dB/mW); rest rated. Beyerdynamic continues at beyerdynamic-dt-700-pro-x (1001 todo rows left).
+- For the checker / owner: "96 dB SPL" without reference stored as dB/mW (verify) on DT 990 Pro 80, DT 880 Edition 32/250/600, DT 990 Edition 32/250 – same rule as DT 770 Pro 32/80; RAA reports don't name variant/edition (DT 880 Pro Default assumed 250 Ω, "DT 990 600 ohm" assumed Edition); DT 1990 Pro MKII 110 dB/V only via Thomann (sheet 1787 unfetchable); T1/T5 3rd gen no bench (SoundStage blocked), T1 and DT 990 Edition 32 marked discontinued by EU retailers but still on beyerdynamic NA.
+- Checked: 15 (batch 41 Topping b200 … a900 + batch 42 a50-iii): 14 checked – 1 fixed (d70-pro-sabre AES input balanced false → true), 2 filled (d90-iii-discrete coax/opt/AES 192/24 + DSD64 DoP, single headphonezone source → verify; d70-pro-octo coax/opt/AES 192/24 corroborated), d10s THD+N corroborated, 10 OK; 1 needs_review (topping-a50-iii: 4.4 mm power table 3500 mW at 16 Ω vs 32 Ω across sources → maxCurrentMa 467.7 vs 330.7 mA, Topping manual blocked). Batch-42 Topping (l70 … b100) and DT 770 Pro 32/80/250 remain to be checked.
+- Owner ideas: AES inputs stored balanced=false in topping-d900, d70-pro-octo, d90-iii-discrete, d90-iii-sabre, nad-m32, nad-m33-v2 – decide rule (AES3 is balanced XLR) and bulk-fix; validator headphone nominal Z soft max 600 Ω vs measured band averages of 600 Ω models (659 Ω); earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Blocked: ASR, soundstagenetwork.com, north-america.beyerdynamic.com direct fetches, dl.topping.audio; api.beyerdynamic.de sheets 861/872/1180/1792/1818 loaded.
+- Validator: 0 errors, 146 warnings (625 files; new 1: DT 990 Edition 600 measured 659 Ω).
+
 ## 2026-12-08 08:46 (Asia/Shanghai) – batch 42, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (topping-a50-iii, l70, l50, dx9-discrete, dx3-pro-plus, dx1-ii, pre900, mx3s, pa3s, mini-500, mini-300, b100; beyerdynamic-dt-770-pro-32/80/250); needs_review: 0. Measured: DT 770 Pro 250 (RAA 254.6 Ω band avg, 94.5 dB/mW); rest rated/derived. Topping queue done; continues at beyerdynamic-dt-770-pro-x (1016 todo rows left).
