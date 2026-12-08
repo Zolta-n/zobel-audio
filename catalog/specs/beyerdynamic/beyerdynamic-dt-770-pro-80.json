@@ -23,13 +23,13 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://europe.beyerdynamic.com/p/dt-770-pro-80-ohm (nominal impedance 80 ohms); same in https://north-america.beyerdynamic.com/dt-770-pro, https://manualmachine.com/beyerdynamic/dt770pro80ohm/27737055-data-sheet and https://www2.spsc.tugraz.at/add_material/audiotechnik/manuals/40_Kopfhoerer/Beyerdynamic/beyerdynamic_dt770_pro_ba_datenblatt.pdf (data sheet 80/250 Ω)",
+      "source": "https://europe.beyerdynamic.com/p/dt-770-pro-80-ohm (nominal impedance 80 ohms); same in https://north-america.beyerdynamic.com/dt-770-pro, https://manualmachine.com/beyerdynamic/dt770pro80ohm/27737055-data-sheet and https://www2.spsc.tugraz.at/add_material/audiotechnik/manuals/40_Kopfhoerer/Beyerdynamic/beyerdynamic_dt770_pro_ba_datenblatt.pdf (data sheet 80/250 Ω); official spec sheet https://api.beyerdynamic.de/amfile/file/download/file/865 (E2/DT 770 PRO 01.23: 32 Ω / 80 Ω / 250 Ω)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivity": {
-      "source": "https://europe.beyerdynamic.com/p/dt-770-pro-80-ohm (nominal sound pressure level 96 dB); same in https://north-america.beyerdynamic.com/dt-770-pro, https://manualmachine.com/beyerdynamic/dt770pro80ohm/27737055-data-sheet ('96 dB SPL'), https://www2.spsc.tugraz.at/add_material/audiotechnik/manuals/40_Kopfhoerer/Beyerdynamic/beyerdynamic_dt770_pro_ba_datenblatt.pdf (Kennschalldruckpegel 96 dB). Reference not printed on current beyerdynamic pages or the 07.14 data sheet (EN 60268-7); stored as dB/mW per beyerdynamic's convention – sibling sheets state 'SPL (1 mW / 500 Hz)' (https://api.beyerdynamic.de/amfile/file/download/file/857 DT 1770 PRO; https://regard.ru/api/site/files/goodspdf/download/7552 DT 770 PRO X LE), and the RAA bench test of the 250 Ω version measured 94.5 dB/mW (https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=563), which rules out a dB/V reading",
+      "source": "https://europe.beyerdynamic.com/p/dt-770-pro-80-ohm (nominal sound pressure level 96 dB); same in https://north-america.beyerdynamic.com/dt-770-pro, https://manualmachine.com/beyerdynamic/dt770pro80ohm/27737055-data-sheet ('96 dB SPL'), https://www2.spsc.tugraz.at/add_material/audiotechnik/manuals/40_Kopfhoerer/Beyerdynamic/beyerdynamic_dt770_pro_ba_datenblatt.pdf (Kennschalldruckpegel 96 dB). Reference not printed on current beyerdynamic pages, the 07.14 data sheet (EN 60268-7) or the current official sheet https://api.beyerdynamic.de/amfile/file/download/file/865 (E2 01.23: 'Nominal SPL 96 dB'); stored as dB/mW per beyerdynamic's convention – sibling sheets state 'SPL (1 mW / 500 Hz)' (https://api.beyerdynamic.de/amfile/file/download/file/857 DT 1770 PRO; https://regard.ru/api/site/files/goodspdf/download/7552 DT 770 PRO X LE), and the RAA bench test of the 250 Ω version measured 94.5 dB/mW (https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=563), which rules out a dB/V reading",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -37,6 +37,7 @@
   },
   "missing_fields": [],
   "sources": [
+    "https://api.beyerdynamic.de/amfile/file/download/file/865",
     "https://europe.beyerdynamic.com/p/dt-770-pro-80-ohm",
     "https://north-america.beyerdynamic.com/dt-770-pro",
     "https://manualmachine.com/beyerdynamic/dt770pro80ohm/27737055-data-sheet",
@@ -45,5 +46,5 @@
     "https://regard.ru/api/site/files/goodspdf/download/7552",
     "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=563"
   ],
-  "notes": "Rated only: 80 Ω, 96 dB SPL (stored as 96 dB/mW = 107.0 dB/V at 80 Ω), 100 mW power handling and THD <0.2% (German data sheet), 5–35,000 Hz. Sensitivity status verify: reference not printed for DT 770 PRO; dB/mW per brand convention and the 250 Ω bench result. Current NA/EU pages: straight cable with 3.5 mm plug + 6.35 mm adapter (older sheet: 3 m straight) → unbalanced TRS; grey velour pads. No bench measurement of the 80 Ω version found (Rtings page shows no electrical data). Official spec sheet PDF (file 865) not reachable."
+  "notes": "Rated only: 80 Ω, 96 dB SPL (stored as 96 dB/mW = 107.0 dB/V at 80 Ω), 100 mW power handling and THD <0.2% (German data sheet), 5–35,000 Hz. Sensitivity status verify: reference not printed for DT 770 PRO; dB/mW per brand convention and the 250 Ω bench result. Current NA/EU pages: straight cable with 3.5 mm plug + 6.35 mm adapter (older sheet: 3 m straight) → unbalanced TRS; grey velour pads. No bench measurement of the 80 Ω version found (Rtings page shows no electrical data). Check b44: all values re-confirmed; official sheet 865 (E2 01.23) now reachable – 96 dB, no reference, 100 mW; still 'verify' (reference unprinted). headphonecheck/kopfhoerer.de bench SPL (https://www.headphonecheck.com/test/beyerdynamic-dt-770-pro-80-ohm/ (84.05 Ω, 92.7 dB)) has no stated reference/conditions, so not usable to settle the unit."
 }

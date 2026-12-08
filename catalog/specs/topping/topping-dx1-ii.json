@@ -80,7 +80,7 @@
         "specs": {
           "kind": "headphone_out",
           "outputImpedanceOhm": 1,
-          "maxVrms": 4.17,
+          "maxVrms": 4.07,
           "maxCurrentMa": 223.6,
           "powerMw": [
             {
@@ -113,7 +113,7 @@
         "specs": {
           "kind": "headphone_out",
           "outputImpedanceOhm": 2,
-          "maxVrms": 8.31,
+          "maxVrms": 8.13,
           "maxCurrentMa": 213.6,
           "powerMw": [
             {
@@ -246,9 +246,10 @@
       "status": "filled"
     },
     "outputs.3.maxVrms": {
-      "source": "derived: √(0.058 W × 300 Ω) = 4.17 Vrms (= √(0.029 × 600)); matches Topping's high-gain '12.4 dB' read as dBV at 0 dBFS (4.17 V); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm: ~800 mW/16, 510/32, 260/64, 58/300, 29 mW/600 Ω; 'gain' −1.6/12.4 dB)",
+      "source": "derived: 11.5 Vpp / (2·√2) = 4.07 Vrms from rated 3.5 mm output level at high gain (Topping table also gives 4.0 Vrms and 14.4 dBu = 4.07 V) https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html; cross-check √(0.058 W × 300 Ω) = 4.17 V from the power table",
       "confidence": "derived",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.maxCurrentMa": {
       "source": "derived: I = √(P/R) = √(0.8 W / 16 Ω) = 223.6 mA from rated ~800 mW @ 16 Ω; https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (3.5 mm: ~800 mW/16, 510/32, 260/64, 58/300, 29 mW/600 Ω; 'gain' −1.6/12.4 dB); 800 mW/16 Ω also in https://linsoul.com/products/topping-dx1-ii",
@@ -267,9 +268,10 @@
       "status": "filled"
     },
     "outputs.4.maxVrms": {
-      "source": "derived: √(0.23 W × 300 Ω) = 8.31 Vrms (= √(0.115 × 600)); matches '18.4 dB' read as dBV at 0 dBFS (8.32 V); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm: ~730 mW/16, 1000/32, 1000/64, 230/300, 115 mW/600 Ω; 'gain' 4.4/18.4 dB)",
+      "source": "derived: 23.0 Vpp / (2·√2) = 8.13 Vrms from rated 4.4 mm output level at high gain (Topping table also gives 8.1 Vrms and 20.4 dBu = 8.13 V) https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html; cross-check √(0.23 W × 300 Ω) = 8.31 V from the power table",
       "confidence": "derived",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.4.maxCurrentMa": {
       "source": "derived: I = √(0.73 W / 16 Ω) = 213.6 mA from rated ~730 mW @ 16 Ω (larger than √(1 W/32 Ω) = 176.8 mA); https://www.audiophonics.fr/en/desktop-headphone-amplifiers/topping-dx1-ii-white-p-21943.html (4.4 mm: ~730 mW/16, 1000/32, 1000/64, 230/300, 115 mW/600 Ω; 'gain' 4.4/18.4 dB)",
@@ -307,5 +309,5 @@
     "https://linsoul.com/products/topping-dx1-ii",
     "https://addictedtoaudio.com.au/products/topping-dx1-ii-dac-headphone-amplifier"
   ],
-  "notes": "Compact USB-C-powered (5 V) DAC/headphone amp, single ES9039Q2M, XMOS XU316. Ports: USB-C (inputs.0), optical in (inputs.1), optical out (outputs.0), RCA line out 2.4 Vrms/50 Ω (outputs.1), 4.4 mm balanced line out 5.1 Vrms/100 Ω (outputs.2, trs balanced), 3.5 mm SE headphone (outputs.3), 4.4 mm balanced headphone (outputs.4). Rated (audiophonics full Topping table; linsoul/addictedtoaudio summary agrees on 800 mW/16 Ω SE, 1000 mW/32 Ω BAL, 128 dB, <0.00007%). Topping 'gain' SE −1.6/12.4 dB, BAL 4.4/18.4 dB are output level at 0 dBFS in dBV (12.4 dBV = 4.17 V = √(58 mW×300 Ω)) → gainDb left out; maxVrms at high gain. Power figures marked '~' by audiophonics. Optical out rate taken from 'Optical I/O' wording (status verify). 3.5 mm TRRS mic input (24/192, UAC1/UAC2 switchable) and 10-band PEQ not modelled. No measurements found (no ASR/Stereophile review located)."
+  "notes": "Compact USB-C-powered (5 V) DAC/headphone amp, single ES9039Q2M, XMOS XU316. Ports: USB-C (inputs.0), optical in (inputs.1), optical out (outputs.0), RCA line out 2.4 Vrms/50 Ω (outputs.1), 4.4 mm balanced line out 5.1 Vrms/100 Ω (outputs.2, trs balanced), 3.5 mm SE headphone (outputs.3), 4.4 mm balanced headphone (outputs.4). Rated (audiophonics full Topping table; linsoul/addictedtoaudio summary agrees on 800 mW/16 Ω SE, 1000 mW/32 Ω BAL, 128 dB, <0.00007%). Topping 'gain' SE −1.6/12.4 dB, BAL 4.4/18.4 dB are output level at 0 dBFS in dBV (12.4 dBV = 4.17 V = √(58 mW×300 Ω)) → gainDb left out; maxVrms at high gain. Power figures marked '~' by audiophonics. Optical out rate taken from 'Optical I/O' wording (status verify). 3.5 mm TRRS mic input (24/192, UAC1/UAC2 switchable) and 10-band PEQ not modelled. No measurements found (no ASR/Stereophile review located). Check b44: fixed headphone maxVrms to the published output level (audiophonics Topping table: 3.5 mm 11.5 Vpp/4.0 Vrms/14.4 dBu, 4.4 mm 23.0 Vpp/8.1 Vrms/20.4 dBu at high gain): 4.17 → 4.07 V (SE), 8.31 → 8.13 V (BAL); were derived from power. All other values re-confirmed on audiophonics + linsoul; no bench data found."
 }
