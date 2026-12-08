@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 08:46 (Asia/Shanghai) – batch 42, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (topping-a50-iii, l70, l50, dx9-discrete, dx3-pro-plus, dx1-ii, pre900, mx3s, pa3s, mini-500, mini-300, b100; beyerdynamic-dt-770-pro-32/80/250); needs_review: 0. Measured: DT 770 Pro 250 (RAA 254.6 Ω band avg, 94.5 dB/mW); rest rated/derived. Topping queue done; continues at beyerdynamic-dt-770-pro-x (1016 todo rows left).
+- For the checker / owner: DT 770 Pro 96 dB reference not printed – stored dB/mW (other beyer sheets 1 mW/500 Hz), 32/80 Ω verify; Topping DAC/amp HP "gain" is dBV@FS (gainDb omitted on DX9 Discrete, DX3 Pro+, DX1 II, MX3s HP); Mini 500 rated 2.0 V sens inconsistent with 25.7 dB/120 W and SE Zin 1.0 kΩ (10k typo?); B100/Mini 300 gain ~1.8 dB above sens/power (as B200); A50 III input Z 2/2.5 kΩ single-source-ish; DX3 Pro+ 250 mW/300 Ω exceeds 21.5 Vpp; DX9 Discrete coax/opt/AES rates null (768k claims implausible); L50 pass-through RCA/TRS not modelled; MX3s 30 W @1% stored (40 W is 10%). ASR reviews exist for L70, L50, PA3s but ASR is blocked.
+- Checked: 15 (batch 40 Schiit gunnr … hati, Topping e50-ii … l30-ii, + batch 41 d90-iii-sabre): 15 checked – 2 fixed (schiit-vestri SE max 3.46 → 3.09 V from Schiit APx report; topping-e70-velvet coax/opt DSD removed per manual), skoll-f MM input C 50 pF filled (FAQ typical; MC kept null), A90 Discrete preamp 49 Vpp bal settled (headphonezone copy error), 12 OK. Batch-41 Topping records (b200 … a900) remain to be checked.
+- Owner ideas: still open – rule for Schiit own APx test reports (measured vs rated); validator line_out typical 0.5–12 V too tight for preamp/HP-amp outs, hard limit 30 V vs Hati 35 V; phono selectable-capacitance rule; banana connector enum; bridged-mono modes; Bluetooth/ADAT not modelled; treat headphonezone tables as secondary (copy errors).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). ASR, toppingaudio.com, beyerdynamic spec PDF and Schiit PDFs blocked/unreadable.
+- Validator: 0 errors, 145 warnings (610 files; new 5: A50 III input Z 2/2.5 kΩ, Mini 500 Zin 1 kΩ, L70 18.4 V / Pre900 23.0 V preamp outs – all rated).
+
 ## 2026-12-08 04:45 (Asia/Shanghai) – batch 41, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 Topping (d90-iii-sabre, b200, la90-discrete, pre90, centaurus, d70-pro-sabre, e30-ii, a70-pro, d900, d90-iii-discrete, d70-pro-octo, d50-iii, d10s, e30-ii-lite, a900); needs_review: 0. Measured: Pre90 (Stereophile Zin/Zout/gain), D900 (HFN XLR level/Zout), D10s (Secrets level/SNR/THD+N), Centaurus DR (headphones.com, verify); rest rated/derived. Topping continues at topping-a50-iii (1031 todo rows left).
