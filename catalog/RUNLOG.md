@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-08 20:44 (Asia/Shanghai) – batch 45, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (wiim-pro, wiim-mini; elac-debut-reference-dbr62, carina-bs243-4, carina-fs247-4, debut-reference-dfr52, uni-fi-reference-ubr62/ufr52, debut-3-0-db53/db63/df53/df63, debut-reference-3-0-dbr63/dfr53, elegant-bs305); needs_review: 0. Measured: WiiM Mini Zout 33 Ω (Stereophile via Everand), Carina BS243.4 (Stereophile 82.5 dB, min 4.6 Ω), UBR62 (Erin ~83 dB, ~4 Ω), DF63 (Erin data via spinorama 86.6 dB, ~3.4 Ω); rest rated. WiiM queue done; ELAC continues at elac-elegant-bs312-2 (971 todo rows left).
+- For the checker / owner: WiiM Pro SNR/THD+N wiimhome 106 dB/0.0025% vs Sevenoaks 102 dB/0.005%, line-out level/Zout unpublished; WiiM Mini 2 Vrms may be the higher of 1/2 V settings; Carina BS/FS power stored as ELAC peak rating 100/120 W (est/verify) instead of top of amp range 150/250 W (deviates from runbook – range exceeds maker's peak); BS305 150 W = top of range but above 120 W peak; DB63 120 W vs amp range to 140 W; DF53/DF63 nominal 6 Ω (pages) vs 4 Ω (older sheet), continuous power from B&H/Audio Advisor only (DF53 80/130 W may be copied from DFR53); UFR52 86 dB condition unstated (stored 2.83V, verify); DF53/DF63 min Z from garbled PDF text; Erin's ELAC data mostly graph-only.
+- Checked: 15 (batch-43 beyerdynamic dt-990-pro-80 … dt-990-edition-600 + batch-44 dt-700-pro-x): 15 checked, 0 value fixes; DT 1990 Pro MKII sheet 1787 now reachable (added as source, THD + 30/100 mW in notes); DT 1770 Pro MKII NA source URL corrected; "96 dB" unreferenced DT 880/990 Edition sensitivities kept dB/mW verify. Batch-44 records (dt-900-pro-x … wiim-pro-plus) remain to be checked.
+- Owner ideas: rule for speaker power when only a peak rating is published and the recommended amp range exceeds it; earlier open items unchanged (AES balanced rule, validator 600 Ω soft max, 4.4 mm/BNC/HDMI ARC enums, digital-volume amps).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). WebFetch only opens URLs surfaced by a search; elac.com and r2.gear4music.com 403 via curl; elac.com download PDFs mostly unreachable; Stereophile WiiM Mini page refused; ASR/soundstagenetwork not tried (blocked).
+- Validator: 0 errors, 146 warnings (655 files; no new warnings).
+
 ## 2026-12-08 16:45 (Asia/Shanghai) – batch 44, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (beyerdynamic-dt-700-pro-x, dt-900-pro-x, dt-270-pro, dt-275-pro, dt-30-ie, dt-70-ie, dt-71-ie, dt-72-ie, dt-73-ie; wiim-amp, amp-pro, amp-ultra, vibelink-amp, ultra, pro-plus); needs_review: 0. Measured: WiiM Amp (HFN via Henley PDF + Stereophile: 64/125 W, gain 20.5 dB, Zin 6.25 kΩ, Zout 0.1 Ω), Amp Ultra (Erin power 100/200 W, THD+N), Pro Plus (HFN line out 1.97 V/10 Ω, S/N 109.2 dB); rest rated. Beyerdynamic queue done; WiiM continues at wiim-pro (1174 todo rows left).
