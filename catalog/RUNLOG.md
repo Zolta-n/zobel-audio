@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-09 00:45 (Asia/Shanghai) – batch 46, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 ELAC (elegant-bs312-2, solano-2-0-bs283-2/fs287-2, vela-2-0-vbs403-2/vbs404-2/vfs407-2/vfs408-2/vfs409-2, concentro-2-0-s503-2/s507-2/s509-2/m807, concentro-l-809, alchemy-dpa-2, alchemy-ddp-2); needs_review: 0. Measured: Vela BS403.2 (HFN 87.0 dB, min 3.23 Ω), Alchemy DPA-2 (Stereophile 202/339 W, gain 18.7 dB, Zout 0.078 Ω, Zin 11.9/18 kΩ); rest rated. ELAC publishes nominal power for most speakers, so the top-of-amp-range stand-in was only needed for the L809. ELAC continues at elac-alchemy-ppa-2 (956 todo rows left).
+- For the checker / owner: S507.2/S509.2 figures come from retailer copies and are identical to the pre-.2 sheets (ELAC .2 PDFs unfetchable) → verify; S503.2 min Z null because ELAC's 4.8 Ω is above its 4 Ω nominal (HFN measured the original S503 at 82.5 dB, so rated 87 dB looks optimistic); VFS407.2 min Z 3.2 vs 3.5 Ω across sources; L809 single source (AreaDVD launch article); DPA-2 4 Ω power is a one-channel-driven measurement, bridged mono and High gain not modelled; DDP-2 maxOutputVrms null, HP jack fields null, XLR out assumed variable; Vela factsheet names models without ".2".
+- Checked: 15 (batch-44 DT 900 Pro X, DT 270/275 Pro, DT 30/70/71/72/73 IE, WiiM Amp/Amp Pro/Amp Ultra/Vibelink Amp/Ultra/Pro Plus + batch-45 WiiM Pro): 14 checked, 0 value fixes (sources/notes added; WiiM Ultra line/sub-out now corroborated by the manual); 1 needs_review (wiim-amp-ultra: DF 282 on wiimhome vs 94 in the manual/Erin → Zout 0.028 vs 0.085 Ω). Batch-45 records (wiim-mini, ELAC Debut/Carina/Uni-Fi/Elegant BS305) and batch-46 ELAC remain to be checked.
+- Owner ideas: when maker figures conflict, prefer the cautious one? (WiiM Pro 106 vs 102 dB kept at the higher figure; Vibelink 3 Ω kept); beyer DT 70/72/73 IE sheets' dB/V figures are 2 dB below their dB/mW figures; Thomann unreliable for beyer sensitivity; rule for min impedance above nominal (S503.2); earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). elac.com .2 factsheets and hifinews.com lab pages unfetchable; ASR/soundstagenetwork not tried (blocked).
+- Validator: 0 errors, 150 warnings (670 files; new 4: DPA-2 measured gain 18.7 dB / input sensitivity 4.76 V).
+
 ## 2026-12-08 20:44 (Asia/Shanghai) – batch 45, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (wiim-pro, wiim-mini; elac-debut-reference-dbr62, carina-bs243-4, carina-fs247-4, debut-reference-dfr52, uni-fi-reference-ubr62/ufr52, debut-3-0-db53/db63/df53/df63, debut-reference-3-0-dbr63/dfr53, elegant-bs305); needs_review: 0. Measured: WiiM Mini Zout 33 Ω (Stereophile via Everand), Carina BS243.4 (Stereophile 82.5 dB, min 4.6 Ω), UBR62 (Erin ~83 dB, ~4 Ω), DF63 (Erin data via spinorama 86.6 dB, ~3.4 Ω); rest rated. WiiM queue done; ELAC continues at elac-elegant-bs312-2 (971 todo rows left).
