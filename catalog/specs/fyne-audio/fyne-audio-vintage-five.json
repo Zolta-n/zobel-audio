@@ -1,0 +1,55 @@
+{
+  "id": "fyne-audio-vintage-five",
+  "name": "Vintage Five",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 50
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/vintage-five/ (nominal impedance 8 Ohm); same in Vintage Five spec sheet https://cdn.shopify.com/s/files/1/0623/7490/4013/files/FYNEV5W.pdf (\"8 Ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/vintage-five/ (sensitivity 87 dB, 2.83 V @ 1 m); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/FYNEV5W.pdf (\"87dB\", \"2.83 Volt @ 1m\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/vintage-five/ (continuous 50 W RMS, peak 200 W); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/FYNEV5W.pdf (\"Continuous power handling (Watt RMS) 50\", \"Peak power handling (Watt peak) 200\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/vintage-five/",
+    "https://cdn.shopify.com/s/files/1/0623/7490/4013/files/FYNEV5W.pdf"
+  ],
+  "notes": "Vintage series 2-way standmount: 125 mm IsoFlare point-source driver (multi-fibre bass/mid cone, FyneFlute surround, 19 mm magnesium dome compression tweeter, neodymium); crossover 1.9 kHz, passive single-wired, 2nd-order LP / 1st-order HP, deep cryogenically treated; 46 Hz–38 kHz (−6 dB typical in room); continuous 50 W RMS, peak 200 W; recommended amp 30–100 W RMS. No minimum impedance published; no bench lab report found."
+}

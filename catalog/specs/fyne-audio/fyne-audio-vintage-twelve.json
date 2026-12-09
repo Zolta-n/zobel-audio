@@ -1,0 +1,56 @@
+{
+  "id": "fyne-audio-vintage-twelve",
+  "name": "Vintage Twelve",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 96,
+          "powerHandlingW": 175
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/vintage-twelve/ (nominal impedance 8 Ohm); same in https://www.stoneaudio.co.uk/products/fyne-vintage-twelve (\"Nominal impedance: 8 Ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/vintage-twelve/ (96 dB, 2.83 V @ 1 m); same in https://www.stoneaudio.co.uk/products/fyne-vintage-twelve (\"Sensitivity (2.83 Volt @ 1m): 96dB\"); hifi.de review data table also lists \"Empfindlichkeit: 96 dB (2,83 V / 1 m)\" and \"Impedanz: 8 Ohm\" (spec-sheet values, not measured)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/vintage-twelve/ (continuous 175 W RMS, peak 700 W); same in https://www.stoneaudio.co.uk/products/fyne-vintage-twelve (\"Continuous power handling (Watt RMS): 175\", \"Peak power handling (Watt): 700\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/vintage-twelve/",
+    "https://www.stoneaudio.co.uk/products/fyne-vintage-twelve",
+    "https://hifi.de/test/fyne-audio-vintage-12-test-283077"
+  ],
+  "notes": "Vintage series 2-way floorstander: 300 mm IsoFlare point-source driver (multi-fibre bass/mid cone, 75 mm titanium alloy dome compression tweeter, neodymium magnet system); downward-firing port with BassTrax Tractrix diffuser; crossover 750 Hz, bi-wired passive low loss, 2nd-order LP / 2nd-order HP, Deep Cryogenically Treated; HF energy and presence adjustments ±3 dB; 24 Hz–26 kHz (−6 dB typical in room); continuous 175 W RMS, peak 700 W; recommended amp 20–350 W RMS. No minimum impedance published and no bench lab report found (hifi.de review gives spec-sheet values only). Fyne product-page fetch returned a summarised copy; values cross-checked verbatim against Stone Audio spec table."
+}
