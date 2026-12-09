@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-09 20:42 (Asia/Shanghai) – batch 51, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (fyne-audio-vintage-classic-xii, vintage-classic-gold-viii-sp, gold-x-sp, gold-xii-sp, gold-xv-sp; audio-technica-ath-m50x, ad700x, ad900x, adx3000, adx5000, r50x, wp900, adx7000, awx7000, awkg); needs_review: 0. Fyne queue done; Audio-Technica continues at audio-technica-ath-awkt (881 todo rows left). Measured: RAA bench confirms M50x (36–37 Ω, 100.3 dB/mW) and ADX5000 (~398 Ω, ~100 dB/mW); headphonecheck R50x 51.15 Ω; rest rated.
+- For the checker / owner: Fyne Gold SP specs identical to plain VC models, pages came back summarised, min Z unpublished on all 5, hifipig/LP Magazin Gold SP reviews not opened; M50x "99 dB" has no unit on A-T pages (stored dB/mW, filled); AD900X S&V measured 106.2 dB/mW (300 Hz–6 kHz ear-sim avg) not used, rated 100 kept as verify; AWKG impedance 48 Ω (A-T US page) vs 60 Ω (A-T AW-KG NARU PDF) → verify; R50x/ADX7000/AWX7000 dealer-only specs (no A-T spec page reached); ADX5000/WP900/ADX7000/AWX7000/AWKG balanced cables noted only (single trs port).
+- Checked: 15 (batch-49 Fyne Vintage Ten, F5S, F500S, F501S, F5E, F55E, F300i, F500SP, F501SP, F502SP, F700, F703, F704, F701SP + batch-50 F702SP): 15 checked, 0 value fixes; sources added (Audio T, F500SP-series brochure, HFC, Hifi Pig, hi-fi+). F702SP crossover settled 1.8 kHz (1.7 = F702). F704 min 4 Ω still single-source "claimed" (kept, checked). Batch-50 Fyne records (f703sp … vintage-classic-x) and batch-51 remain to be checked.
+- Owner ideas: should ear-simulator band-averaged sensitivity (S&V) count as "measured" for headphones (AD900X)?; model balanced headphone cables as extra ports?; rule for "claimed" min Z from reviews (F704); earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). audio-technica.com pages for R50x/ADX7000 and HFN ADX5000 lab report unreachable.
+- Validator: 0 errors, 157 warnings (745 files; no new warnings).
+
 ## 2026-12-09 16:38 (Asia/Shanghai) – batch 50, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 Fyne Audio (f702sp, f703sp, f704sp, f1-5, f1-8, f1-8s, f1-10s, f1-12s, f1-10-anniversary, vintage-five, vintage-twelve, vintage-fifteen, vintage-classic-viii-sm, vintage-classic-viii, vintage-classic-x); needs_review: 0. No bench measurements found for any; all rated + corroborated, sensitivities published at 2.83 V, min impedance unpublished → null on all 15. Fyne continues at fyne-audio-vintage-classic-xii (896 todo rows left).
