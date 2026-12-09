@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-09 12:43 (Asia/Shanghai) – batch 49, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 Fyne Audio (f702, vintage-ten, f5s, f500s, f501s, f5e, f55e, f300i, f500sp, f501sp, f502sp, f700, f703, f704, f701sp); needs_review: 0. Measured: only F500SP (Stereophile: ~87 dB(B)/2.83 V vs 90 rated, min 5 Ω at 157–203 Hz, EPDR 2.32 Ω in notes); rest rated + corroborated. Fyne continues at fyne-audio-f702sp (911 todo rows left).
+- For the checker / owner: min impedance unpublished → null on 13 of 15; F704 min 4 Ω single source (StereoNET "claimed", 87 Hz), not corroborated; Vintage Ten values from Stone Audio table (Fyne page only summarised); F500S cited via fyneaudio.com ?p=62645; F702 peak 400 W sheet-only; Fyne SP ratings may be ~3 dB optimistic (F500SP measured 87 vs 90); TAS measured F501 (<4 Ω at 80–100 Hz) and F703SP (~5 Ω) – different models, notes only.
+- Checked: 15 (batch-47 Miracord 40/50, GO link 2, ZEN DAC 3, hip-dac 3, iDSD Diablo 2, ZEN Phono 3, iCAN Phantom 1.5, iDSD Phantom, Valkyrie, NEO iDSD 3, NEO Stream 3, ZEN Stream 3, iDSD GR 2 + batch-48 GR 2 MT): 15 checked, 1 value fix (iDSD Phantom line out max XLR 4.5 → 18 V, RCA 2.2 → 9 V = Pro range, highest-setting rule, verify), 2 fills (GO link 2 USB 32-bit; NEO Stream 3 front USB-C digital out port added), hip-dac 3 DNR ≥109 dB(A) settled by manual. iDSD Phantom has no Toslink audio in (optical = fibre Ethernet). Batch-48 records (go-bar-kensei … fyne-audio-f701) remain to be checked.
+- Owner ideas: confirm highest-setting rule for selectable line-out ranges (iDSD Phantom); rule for "claimed" min Z from reviews (F704); earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). WebFetch only opens URLs surfaced by a search; HFN Diablo 2 lab report, Music Direct manual, AT cartridge manual PDFs unreachable.
+- Validator: 0 errors, 157 warnings (715 files; new 1: iDSD Phantom XLR line out 18 V – rated, expected).
+
 ## 2026-12-09 08:45 (Asia/Shanghai) – batch 48, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (ifi-idsd-gr-2-mt, go-bar-kensei, go-link-2-max, zen-can-3, zen-can-signature, zen-dac-signature-v2, zen-air-dac-2, zen-air-phono-2, uno; fyne-audio-f501e, f502s, f301i, f302i, f303i, f701); needs_review: 0. Measured: only ZEN DAC Signature V2 (Stereophile: Zout 99.6/199.7 Ω, fixed out 2.2/4.3 V); rest rated. iFi queue done; Fyne Audio continues at fyne-audio-f702 (1114 todo rows left).
