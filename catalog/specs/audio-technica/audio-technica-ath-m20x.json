@@ -1,0 +1,44 @@
+{
+  "id": "audio-technica-ath-m20x",
+  "name": "ATH-M20x",
+  "category": "headphone",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 47,
+          "sensitivity": {
+            "value": 113.3,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-us/ath-m20x (Specifications: 'Impedance 47 ohms'); same on https://www.audio-technica.com/en-ca/headphones/type/over-ear/ath-m20x; RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m20x.php measured 49.5 / 50.7 Ω (L/R, 'resistance at 1 kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m20x.php: 112.7 / 113.9 dB/V SPL at 1 kHz (L/R); stored value 113.3 dB/V is the L/R mean. RAA 100 Hz–10 kHz averages 100.2 / 100.5 dB/mW. CONFLICT with rated: https://audio-technica.com/en-us/ath-m20x and https://www.audio-technica.com/en-ca/headphones/type/over-ear/ath-m20x 'Sensitivity 96 dB' (A-T convention dB/mW; 96 dB/mW at 47 Ω ≈ 109.3 dB/V) – bench is ~4 dB higher",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audio-technica.com/en-us/ath-m20x",
+    "https://www.audio-technica.com/en-ca/headphones/type/over-ear/ath-m20x",
+    "https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m20x.php"
+  ],
+  "notes": "Measured kept per runbook: RAA 113.3 dB/V at 1 kHz (L/R 112.7/113.9, ≈100.3 dB/mW at 50 Ω) vs rated 96 dB (dB/mW by A-T convention) – ~4 dB disagreement, hence 'verify'. Rated (audio-technica.com US/CA): 47 Ω (RAA 49.5/50.7 Ω), 15–20,000 Hz, max input 700 mW @ 1 kHz, 40 mm driver. Fixed 3.0 m straight cable, left exit, 3.5 mm plug + 6.3 mm snap-on adapter → unbalanced TRS. ASR has an M20x review thread (https://www.audiosciencereview.com/forum/threads/audio-technica-m20x-headphone-review.45929/) but its content could not be retrieved (fetch returned forum index); Rtings page gave no electrical figures."
+}

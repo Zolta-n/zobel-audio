@@ -1,0 +1,44 @@
+{
+  "id": "audio-technica-ath-m30x",
+  "name": "ATH-M30x",
+  "category": "headphone",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 47,
+          "sensitivity": {
+            "value": 114.2,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-eu/ath-m30x (Specifications: 'Impedance 47 ohms'); same in https://www.thomannmusic.com/audio_technica_ath_m30x.htm ('Impedance: 47 Ohm'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m30x.php measured 47.1 / 47.8 Ω (L/R) at 1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m30x.php: 112.7 / 115.7 dB/V SPL at 1 kHz (L/R); stored value 114.2 dB/V is the L/R mean. RAA 100 Hz–10 kHz averages 100.8 / 102.6 dB/mW. CONFLICT with rated: https://audio-technica.com/en-eu/ath-m30x 'Sensitivity 96 dB' (A-T convention dB/mW; 96 dB/mW at 47 Ω ≈ 109.3 dB/V) – bench is ~5 dB higher. 3 dB L/R imbalance on the single RAA sample",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audio-technica.com/en-eu/ath-m30x",
+    "https://reference-audio-analyzer.pro/en/report/hp/audio-technica-m30x.php",
+    "https://www.thomannmusic.com/audio_technica_ath_m30x.htm"
+  ],
+  "notes": "Measured kept per runbook: RAA 114.2 dB/V at 1 kHz (L/R 112.7/115.7, ≈101 dB/mW at 47.5 Ω) vs rated 96 dB (dB/mW by A-T convention) – ~5 dB disagreement and a 3 dB channel imbalance in the RAA sample, hence 'verify'; checker may prefer the rated 96 dB/mW if the RAA unit is judged unrepresentative. Rated (audio-technica.com EU): 47 Ω (RAA 47.1/47.8 Ω agrees), 15–22,000 Hz, max input 1,300 mW @ 1 kHz, 40 mm driver. Fixed 3 m straight cable, left exit, 3.5 mm plug + 6.3 mm adapter → unbalanced TRS. Thomann lists 47 Ω but no sensitivity (only conflicting SPL figures 96/98 dB)."
+}

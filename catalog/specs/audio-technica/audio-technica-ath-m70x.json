@@ -1,0 +1,44 @@
+{
+  "id": "audio-technica-ath-m70x",
+  "name": "ATH-M70x",
+  "category": "headphone",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 35,
+          "sensitivity": {
+            "value": 102.7,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.audio-technica.com/en-gb/ath-m70x ('Impedance 35 ohms'); same on https://audio-technica.com/en-ca/ath-m70x; RAA bench https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=530 measured 34.1 / 35.7 Ω (L/R) at 1 kHz, 33.1–38.3 Ω over 40 Hz–15 kHz (agrees)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=530: 'Sensitivity average in band from 100 Hz - 10 kHz 117.2 dB/V SPL 102.7 dB/mW SPL' (L/R 103.0/102.1 dB/mW). Same report at 1 kHz: 113.2 / 114.6 dB/V (≈ 99.3 dB/mW at ~34.9 Ω). Rated: https://www.audio-technica.com/en-gb/ath-m70x and https://audio-technica.com/en-ca/ath-m70x 'Sensitivity 97 dB' (no reference printed)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audio-technica.com/en-gb/ath-m70x",
+    "https://audio-technica.com/en-ca/ath-m70x",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=530"
+  ],
+  "notes": "Measured (RAA): 34.1/35.7 Ω at 1 kHz, 102.7 dB/mW band-averaged (100 Hz–10 kHz), 113.2/114.6 dB/V at 1 kHz (≈99.3 dB/mW). Rated (A-T): 35 Ω, '97 dB' (unit unprinted; dB/mW per A-T convention and confirmed as not dB/V by the bench), 2,000 mW max input @1 kHz, 5–40,000 Hz, 45 mm driver. Sensitivity 'verify': measured exceeds rated by ~2.3 dB (1 kHz) to ~5.7 dB (band average); stored value is RAA's published dB/mW figure – checker to decide whether the 1 kHz figure or rated 97 dB/mW should be used instead. Detachable cables (1.2 m straight, 3 m straight, 1.2–3 m coiled), 3.5 mm plug + 6.3 mm adapter → unbalanced TRS."
+}

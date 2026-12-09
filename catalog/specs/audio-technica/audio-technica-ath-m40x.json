@@ -1,0 +1,45 @@
+{
+  "id": "audio-technica-ath-m40x",
+  "name": "ATH-M40x",
+  "category": "headphone",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 35,
+          "sensitivity": {
+            "value": 98,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-eu/ath-m40x (Specifications: 'Impedance 35 ohms'); same in https://www.thomann.co.uk/audio_technica_ath_m40_x.htm ('Impedance: 35 Ohm'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-ath-m40x.php measured 37.4 / 37.4 Ω (L/R) at 1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://audio-technica.com/en-eu/ath-m40x ('Sensitivity 98 dB', no reference printed). Stored as dB/mW per A-T convention (as for ATH-M50x). RAA bench https://reference-audio-analyzer.pro/en/report/hp/audio-technica-ath-m40x.php measured 112.8 / 112.3 dB/V at 1 kHz (L/R) = ~98.3 dB/mW at 37.4 Ω (−14.3 dB), and 99.9 / 98.4 dB/mW averaged 100 Hz–10 kHz, which confirms the dB/mW reading. Thomann https://www.thomann.co.uk/audio_technica_ath_m40_x.htm lists 97 dB (1 dB lower)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audio-technica.com/en-eu/ath-m40x",
+    "https://reference-audio-analyzer.pro/en/report/hp/audio-technica-ath-m40x.php",
+    "https://www.thomann.co.uk/audio_technica_ath_m40_x.htm"
+  ],
+  "notes": "Rated (audio-technica.com EU): 35 Ω, 98 dB (dB/mW, confirmed by RAA bench ~98.3 dB/mW at 1 kHz), 15–24,000 Hz, max input 1,600 mW @ 1 kHz, 40 mm driver. RAA measured impedance 37.4 Ω (L/R) vs rated 35 Ω (+7%, treated as agreement as for the M50x record). Minor conflict: Thomann UK prints 97 dB; A-T and the bench support 98. Detachable cables (3 m straight, 1.2–3 m coiled), 3.5 mm plug + 6.3 mm adapter → unbalanced TRS."
+}
