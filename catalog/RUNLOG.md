@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-09 16:38 (Asia/Shanghai) – batch 50, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 Fyne Audio (f702sp, f703sp, f704sp, f1-5, f1-8, f1-8s, f1-10s, f1-12s, f1-10-anniversary, vintage-five, vintage-twelve, vintage-fifteen, vintage-classic-viii-sm, vintage-classic-viii, vintage-classic-x); needs_review: 0. No bench measurements found for any; all rated + corroborated, sensitivities published at 2.83 V, min impedance unpublished → null on all 15. Fyne continues at fyne-audio-vintage-classic-xii (896 todo rows left).
+- For the checker / owner: F1-10 Anniversary from ecoustics + Upscale only (Fyne page unreachable); F702SP Stone Audio page slug "f701sp-copy", crossover 1.8 vs 1.7 kHz (notes only); F704SP no peak from Fyne (Upscale 600 W notes only); Vintage Classic quotes from Stone Audio tables (Fyne pages came back summarised); Vintage Fifteen spec PDF/HiFi Test review not opened.
+- Checked: 15 (batch-48 GO bar Kensei, GO link 2 Max, ZEN CAN 3, ZEN CAN Signature, ZEN DAC Signature V2, ZEN Air DAC 2, ZEN Air Phono 2, uno, Fyne F501E/F502S/F301i/F302i/F303i/F701 + batch-49 F702): 15 checked, 0 needs_review. Fixes: Kensei DNR 109 → 108 dB(A) (balanced; ifi page + manual) and S-Bal Zout null → 1 Ω (manual); ZEN DAC Sig V2 USB max rate 384 → 768 kHz (Stereophile measured acceptance – revert if rated-only preferred). verify → filled: ZEN CAN Sig SE 1600 mW @32 Ω (iFi 6XX manual), ZEN Air DAC 2 Zout on 6.35 mm ("3.5mm" label = typo), uno DR 115 dB / THD+N 0.03 % (current iFi page). Batch-49 Fyne records (vintage-ten … f701sp) and batch-50 remain to be checked.
+- Owner ideas: DSD256 stored inconsistently as dsdMaxRateMhz 12.3 (Kensei) vs 11.3 (ZEN DAC Sig V2) – pick one convention (11.2896 = 44.1k family); should a measured "accepts 768 kHz" override a rated 384 kHz?; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Kensei media deck, MZ99 Tech Lowdown PDF, F1-10 Anniversary Fyne page not reachable.
+- Validator: 0 errors, 157 warnings (730 files; no new warnings).
+
 ## 2026-12-09 12:43 (Asia/Shanghai) – batch 49, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 Fyne Audio (f702, vintage-ten, f5s, f500s, f501s, f5e, f55e, f300i, f500sp, f501sp, f502sp, f700, f703, f704, f701sp); needs_review: 0. Measured: only F500SP (Stereophile: ~87 dB(B)/2.83 V vs 90 rated, min 5 Ω at 157–203 Hz, EPDR 2.32 Ω in notes); rest rated + corroborated. Fyne continues at fyne-audio-f702sp (911 todo rows left).
