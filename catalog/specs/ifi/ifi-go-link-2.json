@@ -16,7 +16,7 @@
             "dsd"
           ],
           "maxSampleRateKhz": 384,
-          "maxBitDepth": null,
+          "maxBitDepth": 32,
           "dsdMaxRateMhz": 11.3
         }
       }
@@ -70,7 +70,7 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://ifi-audio.com/products/go-link-2 (output impedance <0.4 Ω – upper bound stored); https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 ('<0.4Ω')",
+      "source": "https://ifi-audio.com/products/go-link-2 (output impedance <0.4 Ω – upper bound stored); https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2 ('<0.4Ω'); https://www.bhphotovideo.com/lit_files/1331921.pdf (iFi user manual Ver1.0.0, same figure)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -87,19 +87,19 @@
       "status": "verify"
     },
     "outputs.0.powerMw": {
-      "source": "https://ifi-audio.com/products/go-link-2 (≥1.59 V/79 mW @ 32 Ω; ≥2.0 V/14 mW @ 300 Ω, RMS); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2; https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2",
+      "source": "https://ifi-audio.com/products/go-link-2 (≥1.59 V/79 mW @ 32 Ω; ≥2.0 V/14 mW @ 300 Ω, RMS); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2; https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2; https://www.bhphotovideo.com/lit_files/1331921.pdf (iFi user manual Ver1.0.0, same figure)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://ifi-audio.com/products/go-link-2 (DNR ≥125 dBA @ 0 dBFS; SNR ≥125 dBA @ 2.05 V); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same)",
+      "source": "https://ifi-audio.com/products/go-link-2 (DNR ≥125 dBA @ 0 dBFS; SNR ≥125 dBA @ 2.05 V); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same); https://www.bhphotovideo.com/lit_files/1331921.pdf (iFi user manual Ver1.0.0, same figure)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://ifi-audio.com/products/go-link-2 (THD+N ≤0.0015% @ 1.27 V into 32 Ω – headphone output, the only output); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same)",
+      "source": "https://ifi-audio.com/products/go-link-2 (THD+N ≤0.0015% @ 1.27 V into 32 Ω – headphone output, the only output); https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2 (same); https://www.bhphotovideo.com/lit_files/1331921.pdf (iFi user manual Ver1.0.0, same figure)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -109,19 +109,19 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.bhphotovideo.com/lit_files/1331921.pdf (iFi GO link 2 User Manual Ver1.0.0, B&H-hosted: 'Hi-Res ESS DAC supports up to 32-bit/384kHz PCM and native DSD256')",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "maxBitDepth"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://ifi-audio.com/products/go-link-2",
     "https://bloomaudio.com/collections/all-collections/products/ifi-audio-go-link-2",
-    "https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2"
+    "https://audio46.com/blogs/headphones/ifi-go-link-2-portable-dacamp-review-whats-new-in-v2",
+    "https://www.bhphotovideo.com/lit_files/1331921.pdf"
   ],
-  "notes": "USB-C dongle DAC/amp, single 3.5 mm 'S-Balanced' headphone output (works with standard SE 3.5 mm plugs; modelled balanced=false). All values rated (iFi product page, corroborated by Bloom Audio and Audio46 copies); no bench measurements found. Power figures are lower bounds (≥); maxVrms is the 300 Ω figure (2.0 V), maxCurrentMa derived from 1.59 V @ 32 Ω. USB bit depth not published (only 'PCM 384kHz') → missing. ESS chip part number not published. Output impedance '<0.4 Ω' stored as 0.4 (upper bound)."
+  "notes": "USB-C dongle DAC/amp, single 3.5 mm 'S-Balanced' headphone output (works with standard SE 3.5 mm plugs; modelled balanced=false). All values rated (iFi product page, corroborated by Bloom Audio and Audio46 copies); no bench measurements found. Power figures are lower bounds (≥); maxVrms is the 300 Ω figure (2.0 V), maxCurrentMa derived from 1.59 V @ 32 Ω. ESS chip part number not published. Output impedance '<0.4 Ω' stored as 0.4 (upper bound). Check 2026-12-09: all values re-confirmed against the iFi GO link 2 user manual Ver1.0.0 (B&H-hosted PDF), Bloom Audio and Audio46; maxBitDepth filled null → 32 from the manual ('up to 32-bit/384kHz PCM'). Audio46 prints THD+N as '≥0.0015%' (typo; manual and Bloom '≤')."
 }

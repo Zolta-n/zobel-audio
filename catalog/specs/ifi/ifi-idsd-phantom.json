@@ -57,7 +57,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": null,
-          "maxOutputVrms": 4.5
+          "maxOutputVrms": 18.0
         }
       },
       {
@@ -67,7 +67,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": null,
-          "maxOutputVrms": 2.2
+          "maxOutputVrms": 9.0
         }
       },
       {
@@ -264,16 +264,15 @@
       "status": "verify"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://ifi-audio.com/products/idsd-phantom: Balanced XLR line out '0–4.5V RMS (Hi-Fi)', 0–18 V (Pro); https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html same; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf: HiFi Fixed ~4.6 V – Hi-Fi level stored",
+      "source": "https://ifi-audio.com/products/idsd-phantom: Balanced XLR line out '0-4.5V (Hi-Fi)', '0-18V (Pro)' – Pro (highest) setting stored; https://cobra.fr/cdn/shop/files/BORCHURE_IFI_AUDIO_IDSD_PHANTOM.pdf: Pro-Level outputs 'jusqu'à 18V en symétrique'; manual (https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf) gives fixed levels only: ~4.6 V HiFi Fixed, ~11.2 V Pro Fixed",
       "confidence": "rated",
-      "status": "filled",
+      "status": "verify",
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://ifi-audio.com/products/idsd-phantom: RCA line out '0–2.2V RMS (Hi-Fi)', 0–9 V (Pro); https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html same – Hi-Fi level stored",
+      "source": "https://ifi-audio.com/products/idsd-phantom: RCA line out '0-2.2V (Hi-Fi)', '0-9V (Pro)' – Pro (highest) setting stored; https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom and https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html same (per collector)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "verify"
     },
     "outputs.2.outputImpedanceOhm": {
       "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/iFi/Anleitungen/ifi-audio-idsd-phantom-bedienungsanleitung-eng.pdf and https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review: output impedance 'Single-ended (<1 ohms)' – upper bound stored",
@@ -464,7 +463,8 @@
     "https://www.moon-audio.com/blogs/expert-advice/ifi-idsd-phantom-streamer-dac-amp-review",
     "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ifi-audio-idsd-phantom-p-21527.html",
     "https://bloomaudio.com/collections/ifi-audio-dacs/products/ifi-audio-idsd-phantom",
-    "https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/"
+    "https://www.ecoustics.com/products/ifi-audio-idsd-phantom-reference-class/",
+    "https://cobra.fr/cdn/shop/files/BORCHURE_IFI_AUDIO_IDSD_PHANTOM.pdf"
   ],
-  "notes": "Flagship DAC/streamer/headphone amp (Jan 2026, $4,499), solid-state and NOS GE5670 tube modes, Class A headphone stage, quad Burr-Brown DSD1793 interleaved, Chrysopoeia FPGA DSD remastering to DSD2048. Ports: inputs.0 USB-B 3.0 (audio), inputs.1 coax S/PDIF, inputs.2 AES3 XLR; outputs.0 XLR line, outputs.1 RCA line, outputs.2/3 two 6.3 mm SE (positive and inverted phase), outputs.4 3.5 mm S-Balanced, outputs.5 4.4 mm BAL, outputs.6 4-pin XLR, outputs.7 dual 3-pin XLR. Not modelled: RJ45/M12/SC-optical network (iFi page calls it 'Optical (SC)' = fibre network; audiophonics lists 'optical Toslink' – checker confirm whether a Toslink audio input exists), Wi-Fi, 2x USB-A + USB-C host (storage/USB out), BNC sync/word-clock in. Line outs are variable: Hi-Fi range 0–4.5 V XLR / 0–2.2 V RCA stored as max; Pro range 0–18 V / 0–9 V (manual gives Pro Fixed ~11.2 V XLR – conflicts with 18 V on page). Gain 0/9/18 dB (manual) not stored (ambiguous reference). Headphone: iFi gives SE and BAL tables only, applied to all SE / all BAL sockets (status verify). maxCurrent derived from RMS rows (not the 'Max' 7,747 mW peak rating). THD+N <0.005% BAL / <0.01% SE are headphone figures at 16 Ω, 20–20k, so dac.thdPlusNPct left out. SNR ≥116 dBA BAL / ≥114 SE. Manual (projekt-akustik copy) differs from current page on power draw (30/60 W vs 27/75 W) and weight – may be an earlier revision. NOT FOUND: line-out output impedances, USB/S-PDIF bit depth from iFi (32-bit USB from audiophonics only), AES rate limits. No bench measurements found."
+  "notes": "Flagship DAC/streamer/headphone amp (Jan 2026, $4,499), solid-state and NOS GE5670 tube modes, Class A headphone stage, quad Burr-Brown DSD1793 interleaved, Chrysopoeia FPGA DSD remastering to DSD2048. Ports: inputs.0 USB-B 3.0 (audio), inputs.1 coax S/PDIF, inputs.2 AES3 XLR; outputs.0 XLR line, outputs.1 RCA line, outputs.2/3 two 6.3 mm SE (positive and inverted phase), outputs.4 3.5 mm S-Balanced, outputs.5 4.4 mm BAL, outputs.6 4-pin XLR, outputs.7 dual 3-pin XLR. Not modelled: RJ45/M12/SC-optical network (iFi page calls it 'Optical (SC)' = fibre network; audiophonics lists 'optical Toslink' – checker confirm whether a Toslink audio input exists), Wi-Fi, 2x USB-A + USB-C host (storage/USB out), BNC sync/word-clock in. Line outs are variable: Hi-Fi range 0–4.5 V XLR / 0–2.2 V RCA stored as max; Pro range 0–18 V / 0–9 V (manual gives Pro Fixed ~11.2 V XLR – conflicts with 18 V on page). Gain 0/9/18 dB (manual) not stored (ambiguous reference). Headphone: iFi gives SE and BAL tables only, applied to all SE / all BAL sockets (status verify). maxCurrent derived from RMS rows (not the 'Max' 7,747 mW peak rating). THD+N <0.005% BAL / <0.01% SE are headphone figures at 16 Ω, 20–20k, so dac.thdPlusNPct left out. SNR ≥116 dBA BAL / ≥114 SE. Manual (projekt-akustik copy) differs from current page on power draw (30/60 W vs 27/75 W) and weight – may be an earlier revision. NOT FOUND: line-out output impedances, USB/S-PDIF bit depth from iFi (32-bit USB from audiophonics only), AES rate limits. No bench measurements found. Checked 2026-12-09 (batch 49): FIXED line-out maxOutputVrms XLR 4.5 → 18.0 V and RCA 2.2 → 9.0 V: the Hi-Fi range had been stored, but the catalog stores selectable output levels at their highest setting (Topping 5V mode, E50 II etc.); iFi page 0–18 V / 0–9 V Pro, cobra brochure 'up to 18 V balanced'. Hi-Fi range 0–4.5/0–2.2 V; manual's ~11.2 V is the Pro FIXED level (variable Pro reaches 18 V) – status verify. Inputs re-checked: iFi page lists 'Optical (SC)' = fibre Ethernet, manual rear-panel list has coax, AES/EBU, USB, Ethernet and BNC but NO Toslink audio input (the manual's single 'S/PDIF (Coaxial/Optical)' phrase and audiophonics' Toslink are copy errors) – no optical port added. S/PDIF 192 kHz PCM/DSD64 DoP, headphone RMS tables (BAL ≥3,781 mW/11 V @32 Ω, ≥4,676 mW/17.3 V @64 Ω, ≥564 mW/18.4 V @600 Ω; SE ≥2,311 mW/8.6 V @32 Ω, ≥144 mW/9.3 V @600 Ω), Zout <2/<1 Ω, DNR ≥116/115 dBA and DSD1793 ×4 re-confirmed (iFi page + manual + cobra)."
 }

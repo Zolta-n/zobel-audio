@@ -100,6 +100,17 @@
           "maxSampleRateKhz": null,
           "maxBitDepth": null
         }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
       }
     ],
     "dac": {
@@ -242,6 +253,21 @@
       "portType": "outputs",
       "index": 7,
       "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 8,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 8,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 8,
+      "field": "maxBitDepth"
     }
   ],
   "sources": [
@@ -250,5 +276,5 @@
     "https://www.moon-audio.com/cdn/shop/files/MediaDeck.pdf",
     "https://ifi-audio.com/blogs/press-release/the-next-generation-introducing-the-neo-stream-3-and-zen-stream-3"
   ],
-  "notes": "Network streamer with Burr-Brown DAC (2025/26, successor to NEO Stream). No audio inputs modelled: Wi-Fi, Ethernet (RJ45 / M12-X / optical via OptiBox isolation) and 2x USB-A + USB-C (front) are network/storage inputs. Outputs: outputs.0 4.4 mm BAL line 4 Vrms/≤74 Ω, outputs.1 RCA 2 Vrms/≤37 Ω (manual ≤36 Ω), outputs.2/3 2x USB-A audio out, outputs.4 coax, outputs.5 optical, outputs.6 AES/EBU XLR (all S/PDIF/AES PCM ≤192/24), outputs.7 I2S on HDMI connector. Analogue outs fixed or variable not stated. Device-wide hi-res support PCM 768 kHz / DSD512 ('native 32Bit/768kHz … over Wi-Fi, LAN, and USB'), but the press release also says '384kHz PCM and DSD512' – USB-out and I2S rates left null (not stated per output). S/PDIF outputs have iPurifier2, USB outputs ANC. NOT FOUND: USB-out and I2S format/rate limits. No bench measurements found."
+  "notes": "Network streamer with Burr-Brown DAC (2025/26, successor to NEO Stream). No audio inputs modelled: Wi-Fi, Ethernet (RJ45 / M12-X / optical via OptiBox isolation) and 2x USB-A + USB-C (front) are network/storage inputs (USB ports are bi-directional). Outputs: outputs.0 4.4 mm BAL line 4 Vrms/≤74 Ω, outputs.1 RCA 2 Vrms/≤37 Ω (manual ≤36 Ω), outputs.2/3 2x USB-A audio out, outputs.4 coax, outputs.5 optical, outputs.6 AES/EBU XLR (all S/PDIF/AES PCM ≤192/24), outputs.7 I2S on HDMI connector, outputs.8 front USB-C audio out. Analogue outs fixed or variable not stated. Device-wide hi-res support PCM 768 kHz / DSD512 ('native 32Bit/768kHz … over Wi-Fi, LAN, and USB'), but the press release also says '384kHz PCM and DSD512' – USB-out and I2S rates left null (not stated per output). S/PDIF outputs have iPurifier2, USB outputs ANC. NOT FOUND: USB-out and I2S format/rate limits. No bench measurements found. Check 2026-12-09 (batch 49): front USB-C audio output added as outputs.8 (rates null) – manual spec table (https://werner-musica.com/wp-content/uploads/2026/02/IFI-STREAM-3-MANUAL.pdf) lists 'Digital output USB-C (front panel); 2 x USB-A' and section 7 'Standard USB-C Ports … Output – Connect to USB DAC (Data & Power)'; the record previously treated the front USB-C as input-only. All other values re-confirmed against ifi-audio.com and the manual."
 }
