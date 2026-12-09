@@ -1,0 +1,56 @@
+{
+  "id": "fyne-audio-f702",
+  "name": "F702",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/f702/ (\"Nominal impedance 8 Ohm\"); same in F700 series spec sheet https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf and Hi-Fi Choice 450 review reprint https://analogueseduction.net/user/HFC_450_In_Depth_Fyne_Audio_F702_Reprint-LOW.PDF (\"Nominal impedance is 8ohm\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/f702/ (\"Sensitivity (2.83 Volt @ 1m) 92dB\"); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf; Hi-Fi Choice spec box \"Quoted sensitivity: 92dB/1W/1m (8ohm)\" (1 W into 8 Ω = 2.83 V, consistent)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/f702/ (\"Continuous power handling 100 Watt RMS\"); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf (continuous 100 W RMS, peak 400 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/f702/",
+    "https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf",
+    "https://analogueseduction.net/user/HFC_450_In_Depth_Fyne_Audio_F702_Reprint-LOW.PDF"
+  ],
+  "notes": "F700 series 2.5-way floorstander: 200 mm IsoFlare point-source driver (multi-fibre cone, FyneFlute surround, 25 mm magnesium dome compression tweeter, neodymium) + 200 mm multi-fibre bass; crossover 250 Hz & 1.7 kHz, bi-wired passive, 2nd-order LP / 1st-order HP, Cryo-Lite treated; 30 Hz–34 kHz (−6 dB typical in room); continuous 100 W RMS, peak 400 W (spec sheet; peak not on product page); recommended amp 30–200 W RMS. No minimum impedance published; no bench lab report found (Hi-Fi Choice 450 In Depth review has no measurements, only quoted specs). The F702SP variant is a separate model."
+}

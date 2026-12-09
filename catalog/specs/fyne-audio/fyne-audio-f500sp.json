@@ -1,0 +1,55 @@
+{
+  "id": "fyne-audio-f500sp",
+  "name": "F500SP",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 5,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 60
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/f500sp/ (\"Impedance 8 Ohm nominal\"); same in https://www.stoneaudio.co.uk/products/fyne-audio-f500sp; Stereophile https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-measurements confirms specified 8 Ω and impedance >6 Ω for almost all the audioband",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Stereophile measurements https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-measurements (\"minimum value of 5 ohms between 157Hz and 203Hz\"; EPDR minimum 2.32 ohms at 121Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Stereophile measurements https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-measurements (estimated \"87dB(B)/2.83V/m\" vs Fyne's specified \"90dB/2.83/m\"). Rated 90 dB at 2.83 V/1 m in https://www.fyneaudio.com/product/f500sp/ and https://www.stoneaudio.co.uk/products/fyne-audio-f500sp – not used, measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/f500sp/ (\"Continuous power handling 60 W RMS\"); same in https://www.stoneaudio.co.uk/products/fyne-audio-f500sp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-measurements",
+    "https://www.fyneaudio.com/product/f500sp/",
+    "https://www.stoneaudio.co.uk/products/fyne-audio-f500sp",
+    "https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-page-2"
+  ],
+  "notes": "Special Production 2-way standmount: 150 mm IsoFlare point-source driver (multi-fibre cone, FyneFlute surround, 25 mm magnesium dome compression tweeter), neodymium, downward-firing port with BassTrax Tractrix diffuser; crossover 1.7 kHz rated (Stereophile: ~1.5 kHz), bi-wired, Cryo-Lite treated; 42 Hz–34 kHz (−6 dB in room); recommended amplifier 30–120 W RMS; continuous power handling 60 W RMS. Measured sensitivity 87 dB(B) is 3 dB below the rated 90 dB – measured value kept per runbook. Stereophile: impedance minimum 5 Ω (157–203 Hz), phase angle occasionally high, EPDR min 2.32 Ω at 121 Hz – a moderately demanding load despite the 8 Ω nominal. Port tuning ~53 Hz."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "fyne-audio-f500s",
+  "name": "F500S",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 50
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/?p=62645 (F500S product page, \"Nominal impedance 8 Ohm\"); same in https://www.stoneaudio.co.uk/products/fyne-audio-f500s and https://www.ecoustics.com/products/fyne-audio-f500s-loudspeakers/ (\"8Ω\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/?p=62645 (\"Sensitivity (2.83 Volt @ 1m) 89dB\"); same in https://www.stoneaudio.co.uk/products/fyne-audio-f500s and https://www.ecoustics.com/products/fyne-audio-f500s-loudspeakers/ (\"89dB (2.83V @ 1m)\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/?p=62645 (\"Continuous power handling (Watt RMS) 50\"); same in https://www.stoneaudio.co.uk/products/fyne-audio-f500s and https://www.ecoustics.com/products/fyne-audio-f500s-loudspeakers/ (\"50W RMS\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/?p=62645",
+    "https://www.stoneaudio.co.uk/products/fyne-audio-f500s",
+    "https://www.ecoustics.com/products/fyne-audio-f500s-loudspeakers/"
+  ],
+  "notes": "F500S series 2-way standmount (successor to F500): 150 mm IsoFlare point-source driver (25 mm magnesium dome compression tweeter), downward-firing port with BassTrax diffuser; crossover 1.7 kHz, 2nd-order LP / 1st-order HP; 45 Hz–34 kHz (−6 dB typical in room); continuous 50 W RMS (no peak figure published); recommended amp 30–100 W RMS. No minimum impedance published and no bench lab report of the F500S found. Stereophile measured the related F500SP (different crossover/tweeter) – not used. Fyne product URL in devices.csv lineup is fyneaudio.com/product/f500s/ (fetched copy at ?p=62645)."
+}

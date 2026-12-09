@@ -1,0 +1,56 @@
+{
+  "id": "fyne-audio-vintage-ten",
+  "name": "Vintage Ten",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 94,
+          "powerHandlingW": 140
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/vintage-ten/ (nominal impedance 8 Ohm); same in https://www.stoneaudio.co.uk/products/fyne-vintage-ten (\"Nominal impedance: 8 Ohm\") and https://the-ear.net/review-hardware/fyne-audio-vintage-10-fast-dynamic-energetic-fun/ (\"8 Ohms\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/vintage-ten/ (94 dB, 2.83 V @ 1 m); same in https://www.stoneaudio.co.uk/products/fyne-vintage-ten (\"Sensitivity (2.83 Volt @ 1m): 94dB\"); the-ear.net lists \"94dB 1W/1m\" (1 W into 8 Ω = 2.83 V, consistent)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/vintage-ten/ (continuous 140 W RMS, peak 560 W); same in https://www.stoneaudio.co.uk/products/fyne-vintage-ten (\"Continuous power handling (Watt RMS): 140\", \"Peak power handling (Watt): 560\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/vintage-ten/",
+    "https://www.stoneaudio.co.uk/products/fyne-vintage-ten",
+    "https://the-ear.net/review-hardware/fyne-audio-vintage-10-fast-dynamic-energetic-fun/"
+  ],
+  "notes": "Vintage series 2-way floorstander: 250 mm IsoFlare point-source driver (multi-fibre bass/mid cone, 75 mm titanium alloy dome compression tweeter, neodymium); crossover 750 Hz, bi-wired passive, 2nd-order LP / 2nd-order HP, deep cryogenically treated; 26 Hz–26 kHz (−6 dB typical in room); continuous 140 W RMS, peak 560 W; recommended amp 20–280 W RMS. No minimum impedance published and no bench lab report found (the-ear.net, LowBeats/AudioBeats reviews are listening reports). Fyne product-page fetch returned a summarised copy; values cross-checked verbatim against Stone Audio spec table."
+}

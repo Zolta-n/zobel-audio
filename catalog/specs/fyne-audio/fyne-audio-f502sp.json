@@ -1,0 +1,55 @@
+{
+  "id": "fyne-audio-f502sp",
+  "name": "F502SP",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/f502sp/ (\"Nominal impedance 8 Ohm\"); same in F500SP series brochure https://doc.av-connection.com/Products/FyneAudio/F500_SP_Series_brochureHR.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/f502sp/ (\"Sensitivity (2.83 Volt @ 1m) 92dB\"); same in https://doc.av-connection.com/Products/FyneAudio/F500_SP_Series_brochureHR.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/f502sp/ (\"Continuous power handling (Watt RMS) 100\"); same in https://doc.av-connection.com/Products/FyneAudio/F500_SP_Series_brochureHR.pdf (continuous 100, peak 400)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/f502sp/",
+    "https://doc.av-connection.com/Products/FyneAudio/F500_SP_Series_brochureHR.pdf"
+  ],
+  "notes": "F500SP series 2.5-way floorstander: 200 mm IsoFlare point-source driver (multi-fibre cone, 25 mm magnesium dome compression tweeter) + 200 mm bass, downward-firing port with BassTrax Tractrix diffuser, twin cavity loading; crossover 250 Hz & 1.7 kHz, bi-wired; 30 Hz–34 kHz (−6 dB in room); continuous 100 W RMS, peak 400 W (brochure; peak not on product page); recommended amp 30–200 W RMS. No minimum impedance published; no bench lab report of the F502SP found (What Hi-Fi review has no measurements). Stereophile measured the related F500SP standmount (https://stereophile.com/content/fyne-audio-f500sp-loudspeaker-measurements): sensitivity est. 87 dB(B)/2.83 V/m vs 90 dB specified, minimum 5 Ω at 157–203 Hz – different model, not used, but suggests the SP rated sensitivity may be optimistic by ~3 dB."
+}

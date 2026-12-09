@@ -1,0 +1,56 @@
+{
+  "id": "fyne-audio-f700",
+  "name": "F700",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 75
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/f700/ (\"Nominal impedance 8 Ohm\"); same in F700 series spec sheet https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf and https://www.soundstageultra.com/index.php/equipment-menu/1067-fyne-audio-f700-loudspeakers (\"nominal 8-ohm impedance\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/f700/ (\"Sensitivity (2.83 Volt @ 1m) 89dB\"); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf; SoundStage! Ultra review quotes 89 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/f700/ (\"Continuous power handling 75 Watt RMS\", peak 300 W); same in https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/f700/",
+    "https://cdn.shopify.com/s/files/1/0623/7490/4013/files/fyne-f700series.pdf",
+    "https://www.soundstageultra.com/index.php/equipment-menu/1067-fyne-audio-f700-loudspeakers"
+  ],
+  "notes": "F700 series 2-way standmount: 150 mm IsoFlare point-source driver (multi-fibre cone, 25 mm magnesium dome compression tweeter), downward-firing port with BassTrax Tractrix diffuser; crossover 1.7 kHz, bi-wired; 40 Hz–34 kHz (−6 dB in room); continuous 75 W RMS, peak 300 W; recommended amp 30–150 W RMS. No minimum impedance published; SoundStage! Ultra review has no NRC measurements (manufacturer specs only); no other bench lab report found."
+}
