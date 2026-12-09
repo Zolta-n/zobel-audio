@@ -215,7 +215,7 @@
       "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://elac.com/download/ddp-2/alchemyddp-2-dac-sell-sheet-v2.pdf, https://www.audioadvisor.com/content/pdf/ELAC_Alchemy_Series_DDP2_Owners_Manual.pdf and https://enjoythemusic.com/magazine/equipment/0919/ELAC_Alchemy_DDP2_DAC_Preamplifier_Streaming_EndPoint_Review.htm ('Output Impedance 50 Ohms', not broken down per output) – XLR balanced output (variable)",
+      "source": "https://elac.com/download/ddp-2/alchemyddp-2-dac-sell-sheet-v2.pdf, https://www.audioadvisor.com/content/pdf/ELAC_Alchemy_Series_DDP2_Owners_Manual.pdf and https://enjoythemusic.com/magazine/equipment/0919/ELAC_Alchemy_DDP2_DAC_Preamplifier_Streaming_EndPoint_Review.htm ('Output Impedance 50 Ohms', not broken down per output) – XLR balanced output (variable: owner's manual wiring section names the two variable outputs as 'one balanced pair via XLR and one pair of single ended RCAs')",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -272,6 +272,11 @@
       "portType": "inputs",
       "index": 2,
       "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "dsdMaxRateMhz"
     },
     {
       "portType": "inputs",
@@ -416,5 +421,5 @@
     "https://audiophilestyle.com/ca/reviews/elac-alchemy-ddp-2-dac-review-r835/",
     "https://www.areadvd.de/tests/xxl-test-elac-alchemy-stereoverstaerker-dpa-2-plus-vorverstaerker-streamer-ddp-2/"
   ],
-  "notes": "Alchemy DDP-2 streaming DAC/preamp (Roon Ready endpoint, Spotify Connect, AirPlay, Bluetooth – streaming not modelled). Ports: inputs.0–1 RCA analogue, inputs.2 XLR, inputs.3 USB-B, inputs.4–5 coax, inputs.6–7 optical, inputs.8 AES/EBU, inputs.9–10 I2S (Alchemy mini-DIN and HDMI-type I2S; HDMI connector modelled as i2s). Outputs: outputs.0 XLR (assumed variable – manual lists 'XLR BALANCED' without fixed/variable label), outputs.1 RCA fixed, outputs.2 RCA variable, outputs.3 front headphone jack (exists per owner's manual/AreaDVD; jack size and specs unpublished; EnjoyTheMusic text says 'about 600mW into 32 Ohms' – not stored). Rated (sell sheet/manual): output voltage digital 7.0 Vrms @0 dBFS, analogue >10.0 Vrms, gain 12 dB (input dependent), Zout 50 Ω, Zin RCA 18 kΩ / XLR 36 kΩ, THD+N <0.01% digital / <0.001% analogue, SNR >110 dB, 10 Hz–20 kHz ±0.2 dB, digitally controlled analogue volume. maxOutputVrms left null: the 7.0 Vrms @0 dBFS figure is not assigned to a connector (likely XLR; RCA unknown). Line-in sensitivity not published (would be ≥10 V/12 dB ≈ 2.5 V only as a lower bound – not stored). Per-input sample-rate/format limits for coax/optical/AES/I2S not published (sell sheet gives 44.1–384 kHz device-wide). USB DSD max unclear: sell sheet 'DSD up to 4X' vs EnjoyTheMusic spec list 'DSD128 via USB' – dsdMaxRateMhz left null. DAC chip: EnjoyTheMusic says 'Dual 32-bit/768kHz Asahi-Kasei AK4393' – AK4393 is a 24/96 part, so likely a typo (AK4493?); chipset not stored. No bench measurements found (Stereophile measured only the DPA-2)."
+  "notes": "Alchemy DDP-2 streaming DAC/preamp (Roon Ready endpoint, Spotify Connect, AirPlay, Bluetooth – streaming not modelled). Ports: inputs.0–1 RCA analogue, inputs.2 XLR, inputs.3 USB-B, inputs.4–5 coax, inputs.6–7 optical, inputs.8 AES/EBU, inputs.9–10 I2S (Alchemy mini-DIN and HDMI-type I2S; HDMI connector modelled as i2s). Outputs: outputs.0 XLR (variable – confirmed by the owner's manual wiring section), outputs.1 RCA fixed, outputs.2 RCA variable, outputs.3 front headphone jack (owner's manual item 2; 1/4\" (6.35 mm) per EnjoyTheMusic; driven from the variable output, variable outputs muted when headphones selected; specs unpublished; EnjoyTheMusic text says 'about 600mW into 32 Ohms' – not stored). Rated (sell sheet/manual): output voltage digital 7.0 Vrms @0 dBFS, analogue >10.0 Vrms, gain 12 dB (input dependent), Zout 50 Ω, Zin RCA 18 kΩ / XLR 36 kΩ, THD+N <0.01% digital / <0.001% analogue, SNR >110 dB, 10 Hz–20 kHz ±0.2 dB, digitally controlled analogue volume. maxOutputVrms left null: the 7.0 Vrms @0 dBFS figure is not assigned to a connector (likely XLR; RCA unknown). Line-in sensitivity not published (would be ≥10 V/12 dB ≈ 2.5 V only as a lower bound – not stored). Per-input sample-rate/format limits for coax/optical/AES/I2S not published (sell sheet gives 44.1–384 kHz device-wide). USB DSD max unclear: sell sheet 'DSD up to 4X' vs EnjoyTheMusic spec list 'DSD128 via USB' – dsdMaxRateMhz left null. DAC chip: EnjoyTheMusic says 'Dual 32-bit/768kHz Asahi-Kasei AK4393' – AK4393 is a 24/96 part, so likely a typo (AK4493?); chipset not stored. No bench measurements found (Stereophile measured only the DPA-2). CHECK 2026-12-09: sell sheet v2, owner's manual (Audio Advisor PDF) and EnjoyTheMusic spec list re-opened – Zin RCA 18K/XLR 36K, Zout 50 Ω, gain 12 dB (input dependent), SNR >110 dB, THD+N <0.01% digital, 44.1–384 kHz, 7.0 Vrms @0 dBFS / >10.0 Vrms analogue all confirmed. XLR output confirmed variable (manual wiring section) – doubt resolved. maxOutputVrms kept null (7.0 Vrms device-wide, not per connector). USB dsdMaxRateMhz added to missing_fields (was null but not listed; 'DSD up to 4X' vs 'DSD128 via USB' conflict unresolved). No value changes."
 }
