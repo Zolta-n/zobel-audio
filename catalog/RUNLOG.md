@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 00:43 (Asia/Shanghai) – batch 52, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 16 Audio-Technica (ath-awkt, awas, ap2000ti, iex1, a990z, a550z, ad500x, r70xa, r30x, m70x, m60xa, m40x, m30x, m20x, e70, e50); needs_review: 0. Measured (RAA): M70x, M40x, M30x, M20x; rest rated + corroborated. Audio-Technica continues at audio-technica-ath-e40 (865 todo rows left).
+- For the checker / owner: M70x stored 102.7 dB/mW = RAA 100 Hz–10 kHz average (1 kHz ≈ 99.3, rated 97) → verify; M30x 114.2 dB/V and M20x 113.3 dB/V = RAA L/R average at 1 kHz, 4–5 dB above rated 96 dB (M30x sample has 3 dB L/R imbalance) → verify; M40x/M20x RAA impedance 37.4/~50 Ω kept at rated 35/47 Ω (as M50x); IEX1 5 Ω (validator WARN, as published); R70xa/R30x retailer-only (no A-T page found), Thomann R70xa "98 dB" treated as copy error; AP2000Ti only A-T regional pages; A550Z A-T US page copy showed $119 vs $149 price_listed.
+- Checked: 15 (batch-50 Fyne F703SP, F704SP, F1-5, F1-8, F1-8S, F1-10S, F1-12S, F1-10 Anniversary, Vintage Five/Twelve/Fifteen, Vintage Classic VIII SM/VIII/X + batch-51 Vintage Classic XII): 15 checked, 0 value fixes; sources added (HFC, Phile-web, Stone Audio, hi-fi+, Audiotechnique, ON-mag). No bench data for any; min Z null on all. Batch-51 Fyne Gold SP + A-T records and batch-52 remain to be checked.
+- Owner ideas: headphone sensitivity rule when bench uses band-average vs 1 kHz (M70x) and when bench differs from rating by >3 dB (M30x/M20x); F1-8S Positive Feedback "min 6 Ω" (unattributed) left out – same pending rule as F704; HiFi Test 1-2025 Vintage Fifteen PDF may hold min Z; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Several audio-technica.com and fyneaudio.com pages blocked unless surfaced by search.
+- Validator: 0 errors, 158 warnings (761 files; new 1: ATH-IEX1 impedance 5 Ω – rated, expected).
+
 ## 2026-12-09 20:42 (Asia/Shanghai) – batch 51, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (fyne-audio-vintage-classic-xii, vintage-classic-gold-viii-sp, gold-x-sp, gold-xii-sp, gold-xv-sp; audio-technica-ath-m50x, ad700x, ad900x, adx3000, adx5000, r50x, wp900, adx7000, awx7000, awkg); needs_review: 0. Fyne queue done; Audio-Technica continues at audio-technica-ath-awkt (881 todo rows left). Measured: RAA bench confirms M50x (36–37 Ω, 100.3 dB/mW) and ADX5000 (~398 Ω, ~100 dB/mW); headphonecheck R50x 51.15 Ω; rest rated.
