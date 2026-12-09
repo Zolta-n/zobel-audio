@@ -1,0 +1,46 @@
+{
+  "id": "audio-technica-ath-m50x",
+  "name": "ATH-M50x",
+  "category": "headphone",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 38,
+          "sensitivity": {
+            "value": 99,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-gb/ath-m50x ('Impedance 38 ohms'); same on https://audio-technica.com/ath-m50x and https://audio-technica.com/en-eu/headphones/series/ath-m50x; RAA bench https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=529 measured 36.0 / 37.1 Ω (L/R) at 1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://audio-technica.com/en-gb/ath-m50x ('Sensitivity 99 dB', no reference printed); same on https://audio-technica.com/ath-m50x and https://audio-technica.com/en-eu/headphones/series/ath-m50x. Stored as dB/mW per A-T convention (sibling AD/ADX pages print 'dB/mW'); RAA bench https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=529 measured 100.3 dB/mW (avg 100 Hz–10 kHz) and 113.9/113.7 dB/V at 1 kHz (= ~99.5 dB/mW at 36 Ω), which rules out a dB/V reading",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audio-technica.com/en-gb/ath-m50x",
+    "https://audio-technica.com/ath-m50x",
+    "https://audio-technica.com/en-eu/headphones/series/ath-m50x",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=529"
+  ],
+  "notes": "Rated 38 Ω, 99 dB (unit unprinted; dB/mW confirmed by RAA bench 100.3 dB/mW, 36–37 Ω measured), 1,600 mW max input @1 kHz, 15–28,000 Hz, 45 mm driver. Detachable cables (1.2 m straight, 3 m straight, 1.2–3 m coiled), 3.5 mm plug + 6.3 mm adapter → unbalanced TRS."
+}
