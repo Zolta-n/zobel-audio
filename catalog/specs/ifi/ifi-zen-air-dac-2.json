@@ -1,0 +1,185 @@
+{
+  "id": "ifi-zen-air-dac-2",
+  "name": "ZEN Air DAC 2",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 3.02,
+          "maxCurrentMa": 94.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 286
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.4,
+          "maxVrms": 5.57,
+          "maxCurrentMa": 87.0,
+          "powerMw": [
+            {
+              "ohm": 64,
+              "mw": 484
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "thdPlusNPct": 0.0011,
+      "chipset": "Cirrus Logic (model not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('HI-RES SUPPORT: PCM 384kHz; DSD256'); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html; https://headfonics.com/ifi-audio-zen-air-dac-2-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('PCM 384kHz'); https://headfonics.com/ifi-audio-zen-air-dac-2-review/ ('PCM 32-bit/384kHz'). Audiophonics spec table says 768 kHz but its own text says 384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://headfonics.com/ifi-audio-zen-air-dac-2-review/ ('PCM 32-bit/384kHz'); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html ('PCM 32bit')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('DSD256' → 11.3 MHz); https://headfonics.com/ifi-audio-zen-air-dac-2-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('OUTPUT IMPEDANCE: Line Section: ≤50Ω' – upper bound stored); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('LINE OUTPUT VOLTAGE: 2V; 3.4V max. (variable gain)') – 2 V nominal stored as 0 dBFS level, 3.4 V is the variable-gain maximum; https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html ('2 to 3.4V')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('HP OUTPUT IMPEDANCE: <0.7Ω (3.5mm); <1.4Ω (4.4mm)' – the unit has a 6.35 mm, not 3.5 mm, jack; https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html assigns <0.7 Ω to 6.35 mm)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('≥3.02V/286mW @ 32Ω (6.3mm)'); https://headfonics.com/ifi-audio-zen-air-dac-2-review/ ('286mW at 32Ω with a max 3.02V output')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.286 W / 32 Ω) = 94.5 mA from rated ≥286 mW @ 32 Ω (6.3 mm), https://ifi-audio.com/products/zen-air-dac-2",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('≥3.02V/286mW @ 32Ω (6.3mm)'); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html; https://headfonics.com/ifi-audio-zen-air-dac-2-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('<1.4Ω (4.4mm)' – upper bound stored); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('≥5.57V/484mW @ 64Ω (4.4mm)'); https://headfonics.com/ifi-audio-zen-air-dac-2-review/ ('484mW at 64Ω with a 5.57v output max')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.484 W / 64 Ω) = 87.0 mA from rated ≥484 mW @ 64 Ω (4.4 mm), https://ifi-audio.com/products/zen-air-dac-2",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('≥5.57V/484mW @ 64Ω (4.4mm)'); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html; https://headfonics.com/ifi-audio-zen-air-dac-2-review/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('DYNAMIC RANGE: 118dBA (both outputs)'); https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/zen-air-dac-2 ('THD+N: ≤0.0011% (6.3mm, 1.27V @ 16Ω); ≤0.0015% (4.4mm, 2.4V @ 32Ω)') – headphone-output figure, no line-out THD+N published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html ('Cirrus Logic'); https://headfonics.com/ifi-audio-zen-air-dac-2-review/ ('uses a Cirrus Logic chip, but ... iFi doesn't specify which chip')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://ifi-audio.com/products/zen-air-dac-2",
+    "https://www.audiophonics.fr/en/dac-with-volume/ifi-audio-zen-air-dac-2-p-21889.html",
+    "https://headfonics.com/ifi-audio-zen-air-dac-2-review/"
+  ],
+  "notes": "Desktop USB-C DAC/headphone amp. Ports: USB-C in (also power, 5 V); RCA line out (outputs.0, fixed or variable via volume knob); 6.35 mm SE headphone (outputs.1); 4.4 mm Pentaconn balanced headphone (outputs.2, connector enum has no 4.4 mm → trs + balanced). Rated only (iFi spec table + Audiophonics copy + Headfonics review spec quotes); no bench measurements found (ASR not reachable). Power/voltage are lower bounds (≥). iFi table labels the 0.7 Ω headphone Zout as '3.5mm' though the unit has a 6.35 mm jack – stored for 6.35 mm, verify. Line out 2 V nominal / 3.4 V max variable. dac.thdPlusNPct uses the 6.35 mm headphone figure (only THD+N published). USB mode not stated."
+}

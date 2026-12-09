@@ -1,0 +1,216 @@
+{
+  "id": "ifi-zen-can-3",
+  "name": "ZEN CAN 3",
+  "category": "headphone_amp",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 1000000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 1000000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 1.92
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 7.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 15.1,
+          "maxCurrentMa": 179.7,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1200
+            },
+            {
+              "ohm": 64,
+              "mw": 2000
+            },
+            {
+              "ohm": 600,
+              "mw": 385
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 7.6,
+          "maxCurrentMa": 225.0,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1600
+            },
+            {
+              "ohm": 600,
+              "mw": 98
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 ('SE RCA L/R: 2.0V nominal @ 0dBFS, 1MegOhm Zin'); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (maximum input SE RCA 3.8 V RMS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 ('SE 3.5mm: 1.0V nominal @ 0dBFS, 1 MegOhm Zin'); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (maximum input SE 3.5 mm 1.92 V RMS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 ('BAL 4.4mm: 4.0V nominal @ 0dBFS, 24kOhm Zin'); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (maximum input BAL 4.4 mm 7.4 V RMS)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (line section output impedance <200 Ω – upper bound stored); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3; https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (BAL 4.4 mm <2 Ω – upper bound stored); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3; https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (headphone output max BAL 4.4 mm >15.1 V/385 mW @ 600 Ω); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = V/R = 11.5 V / 64 Ω = 179.7 mA from rated BAL RMS >11.5 V/2,000 mW @ 64 Ω, https://ifi-audio.com/collections/all/products/zen-can-3 (the 'max' row 6.2 V/1,200 mW @ 32 Ω gives 193.8 mA)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (BAL RMS >2,000 mW @ 64 Ω; max >1,200 mW @ 32 Ω, >385 mW @ 600 Ω); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3; https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier (2,000 mW @ 64 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (SE 6.35 mm <1 Ω – upper bound stored); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3; https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (headphone output max SE 6.35 mm >7.6 V/98 mW @ 600 Ω); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = V/R = 7.2 V / 32 Ω = 225.0 mA from rated SE RMS >7.2 V/1,600 mW @ 32 Ω, https://ifi-audio.com/collections/all/products/zen-can-3",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ifi-audio.com/collections/all/products/zen-can-3 (SE RMS/max >1,600 mW @ 32 Ω, >98 mW @ 600 Ω); https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3; https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier (1,600 mW @ 32 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/collections/all/products/zen-can-3",
+    "https://bloomaudio.com/collections/ifi-audio/products/ifi-zen-can-3",
+    "https://listenup.com/products/ifi-zen-can-3-class-a-analogue-headphone-amplifier"
+  ],
+  "notes": "Class A analogue headphone amp/preamp (no DAC). Inputs per iFi: RCA (inputs.0), 3.5 mm SE (inputs.1), 4.4 mm BAL (inputs.2); outputs: rear 4.4 mm balanced line/preamp out (outputs.0), front 4.4 mm BAL headphone (outputs.1) and 6.35 mm SE headphone (outputs.2). All values rated (ifi-audio.com spec table, Bloom/ListenUp copies); no bench measurements of the ZEN CAN 3 found (Stereophile/HFN/GoldenSound measured the original ZEN CAN – not used). Input sensitivity not stored: iFi only gives nominal source levels at 0 dBFS (RCA 2.0 V, 3.5 mm 1.0 V, BAL 4.0 V) and gain is 0/6/12/18 dB – volume-controlled amp, no 'full output' sensitivity published → missing. Gain not stored (relative steps). Line out: ListenUp/Bloom give 'Output level 4 Vrms (0 dB, 200 kΩ load)' – a nominal level, not a max (line SNR is specified with 7.3 V in at 0 dB), so maxOutputVrms left null. maxVrms = 'max' 600 Ω figures; currents derived from RMS rows (BAL 11.5 V @ 64 Ω, SE 7.2 V @ 32 Ω). Line SNR ≥125 dB, DNR 119 dB(A), THD+N 0.006% (line and HP), FR 10 Hz–200 kHz. xMEMS output mode (>21 Vpp, 22 Ω, 11 V DC bias on 4.4 mm) not modelled."
+}

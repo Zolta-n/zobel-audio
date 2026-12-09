@@ -1,0 +1,127 @@
+{
+  "id": "ifi-zen-dac-signature-v2",
+  "name": "ZEN DAC Signature V2",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 99.6,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 199.7,
+          "maxOutputVrms": 4.3
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "thdPlusNPct": 0.0011,
+      "chipset": "Burr-Brown (model not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ ('PCM 384/352.8/192/176.4/96/88.2/48/44.1kHz', 'DSD 256/128/64', DXD 384/352.8kHz); https://headphones.com/products/ifi-audio-zen-dac-signature-v2 (same table)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ (PCM up to 384 kHz); https://headphones.com/products/ifi-audio-zen-dac-signature-v2 ('Bit-Perfect up to 32-bit/384kHz'). Stereophile (https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2) reports the USB input 'accepted ... data sampled at rates up to 768kHz' – not adopted, see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://headphones.com/products/ifi-audio-zen-dac-signature-v2 ('Bit-Perfect up to 32-bit/384kHz'); https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2 (USB input accepted 16-, 24- and 32-bit data, measured)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ and https://headphones.com/products/ifi-audio-zen-dac-signature-v2 ('DSD 256/128/64' – DSD256 stored as 11.3 MHz); https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-specifications lists 'DSD up to 12.4MHz' (DSD256 at 48 kHz family)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "measured 99.6 Ω unbalanced, https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2; rated ≤100 Ω in https://www.adorama.com/col/productManuals/IFI311016.pdf and https://headphones.com/products/ifi-audio-zen-dac-signature-v2",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "measured 2.2 V unbalanced maximum in Fixed mode (0 dBFS), https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2; rated 2.1 V fixed, https://ifi-audio.com/products/zen-dac-signature-v2/",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "measured 199.7 Ω balanced, https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2; rated ≤200 Ω in https://www.adorama.com/col/productManuals/IFI311016.pdf and https://headphones.com/products/ifi-audio-zen-dac-signature-v2",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "measured 4.3 V balanced maximum in Fixed mode (0 dBFS), https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2; rated 4.2 V fixed, https://ifi-audio.com/products/zen-dac-signature-v2/",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ ('DNR >117dB(A) @ -60dBFS (BAL/SE)'); older manual https://www.adorama.com/col/productManuals/IFI311016.pdf and Stereophile spec sidebar https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-specifications give 116 dB(A)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ ('THD+N <0.0011% @ 0dBFS (BAL/SE)'); https://www.adorama.com/col/productManuals/IFI311016.pdf gives <0.0015%",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ ('Bit-Perfect DSD & DXD DAC by Burr Brown', no part number); https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-specifications",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://ifi-audio.com/products/zen-dac-signature-v2/",
+    "https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2",
+    "https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-specifications",
+    "https://headphones.com/products/ifi-audio-zen-dac-signature-v2",
+    "https://www.adorama.com/col/productManuals/IFI311016.pdf"
+  ],
+  "notes": "Line-level DAC/preamp only: NO headphone output (iFi product page, headphones.com: 'its sole purpose is to feed an external amp'; Stereophile reviewed it as a D/A processor next to the ZEN CAN Signature) – lineup note resolved, modelled without headphone_out. Ports: USB 3.0 B in (USB 2.0 compatible); RCA line out (outputs.0); 4.4 mm Pentaconn balanced line out (outputs.1, connector enum has no 4.4 mm → trs + balanced). Fixed/Variable switch: rated Fixed 4.2 V BAL / 2.1 V RCA, Variable up to 6.2 V / 3.3 V. Stereophile measured Fixed max 4.3 V / 2.2 V and Zout 199.7 / 99.6 Ω (stored, measured); Stereophile's variable-mode max (2.07 V / 1.04 V) contradicts the rated 6.2 V / 3.3 V – not modelled. Stereophile also mentions TosLink test data and USB acceptance up to 768 kHz, but iFi lists only a USB input and 384 kHz – rated 384 kHz stored, status verify; checker: confirm Stereophile text refers to this unit. Rated dac figures differ between sources (DNR 117 vs 116 dB(A), THD+N 0.0011% vs 0.0015%; the Adorama PDF is titled 'ZEN DAC Signature' and may be the V1 manual) – current iFi page values stored. Stereophile measured H2 −94 dB / H3 −110 dB at 0 dBFS, ~19 bits resolution, no THD+N figure. MQA decode not modelled."
+}

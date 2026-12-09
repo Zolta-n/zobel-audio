@@ -1,0 +1,102 @@
+{
+  "id": "ifi-zen-air-phono-2",
+  "name": "ZEN Air Phono 2",
+  "category": "preamp",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 64
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 6.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "rear MM/MC gain mode selector on the single RCA input, https://ifi-audio.com/collections/trending/products/zen-air-phono-2; https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html (MM 47 kΩ); https://www.ecoustics.com/products/ifi-zen-air-phono-2/ (MM 47kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://ifi-audio.com/collections/trending/products/zen-air-phono-2 ('SNR: MM (40dB ±1dB)'); https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html (MM 40 dB); https://www.ecoustics.com/products/ifi-zen-air-phono-2/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "rear MM/MC gain mode selector on the single RCA input, https://ifi-audio.com/collections/trending/products/zen-air-phono-2; https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html (MC 1 kΩ); https://www.ecoustics.com/products/ifi-zen-air-phono-2/ (MC 1kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://ifi-audio.com/collections/trending/products/zen-air-phono-2 ('MC (64dB ±1dB)'); https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html (MC 64 dB); https://www.ecoustics.com/products/ifi-zen-air-phono-2/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html (100 Ω); https://www.ecoustics.com/products/ifi-zen-air-phono-2/ (100Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://ifi-audio.com/collections/trending/products/zen-air-phono-2 ('MAXIMUM OUTPUT VOLTAGE: 6.5V RMS'); https://www.worldwidestereo.com/products/ifi-audio-zen-air-phono-2-phono-preamplifier; https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://ifi-audio.com/collections/trending/products/zen-air-phono-2",
+    "https://www.audiophonics.fr/en/vinyl-preamplifers/ifi-audio-zen-air-phono-2-p-21879.html",
+    "https://www.ecoustics.com/products/ifi-zen-air-phono-2/",
+    "https://www.worldwidestereo.com/products/ifi-audio-zen-air-phono-2-phono-preamplifier"
+  ],
+  "notes": "Entry MM/MC phono stage, one RCA input pair with MM/MC gain switch, modelled as two phono_in ports on the same jack: inputs.0 MM (47 kΩ, 40 dB ±1 dB), inputs.1 MC (1 kΩ, 64 dB ±1 dB). One RCA output (100 Ω, 6.5 V max). No balanced I/O. Gains come from iFi's SNR row ('MM (40dB ±1dB)', 'MC (64dB ±1dB)'); input/output impedance only from retailer copies (Audiophonics, eCoustics) – iFi's own visible table omits them. Input capacitance not published (optional field omitted). Overload/max input not published. Intelligent subsonic filter (switchable, no corner given). Rated THD+N MM 0.0038% (iFi) vs 0.005% (retailers); MC SNR '40dB(A) re 1V' looks like a source error. 5 V/1 A DC supply. Original ZEN Air Phono (gear4music manual PDF) has identical gain/impedance figures – not used as a source."
+}

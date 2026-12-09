@@ -1,0 +1,57 @@
+{
+  "id": "fyne-audio-f501e",
+  "name": "F501E",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 75
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/?p=62309 ('8 Ohm'); https://www.stoneaudio.co.uk/products/fyne-audio-f501e; https://www.richersounds.com/fyne-audio-f501e-black-ash/; https://upscaleaudio.com/products/fyne-audio-f501e-floorstanding-loudspeaker-pair-black-ash",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/?p=62309 ('90dB (2.83 Volt @ 1m)'); https://www.stoneaudio.co.uk/products/fyne-audio-f501e (same); https://www.richersounds.com/fyne-audio-f501e-black-ash/ (90 dB); https://upscaleaudio.com/products/fyne-audio-f501e-floorstanding-loudspeaker-pair-black-ash spec table 90 dB (its subheading says 88 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/?p=62309 ('Continuous power handling 75 Watt RMS'); https://www.stoneaudio.co.uk/products/fyne-audio-f501e (same); https://www.richersounds.com/fyne-audio-f501e-black-ash/ ('Power Rating (Watts): 75')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/?p=62309",
+    "https://www.stoneaudio.co.uk/products/fyne-audio-f501e",
+    "https://www.richersounds.com/fyne-audio-f501e-black-ash/",
+    "https://upscaleaudio.com/products/fyne-audio-f501e-floorstanding-loudspeaker-pair-black-ash"
+  ],
+  "notes": "F500E-series 2.5-way floorstander: 150 mm IsoFlare point-source driver (multi-fibre cone, 25 mm titanium-dome compression tweeter) + 150 mm multi-fibre bass. Rated 36 Hz–34 kHz (−6 dB typical in room), recommended amplifier 30–150 W RMS, continuous power handling 75 W RMS (published, so no estimate needed). Sensitivity published directly at 2.83 V/1 m – no conversion. Minimum impedance not published by Fyne and no bench measurement found (Stereophile measured F500SP/F301, not F501E) → null. Upscale Audio page subheading says 88 dB, contradicting its own and Fyne's 90 dB. Fyne product URL in devices.csv: https://www.fyneaudio.com/product/f501e/ (fetched copy at ?p=62309)."
+}

@@ -1,0 +1,163 @@
+{
+  "id": "ifi-go-bar-kensei",
+  "name": "GO bar Kensei",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 12.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.62,
+          "maxVrms": 7.2,
+          "maxCurrentMa": 122.1,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 477
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 3.8,
+          "maxCurrentMa": 96.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 300
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109,
+      "thdPlusNPct": 0.0025,
+      "chipset": "Cirrus Logic (32-bit; part number not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (PCM 44.1–384 kHz; DSD 2.8–12.3 MHz = DSD256; MQA); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf ('384kHz; DSD256 (12.3MHz)'); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (PCM 44.1–384 kHz; DSD 2.8–12.3 MHz = DSD256; MQA); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf ('384kHz; DSD256 (12.3MHz)'); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (PCM 44.1–384 kHz; DSD 2.8–12.3 MHz = DSD256; MQA); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf ('384kHz; DSD256 (12.3MHz)'); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp ('Up to 32-Bit (PCM)'); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ ('32-bit Cirrus Logic')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf (4.4 mm output impedance <0.62 Ω – upper bound stored); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (Balanced 7.2 V @ 600 Ω RMS); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf; https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/; https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: V = √(0.477 W × 32 Ω) = 3.91 V; I = 3.91 V / 32 Ω = 122.1 mA from rated 477 mW @ 32 Ω, https://ifi-audio.com/products/GO-bar-kensei/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (Balanced 477 mW @ 32 Ω RMS); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf; https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/; https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (S-Balanced 3.8 V @ 600 Ω RMS); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf; https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: V = √(0.300 W × 32 Ω) = 3.10 V; I = 3.10 V / 32 Ω = 96.8 mA from rated 300 mW @ 32 Ω, https://ifi-audio.com/products/GO-bar-kensei/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (S-Balanced 300 mW @ 32 Ω RMS); https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf; https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf ('DNR 109dBA'); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ (109 dBA); https://ifi-audio.com/products/GO-bar-kensei/ lists DNR 108/109 dB(A) for Balanced/S-Balanced (Audio46 swaps them) – 109 stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (THD+N ≤0.0025% Balanced, 600 Ω/2 V, 20 Hz–20 kHz; ≤0.009% S-Bal 16 Ω/1.27 V); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp (same); media deck https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf gives <0.002% (6.5 mW/2.0 V @ 600 Ω) – current product-page figure stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ ('Bit-Perfect DSD & DXD DAC by Cirrus Logic', 32-bit); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/; https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/GO-bar-kensei/",
+    "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf",
+    "https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/",
+    "https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp"
+  ],
+  "notes": "Ultra-portable USB-C DAC/headphone amp (stainless-steel GO bar). Only USB-C input; outputs 4.4 mm balanced (outputs.0) and 3.5 mm S-Balanced (outputs.1, balanced=false); no line out. All values rated (iFi product page + iFi media deck; Hometheaterhifi review and Audio46 copy); no bench measurements found (frieve aggregator only repeats maker specs). Output impedance <0.62 Ω published for the 4.4 mm out only; S-Bal impedance not published → missing. maxVrms = published 600 Ω voltages; currents derived from the 32 Ω RMS power. SNR 132 dB(A) bal / 121 dB(A) S-Bal is 'with software mute' – not used; DNR stored as 109 dB(A) (ifi page shows 108/109 per output, checker confirm). THD+N: product page ≤0.0025% (bal) stored, media deck <0.002%. Chip: iFi only says 32-bit Cirrus Logic (frieve says CS43198, unconfirmed – not stored). Filters, K2HD, XBass+, XSpace, iEMatch not modelled."
+}

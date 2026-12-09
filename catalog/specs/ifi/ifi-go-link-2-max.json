@@ -1,0 +1,160 @@
+{
+  "id": "ifi-go-link-2-max",
+  "name": "GO link 2 Max",
+  "category": "dac",
+  "manufacturer": "iFi",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 4.0,
+          "maxCurrentMa": 86.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 241
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.35,
+          "maxVrms": 2.0,
+          "maxCurrentMa": 55.9,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 100
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 130,
+      "thdPlusNPct": 0.0007,
+      "chipset": "2× ESS (model not published by iFi)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('PCM 384kHz; DSD256' – DSD256 = 11.3 MHz); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('<0.7Ω (Balanced)' – upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('≥241mW @ 32Ω; 4V @ 300Ω (Balanced)'); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: V = √(0.241 W × 32 Ω) = 2.78 V; I = 2.78 V / 32 Ω = 86.8 mA from rated ≥241 mW @ 32 Ω, https://ifi-audio.com/products/go-link-2-max",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://ifi-audio.com/products/go-link-2-max (≥241 mW @ 32 Ω); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('<0.35Ω (S-Balanced*)' – upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('≥100mW @ 32Ω; 2V @ 300Ω (S-Balanced*)'); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: V = √(0.100 W × 32 Ω) = 1.79 V; I = 1.79 V / 32 Ω = 55.9 mA from rated ≥100 mW @ 32 Ω, https://ifi-audio.com/products/go-link-2-max",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://ifi-audio.com/products/go-link-2-max (≥100 mW @ 32 Ω); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('SNR & DNR ≥130dBA (Balanced @ 600Ω); ≥125dBA (S-Balanced @ 600Ω)' – balanced figure stored); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same, labelled SNR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('≤0.0007% (Balanced 2.4V @ 32Ω); ≤0.001% (S-Balanced* 1.27V @ 32Ω)'); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same figures, mislabelled DNR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://ifi-audio.com/products/go-link-2-max ('2x Bit-Perfect DSD & DXD DACs by ESS'); https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://ifi-audio.com/products/go-link-2-max",
+    "https://bloomaudio.com/collections/dacs/products/ifi-go-link-2-max"
+  ],
+  "notes": "Balanced USB-C dongle DAC/amp (sibling of ifi-go-link-2). Outputs 4.4 mm balanced (outputs.0) and 3.5 mm S-Balanced (outputs.1, balanced=false); no line out. All values rated (iFi product page, Bloom Audio copy); no bench measurements found. maxVrms = published 300 Ω voltages (lower bounds '≥'); currents derived from the 32 Ω power. dac: DNR/SNR ≥130 dB(A) balanced stored (125 dB(A) S-Bal); THD+N ≤0.0007% balanced (0.001% S-Bal). USB bit depth and ESS part numbers not published → maxBitDepth missing."
+}

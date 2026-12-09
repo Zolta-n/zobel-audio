@@ -1,0 +1,57 @@
+{
+  "id": "fyne-audio-f301i",
+  "name": "F301i",
+  "category": "speaker",
+  "manufacturer": "Fyne Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 50
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.fyneaudio.com/product/f301i/ (\"Nominal impedance 8 Ohm\"); same in https://audioinfluence.com.au/products/fyne-audio-f301i-bookshelf-speakers and https://hifiverse.io/components/loudspeakers/bookshelf/f301i",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.fyneaudio.com/product/f301i/ (\"Sensitivity (2.83 Volt @ 1m) 89dB\"); same in https://audioinfluence.com.au/products/fyne-audio-f301i-bookshelf-speakers (\"89dB (2.83 Volt @ 1m)\")",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.fyneaudio.com/product/f301i/ (\"Continuous power handling 50 Watt RMS\"); same in https://audioinfluence.com.au/products/fyne-audio-f301i-bookshelf-speakers and https://hifiverse.io/components/loudspeakers/bookshelf/f301i",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.fyneaudio.com/product/f301i/",
+    "https://audioinfluence.com.au/products/fyne-audio-f301i-bookshelf-speakers",
+    "https://hifiverse.io/components/loudspeakers/bookshelf/f301i",
+    "https://stereophile.com/content/fyne-audio-f301-loudspeaker-measurements"
+  ],
+  "notes": "F300i series 2-way rear-ported standmount: 150 mm multi-fibre bass/mid + 25 mm titanium dome tweeter, crossover 3.2 kHz; 44 Hz–34 kHz (−6 dB in room); recommended amp 35–150 W RMS. No minimum impedance published and no bench test of the F301i found. Stereophile measured the predecessor F301 (not the i version; different tweeter): sensitivity 86.2 dB(B)/2.83 V/m vs specified 89 dB, minimum impedance 4.77 Ω at 200 Hz – NOT used here because it is a different model, but it suggests the rated 89 dB may be optimistic. hifiverse spec table labels the 89 dB as 1 W/1 m while its text says 2.83 V/1 m; at 8 Ω nominal the two are equal anyway."
+}
