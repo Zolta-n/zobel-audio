@@ -1,0 +1,193 @@
+{
+  "id": "jds-labs-element-iv",
+  "name": "Element IV",
+  "category": "dac",
+  "manufacturer": "JDS Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.22,
+          "maxVrms": 10.22,
+          "maxCurrentMa": 311.2,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 3100
+            },
+            {
+              "ohm": 150,
+              "mw": 692
+            },
+            {
+              "ohm": 600,
+              "mw": 174
+            }
+          ],
+          "gainDb": 14.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 119.5,
+      "thdPlusNPct": 0.00025,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://jdslabs.com/product/element-iv/ (USB PCM 16/24/32-bit 44.1–384 kHz; DSD64-128); https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/element-iv/; https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac (384 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://jdslabs.com/product/element-iv/; https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac (32-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://jdslabs.com/product/element-iv/; https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac (DSD64-128 → DSD128 = 5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://jdslabs.com/product/element-iv/ (S/PDIF optical 16-24 bit 44.1–192 kHz, no DSD); https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/element-iv/; https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac (optical 192 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://jdslabs.com/product/element-iv/; https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac (optical 24-bit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements (measured '0.22Ω Single-Ended (Headphone Output)'); rated '< 1 Ω' https://jdslabs.com/product/element-iv/",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://jdslabs.com/product/element-iv/ (174 mW (10.22 VRMS) @600 Ω; 10.19 V @150, 10.18 V @32); https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac; measured 'up to 10Vrms into any load ≥32 Ω' https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(3.1 W / 32 Ω) = 311.2 mA from measured ~3.1 W @32 Ω (ASR and headphones.com per https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/; https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements 'up to 3W'); rated 3.2 W (10.18 V/32 Ω = 318 mA) https://jdslabs.com/product/element-iv/",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "32 Ω: measured ~3.1 W (ASR & headphones.com, quoted by https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/; rated 3.2 W https://jdslabs.com/product/element-iv/); 150 Ω 692 mW and 600 Ω 174 mW rated https://jdslabs.com/product/element-iv/, https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac. Mixed measured/rated table",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://jdslabs.com/product/element-iv/ ('Auto Toggling 1.0x and 5.0x (+14dB)'); https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac; https://jdslabs.com/media/support/downloads/active-products/2025-01-02.17-36-36.el4_instructions_en.pdf ('effective volume range of 0 to 14 dB in High Gain')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements (measured 'Dynamic Range (AES17): 119.5dB'; SNR 120.7 dB); rated 123 dB A-wt https://jdslabs.com/product/element-iv/",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://jdslabs.com/product/element-iv/ ('THD+N … < 0.00025 %', 20–20 kHz sweep – upper bound stored); https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/ lists <0.00008% (conflict)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://jdslabs.com/product/element-iv/ (ES9018K2M, OPA1612 I/V)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://jdslabs.com/product/element-iv/",
+    "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements",
+    "https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac",
+    "https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/",
+    "https://jdslabs.com/media/support/downloads/active-products/2025-01-02.17-36-36.el4_instructions_en.pdf"
+  ],
+  "notes": "DAC/headphone amp, ES9018K2M + OPA1612 I/V, auto-toggling gain 1.0×/5.0× (+14 dB). Ports: USB-C (UAC2/UAC1 fallback, PCM 384/32, DSD128), Toslink (192/24), RCA preamp out (variable; only one output active at a time), 6.35 mm SE headphone (4.4 mm jack on request – device is SE internally, headphones.com). Measured (headphones.com): headphone Zout 0.22 Ω (rated <1 Ω), DR AES17 119.5 dB (rated 123 dB A-wt), ~3.1 W @32 Ω (rated 3.2 W). maxVrms rated 10.22 V @600 Ω. RCA preamp output level and Zout not published anywhere found → null. ASR review exists (figures not reachable) – checker should pull SINAD/line-out data. THD+N: JDS page <0.00025%, pragmaticaudio quotes <0.00008% – verify."
+}

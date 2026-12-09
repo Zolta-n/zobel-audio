@@ -1,0 +1,95 @@
+{
+  "id": "benchmark-ahb2",
+  "name": "AHB2",
+  "category": "power_amp",
+  "manufacturer": "Benchmark",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 48000,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 6,
+              "watts": 130
+            },
+            {
+              "ohm": 4,
+              "watts": 190
+            },
+            {
+              "ohm": 3,
+              "watts": 240
+            }
+          ],
+          "ratedMinImpedanceOhm": 3,
+          "outputImpedanceOhm": 0.09,
+          "gainDb": 22.9,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier-measurements (balanced input impedance 48k ohms at low and middle frequencies, 31k at top of audio band; specified 50k); rated 50 kΩ in https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf (gain switch: High-Gain 8.2 dBu = 2 Vrms for full rated output; Mid 4 Vrms; Low 9.8 Vrms) – High-Gain setting stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf (stereo, both channels driven, 1 kHz: 100 W/8 Ω, 130 W/6 Ω, 190 W/4 Ω, 240 W/3 Ω; no 2 Ω rating); Stereophile measured clipping 108 W/8 Ω, 210 W/4 Ω one channel driven https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier-measurements",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf ('Make sure the nominal Stereo load impedance is 3 Ohms or higher'; mono ≥6 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier-measurements (output impedance incl. 6' speaker cable 0.09 Ω at 20 Hz and 1 kHz, 0.22 Ω at 20 kHz); rated DF 254 at 1 kHz → 8/254 = 0.031 Ω (350 at 20 Hz) in https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier-measurements (voltage gain at '2V/8.2dBU' setting 22.9 dB; 17 dB at 4 V, 9.2 dB at 9.8 V); consistent with derived 20·log10(sqrt(100×8)/2) = 23.0 dB from https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf (High-Gain: full rated output at 8.2 dBu / 2 Vrms)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0321/7609/files/AHB2_Manual_-_Rev_G.pdf",
+    "https://www.stereophile.com/content/benchmark-media-systems-ahb2-power-amplifier-measurements"
+  ],
+  "notes": "Class AB/H feed-forward (THX AAA) stereo/bridged-mono power amp. XLR inputs only (RCA via adapter, use Mid/High gain). Three-position gain switch: input sensitivity 9.8/4/2 Vrms for full power; record stores High-Gain (2 V, measured 22.9 dB) – Mid 17 dB, Low 9.2 dB (Stereophile). Rated 100/130/190/240 W at 8/6/4/3 Ω stereo; bridged mono 200 W/16 Ω, 380 W/8 Ω, 480 W/6 Ω (min 6 Ω) – not modelled. Measured (Stereophile, JA): input Z 48 kΩ (31 kΩ at HF), Zout 0.09 Ω incl. cable (rated DF 254 @1 kHz ⇒ 0.031 Ω), clipping 108 W/8 Ω, 210 W/4 Ω one ch, 410 W bridged; DR 128.5 dB A-wtd (rated 132 dB). Rated THD+N <0.00013%. Price variants (chassis/rack) are electrically identical."
+}

@@ -1,0 +1,125 @@
+{
+  "id": "benchmark-la4",
+  "name": "LA4",
+  "category": "preamp",
+  "manufacturer": "Benchmark",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 80000,
+          "inputSensitivityVrms": 4.27,
+          "maxInputVrms": 19.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 61.5,
+          "maxOutputVrms": 24,
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 201,
+          "maxOutputVrms": 3.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile (Stereophile bench test, J. Atkinson: balanced input impedance 80k ohms (40k per phase) at 20 Hz and 1 kHz, 75k at 20 kHz); rated '>50k ohms' in https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf and https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: 24 V measured balanced clipping / 10^(15/20) = 24 / 5.62 = 4.27 Vrms for full output at max volume +15 dB (both measured, https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf (balanced 'Maximum Input Level +28 dBu, 19.5 Vrms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf ('Input Impedance >50 k Ohms', lower bound stored); same in https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications ('>50k ohms (balanced/unbalanced)')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf (unbalanced 'Maximum Input Level +12.2 dBu, 3.2 Vrms')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile ('The balanced output impedance was a low 61.5 ohms'); rated 60 Ω in https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf and https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile (balanced output 'doesn't clip (ie, when the THD+N reaches 1%) until a very high 24V'); rated +28 dBu / 19.5 Vrms in https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf and https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile (balanced in → balanced out at volume '+15' gain 'exactly 15dB'); rated volume range −112…+15 dB in https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile ('the unbalanced impedance 201 ohms', flat across audio band); rated 30 Ω in https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf and https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications – large disagreement",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf (RCA 'Maximum Output Level +12.2 dBu, 3.2 Vrms'); same in https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications ('3.2V RMS (unbalanced)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0321/7609/files/LA4_Manual_-_REV_B.pdf",
+    "https://www.stereophile.com/content/benchmark-la4-line-preamplifier-specifications",
+    "https://benchmarkmedia.com/blogs/reviews/la4-bench-test-john-atkinson-stereophile",
+    "https://soundstagehifi.com/index.php/equipment-reviews/1352-benchmark-media-systems-la4-preamplifier"
+  ],
+  "notes": "Line preamp, relay-switched-gain volume (mute, −112…+15 dB, 0.5 dB steps). 2 XLR + 2 RCA inputs; outputs 1 stereo XLR, 1 stereo RCA + 1 mono-sum XLR (mono out not modelled). Measured (Stereophile bench test, reprinted on benchmarkmedia.com): XLR input Z 80 kΩ, XLR Zout 61.5 Ω, RCA Zout 201 Ω (rated 30 Ω – checker please verify against the original Stereophile measurements sidebar), max gain 15 dB bal-bal, balanced clip 24 V (rated 19.5 V). Unbalanced inputs are boosted +15.8 dB by default with per-input ±10 dB trim, so RCA-input sensitivity/gain to each output is not published → RCA inputSensitivityVrms null; RCA output gainDb omitted. Rated SNR 137 dB A-wtd balanced / 116 dB unbalanced; THD+N −115 dB (0.00018%) balanced. Remote/rack variants electrically identical. SoundStage! review has no bench data."
+}

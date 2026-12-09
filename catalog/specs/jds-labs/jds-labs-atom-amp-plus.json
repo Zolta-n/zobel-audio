@@ -1,0 +1,138 @@
+{
+  "id": "jds-labs-atom-amp-plus",
+  "name": "Atom Amp+",
+  "category": "headphone_amp",
+  "manufacturer": "JDS Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.01
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.01
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 9.05,
+          "maxCurrentMa": 176.9,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1000
+            },
+            {
+              "ohm": 150,
+              "mw": 545
+            },
+            {
+              "ohm": 600,
+              "mw": 136
+            }
+          ],
+          "gainDb": 13.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://jdslabs.com/product/atom-amp/ ('Input Impedance 10k Ω'); https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/ (10 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: maxVrms / high gain = 9.05 V / 4.5 = 2.01 V (rated 9.05 Vrms @600 Ω and 'Dual Gain 1.0x and 4.5x', https://jdslabs.com/product/atom-amp/); at low gain (1.0x) the amp clips only with >9 V input",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://jdslabs.com/product/atom-amp/ ('Input Impedance 10k Ω'); https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/ (10 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: maxVrms / high gain = 9.05 V / 4.5 = 2.01 V (rated 9.05 Vrms @600 Ω and 'Dual Gain 1.0x and 4.5x', https://jdslabs.com/product/atom-amp/); at low gain (1.0x) the amp clips only with >9 V input",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://jdslabs.com/product/atom-amp/ ('Output Impedance < 0.7 Ω', current product page – upper bound stored); older spec https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/ and https://techpowerup.com/review/jds-labs-atom-dac-and-atom-amp-stack/6.html quote 0.1 Ω",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://jdslabs.com/product/atom-amp/ ('Max Continuous Power @ 600Ω 136mW (9.05VRMS)', '@ 150Ω 545 mW (9.04VRMS)', '@ 32Ω 1 Watt (5.66 VRMS)'); https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/ (same table); https://techpowerup.com/review/jds-labs-atom-dac-and-atom-amp-stack/6.html – highest rated voltage (9.05 Vrms @600 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = V/R = 5.66 V / 32 Ω = 176.9 mA from rated 1 W (5.66 Vrms) @ 32 Ω (https://jdslabs.com/product/atom-amp/); voltage drops from 9.05 V to 5.66 V at 32 Ω, so the amp is current-limited there",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://jdslabs.com/product/atom-amp/ ('Max Continuous Power @ 600Ω 136mW (9.05VRMS)', '@ 150Ω 545 mW (9.04VRMS)', '@ 32Ω 1 Watt (5.66 VRMS)'); https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/ (same table); https://techpowerup.com/review/jds-labs-atom-dac-and-atom-amp-stack/6.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(4.5) = 13.1 dB from rated 'Dual Gain 1.0x and 4.5x' (https://jdslabs.com/product/atom-amp/); high gain stored, low gain 0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://jdslabs.com/product/atom-amp/",
+    "https://blog.jdslabs.com/2021/07/jds-labs-atom-amp-is-now-atom-amp-plus/",
+    "https://techpowerup.com/review/jds-labs-atom-dac-and-atom-amp-stack/6.html",
+    "https://computerlounge.co.nz/products/jds-labs-atom-amp-headphone-amplifier-preamp"
+  ],
+  "notes": "Compact headphone amp + preamp ($99; Standard plastic or HEVI aluminium case – same electronics, only case/weight differ, so one record). Inputs: rear RCA (inputs.0) and front 3.5 mm (inputs.1), both 10 kΩ. Outputs: 6.35 mm headphone (outputs.0), RCA preamp out (outputs.1; output impedance and max level not published). Gain 1.0x / 4.5x (0 / 13.1 dB) – high gain stored. Rated power 1 W/32 Ω (5.66 V), 545 mW/150 Ω (9.04 V), 136 mW/600 Ω (9.05 V); 16/300 Ω not rated. OUTPUT IMPEDANCE DOUBT: current product page '< 0.7 Ω' (stored, upper bound) vs 0.1 Ω in the 2021 Atom Amp+ launch blog and TechPowerUp review – checker verify (ASR measured the original Atom Amp; ASR not fetchable here). Rated SINAD 119 dB @2 Vrms, SNR >122 dB, noise 1.99 µV, SMPTE −95 dB, FR ±0.01 dB. TechPowerUp review has no own bench numbers (repeats JDS specs)."
+}

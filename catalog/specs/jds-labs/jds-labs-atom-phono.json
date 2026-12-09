@@ -1,0 +1,78 @@
+{
+  "id": "jds-labs-atom-phono",
+  "name": "Atom Phono",
+  "category": "preamp",
+  "manufacturer": "JDS Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://jdslabs.com/product/atom-phono/ (refers only to 'a 15 mV moving magnetic cartridge'); https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf (30/40 dB 'suitable for cartridges delivering at least 5mV') – MC not supported/mentioned",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://jdslabs.com/product/atom-phono/ ('AC Input Impedance 47k, 100pF (+/-10%)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://jdslabs.com/product/atom-phono/ ('47k, 100pF (+/-10%)'); https://addictedtoaudio.com.au/products/jds-labs-atom-phono-preamp ('220k, 100pF')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://jdslabs.com/product/atom-phono/ ('Phono Gain 30 and 40 dB'); https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf ('30 dB at Low Gain or 40 dB at high gain'); https://blog.jdslabs.com/2024/11/introducing-atom-phono-low-noise-preamp-and-tone-control/; https://www.headfonia.com/jds-labs-atom-phono-review/ – high-gain setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://jdslabs.com/product/atom-phono/",
+    "https://blog.jdslabs.com/2024/11/introducing-atom-phono-low-noise-preamp-and-tone-control/",
+    "https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf",
+    "https://addictedtoaudio.com.au/products/jds-labs-atom-phono-preamp",
+    "https://www.headfonia.com/jds-labs-atom-phono-review/"
+  ],
+  "notes": "MM-only RIAA phono stage (launched Nov 2024, $149) with bass/treble tone-control (EQ) stage; one RCA input pair, one RCA output pair, ground lug, 14–15 VAC supply. Gain switch 30 / 40 dB – high gain (40 dB) stored; low gain is 30 dB. Phono switch OFF turns the unit into a line-level tone control ('suitable for audio up to 2VRMS', unity gain at centred knobs) on the same RCA input – not modelled as a separate line_in port (input impedance not published); EQ bypass switch also present. INPUT IMPEDANCE DOUBT: current JDS product page says 47 kΩ/100 pF (stored); Addicted To Audio retailer copy says 220 kΩ/100 pF – checker verify (maybe early-production spec). Output impedance, maximum output voltage and overload point NOT published (manual only gives 1.5 Vrms out for 15 mV in at 40 dB) – left null. Rated: SNR 89 dB @15 mV, 78 dB @5 mV; SINAD 89 dB @1 kHz/15 mV; noise 5 µV A-wt (low gain); SMPTE −87 dB; EQ SINAD 110 dB @2 Vrms; bass +14/−23 dB (~100 Hz), treble +13/−22 dB (~4 kHz) (HiFi Pig lists 150 Hz/2 kHz corners). No independent bench measurements found."
+}

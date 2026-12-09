@@ -1,0 +1,292 @@
+{
+  "id": "benchmark-hpa4",
+  "name": "HPA4",
+  "category": "headphone_amp",
+  "manufacturer": "Benchmark",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 19.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 19.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 60,
+          "maxOutputVrms": 19.5,
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 30,
+          "maxOutputVrms": 3.2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 11.27,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6000
+            },
+            {
+              "ohm": 45,
+              "mw": 2600
+            },
+            {
+              "ohm": 200,
+              "mw": 640
+            },
+            {
+              "ohm": 300,
+              "mw": 440
+            }
+          ],
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.6,
+          "maxVrms": 11.27,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 6000
+            },
+            {
+              "ohm": 45,
+              "mw": 2600
+            },
+            {
+              "ohm": 200,
+              "mw": 640
+            },
+            {
+              "ohm": 300,
+              "mw": 440
+            }
+          ],
+          "gainDb": 15
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (Specifications p.50: balanced input impedance >50 kΩ – lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: headphone maxVrms / max gain = 11.27 V / 10^(15/20) = 11.27/5.623 = 2.00 V (balanced input, volume at +15 dB max; gain 15 dB measured https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements, = manual volume range top +15 dB https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (balanced max input +28 dBu = 19.5 Vrms); https://www.thomannmusic.com/benchmark_hpa4.htm ('Maximum input and output voltage: 20 Vrms (+28 dBu)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (Specifications p.50: balanced input impedance >50 kΩ – lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: headphone maxVrms / max gain = 11.27 V / 10^(15/20) = 11.27/5.623 = 2.00 V (balanced input, volume at +15 dB max; gain 15 dB measured https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements, = manual volume range top +15 dB https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (balanced max input +28 dBu = 19.5 Vrms); https://www.thomannmusic.com/benchmark_hpa4.htm ('Maximum input and output voltage: 20 Vrms (+28 dBu)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (Specifications: unbalanced input impedance >50 kΩ – lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (unbalanced max input +12.2 dBu = 3.2 Vrms)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (Specifications: unbalanced input impedance >50 kΩ – lower bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (unbalanced max input +12.2 dBu = 3.2 Vrms)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (balanced line out 60 Ω); https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4-cutsheet.pdf; https://www.thomannmusic.com/benchmark_hpa4.htm ('Output impedance: 60 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (balanced line out max +28 dBu = 19.5 Vrms); https://www.thomannmusic.com/benchmark_hpa4.htm (20 Vrms / +28 dBu)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured: balanced in → out, volume '+15' = 15 dB; manual volume range −112…+15 dB https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf) – stereophile measured headphone path; line path assumed same volume control",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (unbalanced line out 30 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (unbalanced line out max +12.2 dBu = 3.2 Vrms)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured 0.6 Ω at 20 Hz/1 kHz, 0.83 Ω at 20 kHz, INCLUDING adaptor cable + 2 m interconnect); rated 'near 0 Ω' https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured: protection muted output at 11.27 V into 100 kΩ, THD+N ~0.0002%; 300 Ω 'almost identical'); rated 11.5 Vrms @300 Ω https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(6 W / 16 Ω) = 612.4 mA from rated 6 W @ 16 Ω (= rated 9.8 Vrms / 16 Ω = 612.5 mA) https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf; protection current limit 1.5 A not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (6 W/16 Ω, 2.6 W/45 Ω, 640 mW/200 Ω, 440 mW/300 Ω; 32/600 Ω not published; table not split per jack); 6 W @16 Ω also https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4-cutsheet.pdf, https://www.thomannmusic.com/benchmark_hpa4.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured 15 dB, balanced input, volume '+15'); manual volume range top +15 dB https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured 0.6 Ω at 20 Hz/1 kHz, 0.83 Ω at 20 kHz, INCLUDING adaptor cable + 2 m interconnect); rated 'near 0 Ω' https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured: protection muted output at 11.27 V into 100 kΩ, THD+N ~0.0002%; 300 Ω 'almost identical'); rated 11.5 Vrms @300 Ω https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(6 W / 16 Ω) = 612.4 mA from rated 6 W @ 16 Ω (= rated 9.8 Vrms / 16 Ω = 612.5 mA) https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf; protection current limit 1.5 A not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf (6 W/16 Ω, 2.6 W/45 Ω, 640 mW/200 Ω, 440 mW/300 Ω; 32/600 Ω not published; table not split per jack); 6 W @16 Ω also https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4-cutsheet.pdf, https://www.thomannmusic.com/benchmark_hpa4.htm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements (measured 15 dB, balanced input, volume '+15'); manual volume range top +15 dB https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4_Manual_-_REV_B.pdf",
+    "https://cdn.shopify.com/s/files/1/0321/7609/files/HPA4-cutsheet.pdf",
+    "https://stereophile.com/content/benchmark-hpa4-headphone-amplifierline-preamplifier-measurements",
+    "https://www.thomannmusic.com/benchmark_hpa4.htm"
+  ],
+  "notes": "THX-888 headphone amp + relay-volume line preamp (256 steps, 0.5 dB, −112…+15 dB). Ports: 2× XLR in, 2× RCA in; XLR line out (60 Ω, +28 dBu) and RCA line out (30 Ω, 3.2 Vrms); balanced mono-sum XLR out not modelled; ¼\" TRS + 4-pin XLR headphone. XLR4 stored balanced:false: Stereophile footnote says it duplicates the SE output with isolated ground returns (not voltage-balanced); manual calls it 'differential drive' with separate returns – same power table on both jacks (topping-l50 precedent). Measured (Stereophile): Zout 0.6 Ω incl. cables (rated near 0 Ω); output muted by protection at 11.27 V (rated 11.5 V @300 Ω; cutsheet text also says 11.9 V); gain 15 dB bal. RCA input sensitivity left null: manual says unbalanced inputs get +15.8 dB default boost (trim ±10 dB), Stereophile measured unbalanced max gain only 6 dB above balanced – conflict, checker to settle. Rated THD+N −115 dB (0.00018%) 16 Ω, SNR 135 dB A-wt. Variants (colour/remote) electrically identical."
+}

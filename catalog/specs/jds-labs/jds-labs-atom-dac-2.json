@@ -1,0 +1,135 @@
+{
+  "id": "jds-labs-atom-dac-2",
+  "name": "Atom DAC 2",
+  "category": "dac",
+  "manufacturer": "JDS Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 119,
+      "thdPlusNPct": 0.0004,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ ('16/44.1kHz thru 32/384kHz PCM, DSD64-DSD128')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2/; https://jdslabs.com/media/support/downloads/active-products/2023-11-21.15-04-26.atomdac2_instructions_en_2023.pdf ('USB 16/44.1k thru 32/384kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://jdslabs.com/product/atom-dac-2/; https://jdslabs.com/media/support/downloads/active-products/2023-11-21.15-04-26.atomdac2_instructions_en_2023.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ (DSD64-DSD128 → 5.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ (TOSLINK '16/44.1k thru 24/192k PCM')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ (TOSLINK up to 192 kHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ (TOSLINK 24-bit)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ ('Maximum DAC Line-Output, 100K 2 VRMS'); https://jdslabs.com/media/support/downloads/active-products/2023-11-21.15-04-26.atomdac2_instructions_en_2023.pdf ('Maximum RCA Output voltage is 2.0VRMS')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ ('Dynamic Range, AES17, A-Weighted 119 dB')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ ('THD+N, 20Hz-20kHz < 0.0004%' – upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://jdslabs.com/product/atom-dac-2/ ('Differential output of an ES9018K2M DAC')",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://jdslabs.com/product/atom-dac-2/",
+    "https://jdslabs.com/media/support/downloads/active-products/2023-11-21.15-04-26.atomdac2_instructions_en_2023.pdf",
+    "https://blog.jdslabs.com/2023/11/introducing-atom-amp-2-and-atom-dac-2-more-power-all-metal/",
+    "https://addictedtoaudio.com.au/products/jds-labs-atom-dac-2-usb-dac"
+  ],
+  "notes": "Compact DAC, ES9018K2M differential output + triple OPA1692 I/V (JDS blog), XU208 USB. Ports: USB-C (UAC2, UAC1 fallback), Toslink, RCA line out (fixed 2.0 Vrms @100 kΩ). Rated values from JDS product page and instructions PDF. Line-out output impedance not published → null. Rated SNR 117 dB (20–20k), crosstalk −121 dB; blog SINAD 113 dB. No independent bench measurements found. Being run out after Atom DAC 2+ launch (Nov 2026)."
+}

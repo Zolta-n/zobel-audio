@@ -1,0 +1,348 @@
+{
+  "id": "benchmark-dac3-l",
+  "name": "DAC3 L",
+  "category": "dac",
+  "manufacturer": "Benchmark",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 6.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 6.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 60,
+          "maxOutputVrms": 18.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 30,
+          "maxOutputVrms": 3.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 30,
+          "maxOutputVrms": 3.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 128,
+      "thdPlusNPct": 0.00022,
+      "chipset": "ESS ES9028PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (USB Audio 2.0: PCM 44.1–192 kHz 24-bit + DSD via DoP 1.1); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (native DSD)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (USB 44.1…192 kHz); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Maximum Input Word Length 24 bits'); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (DoP 1.1 at 2.8224 MHz = DSD64); product page mentions 2X/4X DSD indicator lights https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter – possibly higher DSD rates on later firmware",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.usbMode": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Asynchronous USB')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coax D3/D4: up to 24-bit, 28–195/210 kHz; DSD DoP 1.1 at 2.8224 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf; https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (coax range 28–210 kHz; 192 kHz = highest standard rate in range stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (24 bits); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (DoP 1.1 at 2.8224 MHz on coax)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coax D3/D4: up to 24-bit, 28–195/210 kHz; DSD DoP 1.1 at 2.8224 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf; https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (coax range 28–210 kHz; 192 kHz = highest standard rate in range stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (24 bits); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (DoP 1.1 at 2.8224 MHz on coax)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2 up to 24-bit 28–96 kHz; manual advises against DSD on optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf; https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (optical 28–96 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (24 bits)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2 up to 24-bit 28–96 kHz; manual advises against DSD on optical)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf; https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (optical 28–96 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (24 bits)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (Specifications, Unbalanced Analog Inputs: 'Input Impedance 20 K Ohms'; table shared by DAC3 HGC and DAC3 L)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Input Sensitivity +8.2 dBu (2 Vrms)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Analog Input Clip Point +18.5 dBu (6.5 Vrms)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (Specifications, Unbalanced Analog Inputs: 'Input Impedance 20 K Ohms'; table shared by DAC3 HGC and DAC3 L)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Input Sensitivity +8.2 dBu (2 Vrms)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Analog Input Clip Point +18.5 dBu (6.5 Vrms)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (60 Ω attenuator off = factory default; 425 Ω @ −10 dB pad, 135 Ω @ −20 dB pad); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: +27.5 dBu → 0.7746 V × 10^(27.5/20) = 18.37 Vrms (rated XLR variable range at 0 dBFS 'Off to +27.5 dBu', attenuator off) https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf; https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter. Fixed/HT-mode level +24 dBu = 12.28 Vrms",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (unbalanced 30 Ω); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Off to +11.7 dBu (3 Vrms)' at 0 dBFS); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter. Factory/HT level 2 Vrms; clip +13.5 dBu (3.7 Vrms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (unbalanced 30 Ω); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Off to +11.7 dBu (3 Vrms)' at 0 dBFS); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter. Factory/HT level 2 Vrms; clip +13.5 dBu (3.7 Vrms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Dynamic Range – A-Weighted at maximum volume 128 dB'; SNR A-wt 128 dB); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (SNR 128 dB A-wt)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('THD+N, 1 kHz at 0 dBFS … 0.00022%'); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (ES9028PRO, 4 converters/channel summed); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+    "https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter"
+  ],
+  "notes": "DAC/preamp with Hybrid Gain Control (motorised analogue pot + 32-bit digital), no headphone amp (HGC-only). Rated values from the DAC3 Series manual Rev F (spec table shared by DAC3 HGC and L) and Benchmark product page. Ports: USB-B (async), 2× coax (D4 jumperable as pass-through out – not modelled), 2× Toslink, 2× RCA analogue in (A1/A2), 1× XLR out, 2× RCA out pairs. maxOutputVrms = top of variable range at 0 dBFS (XLR +27.5 dBu = 18.37 Vrms, RCA 3 Vrms); factory/HT calibration +24 dBu (12.28 V) XLR / 2 Vrms RCA; XLR pads −10/−20 dB raise Zout to 425/135 Ω. DSD: manual says DoP 1.1 DSD64; product page mentions 2X/4X DSD lights – checker verify. Coax rated 28–210 kHz (192 stored). No bench data for the L itself; Stereophile measured the DAC3 HGC (same D/A section) – checker may cross-check. Variants (silver/black, ±remote) electrically identical."
+}

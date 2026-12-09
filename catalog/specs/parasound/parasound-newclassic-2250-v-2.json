@@ -1,0 +1,96 @@
+{
+  "id": "parasound-newclassic-2250-v-2",
+  "name": "NewClassic 2250 v.2",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 1.66
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 275
+            },
+            {
+              "ohm": 4,
+              "watts": 400
+            },
+            {
+              "ohm": 2,
+              "watts": 400
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.053,
+          "gainDb": 29.0,
+          "inputSensitivityVrms": 1.66
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://overtureav.com/product/parasound-nc-2250v2 ('33 k Ω'); https://vinylsound.ca/products/parasound-2250-v2 (33 kΩ); https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black ('Input Impedance: 33 kilohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated '1 V in for 28.28 V out, THX standard' (https://overtureav.com/product/parasound-nc-2250v2, https://vinylsound.ca/products/parasound-2250-v2) → full rated 275 W/8 Ω = √(275×8) = 46.90 V; 46.90 / 28.28 = 1.66 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://overtureav.com/product/parasound-nc-2250v2 ('275 watts x 2, 8Ω', '400 watts x 2, 4Ω', '400 watts x 2, 2Ω (Load switch set to 2-3Ω)', all channels driven); https://vinylsound.ca/products/parasound-2250-v2 (same); https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black (275 W ×2 @8 Ω; 400 W ×2 @4 or 2 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://overtureav.com/product/parasound-nc-2250v2 / https://vinylsound.ca/products/parasound-2250-v2 (400 W ×2 @2 Ω with Load switch set to 2-3 Ω); https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black ('Stable operation with 2-ohm speaker loads')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 150 = 0.053 Ω from rated damping factor 'Over 150 at 20Hz' (https://overtureav.com/product/parasound-nc-2250v2, https://vinylsound.ca/products/parasound-2250-v2, https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black) – upper bound",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(28.28 V / 1 V) = 29.0 dB from rated input sensitivity '1 V in for 28.28 V out' (https://overtureav.com/product/parasound-nc-2250v2, https://vinylsound.ca/products/parasound-2250-v2, https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black); rear-panel L/R gain controls at maximum",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(275×8) / 28.28 = 1.66 V for full rated 275 W/8 Ω (rated 1 V for 28.28 V out = 100 W/8 Ω; https://overtureav.com/product/parasound-nc-2250v2, https://vinylsound.ca/products/parasound-2250-v2)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://overtureav.com/product/parasound-nc-2250v2",
+    "https://vinylsound.ca/products/parasound-2250-v2",
+    "https://www.audioadvisor.com/products/parasound-newclassic-2250-v-2-two-channel-power-amplifier-black"
+  ],
+  "notes": "Class-AB stereo power amp (3U), RCA inputs only (no XLR mentioned by any source), A/B speaker outputs, rear L/R gain controls, switchable 20/40 Hz high-pass, Load switch (2-3 Ω position for 2 Ω / bridged 4 Ω), 12 V trigger with loop, audio-sense turn-on. Rated (all ch. driven): 275 W/8 Ω, 400 W/4 Ω, 400 W/2 Ω (Load switch 2-3 Ω); bridged mono 750 W into 8 or 4 Ω (not modelled). DF >150 at 20 Hz → Zout ≤0.053 Ω. Sensitivity rated as THX-style 1 V for 28.28 V (100 W/8 Ω) → gain 29.0 dB; full-power sensitivity 1.66 V derived. THD 0.20 % at rated output, 0.015 % typical; S/N 114 dB A-wt re rated output (93 dB re 2.83 V); 45 A peak current; FR 20 Hz–50 kHz +0/−3 dB. Specs from retailer copies of Parasound's sheet (Overture AV, Vinyl Sound, Audio Advisor – all agree); parasound.com product page (nc-2250) and the owner's manual (manualshive blocked) not fetchable here. No bench measurements found (Stereophile/SoundStage have none for v.2)."
+}

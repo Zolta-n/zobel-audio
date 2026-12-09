@@ -1,0 +1,131 @@
+{
+  "id": "jds-labs-atom-dac-2-plus",
+  "name": "Atom DAC 2+",
+  "category": "dac",
+  "manufacturer": "JDS Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 122,
+      "thdPlusNPct": 0.0002,
+      "chipset": "ESS ES9018K2M (XMOS XU316 USB)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('Audio Formats (USB) 16/44.1kHz thru 32/384kHz PCM, DSD64-128'); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('USB (DATA) 16/44.1kHz thru 32/384kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('Audio Formats (USB) 16/44.1kHz thru 32/384kHz PCM, DSD64-128'); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('USB (DATA) 16/44.1kHz thru 32/384kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('Audio Formats (USB) 16/44.1kHz thru 32/384kHz PCM, DSD64-128'); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('USB (DATA) 16/44.1kHz thru 32/384kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ (DSD64-128 → DSD128 = 5.6 MHz; native vs DoP not stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('16/44.1k thru 24/192 kHz PCM', footnote: up to 96k via XMOS decoding or 192k via ESS decoding); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('44.1kHz thru 192kHz in ESS S/PDIF Decoding mode')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('16/44.1k thru 24/192 kHz PCM', footnote: up to 96k via XMOS decoding or 192k via ESS decoding); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('44.1kHz thru 192kHz in ESS S/PDIF Decoding mode')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('16/44.1k thru 24/192 kHz PCM', footnote: up to 96k via XMOS decoding or 192k via ESS decoding); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('44.1kHz thru 192kHz in ESS S/PDIF Decoding mode')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('Maximum DAC Line-Output, 100K 2 VRMS'); https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf ('Maximum RCA output voltage is 2.0VRMS'); JDS APx555 first-article report https://jdslabs.com/media/support/downloads/2026-11-25.11-46-43.atom_dac_2_plus_pcb_v22_-_first_article.pdf: 2.049/2.047 Vrms at 0 dBFS into 100 kΩ analyzer",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://jdslabs.com/product/atom-dac-2-plus/ ('Dynamic Range, AES17, A-Weighted 122 dB'); https://blog.jdslabs.com/2026/11/introducing-atom-dac-2-isolated-power-auto-uac1-fallback-xu316/ (122 dB); JDS APx555 report https://jdslabs.com/media/support/downloads/2026-11-25.11-46-43.atom_dac_2_plus_pcb_v22_-_first_article.pdf: 122.2/122.1 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://blog.jdslabs.com/2026/11/introducing-atom-dac-2-isolated-power-auto-uac1-fallback-xu316/ (THD+N @ 1 kHz −114 dB → 10^(−114/20)×100 = 0.0002 %); https://www.intothehifi.com/blogs/news-desk/jds-labs-atom-dac-2-drops-the-wall-wart-for-isolated-usb-power-still-149 (−114 dB). Product page https://jdslabs.com/product/atom-dac-2-plus/ gives '< 0.0003%' (20 Hz–20 kHz); JDS APx555 report https://jdslabs.com/media/support/downloads/2026-11-25.11-46-43.atom_dac_2_plus_pcb_v22_-_first_article.pdf: −116.7 dB A-wt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://jdslabs.com/product/atom-dac-2-plus/",
+    "https://blog.jdslabs.com/2026/11/introducing-atom-dac-2-isolated-power-auto-uac1-fallback-xu316/",
+    "https://jdslabs.com/media/support/downloads/active-products/2026-11-27.12-47-12.atom-dac-2-plus-instructions.pdf",
+    "https://jdslabs.com/media/support/downloads/2026-11-25.11-46-43.atom_dac_2_plus_pcb_v22_-_first_article.pdf",
+    "https://www.intothehifi.com/blogs/news-desk/jds-labs-atom-dac-2-drops-the-wall-wart-for-isolated-usb-power-still-149"
+  ],
+  "notes": "Atom DAC 2 successor (launched 25 Nov 2026, $149): same ES9018K2M differential DAC, XU316 USB engine (was XU208), 6-layer PCB, transformer-isolated 5 V USB power (no wall wart; rear USB-C DATA + POWER ports), auto UAC1 fallback. Inputs USB-C + TOSLINK, one RCA line out. TOSLINK 192 kHz only in ESS S/PDIF decoding mode (96 kHz in XMOS mode). Isolation is on the power rail only – USB data isolation not claimed, so galvanicIsolation not set. Chipset from product-page feature text ('Differential output of an ES9018K2M DAC'). USB DSD64–128 (native vs DoP not stated); USB transfer mode not stated. Output impedance NOT published anywhere (product page, manual, APx report) – left null. All values are JDS's own (rated + JDS APx555 first-article report: SNR 119.3 dB, DR 122.2 dB, THD+N −116.7 dB A-wt, 2.05 Vrms); no independent bench yet (Into The HiFi confirms none published). Product page THD+N '< 0.0003%' (20–20k) vs blog −114 dB @1 kHz (0.0002 %) – blog value stored."
+}
