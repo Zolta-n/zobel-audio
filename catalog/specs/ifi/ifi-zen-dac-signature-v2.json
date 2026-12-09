@@ -15,7 +15,7 @@
             "pcm",
             "dsd"
           ],
-          "maxSampleRateKhz": 384,
+          "maxSampleRateKhz": 768,
           "maxBitDepth": 32,
           "dsdMaxRateMhz": 11.3
         }
@@ -57,10 +57,9 @@
       "corroborated": true
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://ifi-audio.com/products/zen-dac-signature-v2/ (PCM up to 384 kHz); https://headphones.com/products/ifi-audio-zen-dac-signature-v2 ('Bit-Perfect up to 32-bit/384kHz'). Stereophile (https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2) reports the USB input 'accepted ... data sampled at rates up to 768kHz' – not adopted, see notes",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "measured: Stereophile https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2 ('the iFi's USB input accepted 16-, 24-, and 32-bit integer data sampled at rates up to 768kHz', V2 measurement sidebar); rated 384 kHz on https://ifi-audio.com/products/zen-dac-signature-v2/ and Stereophile spec sidebar",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.maxBitDepth": {
       "source": "https://headphones.com/products/ifi-audio-zen-dac-signature-v2 ('Bit-Perfect up to 32-bit/384kHz'); https://stereophile.com/content/ifi-zen-can-headphone-amplifier-zen-dac-signature-v2-da-processor-ifi-zendac-signature-v2 (USB input accepted 16-, 24- and 32-bit data, measured)",
@@ -123,5 +122,5 @@
     "https://headphones.com/products/ifi-audio-zen-dac-signature-v2",
     "https://www.adorama.com/col/productManuals/IFI311016.pdf"
   ],
-  "notes": "Line-level DAC/preamp only: NO headphone output (iFi product page, headphones.com: 'its sole purpose is to feed an external amp'; Stereophile reviewed it as a D/A processor next to the ZEN CAN Signature) – lineup note resolved, modelled without headphone_out. Ports: USB 3.0 B in (USB 2.0 compatible); RCA line out (outputs.0); 4.4 mm Pentaconn balanced line out (outputs.1, connector enum has no 4.4 mm → trs + balanced). Fixed/Variable switch: rated Fixed 4.2 V BAL / 2.1 V RCA, Variable up to 6.2 V / 3.3 V. Stereophile measured Fixed max 4.3 V / 2.2 V and Zout 199.7 / 99.6 Ω (stored, measured); Stereophile's variable-mode max (2.07 V / 1.04 V) contradicts the rated 6.2 V / 3.3 V – not modelled. Stereophile also mentions TosLink test data and USB acceptance up to 768 kHz, but iFi lists only a USB input and 384 kHz – rated 384 kHz stored, status verify; checker: confirm Stereophile text refers to this unit. Rated dac figures differ between sources (DNR 117 vs 116 dB(A), THD+N 0.0011% vs 0.0015%; the Adorama PDF is titled 'ZEN DAC Signature' and may be the V1 manual) – current iFi page values stored. Stereophile measured H2 −94 dB / H3 −110 dB at 0 dBFS, ~19 bits resolution, no THD+N figure. MQA decode not modelled."
+  "notes": "Line-level DAC/preamp only: NO headphone output (iFi product page, headphones.com: 'its sole purpose is to feed an external amp'; Stereophile reviewed it as a D/A processor next to the ZEN CAN Signature) – lineup note resolved, modelled without headphone_out. Ports: USB 3.0 B in (USB 2.0 compatible); RCA line out (outputs.0); 4.4 mm Pentaconn balanced line out (outputs.1, connector enum has no 4.4 mm → trs + balanced). Fixed/Variable switch: rated Fixed 4.2 V BAL / 2.1 V RCA, Variable up to 6.2 V / 3.3 V. Stereophile measured Fixed max 4.3 V / 2.2 V and Zout 199.7 / 99.6 Ω (stored, measured); Stereophile's variable-mode max (2.07 V / 1.04 V) contradicts the rated 6.2 V / 3.3 V – not modelled. Stereophile also mentions TosLink test data and USB acceptance up to 768 kHz, but iFi lists only a USB input and 384 kHz – rated 384 kHz stored, status verify; checker: confirm Stereophile text refers to this unit. Rated dac figures differ between sources (DNR 117 vs 116 dB(A), THD+N 0.0011% vs 0.0015%; the Adorama PDF is titled 'ZEN DAC Signature' and may be the V1 manual) – current iFi page values stored. Stereophile measured H2 −94 dB / H3 −110 dB at 0 dBFS, ~19 bits resolution, no THD+N figure. MQA decode not modelled. CHECK 2026-12-09: Stereophile measurement page confirmed to be the ZEN DAC Signature V2 sidebar (V1 measured only for comparison); TosLink mentions are only jitter-test captions (no optical input on the unit). Per runbook (measured beats rated) inputs.0.maxSampleRateKhz 384→768 (measured acceptance; rated 384 kHz). Variable-mode 2.07/1.04 V measured matches the rated low end of '2V–6.2V / 1V–3.3V max. (variable)' – not a contradiction; fixed 4.2/2.1 V rated vs 4.3/2.2 V measured confirmed. DNR >117 dB(A) @ −60 dBFS and THD+N <0.0011% confirmed on current iFi page (Stereophile spec sidebar: S/N 116 dB(A), THD 0.00015%). dsdMaxRateMhz 11.3 kept (DSD256; Stereophile spec list says 12.4 MHz = DSD256 48k family)."
 }

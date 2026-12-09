@@ -45,7 +45,7 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 1,
           "maxVrms": 3.8,
           "maxCurrentMa": 96.8,
           "powerMw": [
@@ -58,7 +58,7 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 109,
+      "dynamicRangeDb": 108,
       "thdPlusNPct": 0.0025,
       "chipset": "Cirrus Logic (32-bit; part number not published by iFi)"
     }
@@ -88,7 +88,7 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf (4.4 mm output impedance <0.62 Ω – upper bound stored); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ (same)",
+      "source": "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf (4.4 mm output impedance <0.62 Ω – upper bound stored); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ (same); iFi manual https://werner-musica.com/wp-content/uploads/2024/03/GO-bar-Kensei-Manual.pdf gives ≤1 Ω for both outputs",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -128,13 +128,13 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf ('DNR 109dBA'); https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/ (109 dBA); https://ifi-audio.com/products/GO-bar-kensei/ lists DNR 108/109 dB(A) for Balanced/S-Balanced (Audio46 swaps them) – 109 stored",
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (DNR ≥108 dB(A) Balanced, ≥109 dB(A) S-Balanced); iFi manual https://werner-musica.com/wp-content/uploads/2024/03/GO-bar-Kensei-Manual.pdf (same per-output figures) – balanced 108 stored; media deck and hometheaterhifi give a single 109 dBA",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (THD+N ≤0.0025% Balanced, 600 Ω/2 V, 20 Hz–20 kHz; ≤0.009% S-Bal 16 Ω/1.27 V); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp (same); media deck https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf gives <0.002% (6.5 mW/2.0 V @ 600 Ω) – current product-page figure stored",
+      "source": "https://ifi-audio.com/products/GO-bar-kensei/ (THD+N ≤0.0025% Balanced, 600 Ω/2 V, 20 Hz–20 kHz; ≤0.009% S-Bal 16 Ω/1.27 V); https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp (same); media deck https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf gives <0.002% (6.5 mW/2.0 V @ 600 Ω) – current product-page figure stored; iFi manual https://werner-musica.com/wp-content/uploads/2024/03/GO-bar-Kensei-Manual.pdf (≤0.0025% Balanced 600 Ω/2 V)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -144,20 +144,20 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "iFi manual https://werner-musica.com/wp-content/uploads/2024/03/GO-bar-Kensei-Manual.pdf (output impedance ≤1 Ω for both outputs, ≤3.6 Ω with iEMatch – upper bound stored)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "outputImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://ifi-audio.com/products/GO-bar-kensei/",
     "https://media.ifi-audio.com/wp-content/uploads/2024/03/iFi_GO_bar_Kensei_Media_Deck_2024_Mar.pdf",
     "https://hometheaterhifi.com/reviews/amplifier/headphone-amplifiers/ifi-go-bar-kensei-ultra-portable-dac-amp-review/",
-    "https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp"
+    "https://audio46.com/products/ifi-go-bar-kensei-portable-dac-amp",
+    "https://werner-musica.com/wp-content/uploads/2024/03/GO-bar-Kensei-Manual.pdf"
   ],
-  "notes": "Ultra-portable USB-C DAC/headphone amp (stainless-steel GO bar). Only USB-C input; outputs 4.4 mm balanced (outputs.0) and 3.5 mm S-Balanced (outputs.1, balanced=false); no line out. All values rated (iFi product page + iFi media deck; Hometheaterhifi review and Audio46 copy); no bench measurements found (frieve aggregator only repeats maker specs). Output impedance <0.62 Ω published for the 4.4 mm out only; S-Bal impedance not published → missing. maxVrms = published 600 Ω voltages; currents derived from the 32 Ω RMS power. SNR 132 dB(A) bal / 121 dB(A) S-Bal is 'with software mute' – not used; DNR stored as 109 dB(A) (ifi page shows 108/109 per output, checker confirm). THD+N: product page ≤0.0025% (bal) stored, media deck <0.002%. Chip: iFi only says 32-bit Cirrus Logic (frieve says CS43198, unconfirmed – not stored). Filters, K2HD, XBass+, XSpace, iEMatch not modelled."
+  "notes": "Ultra-portable USB-C DAC/headphone amp (stainless-steel GO bar). Only USB-C input; outputs 4.4 mm balanced (outputs.0) and 3.5 mm S-Balanced (outputs.1, balanced=false); no line out. All values rated (iFi product page + iFi media deck; Hometheaterhifi review and Audio46 copy); no bench measurements found (frieve aggregator only repeats maker specs). Output impedance <0.62 Ω published for the 4.4 mm out only; S-Bal impedance not published → missing. maxVrms = published 600 Ω voltages; currents derived from the 32 Ω RMS power. SNR 132 dB(A) bal / 121 dB(A) S-Bal is 'with software mute' – not used; DNR stored as 109 dB(A) (ifi page shows 108/109 per output, checker confirm). THD+N: product page ≤0.0025% (bal) stored, media deck <0.002%. Chip: iFi only says 32-bit Cirrus Logic (frieve says CS43198, unconfirmed – not stored). Filters, K2HD, XBass+, XSpace, iEMatch not modelled. CHECK 2026-12-09: fixed dac.dynamicRangeDb 109→108 (iFi page + manual list 108 dB(A) for Balanced; 109 is S-Bal; media deck single 109). Filled outputs.1.outputImpedanceOhm null→1 Ω (manual: ≤1 Ω both outputs). THD+N 0.0025% confirmed (page + manual). Manual lists DSD256 as 11.3 MHz, page 12.3 MHz – same DSD256 support. Other values confirmed vs iFi page, manual, hometheaterhifi."
 }
