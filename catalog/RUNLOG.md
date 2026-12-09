@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-09 08:45 (Asia/Shanghai) – batch 48, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (ifi-idsd-gr-2-mt, go-bar-kensei, go-link-2-max, zen-can-3, zen-can-signature, zen-dac-signature-v2, zen-air-dac-2, zen-air-phono-2, uno; fyne-audio-f501e, f502s, f301i, f302i, f303i, f701); needs_review: 0. Measured: only ZEN DAC Signature V2 (Stereophile: Zout 99.6/199.7 Ω, fixed out 2.2/4.3 V); rest rated. iFi queue done; Fyne Audio continues at fyne-audio-f702 (1114 todo rows left).
+- For the checker / owner: ZEN DAC Signature V2 has no headphone out (lineup note settled), Stereophile variable-mode max 2.07/1.04 V vs rated 6.2/3.3 V, USB 384 vs 768 kHz; GR 2 MT values = base GR 2 (MT pages from retailers only); GO bar Kensei DR 108/109 swapped across sources, THD+N 0.0025 vs 0.002 %; ZEN CAN Signature SE 32 Ω 1200 vs 1600 mW (1600 verify), Zout figures possibly from original ZEN CAN, iFi page mixes in DAC data; ZEN CAN 3 inputs 1 MΩ (validator WARN, as published); ZEN Air DAC 2 Zout labelled "3.5mm" on a 6.35 mm jack; uno DR 115 vs 124 dB / THD+N 0.03 vs 0.0003 % (later sheet stored); ZEN Air Phono 2 Zin/Zout retailer-only; Fyne: no min impedance published for any model (all null), all rated + corroborated; Stereophile measured predecessor F301 at 86.2 dB vs 89 rated.
+- Checked: 15 (batch-46 ELAC Solano BS283.2/FS287.2, Vela VBS403.2/404.2/407.2/408.2/409.2, Concentro S503.2/S507.2/S509.2/M807, L809, Alchemy DPA-2/DDP-2 + batch-47 PPA-2): 13 checked, 1 value fix (VBS403.2 sensitivity 87.0 → 84.7 dB = HFN 500 Hz–8 kHz mean, as used elsewhere), 2 needs_review (VFS407.2 min Z 3.2 vs 3.5 Ω; PPA-2 balanced +6 dB at XLR in or out). DDP-2: XLR out confirmed variable, USB DSD rate added to missing_fields. VFS408.2 min Z 3.4 (page) vs 3.6 Ω (factsheet) kept lower. Batch-47 records (Miracord 40/50, iFi GO link 2 … iDSD GR 2) remain to be checked.
+- Owner ideas: rule for HFN sensitivity (1 kHz vs 500 Hz–8 kHz mean vs IEC) – mean now used for VBS403.2; prefer cautious min Z when maker sources conflict (VFS407.2/408.2)? S503.2 min Z above nominal rule; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). ELAC .2 factsheet PDFs, HFN lab pages, manualslib still unreachable; fyneaudio.com only via search-surfaced URLs.
+- Validator: 0 errors, 156 warnings (700 files; new 2: ZEN CAN 3 input impedance 1 MΩ – rated, expected).
+
 ## 2026-12-09 04:50 (Asia/Shanghai) – batch 47, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (elac-alchemy-ppa-2, miracord-40, miracord-50; ifi-go-link-2, zen-dac-3, hip-dac-3, idsd-diablo-2, zen-phono-3, ican-phantom-1-5, idsd-phantom, idsd-valkyrie, neo-idsd-3, neo-stream-3, zen-stream-3, idsd-gr-2); needs_review: 0. Measured: only iDSD Diablo 2 (headphones.com APx555: 2.3/1.6 W @32 Ω, SE Zout 0.35 Ω, DR 108 dB); rest rated, cartridge data from Audio-Technica manuals. ELAC queue done; iFi continues at ifi-idsd-gr-2-mt (941 todo rows left).
