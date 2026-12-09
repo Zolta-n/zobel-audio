@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 04:45 (Asia/Shanghai) – batch 53, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (audio-technica-ath-e40; benchmark-dac3-b, ahb2, la4, dac3-hgc, hpa4, dac3-l; jds-labs-atom-amp-2, element-iv, atom-dac-2, atom-dac-2-plus, atom-phono, atom-amp-plus; parasound-newclassic-2250-v-2, halo-hint-6); needs_review: 0. Measured: Stereophile for DAC3 B (XLR level), AHB2, LA4, DAC3 HGC, HPA4; headphones.com for Element IV; rest rated. Queue continues at parasound-newclassic-200-integrated (850 todo rows left).
+- For the checker / owner: LA4 RCA Zout measured 201 Ω vs rated 30 Ω; HPA4 RCA input boost +15.8 dB (manual) vs +6 dB (Stereophile) → sensitivity null; AHB2 stored at High-Gain 2 V setting (verify); DAC3 B/L DSD64-DoP (manual) vs "2X/4X" DSD lights (page); DAC3 HGC HP Zout 0.5 Ω measured vs 0.11 rated; Atom Phono thin (47 kΩ JDS vs 220 kΩ retailer; Zout/max out unpublished); Atom Amp+ Zout <0.7 Ω vs 0.1 Ω older sources; Element IV THD+N two rated figures; Hint 6 HT bypass stored as XLR, MM gain 41 vs 42 dB; E40 107 vs 108 dB/mW.
+- Checked: 15 (batch-51 Fyne Vintage Classic Gold VIII/X/XII/XV SP, A-T M50x, AD700X, AD900X, ADX3000, ADX5000, R50x, WP900, ADX7000, AWX7000, AWKG + batch-52 AWKT): 15 checked, 0 value fixes. AWKG impedance settled at 48 Ω (60 Ω sheet = AW-KG NARU amp bundle); AD900X sensitivity verify → filled (S&V ear-sim average not comparable). Sources added (hifidiprinzio PDFs, Adorama, Long & McQuade, ListenUp, A-T EU/US pages, TechRadar, Headfonia). Batch-52 A-T records (awas … e50) and batch 53 remain to be checked.
+- Owner ideas: multi-gain amps (AHB2) – store which setting?; measured output impedance including cable (Stereophile AHB2/HPA4/HGC) vs rated – which wins?; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). parasound.com pages/manual, ASR Element IV figures and Fyne Gold SP manual PDF unreachable.
+- Validator: 0 errors, 165 warnings (776 files; new 7: Benchmark high line-out levels (rated/measured, expected) and Hint 6 front aux 0.096 V sensitivity (expected)).
+
 ## 2026-12-10 00:43 (Asia/Shanghai) – batch 52, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 16 Audio-Technica (ath-awkt, awas, ap2000ti, iex1, a990z, a550z, ad500x, r70xa, r30x, m70x, m60xa, m40x, m30x, m20x, e70, e50); needs_review: 0. Measured (RAA): M70x, M40x, M30x, M20x; rest rated + corroborated. Audio-Technica continues at audio-technica-ath-e40 (865 todo rows left).
