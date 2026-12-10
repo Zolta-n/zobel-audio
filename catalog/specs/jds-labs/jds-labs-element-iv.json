@@ -43,7 +43,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": null,
-          "maxOutputVrms": null
+          "maxOutputVrms": 2.0
         }
       },
       {
@@ -155,19 +155,25 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements (measured 'Dynamic Range (AES17): 119.5dB'; SNR 120.7 dB); rated 123 dB A-wt https://jdslabs.com/product/element-iv/",
+      "source": "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements (measured 'Dynamic Range (AES17): 119.5dB'; SNR 120.7 dB); rated 123 dB A-wt https://jdslabs.com/product/element-iv/; headphones.com does not state weighting/bandwidth for the 119.5 dB figure – rated 123 dB is A-weighted, so the gap may be weighting",
       "confidence": "measured",
       "status": "verify"
     },
     "dac.thdPlusNPct": {
-      "source": "https://jdslabs.com/product/element-iv/ ('THD+N … < 0.00025 %', 20–20 kHz sweep – upper bound stored); https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/ lists <0.00008% (conflict)",
+      "source": "https://jdslabs.com/product/element-iv/ and https://blog.jdslabs.com/2024/11/introducing-element-iv-and-core/ ('THD+N Sweep 20-20kHz < 0.00025 %' – upper bound stored; blog SINAD 1 kHz 117/118 dB low/high gain); https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/ '<0.00008%' is unattributed, no conditions – not used",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "dac.chipset": {
       "source": "https://jdslabs.com/product/element-iv/ (ES9018K2M, OPA1612 I/V)",
       "confidence": "rated",
       "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://blog.jdslabs.com/2024/11/introducing-element-iv-and-core/ (JDS founder John Seaber, comment reply: 'the nominal RCA output level is 2VRMS'; gain locked to low in RCA mode with EQ off; positive DSP filter gains can raise it via auto gain)",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -175,11 +181,6 @@
       "portType": "outputs",
       "index": 0,
       "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "maxOutputVrms"
     }
   ],
   "sources": [
@@ -187,7 +188,8 @@
     "https://headphones.com/blogs/reviews/jds-element-iv-dac-amp-review-measurements",
     "https://addictedtoaudio.com.au/products/jds-labs-element-iv-amplifier-dac",
     "https://www.pragmaticaudio.com/reviews/2025/03/jds-element-iv/",
-    "https://jdslabs.com/media/support/downloads/active-products/2025-01-02.17-36-36.el4_instructions_en.pdf"
+    "https://jdslabs.com/media/support/downloads/active-products/2025-01-02.17-36-36.el4_instructions_en.pdf",
+    "https://blog.jdslabs.com/2024/11/introducing-element-iv-and-core/"
   ],
-  "notes": "DAC/headphone amp, ES9018K2M + OPA1612 I/V, auto-toggling gain 1.0×/5.0× (+14 dB). Ports: USB-C (UAC2/UAC1 fallback, PCM 384/32, DSD128), Toslink (192/24), RCA preamp out (variable; only one output active at a time), 6.35 mm SE headphone (4.4 mm jack on request – device is SE internally, headphones.com). Measured (headphones.com): headphone Zout 0.22 Ω (rated <1 Ω), DR AES17 119.5 dB (rated 123 dB A-wt), ~3.1 W @32 Ω (rated 3.2 W). maxVrms rated 10.22 V @600 Ω. RCA preamp output level and Zout not published anywhere found → null. ASR review exists (figures not reachable) – checker should pull SINAD/line-out data. THD+N: JDS page <0.00025%, pragmaticaudio quotes <0.00008% – verify."
+  "notes": "DAC/headphone amp, ES9018K2M + OPA1612 I/V, auto-toggling gain 1.0×/5.0× (+14 dB). Ports: USB-C (UAC2/UAC1 fallback, PCM 384/32, DSD128), Toslink (192/24), RCA preamp out (variable; only one output active at a time), 6.35 mm SE headphone (4.4 mm jack on request – device is SE internally, headphones.com). Measured (headphones.com): headphone Zout 0.22 Ω (rated <1 Ω), DR AES17 119.5 dB (rated 123 dB A-wt), ~3.1 W @32 Ω (rated 3.2 W). maxVrms rated 10.22 V @600 Ω. RCA preamp output level and Zout not published anywhere found → null. ASR review exists (figures not reachable) – checker should pull SINAD/line-out data. THD+N: JDS page <0.00025%, pragmaticaudio quotes <0.00008% – verify. Check (batch 55): RCA pre-out maxOutputVrms 2.0 V added (JDS comment reply on launch blog, nominal level, verify). THD+N <0.00025% confirmed on JDS page + blog (pragmaticaudio <0.00008% unattributed, dropped as conflict). 32 Ω ~3.1 W measured is second-hand (pragmaticaudio quoting ASR/headphones.com; headphones.com text 'up to 3W'), kept with verify. ASR review figures still not reachable."
 }

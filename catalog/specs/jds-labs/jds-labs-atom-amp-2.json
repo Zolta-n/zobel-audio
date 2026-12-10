@@ -12,7 +12,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 10000,
-          "inputSensitivityVrms": 1.97
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 9.22
         }
       },
       {
@@ -22,7 +23,8 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 10000,
-          "inputSensitivityVrms": 1.97
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 9.22
         }
       }
     ],
@@ -107,9 +109,10 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: maxVrms / high gain = 9.28 V / 4.7 = 1.97 V (https://jdslabs.com/product/atom-amp-2)",
-      "confidence": "derived",
-      "status": "verify"
+      "source": "https://jdslabs.com/media/support/downloads/active-products/2023-11-20.22-21-30.atomamp2_instructions_en.pdf ('Maximum RCA Analog Input Level (High Gain): 2.0 VRMS (+8.24 dBu)'); consistent with 9.22–9.28 V max out / 4.7× = 1.96–1.97 V https://jdslabs.com/product/atom-amp-2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://jdslabs.com/product/atom-amp-2 ('Input Impedance 10k Ω'); https://blog.jdslabs.com/2023/11/introducing-atom-amp-2-and-atom-dac-2-more-power-all-metal/; https://addictedtoaudio.com.au/products/jds-labs-atom-amp-2-headphone-amplifier",
@@ -118,9 +121,10 @@
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: maxVrms / high gain = 9.28 V / 4.7 = 1.97 V (https://jdslabs.com/product/atom-amp-2)",
-      "confidence": "derived",
-      "status": "verify"
+      "source": "https://jdslabs.com/media/support/downloads/active-products/2023-11-20.22-21-30.atomamp2_instructions_en.pdf ('Maximum RCA Analog Input Level (High Gain): 2.0 VRMS (+8.24 dBu)') – manual rates the RCA input; 3.5 mm input is a front-switch selection into the same gain stage, same figure applied; consistent with 9.22–9.28 V max out / 4.7× = 1.96–1.97 V https://jdslabs.com/product/atom-amp-2",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://jdslabs.com/product/atom-amp-2 ('Output Impedance 0.7 Ω', not split per jack); https://blog.jdslabs.com/2023/11/introducing-atom-amp-2-and-atom-dac-2-more-power-all-metal/; https://addictedtoaudio.com.au/products/jds-labs-atom-amp-2-headphone-amplifier",
@@ -177,6 +181,16 @@
       "source": "derived: 20·log10(4.7) = 13.4 dB from rated 'Dual Gain 1.0 and 4.7x' (high stored) https://jdslabs.com/product/atom-amp-2",
       "confidence": "derived",
       "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://jdslabs.com/media/support/downloads/active-products/2023-11-20.22-21-30.atomamp2_instructions_en.pdf ('Maximum RCA Analog Input Level (Low Gain): 9.22 VRMS (+21.5 dBu)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://jdslabs.com/media/support/downloads/active-products/2023-11-20.22-21-30.atomamp2_instructions_en.pdf ('Maximum RCA Analog Input Level (Low Gain): 9.22 VRMS (+21.5 dBu)') – manual rates the RCA input; 3.5 mm input is a front-switch selection into the same gain stage, same figure applied",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -195,7 +209,8 @@
     "https://jdslabs.com/product/atom-amp-2",
     "https://blog.jdslabs.com/2023/11/introducing-atom-amp-2-and-atom-dac-2-more-power-all-metal/",
     "https://addictedtoaudio.com.au/products/jds-labs-atom-amp-2-headphone-amplifier",
-    "https://www.headfonia.com/jds-labs-atom-2-stack-review/2/"
+    "https://www.headfonia.com/jds-labs-atom-2-stack-review/2/",
+    "https://jdslabs.com/media/support/downloads/active-products/2023-11-20.22-21-30.atomamp2_instructions_en.pdf"
   ],
-  "notes": "OPA1656 gain stage + octo-paralleled buffers (JDS blog). Rated values from JDS product page, corroborated by JDS blog and addictedtoaudio copy. Ports: RCA in + 3.5 mm in (trs, SE), RCA preamp out, 6.35 mm and 4.4 mm headphone – 4.4 mm is single-ended ('purely for convenience, both outputs are unbalanced', headfonia) → trs balanced:false. Zout 0.7 Ω not split per jack. Gain 1.0×/4.7× (13.4 dB high stored). Preamp out Zout/level not published. Rated THD+N <0.0001% low / <0.00016% high gain @600 Ω; SNR 124 dB. No ASR/bench measurements found; 16 Ω power not published."
+  "notes": "OPA1656 gain stage + octo-paralleled buffers (JDS blog). Rated values from JDS product page, corroborated by JDS blog and addictedtoaudio copy. Ports: RCA in + 3.5 mm in (trs, SE), RCA preamp out, 6.35 mm and 4.4 mm headphone – 4.4 mm is single-ended ('purely for convenience, both outputs are unbalanced', headfonia) → trs balanced:false. Zout 0.7 Ω not split per jack. Gain 1.0×/4.7× (13.4 dB high stored). Preamp out Zout/level not published. Rated THD+N <0.0001% low / <0.00016% high gain @600 Ω; SNR 124 dB. No ASR/bench measurements found; 16 Ω power not published. Check (batch 55): input sensitivity changed from derived 1.97 V to rated 2.0 V (high gain) and max input 9.22 V (low gain) added, from the Atom Amp 2 instructions PDF; RCA preamp out active only with headphones unplugged, volume-controlled, level/Zout unpublished. Other values re-confirmed (JDS page, launch blog: 4.4 mm single-ended '26Vpp single-ended')."
 }

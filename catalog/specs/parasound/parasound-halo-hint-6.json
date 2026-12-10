@@ -147,6 +147,19 @@
           "maxSampleRateKhz": 192,
           "maxBitDepth": 24
         }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
       }
     ],
     "outputs": [
@@ -460,6 +473,24 @@
       "source": "https://parasound.com/products/hint6 ('Headphone amplifier: TI TPA6120A, output impedance 10 ohms')",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.13.formats": {
+      "source": "https://parasound.com/products/hint6 ('Coax and optical inputs accept PCM up to 192kHz/24-bit'); second optical input: https://stereophile.com/content/parasound-halo-hint-6-integrated-amplifier ('an additional optical input (two total)'), https://audioxpress.com/index.php/news/parasound-introduces-improved-halo-integrated-amplifier (2 optical), https://www.audioadvisor.com/pahahint6-sil (2 optical Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.13.maxSampleRateKhz": {
+      "source": "https://parasound.com/products/hint6 ('Coax and optical inputs accept PCM up to 192kHz/24-bit'); second optical input: https://stereophile.com/content/parasound-halo-hint-6-integrated-amplifier ('an additional optical input (two total)'), https://audioxpress.com/index.php/news/parasound-introduces-improved-halo-integrated-amplifier (2 optical), https://www.audioadvisor.com/pahahint6-sil (2 optical Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.13.maxBitDepth": {
+      "source": "https://parasound.com/products/hint6 ('Coax and optical inputs accept PCM up to 192kHz/24-bit'); second optical input: https://stereophile.com/content/parasound-halo-hint-6-integrated-amplifier ('an additional optical input (two total)'), https://audioxpress.com/index.php/news/parasound-introduces-improved-halo-integrated-amplifier (2 optical), https://www.audioadvisor.com/pahahint6-sil (2 optical Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
@@ -523,7 +554,12 @@
     "https://parasound.com/products/hint6",
     "https://www.audioadvisor.com/products/parasound-halo-hint-6-integrated-amplifier",
     "https://www.stereophile.com/content/parasound-halo-hint-6-integrated-amplifier-specifications",
-    "https://www.stereophile.com/content/parasound-halo-hint-6-integrated-amplifier"
+    "https://www.stereophile.com/content/parasound-halo-hint-6-integrated-amplifier",
+    "https://stereophile.com/content/parasound-halo-hint-6-integrated-amplifier",
+    "https://audioxpress.com/index.php/news/parasound-introduces-improved-halo-integrated-amplifier",
+    "https://www.audioadvisor.com/pahahint6-sil",
+    "https://www.musicdirect.com/equipment/amplification/integrated-amp/parasound-hint-6-integrated-amplifier/",
+    "https://www.snapav.com/shop/en/snapav/para-hint6-bl"
   ],
-  "notes": "2.1-channel class-AB integrated with DAC, MM/MC phono and headphone amp ($3,100, Black only; Silver retired). Ports (Parasound + Stereophile spec sidebar): inputs.0–4 RCA line (24 kΩ), inputs.5 XLR line (100 kΩ/leg; sensitivity not published – balanced gain vs RCA unknown, left null), inputs.6 Home Theater Bypass ('balanced'; connector assumed XLR – checker verify; feeds amp stage directly: 1 V → 28 V; impedance not published), inputs.7 front 3.5 mm Aux (+12 dB auto gain; impedance not published), inputs.8/9 one phono jack in MM (47 kΩ, 41 dB) / MC (100 Ω or 47 kΩ selectable, 54 dB) mode, inputs.10–12 USB/coax/optical. Outputs: outputs.0 speakers, outputs.1/2 preamp RCA (100 Ω, 7 V) / XLR (470 Ω/leg, 9 V), outputs.3–5 subwoofer 2× RCA + 1× XLR (level/impedance not published), outputs.6 headphone (Stereophile + Audio Advisor say 3.5 mm; TPA6120A, 10 Ω; voltage/current/power not published). Rated power 160/240 W at 0.05 % THD (180/270 W at 0.9 %); DF >800 @20 Hz; 45 A peak. Gain/sensitivity derived from Parasound's voltage specs (39.4 dB line→speaker at max volume) – Parasound's rounded figures say 10 + 28 dB. MM gain: Parasound 41 dB, Stereophile/Audio Advisor feature list 42 dB. DAC: ES9018K2M, USB 32/384 + native DSD256; S/N digital 106 dB, line 103 dB (IHF A) – no DR/THD+N published, dac numeric fields omitted. Phono input capacitance not published. Stereophile review (Micallef) has NO measurement sidebar; no other bench found."
+  "notes": "2.1-channel class-AB integrated with DAC, MM/MC phono and headphone amp ($3,100, Black only; Silver retired). Ports (Parasound + Stereophile spec sidebar): inputs.0–4 RCA line (24 kΩ), inputs.5 XLR line (100 kΩ/leg; sensitivity not published – balanced gain vs RCA unknown, left null), inputs.6 Home Theater Bypass ('balanced'; connector assumed XLR – checker verify; feeds amp stage directly: 1 V → 28 V; impedance not published), inputs.7 front 3.5 mm Aux (+12 dB auto gain; impedance not published), inputs.8/9 one phono jack in MM (47 kΩ, 41 dB) / MC (100 Ω or 47 kΩ selectable, 54 dB) mode, inputs.10–12 USB/coax/optical, inputs.13 second optical. Outputs: outputs.0 speakers, outputs.1/2 preamp RCA (100 Ω, 7 V) / XLR (470 Ω/leg, 9 V), outputs.3–5 subwoofer 2× RCA + 1× XLR (level/impedance not published), outputs.6 headphone (Stereophile + Audio Advisor say 3.5 mm; TPA6120A, 10 Ω; voltage/current/power not published). Rated power 160/240 W at 0.05 % THD (180/270 W at 0.9 %); DF >800 @20 Hz; 45 A peak. Gain/sensitivity derived from Parasound's voltage specs (39.4 dB line→speaker at max volume) – Parasound's rounded figures say 10 + 28 dB. MM gain: Parasound 41 dB, Stereophile/Audio Advisor feature list 42 dB. DAC: ES9018K2M, USB 32/384 + native DSD256; S/N digital 106 dB, line 103 dB (IHF A) – no DR/THD+N published, dac numeric fields omitted. Phono input capacitance not published. Stereophile review (Micallef) has NO measurement sidebar; no other bench found. Check (batch 55): added missing second TOSLINK input (inputs.13; two optical per Stereophile review, audioXpress, Audio Advisor). HT Bypass connector confirmed XLR by parasound.com ('Home Theater Bypass with balanced XLR'); audiolab.com lists XLR+RCA bypass but also a 1/4\" headphone jack (contradicts Parasound/Stereophile 3.5 mm) – not followed. eCoustics mentions an RCA record out – not in Parasound, Stereophile or Audio Advisor connection lists, not added. Music Direct + SnapAV confirm 24 kΩ/100 kΩ per leg, 100 Ω/470 Ω per leg, HP 10 Ω, MM 41 dB/47 kΩ, MC 54 dB, DF >800, 300 mV→1 V and 1 V→28 V."
 }

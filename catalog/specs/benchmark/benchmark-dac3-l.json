@@ -160,9 +160,10 @@
       "corroborated": true
     },
     "inputs.0.dsdMaxRateMhz": {
-      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (DoP 1.1 at 2.8224 MHz = DSD64); product page mentions 2X/4X DSD indicator lights https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter – possibly higher DSD rates on later firmware",
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (only DSD rate listed: 1-bit 2.8224 MHz via DoP 1.1 = DSD64); https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter (spec table: DSD indicator = '2X and 4X both on', i.e. the DSD status display, not DSD128/256)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.usbMode": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf ('Asynchronous USB')",
@@ -344,5 +345,5 @@
     "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
     "https://benchmarkmedia.com/products/benchmark-dac3-l-digital-to-analog-audio-converter"
   ],
-  "notes": "DAC/preamp with Hybrid Gain Control (motorised analogue pot + 32-bit digital), no headphone amp (HGC-only). Rated values from the DAC3 Series manual Rev F (spec table shared by DAC3 HGC and L) and Benchmark product page. Ports: USB-B (async), 2× coax (D4 jumperable as pass-through out – not modelled), 2× Toslink, 2× RCA analogue in (A1/A2), 1× XLR out, 2× RCA out pairs. maxOutputVrms = top of variable range at 0 dBFS (XLR +27.5 dBu = 18.37 Vrms, RCA 3 Vrms); factory/HT calibration +24 dBu (12.28 V) XLR / 2 Vrms RCA; XLR pads −10/−20 dB raise Zout to 425/135 Ω. DSD: manual says DoP 1.1 DSD64; product page mentions 2X/4X DSD lights – checker verify. Coax rated 28–210 kHz (192 stored). No bench data for the L itself; Stereophile measured the DAC3 HGC (same D/A section) – checker may cross-check. Variants (silver/black, ±remote) electrically identical."
+  "notes": "DAC/preamp with Hybrid Gain Control (motorised analogue pot + 32-bit digital), no headphone amp (HGC-only). Rated values from the DAC3 Series manual Rev F (spec table shared by DAC3 HGC and L) and Benchmark product page. Ports: USB-B (async), 2× coax (D4 jumperable as pass-through out – not modelled), 2× Toslink, 2× RCA analogue in (A1/A2), 1× XLR out, 2× RCA out pairs. maxOutputVrms = top of variable range at 0 dBFS (XLR +27.5 dBu = 18.37 Vrms, RCA 3 Vrms); factory/HT calibration +24 dBu (12.28 V) XLR / 2 Vrms RCA; XLR pads −10/−20 dB raise Zout to 425/135 Ω. DSD: manual DoP 1.1 at 2.8224 MHz (DSD64); the product page's '2X and 4X both on' is the DSD indicator state, not a higher DSD rate. Coax rated 28–210 kHz (192 stored). No bench data for the L itself; Stereophile measured the DAC3 HGC (same D/A section) – checker may cross-check. Variants (silver/black, ±remote) electrically identical. Check (batch 55): all values re-confirmed against manual Rev F spec tables and product page; DSD64 settled."
 }

@@ -38,6 +38,35 @@
       },
       {
         "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
         "connector": "optical",
         "balanced": false,
         "specs": {
@@ -98,9 +127,9 @@
       "status": "filled"
     },
     "inputs.0.dsdMaxRateMhz": {
-      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (USB Audio 2.0: 44.1–192 kHz, max word length 24 bits, DSD64 2.8224 MHz via DoP 1.1; 'In all modes the USB communications are asynchronous'); rates same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; NOTE https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter mentions 'DSD indicators for 2X and 4X' – DSD128 not confirmed in manual",
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (USB Audio 2.0: 44.1–192 kHz, max word length 24 bits, DSD64 2.8224 MHz via DoP 1.1; 'In all modes the USB communications are asynchronous'); rates same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; NOTE https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter mentions 'DSD indicators for 2X and 4X' – DSD128 not confirmed in manual; product page front-panel spec 'DSD Indicator - 2X and 4X both on' = DSD shown by lighting both sample-rate LEDs, not DSD128 – DSD64 settled",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.0.usbMode": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (USB Audio 2.0: 44.1–192 kHz, max word length 24 bits, DSD64 2.8224 MHz via DoP 1.1; 'In all modes the USB communications are asynchronous'); rates same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
@@ -112,7 +141,17 @@
       "confidence": "rated",
       "status": "filled"
     },
+    "inputs.2.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled"
+    },
     "inputs.1.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; range 28–210 kHz, highest standard rate 192 kHz stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; range 28–210 kHz, highest standard rate 192 kHz stored",
       "confidence": "rated",
       "status": "filled"
@@ -122,29 +161,61 @@
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.1.dsdMaxRateMhz": {
+    "inputs.2.maxBitDepth": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
-    "inputs.2.formats": {
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; product page front-panel spec 'DSD Indicator - 2X and 4X both on' = DSD shown by lighting both sample-rate LEDs, not DSD128 – DSD64 settled",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (coaxial 28–210 kHz, 24-bit max; DSD 2.8224 MHz via DoP on digital inputs); same rate range in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter; product page front-panel spec 'DSD Indicator - 2X and 4X both on' = DSD shown by lighting both sample-rate LEDs, not DSD128 – DSD64 settled",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
-    "inputs.2.maxSampleRateKhz": {
+    "inputs.4.formats": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
-    "inputs.2.maxBitDepth": {
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.2.galvanicIsolation": {
+    "inputs.4.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (TOSLINK) input is inherently galvanically isolated; https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
       "source": "optical (TOSLINK) input is inherently galvanically isolated; https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_B_Manual_Rev_C.pdf (optical 28–96 kHz, 24-bit; 'not recommended for DSD or for sample rates above 96 kHz'); same in https://benchmarkmedia.com/collections/a-stock/products/benchmark-dac3-b-digital-to-analog-audio-converter",
       "confidence": "rated",
       "status": "filled"
@@ -198,5 +269,5 @@
     "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-benchmark-dac3-b",
     "https://goldensound.audio/2022/04/06/benchmark-dac3-b-measurements/"
   ],
-  "notes": "DAC-only (no volume control). Inputs: 1 USB (async, UAC2 ≤24/192 + DSD64 DoP; UAC1 ≤24/96), 2 coax (28–210 kHz), 2 optical (28–96 kHz); UltraLock3 jitter attenuation (ASRC-based, jitterRejection left unset). D4 coax can be jumpered as a coax pass-through output (not modelled). XLR output +24 dBu (12.3 V) at 0 dBFS – very hot for most power amps; internal jumper pads −10/−20 dB (Zout 425/135 Ω) not modelled; Stereophile measured 12.3 V. RCA 2 Vrms/30 Ω (fixed, unaffected by pads). Rated A-wtd DR 124.5 dB (128 dB re clip), THD+N 0.00022%. GoldenSound bench (2022): DR AES17 119.6 dB, SNR 122.1 dB (output/weighting not stated – not used). Product page mentions DSD 2X/4X indicators, manual only documents DSD64 DoP → dsd kept 2.8 MHz, verify."
+  "notes": "DAC-only (no volume control). Inputs: 1 USB (async, UAC2 ≤24/192 + DSD64 DoP; UAC1 ≤24/96), 2 coax (28–210 kHz), 2 optical (28–96 kHz); UltraLock3 jitter attenuation (ASRC-based, jitterRejection left unset). D4 coax can be jumpered as a coax pass-through output (not modelled). XLR output +24 dBu (12.3 V) at 0 dBFS – very hot for most power amps; internal jumper pads −10/−20 dB (Zout 425/135 Ω) not modelled; Stereophile measured 12.3 V. RCA 2 Vrms/30 Ω (fixed, unaffected by pads). Rated A-wtd DR 124.5 dB (128 dB re clip), THD+N 0.00022%. GoldenSound bench (2022): DR AES17 119.6 dB, SNR 122.1 dB (output/weighting not stated – not used). DSD: product page 'DSD Indicator - 2X and 4X both on' means DSD is shown by both rate LEDs lit – DSD64 (DoP) only, as in the manual. Check (2026-12-10): all values re-confirmed (manual Rev C spec table, product page, Stereophile 12.3 V). Fixed ports: 2 coax + 2 optical inputs now separate ports (inputs.1–2 coax, inputs.3–4 optical) per one-port-per-physical-input rule; DSD64 settled (filled)."
 }

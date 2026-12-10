@@ -38,6 +38,21 @@
       },
       {
         "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
         "connector": "optical",
         "balanced": false,
         "specs": {
@@ -48,6 +63,31 @@
           "maxSampleRateKhz": 96,
           "maxBitDepth": 24,
           "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 19000,
+          "inputSensitivityVrms": 2.0,
+          "maxInputVrms": 6.5
         }
       },
       {
@@ -72,6 +112,17 @@
           "outputImpedanceOhm": 60,
           "maxOutputVrms": 18.3,
           "gainDb": 19.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 30,
+          "maxOutputVrms": 2.96,
+          "gainDb": 4.1
         }
       },
       {
@@ -157,7 +208,17 @@
       "confidence": "rated",
       "status": "filled"
     },
+    "inputs.2.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP)",
+      "confidence": "rated",
+      "status": "filled"
+    },
     "inputs.1.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP); highest standard rate 192 kHz stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP); highest standard rate 192 kHz stored",
       "confidence": "rated",
       "status": "filled"
@@ -167,42 +228,87 @@
       "confidence": "rated",
       "status": "filled"
     },
+    "inputs.2.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP)",
+      "confidence": "rated",
+      "status": "filled"
+    },
     "inputs.1.dsdMaxRateMhz": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.2.formats": {
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (coaxial D3/D4: 28–210 kHz, up to 24-bit, DSD 2.8224 MHz via DoP)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.2.maxSampleRateKhz": {
+    "inputs.4.formats": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.2.maxBitDepth": {
+    "inputs.3.maxSampleRateKhz": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.2.galvanicIsolation": {
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
       "source": "optical (TOSLINK) input is inherently galvanically isolated; https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.3.inputImpedanceOhm": {
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (TOSLINK) input is inherently galvanically isolated; https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (optical D1/D2: 28–96 kHz, up to 24-bit; not recommended for DSD)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
       "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (unbalanced analog input impedance 'just under 19 kΩ' at 20 Hz and 1 kHz, 17.4 kΩ at 20 kHz); rated 20 kΩ in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
       "confidence": "measured",
       "status": "filled"
     },
-    "inputs.3.inputSensitivityVrms": {
+    "inputs.6.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (unbalanced analog input impedance 'just under 19 kΩ' at 20 Hz and 1 kHz, 17.4 kΩ at 20 kHz); rated 20 kΩ in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.5.inputSensitivityVrms": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (analog input sensitivity +8.2 dBu = 2 Vrms)",
       "confidence": "rated",
       "status": "filled"
     },
-    "inputs.3.maxInputVrms": {
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (analog input sensitivity +8.2 dBu = 2 Vrms)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxInputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (analog input clip point +18.5 dBu, 6.5 Vrms)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxInputVrms": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (analog input clip point +18.5 dBu, 6.5 Vrms)",
       "confidence": "rated",
       "status": "filled"
@@ -230,7 +336,19 @@
       "status": "filled",
       "corroborated": true
     },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (unbalanced output impedance 30 Ω at all audio frequencies); rated 30 Ω in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
     "outputs.1.maxOutputVrms": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (unbalanced output 2.96 V at 0 dBFS, volume max); rated up to +11.7 dBu (3 Vrms) in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
       "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (unbalanced output 2.96 V at 0 dBFS, volume max); rated up to +11.7 dBu (3 Vrms) in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
       "confidence": "measured",
       "status": "filled",
@@ -241,25 +359,9 @@
       "confidence": "measured",
       "status": "filled"
     },
-    "outputs.2.outputImpedanceOhm": {
-      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (headphone output impedance 0.5 Ω at all audio frequencies incl. 6 ft interconnect); rated <0.11 Ω in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (analog input → unbalanced line outputs max gain 4.1 dB)",
       "confidence": "measured",
-      "status": "verify"
-    },
-    "outputs.2.maxVrms": {
-      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (headphone output at 0 dBFS 9.17 V at '0 dB' jumper; 3 V and 991 mV at −10/−20 dB); rated +21.5 dBu (9.2 Vrms) in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
-      "confidence": "measured",
-      "status": "filled",
-      "corroborated": true
-    },
-    "outputs.2.maxCurrentMa": {
-      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (HPA2 maximum output current 250 mA)",
-      "confidence": "rated",
-      "status": "filled"
-    },
-    "outputs.2.powerMw": {
-      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (1.25 W into 30 Ω, both channels driven; no 300/600 Ω power rating)",
-      "confidence": "rated",
       "status": "filled"
     },
     "outputs.3.outputImpedanceOhm": {
@@ -279,6 +381,27 @@
       "status": "filled"
     },
     "outputs.3.powerMw": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (1.25 W into 30 Ω, both channels driven; no 300/600 Ω power rating)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (headphone output impedance 0.5 Ω at all audio frequencies incl. 6 ft interconnect); rated <0.11 Ω in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.4.maxVrms": {
+      "source": "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements (headphone output at 0 dBFS 9.17 V at '0 dB' jumper; 3 V and 991 mV at −10/−20 dB); rated +21.5 dBu (9.2 Vrms) in https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (HPA2 maximum output current 250 mA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.powerMw": {
       "source": "https://cdn.shopify.com/s/files/1/0321/7609/files/DAC3_Series_Manual_Rev_F.pdf (1.25 W into 30 Ω, both channels driven; no 300/600 Ω power rating)",
       "confidence": "rated",
       "status": "filled"
@@ -305,5 +428,5 @@
     "https://stereophile.com/content/benchmark-dac3-hgc-da-preamplifier-headphone-amplifier-measurements",
     "https://www.bhphotovideo.com/c/product/1296912-REG/benchmark_500_14800_131_dac3_hgc_reference_dac_and.html"
   ],
-  "notes": "DAC + analog preamp (volume) + HPA2 headphone amp. Inputs: USB (async UAC2 ≤24/192 + DSD64 DoP), 2 coax (28–210 kHz, DoP), 2 optical (≤96 kHz), 2 analog RCA pairs (20 kΩ rated, measured just under 19 kΩ; 2 Vrms sensitivity, 6.5 V clip; one port). Outputs: 1 XLR pair (60 Ω; pads −10/−20 dB → 425/135 Ω not modelled), RCA (30 Ω; manual lists 2 pairs, one port), two parallel 1/4\" TRS headphone jacks (outputs.2/3, identical; left jack mutes line outs). Headphone: measured Zout 0.5 Ω incl. 6 ft cable (rated <0.11 Ω), 9.17 V max at '0 dB' jumper (factory default −10 dB jumper → 3 V; −20 dB → 0.99 V), 250 mA, 1.25 W/30 Ω rated; designed for loads ≥30 Ω. Line gainDb = analog-input gain (Stereophile: 19.9 dB XLR, 4.1 dB RCA). Rated DR 128 dB A-wtd, THD+N 0.00022%. Stereophile resolution ≥21 bits; no numeric jitter. HT-bypass mode fixes outputs at +24 dBu / 2 Vrms. D4 coax pass-through output (jumper) not modelled."
+  "notes": "DAC + analog preamp (volume) + HPA2 headphone amp. Inputs: USB (async UAC2 ≤24/192 + DSD64 DoP), 2 coax (28–210 kHz, DoP), 2 optical (≤96 kHz), 2 analog RCA pairs (20 kΩ rated, measured just under 19 kΩ; 2 Vrms sensitivity, 6.5 V clip). Outputs: 1 XLR pair (60 Ω; pads −10/−20 dB → 425/135 Ω not modelled), 2 RCA pairs (30 Ω), two parallel 1/4\" TRS headphone jacks (outputs.3/4, identical; left jack mutes line outs). Headphone: measured Zout 0.5 Ω incl. 6 ft cable (rated <0.11 Ω), 9.17 V max at '0 dB' jumper (factory default −10 dB jumper → 3 V; −20 dB → 0.99 V), 250 mA, 1.25 W/30 Ω rated; designed for loads ≥30 Ω. Line gainDb = analog-input gain (Stereophile: 19.9 dB XLR, 4.1 dB RCA). Rated DR 128 dB A-wtd, THD+N 0.00022%. Stereophile resolution ≥21 bits; no numeric jitter. HT-bypass mode fixes outputs at +24 dBu / 2 Vrms. D4 coax pass-through output (jumper) not modelled. Check (2026-12-10): manual Rev F spec table and Stereophile measurements re-confirmed all values. Fixed ports: inputs now USB, 2 coax, 2 optical, 2 RCA analogue (A1/A2) as separate ports; outputs XLR, 2 RCA pairs, 2 headphone jacks (as DAC3 L record). HP Zout 0.5 Ω measured vs <0.11 Ω rated kept as verify (owner rule pending)."
 }

@@ -33,12 +33,13 @@
   },
   "field_meta": {
     "inputs.0.cartridgeType": {
-      "source": "https://jdslabs.com/product/atom-phono/ (refers only to 'a 15 mV moving magnetic cartridge'); https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf (30/40 dB 'suitable for cartridges delivering at least 5mV') – MC not supported/mentioned",
+      "source": "https://jdslabs.com/product/atom-phono/ (refers only to 'a 15 mV moving magnetic cartridge'); https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf (30/40 dB 'suitable for cartridges delivering at least 5mV') – MC not supported/mentioned; https://fromvinyltoplastic.com/jds-labs-atom-phono-amplifier-first-look/ (spec sheet 'Moving Magnet Design')",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://jdslabs.com/product/atom-phono/ ('AC Input Impedance 47k, 100pF (+/-10%)')",
+      "source": "https://jdslabs.com/product/atom-phono/ ('AC Input Impedance 47k, 100pF (+/-10%)'); launch-era spec copies say 220 kΩ (https://addictedtoaudio.com.au/products/jds-labs-atom-phono-preamp, https://fromvinyltoplastic.com/jds-labs-atom-phono-amplifier-first-look/) – current maker page kept",
       "confidence": "rated",
       "status": "filled"
     },
@@ -72,7 +73,8 @@
     "https://blog.jdslabs.com/2024/11/introducing-atom-phono-low-noise-preamp-and-tone-control/",
     "https://jdslabs.com/media/support/downloads/active-products/2026-02-03.08-21-33.atom_phono_instructions_en_2026.pdf",
     "https://addictedtoaudio.com.au/products/jds-labs-atom-phono-preamp",
-    "https://www.headfonia.com/jds-labs-atom-phono-review/"
+    "https://www.headfonia.com/jds-labs-atom-phono-review/",
+    "https://fromvinyltoplastic.com/jds-labs-atom-phono-amplifier-first-look/"
   ],
-  "notes": "MM-only RIAA phono stage (launched Nov 2024, $149) with bass/treble tone-control (EQ) stage; one RCA input pair, one RCA output pair, ground lug, 14–15 VAC supply. Gain switch 30 / 40 dB – high gain (40 dB) stored; low gain is 30 dB. Phono switch OFF turns the unit into a line-level tone control ('suitable for audio up to 2VRMS', unity gain at centred knobs) on the same RCA input – not modelled as a separate line_in port (input impedance not published); EQ bypass switch also present. INPUT IMPEDANCE DOUBT: current JDS product page says 47 kΩ/100 pF (stored); Addicted To Audio retailer copy says 220 kΩ/100 pF – checker verify (maybe early-production spec). Output impedance, maximum output voltage and overload point NOT published (manual only gives 1.5 Vrms out for 15 mV in at 40 dB) – left null. Rated: SNR 89 dB @15 mV, 78 dB @5 mV; SINAD 89 dB @1 kHz/15 mV; noise 5 µV A-wt (low gain); SMPTE −87 dB; EQ SINAD 110 dB @2 Vrms; bass +14/−23 dB (~100 Hz), treble +13/−22 dB (~4 kHz) (HiFi Pig lists 150 Hz/2 kHz corners). No independent bench measurements found."
+  "notes": "MM-only RIAA phono stage (launched Nov 2024, $149) with bass/treble tone-control (EQ) stage; one RCA input pair, one RCA output pair, ground lug, 14–15 VAC supply. Gain switch 30 / 40 dB – high gain (40 dB) stored; low gain is 30 dB. Phono switch OFF turns the unit into a line-level tone control ('suitable for audio up to 2VRMS', unity gain at centred knobs) on the same RCA input – not modelled as a separate line_in port (input impedance not published); EQ bypass switch also present. INPUT IMPEDANCE DOUBT: current JDS product page says 47 kΩ/100 pF (stored); Addicted To Audio retailer copy says 220 kΩ/100 pF – checker verify (maybe early-production spec). Output impedance, maximum output voltage and overload point NOT published (manual only gives 1.5 Vrms out for 15 mV in at 40 dB) – left null. Rated: SNR 89 dB @15 mV, 78 dB @5 mV; SINAD 89 dB @1 kHz/15 mV; noise 5 µV A-wt (low gain); SMPTE −87 dB; EQ SINAD 110 dB @2 Vrms; bass +14/−23 dB (~100 Hz), treble +13/−22 dB (~4 kHz) (HiFi Pig lists 150 Hz/2 kHz corners). No independent bench measurements found. Check (batch 55): 47 kΩ/100 pF re-confirmed on current jdslabs.com page; 220 kΩ appears only in launch-era spec copies (Addicted To Audio, From Vinyl To Plastic first look) – maker's current figure kept. Gain 30/40 dB confirmed (page, manual: 15 mV → 1.5 Vrms at high gain, blog, Headfonia, HiFi Pig); MM-only confirmed (From Vinyl To Plastic, Your Sound Matters). No bench measurements; Zout/max output still unpublished."
 }
