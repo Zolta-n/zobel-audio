@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-11 00:47 (Asia/Shanghai) – batch 58, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (holo-audio-red; sony-mdr-7506, mdr-mv1, ier-z1r, mdr-m1, ier-m500, mdr-cd900st, ier-m9; denon-pma-600ne, pma-900hne, pma-1700ne, dcd-1700ne, dcd-600ne, dcd-900ne, dnp-2000ne); needs_review: 0. Measured: RAA MDR-7506 (sensitivity), SoundStage!/HFN PMA-1700NE, HFN DCD-1700NE/DNP-2000NE; rest rated. Holo and Sony queues done; Denon continues at denon-dp-3000ne (775 todo rows left).
+- For the checker / owner: MDR-7506 impedance 63 Ω (pro.sony US) vs 24 Ω (Sony AU/TW) vs RAA 75/47 Ω, sensitivity RAA 111.8 dB/V ~6 dB below rated 106 dB/mW – may end needs_review; Holo Red USB-out DSD1024 and 32-bit depth doubtful; PMA-600NE/900HNE manual vs denon.com/info-sheet line sensitivity/Zin differ (manual stored), Zin stored with SOURCE DIRECT on; PMA-1700NE SoundStage! text vs table (table stored); DCD-1700NE/DNP-2000NE DR field holds HFN A-wtd S/N (110.1/109.9) vs rated DR 101/118; DCD-1700NE 2.36 V (HFN table) vs 2.50 V (text); DCD-900NE ES9018K2M from Snap AV only. Denon gains 45.5–45.8 dB WARN (real, measured on 1700NE).
+- Checked: 15 (batch-56 Q Acoustics 5040, 5050, 3030c, 3050c, 5020, Concept 30/300/50, 3010c, 3020c, 3040c, 5010, Concept 500; AKG K371, K712 PRO): 15 checked, 0 needs_review. Fixes: 5050 sensitivity 92.2 → 90.0 dB and 3050c 88.5 → 88.4 dB (HFN 1 kHz → 500 Hz–8 kHz mean, house rule); verify→filled on Concept 300 min Z (measured), 3010c (UK+US agree), Concept 500 nominal, K371 sensitivity/impedance. Batch-57 AKG/Holo records and batch 58 remain to be checked.
+- Owner ideas: DP-3000NE ships without cartridge – runbook scope says turntables with factory cartridge, mark skipped?; Concept 50 Stereophile 88.1 vs HFN mean 89.8 – which bench lab wins when both exist?; K712 PRO rated 105 vs RAA 103.9 dB/V (within 1 dB, rated kept) – strict measured-wins?; CD/streamer "DR" field filled with measured S/N – OK or separate field?; Founder 120H HFN 1 kHz still inconsistent with HFN-mean rule; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). kitsunehifi Red page, sony.ca spec pages, some manuals.denon.com D/A pages, audio.com.pl PDFs, stereo-magazine.com, SoundStage! NRC Concept 300 unreachable.
+- Validator: 0 errors, 201 warnings (852 files; new 7: Holo Red USB-out 1536 kHz/DSD1024, Denon PMA gains 45.5–45.8 dB, PMA-1700NE MM 52 kΩ and HP Zout 440 Ω – as published/measured, expected).
+
 ## 2026-12-10 20:46 (Asia/Shanghai) – batch 57, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 16 (akg-k812, k361, k240-studio, k701, k612-pro, k872, k271-mkii, k240-mkii, k553-mkii, k92; holo-audio-spring-3, spring-3-preamp (new variant row), may, serene, bliss, cyan-2); needs_review: 0. Measured: RAA K240 STUDIO/K612 PRO/K271 MKII (sensitivity), Stereophile May L3, GoldenSound Bliss KTE (Zout) and Cyan 2; rest rated. AKG queue done; Holo continues at holo-audio-red (790 todo rows left).
