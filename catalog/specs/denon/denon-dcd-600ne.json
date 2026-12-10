@@ -1,0 +1,93 @@
+{
+  "id": "denon-dcd-600ne",
+  "name": "DCD-600NE",
+  "category": "source",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 101,
+      "chipset": "TI/Burr-Brown PCM5142 (192 kHz/32-bit, runs AL32 Processing on its mini-DSP)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php (owner's manual Specifications): analog output level '2.0 V RMS' (load not stated); https://hifi.de/test/test-cd-player-denon-dcd-600ne-70949 describes the DAC delivering the ~2 V level (design statement, not a measurement)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD-only player with no USB and no digital inputs; the optical output is specified only as −15 to −21 dBm (https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php). Red Book CD-DA = 16-bit/44.1 kHz PCM, the only source the transport can output",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD-only player with no USB and no digital inputs; the optical output is specified only as −15 to −21 dBm (https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php). Red Book CD-DA = 16-bit/44.1 kHz PCM, the only source the transport can output",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD-only player with no USB and no digital inputs; the optical output is specified only as −15 to −21 dBm (https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php). Red Book CD-DA = 16-bit/44.1 kHz PCM, the only source the transport can output",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php: dynamic range 101 dB (CD); https://www.denon.com/en-us/product/cd-players/dcd-600ne/137279.html and https://www.audioadvice.com/denon-dcd-600ne-cd-player-with-al32-processing: 'Dynamic Range: 101 dB'. Older UK technical data (https://www.hbh-woolacotts.co.uk/rpfiles/DCD600NE-BK-Technical_Data.pdf) and manualmachine.com manual copy say 100 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.hbh-woolacotts.co.uk/rpfiles/DCD600NE-BK-Technical_Data.pdf: 'DAC IC – PCM5142, Burr Brown (192kHz/32-Bit)'; https://hifi.de/test/test-cd-player-denon-dcd-600ne-70949: Burr-Brown PCM5142 with programmable mini-DSP running AL32, NJM8068 output buffer",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://manuals.denon.com/DCD600NE/NA/en/OBAOSYqwgclbuv.php",
+    "https://www.denon.com/en-us/product/cd-players/dcd-600ne/137279.html",
+    "https://www.audioadvice.com/denon-dcd-600ne-cd-player-with-al32-processing",
+    "https://www.hbh-woolacotts.co.uk/rpfiles/DCD600NE-BK-Technical_Data.pdf",
+    "https://hifi.de/test/test-cd-player-denon-dcd-600ne-70949",
+    "https://manualmachine.com/denon/dcd600ne/7691204-user-manual"
+  ],
+  "notes": "CD-only player (no SACD, no USB, no digital inputs, no headphone jack; no coaxial output). Ports: outputs.0 fixed RCA, outputs.1 Toslink out (optical only – Denon page, Audio Advice, HBH tech data, hifi.de all agree). Rated (manuals.denon.com DCD600NE spec page): 2.0 V RMS, S/N 112 dB, DR 101 dB, THD 0.003%, FR 2 Hz–20 kHz, optical −15…−21 dBm, 12 W (denon.com US page says 13 W). Older sources (HBH tech data, manualmachine manual copy) list S/N 110 dB, DR 100 dB, THD 0.0030%. No bench measurement found: the HFN 'Denon DCD-600' lab report (hifinews.com/node/133800, 1.92 V/955 Ω) is for the 1987 DCD-600, NOT the NE – deliberately not used. NOT FOUND: output impedance, THD+N (only THD 0.003% rated). FOR THE CHECKER: 2.0 V is from the online manual only (load unstated); DR 101 vs 100 dB across sources; digital-out 44.1/16 derived from CD-only playback."
+}

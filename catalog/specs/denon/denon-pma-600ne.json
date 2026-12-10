@@ -1,0 +1,383 @@
+{
+  "id": "denon-pma-600ne",
+  "name": "PMA-600NE",
+  "category": "integrated",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 17000,
+          "inputSensitivityVrms": 0.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 17000,
+          "inputSensitivityVrms": 0.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 17000,
+          "inputSensitivityVrms": 0.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 17000,
+          "inputSensitivityVrms": 0.1
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": 32.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 45
+            },
+            {
+              "ohm": 4,
+              "watts": 70
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 45.6,
+          "inputSensitivityVrms": 0.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "TI PCM5141"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (CD); lower SOURCE DIRECT On value stored (worst case for the source), 40 kΩ with Source Direct off",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (CD); info sheet https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf also 'CD/Network/Aux/Recorder 100 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (NETWORK); lower SOURCE DIRECT On value stored (worst case for the source), 40 kΩ with Source Direct off",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (NETWORK); info sheet https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf also 'CD/Network/Aux/Recorder 100 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (AUX); lower SOURCE DIRECT On value stored (worst case for the source), 40 kΩ with Source Direct off",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (AUX); info sheet https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf also 'CD/Network/Aux/Recorder 100 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (RECORDER); lower SOURCE DIRECT On value stored (worst case for the source), 40 kΩ with Source Direct off",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php (also https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php): 'CD, NETWORK, AUX, RECORDER: 100 mV / 40 kΩ (SOURCE DIRECT Off), 100 mV / 17 kΩ (SOURCE DIRECT On)' (RECORDER); info sheet https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf also 'CD/Network/Aux/Recorder 100 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php: 'PHONO (MM)'; https://www.denon.com/en-us/product/hifi/pma-600ne/137281.html: 'Phono Input: MM / MC Yes / No'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php: 'PHONO (MM): 2.5 mV / 47 kΩ'; https://www.denon.com/en-us/product/hifi/pma-600ne/137281.html 'MM 2.5 mV / 47 kohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: phono MM sensitivity 2.5 mV vs line sensitivity 100 mV (https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php) → 20·log10(100/2.5) = 32.0 dB (phono stage gain relative to line level)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php: Coaxial/Optical 'Linear PCM (2-channel)', '32/44.1/48/88.2/96/176.4/192 kHz', '16/24 bits'; counts 1× coaxial, 2× optical per https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf and https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php: rated output 2-ch driving (CD → SP OUT) '45 W + 45 W (8 Ω, 20 Hz–20 kHz, THD 0.07 %)', '70 W + 70 W (4 Ω, 1 kHz, THD 0.7 %)'; same on https://www.denon.com/en-us/product/hifi/pma-600ne/137281.html and https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php: speaker output terminals '4 – 16 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from rated 45 W/8 Ω and 100 mV line sensitivity (https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php): √(45×8) = 18.97 V / 0.1 V → 20·log10(189.7) = 45.6 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php: CD/NETWORK/AUX/RECORDER '100 mV' for rated output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.denon.com/en-us/product/hifi/pma-600ne/137281.html: 'DAC chip PCM5141'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYxljoeltq.php",
+    "https://manuals.denon.com/PMA600NE/NA/en/OBAOSYxljoeltq.php",
+    "https://manuals.denon.com/PMA600NE/EU/en/BONDSYegqpdcts.php",
+    "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYecuyrqrs.php",
+    "https://manuals.denon.com/PMA600NE/EU/en/OBAOSYkhuderox.php",
+    "https://www.denon.com/en-us/product/hifi/pma-600ne/137281.html",
+    "https://cdn.shopify.com/s/files/1/0631/5668/2965/files/pma-600ne-info-sheet-en.pdf",
+    "https://www.bhphotovideo.com/c/product/1521880-REG/denon_pma_600ne_integrated_amplifier.html",
+    "https://www.audioholics.com/amplifier-reviews/denon-pma-600ne-dcd-600ne"
+  ],
+  "notes": "Entry Class AB integrated (Advanced High Current), 45 W/8 Ω, MM phono, 192/24 DAC, Bluetooth (SBC/AAC). Ports (manual rear/front panel pages, info sheet, B&H): inputs.0–3 RCA CD, NETWORK, AUX, RECORDER; inputs.4 MM phono (no MC); inputs.5 coax; inputs.6–7 optical 1/2 (PCM 32–192 kHz, 16/24 bit, no DSD); Bluetooth 5.1 not modelled. Outputs: outputs.0 one pair of speaker terminals (4–16 Ω), outputs.1 RCA RECORDER (AUDIO) OUT (fixed, no data), outputs.2 mono RCA PRE OUT (SUBWOOFER) – manual '1 V / 100 Hz (input 100 mV, volume max)' is a level, not a max output, so null; outputs.3 6.35 mm PHONES jack (B&H) – no headphone data published. Line Zin depends on SOURCE DIRECT: 40 kΩ off / 17 kΩ on – 17 kΩ stored. Rated only – no bench measurements found (Audioholics piece is a preview with maker specs; no ASR/Stereophile/HFN/SoundStage report; audio.com.pl lab PDF blocked to fetch). Damping factor not published → speaker Zout null. Other rated: THD 0.01 % (rated −3 dB, 8 Ω, 1 kHz), RIAA ±0.5 dB, phono max input 70 mV, S/N 84 dB phono / 105 dB line (A), FR 5 Hz–100 kHz (0/−3 dB), power consumption 190 W. DISCREPANCIES for checker: denon.com US page lists 'High level 110 mV / 30 kohms' and THD 0.02 % vs manual 100 mV / 40 k (17 k) and 0.01 %; manual (two regions) used. Audioholics prints THD '.01%'. B&H says '2x binding post pair' (= L+R pair; manual lists no A/B)."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sony-ier-m9",
+  "name": "IER-M9",
+  "category": "headphone",
+  "manufacturer": "Sony",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 20,
+          "sensitivity": {
+            "value": 103,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)'); https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications ('103dB / mW'); https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications ('103dB / mW')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications",
+    "https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications"
+  ],
+  "notes": "5-BA in-ear monitor (2018). Two detachable cables: 3.5 mm stereo mini plug and 4.4 mm balanced standard plug – modelled as one unbalanced TRS headphone_load (4.4 mm not in connector enum). Rated 20 Ω @1 kHz, 103 dB/mW (≈120 dB/V). Multi-BA IEM: impedance likely varies with frequency (no bench impedance curve found) – Zout of the source matters. sony.ca spec page did not load (redirected to homepage). Rated only."
+}

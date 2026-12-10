@@ -1,0 +1,293 @@
+{
+  "id": "holo-audio-red",
+  "name": "Red",
+  "category": "source",
+  "manufacturer": "Holo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 1536,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 45.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' (bit depth not stated per interface; https://rapalloav.co.nz/?p=264463 says '16-24bit 44.1-768kHz' – conflict, 32 kept from audiophonics/elise '32bit 768kHz' https://eliseaudio.com/en-us/products/holo-audio-red)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'I²S: PCM 44.1K-768K DSD 64-512X Native / DSD64-256X DOP' (HDMI I2S, Holo pinout, DIP-switch configurable); https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: I2S 'up to 768khz PCM and DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'I²S: PCM 44.1K-768K DSD 64-512X Native / DSD64-256X DOP' (HDMI I2S, Holo pinout, DIP-switch configurable); https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: I2S 'up to 768khz PCM and DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'I²S: PCM 44.1K-768K DSD 64-512X Native / DSD64-256X DOP' (HDMI I2S, Holo pinout, DIP-switch configurable); https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: I2S 'up to 768khz PCM and DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' – no per-output bit depth published (https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en none; https://rapalloav.co.nz/?p=264463 says 16-24bit)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'USB: PCM 1.536Mhz / DSD1024'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: USB out 'up to 1.536Mhz PCM and DSD1024' (USB out reclocked by the RED's clock, clean 5 V supply)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'USB: PCM 1.536Mhz / DSD1024'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: USB out 'up to 1.536Mhz PCM and DSD1024' (USB out reclocked by the RED's clock, clean 5 V supply)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'USB: PCM 1.536Mhz / DSD1024'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: USB out 'up to 1.536Mhz PCM and DSD1024' (USB out reclocked by the RED's clock, clean 5 V supply)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' – no per-output bit depth published for USB out",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax BNC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax BNC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax BNC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (coax BNC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (AES/EBU XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (AES/EBU XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (AES/EBU XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (AES/EBU XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.formats": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.dsdMaxRateMhz": {
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'COAX, OPT, AES: PCM 44.1-192K 24bit DSD 64 DOP'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: S/PDIF 'limited to 192khz' (coax measured) (Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en",
+    "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html",
+    "https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/",
+    "https://rapalloav.co.nz/?p=264463",
+    "https://eliseaudio.com/en-us/products/holo-audio-red"
+  ],
+  "notes": "Holo Audio Red network streamer / DDC (Raspberry Pi CM4 core, linear PSU, RED OS), no DAC and no analogue output. Ports: inputs.0 USB-B (USB-to-digital DDC mode); Ethernet and microSD not modelled. outputs.0 I2S over HDMI (Holo pinout, DIP switches), outputs.1 USB-A audio out, outputs.2 coax RCA, outputs.3 coax BNC, outputs.4 AES/EBU XLR, outputs.5 Toslink. Rates per magnahifi spec table (I2S 768 kHz + DSD512 native/DSD256 DoP; USB out 1536 kHz + DSD1024; coax/opt/AES 192 kHz/24-bit + DSD64 DoP), corroborated by GoldenSound. DSD1024 on USB out was a later firmware addition (rapalloav: 'future release will support up to DSD1024 / 1.5Mhz'; retailer pages contradict themselves DSD512 vs 1024) – checker verify. Bit depth for I2S/USB/USB-in = 32 from device-wide '32bit 768kHz' (audiophonics, elise); rapalloav lists 16-24bit – verify. GoldenSound APx555 bench (2023): coax jitter 'the best of any device I've tested' at 44.1/48 kHz, but no ps figure published, so intrinsicJitterPs not filled; clock accuracy unpublished. magnahifi mentions USB 'full isolation' without saying which port – galvanicIsolation not set. kitsunehifi.com product page not fetchable (provenance block)."
+}

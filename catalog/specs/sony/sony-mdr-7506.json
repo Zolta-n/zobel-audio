@@ -1,0 +1,46 @@
+{
+  "id": "sony-mdr-7506",
+  "name": "MDR-7506",
+  "category": "headphone",
+  "manufacturer": "Sony",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 63,
+          "sensitivity": {
+            "value": 111.8,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://pro.sony/ue_US/pdf/mdr-7506 and https://pro.sony/en_NA/pdf/mdr-7506 ('Impedance 63 Ohms'). CONFLICT: Sony AU/TW spec pages https://www.sony.com.au/electronics/headband-headphones/mdr-7506/specifications, https://www.sony.com.tw/en/electronics/headband-headphones/mdr-7506/specifications say '24 ohm (1KHz)'; RAA bench measured 75.1/75.3 Ω @1 kHz (https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506.php) and 46.6/46.9 Ω @1 kHz on a second sample (https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506n.php). US pro spec kept as rated – no single measured value can be chosen",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506.php: 111.0 / 112.5 dB/V SPL @1 kHz (L/R; 111.8 = L/R mean), avg 100 Hz–10 kHz 113.3/115.5 dB/V, 102.5/104.7 dB/mW. Second sample https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506n.php: 112.8 / 114.8 dB/V @1 kHz, 103.1/103.7 dB/mW avg. Rated 106 dB/mW (https://www.sony.com.au/electronics/headband-headphones/mdr-7506/specifications, https://www.sony.com.tw/en/electronics/headband-headphones/mdr-7506/specifications; https://pro.sony/ue_US/pdf/mdr-7506 prints '106 dB/W/m', evidently dB/mW) – ≈118 dB/V at 63 Ω, i.e. ~6 dB above the bench @1 kHz",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://pro.sony/ue_US/pdf/mdr-7506",
+    "https://pro.sony/en_NA/pdf/mdr-7506",
+    "https://www.sony.com.au/electronics/headband-headphones/mdr-7506/specifications",
+    "https://www.sony.com.tw/en/electronics/headband-headphones/mdr-7506/specifications",
+    "https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506.php",
+    "https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-7506n.php"
+  ],
+  "notes": "Closed-back studio headphone, fixed coiled cable, 3.5 mm plug + 6.3 mm adapter → unbalanced TRS. Rated (pro.sony US): 63 Ω, sensitivity '106 dB/W/m' (Sony AU/TW: 106 dB/mW), 1,000 mW power handling, 10 Hz–20 kHz. IMPEDANCE CONFLICT for checker: Sony AU/TW spec pages state 24 Ω (1 kHz); RAA measured two samples at 75 Ω and 47 Ω @1 kHz – 63 Ω (US pro spec) kept as rated/verify. Sensitivity stored as RAA measured dB/V @1 kHz (sample 1 L/R mean 111.8; sample 2 ≈113.8) because it is independent of the impedance dispute; rated 106 dB/mW noted. Possible production/regional revisions – checker may need needs_review if not settleable. RAA also lists a 'Fake MDR-7506' report – not used."
+}

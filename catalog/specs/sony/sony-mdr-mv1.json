@@ -1,0 +1,45 @@
+{
+  "id": "sony-mdr-mv1",
+  "name": "MDR-MV1",
+  "category": "headphone",
+  "manufacturer": "Sony",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 24,
+          "sensitivity": {
+            "value": 100,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.sony.co.uk/headphones/products/mdr-mv1/spec ('24 ohms at 1 kHz'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-mv1.php measured 23.8 / 24.3 Ω @1 kHz (L/R)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://www.sony.co.uk/headphones/products/mdr-mv1/spec ('100 dB/mW'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-mv1.php: 117.1 / 117.3 dB/V @1 kHz ≈ 101 dB/mW at 24 Ω (avg 100 Hz–10 kHz 119.6/119.5 dB/V, 103.5 dB/mW) – agrees within ~1 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.sony.co.uk/headphones/products/mdr-mv1/spec",
+    "https://pro.sony/en_CA/pdf/mdr-mv1",
+    "https://reference-audio-analyzer.pro/en/report/hp/sony-mdr-mv1.php"
+  ],
+  "notes": "Open-back studio monitor (2023), detachable cable with 6.3 mm stereo phone plug + 3.5 mm mini-plug adapter → unbalanced TRS. Rated 24 Ω @1 kHz, 100 dB/mW, 5 Hz–80 kHz (IEC). RAA bench agrees (23.8/24.3 Ω; 117.2 dB/V @1 kHz ≈ 101 dB/mW). Unit is dB/mW (≈116.2 dB/V at 24 Ω). Max input not on sony.co.uk spec page."
+}
