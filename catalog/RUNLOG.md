@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-11 04:50 (Asia/Shanghai) – batch 59, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (denon-dp-400, dp-450usb, dp-500bt, dp-300f, dcd-3000ne, pma-3000ne, home-amp, ah-d9200, ah-d7200, ah-d5200; pro-ject-rpm-5-carbon, t1-evo, x1-b, x2-b, x8); needs_review: 0; skipped: 1 (denon-dp-3000ne, sold without cartridge – out of scope per runbook, owner can revert). Measured: RAA AH-D9200, HFN+RAA AH-D5200; rest rated. Denon queue done; Pro-Ject continues at pro-ject-debut-evo-2 (759 todo rows left).
+- For the checker / owner: DP-500BT/DP-300F cartridge inclusion confirmed from manual box contents; DP-300F stylus CN-6518 vs DSN-85; DCD-3000NE DR = rated SACD 115 dB, ES9018K2M ×4 vs ×2, no bench report yet; PMA-3000NE line in 150 mV/15 kΩ (manual) vs 135 mV/19 kΩ (page), no DF → Zout null, HFN lab report unreachable; Home Amp scope ("Home" range) still open; AH-D7200 rated 105 dB/mW vs NRC ≈99.7 (verify); AH-D9200 RAA "user-report" page measured by RAA founder; Pro-Ject capacitance stored as range midpoint (derived/verify, as ELAC) vs Technics lower bound; X1 B/X2 B mini-XLR stored as xlr/balanced; Quintet Red load ">20 Ω" stored as 20 Ω.
+- Checked: 15 (batch-57 AKG K812, K361, K240 STUDIO, K701, K612 PRO, K872, K271 MKII, K240 MKII, K553 MKII, K92; Holo Spring 3, Spring 3 preamp, May, Serene, Bliss): 14 checked, 1 needs_review (K812 rated 110 dB/V vs InnerFidelity ≈104.4, no 1 kHz bench). Fix: K701 sensitivity 105 rated → 100.6 dB/V (RAA 1 kHz). verify → filled on K240 STUDIO, K612 PRO, K271 MKII, May RCA Zout, Serene sensitivity; Holo AES/EBU inputs flagged balanced. Remaining unchecked: holo-audio-cyan-2 and batch 58/59.
+- Owner ideas: add a mini-XLR connector type; one capacitance-range convention (midpoint vs lower bound); measured-wins threshold (K701 4.4 dB fixed vs K712 PRO/K240 MKII within 1 dB kept); AES/EBU balanced flag inconsistent in 9 records (NAD M32/M33 v2, Topping D70 Pro/D90 III/D900, Holo); May measured Zout exactly half of ratings on both outputs; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). hifinews.com PMA-3000NE pages, audio.com.pl PDFs, NRC AH-D7200, Home Amp optical spec page, kitsunehifi pages, pro-jectusa X8 PDF unreachable.
+- Validator: 0 errors, 211 warnings (867 files; new: Denon turntable EQ-on line out 0.15 V/35.6 dB as TT-S303, PMA-3000NE 44.5 dB and Home Amp 43.0 dB gain – expected).
+
 ## 2026-12-11 00:47 (Asia/Shanghai) – batch 58, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (holo-audio-red; sony-mdr-7506, mdr-mv1, ier-z1r, mdr-m1, ier-m500, mdr-cd900st, ier-m9; denon-pma-600ne, pma-900hne, pma-1700ne, dcd-1700ne, dcd-600ne, dcd-900ne, dnp-2000ne); needs_review: 0. Measured: RAA MDR-7506 (sensitivity), SoundStage!/HFN PMA-1700NE, HFN DCD-1700NE/DNP-2000NE; rest rated. Holo and Sony queues done; Denon continues at denon-dp-3000ne (775 todo rows left).
