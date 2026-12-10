@@ -100,7 +100,7 @@
       {
         "domain": "digital",
         "connector": "aes",
-        "balanced": false,
+        "balanced": true,
         "specs": {
           "kind": "digital_in",
           "formats": [
@@ -321,7 +321,7 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.stereophile.com/content/holoaudio-may-level-3-da-processor-measurements ('The balanced output impedance was a low 27.5 ohms at all audio frequencies'); rated 54 Ω XLR in https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html – measured kept",
+      "source": "https://www.stereophile.com/content/holoaudio-may-level-3-da-processor-measurements ('The balanced output impedance was a low 27.5 ohms at all audio frequencies'); rated 54 Ω XLR in https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html – measured kept; rated 54 Ω XLR also in https://magnahifi.com/holo-audio-may-dac-level-2-r2r-dsd1024/",
       "confidence": "measured",
       "status": "filled"
     },
@@ -332,9 +332,9 @@
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "derived: https://www.stereophile.com/content/holoaudio-may-level-3-da-processor-measurements states 'the unbalanced output impedance was half that magnitude' of the 27.5 Ω balanced value → 27.5/2 = 13.75 Ω; rated 27 Ω RCA in https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html",
+      "source": "derived: https://www.stereophile.com/content/holoaudio-may-level-3-da-processor-measurements states 'the unbalanced output impedance was half that magnitude' of the 27.5 Ω balanced value → 27.5/2 = 13.75 Ω; rated 27 Ω RCA in https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html; rated 27 Ω RCA also in https://magnahifi.com/holo-audio-may-dac-level-2-r2r-dsd1024/",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.1.maxOutputVrms": {
       "source": "https://www.stereophile.com/content/holoaudio-may-level-3-da-processor-measurements ('2.9V from the unbalanced outputs'); rated 2.9 Vrms @ PCM 48K NOS in https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html",
@@ -343,14 +343,16 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html ('Dynamic range: 130dB @ PCM 48K NOS', 115 dB DSD128)",
+      "source": "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html ('Dynamic range: 130dB @ PCM 48K NOS', 115 dB DSD128); same in https://magnahifi.com/holo-audio-may-dac-level-2-r2r-dsd1024/ (THD+N 0.00017% @1K (-115dB), DNR 130dB, PCM 48K NOS)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html ('THD+N: 0.00017% @ PCM 48K NOS, 1K (-115dB)'; 0.00025% DSD128)",
+      "source": "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html ('THD+N: 0.00017% @ PCM 48K NOS, 1K (-115dB)'; 0.00025% DSD128); same in https://magnahifi.com/holo-audio-may-dac-level-2-r2r-dsd1024/ (THD+N 0.00017% @1K (-115dB), DNR 130dB, PCM 48K NOS)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [],
@@ -359,7 +361,8 @@
     "https://stereophile.com/content/holoaudio-may-level-3-da-processor-specifications",
     "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-may-level-2-balanced-r2r-dac-and-independent-power-supply-32bit-1536khz-dsd1024-p-15777.html",
     "https://chameleon-audio.com/?p=4051",
-    "https://stereophile.com/content/holoaudio-may-level-3-da-processor"
+    "https://stereophile.com/content/holoaudio-may-level-3-da-processor",
+    "https://magnahifi.com/holo-audio-may-dac-level-2-r2r-dsd1024/"
   ],
-  "notes": "Two-chassis dual-mono balanced R2R DAC (separate PSU), NOS/OS selectable. Inputs: USB-B, 2× I2S (HDMI-style), coax RCA + coax BNC, Toslink, AES/EBU. Measured (Stereophile, May 'Level 3' review sample with 'UAC2.0 Gen2 Enhanced' USB – pre-KTE naming, same DAC design): max out 5.8 V bal / 2.9 V SE (OS/DSD mode −6 dB), balanced Zout 27.5 Ω (rated 54 Ω – measured kept), SE Zout 'half that' (13.75 Ω derived; rated 27 Ω), USB async, resolution >22 bits, H2/H3 −120 dB at 50 Hz 0 dBFS, IMD −114 dB; Stereophile gave no THD+N or dynamic-range number, so dac fields are Audiophonics-published rated values (THD+N 0.00017%/−115 dB, DNR 130 dB PCM NOS). Variants L1 / L2 / KTE share one published spec (differences: caps, USB module std vs Titanis 2.0, wiring, hand-selected modules on KTE 'higher dynamic range' unquantified) → single record. Chameleon quotes noise floor '< −140 dB' (unspecified, not stored). Kitsune product page could not be fetched this run. Checker: confirm rated figures on holoaudio.com/Kitsune; check whether the 54 Ω rated XLR Zout vs 27.5 Ω measured is a per-leg vs total convention."
+  "notes": "Two-chassis dual-mono balanced R2R DAC (separate PSU), NOS/OS selectable. Inputs: USB-B, 2× I2S (HDMI-style), coax RCA + coax BNC, Toslink, AES/EBU. Measured (Stereophile, May 'Level 3' review sample with 'UAC2.0 Gen2 Enhanced' USB – pre-KTE naming, same DAC design): max out 5.8 V bal / 2.9 V SE (OS/DSD mode −6 dB), balanced Zout 27.5 Ω (rated 54 Ω – measured kept), SE Zout 'half that' (13.75 Ω derived; rated 27 Ω), USB async, resolution >22 bits, H2/H3 −120 dB at 50 Hz 0 dBFS, IMD −114 dB; Stereophile gave no THD+N or dynamic-range number, so dac fields are Audiophonics-published rated values (THD+N 0.00017%/−115 dB, DNR 130 dB PCM NOS). Variants L1 / L2 / KTE share one published spec (differences: caps, USB module std vs Titanis 2.0, wiring, hand-selected modules on KTE 'higher dynamic range' unquantified) → single record. Chameleon quotes noise floor '< −140 dB' (unspecified, not stored). Kitsune product page could not be fetched this run. Checker: confirm rated figures on holoaudio.com/Kitsune; check whether the 54 Ω rated XLR Zout vs 27.5 Ω measured is a per-leg vs total convention. Check 2026-12-11: Stereophile text re-read (5.8 V bal / 2.9 V SE max out, 'balanced output impedance was a low 27.5 ohms at all audio frequencies', 'unbalanced … half that magnitude, as expected', USB async, 44.1–1536 kHz USB, ≤192 kHz S/PDIF/AES/Toslink); Audiophonics and Magna HiFi both rate XLR 54 Ω / RCA 27 Ω, 0.00017%, 130 dB. Measured bal and SE are both exactly half the rated values, so the gap is a uniform factor of 2 rather than a per-leg vs total mix-up on the XLR only; measured kept per runbook, RCA 13.75 Ω derived from Stereophile's stated ratio → status filled. AES/EBU input flagged balanced (AES3 is a balanced 110 Ω XLR interface)."
 }

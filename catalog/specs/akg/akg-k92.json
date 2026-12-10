@@ -23,13 +23,13 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Rated impedance (Ω) 32'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('Input impedance 32 ohms')",
+      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Rated impedance (Ω) 32'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('Input impedance 32 ohms'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k92.php measured 31.7 / 32.7 Ω (L/R) @1 kHz (band avg 40 Hz–15 kHz 32.2 / 33.2 Ω)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivity": {
-      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Sensitivity (dB SPL/V @ 1 kHz) 113'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('113 dBspl/V')",
+      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Sensitivity (dB SPL/V @ 1 kHz) 113'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('113 dBspl/V'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k92.php measured 114.8 / 111.6 dB/V SPL (L/R) @1 kHz, mean 113.2 dB/V (avg 100 Hz–10 kHz 117.1 / 115.4 dB/V, 102.1 / 100.6 dB/mW)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -38,7 +38,8 @@
   "missing_fields": [],
   "sources": [
     "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html",
-    "https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf"
+    "https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf",
+    "https://reference-audio-analyzer.pro/en/report/hp/akg-k92.php"
   ],
-  "notes": "Closed-back, 40 mm driver, fixed 3 m cable with 3.5 mm plug + 6.3 mm adapter → unbalanced TRS. Rated 32 Ω, 113 dB SPL/V @1 kHz, 200 mW max input, 16 Hz–22 kHz. RAA lists a K92 report (reference-audio-analyzer.pro/en/report/hp/akg-k92.php) but it could not be fetched this run – checker should compare measured values."
+  "notes": "Closed-back, 40 mm driver, fixed 3 m cable with 3.5 mm plug + 6.3 mm adapter → unbalanced TRS. Rated 32 Ω, 113 dB SPL/V @1 kHz, 200 mW max input, 16 Hz–22 kHz. Check 2026-12-11: Harman page (32 Ω, 113 dB SPL/V @1 kHz, 200 mW, 3 m) and Full Compass datasheet ('113 dBspl/V', '32 ohms') re-confirmed; RAA K92 report now reached: 31.7/32.7 Ω and 114.8/111.6 dB/V SPL @1 kHz (mean 113.2) – agrees with rating within 0.2 dB / 0.3 Ω, rated kept (as K712 PRO); unit dB/V correct (RAA band avg ≈101 dB/mW)."
 }

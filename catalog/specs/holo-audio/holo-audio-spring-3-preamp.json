@@ -84,7 +84,7 @@
       {
         "domain": "digital",
         "connector": "aes",
-        "balanced": false,
+        "balanced": true,
         "specs": {
           "kind": "digital_in",
           "formats": [
@@ -274,13 +274,13 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://kitsunehifi.com/products/holo-audio-spring-3-dac-copy (preamp module outputs PCM: 11.6 Vrms XLR, 5.8 Vrms RCA; DSD128 5.8/2.9); same in https://chameleon-audio.com/holo-audio-spring-3-dac-kte-l2-l1/",
+      "source": "https://kitsunehifi.com/products/holo-audio-spring-3-dac-copy (preamp module outputs PCM: 11.6 Vrms XLR, 5.8 Vrms RCA; DSD128 5.8/2.9); same in https://chameleon-audio.com/holo-audio-spring-3-dac-kte-l2-l1/; re-checked 2026-12-11 in https://chameleon-audio.com/?p=4106 and https://eliseaudio.com/products/holo-audio-spring",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://kitsunehifi.com/products/holo-audio-spring-3-dac-copy (preamp module outputs PCM: 5.8 Vrms RCA); same in https://chameleon-audio.com/holo-audio-spring-3-dac-kte-l2-l1/",
+      "source": "https://kitsunehifi.com/products/holo-audio-spring-3-dac-copy (preamp module outputs PCM: 5.8 Vrms RCA); same in https://chameleon-audio.com/holo-audio-spring-3-dac-kte-l2-l1/; re-checked 2026-12-11 in https://chameleon-audio.com/?p=4106 and https://eliseaudio.com/products/holo-audio-spring",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -301,7 +301,9 @@
   "sources": [
     "https://kitsunehifi.com/products/holo-audio-spring-3-dac-copy",
     "https://chameleon-audio.com/holo-audio-spring-3-dac-kte-l2-l1/",
-    "https://www.audiophonics.fr/en/hifi-devices/holo-audio-spring-3-level-2-balanced-r2r-dac-32bit-1536khz-dsd1024-p-15776.html"
+    "https://www.audiophonics.fr/en/hifi-devices/holo-audio-spring-3-level-2-balanced-r2r-dac-32bit-1536khz-dsd1024-p-15776.html",
+    "https://chameleon-audio.com/?p=4106",
+    "https://eliseaudio.com/products/holo-audio-spring"
   ],
-  "notes": "Balanced R2R DAC, NOS/OS selectable. Inputs: USB-B, I2S (HDMI-style, configurable pinout), coax RCA (COAXIAL1) + coax BNC (COAXIAL2), Toslink, AES/EBU – all rated, no bench measurement of the Spring 3 found (Stereophile's 'Spring KTE Level 3' measurements are the earlier Spring 2 generation – not used). Variants Level 1 / Level 2 / KTE share one published spec table (KTE: hand-selected DAC modules, flat-wire transformer, silver wiring, Titanis 2.0 USB – no separate figures), so one record per preamp option. DSD1024/PCM 1.536 MHz need the right USB firmware per Kitsune. Rated output levels are at PCM 48K NOS; DSD128 output is 6 dB lower. This record = factory-installed optional preamp module (fully balanced discrete, 84 × 1 dB steps, digital-input only – no analogue inputs): max output doubles to 11.6 Vrms XLR / 5.8 Vrms RCA (PCM). Output impedance with the module fitted is not published → null. DAC THD+N/DNR published only for the base model (Kitsune ties '>128 dB' to the non-preamp model) → not stored here; chipset only. Checker: find preamp-module Zout."
+  "notes": "Balanced R2R DAC, NOS/OS selectable. Inputs: USB-B, I2S (HDMI-style, configurable pinout), coax RCA (COAXIAL1) + coax BNC (COAXIAL2), Toslink, AES/EBU – all rated, no bench measurement of the Spring 3 found (Stereophile's 'Spring KTE Level 3' measurements are the earlier Spring 2 generation – not used). Variants Level 1 / Level 2 / KTE share one published spec table (KTE: hand-selected DAC modules, flat-wire transformer, silver wiring, Titanis 2.0 USB – no separate figures), so one record per preamp option. DSD1024/PCM 1.536 MHz need the right USB firmware per Kitsune. Rated output levels are at PCM 48K NOS; DSD128 output is 6 dB lower. This record = factory-installed optional preamp module (fully balanced discrete, 84 × 1 dB steps, digital-input only – no analogue inputs): max output doubles to 11.6 Vrms XLR / 5.8 Vrms RCA (PCM). Output impedance with the module fitted is not published → null. DAC THD+N/DNR published only for the base model (Kitsune ties '>128 dB' to the non-preamp model) → not stored here; chipset only. Checker: find preamp-module Zout. Check 2026-12-11: input rates/bit depths, 11.6/5.8 Vrms (PCM) and 5.8/2.9 Vrms (DSD128) preamp-module outputs and 84 × 1 dB steps confirmed on Chameleon (?p=4106) and Elise Audio; neither gives a separate Zout for the module (Elise lists 27/54 Ω in the same block as the preamp voltages but without attribution) → Zout stays null; AES/EBU input flagged balanced (AES3 is a balanced 110 Ω XLR interface); kitsunehifi page not reachable (fetch blocked)."
 }

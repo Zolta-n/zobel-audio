@@ -13,7 +13,7 @@
           "kind": "headphone_load",
           "nominalImpedanceOhm": 62,
           "sensitivity": {
-            "value": 105,
+            "value": 100.6,
             "unit": "dB/V"
           }
         }
@@ -23,16 +23,15 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://support.harmanaudio.com/au/en/headphones/headphones-professional/headphones-professional-headphones/K701.html ('Rated impedance 62Ω'); AKG spec sheet https://im.static-thomann.de/pics/atg/atgdata/document/specs/specification_sheet_-_k_701__english_eu_.pdf ('Input impedance: 62 Ohms'); Stereophile https://stereophile.com/content/akg-acoustics-k-701-headphones-measurements measured 60–65 Ω across most of the audioband",
+      "source": "https://support.harmanaudio.com/au/en/headphones/headphones-professional/headphones-professional-headphones/K701.html ('Rated impedance 62Ω'); AKG spec sheet https://im.static-thomann.de/pics/atg/atgdata/document/specs/specification_sheet_-_k_701__english_eu_.pdf ('Input impedance: 62 Ohms'); Stereophile https://stereophile.com/content/akg-acoustics-k-701-headphones-measurements measured 60–65 Ω across most of the audioband; RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k-701.php 'Resistance at 1 kHz 62.5 62.1 ohm' (avg 66.1 Ω 40 Hz–15 kHz)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivity": {
-      "source": "https://support.harmanaudio.com/au/en/headphones/headphones-professional/headphones-professional-headphones/K701.html ('105 dB SPL/V @ 1 kHz'); AKG spec sheet https://im.static-thomann.de/pics/atg/atgdata/document/specs/specification_sheet_-_k_701__english_eu_.pdf ('Sensitivity: 105dB SPL/V'). SoundStage! https://soundstagenetwork.com/measurements/headphones/akg_k701: 0.231 Vrms for 90 dB SPL (≈102.7 dB/V, not a 1 kHz figure)",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/akg-k-701.php: 'Sensitivity at 1 kHz 101.0 100.1 dB/V SPL' (L/R) → mean 100.6 dB/V stored (band avg 100 Hz–10 kHz 103.2/101.5 dB/V, 91.5/89.7 dB/mW not used). Rated 105 dB SPL/V @1 kHz (https://support.harmanaudio.com/au/en/headphones/headphones-professional/headphones-professional-headphones/K701.html; AKG spec sheet https://im.static-thomann.de/pics/atg/atgdata/document/specs/specification_sheet_-_k_701__english_eu_.pdf 'Sensitivity: 105dB SPL/V'). SoundStage! https://soundstagenetwork.com/measurements/headphones/akg_k701: 0.231 Vrms for 90 dB SPL (≈102.7 dB/V = 90 − 20·log10(0.231), not a 1 kHz figure) also below rated",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [],
@@ -40,7 +39,8 @@
     "https://support.harmanaudio.com/au/en/headphones/headphones-professional/headphones-professional-headphones/K701.html",
     "https://im.static-thomann.de/pics/atg/atgdata/document/specs/specification_sheet_-_k_701__english_eu_.pdf",
     "https://stereophile.com/content/akg-acoustics-k-701-headphones-measurements",
-    "https://soundstagenetwork.com/measurements/headphones/akg_k701"
+    "https://soundstagenetwork.com/measurements/headphones/akg_k701",
+    "https://reference-audio-analyzer.pro/en/report/hp/akg-k-701.php"
   ],
-  "notes": "Open-back reference, detachable mini-XLR cable (3 m OFC) with 3.5 mm plug + 6.3 mm screw adapter → unbalanced TRS. Rated 62 Ω, 105 dB SPL/V @1 kHz, 200 mW max input, 10 Hz–39.8 kHz. Stereophile impedance 60–65 Ω agrees; SoundStage 0.231 V for 90 dB SPL ≈102.7 dB/V (within ~2 dB, different method). Electrically same as K712 PRO rating."
+  "notes": "Open-back reference, detachable mini-XLR cable (3 m OFC) with 3.5 mm plug + 6.3 mm screw adapter → unbalanced TRS. Rated 62 Ω, 105 dB SPL/V @1 kHz, 200 mW max input, 10 Hz–39.8 kHz. Stereophile impedance 60–65 Ω agrees; SoundStage 0.231 V for 90 dB SPL ≈102.7 dB/V (within ~2 dB, different method). Electrically same as K712 PRO rating. Check 2026-12-11: sensitivity 105 → 100.6 dB/V. RAA bench (not cited at collection) measured 101.0/100.1 dB/V SPL @1 kHz, 4.4 dB below the 105 dB SPL/V rating; SoundStage! ≈102.7 dB/V also below rated, so measured stored per house rule (calibrated 1 kHz bench preferred, as K240 STUDIO/K612 PRO). Rated 62 Ω re-confirmed by RAA 62.5/62.1 Ω @1 kHz and Stereophile 60–65 Ω; Harman page and AKG sheet re-confirmed. Units dB/V and Ω correct."
 }
