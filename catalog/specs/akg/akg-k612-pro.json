@@ -1,0 +1,44 @@
+{
+  "id": "akg-k612-pro",
+  "name": "K612 PRO",
+  "category": "headphone",
+  "manufacturer": "AKG",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 120,
+          "sensitivity": {
+            "value": 98.9,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K612PRO.html ('Rated impedance (Ω) 120'); AKG manual https://www.manualslib.com/manual/1176435/Akg-K612pro.html ('120 ohms'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k-612-pro.php measured 121.9 / 121.6 Ω (L/R) @1 kHz (avg 136.4/136.5 Ω 40 Hz–15 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k-612-pro.php: 98.2 / 99.6 dB/V SPL (L/R) @1 kHz → mean 98.9 dB/V stored (100.3/101.5 dB/V and 91.7/92.9 dB/mW avg 100 Hz–10 kHz). Rated 101 dB SPL/V @1 kHz (https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K612PRO.html; manual https://www.manualslib.com/manual/1176435/Akg-K612pro.html '101 dB/V')",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K612PRO.html",
+    "https://www.manualslib.com/manual/1176435/Akg-K612pro.html",
+    "https://reference-audio-analyzer.pro/en/report/hp/akg-k-612-pro.php"
+  ],
+  "notes": "Open-back reference, detachable mini-XLR cable with 3.5 mm plug + 6.3 mm screw adapter → unbalanced TRS. Rated 120 Ω, 101 dB SPL/V @1 kHz, 200 mW max input, 12 Hz–39.5 kHz. RAA measured ~2 dB below rated (98.2/99.6 dB/V @1 kHz); mean stored. Impedance 121.8 Ω measured agrees with rated. Unit dB/V (RAA ≈92 dB/mW avg)."
+}

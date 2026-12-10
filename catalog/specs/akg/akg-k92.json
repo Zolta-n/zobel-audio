@@ -1,0 +1,44 @@
+{
+  "id": "akg-k92",
+  "name": "K92",
+  "category": "headphone",
+  "manufacturer": "AKG",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 32,
+          "sensitivity": {
+            "value": 113,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Rated impedance (Ω) 32'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('Input impedance 32 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html ('Sensitivity (dB SPL/V @ 1 kHz) 113'); AKG datasheet https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf ('113 dBspl/V')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.harmanaudio.com/headphones/headphones-professional/headphones-professional-headphones/K92.html",
+    "https://www.fullcompass.com/common/files/25764-K92Datasheet.pdf"
+  ],
+  "notes": "Closed-back, 40 mm driver, fixed 3 m cable with 3.5 mm plug + 6.3 mm adapter → unbalanced TRS. Rated 32 Ω, 113 dB SPL/V @1 kHz, 200 mW max input, 16 Hz–22 kHz. RAA lists a K92 report (reference-audio-analyzer.pro/en/report/hp/akg-k92.php) but it could not be fetched this run – checker should compare measured values."
+}

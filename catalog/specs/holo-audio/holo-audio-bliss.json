@@ -1,0 +1,287 @@
+{
+  "id": "holo-audio-bliss",
+  "name": "Bliss",
+  "category": "headphone_amp",
+  "manufacturer": "Holo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12400,
+          "inputSensitivityVrms": 5.02,
+          "maxInputVrms": 16.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12400,
+          "inputSensitivityVrms": 5.02,
+          "maxInputVrms": 16.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 6200,
+          "inputSensitivityVrms": 2.51,
+          "maxInputVrms": 8.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "outputImpedanceOhm": 0.02,
+          "kind": "headphone_out",
+          "maxVrms": 19.6,
+          "maxCurrentMa": 612.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 12000
+            }
+          ],
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "outputImpedanceOhm": 2,
+          "kind": "headphone_out",
+          "maxVrms": 19.6,
+          "maxCurrentMa": 612.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 12000
+            }
+          ],
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 9.8,
+          "maxCurrentMa": 306.2,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 3000
+            }
+          ],
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 40,
+          "maxOutputVrms": 20,
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": 10,
+          "gainDb": 12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('2x balanced stereo XLR (16.8Vrms max, 12.4kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('2x balanced stereo XLR (16.8Vrms max, 12.4kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: XLR pre-out max 20 Vrms (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf) / max gain +12 dB ('-72dB through +12dB', https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf; GoldenSound display range +12…−72 dB https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/) = 20/3.981 = 5.02 Vrms",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('2x balanced stereo XLR (16.8Vrms max, 12.4kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('2x balanced stereo XLR (16.8Vrms max, 12.4kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: XLR pre-out max 20 Vrms (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf) / max gain +12 dB ('-72dB through +12dB', https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf; GoldenSound display range +12…−72 dB https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/) = 20/3.981 = 5.02 Vrms",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('single-ended stereo RCA (8.4Vrms max, 6.2kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('single-ended stereo RCA (8.4Vrms max, 6.2kΩ Zin)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: RCA pre-out max 10 Vrms (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf) / max gain +12 dB = 10/3.981 = 2.51 Vrms (RCA in → RCA out)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/ (GoldenSound, Bliss KTE: Lo-Z XLR-4 0.02 Ω); rated 0 Ω Lo-Z in https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/ (GoldenSound: Lo-Z 4.4mm 2 Ω); rated 2 Ω in https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/ (GoldenSound: Lo-Z 6.35mm 1 Ω); rated 1 Ω in https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerMw": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('balanced 4XLR & 4.4mm = 12Wrms @ 32Ω (Lo-Z)'); GoldenSound measured 'up to 12W @ 32 Ohm' (test load rated 10 W, higher not tested) https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/; also https://www.audiophonics.fr/en/desktop-headphone-amplifiers/holo-audio-bliss-level-1-class-a-discrete-balanced-headphone-amplifier-p-17092.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: √(12 W × 32 Ω) = 19.6 Vrms from rated 12 Wrms @ 32 Ω Lo-Z (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf); Hi-Z 2.5 W @ 150 Ω = 19.4 V consistent",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: 19.6 V / 32 Ω = 612.5 mA at the rated 12 W @ 32 Ω point (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf); true current limit not published (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('86dB of adjustment (-72dB through +12dB)', 'no user-adjustable gain'); GoldenSound display range +12…−72 dB https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.powerMw": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('balanced 4XLR & 4.4mm = 12Wrms @ 32Ω (Lo-Z)'); GoldenSound measured 'up to 12W @ 32 Ohm' (test load rated 10 W, higher not tested) https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/; also https://www.audiophonics.fr/en/desktop-headphone-amplifiers/holo-audio-bliss-level-1-class-a-discrete-balanced-headphone-amplifier-p-17092.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: √(12 W × 32 Ω) = 19.6 Vrms from rated 12 Wrms @ 32 Ω Lo-Z (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf); Hi-Z 2.5 W @ 150 Ω = 19.4 V consistent",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: 19.6 V / 32 Ω = 612.5 mA at the rated 12 W @ 32 Ω point (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf); true current limit not published (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('86dB of adjustment (-72dB through +12dB)', 'no user-adjustable gain'); GoldenSound display range +12…−72 dB https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.powerMw": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('Single-ended 6.35mm = 3Wrms @ 32Ω (Lo-Z)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(3 W × 32 Ω) = 9.8 Vrms from rated 3 Wrms @ 32 Ω Lo-Z (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: 9.8 V / 32 Ω = 306.2 mA at the rated 3 W @ 32 Ω point (https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf); lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf (−72…+12 dB volume, no gain switch)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('balanced stereo XLR (20Vrms max, 40Ω Zout)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('balanced stereo XLR (20Vrms max, 40Ω Zout)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('single-ended stereo RCA (10Vrms max, 20Ω Zout)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxOutputVrms": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf ('single-ended stereo RCA (10Vrms max, 20Ω Zout)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf (−72…+12 dB volume range; pre-out gain assumed equal to headphone volume scale)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.gainDb": {
+      "source": "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf (−72…+12 dB volume range; pre-out gain assumed equal to headphone volume scale)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://magnahifi.com/wp-content/uploads/2023/05/holoaudio-bliss-v2.pdf",
+    "https://goldensound.audio/2023/02/06/holo-bliss-kte-measurements/",
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/holo-audio-bliss-level-1-class-a-discrete-balanced-headphone-amplifier-p-17092.html"
+  ],
+  "notes": "Class A discrete balanced headphone amp / preamp, analogue only. Inputs 2× XLR + 1× RCA; headphone 4-pin XLR, 4.4 mm Pentaconn (connector enum lacks 4.4 → trs + balanced) and 6.35 mm SE; rear XLR + RCA pre-outs (not simultaneous with headphone outs). Stored values are the Lo-Z output mode; Hi-Z mode: Zout 15 / 17 / 8.5 Ω (XLR4 / 4.4 / 6.35), 2.5 W @ 150 Ω balanced, 0.6 W @ 150 Ω SE (rated; GoldenSound measured Hi-Z 2.5 W @ 32 Ω). Measured (GoldenSound, Bliss KTE, Feb 2023): Lo-Z Zout 0.02 / 2 / 1 Ω, ≥12 W @ 32 Ω (load-limited), SNR 119.2 dB (from 4 V), IMD SMPTE −111 dB, harmonics < −140 dB at 4 V/300 Ω; no SINAD number. maxVrms/maxCurrentMa derived from rated power (lower bounds). Rated spec source is the Magna HiFi reprint of the Bliss V2 description (PDF). Variants Standard / KTE (remote, silver wiring) share the same published specs → single record. Kitsune product page could not be fetched. Checker: confirm current-limit/max voltage and RCA→balanced-out gain."
+}

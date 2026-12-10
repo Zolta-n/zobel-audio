@@ -1,0 +1,44 @@
+{
+  "id": "akg-k240-studio",
+  "name": "K240 STUDIO",
+  "category": "headphone",
+  "manufacturer": "AKG",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 55,
+          "sensitivity": {
+            "value": 107,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K240-Studio.html ('Rated impedance (Ω) 55'); AKG spec sheet https://www.fullcompass.com/common/files/44558-K240STUDIOSpecificationsSheet.pdf ('Rated impedance: 55 Ohms'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k-240-studio.php measured 56.5 / 56.6 Ω (L/R) @1 kHz (avg 78.3 Ω 40 Hz–15 kHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/akg-k-240-studio.php: 106.3 / 107.6 dB/V SPL (L/R) @1 kHz → mean 107.0 dB/V stored (108.0/110.2 dB/V and 96.9/99.1 dB/mW avg 100 Hz–10 kHz). Rated 104 dB SPL/V @1 kHz (https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K240-Studio.html; https://www.fullcompass.com/common/files/44558-K240STUDIOSpecificationsSheet.pdf 'Sensitivity: 104 dB SPL/V')",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.harmanaudio.com/gb/en/headphones/headphones-professional/headphones-professional-headphones/K240-Studio.html",
+    "https://www.fullcompass.com/common/files/44558-K240STUDIOSpecificationsSheet.pdf",
+    "https://reference-audio-analyzer.pro/en/report/hp/akg-k-240-studio.php"
+  ],
+  "notes": "Semi-open studio, 30 mm driver, detachable mini-XLR cable with 3.5 mm plug + 6.3 mm screw adapter → unbalanced TRS. Rated 55 Ω, 104 dB SPL/V @1 kHz, 200 mW max input, 15 Hz–25 kHz. RAA measured ~3 dB above rated (106.3/107.6 dB/V @1 kHz, L/R imbalance 1.3 dB); mean stored. Impedance measured 56.5 Ω agrees with rated. Unit dB/V, not dB/mW."
+}
