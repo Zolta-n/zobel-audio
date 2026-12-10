@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 16:44 (Asia/Shanghai) – batch 56, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (q-acoustics-5040, 5050, 3030c, 3050c, 5020, concept-30, concept-300, concept-50, 3010c, 3020c, 3040c, 5010, concept-500; akg-k371, k712-pro); needs_review: 0. Measured: Stereophile 5040/Concept 300/Concept 50, HFN 5050/3050c (via supersonido.es reprint), Erin 5020 (sensitivity), Newport Test Labs Concept 500, HFN K371, RAA K712 PRO; rest rated. Q Acoustics queue done; AKG continues at akg-k812 (805 todo rows left).
+- For the checker / owner: Q Acoustics publishes no power handling → top of amp range estimated_typical/verify on all 13; "dB/W/m measured at 2.83 V" (5000 series, Concept 30) stored as 2.83 V; Concept 300 measured min 4.9 Ω vs rated 4.7/3.7 (verify); Concept 500 rated 90 dB only from distributor sheet, nominal 6 Ω "average impedance" (verify); 3010c site 85.0 dB/3.7 Ω vs Sevenoaks 84.5/3.6; K371 HFN 120.6 dB/V stored vs Archimago ~118, rated 114 (verify).
+- Checked: 15 (batch-54 Parasound NC 200INT, Zphono, A 23+, NC 2125 v.2, Zamp v.3, P 6, NC 200PRE, JC 1+, JC 5, JC M 250, JC 3+, NC 275 v.2, Zphono XRM, Zpre3, Paradigm Founder 100F): 10 checked, 5 needs_review (Zamp v.3 three official sensitivities; P 6 7.5 V max out RCA vs XLR; JC M 250 only DF source unreliable → Zout null; NC 275 v.2 gain 28/29/30.5 dB; Zpre3 rear jack type unknown). Fixes: NC 200PRE Aux sensitivity 0.875 → 0.22 V (+12 dB stage), Aux Zin → null; NC 200INT MM 150 pF added; NC 2125 v.2 gain 29 dB rated. Batch-55 Paradigm records and batch 56 remain to be checked.
+- Owner ideas: Parasound "1 V per leg" – adopt XLR sensitivity = RCA when unmeasured?; amp sensitivity reference input (XLR on JC 5 vs RCA elsewhere); variable MC load – store top, bottom or a chosen setting (JC 3+ 550, XRM 1050 vs others 100 Ω)?; stated vs derived gain, which wins (NC 275 v.2)?; Zpre3 price $350 on parasound.com (checker) vs listed; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). hifinews.com 3050c pages, Erin 5020 impedance (image), i-fidelity 5020 lab, upscaleaudio JC M 250, SoundStage! BHK JC 5 / NRC 100F, Stereophile 2020 JC 1+ (paywall) unreachable.
+- Validator: 0 errors, 166 warnings (821 files; no new warnings).
+
 ## 2026-12-10 12:44 (Asia/Shanghai) – batch 55, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 Paradigm (monitor-se-atom, founder-120h, founder-40b, monitor-se-3000f, monitor-se-6000f, premier-820f-v2, premier-720f-v2, premier-220b-v2, premier-120b-v2, founder-80f, monitor-se-8000f, persona-7f, persona-5f, persona-3f, persona-b); needs_review: 0. Measured: Founder 120H (Stereophile + HFN), Founder 40B (Newport Test Labs), Monitor SE 6000F (Audio PL), Persona 5F (Stereophile), Persona 3F (S&V), Persona B (HFN); rest rated. Paradigm queue done; Q Acoustics continues at q-acoustics-5040 (820 todo rows left).
