@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 20:46 (Asia/Shanghai) – batch 57, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 16 (akg-k812, k361, k240-studio, k701, k612-pro, k872, k271-mkii, k240-mkii, k553-mkii, k92; holo-audio-spring-3, spring-3-preamp (new variant row), may, serene, bliss, cyan-2); needs_review: 0. Measured: RAA K240 STUDIO/K612 PRO/K271 MKII (sensitivity), Stereophile May L3, GoldenSound Bliss KTE (Zout) and Cyan 2; rest rated. AKG queue done; Holo continues at holo-audio-red (790 todo rows left).
+- For the checker / owner: K271 MKII RAA 110.1 dB/V vs rated 104 (single source); K812 rated 110 dB/V vs Stereophile ≈104; RAA K92 report unreachable (compare); Spring 3 preamp module split into own row (outputs differ), Zout with module unpublished; May XLR Zout measured 27.5 vs rated 54 Ω (per-leg?), RCA 13.75 derived; Serene/Bliss input sensitivities and Bliss max V/current derived from rated power/gain (verify); Serene low Zin 6.8/13.6 kΩ; Cyan 2 THD+N from SINAD 111 dB; Holo figures from distributors (holoaudio.com not reached).
+- Checked: 15 (batch-55 Paradigm Monitor SE Atom/3000F/6000F/8000F, Founder 120H/40B/80F, Premier 820F/720F/220B/120B v2, Persona 7F/5F/3F/B): 15 checked, 0 needs_review. Fix: Persona B sensitivity 90.5 (HFN 1 kHz) → 87.2 dB (HFN 500 Hz–8 kHz mean, as ELAC Vela fix); Persona 7F sensitivity verify → filled (SECRETS confirms 2.83 V basis). Batch-56 Q Acoustics/AKG records and batch 57 remain to be checked.
+- Owner ideas: Founder 120H still stores HFN 1 kHz 93.3 dB (mean 91.1) per Founder 100F template – inconsistent with Persona B fix, pick one HFN rule; Paradigm "compatible with 8 Ω" – retailers print 8 Ω nominal, adopt or keep null?; hybrid Founder 120H kept as passive load; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Kitsune May/Serene/Bliss/Cyan 2 pages, SoundStage! NRC 820F v2 / Persona B, ASR Atom thread unreachable.
+- Validator: 0 errors, 194 warnings (837 files; new 28: Holo Audio high-rate inputs, 17–20 V outputs, 4.3–8.5 V input sensitivities – as published/derived, expected).
+
 ## 2026-12-10 16:44 (Asia/Shanghai) – batch 56, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (q-acoustics-5040, 5050, 3030c, 3050c, 5020, concept-30, concept-300, concept-50, 3010c, 3020c, 3040c, 5010, concept-500; akg-k371, k712-pro); needs_review: 0. Measured: Stereophile 5040/Concept 300/Concept 50, HFN 5050/3050c (via supersonido.es reprint), Erin 5020 (sensitivity), Newport Test Labs Concept 500, HFN K371, RAA K712 PRO; rest rated. Q Acoustics queue done; AKG continues at akg-k812 (805 todo rows left).
