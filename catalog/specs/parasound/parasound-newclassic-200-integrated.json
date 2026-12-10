@@ -43,6 +43,7 @@
           "kind": "phono_in",
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 150,
           "gainDb": 40
         }
       },
@@ -337,6 +338,11 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.on-off-on.ru:443/upload/iblock/3b8/3b8e1410e569bd5ba948f518bad2f4c3.pdf p.18 ('Phono Stage Input Capacitance: 150pF')",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -439,5 +445,5 @@
     "https://www.audioadvisor.com/pac200int",
     "https://www.digitalcinema.com.au/media/digitalcinema/product-spec/Parasound-NewClassic200-Integrated-Amplifier/ParaSound-200-pre-200-integrated-cut-sheet.pdf"
   ],
-  "notes": "Sold as NC 200INT. Class-AB integrated with DAC (Burr-Brown PCM1798 per owner's manual Rev 1.0 p.18). Ports: inputs.0–2 = rear RCA Input 1 (line mode), Input 2, Input 3/Aux; inputs.3/4 = the SAME Input 1 jack switched to phono MM (40 dB/47 kΩ) or MC (50 dB/100 Ω) via the Input 1 Type switch; inputs.5 = HT Bypass (RCA, L/R + 2 sub, bypasses volume – goes straight to the power amp); inputs.6 = front 3.5 mm Aux (shares Input 3, automatic +12 dB gain); USB-B async 24/96, coax and Toslink 24/192. Outputs: speaker binding posts; outputs.1 = Main pre-out (variable, affected by 20–140 Hz high-pass); outputs.2 = Rec/Fixed; outputs.3 = Sub <80 Hz low-pass; outputs.4 = full-range mono L+R; outputs.5 = 3.5 mm headphone (dedicated HP amp, no specs published). Power 110 W ×2 @ 8 or 4 Ω (0.05 % THD, both ch.), 125 W ×2 @ 1 % THD. Connector types for analogue jacks are not stated in the manual; RCA taken from Sound & Vision spec box ('four RCA analog stereo inputs' – S&V counts four, manual lists Input 1–3 + Bypass). NOT PUBLISHED anywhere found: power-amp gain/sensitivity, damping factor, bypass and line sensitivity, headphone V/I/Zout, sub/rec output specs → nulls. Only preamp section rated: 250 mV in → 1 V out (12 dB at volume 100, unity at 76), 470 Ω, 3.5 V max. CONFLICT: snapav.com para-200-int spec table shows 160 W/8 Ω, 240 W/4 Ω, 45 A (looks copied from Halo Hint 6) – ignored; official page + manual + cut sheet agree on 110 W. Sound & Vision review (2020) has no bench test; S&V '-review-specs' page blocked (robots). parasound.com page fetched only via search-surfaced stored copy."
+  "notes": "Sold as NC 200INT. Class-AB integrated with DAC (Burr-Brown PCM1798 per owner's manual Rev 1.0 p.18). Ports: inputs.0–2 = rear RCA Input 1 (line mode), Input 2, Input 3/Aux; inputs.3/4 = the SAME Input 1 jack switched to phono MM (40 dB/47 kΩ) or MC (50 dB/100 Ω) via the Input 1 Type switch; inputs.5 = HT Bypass (RCA, L/R + 2 sub, bypasses volume – goes straight to the power amp); inputs.6 = front 3.5 mm Aux (shares Input 3, automatic +12 dB gain); USB-B async 24/96, coax and Toslink 24/192. Outputs: speaker binding posts; outputs.1 = Main pre-out (variable, affected by 20–140 Hz high-pass); outputs.2 = Rec/Fixed; outputs.3 = Sub <80 Hz low-pass; outputs.4 = full-range mono L+R; outputs.5 = 3.5 mm headphone (dedicated HP amp, no specs published). Power 110 W ×2 @ 8 or 4 Ω (0.05 % THD, both ch.), 125 W ×2 @ 1 % THD. Connector types for analogue jacks are not stated in the manual; RCA taken from Sound & Vision spec box ('four RCA analog stereo inputs' – S&V counts four, manual lists Input 1–3 + Bypass). NOT PUBLISHED anywhere found: power-amp gain/sensitivity, damping factor, bypass and line sensitivity, headphone V/I/Zout, sub/rec output specs → nulls. Only preamp section rated: 250 mV in → 1 V out (12 dB at volume 100, unity at 76), 470 Ω, 3.5 V max. CONFLICT: snapav.com para-200-int spec table shows 160 W/8 Ω, 240 W/4 Ω, 45 A (looks copied from Halo Hint 6) – ignored; official page + manual + cut sheet agree on 110 W. Sound & Vision review (2020) has no bench test; S&V '-review-specs' page blocked (robots). parasound.com page fetched only via search-surfaced stored copy. CHECK 2026-12-10: all values re-confirmed against parasound.com nc-200int (stored copy), owner's manual p.18, Snap One and cut sheet. Added MM input capacitance 150 pF from manual p.18 (stage-wide figure, stored on MM port as for Zphono). Manual confirms front Aux and headphone jacks are 3.5 mm stereo (trs), USB type B, coax = RCA, optical = Toslink; analogue rear jacks RCA per S&V only. Damping factor, power-amp gain, bypass sensitivity and headphone specs still unpublished (manual lists none) -> nulls kept. Snap One 160/240 W table still wrong; 110 W confirmed."
 }

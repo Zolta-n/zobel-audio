@@ -76,7 +76,7 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived: rated 90 W/8 Ω → √(90×8) = 26.83 V; 20·log10(26.83 / 0.8 V) = 30.5 dB from rated '800 mV for full rated output' (https://www.musicdirect.com/equipment/amplification/power-amp/parasound-newclassic-275-v-2-two-channel-power-amplifier/; https://www.stoneaudio.co.uk/products/parasound-new-classic-275-v-2; https://www.snapav.com/shop/en/snapav/para-275-v2). Same spec line states '(28dB)' – inconsistent with the sensitivity/power figures by 2.5 dB; checker verify",
+      "source": "derived: rated 90 W/8 Ω → √(90×8) = 26.83 V; 20·log10(26.83 / 0.8 V) = 30.5 dB from rated '800 mV for full rated output' (https://www.musicdirect.com/equipment/amplification/power-amp/parasound-newclassic-275-v-2-two-channel-power-amplifier/; https://www.stoneaudio.co.uk/products/parasound-new-classic-275-v-2; https://www.snapav.com/shop/en/snapav/para-275-v2). Same spec line states '(28dB)' – inconsistent with the sensitivity/power figures by 2.5 dB; checker verify. CHECK 2026-12-10: https://parasound.com/products/nc-275 re-opened – lists both '800 mV for full rated output (28dB)' and a separate 'Total gain 28 dB'; SnapAV spec table says 'Audio gain: 29 dB'. Three figures (28 / 29 / 30.5 derived) unresolved",
       "confidence": "derived",
       "status": "verify"
     },
@@ -89,11 +89,12 @@
   },
   "missing_fields": [],
   "sources": [
+    "https://parasound.com/products/nc-275",
     "https://www.musicdirect.com/equipment/amplification/power-amp/parasound-newclassic-275-v-2-two-channel-power-amplifier/",
     "https://www.stoneaudio.co.uk/products/parasound-new-classic-275-v-2",
     "https://www.hifitest.de/test/ausstattungsliste/verstaerker-endstufen/parasound-newclassic-275-v2-60373",
     "https://www.snapav.com/shop/en/snapav/para-275-v2",
     "https://www.audioadvisor.com/collections/stereo-amplifiers/products/parasound-newclassic-275v2-two-channel-power-amplifier-black"
   ],
-  "notes": "Class-AB 1U stereo power amp, RCA inputs only (Stone Audio: 'Gold-plated RCA input jacks'; no source lists XLR), rear L/R gain controls, Load switch (2-3 Ω), 12 V trigger, audio-sense turn-on. Rated (all ch. driven, 20 Hz–20 kHz): 90 W/8 Ω, 150 W/4 Ω, 150 W/2 Ω (Load switch 2-3 Ω); bridged mono 200 W into 8 Ω or 4 Ω (not modelled). 20 A peak/ch. DF >150 @20 Hz → Zout ≤0.053 Ω. CONFLICT: Parasound spec reads '800 mV for full rated output (28dB)' but 0.8 V → 26.83 V (90 W/8 Ω) is 30.5 dB; derived 30.5 dB stored (status verify), rated 28 dB noted. THD 0.35 % at rated output, 0.025 % typical; S/N 110 dB A-wt re rated output (93 dB re 2.828 V); FR 20 Hz–50 kHz +0/−3 dB. Specs are retailer copies of Parasound's sheet (Music Direct, Stone Audio, hifitest.de, SnapAV, Audio Advisor – all agree; SnapAV page mixes 275/2125 columns, 275 column used). parasound.com/products/nc-275 not fetchable from this agent (provenance block). No bench measurements found."
+  "notes": "Class-AB 1U stereo power amp, RCA inputs only (Stone Audio: 'Gold-plated RCA input jacks'; no source lists XLR), rear L/R gain controls, Load switch (2-3 Ω), 12 V trigger, audio-sense turn-on. Rated (all ch. driven, 20 Hz–20 kHz): 90 W/8 Ω, 150 W/4 Ω, 150 W/2 Ω (Load switch 2-3 Ω); bridged mono 200 W into 8 Ω or 4 Ω (not modelled). 20 A peak/ch. DF >150 @20 Hz → Zout ≤0.053 Ω. CONFLICT: Parasound spec reads '800 mV for full rated output (28dB)' but 0.8 V → 26.83 V (90 W/8 Ω) is 30.5 dB; derived 30.5 dB stored (status verify), rated 28 dB noted. THD 0.35 % at rated output, 0.025 % typical; S/N 110 dB A-wt re rated output (93 dB re 2.828 V); FR 20 Hz–50 kHz +0/−3 dB. Specs are retailer copies of Parasound's sheet (Music Direct, Stone Audio, hifitest.de, SnapAV, Audio Advisor – all agree; SnapAV page mixes 275/2125 columns, 275 column used).  No bench measurements found. CHECK 2026-12-10: parasound.com/products/nc-275 now fetched – power 90/150/150 W (8/4/2 Ω), 33 kΩ, 800 mV, DF >150 @20 Hz, gold-plated RCA inputs (no XLR) all confirmed. GAIN UNRESOLVED: Parasound page states 'Total gain 28 dB' explicitly, SnapAV gives 29 dB, rated 0.8 V → 90 W/8 Ω implies 30.5 dB (stored, derived/verify). Original 275 (parasound.com/vintage/275.php) had the same 800 mV with 75 W (→29.7 dB), so the 800 mV may be a carried-over figure. No bench measurement found (Home Technology Review has none) → needs_review."
 }

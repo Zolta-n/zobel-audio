@@ -77,9 +77,10 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: 8 / DF = 8 / 400 = 0.02 Ω from 'Damping Factor: 400 at 20 Hz' in the Zamp v.3 owner's manual (https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12; https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12); current parasound.com page lists no DF",
+      "source": "derived: 8 / DF = 8 / 400 = 0.02 Ω from 'Damping Factor: 400 at 20 Hz' in the official Zamp v.3 owner's manual rev 0.92 (https://store.parasound.com/cdn/shop/files/Zampv3Manual.pdf) and the older manual copy (https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12; https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12); current parasound.com page lists no DF",
       "confidence": "derived",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.0.gainDb": {
       "source": "https://parasound.com/products/zc-zamp ('Gain: 25.5 dB stereo; 31.5 dB bridged mono (level controls at maximum)'); consistent with 1.0 V → √(45×8) = 18.97 V = 25.6 dB; manual's 1.5 V would imply 22.0 dB – see notes",
@@ -113,7 +114,9 @@
     "https://parasound.com/products/zc-zamp",
     "https://www.kronosav.com/en-ie/products/parasound-zamp-v-3",
     "https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12",
-    "https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12"
+    "https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12",
+    "https://store.parasound.com/cdn/shop/files/Zampv3Manual.pdf",
+    "https://parasound.com/zamp-v3.php"
   ],
-  "notes": "Sold as ZC ZAmp V3 ($350), half-rack Class-AB stereo/zone amp. RCA inputs + looping RCA line outputs (pass-through, not modelled), 5-way speaker terminals, front-panel headphone jack (official page + Kronos AV 'Headphone jack'; no specs, jack size not stated – stored as trs), level controls, bridge switch. Rated: 45 W/8 Ω, 60 W/4 Ω both ch.; bridged 90 W/8 Ω min (not modelled). CONFLICT for checker: current parasound.com page says 'Input sensitivity 1.0 V for full output' and 'Gain 25.5 dB stereo' (self-consistent: 18.97 V/1.0 V = 25.6 dB); the Zamp v.3 owner's manual (manualsdir/manualsonline) and Kronos AV say '600 mV; 1.5 V for full output' (→ 22.0 dB). Official current values stored, status verify. DF 400 at 20 Hz only in the manual → Zout 0.02 Ω derived (verify). THD <0.07 % full power (manual: 0.07 % 8 Ω / 0.1 % 4 Ω); S/N 116 dB A-wt. No bench measurements found. archive.org manual PDF redirect blocked; Audio Advisor pazampv3-blk returned the homepage."
+  "notes": "Sold as ZC ZAmp V3 ($350), half-rack Class-AB stereo/zone amp. RCA inputs + looping RCA line outputs (pass-through, not modelled), 5-way speaker terminals, front-panel headphone jack (official page + Kronos AV 'Headphone jack'; no specs, jack size not stated – stored as trs), level controls, bridge switch. Rated: 45 W/8 Ω, 60 W/4 Ω both ch.; bridged 90 W/8 Ω min (not modelled). CONFLICT for checker: current parasound.com page says 'Input sensitivity 1.0 V for full output' and 'Gain 25.5 dB stereo' (self-consistent: 18.97 V/1.0 V = 25.6 dB); the Zamp v.3 owner's manual (manualsdir/manualsonline) and Kronos AV say '600 mV; 1.5 V for full output' (→ 22.0 dB). Official current values stored, status verify. DF 400 at 20 Hz only in the manual → Zout 0.02 Ω derived (verify). THD <0.07 % full power (manual: 0.07 % 8 Ω / 0.1 % 4 Ω); S/N 116 dB A-wt. No bench measurements found. archive.org manual PDF redirect blocked; Audio Advisor pazampv3-blk returned the homepage. CHECK 2026-12-10: power, 33 kΩ, DF 400 re-confirmed. Headphone jack is 3.5 mm (1/8\") per official manual rev 0.92 ('8 Ω or higher' headphones; no V/I/Zout) -> trs correct, specs null. SENSITIVITY/GAIN UNSETTLED – three official figures: parasound.com zc-zamp + zamp-v3.php '1.0 V for full output', 'Gain 25.5 dB stereo (level controls at maximum)'; official manual rev 0.92 (store.parasound.com, ©2011) '0.6 V input for full-rated (19.8 V) output' (= 30.4 dB); older manual copy + Kronos AV '600 mV; 1.5 V for full output' (22.0 dB). Current page values kept (status verify); needs owner decision."
 }

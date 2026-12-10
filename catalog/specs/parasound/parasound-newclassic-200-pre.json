@@ -41,8 +41,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 24000,
-          "inputSensitivityVrms": 0.875
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.22
         }
       },
       {
@@ -230,14 +230,8 @@
       "confidence": "derived",
       "status": "verify"
     },
-    "inputs.3.inputImpedanceOhm": {
-      "source": "https://parasound.com/products/nc-200pre ('Input Impedance: 24k Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Line Level Input Impedance: 24k Ohms'); https://vinylsound.ca/products/parasound-200-pre (same)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
-    },
     "inputs.3.inputSensitivityVrms": {
-      "source": "derived: rated max output 3.5 V × (250 mV in / 1 V out) = 0.875 V for full output at volume 100. https://parasound.com/products/nc-200pre, https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf, https://vinylsound.ca/products/parasound-200-pre: '250mv = 1V output, Total gain = 12 dB (volume set to 100)', 'Maximum output = 3.5V'",
+      "source": "derived: 0.875 V (rear line sensitivity, see inputs.0) ÷ 10^(12/20) = 0.22 V. https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (front Aux 'includes an additional gain stage that boosts the input signal by 12 dB'); https://parasound.com/products/nc-200pre ('12dB auto gain for front panel AUX')",
       "confidence": "derived",
       "status": "verify"
     },
@@ -354,6 +348,11 @@
   "missing_fields": [
     {
       "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
       "index": 4,
       "field": "inputImpedanceOhm"
     },
@@ -433,7 +432,8 @@
     "https://parasound.com/200_Pre.php",
     "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf",
     "https://vinylsound.ca/products/parasound-200-pre",
-    "https://hometheaterhifi.com/reviews/amplifier/preamplifier/parasound-new-classic-200-preamplifier-review/"
+    "https://hometheaterhifi.com/reviews/amplifier/preamplifier/parasound-new-classic-200-preamplifier-review/",
+    "https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/999-parasound-newclassic-200-pre-preamplifier-dac"
   ],
-  "notes": "Preamp/DAC with MM/MC phono, tone controls and headphone amp ($750). Ports (manual): inputs.0 Input 1 (line when Input 1 Type switch not on phono), inputs.1 Input 2, inputs.2 Input 3/Aux, inputs.3 front 3.5 mm Aux (shares Input 3; 'Line Level Input Impedance 24k' applied – verify), inputs.4–6 Bypass L/R, Sub 1, Sub 2 (straight pass-through, volume has no effect; no electrical specs), inputs.7/8 Input 1 in MM (47 kΩ, 40 dB, 150 pF) / MC (100 Ω, 50 dB) mode, inputs.9 USB (PCM 96/24), inputs.10 coax, inputs.11 optical (PCM 192/24). Outputs: outputs.0 L/R main (variable; 470 Ω, 3.5 V, 12 dB at volume 100; unity at 76), outputs.1 L/R Rec/Fixed, outputs.2 Sub <80 Hz (mono LPF), outputs.3 Sub full range (mono L+R), outputs.4 headphone 3.5 mm (no specs published). Connector type of rear outputs/inputs not stated by any source – RCA assumed (NewClassic line); the manual has one stray sentence about 'Balanced XLR outputs' in the Bypass section (probably carried over from the Halo P 6 manual) – checker verify. THD <0.03 %, S/N >100 dB IHF-A, FR 20 Hz–20 kHz +0/−0.05 dB. DAC Burr-Brown PCM1798 (manual; HTHF review says DAC from Halo P 5). No bench measurements found (SoundStage! Access/Dagogo/HTHF reviews without lab data)."
+  "notes": "Preamp/DAC with MM/MC phono, tone controls and headphone amp ($750). Ports (manual): inputs.0 Input 1 (line when Input 1 Type switch not on phono), inputs.1 Input 2, inputs.2 Input 3/Aux, inputs.3 front 3.5 mm Aux (shares Input 3; 'Line Level Input Impedance 24k' applied – verify), inputs.4–6 Bypass L/R, Sub 1, Sub 2 (straight pass-through, volume has no effect; no electrical specs), inputs.7/8 Input 1 in MM (47 kΩ, 40 dB, 150 pF) / MC (100 Ω, 50 dB) mode, inputs.9 USB (PCM 96/24), inputs.10 coax, inputs.11 optical (PCM 192/24). Outputs: outputs.0 L/R main (variable; 470 Ω, 3.5 V, 12 dB at volume 100; unity at 76), outputs.1 L/R Rec/Fixed, outputs.2 Sub <80 Hz (mono LPF), outputs.3 Sub full range (mono L+R), outputs.4 headphone 3.5 mm (no specs published). Connector type of rear outputs/inputs not stated by any source – RCA assumed (NewClassic line); the manual has one stray sentence about 'Balanced XLR outputs' in the Bypass section (probably carried over from the Halo P 6 manual) – checker verify. THD <0.03 %, S/N >100 dB IHF-A, FR 20 Hz–20 kHz +0/−0.05 dB. DAC Burr-Brown PCM1798 (manual; HTHF review says DAC from Halo P 5). No bench measurements found (SoundStage! Access/Dagogo/HTHF reviews without lab data). CHECK 2026-12-10: front Aux (inputs.3) sensitivity fixed 0.875 → 0.22 V – the +12 dB Aux gain stage (manual, parasound.com) had not been applied; Aux impedance 24 kΩ removed (null) because the spec applies to the rear line inputs and the Aux runs through its own gain stage (same treatment as Halo P 6). Connectors settled: SoundStage! review describes 'unbalanced main, subwoofer, recording, and headphone outputs' and RCA Bypass inputs; the manual's 'Balanced XLR outputs' sentence is a carry-over (no XLR on the unit). All other values re-confirmed on parasound.com/products/nc-200pre, parasound.com/200_Pre.php and the manual."
 }

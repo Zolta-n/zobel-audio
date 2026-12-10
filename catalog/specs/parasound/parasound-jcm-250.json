@@ -48,7 +48,7 @@
             }
           ],
           "ratedMinImpedanceOhm": 2,
-          "outputImpedanceOhm": 0.01,
+          "outputImpedanceOhm": null,
           "gainDb": 29,
           "inputSensitivityVrms": 1.58
         }
@@ -57,7 +57,7 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://parasound.com/products/jcm250 ('Unbalanced: 50 kΩ'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each ('Input Impedance (Bal., SE): 100 kΩ, 50 kΩ')",
+      "source": "https://parasound.com/products/jcm250 ('Unbalanced: 50 kΩ'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each ('Input Impedance (Bal., SE): 100 kΩ, 50 kΩ'); https://store.parasound.com/cdn/shop/files/JCM250Manual.pdf (Parasound JC M 250 manual, same)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -68,13 +68,13 @@
       "status": "verify"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://parasound.com/products/jcm250 ('Balanced: 100 kΩ, (50 kΩ per leg)'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each (100 kΩ)",
+      "source": "https://parasound.com/products/jcm250 ('Balanced: 100 kΩ, (50 kΩ per leg)'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each (100 kΩ); https://store.parasound.com/cdn/shop/files/JCM250Manual.pdf (Parasound JC M 250 manual, same)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.powerW": {
-      "source": "https://parasound.com/products/jcm250 ('250 watts@8 Ω', '450 watts@4 Ω', '800 watts @2 Ω'; 120 VAC, 0.15% THD, 20 Hz–20 kHz); https://www.audioadvisor.com/pajcm250-blk-ea (250/450/800 W RMS); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each (250/450/800 W)",
+      "source": "https://parasound.com/products/jcm250 ('250 watts@8 Ω', '450 watts@4 Ω', '800 watts @2 Ω'; 120 VAC, 0.15% THD, 20 Hz–20 kHz); https://www.audioadvisor.com/pajcm250-blk-ea (250/450/800 W RMS); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each (250/450/800 W); https://store.parasound.com/cdn/shop/files/JCM250Manual.pdf (Parasound JC M 250 manual, same)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -85,13 +85,8 @@
       "status": "filled",
       "corroborated": true
     },
-    "outputs.0.outputImpedanceOhm": {
-      "source": "derived: 8 / DF = 8 / 800 = 0.01 Ω from damping factor '> 800 at 20 Hz' (https://audiolab.com/products/parasound-jcm250-monoblock-amplifier, retailer copy only – not on https://parasound.com/products/jcm250) – upper bound",
-      "confidence": "derived",
-      "status": "verify"
-    },
     "outputs.0.gainDb": {
-      "source": "https://parasound.com/products/jcm250 ('29 dB (Gain switch set to normal)', '23 dB (Gain switch set to low)'); https://www.audioadvisor.com/pajcm250-blk-ea ('23dB or 29dB gain'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each ('Gain: 23, 29 dB') – normal setting stored",
+      "source": "https://parasound.com/products/jcm250 ('29 dB (Gain switch set to normal)', '23 dB (Gain switch set to low)'); https://www.audioadvisor.com/pajcm250-blk-ea ('23dB or 29dB gain'); https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each ('Gain: 23, 29 dB') – normal setting stored; https://store.parasound.com/cdn/shop/files/JCM250Manual.pdf (Parasound JC M 250 manual, same)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -107,13 +102,19 @@
       "portType": "inputs",
       "index": 1,
       "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
     }
   ],
   "sources": [
     "https://parasound.com/products/jcm250",
+    "https://store.parasound.com/cdn/shop/files/JCM250Manual.pdf",
     "https://www.audioadvisor.com/pajcm250-blk-ea",
     "https://upscaleaudio.com/products/parasound-jcm250-monoblock-power-amplifier-each",
     "https://audiolab.com/products/parasound-jcm250-monoblock-amplifier"
   ],
-  "notes": "Class-A/AB monoblock ('little brother' of JC 1+; class A 8 W high bias / 4 W low bias), $4,250 each. RCA and XLR inputs with loop-out jacks (loops not modelled). Rated (120 VAC, 0.15 % THD): 250/450/800 W into 8/4/2 Ω (Audio Lab retailer copy says <0.05 % THD for 8/4 Ω – conflict with Parasound's 0.15 %); gain 29 dB normal / 23 dB low; 100 A peak; S/N >120 dB IHF-A (low bias). Damping factor not on parasound.com – only Audio Lab's '> 800 at 20 Hz' → Zout 0.01 Ω derived, verify. XLR sensitivity rated '1V per leg' (ambiguous per-leg vs differential) – left null. No bench measurements found (TAS review by R. Taylor, no lab data seen)."
+  "notes": "Class-A/AB monoblock ('little brother' of JC 1+; class A 8 W high bias / 4 W low bias), $4,250 each. RCA and XLR inputs with loop-out jacks (loops not modelled). Rated (120 VAC, 0.15 % THD): 250/450/800 W into 8/4/2 Ω (Audio Lab retailer copy says <0.05 % THD for 8/4 Ω – conflict with Parasound's 0.15 %); gain 29 dB normal / 23 dB low; 100 A peak; S/N >120 dB IHF-A (low bias). Damping factor not on parasound.com – only Audio Lab's '> 800 at 20 Hz' → Zout 0.01 Ω derived, verify. XLR sensitivity rated '1V per leg' (ambiguous per-leg vs differential) – left null. No bench measurements found (TAS review by R. Taylor, no lab data seen). CHECK 2026-12-10: Zout 0.01 Ω removed (null) – the only source for DF '>800 at 20 Hz' is the Audio Lab retailer page, whose spec table contradicts Parasound elsewhere (0.05 % vs 0.15 % THD, >60 A vs 100 A peak, >115 vs >120 dB S/N, no 2 Ω rating) and is not reliable; the official JC M 250 manual (store.parasound.com) and parasound.com list no damping factor. All other values re-confirmed on parasound.com/products/jcm250 and the manual. Manual also says 'Using balanced XLR input connectors results in a 6 dB higher volume level compared with using the RCA input jacks' – contradicts a literal '1V per leg' (2 V differential) reading; XLR sensitivity stays null."
 }
