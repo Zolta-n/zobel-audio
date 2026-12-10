@@ -1,0 +1,120 @@
+{
+  "id": "parasound-jc-1-plus",
+  "name": "Halo JC 1+",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 450
+            },
+            {
+              "ohm": 4,
+              "watts": 850
+            },
+            {
+              "ohm": 2,
+              "watts": 1300
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.0067,
+          "gainDb": 29,
+          "inputSensitivityVrms": 2.12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/jc1 ('Unbalanced: 50 kΩ'); https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier ('Unbalanced Input Impedance: 50k ohms'); https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0 ('50k ohms (unbalanced)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 450 W/8 Ω = √(450×8) = 60.0 V; ÷ 28.28 = 2.12 V. Rated 'Input sensitivity (28.28 V into 8 Ω, gain switch normal): Unbalanced: 1 V' (https://parasound.com/products/jc1; https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/jc1 ('Balanced: 100 kΩ, (50 kΩ per leg)'); https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier ('Balanced Input Impedance: 100k ohms'); https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0 ('100k ohms (balanced)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://parasound.com/products/jc1 ('450 x1 watts @ 8Ω, 850 x1 watts @ 4 Ω, 1300 x1 watts @ 2 Ω', 120 VAC, 0.15% THD, 20 Hz–20 kHz); https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier (450/850/1,300 W RMS); https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0 ('450W into 8 ohms … 850W into 4 ohms … 1300W into 2 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://parasound.com/products/jc1 (rated 1300 W @ 2 Ω); https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier; https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 1200 = 0.0067 Ω from rated damping factor '> 1200 at 20 Hz' (https://parasound.com/products/jc1; https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier; https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0 also states 'equivalent to an output impedance of 0.0067 ohms') – upper bound",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://parasound.com/products/jc1 ('29 dB (Gain switch set to normal), 23 dB (Gain switch set to low)'); https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier ('Selectable Gain: 29dB or 23dB'); https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0 ('29dB or 23dB, switchable') – normal setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(450×8) / 28.28 = 2.12 V for full rated 450 W/8 Ω, unbalanced input, normal gain (rated 1 V for 28.28 V; https://parasound.com/products/jc1; https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://parasound.com/products/jc1",
+    "https://www.audioadvisor.com/products/parasound-halo-jc-1-mono-power-amplifier",
+    "https://stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-specifications-0",
+    "https://www.stereophile.com/content/parasound-halo-jc-1-monoblock-power-amplifier-measurements"
+  ],
+  "notes": "Class-A/AB monoblock (high bias 25 W class A, low bias 10 W), $8,500 each. RCA and XLR inputs, each with loop-out jack (loop outs not modelled as outputs). Rated (120 VAC, 0.15 % THD): 450/850/1300 W into 8/4/2 Ω; DF >1200 @20 Hz → Zout ≤0.0067 Ω; gain 29 dB (normal) / 23 dB (low); 180 A peak; S/N >122 dB IHF-A (low bias). XLR sensitivity rated '1 V per leg' for 28.28 V – ambiguous (per-leg vs differential), left null; Stereophile measured the ORIGINAL JC 1 with equal balanced/unbalanced gain (28.1/28.2 dB). The JC 1+ Stereophile review (J. Atkinson, June 2020) has a measurements sidebar, but its web page redirects to the 2003 original-JC 1 measurements (gain 28.2 dB, Zout 0.045–0.06 Ω, 545 W/8 Ω clipping) – NOT used, different output stage; Everand/Magzter copies of the 2020 sidebar are paywalled. Measured JC 1+ data would supersede the derived Zout."
+}

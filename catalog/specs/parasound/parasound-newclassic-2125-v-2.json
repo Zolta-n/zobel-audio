@@ -1,0 +1,96 @@
+{
+  "id": "parasound-newclassic-2125-v-2",
+  "name": "NewClassic 2125 v.2",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 1.225
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 225
+            },
+            {
+              "ohm": 2,
+              "watts": 225
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.053,
+          "gainDb": 29.0,
+          "inputSensitivityVrms": 1.225
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-2125 ('33 kΩ'); https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black ('33k ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 150 W/8 Ω = √(150×8) = 34.64 V; ÷ 28.28 V per 1 V in = 1.225 V. Rated '1 V in for 28.28 V out' (https://parasound.com/products/nc-2125; https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black '1 volt for 28.28-volt output')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://parasound.com/products/nc-2125 ('150W x 2 (8Ω), 225W x 2 (4Ω), 225W x 2(2Ω Load switch set to 2-3Ω)', all channels driven); https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-2125; https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black ('225 watts × 2 with load selector set to 2–3 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 150 = 0.053 Ω from rated damping factor 'Over 150 at 20Hz' (https://parasound.com/products/nc-2125; https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black 'Greater than 150 at 20Hz') – upper bound",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(28.28 V / 1 V) = 29.0 dB from rated '1 V in for 28.28 V out' (https://parasound.com/products/nc-2125; https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black); rear gain controls at maximum",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 150 W/8 Ω = √(150×8) = 34.64 V; ÷ 28.28 V per 1 V in = 1.225 V. Rated '1 V in for 28.28 V out' (https://parasound.com/products/nc-2125; https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black '1 volt for 28.28-volt output')",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://parasound.com/products/nc-2125",
+    "https://www.audioadvisor.com/products/parasound-newclassic-2125-v-2-two-channel-power-amplifier-black"
+  ],
+  "notes": "Sold as NC 2125v2. Class-AB stereo power amp, RCA inputs only (no XLR on official page or Audio Advisor), rear L/R gain controls, Load switch (2-3 Ω position for 2 Ω / bridged 4 Ω), RCA loop output not modelled. Rated (all ch. driven): 150 W/8 Ω, 225 W/4 Ω, 225 W/2 Ω (Load switch 2-3 Ω); bridged 400 W into 8 Ω or 4 Ω (not modelled). DF >150 at 20 Hz → Zout ≤0.053 Ω. THX-style sensitivity 1 V for 28.28 V (100 W/8 Ω) → gain 29.0 dB; full-power sensitivity 1.225 V derived. Official page (stored copy) and Audio Advisor agree. No bench measurements found."
+}

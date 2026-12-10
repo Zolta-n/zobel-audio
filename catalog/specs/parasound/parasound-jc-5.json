@@ -1,0 +1,116 @@
+{
+  "id": "parasound-jc-5",
+  "name": "Halo JC 5",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 66000,
+          "inputSensitivityVrms": 2.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 400
+            },
+            {
+              "ohm": 4,
+              "watts": 600
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.022,
+          "gainDb": 28.6,
+          "inputSensitivityVrms": 2.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/jc5 ('Unbalanced: 33 kΩ'); https://www.audioadvisor.com/prnt-pahajc5-blk ('Input Impedance (unbal. / bal.): 33 kΩ / 66 kΩ')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 400 W/8 Ω = √(400×8) = 56.57 V; ÷ 28.28 = 2.0 V. Rated 'Input Sensitivity (28.28 V into 8 Ω): Unbalanced: 1 V' (https://parasound.com/products/jc5; https://www.audioadvisor.com/prnt-pahajc5-blk); consistent with HFN measured 2100 mV for 400 W (https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report)",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/jc5 ('Balanced: 66 kΩ,(33 kΩ per leg)'); https://www.audioadvisor.com/prnt-pahajc5-blk (66 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report (Hi-Fi News lab: 'Input sensitivity (for 0dBW/400W): 105mV / 2100mV (balanced)')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://parasound.com/products/jc5 ('400 watts x 2, 8 Ω', '600 watts x 2, 4 Ω', both channels driven, 120 VAC); https://www.audioadvisor.com/prnt-pahajc5-blk (same, 0.05% THD); https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1245-parasound-halo-jc5-stereo-mono-amplifier (400/600 W); HFN measured 405 W / 700 W at <1 % THD (https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://parasound.com/products/jc5 – lowest rated load 4 Ω (no 2 Ω rating; HFN measured 1680 W dynamic into 2 Ω, https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report ('Output impedance (20Hz–20kHz/100kHz): 0.022–0.040ohm / 0.177ohm'; text: '~0.02ohm through the audio range') – low end stored; rated DF 1000 @20 Hz (https://parasound.com/products/jc5) = 0.008 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from measured: 20·log10(2.828 V / 0.105 V) = 28.6 dB (HFN 105 mV for 0 dBW/8 Ω; also 56.57 V / 2.1 V = 28.6 dB at 400 W; https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report); rated 'Total Gain: 29 dB' (https://parasound.com/products/jc5; https://www.audioadvisor.com/prnt-pahajc5-blk)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report ('2100mV (balanced)' for 400 W/8 Ω); rated-derived 2.0 V unbalanced (https://parasound.com/products/jc5)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://parasound.com/products/jc5",
+    "https://www.parasound.com/jc5.php",
+    "https://www.audioadvisor.com/prnt-pahajc5-blk",
+    "https://hifinews.com/content/parasound-halo-jc5-power-amplifier-lab-report",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1245-parasound-halo-jc5-stereo-mono-amplifier"
+  ],
+  "notes": "Stereo class-A/AB power amp (12 W/ch pure class A), $7,000; successor of Halo A 21+. One pair RCA + one pair XLR inputs. Rated (both ch. driven, 120 VAC, <0.05 % THD): 400 W/8 Ω, 600 W/4 Ω; bridged mono 1200 W/8 Ω (bridged 4 Ω not recommended; not modelled). No 2 Ω rating → ratedMinImpedanceOhm 4 although HFN shows 1680 W/2 Ω and 1180 W/1 Ω dynamic. Hi-Fi News lab: 405/700 W continuous (<1 %), 515/960/1680/1180 W dynamic 8/4/2/1 Ω, Zout 0.022–0.040 Ω (20 Hz–20 kHz), 0.177 Ω @100 kHz, sensitivity 105 mV/0 dBW and 2100 mV/400 W (labelled balanced), A-wt S/N 89.7 dB re 0 dBW. Measured vs rated: Zout 0.022 Ω measured vs 0.008 Ω from rated DF 1000 (Audio Advisor also prints '>1,200' in the spec table and '1,000' in text) – measured kept; gain 28.6 dB measured-derived vs 29 dB rated. Balanced sensitivity rated '1 V per leg' – HFN measurement shows balanced gain ≈ unbalanced. Peak current 90 A/ch; S/N >116 dB IHF-A. SoundStage! review links BHK Labs measurements (not fetched); audioXpress Sep 2021 bench test (Yaniger) only as teaser."
+}

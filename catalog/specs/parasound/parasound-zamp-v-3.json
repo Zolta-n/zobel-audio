@@ -1,0 +1,119 @@
+{
+  "id": "parasound-zamp-v-3",
+  "name": "Zamp v.3",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 45
+            },
+            {
+              "ohm": 4,
+              "watts": 60
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 25.5,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/zc-zamp ('Input impedance: 33 k Ω'); https://www.kronosav.com/en-ie/products/parasound-zamp-v-3 ('33 k Ω'); manual https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12 / https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12 ('33 k')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://parasound.com/products/zc-zamp ('Input sensitivity: 1.0 V for full output') – conflicts with manual https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12/https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12 and https://www.kronosav.com/en-ie/products/parasound-zamp-v-3 ('600 mV; 1.5 V for full output'), see notes",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://parasound.com/products/zc-zamp ('45 watts RMS x 2, 20 Hz - 20 kHz, 8 Ω, both channels driven'; '60 watts RMS x 2, ... 4 Ω'); https://www.kronosav.com/en-ie/products/parasound-zamp-v-3 (same); manual https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12 (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://parasound.com/products/zc-zamp; https://www.kronosav.com/en-ie/products/parasound-zamp-v-3; https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12 – lowest rated stereo load is 4 Ω (no 2 Ω rating; bridged '8 Ω, minimum impedance')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 400 = 0.02 Ω from 'Damping Factor: 400 at 20 Hz' in the Zamp v.3 owner's manual (https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12; https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12); current parasound.com page lists no DF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://parasound.com/products/zc-zamp ('Gain: 25.5 dB stereo; 31.5 dB bridged mono (level controls at maximum)'); consistent with 1.0 V → √(45×8) = 18.97 V = 25.6 dB; manual's 1.5 V would imply 22.0 dB – see notes",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://parasound.com/products/zc-zamp ('1.0 V for full output') – manual/Kronos say 1.5 V, see notes",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://parasound.com/products/zc-zamp",
+    "https://www.kronosav.com/en-ie/products/parasound-zamp-v-3",
+    "https://www.manualsdir.com/manuals/172047/parasound-zamp-v3.html?page=12",
+    "https://manualsonline.com/manuals/mfg/parasound/zamp_v3.html?p=12"
+  ],
+  "notes": "Sold as ZC ZAmp V3 ($350), half-rack Class-AB stereo/zone amp. RCA inputs + looping RCA line outputs (pass-through, not modelled), 5-way speaker terminals, front-panel headphone jack (official page + Kronos AV 'Headphone jack'; no specs, jack size not stated – stored as trs), level controls, bridge switch. Rated: 45 W/8 Ω, 60 W/4 Ω both ch.; bridged 90 W/8 Ω min (not modelled). CONFLICT for checker: current parasound.com page says 'Input sensitivity 1.0 V for full output' and 'Gain 25.5 dB stereo' (self-consistent: 18.97 V/1.0 V = 25.6 dB); the Zamp v.3 owner's manual (manualsdir/manualsonline) and Kronos AV say '600 mV; 1.5 V for full output' (→ 22.0 dB). Official current values stored, status verify. DF 400 at 20 Hz only in the manual → Zout 0.02 Ω derived (verify). THD <0.07 % full power (manual: 0.07 % 8 Ω / 0.1 % 4 Ω); S/N 116 dB A-wt. No bench measurements found. archive.org manual PDF redirect blocked; Audio Advisor pazampv3-blk returned the homepage."
+}

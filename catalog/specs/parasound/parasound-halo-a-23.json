@@ -1,0 +1,114 @@
+{
+  "id": "parasound-halo-a-23",
+  "name": "Halo A 23+",
+  "category": "power_amp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": 1.265
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 33000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 160
+            },
+            {
+              "ohm": 4,
+              "watts": 240
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.265
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/a23 ('Unbalanced: 33 kΩ'); https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black ('33 kΩ / 66 kΩ')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 160 W/8 Ω = √(160×8) = 35.78 V; ÷ 28.28 V per 1 V in = 1.265 V. Rated 'Input Sensitivity for 28.28 V Out (8 Ω Load): Unbalanced 1 V' (https://parasound.com/products/a23; https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black '1 V (unbalanced)')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/a23 ('Balanced: 66 kΩ,(33 kΩ per leg)'); https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black ('66 kΩ') – per-leg value stored, as for Halo Hint 6",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://parasound.com/products/a23 ('Stereo Mode (0.06% THD): 160 watts x 2, 8 Ω both channels driven'; '240 watts x 2, 4 Ω both channels driven'); https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black ('160 W × 2', '240 W × 2')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://parasound.com/products/a23; https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black – lowest rated stereo load is 4 Ω (no 2 Ω rating; bridged 4 Ω 'not recommended')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 / DF = 8 / 800 = 0.01 Ω from rated damping factor '> 800 at 20 Hz' (https://parasound.com/products/a23; https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black) – upper bound",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://parasound.com/products/a23 ('Total Gain: 29 dB'); https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black ('Total Gain 29 dB'); matches 20·log10(28.28/1) = 29.0 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated 160 W/8 Ω = √(160×8) = 35.78 V; ÷ 28.28 V per 1 V in = 1.265 V. Rated 'Input Sensitivity for 28.28 V Out (8 Ω Load): Unbalanced 1 V' (https://parasound.com/products/a23; https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black '1 V (unbalanced)')",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://parasound.com/products/a23",
+    "https://www.audioadvisor.com/products/parasound-halo-a23-stereo-amplifier-black"
+  ],
+  "notes": "Record is for the CURRENT Halo A 23+ (parasound.com/products/a23 titled 'HALO A23+ Power Amp'), not the original 2004 A 23. Rated (120 VAC, 20 Hz–20 kHz, both ch.): 160 W/8 Ω and 240 W/4 Ω at 0.06 % THD; 210/300 W at 0.9 % THD; bridged 500 W/8 Ω (600 W at 0.9 %), bridged 4 Ω not recommended (bridged not modelled). DF >800 at 20 Hz → Zout ≤0.01 Ω. Total gain 29 dB rated (= 1 V for 28.28 V). Inputs: 1 RCA pair + 1 XLR pair, plus RCA loop output (pass-through, not modelled). XLR sensitivity left null on purpose: Parasound writes '1 V per leg' for 28.28 V – if that means 2 V differential the full-power XLR sensitivity would be 2.53 V, if it means 1 V differential it is 1.265 V; checker should settle. XLR impedance stored per leg (33 kΩ; 66 kΩ total). Official page + Audio Advisor agree on all values. No bench measurements found for the A 23+ (Stereophile/HomeTheaterHifi measured the original A 23 only)."
+}

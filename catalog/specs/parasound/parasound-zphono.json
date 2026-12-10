@@ -1,0 +1,108 @@
+{
+  "id": "parasound-zphono",
+  "name": "Zphono",
+  "category": "preamp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 150,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 61
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://parasound.com/products/zc-zphono (rear MM/MC gain switch); https://www.snapav.com/shop/en/snapav/para-zphono",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/zc-zphono ('MM, 47 k Ω'); https://www.snapav.com/shop/en/snapav/para-zphono ('MM: 47 k Ω'); https://houseofstereo.com/es/products/parasound-zphono-phono-preamplifier ('47k ohms (MM)'); Z-series manual https://www.manualsdir.com/manuals/184406/parasound-z-series.html?page=6 ('Input Impedance: 47 k ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://parasound.com/products/zc-zphono ('Input capacitance: 150 pF')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://parasound.com/products/zc-zphono ('Gain at 1 kHz: MM, 46dB'); https://www.snapav.com/shop/en/snapav/para-zphono; https://houseofstereo.com/es/products/parasound-zphono-phono-preamplifier; consistent with manual https://www.manualsdir.com/manuals/184406/parasound-z-series.html?page=6 'MM: 5 mV' for 1.1 V (= 46.8 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://parasound.com/products/zc-zphono; https://www.snapav.com/shop/en/snapav/para-zphono",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/zc-zphono ('MC, 100 Ω'); https://www.snapav.com/shop/en/snapav/para-zphono ('MC: 100 Ω'); https://houseofstereo.com/es/products/parasound-zphono-phono-preamplifier ('100 ohms (MC)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://parasound.com/products/zc-zphono ('Gain at 1 kHz: ... MC, 61 dB'); https://www.snapav.com/shop/en/snapav/para-zphono; https://houseofstereo.com/es/products/parasound-zphono-phono-preamplifier; consistent with manual https://www.manualsdir.com/manuals/184406/parasound-z-series.html?page=6 'MC: 0.9 mV' for 1.1 V (= 61.7 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://parasound.com/products/zc-zphono",
+    "https://www.snapav.com/shop/en/snapav/para-zphono",
+    "https://houseofstereo.com/es/products/parasound-zphono-phono-preamplifier",
+    "https://www.manualsdir.com/manuals/184406/parasound-z-series.html?page=6",
+    "https://cellphone.manualsonline.com/manuals/mfg/parasound/zphono_phono_preamplifier.html?p=6"
+  ],
+  "notes": "Sold as ZC ZPhono ($150). Single RCA input pair with rear MM/MC switch (two phono_in ports model the two switch positions on the same jacks), RCA output pair, ground post ('Gold-plated RCA input and output jacks', parasound.com). Rated: gain 46 dB MM / 61 dB MC at 1 kHz; 47 kΩ MM / 100 Ω MC; 150 pF input capacitance (stored on MM port); sensitivity 5 mV (MM) / 0.9 mV (MC) for 1.1 V out; overload 200 mV MM / 36 mV MC (MO/MD manual; Audio Advisor pazphono-blk lists MM overload 220 mV); S/N 75 dB ref 5 mV (Audio Advisor). Output impedance and maximum output voltage NOT published anywhere found → null. CONFLICT for checker: older Z-series manual (manualsdir/manualsonline) lists only 'Input Impedance: 47 k ohms' (no separate MC load) – the current parasound.com page, Snap One and House of Stereo give MC 100 Ω; current values stored. No bench measurements found (Stereophile 'Entry Level' and S&V test are for the Zphono·USB, a different model). archive.org manual PDF redirect host was blocked."
+}

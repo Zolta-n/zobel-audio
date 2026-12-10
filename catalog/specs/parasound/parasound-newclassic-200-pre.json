@@ -1,0 +1,439 @@
+{
+  "id": "parasound-newclassic-200-pre",
+  "name": "NewClassic 200 Pre",
+  "category": "preamp",
+  "manufacturer": "Parasound",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.875
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.875
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.875
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.875
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 150,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 50
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": 3.5,
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "Burr-Brown PCM1798"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('Input Impedance: 24k Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Line Level Input Impedance: 24k Ohms'); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated max output 3.5 V × (250 mV in / 1 V out) = 0.875 V for full output at volume 100. https://parasound.com/products/nc-200pre, https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf, https://vinylsound.ca/products/parasound-200-pre: '250mv = 1V output, Total gain = 12 dB (volume set to 100)', 'Maximum output = 3.5V'",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('Input Impedance: 24k Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Line Level Input Impedance: 24k Ohms'); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated max output 3.5 V × (250 mV in / 1 V out) = 0.875 V for full output at volume 100. https://parasound.com/products/nc-200pre, https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf, https://vinylsound.ca/products/parasound-200-pre: '250mv = 1V output, Total gain = 12 dB (volume set to 100)', 'Maximum output = 3.5V'",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('Input Impedance: 24k Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Line Level Input Impedance: 24k Ohms'); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated max output 3.5 V × (250 mV in / 1 V out) = 0.875 V for full output at volume 100. https://parasound.com/products/nc-200pre, https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf, https://vinylsound.ca/products/parasound-200-pre: '250mv = 1V output, Total gain = 12 dB (volume set to 100)', 'Maximum output = 3.5V'",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('Input Impedance: 24k Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Line Level Input Impedance: 24k Ohms'); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated max output 3.5 V × (250 mV in / 1 V out) = 0.875 V for full output at volume 100. https://parasound.com/products/nc-200pre, https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf, https://vinylsound.ca/products/parasound-200-pre: '250mv = 1V output, Total gain = 12 dB (volume set to 100)', 'Maximum output = 3.5V'",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.7.cartridgeType": {
+      "source": "https://parasound.com/products/nc-200pre ('Phono input for MM or MC cartridges'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (Input 1 Type switch MM/MC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.cartridgeType": {
+      "source": "https://parasound.com/products/nc-200pre ('Phono input for MM or MC cartridges'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (Input 1 Type switch MM/MC)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('MM: 40 dB / 47 k Ω'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.gainDb": {
+      "source": "https://parasound.com/products/nc-200pre ('MM: 40 dB / 47 k Ω'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.inputCapacitancePf": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Phono Stage Input Capacitance: 150pF')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.inputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('MC: 50 dB / 100 Ω'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.gainDb": {
+      "source": "https://parasound.com/products/nc-200pre ('MC: 50 dB / 100 Ω'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('DAC Maximum Sampling Rates (PCM only): USB: 96kHz - 24 bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('DAC Maximum Sampling Rates (PCM only): USB: 96kHz - 24 bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('DAC Maximum Sampling Rates (PCM only): USB: 96kHz - 24 bit')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.formats": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxSampleRateKhz": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxBitDepth": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('Optical: 192kHz - 24 bit', 'Coax: 192kHz - 24 bit', PCM only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://parasound.com/products/nc-200pre ('Output Impedance: 470 Ohms'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same); https://hometheaterhifi.com/reviews/amplifier/preamplifier/parasound-new-classic-200-preamplifier-review/ (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://parasound.com/products/nc-200pre ('Maximum output = 3.5V'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://parasound.com/products/nc-200pre ('Total gain = 12 dB (volume set to 100)'); https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf (same); https://vinylsound.ca/products/parasound-200-pre (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf ('DAC IC: Burr-Brown PCM1798'); https://vinylsound.ca/products/parasound-200-pre ('Burr-Brown 192kHz-24 bit DAC')",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://parasound.com/products/nc-200pre",
+    "https://parasound.com/200_Pre.php",
+    "https://audioadvisor.com/content/pdf/Parasound_200_Pre_Preamplifier_Manual.pdf",
+    "https://vinylsound.ca/products/parasound-200-pre",
+    "https://hometheaterhifi.com/reviews/amplifier/preamplifier/parasound-new-classic-200-preamplifier-review/"
+  ],
+  "notes": "Preamp/DAC with MM/MC phono, tone controls and headphone amp ($750). Ports (manual): inputs.0 Input 1 (line when Input 1 Type switch not on phono), inputs.1 Input 2, inputs.2 Input 3/Aux, inputs.3 front 3.5 mm Aux (shares Input 3; 'Line Level Input Impedance 24k' applied – verify), inputs.4–6 Bypass L/R, Sub 1, Sub 2 (straight pass-through, volume has no effect; no electrical specs), inputs.7/8 Input 1 in MM (47 kΩ, 40 dB, 150 pF) / MC (100 Ω, 50 dB) mode, inputs.9 USB (PCM 96/24), inputs.10 coax, inputs.11 optical (PCM 192/24). Outputs: outputs.0 L/R main (variable; 470 Ω, 3.5 V, 12 dB at volume 100; unity at 76), outputs.1 L/R Rec/Fixed, outputs.2 Sub <80 Hz (mono LPF), outputs.3 Sub full range (mono L+R), outputs.4 headphone 3.5 mm (no specs published). Connector type of rear outputs/inputs not stated by any source – RCA assumed (NewClassic line); the manual has one stray sentence about 'Balanced XLR outputs' in the Bypass section (probably carried over from the Halo P 6 manual) – checker verify. THD <0.03 %, S/N >100 dB IHF-A, FR 20 Hz–20 kHz +0/−0.05 dB. DAC Burr-Brown PCM1798 (manual; HTHF review says DAC from Halo P 5). No bench measurements found (SoundStage! Access/Dagogo/HTHF reviews without lab data)."
+}
