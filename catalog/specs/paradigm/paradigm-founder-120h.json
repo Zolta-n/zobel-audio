@@ -1,0 +1,55 @@
+{
+  "id": "paradigm-founder-120h",
+  "name": "Founder 120H",
+  "category": "speaker",
+  "manufacturer": "Paradigm",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": null,
+          "minImpedanceOhm": 3.44,
+          "sensitivityDb_2_83V_1m": 93.3,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/paradigm-founder-120h-loudspeaker-measurements (Stereophile: minimum 3.44 ohms at 600Hz; minimum EPDR 1.5 ohms 360–410Hz); https://hifinews.com/content/paradigm-founder-120h-loudspeaker-lab-report (Hi-Fi News lab: minimum 3.5ohm @ 630Hz)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://hifinews.com/content/paradigm-founder-120h-loudspeaker-lab-report (Hi-Fi News lab: 93.3 dB/2.83 V/1 m at 1 kHz; 91.1 dB mean; 88.9 dB IEC); https://stereophile.com/content/paradigm-founder-120h-loudspeaker-measurements (Stereophile B-weighted estimate 90 dB(B)/2.83V/m); rated 92 dB/2.83V/m anechoic (https://stereophile.com/content/paradigm-founder-120h-loudspeaker-specifications; https://www.quebecacoustic.com/wp-content/uploads/2021/03/paradigm-founder-series-spec-sheet__.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.quebecacoustic.com/wp-content/uploads/2021/03/paradigm-founder-series-spec-sheet__.pdf (Founder 120H 'Maximum Input Power: 300 watts'; recommended amp 15–400 W)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "nominalImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/content/paradigm-founder-120h-loudspeaker-lab-report",
+    "https://stereophile.com/content/paradigm-founder-120h-loudspeaker-measurements",
+    "https://stereophile.com/content/paradigm-founder-120h-loudspeaker-specifications",
+    "https://www.quebecacoustic.com/wp-content/uploads/2021/03/paradigm-founder-series-spec-sheet__.pdf"
+  ],
+  "notes": "HYBRID – scope question for the coordinator: 3-way floorstander whose 3× 8\" Carbon-X bass drivers are driven by an internal 1000 W (2000 W peak) amp with ARC Genesis DSP below ~300 Hz (Stereophile spec: crossovers 2nd order at 2.4 kHz and 300 Hz analog/digital; spec sheet says 500 Hz bass crossover); the speaker terminals feed only the passive 1\" AL-MAC tweeter + 6\" AL-MAG midrange section (needs mains power). Record describes the PASSIVE load the external amp sees. Measured: HFN 93.3 dB/2.83 V @1 kHz (stored, per Founder-100F convention of HFN 1 kHz figure) vs HFN mean 91.1 dB, HFN IEC 88.9 dB and Stereophile 90 dB(B) – spread of ~3 dB, so status verify; rated 92 dB anechoic / 95 dB in-room. Min impedance 3.44 Ω @600 Hz (Stereophile) / 3.5 Ω @630 Hz (HFN) → corroborated; impedance rises to ~100 Ω at 20 Hz because the midrange is high-passed (HFN: 'does not present a tough/high current load'), but Stereophile notes EPDR min 1.5 Ω at 360–410 Hz and <3 Ω over much of the band. Nominal: Stereophile spec box prints 'Nominal impedance: 8 ohms' while Paradigm says 'compatible with 8 ohms'; neither lab gives a nominal → null. Max input power 300 W from the Founder spec sheet only (single source). If the catalog excludes hybrids, set needs_review/skipped instead."
+}

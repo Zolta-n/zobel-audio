@@ -1,0 +1,54 @@
+{
+  "id": "paradigm-monitor-se-atom",
+  "name": "Monitor SE Atom",
+  "category": "speaker",
+  "manufacturer": "Paradigm",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": null,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 50
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.paradigm.com/en/monitor-se-atom ('Sensitivity Room / Anechoic: 89 dB / 86 dB'); https://www.stoneaudio.co.uk/products/paradigm-monitor-se-atom-bookshelf-speakers (same figures, Paradigm spec copy)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.paradigm.com/en/monitor-se-atom ('Maximum Input Power: 50 watts'); https://www.stoneaudio.co.uk/products/paradigm-monitor-se-atom-bookshelf-speakers (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "nominalImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.paradigm.com/en/monitor-se-atom",
+    "https://www.stoneaudio.co.uk/products/paradigm-monitor-se-atom-bookshelf-speakers"
+  ],
+  "notes": "Passive 2-way standmount (1\" X-PAL aluminium dome tweeter w/ PPA lens, 5.5\" mineral-filled polypropylene mid/bass), 2nd-order crossover at 2.3 kHz. Rated: sensitivity 86 dB anechoic / 89 dB in-room (Paradigm's usual 2.83 V/1 m rating, but the product page does not state the voltage – stored anechoic per convention, checker please confirm 2.83 V basis), impedance only 'Compatible with 8 ohms' (no nominal or minimum published → null), suitable amp 15–100 W, max input 50 W (stored as rated power handling). No bench measurements of the SE Atom found (Stereophile measured older Atom v3/v5, different model – not used). paradigm.com/en/passive/monitor-se-atom (CSV URL) content is the same page as /en/monitor-se-atom (surfaced by search)."
+}

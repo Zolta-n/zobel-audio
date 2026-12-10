@@ -1,0 +1,54 @@
+{
+  "id": "paradigm-monitor-se-6000f",
+  "name": "Monitor SE 6000F",
+  "category": "speaker",
+  "manufacturer": "Paradigm",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.5,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audio.com.pl/files/cmo/2526-ParadigMonitor_se6000F.pdf (Audio (PL) lab test table: nominal impedance 4 Ω; text notes Paradigm only says 'compatible with 8 Ω'); Paradigm: 'Compatible with 8 ohms' (https://www.paradigm.com/en/monitor-se-6000f)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://audio.com.pl/files/cmo/2526-ParadigMonitor_se6000F.pdf (Audio (PL) lab: 'Minimum przy 180 Hz ma wartość 3,5 Ω')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://audio.com.pl/files/cmo/2526-ParadigMonitor_se6000F.pdf (Audio (PL) lab: 89 dB at 2.83 V/1 m, '1 dB below the manufacturer's 90 dB anechoic'); rated 90 dB anechoic / 93 dB in-room (https://www.paradigm.com/en/monitor-se-6000f)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.paradigm.com/en/monitor-se-6000f ('Maximum Input Power: 100 watts'); https://audio.com.pl/files/cmo/2526-ParadigMonitor_se6000F.pdf (table: rated power 100 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audio.com.pl/files/cmo/2526-ParadigMonitor_se6000F.pdf",
+    "https://www.paradigm.com/en/monitor-se-6000f",
+    "https://hometechnologyreview.com/paradigm-monitor-se-6000f-floorstanding-speakers-reviewed/"
+  ],
+  "notes": "Passive 3-way floorstander (1\" X-PAL aluminium dome tweeter w/ PPA lens, 5.5\" polypropylene midrange, 3× 5.5\" polypropylene woofers), 2nd-order crossovers at 3.0 kHz and 800 Hz. Rated: sensitivity 90 dB anechoic / 93 dB in-room, 'Compatible with 8 ohms', suitable amp 15–130 W, max input 100 W (stored as rated power handling). Measured (Audio magazine, Poland, lab test PDF): 89 dB/2.83 V/1 m (stored; 1 dB under rated anechoic → corroborated), nominal 4 Ω (status verify vs Paradigm's '8-ohm compatible'), minimum 3.5 Ω @180 Hz. Polish PDF read via WebFetch translation – checker please confirm the table values. Home Technology Review quotes '93 dB efficiency' (= in-room figure), not used."
+}
