@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 (Asia/Shanghai) – batch 54, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (parasound-newclassic-200-integrated, zphono, halo-a-23, newclassic-2125-v-2, zamp-v-3, halo-p-6, newclassic-200-pre, jc-1-plus, jc-5, jcm-250, jc-3-plus, newclassic-275-v-2, zphono-xrm, zpre3; paradigm-founder-100f); needs_review: 0. Measured: JC 5 (HFN: Zout 0.022 Ω, 2.1 V sens.), Founder 100F (HFN: 89.6 dB/2.83 V, min 3.2 Ω @119 Hz; Audioholics ~4 Ω); rest rated. Parasound queue done; Paradigm continues at paradigm-monitor-se-atom (835 todo rows left).
+- For the checker / owner: Halo A 23 record = current A 23+; XLR sensitivity null on A 23+/JC 1+/JCM 250 ("1 V per leg" ambiguous); Zamp v.3 1.0 V/25.5 dB (page) vs 1.5 V (manual), Zout from manual DF only; NC 275 v.2 derived gain 30.5 dB vs rated "28 dB"; Zphono XRM MC load 50–1050 Ω (lineup note said 550); JC 3+ variable MC load stored as 550 Ω top of range (verify); NC 200INT many nulls (amp gain, DF, headphone), Snap One 160/240 W table ignored (Hint 6 copy); Zphono no output Zout/max; P 6 7.5 V max out on RCA only (verify); NC 200PRE/Zpre3 connectors assumed RCA; JCM 250 DF single retailer; Founder 100F nominal 4 Ω from HFN (Paradigm: "compatible with 8 Ω"); JC 1+ Stereophile 2020 measurements paywalled (2003 JC 1 not used).
+- Checked: 15 (batch-52 A-T AWAS, AP2000Ti, IEX1, A990Z, A550Z, AD500X, R70xa, R30x, M70x, M60xa, M40x, M30x, M20x, E70, E50): 13 checked, 2 needs_review (M30x, M20x: rated 96 dB/mW vs single RAA sample 4–6 dB higher, RAA page unreachable for re-check). Fix: M70x sensitivity 102.7 dB/mW (RAA band avg) → 113.9 dB/V (RAA 1 kHz mean). Sources added (zZounds, Audio46, B&H, Sound Pure, A-T en-gb, ATH-PACK5 sheet). Price flags: A550Z A-T US $119 vs $149 listed; AWAS $1,399 vs $1,499 listed. Batch-53 records (A-T E40, Benchmark, JDS Labs, Parasound 2250 v.2/Hint 6) and batch 54 remain to be checked.
+- Owner ideas: XLR sensitivity convention for "per leg" ratings; store variable MC load as top or bottom of range?; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). parasound.com/paradigm.com pages only via search-surfaced URLs; AnalogPlanet, archive.org manuals, audioXpress JC 5 bench test unreachable.
+- Validator: 0 errors, 165 warnings (791 files; no new warnings).
+
 ## 2026-12-10 04:45 (Asia/Shanghai) – batch 53, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (audio-technica-ath-e40; benchmark-dac3-b, ahb2, la4, dac3-hgc, hpa4, dac3-l; jds-labs-atom-amp-2, element-iv, atom-dac-2, atom-dac-2-plus, atom-phono, atom-amp-plus; parasound-newclassic-2250-v-2, halo-hint-6); needs_review: 0. Measured: Stereophile for DAC3 B (XLR level), AHB2, LA4, DAC3 HGC, HPA4; headphones.com for Element IV; rest rated. Queue continues at parasound-newclassic-200-integrated (850 todo rows left).
