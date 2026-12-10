@@ -1,0 +1,122 @@
+{
+  "id": "denon-dcd-3000ne",
+  "name": "DCD-3000NE",
+  "category": "source",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "chipset": "ESS ES9018K2M (32-bit/384 kHz) – Denon US lists '× 4', Phile-web says one per channel (quad-DAC configuration), with Ultra AL32 Processing"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php: analog output level '2.2 V (10 kΩ/kohms terminated)' SACD and CD; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html: 'Line Output Level 2.2Vrms (10kohm)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php: Dynamic range SACD '115 dB (Audible range)', CD '101 dB'; S/N 122 dB SACD/CD; same on https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html. Stored the SACD figure (converter-stage capability; CD figure is limited by the 16-bit medium) – rated, not A-weighted per AES17 as DacSection defines",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html: 'DAC Circuit ES9018K2M × 4 (PCM 384kHz/32bit, DSD 11.2MHz)'; https://www.phileweb.com/review/article/202412/10/5826.html: ES9018K2M one per channel (左右に各1基ずつ, i.e. 2 chips); https://www.areadvd.de/tests/test-denon-dcd-3000ne-hochklassiger-sacd-cd-player-mit-vierfach-dac-und-exzellentem-laufwerk/ and https://www.whathifi.com/news/denon-aims-to-deliver-truest-sonic-reproduction-from-premium-cd-sacd-player: ESS quad-DAC configuration, chip not named. Chip count conflict (4 vs 2) noted in string",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm, 660 nm) outputs are specified only electrically (https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php; https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html 'Coaxial/Optical input/output 0 / 1'). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated by Denon) and whether data-disc hi-res files are output at native rate is not published",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://manuals.denon.com/DCD3000NE/NA/en/YRWWSYgzkdztfj.php",
+    "https://www.denon.com/en-us/product/cd-players/dcd-3000ne/301005.html",
+    "https://www.areadvd.de/tests/test-denon-dcd-3000ne-hochklassiger-sacd-cd-player-mit-vierfach-dac-und-exzellentem-laufwerk/",
+    "https://www.phileweb.com/review/article/202412/10/5826.html",
+    "https://www.whathifi.com/news/denon-aims-to-deliver-truest-sonic-reproduction-from-premium-cd-sacd-player",
+    "https://audioreview.frieve.com/products/en/denon-dcd-3000ne/"
+  ],
+  "notes": "Flagship SACD/CD player (no digital inputs, no USB, no network, no headphone jack). NO balanced XLR output: areadvd.de 'Weder XLR-Analog noch AES/EBU oder USB-B (Digital) sind vorhanden'; Denon US spec lists only 'Fixed Analog Output (RCA) × 1' plus 1 coax + 1 optical out. Ports: outputs.0 fixed RCA, outputs.1 coax out, outputs.2 Toslink out. Rated (manuals.denon.com DCD3000NE NA spec page, denon.com US): 2.2 V/10 kΩ, FR SACD 2 Hz–50 kHz (−3 dB), CD 2 Hz–20 kHz (±0.5 dB), S/N 122 dB SACD/CD, DR 115 dB SACD / 101 dB CD, THD 0.0005% SACD / 0.0015% CD (1 kHz), coax 0.5 Vp-p/75 Ω, optical −15…−21 dBm, 35 W. Data discs: DSD 2.8/5.6 MHz, WAV/FLAC/AIFF ≤192 kHz/24-bit, ALAC ≤96 kHz (DVD-R/RW); CD-R ≤48 kHz. NO bench measurements found (no HFN/Stereophile/SoundStage! lab report located; audioreview.frieve.com states measurements not yet available; audio.com.pl test PDF blocked by robots). NOT FOUND: analogue output impedance, THD+N (only THD rated). FOR THE CHECKER: chipset count conflict ES9018K2M ×4 (Denon US) vs one per channel (Phile-web); dac.dynamicRangeDb = rated SACD DR (CD 101 dB); digital-out 44.1/16 derived (as DCD-1700NE)."
+}

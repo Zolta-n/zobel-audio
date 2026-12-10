@@ -1,0 +1,140 @@
+{
+  "id": "denon-home-amp",
+  "name": "Denon Home Amp",
+  "category": "integrated",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.2,
+          "maxInputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 125
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 43.0,
+          "inputSensitivityVrms": 0.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: LINE IN 'Input sensitivity/Input impedance: 200 mV/20 kΩ', 'Maximum allowable input level: 2.5 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: LINE IN 'Input sensitivity/Input impedance: 200 mV/20 kΩ', 'Maximum allowable input level: 2.5 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: LINE IN 'Input sensitivity/Input impedance: 200 mV/20 kΩ', 'Maximum allowable input level: 2.5 V'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.connector": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYlfbfpgxj.php: 'LINE IN connectors' (RCA L/R per https://www.denon.com/en-us/product/amplifiers/denon-home-amp/300983.html 'one pair of RCA L/R inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.denon.com/en-us/product/amplifiers/denon-home-amp/300983.html: digital inputs HDMI (eARC) and TOSLINK optical, 'LPCM' / Dolby Digital decoding; https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYlfbfpgxj.php: 'OPTICAL input connector'. Optical max sample rate/bit depth not found (manual page 'Supported audio formats (Optical)' https://manuals.denon.com/denonhomeamp/ALL/EN/FIQOSYjvkborkx.php could not be opened)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: '100 W + 100 W (8 Ω, 20 Hz - 20 kHz with 0.05 % T.H.D. LPF 20 kHz)', '125 W + 125 W (4 Ω, 1 kHz with 0.05 % T.H.D.)'; https://www.denon.com/en-us/product/amplifiers/denon-home-amp/300983.html: 100 W/8 Ω (0.05 %), 125 W/4 Ω (1 kHz, 0.1 %); https://www.stereonet.com/reviews/denon-home-amp-review: 100 W/8 Ω, 125 W/4 Ω claimed (Axign class D)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: speaker output '4 – 16 Ω'; https://www.denon.com/en-us/product/amplifiers/denon-home-amp/300983.html '4 – 16 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from rated output and LINE IN sensitivity (https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php): √(100 W × 8 Ω) = 28.28 V; 20·log10(28.28 / 0.200) = 43.0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php: LINE IN 200 mV",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYcxubpiej.php",
+    "https://manuals.denon.com/denonhomeamp/ALL/EN/DRDZSYlfbfpgxj.php",
+    "https://manuals.denon.com/denonhomeamp/ALL/EN/OKNRSYyqodrnii.php",
+    "https://www.denon.com/en-us/product/amplifiers/denon-home-amp/300983.html",
+    "https://www.stereonet.com/reviews/denon-home-amp-review"
+  ],
+  "notes": "HEOS Built-in streaming integrated (class D, Axign module), Denon sibling of the Marantz Model M1 (shared platform, ~285 different parts per Denon – M1 measurements NOT transferred). Network streaming (HEOS, AirPlay 2, Spotify Connect, Wi-Fi 5/Ethernet), Bluetooth and USB-A storage playback (WAV/FLAC/ALAC ≤24/192, DSD 2.8/5.6 MHz) are not modellable as ports – noted only. Physical ports (manual rear panel, denon.com US): inputs.0 RCA LINE IN (200 mV/20 kΩ, max 2.5 V); inputs.1 optical (PCM; max rate not found). NOT modelled: HDMI eARC/ARC input (no HDMI connector in schema; PCM/Dolby Digital+), USB-A (storage only, no USB-DAC), Ethernet, IR IN. outputs.0 speaker terminals 100 W/8 Ω, 125 W/4 Ω, 4–16 Ω. SUB OUT (mono RCA) not modelled as a line_out (low-passed mono, no specs). No headphone jack, no pre-out, no phono stage. Rated only – no bench measurements of the Home Amp found (StereoNET review has none). No damping factor published → outputImpedanceOhm null. Rated extras: S/N (IHF-A) 105 dB optical/HDMI, 91 dB LINE IN; FR 20 Hz–40 kHz ±3 dB (product page: 20 Hz–20 kHz ±1.5 dB); Dirac Live room correction; 70 W consumption. FLAG: 4 Ω rating THD 0.05 % in manual vs 0.1 % on product page (same 125 W). Note devices.csv scope remark: keep or drop if 'Home' range is treated as lifestyle."
+}

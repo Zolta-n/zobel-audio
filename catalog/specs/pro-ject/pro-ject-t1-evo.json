@@ -1,0 +1,63 @@
+{
+  "id": "pro-ject-t1-evo",
+  "name": "T1 EVO",
+  "category": "turntable",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4,
+          "internalImpedanceOhm": 750,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 350
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.project-audio.com/en/product/t1-evo/: 'Supplied with an Ortofon OM10 Moving Magnet cartridge'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT1EVO/PJAAT1EVO_Product Info Sheet.pdf (Pro-Ject product info sheet): Ortofon OM 10 Moving Magnet",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://ortofon.com/pages/om-series (Ortofon OM series data): OM 10 'Output voltage at 1000 Hz, 5cm/sec. 4 mV'; https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/pages/om-series: OM 10 'Internal impedance, DC resistance 750 Ohm' (inductance 450 mH); https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/pages/om-series: OM 10 'Recommended load resistance 47 kOhm'; https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Ortofon's OM 10 'Recommended load capacitance 200-500 pF' (https://ortofon.com/pages/om-series) → (200+500)/2 = 350 pF; retailer https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 lists 200-600 pF",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.project-audio.com/en/product/t1-evo/",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT1EVO/PJAAT1EVO_Product Info Sheet.pdf",
+    "https://ortofon.com/pages/om-series",
+    "https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10"
+  ],
+  "notes": "Base T1 EVO (no phono preamp – 'direct phono output'; T1 EVO Phono / BT are separate variants) with factory Ortofon OM10 MM, elliptical (Pro-Ject page; some US retailers call it OM10e). Outputs: RCA (Pro-Ject product info sheet), semi-symmetrical low-capacitance Connect it Phono E cable included (capacitance not stated). OM 10 data from Ortofon's OM series page: 4 mV @1 kHz 5 cm/s, 750 Ω DC resistance, 450 mH, 47 kΩ, 200–500 pF (350 pF midpoint stored, derived/verify; phono.cz shows 200–600 pF). No bench measurements found."
+}

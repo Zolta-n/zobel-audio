@@ -1,0 +1,87 @@
+{
+  "id": "denon-dp-450usb",
+  "name": "DP-450USB",
+  "category": "turntable",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": null,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.15,
+          "gainDb": 35.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://manuals.denon.com/DP450USB/ALL/en/WBSPSYttmufwwi.php: Cartridge 'MM type'; https://www.denon.com/en-us/product/turntables/dp-450usb: MM; cartridge included: https://www.denon.com/en-us/product/turntables/dp-450usb: 'Includes an MM cartridge' / 'pre-mounted MM cartridge'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://manuals.denon.com/DP450USB/ALL/en/WBSPSYttmufwwi.php; https://www.denon.com/en-us/product/turntables/dp-450usb: 'Equalizer off: 2.5 mV' / 'Rated Output 2.5 mV / 1 kHz' (groove velocity not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://manuals.denon.com/DP450USB/ALL/en/WBSPSYttmufwwi.php; https://www.denon.com/en-us/product/turntables/dp-450usb: 'Equalizer on: 150 mV' / 'Rated Output Phono EQ 150 mV / 1 kHz' – NOMINAL output at the (unstated) reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(150 mV EQ-on output / 2.5 mV EQ-off output) = 35.6 dB built-in phono EQ gain at 1 kHz (https://manuals.denon.com/DP450USB/ALL/en/WBSPSYttmufwwi.php)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://manuals.denon.com/DP450USB/ALL/en/WBSPSYttmufwwi.php",
+    "https://www.denon.com/en-us/product/turntables/dp-450usb"
+  ],
+  "notes": "Turntable with factory-supplied MM cartridge on a universal headshell (cartridge model not named by Denon; pre-mounted per denon.com; replacement stylus DSN-85; VTF 2.0 g) and a switchable built-in MM phono equalizer. One RCA output pair with an EQ ON/OFF switch: outputs.0 = EQ off (cartridge direct, 2.5 mV at 1 kHz), outputs.1 = EQ on (same RCA jacks, 150 mV at 1 kHz). Rated data only; no bench measurements found. outputs.1.maxOutputVrms holds the nominal 150 mV, not a clipping maximum (validator WARN expected) – verify; gain 35.6 dB derived. Turntable S/N 62 dB. Not published: groove velocity for the 2.5 mV rating, cartridge recommended load (47 kΩ MM norm not stated), load capacitance, internal impedance, EQ-on output impedance. USB-A (USB 2.0) port records to a USB flash drive as MP3 or WAV (bit/sample rate not published) – a recorder, not a digital audio output to a DAC, so not modelled as a port."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "denon-ah-d7200",
+  "name": "AH-D7200",
+  "category": "headphone",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 25,
+          "sensitivity": {
+            "value": 105,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.denon.com/on/demandware.static/-/Library-Sites-denon_northamerica_shared/default/dw46cf727e/downloads/ah-d7200-info-sheet-en.pdf ('Impedance 25 Ω'); owner's manual https://www.stassen.nl/images/Denon_AH-D7200_EN01_V01.pdf ('25 Ω'); SoundStage! Solo review https://soundstagesolo.com/index.php/equipment/headphones/183-denon-ah-d7200-headphones ('According to Denon's ratings, impedance is 25 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://www.denon.com/on/demandware.static/-/Library-Sites-denon_northamerica_shared/default/dw46cf727e/downloads/ah-d7200-info-sheet-en.pdf ('105 dB/mW'); owner's manual https://www.stassen.nl/images/Denon_AH-D7200_EN01_V01.pdf ('105 dB/mW'). CONFLICT: aggregator https://audioreview.frieve.com/products/en/denon-ah-d7200/ cites SoundStage!/NRC measurements as 99.7 dB/mW averaged 300 Hz–3 kHz (SoundStage measurement page could not be opened) – ~5 dB below rated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.denon.com/on/demandware.static/-/Library-Sites-denon_northamerica_shared/default/dw46cf727e/downloads/ah-d7200-info-sheet-en.pdf",
+    "https://www.stassen.nl/images/Denon_AH-D7200_EN01_V01.pdf",
+    "https://soundstagesolo.com/index.php/equipment/headphones/183-denon-ah-d7200-headphones",
+    "https://audioreview.frieve.com/products/en/denon-ah-d7200/",
+    "https://www.denon.com/en-us/product/over-ear-headphones/ah-d7200/137175.html"
+  ],
+  "notes": "Closed-back dynamic (walnut cups, 50 mm FreeEdge nano-fibre driver), detachable 3.0 m dual-entry cable with 6.3 mm plug (manual) → unbalanced TRS headphone_load. Rated (info sheet + manual): 25 Ω, 105 dB/mW, 1,800 mW max input, 5 Hz–55 kHz; denon.com US product page lists no electrical specs. No direct bench impedance/sensitivity opened: SoundStage!/NRC measurements page (soundstagenetwork.com id=2053) blocked; frieve aggregator quotes it at 99.7 dB/mW (300 Hz–3 kHz avg) – rated stored, status verify. Checker: try the SoundStage! measurements page and RAA."
+}

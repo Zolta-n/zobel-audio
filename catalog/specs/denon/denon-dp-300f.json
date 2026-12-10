@@ -1,0 +1,90 @@
+{
+  "id": "denon-dp-300f",
+  "name": "DP-300F",
+  "category": "turntable",
+  "manufacturer": "Denon",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": null,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.15,
+          "gainDb": 35.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.denon.com/en-us/product/turntables/dp-300f: 'Cartridge: Moving Magnet (MM)'; https://manualslib.com/manual/228439/Denon-Dp-300f.html?page=10: 'MM type'; cartridge included: owner's manual accessories (https://www.manualsdir.com/manuals/78595/denon-dp-300f.html?page=5): 'Head shell with cartridge'; https://target.com/p/denon-dp-300f-fully-automatic-analog-turntable-with-mm-cartridge/-/A-76734819: 'includes a pre mounted cartridge', box 'Head Shell with Cartridge'; Digital Cinema spec PDF: 'Includes High-grade MM Cartridge'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.denon.com/en-us/product/turntables/dp-300f; https://manualslib.com/manual/228439/Denon-Dp-300f.html?page=10 ('With equalizer OFF : 2.5 mV' / 'With equalizer ON : 150 mV'): 'Equalizer off: 2.5 mV' / 'Rated Output 2.5 mV / 1 kHz' (groove velocity not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.denon.com/en-us/product/turntables/dp-300f; https://manualslib.com/manual/228439/Denon-Dp-300f.html?page=10 ('With equalizer OFF : 2.5 mV' / 'With equalizer ON : 150 mV'): 'Equalizer on: 150 mV' / 'Rated Output Phono EQ 150 mV / 1 kHz' – NOMINAL output at the (unstated) reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived: 20·log10(150 mV EQ-on output / 2.5 mV EQ-off output) = 35.6 dB built-in phono EQ gain at 1 kHz (https://www.denon.com/en-us/product/turntables/dp-300f)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.denon.com/en-us/product/turntables/dp-300f",
+    "https://manualslib.com/manual/228439/Denon-Dp-300f.html?page=10",
+    "https://www.manualsdir.com/manuals/78595/denon-dp-300f.html?page=5",
+    "https://target.com/p/denon-dp-300f-fully-automatic-analog-turntable-with-mm-cartridge/-/A-76734819",
+    "https://www.digitalcinema.com.au/media/digitalcinema/product-spec/Denon-DP-300F-Turntable-Player/Denon-DP-300F-Turntable-Specifications-Digital-Cinema.pdf"
+  ],
+  "notes": "Turntable with factory-supplied MM cartridge on a universal headshell (cartridge model not named by Denon; inclusion now CONFIRMED: manual accessories 'Head shell with cartridge', Target 'pre mounted cartridge'; stylus number CONFLICT: denon.com US lists 'Stylus version CN-6518', manual/Target/Digital Cinema list DSN-85; VTF 2.0 g, cartridge 5 g) and a switchable built-in MM phono equalizer. One RCA output pair with an EQ ON/OFF switch: outputs.0 = EQ off (cartridge direct, 2.5 mV at 1 kHz), outputs.1 = EQ on (same RCA jacks, 150 mV at 1 kHz). Rated data only; no bench measurements found. outputs.1.maxOutputVrms holds the nominal 150 mV, not a clipping maximum (validator WARN expected) – verify; gain 35.6 dB derived. Turntable S/N 60 dB. Not published: groove velocity for the 2.5 mV rating, cartridge recommended load (47 kΩ MM norm not stated), load capacitance, internal impedance, EQ-on output impedance. Fully automatic belt drive, 33/45 rpm."
+}
