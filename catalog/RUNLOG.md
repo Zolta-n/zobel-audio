@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-10 12:44 (Asia/Shanghai) – batch 55, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 Paradigm (monitor-se-atom, founder-120h, founder-40b, monitor-se-3000f, monitor-se-6000f, premier-820f-v2, premier-720f-v2, premier-220b-v2, premier-120b-v2, founder-80f, monitor-se-8000f, persona-7f, persona-5f, persona-3f, persona-b); needs_review: 0. Measured: Founder 120H (Stereophile + HFN), Founder 40B (Newport Test Labs), Monitor SE 6000F (Audio PL), Persona 5F (Stereophile), Persona 3F (S&V), Persona B (HFN); rest rated. Paradigm queue done; Q Acoustics continues at q-acoustics-5040 (820 todo rows left).
+- For the checker / owner: Founder 120H is a hybrid (powered bass) – collected as passive mid/treble load, owner decides scope (skip if hybrids excluded); Paradigm gives only "compatible with 8 Ω" → nom/min Z null on the 9 rated-only models; Premier v2 / Founder 80F sensitivity voltage not printed (anechoic stored, verify); sensitivity at HFN 1 kHz stored for 120H (93.3) and Persona B (90.5) per 100F template, both verify (means 91.1 / 87.2); Persona 7F 89 dB vs prelim ">90"; Persona 5F nominal null (Stereophile "4 Ω-capable amp"); 6000F Polish lab PDF read via translation.
+- Checked: 15 (batch-53 A-T E40, Benchmark DAC3 B/AHB2/LA4/DAC3 HGC/HPA4/DAC3 L, JDS Atom Amp 2/Element IV/Atom DAC 2/Atom DAC 2+/Atom Phono/Atom Amp+, Parasound NC 2250 v.2/Hint 6): 15 checked, 0 needs_review. Fixes: ports split per physical connector (DAC3 B, LA4, DAC3 HGC); Hint 6 missing 2nd TOSLINK added; Atom Amp 2 sensitivity 1.97 V derived → 2.0 V rated + max input 9.22 V; Element IV RCA pre-out 2 V added (verify); LA4 RCA Zout 201 Ω measured → filled; DAC3 B/L DSD64 settled. Batch-54 records (Parasound NC 200INT … Paradigm Founder 100F) and batch 55 remain to be checked.
+- Owner ideas: hybrid speakers with powered bass (Founder 120H) – in or out of scope?; mono-sum XLR outputs (HPA4, LA4) not modelled – add as ports?; HPA4 RCA sensitivity (manual vs Stereophile ~10 dB apart); earlier open items (AHB2 gain setting, measured Zout incl. cable) unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). cdn.shopify.com/jdslabs.com direct downloads, SoundStage!/NRC Persona B + 820F v2 measurements, Audio PL 3000F lab PDF unreachable.
+- Validator: 0 errors, 166 warnings (806 files; new 1: LA4 2nd XLR input 4.27 V sensitivity after port split – expected).
+
 ## 2026-12-10 (Asia/Shanghai) – batch 54, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (parasound-newclassic-200-integrated, zphono, halo-a-23, newclassic-2125-v-2, zamp-v-3, halo-p-6, newclassic-200-pre, jc-1-plus, jc-5, jcm-250, jc-3-plus, newclassic-275-v-2, zphono-xrm, zpre3; paradigm-founder-100f); needs_review: 0. Measured: JC 5 (HFN: Zout 0.022 Ω, 2.1 V sens.), Founder 100F (HFN: 89.6 dB/2.83 V, min 3.2 Ω @119 Hz; Audioholics ~4 Ω); rest rated. Parasound queue done; Paradigm continues at paradigm-monitor-se-atom (835 todo rows left).
