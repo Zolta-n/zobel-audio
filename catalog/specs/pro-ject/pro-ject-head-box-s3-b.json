@@ -1,0 +1,288 @@
+{
+  "id": "pro-ject-head-box-s3-b",
+  "name": "Head Box S3 B",
+  "category": "headphone_amp",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.74
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.48
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 9.8,
+          "maxCurrentMa": 244.9,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 480
+            },
+            {
+              "ohm": 16,
+              "mw": 680
+            },
+            {
+              "ohm": 32,
+              "mw": 820
+            },
+            {
+              "ohm": 300,
+              "mw": 320
+            }
+          ],
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 9.8,
+          "maxCurrentMa": 244.9,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 480
+            },
+            {
+              "ohm": 16,
+              "mw": 680
+            },
+            {
+              "ohm": 32,
+              "mw": 820
+            },
+            {
+              "ohm": 300,
+              "mw": 320
+            }
+          ],
+          "gainDb": 15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 5.48,
+          "maxCurrentMa": 209.2,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 350
+            },
+            {
+              "ohm": 16,
+              "mw": 400
+            },
+            {
+              "ohm": 32,
+              "mw": 390
+            },
+            {
+              "ohm": 300,
+              "mw": 100
+            }
+          ],
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 5.48,
+          "maxCurrentMa": 209.2,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 350
+            },
+            {
+              "ohm": 16,
+              "mw": 400
+            },
+            {
+              "ohm": 32,
+              "mw": 390
+            },
+            {
+              "ohm": 300,
+              "mw": 100
+            }
+          ],
+          "gainDb": 12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: balanced maxVrms / RCA-in balanced gain = 9.80 V / 10^(15/20) = 9.80/5.623 = 1.74 V (gain 15 dB RCA in, balanced out: https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf 'Gain: 15dB / 9dB (RCA In /XLR In)'). Via SE out: 5.48 V / 10^(12/20) = 1.38 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: balanced maxVrms / XLR-in balanced gain = 9.80 V / 10^(9/20) = 9.80/2.818 = 3.48 V (gain 9 dB XLR in, balanced out: https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf same). Via SE out: 5.48 V / 10^(6/20) = 2.75 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: V = √(P·R) = √(0.320 W × 300 Ω) = 9.80 Vrms from rated balanced 320 mW/300 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf) – highest published-load voltage, lower bound (600 Ω not rated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.480 W / 8 Ω) = 244.9 mA from rated balanced 480 mW/8 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: balanced '480 mW/8 Ω, 680 mW/16 Ω, 820 mW/32 Ω, 320 mW/300 Ω'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf same (unlabelled 'Max. power output'); 820 mW also https://www.whathifi.com/hi-fi/headphone-amplifiers/pro-jects-new-amplifiers-promise-to-supercharge-your-wired-headphones-experience, https://www.hifipig.com/pro-ject-audio-systems-head-box-ds3-b-and-pro-ject-audio-systems-head-box-s3-b/ ('balanced'), https://www.gearpatrol.com/audio/pro-ject-new-head-box-amplifiers/ (quotes '30 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: balanced gain 15 dB (RCA in) / 9 dB (XLR in) – RCA-in value stored; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf 'Gain: 15dB / 9dB (RCA In /XLR In)'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: V = √(P·R) = √(0.320 W × 300 Ω) = 9.80 Vrms from rated balanced 320 mW/300 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf) – highest published-load voltage, lower bound (600 Ω not rated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.480 W / 8 Ω) = 244.9 mA from rated balanced 480 mW/8 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: balanced '480 mW/8 Ω, 680 mW/16 Ω, 820 mW/32 Ω, 320 mW/300 Ω'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf same (unlabelled 'Max. power output'); 820 mW also https://www.whathifi.com/hi-fi/headphone-amplifiers/pro-jects-new-amplifiers-promise-to-supercharge-your-wired-headphones-experience, https://www.hifipig.com/pro-ject-audio-systems-head-box-ds3-b-and-pro-ject-audio-systems-head-box-s3-b/ ('balanced'), https://www.gearpatrol.com/audio/pro-ject-new-head-box-amplifiers/ (quotes '30 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: balanced gain 15 dB (RCA in) / 9 dB (XLR in) – RCA-in value stored; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf 'Gain: 15dB / 9dB (RCA In /XLR In)'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: V = √(P·R) = √(0.100 W × 300 Ω) = 5.48 Vrms from rated unbalanced 100 mW/300 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf) – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.350 W / 8 Ω) = 209.2 mA from rated unbalanced 350 mW/8 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: unbalanced '350 mW/8 Ω, 400 mW/16 Ω, 390 mW/32 Ω, 100 mW/300 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: unbalanced gain 12 dB (RCA in) / 6 dB (XLR in) – RCA-in value stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: V = √(P·R) = √(0.100 W × 300 Ω) = 5.48 Vrms from rated unbalanced 100 mW/300 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf) – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: I = √(P/R) = √(0.350 W / 8 Ω) = 209.2 mA from rated unbalanced 350 mW/8 Ω (https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: unbalanced '350 mW/8 Ω, 400 mW/16 Ω, 390 mW/32 Ω, 100 mW/300 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf: unbalanced gain 12 dB (RCA in) / 6 dB (XLR in) – RCA-in value stored",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.project-audio.com/wp-content/uploads/2026/01/Head-Box-S3-B-Userguide.pdf",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAHEADBOXS3B/PJAAHEADBOXS3B_Product Info Sheet.pdf",
+    "https://www.whathifi.com/hi-fi/headphone-amplifiers/pro-jects-new-amplifiers-promise-to-supercharge-your-wired-headphones-experience",
+    "https://www.hifipig.com/pro-ject-audio-systems-head-box-ds3-b-and-pro-ject-audio-systems-head-box-s3-b/",
+    "https://www.gearpatrol.com/audio/pro-ject-new-head-box-amplifiers/"
+  ],
+  "notes": "Jan 2026 fully balanced analogue headphone amp (2× TI TPA6120A2 per What Hi-Fi). Ports: inputs.0 RCA, inputs.1 XLR (front Input button selects); outputs.0 4-pin XLR balanced, outputs.1 4.4 mm Pentaconn (connector enum has no 4.4 mm → trs + balanced, topping-a70-pro precedent), outputs.2 6.3 mm SE, outputs.3 3.5 mm SE. RCA bypass/loop output (passes the RCA input unprocessed; XLR not looped) not modelled as a line_out – passive pass-through. Gain depends on input AND output: balanced 15/9 dB, SE 12/6 dB (RCA/XLR in) per user guide; headphone gainDb stores RCA-in value. Henley product sheet gives only '15dB / 9dB' and 'SNR >115 dB', i.e. the balanced figures. maxVrms/maxCurrentMa derived from the rated power tables (lowest/highest rated loads) → verify; input sensitivity derived from balanced path (SE path gives lower values, in field_meta). Rated: THD <0.002% bal / <0.007% SE (1 kHz, 500 mV in); SNR >115 dB bal / >104 dB SE (A); crosstalk <−81/−67 dB at 10 kHz; FR −0.25 dB 20 Hz–20 kHz; min headphone 8 Ω; 18 V/1 A PSU; RS232. Press (Gear Patrol, What Hi-Fi) quote '820 mW into 30 Ω' vs Pro-Ject 32 Ω – 32 Ω kept. NOT FOUND: output impedance, input impedances (not in user guide/product sheet/press). No bench test found. project-audio.com product pages (?p=58587) not fetchable via tool provenance; techradar not needed.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

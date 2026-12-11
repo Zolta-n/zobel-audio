@@ -1,0 +1,81 @@
+{
+  "id": "pro-ject-cd-box-s3",
+  "name": "CD Box S3",
+  "category": "source",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "TI PCM5102",
+      "thdPlusNPct": 0.005
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf: 'Output level: 2,0V Vrms / 0dBFS' (1× RCA, fixed)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "derived: https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf 'Supports: Red Book CD-DA', '1 x S/PDIF coaxial' → PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: Red Book CD-DA only (https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf) → 44.1 kHz",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: Red Book CD-DA only (https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf) → 16 bit",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf: 'D/A converter: PCM5102'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf: 'THD (analog output): < 0,005% / 1kHz' (THD, level not stated; stored as THD+N proxy)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.project-audio.com/wp-content/uploads/2022/01/CDBoxS3-Userguide.pdf"
+  ],
+  "notes": "Slimline Red Book CD player (CD-DA only), external 9 V/2 A DC PSU. Ports: 1× RCA analogue out (fixed 2.0 Vrms at 0 dBFS), 1× coax S/PDIF out; no optical, no digital inputs, no headphone out. Rated only – no bench test found. Not published: output impedance, S/N/dynamic range. Rated: FR 20 Hz–20 kHz ±0.15 dB, THD analog <0.005%/1 kHz, THD digital out <0.001%, 'noise floor > −120 dB / 20 Hz–20 kHz' (not stored as DR: exceeds the PCM5102's ~106 dB datasheet DR, so not a DR figure). The user guide's connection text says to connect the coaxial output to 'an optical digital input' – a typo; spec table lists coax only."
+}

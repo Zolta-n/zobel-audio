@@ -1,0 +1,132 @@
+{
+  "id": "pro-ject-stereo-box-s3-bt",
+  "name": "Stereo Box S3 BT",
+  "category": "integrated",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 25000,
+          "inputSensitivityVrms": 0.307
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 25000,
+          "inputSensitivityVrms": 0.307
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 21
+            },
+            {
+              "ohm": 4,
+              "watts": 40
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 32.5,
+          "inputSensitivityVrms": 0.307
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf: 'Input impedance: 25k ohms'; https://henleyaudio.co.uk/Media/downloads/products/PJAASTEREOBOXS3BT/PJAASTEREOBOXS3BT_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 21 W/8 Ω → √(21×8) = 12.96 Vrms; gain 32.5 dB (https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf) → 12.96 / 10^(32.5/20) = 0.307 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf: 'Input impedance: 25k ohms'; https://henleyaudio.co.uk/Media/downloads/products/PJAASTEREOBOXS3BT/PJAASTEREOBOXS3BT_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 21 W/8 Ω → √(21×8) = 12.96 Vrms; gain 32.5 dB (https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf) → 12.96 / 10^(32.5/20) = 0.307 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf: 'Output power: 2 x 21W/40W at 8/4ohms (1%THD)'; https://henleyaudio.co.uk/Media/downloads/products/PJAASTEREOBOXS3BT/PJAASTEREOBOXS3BT_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf: power rated into 8 and 4 Ω only (lowest rated load 4 Ω); no minimum impedance stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf: 'Gain: 32,5dB'; https://henleyaudio.co.uk/Media/downloads/products/PJAASTEREOBOXS3BT/PJAASTEREOBOXS3BT_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(21 W × 8 Ω) = 12.96 Vrms / 10^(32.5/20) = 0.307 Vrms (https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.project-audio.com/wp-content/uploads/2022/11/StereoBoxS3BT-EN.pdf",
+    "https://henleyaudio.co.uk/Media/downloads/products/PJAASTEREOBOXS3BT/PJAASTEREOBOXS3BT_Product Info Sheet.pdf"
+  ],
+  "notes": "Compact Class D integrated, 2 RCA line inputs + Bluetooth 5.0 (aptX, aptX HD, A2DP – not modelled, no connector type; no wired digital inputs, no phono, no headphone out). External 20 V/3 A DC PSU. Outputs: speakers and a 3.5 mm stereo jack variable line out (sub / second amp; no level or Zout published) – modelled as line_out with connector trs. Rated only – no bench test found. Not published: damping factor/output impedance, input sensitivity (derived from rated power and gain). Rated: THD <0.12% at 5 W/4 Ω, S/N 96 dB (100 dB A) at 4 Ω, FR 20 Hz–20 kHz <−1.5 dB at 4 Ω, channel separation 67 dB."
+}

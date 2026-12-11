@@ -1,0 +1,102 @@
+{
+  "id": "pro-ject-phono-box-s2-ultra",
+  "name": "Phono Box S2 Ultra",
+  "category": "preamp",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 9.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: gain '40 or 43 dB' for MM/high-output MC, S/N quoted for MM and MC; one RCA input, mode set by DIP switches",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: input impedance '10, 100, 1k, 47k ohms' → 47 kΩ = MM/high-output MC setting",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: input capacitance '100pF, 200pF, 320pF, 420pF' (DIP) – lowest setting 100 pF stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: MM gain '40 or 43 dB' → 40 dB stored (setting choice); https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_Hi-Fi World Review.pdf measured: text 'x100 (40dB) for MM', table 'x143 (43dB)' – both settings exist; overload 95 mV ×100 = 9.5 V output overload consistent with 40 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: gain '60 or 63 dB' for low-output MC; impedance settings 10/100/1k Ω for MC",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: MC load '10, 100, 1k' Ω (DIP) – 100 Ω stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf: MC gain '60 or 63 dB' → 60 dB stored (setting choice); https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_Hi-Fi World Review.pdf measured: text 'x1000 (60dB) for MC', table 'x1413 (63dB)'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_Hi-Fi World Review.pdf: measured 'output overload 9.5V' (MM overload 95 mV at ×100 gain); not published by Pro-Ject",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_User Guide.pdf",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_Hi-Fi World Review.pdf",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAPHONOS2ULTRA/PJAAPHONOS2ULTRA_Hi-Fi Choice Review.pdf"
+  ],
+  "notes": "Compact MM/MC phono stage, one RCA input pair (modelled as MM + MC phono_in) and one RCA output pair. Settings via DIP switches under the unit: gain 40/43 dB (MM, high-output MC) or 60/63 dB (low-output MC); load 10/100/1k/47k Ω; capacitance 100/200/320/420 pF. Stored values are setting choices (MM 47 kΩ/100 pF/40 dB, MC 100 Ω/60 dB) → verify. Rated: S/N MM 85 dBV (90 dBV A), MC 65 dBV (71 dBV A); THD <0.0005% MM / <0.004% MC; RIAA ±0.4 dB 20 Hz–20 kHz; subsonic 20 Hz 18 dB/oct (switchable); 18 V/500 mA PSU. Hi-Fi World measured (Henley reprint): FR 20 Hz–20 kHz (−1 dB); distortion 0.04% (1 kHz, 5 mV in) vs rated <0.0005%; separation 68 dB; noise −93 dB MM / −82 dB MC (IEC A); gain ×143/×1413 in table vs ×100/×1000 in text (table likely at 43/63 dB settings); overload 95 mV MM / 9.5 mV MC; output overload 9.5 V (stored as maxOutputVrms, measured). NOT FOUND: output impedance (not in user guide; HFW/HFC give none). Hi-Fi Choice review has no numeric specs. User guide oddly lists a '100pF' among the impedance options – read as a capacitance note. Input capacitance stored on MM port only.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}
