@@ -1,0 +1,343 @@
+{
+  "id": "eversolo-dac-r8",
+  "name": "DAC-R8",
+  "category": "dac",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 7,
+          "maxCurrentMa": 250,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 1000
+            },
+            {
+              "ohm": 32,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 160
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 130,
+      "thdPlusNPct": 0.000316,
+      "chipset": "Eversolo OriginR2R discrete R2R ladder (5+20-bit segmented, FPGA)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (USB-B); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (USB-B); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (USB-B); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (USB-B); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same – DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (IIS, 8 modes); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (IIS, 8 modes); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (IIS, 8 modes); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Digital audio formats via USB-B and IIS: PCM up to 768 kHz/32-bit, native DSD512' (IIS, 8 modes); https://bloomaudio.com/products/eversolo-dac-r8 and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same – DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (AES/EBU); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (AES/EBU); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (AES/EBU); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (AES/EBU); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/: 'AES/EBU and coaxial are electrically isolated'; https://bloomaudio.com/products/eversolo-dac-r8 'electrically isolated AES/EBU input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (coaxial); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (coaxial); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (coaxial); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (coaxial); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/: 'AES/EBU and coaxial are electrically isolated' (single source)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (optical); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (optical); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (optical); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (optical); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'XLR output: 5 Vrms' (single source; Eversolo convention = level at 0 dBFS)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'RCA output: 2.5 Vrms' (single source)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.av-connection.com/?PGr=21685: 'Headphone output at high gain: Up to 7 Vrms'. Cross-check: 0.16 W @ 300 Ω (https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/) → √(0.16×300) = 6.93 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from rated 1 W @ 16 Ω high gain (https://www.av-connection.com/?PGr=21685; https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/; https://speakerdecision.com/blog/Eversolo-DAC-R8-1280-Dollar-R2R-DAC-and-Preamp-With-No-Analog-Inputs): I = √(P/R) = √(1/16) = 0.25 A = 250 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.av-connection.com/?PGr=21685: '1 W at 16/32 Ohm, 0.16 W at 300 Ohm' (high gain); https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/ and https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.av-connection.com/?PGr=21685: XLR 'SNR/dynamic range 130 dB (A-weighted)' (RCA 127 dB); https://bloomaudio.com/products/eversolo-dac-r8 SNR and DNR 130 dB; https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/ DR 130 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.av-connection.com/?PGr=21685: XLR 'THD+N 0.000316%' (RCA 0.000355%); https://bloomaudio.com/products/eversolo-dac-r8 'below 0.000316%(-110dB)'; https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.av-connection.com/?PGr=21685",
+    "https://bloomaudio.com/products/eversolo-dac-r8",
+    "https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/",
+    "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/",
+    "https://speakerdecision.com/blog/Eversolo-DAC-R8-1280-Dollar-R2R-DAC-and-Preamp-With-No-Analog-Inputs",
+    "https://en.homecinesolutions.fr/p/33429-eversolo-dac-r8"
+  ],
+  "notes": "Eversolo DAC-R8 R2R DAC/preamp/headphone amp (launched Nov 2026, no streaming). OriginR2R discrete 5+20-bit ladder, FPGA (NOS/OS/BEST), fully balanced R2R volume, OPA1612 buffers, 10 MHz OCXO + PLL, ext. 10/25 MHz clock in, O-Core linear PSU. Inputs: inputs.0 USB-B, inputs.1 I2S (768/32, DSD512); inputs.2 AES/EBU, inputs.3 coax, inputs.4 Toslink (192/24, DoP64). HDMI ARC/eARC (192/24) and Bluetooth 5.4 (aptX Adaptive) not modelled. NO analogue inputs (Eversolo table/Darko/SpeakerDecision; homecinesolutions and eCoustics wrongly list RCA/XLR in). Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 6.35 mm SE headphone. Rated only, no bench test yet: XLR 5 V / RCA 2.5 V (av-connection only – verify), HP up to 7 Vrms, 1 W 16/32 Ω, 160 mW 300 Ω, THD+N 0.000316% XLR, SNR/DR 130 dB XLR (SpeakerDecision table says 127 – that is RCA/HP). Line and HP output impedance unpublished. Unreachable: eversolo.com product page (not fetchable), audio46 (client error)."
+}

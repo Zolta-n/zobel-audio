@@ -1,0 +1,540 @@
+{
+  "id": "eversolo-dmp-a10",
+  "name": "DMP-A10",
+  "category": "source",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "thdPlusNPct": 7.8e-05,
+      "chipset": "ESS ES9039PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.maxInputVrms": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: balanced XLR in, 1 pair, 'maximum 5 Vrms'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: unbalanced RCA in, 2 pairs (this is pair 1), 'maximum 2.5 Vrms'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: unbalanced RCA in, 2 pairs (this is pair 2), 'maximum 2.5 Vrms'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB-B in 'up to native DSD512 and PCM 32-bit/768kHz'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB-B in 'up to native DSD512 and PCM 32-bit/768kHz'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB-B in 'up to native DSD512 and PCM 32-bit/768kHz'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB-B in 'up to native DSD512 and PCM 32-bit/768kHz'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB-B 'electrically isolated'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf 'USB-B (isolated)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Coaxial in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 1 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: Optical in x2 (this is 2 of 2) 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: balanced XLR out 'maximum 4.2 V' (fixed or variable, up to +10 dB analog gain); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: unbalanced RCA out 'maximum 2.1 V'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB audio out (isolated) 'up to native DSD512 and PCM 32-bit/768kHz' (UAC DACs); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB audio out (isolated) 'up to native DSD512 and PCM 32-bit/768kHz' (UAC DACs); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB audio out (isolated) 'up to native DSD512 and PCM 32-bit/768kHz' (UAC DACs); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB audio out (isolated) 'up to native DSD512 and PCM 32-bit/768kHz' (UAC DACs); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.galvanicIsolation": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: USB audio out 'electrically isolated'; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf 'USB audio (isolated)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.formats": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.dsdMaxRateMhz": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: coaxial out x1 / optical out x1 'stereo PCM up to 24-bit/192kHz, DSD64 via DoP' (2.8 MHz); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://test.alpha-audio.net/review/eversolo-dmp-a10-streamer-pre-amp-d-a-converter/4/: measured dynamic range 117 dB (~20 bits), single-ended, Prism dScope ('balanced does better'). Rated >130 dB XLR / >129 dB RCA (https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx; https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf) – measured kept per runbook",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx: XLR THD+N 'below 0.000078% (-122 dB)' (RCA <0.00009%); https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://audiot.co.uk/p-34238-eversolo-dmp-a10-flagship-streamer-and-dac-audio-t.aspx",
+    "https://www.richersounds.com/content/product_files/EversoloDMP_A10_423810.pdf",
+    "https://test.alpha-audio.net/review/eversolo-dmp-a10-streamer-pre-amp-d-a-converter/4/",
+    "https://hifinews.com/node/134557"
+  ],
+  "notes": "Eversolo DMP-A10 (flagship streaming DAC/preamp). ES9039PRO, XMOS XU316, dual OCXO (<50 fs claimed), analog volume with up to +10 dB gain. No headphone out, no I2S out. Ports: inputs.0 XLR (max 5 Vrms), inputs.1–2 2x RCA (max 2.5 Vrms), inputs.3 USB-B isolated (768/32, DSD512), inputs.4–5 2x coax, inputs.6–7 2x Toslink (192/24, DoP64); outputs.0 XLR, outputs.1 RCA, outputs.2–3 2x RCA sub outs (level/Zout unpublished), outputs.4 USB audio isolated, outputs.5 coax, outputs.6 Toslink. HDMI ARC (PCM 192/24), Bluetooth 5.0, Ethernet/SFP/Wi-Fi 6, USB 3.0 not modelled. Rated: XLR 4.2 V / RCA 2.1 V, DR/SNR >130/>129 dB, THD+N <0.000078%/<0.00009%, crosstalk -123/-122 dB, FR ±0.15 dB. Measured (Alpha Audio, SE): DR 117 dB (~20 bits), crosstalk 122 dB, Jtest jitter ~5 ps – dac.dynamicRangeDb stores the measured 117 dB (rated >129 dB RCA), status verify. Checker: Zout, line-in impedance/sensitivity unpublished (null); unclear whether analog inputs are digitised. Unreachable: Hi-Fi News lab report (hifinews.com/content/eversolo-dmp-a10-streamerdacpreamp-1, site error), eversolo.com product page (fetch blocked)."
+}

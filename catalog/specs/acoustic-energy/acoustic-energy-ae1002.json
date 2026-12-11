@@ -1,0 +1,57 @@
+{
+  "id": "acoustic-energy-ae1002",
+  "name": "AE100²",
+  "category": "speaker",
+  "manufacturer": "Acoustic Energy",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.acoustic-energy.co.uk/products/100-series/: 'Impedance 6ohms'; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review, https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/ (manufacturer specs) same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.acoustic-energy.co.uk/products/100-series/: 'Sensitivity 87dB' – no reference condition stated; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review, https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/ same. Stored as-is (if it is 1 W into 6 Ω the 2.83 V value would be 88.3 dB, so 87 is the conservative reading). Erin's Audio Corner measured the AE100 Mk2 but values are only in graphs",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.acoustic-energy.co.uk/products/100-series/: 'Power Handling 120w'; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.acoustic-energy.co.uk/products/100-series/",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf",
+    "https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review",
+    "https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/"
+  ],
+  "notes": "Acoustic Energy AE100² (= AE100 Mk II; AE's page links Mk II reviews for it): 2-way, 125 mm paper cone + 25 mm fabric dome, crossover 2.9 kHz, FR 51 Hz–26 kHz, peak SPL 112 dB. Rated only; Erin's Audio Corner has measurements (impedance/sensitivity) but only as graph images – checker could read min impedance and 2.83 V sensitivity there. Min impedance not published (null). Stereonet reviewer suggests ≥40 W RMS. Not the Mk1 AE100 (4 Ω, 75 W)."
+}

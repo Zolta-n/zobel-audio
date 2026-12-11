@@ -1,0 +1,116 @@
+{
+  "id": "eversolo-amp-f10",
+  "name": "AMP-F10",
+  "category": "power_amp",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9850,
+          "inputSensitivityVrms": 3.14
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 4000,
+          "inputSensitivityVrms": 2.97
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 205
+            },
+            {
+              "ohm": 4,
+              "watts": 325
+            },
+            {
+              "ohm": 2,
+              "watts": 430
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.03,
+          "gainDb": 22.1,
+          "inputSensitivityVrms": 3.14
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements: balanced input impedance 9.85 kΩ 20 Hz–20 kHz; rated 10 kΩ (https://stereophile.com/content/eversolo-amp-f10-power-amplifier-specifications; https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → √(200×8) = 40.0 V ÷ measured XLR gain 22.1 dB (×12.74, '23dB' setting, https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements) = 3.14 V. Disagrees with rated input sensitivity for 200 W/8 Ω @1 kHz: XLR 5.2 V (23 dB) / 2.4 V (29 dB), RCA 2.65 V (23 dB) / 1.3 V (29 dB) (https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html) – measured gain kept",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements: unbalanced (RCA) input impedance 4 kΩ across the audioband, 'well short of the specified 10 kΩ'; rated 10 kΩ (https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(200×8) = 40.0 V ÷ measured RCA gain 22.6 dB (×13.49, '23dB' setting, https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements) = 2.97 V; rated input sensitivity for 200 W/8 Ω @1 kHz: XLR 5.2 V (23 dB) / 2.4 V (29 dB), RCA 2.65 V (23 dB) / 1.3 V (29 dB) (https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements: clipping at 1% THD+N, 1 kHz, both channels driven: 205 W/8 Ω, 325 W/4 Ω, 430 W/2 Ω. Rated 200/320/450 W (https://stereophile.com/content/eversolo-amp-f10-power-amplifier-specifications; https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html). Measured kept per RUNBOOK (2 Ω measured below rated). 20 kHz clipping only 55 W/8 Ω",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html: lowest rated stereo load 450 W @ 2 Ω (no explicit minimum published); Stereophile measured 430 W/2 Ω (https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements: output impedance 0.03 Ω at 20 Hz and 1 kHz, 0.015 Ω at 20 kHz (stereo). Rated DF >600 @8 Ω/1 kHz (https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf) → 8/600 = 0.013 Ω derived; measured (higher) kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements: voltage gain 1 kHz/8 Ω, '23dB' setting: XLR 22.1 dB, RCA 22.6 dB ('29dB' setting: 29.02/29.5 dB; bridged 27.9/34.8 dB). XLR at '23dB' stored; rated switchable 23/29 dB (https://stereophile.com/content/eversolo-amp-f10-power-amplifier-specifications; https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(200 W × 8 Ω) = 40.0 V ÷ measured XLR gain 22.1 dB (https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements) = 3.14 V; rated input sensitivity for 200 W/8 Ω @1 kHz: XLR 5.2 V (23 dB) / 2.4 V (29 dB), RCA 2.65 V (23 dB) / 1.3 V (29 dB) (https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf; https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-measurements",
+    "https://stereophile.com/content/eversolo-amp-f10-power-amplifier-specifications",
+    "https://www.nubert.de/down/64/f3/e1/1749628610/eversolo-amp-f-10-bda.pdf",
+    "https://www.audiophonics.fr/en/power-amplifiers/eversolo-amp-f10-p-20203.html"
+  ],
+  "notes": "Eversolo AMP-F10 stereo/bridgeable class-AB power amp, switchable gain 23/29 dB (stored: '23dB' setting). Ports: inputs.0 XLR, inputs.1 RCA (switch-selected). Stereophile (bench) measured: gain XLR 22.1/RCA 22.6 dB ('23dB'), 29.0/29.5 dB ('29dB'); Zout 0.03 Ω (bridged 0.25 Ω); clipping 1% 205 W/8, 325 W/4, 430 W/2 Ω, bridged 605 W/8, 900 W/4 Ω; only 55 W/8 Ω at 20 kHz; S/N 88.5 dB A-wtd ref 1 W; THD+N 0.027% @50 W/8 Ω; -3 dB 110 kHz. Rated: 200/320/450 W @8/4/2 Ω, bridged 650/950 W; THD+N 0.008%; SNR >113 dB A-wtd (23 dB gain); DF >600; input Z 10 kΩ XLR & RCA; FR 10 Hz–30 kHz ±0.5 dB. Checker: (1) RCA input Z measured 4 kΩ vs rated 10 kΩ – measured kept, hard load for tube/high-Zout preamps; (2) rated XLR sensitivity 5.2 V implies ~17.7 dB gain, inconsistent with measured 22.1 dB and rated 23 dB – derived 3.14 V from measured gain kept (verify); (3) 2 Ω min from rated 450 W/2 Ω. Unreachable: eversolo.com/en/products/amp-f10 (fetch blocked)."
+}

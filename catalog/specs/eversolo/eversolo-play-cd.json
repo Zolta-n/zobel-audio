@@ -1,0 +1,322 @@
+{
+  "id": "eversolo-play-cd",
+  "name": "Play CD Edition",
+  "category": "integrated",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 90000,
+          "inputSensitivityVrms": 1.98,
+          "maxInputVrms": 2
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "both",
+          "inputImpedanceOhm": 11600,
+          "gainDb": 39.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 74
+            },
+            {
+              "ohm": 4,
+              "watts": 105
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.06,
+          "gainDb": 20.9,
+          "inputSensitivityVrms": 1.98
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 0.8,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "AKM AK4493SEQ"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements: line input impedance 90 kΩ at 20 Hz and 1 kHz, falling to 74 kΩ at 20 kHz (1 kHz value stored). Not published by Eversolo",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications; https://fidelity-hh.de/en/products/play-cd-edition) → √(60×8) = 21.91 V ÷ measured gain 20.9 dB (×11.09, https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements) = 1.98 V; rated 'Input sensitivity 2V' (https://fidelity-hh.de/en/products/play-cd-edition)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: line input 'Maximum input voltage 2 VRMS' (input feeds an ADC)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.richersounds.com/eversolo-play-cd-edition-black/: 'one RCA phono (MM/MC)'; https://www.audioadvisor.com/collections/eversolo/products/eversolo-play-cd-edition-streaming-amplifier: 'Phono input: MM/MC'; https://fidelity-hh.de/en/products/play-cd-edition: phono gain MM/MC",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "Not published for the CD Edition; Stereophile's phono measurement page was unreachable. Value is SoundStage's bench measurement of the non-CD Play (https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: MM ~11.7k/11.6k Ω, MC ~11.6k Ω). Shared phono stage inferred from identical rated phono specs (60/74 dB, 5/0.5 mV) for both models (https://fidelity-hh.de/en/products/play-cd-edition; https://www.richersounds.com/content/product_files/EversoloPlay.pdf). Unusually low for MM",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "derived: rated total phono gain MM 60 dB (https://fidelity-hh.de/en/products/play-cd-edition) − rated amplifier gain 20.8 dB (https://fidelity-hh.de/en/products/play-cd-edition) = 39.2 dB (phono stage alone, MM; MC 74 − 20.8 = 53.2 dB). Consistent with SoundStage's measurement of the non-CD Play: MM 39.6 dB / MC 53.5 dB (https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial and optical inputs 'stereo PCM up to 192 kHz/24-bit', 'also accept DoP64' (DoP64 = DSD64 = 2.8 MHz); https://www.richersounds.com/eversolo-play-cd-edition-black/ product description: coax/optical up to 24-bit/192 kHz and DSD64",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements: clipping 1% THD+N, 1 kHz: 74 W/8 Ω; into 4 Ω the amp went into Standby at 105 W (no 1% figure). Rated 60 W/8 Ω, 110 W/4 Ω (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications; https://fidelity-hh.de/en/products/play-cd-edition; https://www.audioadvisor.com/collections/eversolo/products/eversolo-play-cd-edition-streaming-amplifier); Richer Sounds lists 120 W/4 Ω (https://www.richersounds.com/eversolo-play-cd-edition-black/). Measured kept per RUNBOOK",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications; https://fidelity-hh.de/en/products/play-cd-edition: lowest rated load 110 W @ 4 Ω (no explicit minimum published); Stereophile: −3 dB at 16 kHz into 2 Ω (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements: loudspeaker output impedance 0.06 Ω in bass and midrange, rising to 1 Ω at top of audioband. Rated DF >107 (https://fidelity-hh.de/en/products/play-cd-edition) → 8/107 = 0.075 Ω derived; measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements: voltage gain 20.9 dB at 1 kHz into 8 Ω, volume at max; rated 20.8 dB (https://fidelity-hh.de/en/products/play-cd-edition)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(60 W × 8 Ω) = 21.91 V ÷ measured gain 20.9 dB (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements) = 1.98 V; rated 2 V (https://fidelity-hh.de/en/products/play-cd-edition)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements: subwoofer output impedance 0.8 Ω (sub-out gain max −0.64 dB at 100 Hz, crossover set 500 Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial output 'stereo PCM up to 192 kHz/24-bit and DoP64'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial output PCM up to 192 kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial output PCM up to 192 kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: coaxial output DoP64 = DSD64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: USB audio output 'DSD512 native and PCM 768 kHz/32-bit' (UAC-compatible DACs only); https://www.richersounds.com/eversolo-play-cd-edition-black/ description same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: USB audio output PCM 768 kHz/32-bit; https://www.richersounds.com/eversolo-play-cd-edition-black/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: USB audio output PCM 768 kHz/32-bit; https://www.richersounds.com/eversolo-play-cd-edition-black/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://fidelity-hh.de/en/products/play-cd-edition: USB audio output DSD512 native = 22.6 MHz; https://www.richersounds.com/eversolo-play-cd-edition-black/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications: DAC AK4493SEQ; https://www.richersounds.com/eversolo-play-cd-edition-black/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements",
+    "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications",
+    "https://fidelity-hh.de/en/products/play-cd-edition",
+    "https://www.richersounds.com/eversolo-play-cd-edition-black/",
+    "https://www.audioadvisor.com/collections/eversolo/products/eversolo-play-cd-edition-streaming-amplifier",
+    "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article"
+  ],
+  "notes": "Eversolo Play CD Edition = Play streaming amp + slot CD drive. Class D, AKM AK4493SEQ; analogue inputs digitised by ADC (per SoundStage on the Play), digital volume. Ports: inputs.0 RCA line (max 2 Vrms), inputs.1 RCA phono MM/MC, inputs.2 coax, inputs.3 Toslink (192/24, DoP64); HDMI ARC, Bluetooth, USB-A, Ethernet/Wi-Fi, 12 V trigger not modelled. Outputs: speaker, outputs.1 RCA sub out (level not published; crossover 30–500 Hz), coax out, USB audio out. No headphone jack (Audio Advisor). Stereophile (bench, CD Edition): gain 20.9 dB, line Zin 90 kΩ (74 kΩ @20 kHz), Zout 0.06→1 Ω, clipping 74 W/8 Ω (81 W @20 kHz), Standby at 105 W/4 Ω, S/N 79.7 dB A-wtd ref 2.83 V, THD+N 0.009% @20 W/8 Ω, −3 dB 16 kHz into 2 Ω, inverted polarity at speaker outs. Rated: 60/110 W @8/4 Ω (Richer Sounds says 120 W/4 Ω), SNR >109 dB, THD <0.0037% @5 W, DF >107, gain 20.8 dB. dac DR/THD+N not stored: Stereophile 'More Measurements' (DAC) page unreachable – SoundStage Play values (104 dB DR, 0.0022%) could be reused if checker confirms. Checker: phono Zin 11.6 kΩ is inferred from the non-CD Play (verify); powerW is measured clipping (rated 60/110). Unreachable: Stereophile phono-stage and more-measurements pages, eversolo.com."
+}
