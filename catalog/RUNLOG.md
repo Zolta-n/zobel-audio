@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-11 20:43 (Asia/Shanghai) – batch 63, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (denafrips-iris-15th, hermes-15th, gaia-15th, arce, arcas, hestia-15th, hades-15th, athena-15th, hyperion-12th, thallo-12th, apollo-12th, artemis, neptune, poseidon); needs_review: 1 (grado-hemp – current Classic/X2 Hemp publishes only 38 Ω, no sensitivity rated or measured). All rated, no bench data for any model. Denafrips queue done; Grado continues at grado-sr60 (699 todo rows left).
+- For the checker / owner: amp gain stored as derived per runbook (Hyperion 22.95, Thallo 24.72, Apollo 27.4 dB) while Denafrips rates all three 26 dB (6moons 30 dB for Apollo) – sensitivity may be defined differently; no DF published → Zout null on all three power amps; Hyperion 4 Ω 120 vs 150 W, Thallo 220 vs 200 W; Thallo is class AB (CSV note said Class A, fixed); preamps' "2.0/4.0 Vrms" read as nominal, not max → maxOut null; Hestia Zin 12.2k/60k vs official "20k"; Athena 3 vs 4 XLR in; DDC/streamer I2S bit depth 24 (official) vs 32-bit (retailers) → verify; Arcas 2nd I2S RJ45 vs USB-B; Iris OCXO vs TCXO; Artemis power assumed for balanced outs, no gain/sensitivity; Neptune/Poseidon sensitivity reference unstated (8 Ω → equal), minZ null.
+- Checked: 15 (batch-60 phono-box-ds3-b; batch-61 Tube Box DS3 B, Phono Box S2 Ultra, Head Box S3 B/DS3 B, Pre Box S3, Stereo Box S3 BT, MaiA S3/DS3, CD Box S3/DS3, ZMF Atrium, Auteur Classic, Bokeh Open, Caldera): 14 checked, 1 needs_review (MaiA S3 optical 96 kHz DE manual vs 192 kHz in 4 other docs). No wrong values. Filled from Pro-Ject user guides: Pre Box S3 line Zin 50 kΩ, phono Zin 47 kΩ, line sens 270 mV (verify, may be MaiA S3 template copy), gain 4.5 dB; Head Box DS3 B SE power now Pro-Ject-sourced; S2 Ultra max out 9.5 V filled. Tube Box DS3 B tubes settled: E88CC/6922 (Pro-Ject DE sheet). Remaining unchecked: zmf-verite-closed and batches 62/63.
+- Owner ideas: rated vs derived amp gain when they disagree by >2 dB (Denafrips 12th amps) – keep derived or rated?; nominal vs max output for preamps; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). denafrips.com spec tabs (empty), filesusr.com manuals, audiomania Hermes manual, SoundStage! MaiA DS3 measurements, ZMF shop pages, project-audio.com direct downloads unreachable.
+- Validator: 0 errors, 246 warnings (925 files; no new warnings).
+
 ## 2026-12-11 16:44 (Asia/Shanghai) – batch 62, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 14 (zmf-verite-open, caldera-closed, bokeh-closed, atrium-closed, ori-3-0, tessidera, aegis; denafrips-enyo-15th, ares-15th, pontus-15th, venus-15th, terminator-15th, terminator-plus-15th, erato); needs_review: 1 (zmf-airmid – ZMF publishes only Zout 73/38/21 Ω + tube types, no power/gain/Zin/jacks, no bench data). Measured: RAA Atrium Closed only; rest rated. ZMF queue done; Denafrips continues at denafrips-iris-15th (714 todo rows left).
