@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-11 12:44 (Asia/Shanghai) – batch 61, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (pro-ject-tube-box-ds3-b, phono-box-s2-ultra, head-box-s3-b, head-box-ds3-b, pre-box-s3, stereo-box-s3-bt, maia-s3, maia-ds3, cd-box-s3, cd-box-ds3; zmf-atrium, auteur-classic, bokeh-open, caldera, verite-closed); needs_review: 0. Measured: SoundStage! + HFN MaiA DS3, Hi-Fi World Phono Box S2 Ultra (max out); rest rated. Pro-Ject queue done; ZMF continues at zmf-verite-open (729 todo rows left).
+- For the checker / owner: Tube Box DS3 B valves 6922 (guide/reviews) vs ECC83 (Henley sheet), S/N/THD differ between the two Pro-Ject docs; Phono Box S2 Ultra gain 40/60 vs 43/63 dB (HFW table vs text, verify); Head Box S3 B press 30 Ω vs Pro-Ject 32 Ω (32 kept), derived maxV/sensitivity (verify); Head Box DS3 B SE power/gain only from hifiverse.io (verify), XLR sensitivity derived 6.5 V (WARN); Pre Box S3 thin on analogue data (phono Zin/C, line in, Zouts null), HP 70 mW/32 Ω only; MaiA DS3 measured wins (line Zin 24 vs 50 kΩ, MM 51.3 kΩ/45 dB, MC 140 Ω/63.3 dB), +6 dB switch off; MaiA S3 optical 96 vs 192 kHz (verify); CD Box S3/DS3 THD in THD+N field, DS3 DR = ">105 dBA noise floor" (verify); ZMF all rated ("~" sensitivities), no bench data; Vérité Closed stock pad unclear.
+- Checked: 15 (batch-58 denon-dnp-2000ne; batch-59 Denon DP-400/450USB/500BT/300F, DCD-3000NE, PMA-3000NE, Home Amp, AH-D9200/D7200/D5200; Pro-Ject RPM 5 Carbon, T1 EVO, X1 B, X2 B): 14 checked, 1 needs_review (AH-D7200 rated 105 dB/mW vs only second-hand ≈99.7 bench). Fixes: DCD-3000NE DR 115 (SACD) → 101 dB (CD, like-for-like), digital out 44.1 kHz/16 → 192 kHz / bit depth null. verify → filled: PMA-3000NE line in 150 mV/15 kΩ (JP manual + JP page), gain 44.5 dB; DCD-3000NE chipset. Remaining unchecked: pro-ject-x8 and batches 60/61.
+- Owner ideas: Bluetooth and HDMI eARC have no connector type (BT inputs on MaiA S3/DS3, Stereo Box S3 BT and HDMI on Pre Box S3 only in notes); THD vs THD+N field for CD players; "~" rated headphone sensitivities (ZMF) – flag as approximate?; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). project-audio.com product pages, shop.zmfheadphones.com pages, hifichoice S2 Ultra, NRC AH-D7200, HFN PMA-3000NE, audio.com.pl unreachable.
+- Validator: 0 errors, 216 warnings (897 files; new 2: MaiA DS3 MM Zin 51.3 kΩ measured, Head Box DS3 B XLR sensitivity 6.5 V derived – expected).
+
 ## 2026-12-11 08:44 (Asia/Shanghai) – batch 60, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (pro-ject-debut-evo-2, debut-carbon-the-original, debut-pro-b, debut-pro-s-balanced, debut-reference-10, e1-2, t2, t2-super-phono, a1-2, a2, xa-b, rpm-1-carbon, rpm-3-carbon, phono-box-s3-b, phono-box-ds3-b); needs_review: 0. Measured: HFN Phono Box S3 B (XLR gain, output Zout/max); rest rated. Pro-Ject continues at pro-ject-tube-box-ds3-b (744 todo rows left).
