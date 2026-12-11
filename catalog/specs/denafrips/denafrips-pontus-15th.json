@@ -30,7 +30,7 @@
             "pcm",
             "dsd"
           ],
-          "maxSampleRateKhz": 1536,
+          "maxSampleRateKhz": 768,
           "maxBitDepth": 24,
           "dsdMaxRateMhz": 45.2,
           "jitterRejection": "reclocking"
@@ -126,7 +126,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 1250,
-          "maxOutputVrms": 4.0
+          "maxOutputVrms": 4
         }
       },
       {
@@ -136,7 +136,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 625,
-          "maxOutputVrms": 2.0
+          "maxOutputVrms": 2
         }
       }
     ],
@@ -172,27 +172,27 @@
       "corroborated": true
     },
     "inputs.1.formats": {
-      "source": "https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('1536kHz* On USB & I²S Input', 'DSD1024* On USB & I²S Input Only'); same in https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html ('I2S via HDMI: PCM up to 24-bit/1536kHz, DSD up to DSD1024'). CONFLICT: manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf gives I2S 'PCM 44.1KHz-768KHz'",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf ('USB and I2S inputs support DSD1024'; 24-bit), https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('DSD1024* On USB & I²S Input Only') and https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.1.maxSampleRateKhz": {
-      "source": "https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('1536kHz* On USB & I²S Input', 'DSD1024* On USB & I²S Input Only'); same in https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html ('I2S via HDMI: PCM up to 24-bit/1536kHz, DSD up to DSD1024'). CONFLICT: manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf gives I2S 'PCM 44.1KHz-768KHz'",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf ('I2S … PCM 44.1KHz-768KHz'; USB 44.1–1536 kHz); all other 15th-gen manuals agree (https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf, https://www.richersounds.com/content/product_files/DENA_ARES_15TH.pdf, https://www.richersounds.com/content/product_files/DENA_ENYO_15TH.pdf: USB 1536 kHz, I2S 768 kHz). Store page https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac and audiophonics say 1536 kHz on 'USB & I²S' jointly – manual value kept (conservative)",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.1.maxBitDepth": {
-      "source": "https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('1536kHz* On USB & I²S Input', 'DSD1024* On USB & I²S Input Only'); same in https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html ('I2S via HDMI: PCM up to 24-bit/1536kHz, DSD up to DSD1024'). CONFLICT: manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf gives I2S 'PCM 44.1KHz-768KHz'",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf ('USB and I2S inputs support DSD1024'; 24-bit), https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('DSD1024* On USB & I²S Input Only') and https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.1.dsdMaxRateMhz": {
-      "source": "https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('1536kHz* On USB & I²S Input', 'DSD1024* On USB & I²S Input Only'); same in https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html ('I2S via HDMI: PCM up to 24-bit/1536kHz, DSD up to DSD1024'). CONFLICT: manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf gives I2S 'PCM 44.1KHz-768KHz'",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf ('USB and I2S inputs support DSD1024'; 24-bit), https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac ('DSD1024* On USB & I²S Input Only') and https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.2.formats": {
@@ -383,7 +383,7 @@
     "dac.thdPlusNPct": {
       "source": "manual https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf ('THD ＜0.0025% (A-weighting)') and https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html ('THD+N: 0.0025%'); maker web page https://denafrips.com/product-page/denafrips-pontus-15th-r2r-dac says 'THD+N: 0.002%' – higher (conservative) corroborated value stored",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     }
   },
@@ -393,5 +393,5 @@
     "https://www.audiophonics.fr/en/dac-without-volume/denafrips-pontus-15th-black-p-19439.html",
     "https://www.richersounds.com/content/product_files/DENA_PONT_15TH.pdf"
   ],
-  "notes": "Balanced dual-mono R-2R DAC (15th gen), $2,019; successor of Pontus II 12th-1 (GoldenSound measured the 12th-1 in Jan 2023 – not used for this record). Inputs: USB-B, I2S (HDMI LVDS), coax RCA (port 2), coax BNC 75 Ω (port 3), 2× AES/EBU 110 Ω (ports 4–5), Toslink; no digital out. USB & I2S PCM 1536 kHz/DSD1024 per maker page + audiophonics; manual says I2S 768 kHz – verify. Outputs XLR 4.0 Vrms/1250 Ω, RCA 2.0 Vrms/625 Ω (rated). THD 0.0025% (manual, audiophonics) vs 0.002% (web page) – 0.0025 stored. SNR ≥120 dB(A), DR ≥121 dB, crosstalk −110 dB, FR 20 Hz–70 kHz. 26-bit R2R per web page/manual (audiophonics says 24-bit). No bench measurement of the 15th found."
+  "notes": "Balanced dual-mono R-2R DAC (15th gen), $2,019; successor of Pontus II 12th-1 (GoldenSound measured the 12th-1 in Jan 2023 – not used for this record). Inputs: USB-B, I2S (HDMI LVDS), coax RCA (port 2), coax BNC 75 Ω (port 3), 2× AES/EBU 110 Ω (ports 4–5), Toslink; no digital out. USB & I2S PCM 1536 kHz/DSD1024 per maker page + audiophonics; manual says I2S 768 kHz (see check note). Outputs XLR 4.0 Vrms/1250 Ω, RCA 2.0 Vrms/625 Ω (rated). THD 0.0025% (manual, audiophonics) vs 0.002% (web page) – 0.0025 stored. SNR ≥120 dB(A), DR ≥121 dB, crosstalk −110 dB, FR 20 Hz–70 kHz. 26-bit R2R per web page/manual (audiophonics says 24-bit). No bench measurement of the 15th found. Check 2026-12-12: re-read store page, audiophonics and manual; I2S max PCM corrected 1536 → 768 kHz per the Pontus 15th manual (every 15th-gen manual – Terminator, Ares, Enyo – gives USB 1536 / I2S 768 kHz; store page lumps USB & I²S at 1536). THD 0.0025% (manual + audiophonics) confirmed over page's 0.002%; outputs 2.0/4.0 Vrms, 625/1250 Ω confirmed. No 15th-gen bench measurements exist (GoldenSound only 12th)."
 }

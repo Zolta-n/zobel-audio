@@ -15,7 +15,7 @@
             "pcm",
             "dsd"
           ],
-          "maxSampleRateKhz": 768,
+          "maxSampleRateKhz": 1536,
           "maxBitDepth": 24,
           "dsdMaxRateMhz": 45.2,
           "jitterRejection": "reclocking"
@@ -159,7 +159,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 132,
-      "thdPlusNPct": 0.0015,
+      "thdPlusNPct": 0.002,
       "chipset": "Discrete true-balanced 26-bit R-2R + 6-bit DSD ladder (0.005% thin-film arrays), FPGA processing, OCXO clocks"
     }
   },
@@ -170,9 +170,10 @@
       "status": "filled"
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('USB2.0 Type B'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('USB input supports 44.1KHz-1536KHz'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ (1536 kHz on USB); store page https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac says '768kHz* On USB & I²S Input' – manual + retailers + all 15th-gen manuals (USB 1536) followed",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.maxBitDepth": {
       "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('USB2.0 Type B'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
@@ -195,9 +196,10 @@
       "status": "filled"
     },
     "inputs.1.maxSampleRateKhz": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via HDMI LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via HDMI LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); confirmed by manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('I2S input supports 44.1KHz-768KHz'); audiophonics/Richer Sounds retail copy says 1536 kHz on USB/I²S jointly – maker sources agree on 768",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.maxBitDepth": {
       "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via HDMI LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
@@ -220,9 +222,10 @@
       "status": "filled"
     },
     "inputs.2.maxSampleRateKhz": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); confirmed by manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('I2S input supports 44.1KHz-768KHz'); audiophonics/Richer Sounds retail copy says 1536 kHz on USB/I²S jointly – maker sources agree on 768",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.2.maxBitDepth": {
       "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVDS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
@@ -245,9 +248,10 @@
       "status": "filled"
     },
     "inputs.3.maxSampleRateKhz": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVCMOS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVCMOS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); confirmed by manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('I2S input supports 44.1KHz-768KHz'); audiophonics/Richer Sounds retail copy says 1536 kHz on USB/I²S jointly – maker sources agree on 768",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.3.maxBitDepth": {
       "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('I²S via RJ45 LVCMOS'; '24bits / 44.1, 48, 88.2, 96, 176.4, 192KHz On All Input'; '768kHz* On USB & I²S Input'; 'DSD1024* On USB & I²S Input Only'); CONFLICT: https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html and https://www.richersounds.com/denafrips-terminator-15th-black/ state PCM up to 1536 kHz on USB/I²S – official 768 kHz kept (conservative), verify",
@@ -382,24 +386,24 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('XLR at 4.3Vrms, 1250 Ω' – Ω figure read as output impedance; Erato page states the same 625/1250 Ω pair explicitly as 'Output Impedance'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html ('RCA … 2.2Vrms @ 625Ω', XLR '@ 1250Ω')",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('XLR at 4.3Vrms, 1250 Ω' – Ω figure read as output impedance; Erato page states the same 625/1250 Ω pair explicitly as 'Output Impedance'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html ('RCA … 2.2Vrms @ 625Ω', XLR '@ 1250Ω'); manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('RCA at 2.2Vrms, 625Ω', 'XLR at 4.4Vrms, 1250Ω'); Pontus/Ares/Enyo 15th manuals label the same 625/1250 Ω pair explicitly 'Output Impedance'",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('RCA at 2.15Vrms, 625 Ω' – Ω figure read as output impedance); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html ('RCA … 2.2Vrms @ 625Ω', XLR '@ 1250Ω')",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('RCA at 2.15Vrms, 625 Ω' – Ω figure read as output impedance); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html ('RCA … 2.2Vrms @ 625Ω', XLR '@ 1250Ω'); manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('RCA at 2.2Vrms, 625Ω', 'XLR at 4.4Vrms, 1250Ω'); Pontus/Ares/Enyo 15th manuals label the same 625/1250 Ω pair explicitly 'Output Impedance'",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('XLR at 4.3Vrms, 1250 Ω'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html lists 2.2 Vrms RCA (XLR value garbled '4.Vrms') – official kept",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('XLR at 4.3Vrms, 1250 Ω'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html lists 2.2 Vrms RCA (XLR value garbled '4.Vrms') – official kept; manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf gives 2.2 Vrms RCA / 4.4 Vrms XLR (≈0.2 dB higher) – store page value kept",
       "confidence": "rated",
       "status": "filled"
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('RCA at 2.15Vrms, 625 Ω'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html lists 2.2 Vrms RCA (XLR value garbled '4.Vrms') – official kept",
+      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('RCA at 2.15Vrms, 625 Ω'); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html lists 2.2 Vrms RCA (XLR value garbled '4.Vrms') – official kept; manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf gives 2.2 Vrms RCA / 4.4 Vrms XLR (≈0.2 dB higher) – store page value kept",
       "confidence": "rated",
       "status": "filled"
     },
@@ -410,9 +414,10 @@
       "corroborated": true
     },
     "dac.thdPlusNPct": {
-      "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('THD: <0.0015%(A)' – official page says THD, A-weighted; upper bound stored); https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html lists THD+N 0.002%, SNR 120 dB, FR 20 Hz–40 kHz (−0.2 dB) – official kept",
+      "source": "manual https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf ('THD ＜0.002%(A-weighting)') and https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html ('THD+N 0.002%'); store page https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac says '<0.0015%(A)' – higher corroborated value stored (same rule as Pontus 15th)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "dac.chipset": {
       "source": "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac ('True balanced 26BIT R2R + 6BIT DSD (32 steps FIR Filters)', 0.005% thin-film R-2R arrays, FPGA)",
@@ -425,7 +430,8 @@
     "https://denafrips.com/product-page/denafrips-terminator-15th-r-2r-dac",
     "https://www.denafrips.com/terminator",
     "https://www.audiophonics.fr/en/devices-hifi-audio-dac/denafrips-terminator-15th-black-p-19430.html",
-    "https://www.richersounds.com/denafrips-terminator-15th-black/"
+    "https://www.richersounds.com/denafrips-terminator-15th-black/",
+    "https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf"
   ],
-  "notes": "Terminator 15th (successor of Terminator II 12th-1; earlier-version data not used). All values rated from the official store page. Rear panel (official): USB-B, I²S via HDMI LVDS, I²S via RJ45 LVDS, I²S via RJ45 LVCMOS, coax RCA, Toslink, 2× AES/EBU (dual-AES L/R mode supported), XLR + RCA line out, BNC 75 Ω clock output (44.1/48 kHz, 22.5774/24.576 MHz, 45.1548/49.152 MHz as published – 22.5774/45.1548 presumably typos for 22.5792/45.1584 – for Denafrips DDCs – not a data output, so not modelled as a port). Fixed output, no volume, NOS/OS switchable, sharp/slow filter. maxBitDepth 24 = official '24bits … On All Input' (USB/I²S bit depth above 24 not stated). No bench measurements of the 15th edition found (ASR, GoldenSound, Stereophile, SoundStage!, Hi-Fi News searched; GoldenSound/SoundStage! data exist only for the 12th-gen Terminator Plus and are not used). Clock accuracy/jitter not published. Official: S/N ≥129 dB(A), THD <0.0015%(A), DR >132 dB, crosstalk <−120 dB, FR 20 Hz–80 kHz (+1/−3 dB), 2.15 Vrms RCA / 4.3 Vrms XLR. Conflicts: official lists 768 kHz max PCM on USB/I²S while audiophonics + Richer Sounds say 1536 kHz (768 kept, verify); audiophonics lists 2.2 Vrms RCA, THD+N 0.002%, SNR 120 dB. Absolute Sound review (no measurements) and audio.com.pl (Polish 'Audio' magazine, may contain lab data) PDF unreachable (robots). Official owner-manual PDF (wix filesusr redirect) could not be fetched."
+  "notes": "Terminator 15th (successor of Terminator II 12th-1; earlier-version data not used). All values rated from the official store page. Rear panel (official): USB-B, I²S via HDMI LVDS, I²S via RJ45 LVDS, I²S via RJ45 LVCMOS, coax RCA, Toslink, 2× AES/EBU (dual-AES L/R mode supported), XLR + RCA line out, BNC 75 Ω clock output (44.1/48 kHz, 22.5774/24.576 MHz, 45.1548/49.152 MHz as published – 22.5774/45.1548 presumably typos for 22.5792/45.1584 – for Denafrips DDCs – not a data output, so not modelled as a port). Fixed output, no volume, NOS/OS switchable, sharp/slow filter. maxBitDepth 24 = official '24bits … On All Input' (USB/I²S bit depth above 24 not stated). No bench measurements of the 15th edition found (ASR, GoldenSound, Stereophile, SoundStage!, Hi-Fi News searched; GoldenSound/SoundStage! data exist only for the 12th-gen Terminator Plus and are not used). Clock accuracy/jitter not published. Official: S/N ≥129 dB(A), THD <0.0015%(A), DR >132 dB, crosstalk <−120 dB, FR 20 Hz–80 kHz (+1/−3 dB), 2.15 Vrms RCA / 4.3 Vrms XLR. Conflicts: official lists 768 kHz max PCM on USB/I²S while audiophonics + Richer Sounds say 1536 kHz (768 kept, verify); audiophonics lists 2.2 Vrms RCA, THD+N 0.002%, SNR 120 dB. Absolute Sound review (no measurements) and audio.com.pl (Polish 'Audio' magazine, may contain lab data) PDF unreachable (robots). Official owner-manual PDF (wix filesusr redirect) could not be fetched. Check 2026-12-12: found the Terminator 15th manual (https://www.richersounds.com/content/product_files/DENA_TERM_15TH.pdf): USB 44.1–1536 kHz, I2S 44.1–768 kHz, 2.2/4.4 Vrms, 625/1250 Ω, THD <0.002%(A), SNR ≥120 dB(A), DR ≥132 dB, FR 20 Hz–40 kHz. USB max corrected 768 → 1536 kHz (manual + 2 retailers), I2S 768 kHz confirmed, THD changed 0.0015 → 0.002% (manual + audiophonics), Zout 625/1250 Ω settled; store-page 2.15/4.3 Vrms kept (manual 2.2/4.4). Polish 'Audio' PDF still blocked (robots); no 15th-gen bench data found."
 }
