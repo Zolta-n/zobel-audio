@@ -1,0 +1,82 @@
+{
+  "id": "denafrips-apollo-12th",
+  "name": "Apollo 12th",
+  "category": "power_amp",
+  "manufacturer": "Denafrips",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            { "ohm": 8, "watts": 225 },
+            { "ohm": 4, "watts": 450 }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 27.4,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://denafrips.com/product-page/denafrips-apollo-poweramp ('Input impedance: 22k ohms', XLR input); same on https://tavaudio.com/product/denafrips-apollo-power-amp/, https://muzix.eu/cz/spd/DF-APOLLO12-BLACK/DENAFRIPS-APOLLO-12TH-High-End-Desktop-Stereo-Powe and https://6moons.com/?p=41262",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://denafrips.com/product-page/denafrips-apollo-poweramp ('Input sensitivity: 1.8 Vrms'); same on https://tavaudio.com/product/denafrips-apollo-power-amp/ and https://6moons.com/?p=41262; muzix.eu retailer copy says 2.0 Vrms",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://denafrips.com/product-page/denafrips-apollo-poweramp ('225 W RMS per channel into 8 ohms; 450 W into 4 ohms'); same on https://tavaudio.com/product/denafrips-apollo-power-amp/ and https://muzix.eu/cz/spd/DF-APOLLO12-BLACK/DENAFRIPS-APOLLO-12TH-High-End-Desktop-Stereo-Powe; no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://denafrips.com/product-page/denafrips-apollo-poweramp: lowest load the maker rates is 4 Ω (450 W/4 Ω); no explicit minimum-load statement",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(√(225 W × 8 Ω) / 1.8 V) = 20·log10(42.43 / 1.8) = 27.4 dB from rated power and sensitivity (https://denafrips.com/product-page/denafrips-apollo-poweramp). Same page states 'Gain: 26 dB'; 6moons (https://6moons.com/?p=41262) states 30 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://denafrips.com/product-page/denafrips-apollo-poweramp ('Input sensitivity: 1.8 Vrms'); muzix.eu retailer copy says 2.0 Vrms",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "outputImpedanceOhm" }
+  ],
+  "sources": [
+    "https://denafrips.com/product-page/denafrips-apollo-poweramp",
+    "https://tavaudio.com/product/denafrips-apollo-power-amp/",
+    "https://muzix.eu/cz/spd/DF-APOLLO12-BLACK/DENAFRIPS-APOLLO-12TH-High-End-Desktop-Stereo-Powe",
+    "https://6moons.com/?p=41262"
+  ],
+  "notes": "Fully discrete, true-balanced class-AB stereo power amp, XLR input only, 4 mm binding posts. Rated 225 W/8 Ω, 450 W/4 Ω, THD 0.00205 %, S/N 118 dB, DR >121 dB, 10 Hz–50 kHz (−2.2 dB), crosstalk −110 dB, 250 W idle / 1180 W consumption, 55 kg. No damping factor or output impedance published and no bench measurement found → outputImpedanceOhm null. Gain conflict: maker states 26 dB, 6moons newsroom (2021) states 30 dB, rated power + 1.8 V sensitivity gives 27.4 dB (stored, derived). 26 dB with 225 W/8 Ω would imply ≈2.1 V sensitivity; muzix.eu lists 2.0 V. 6moons also quotes THD 0.02 % and 500 W idle (vs 0.00205 % / 250 W on the maker page)."
+}

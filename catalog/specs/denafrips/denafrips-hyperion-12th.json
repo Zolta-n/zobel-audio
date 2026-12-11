@@ -1,0 +1,93 @@
+{
+  "id": "denafrips-hyperion-12th",
+  "name": "Hyperion 12th",
+  "category": "power_amp",
+  "manufacturer": "Denafrips",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 120
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 22.95,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html ('22kΩ'); older spec sheet https://www.richersounds.com/content/product_files/DENA_HYPE_12TH.pdf says '20k Ω'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html ('Input sensitivity: 1.8Vrms'); https://www.richersounds.com/content/product_files/DENA_HYPE_12TH.pdf gives '1.9Vrms (120W @ 4Ω)'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html ('1.8Vrms')",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: https://www.denafrips.com/product-page/denafrips-hyperion-poweramp ('80w RMS per channel into 8ohms'), https://www.denafrips.com/hyperion, https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html, https://www.richersounds.com/denafrips-hyperion-12th-black; 4 Ω: https://www.denafrips.com/hyperion ('80W per channel into 8ohms, 120W into 4ohms (both channels driven, rms)'), https://www.richersounds.com/denafrips-hyperion-12th-black ('120 wpc into 4 ohms'), https://www.richersounds.com/content/product_files/DENA_HYPE_12TH.pdf ('120Wx2(4ΩLoad)') – audiophonics says 150 W/4 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.denafrips.com/hyperion; https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html – lowest rated load is 4 Ω (no 2 Ω rating published)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(√(80 W × 8 Ω) / 1.8 V) = 20·log10(25.30/1.8) = 22.95 dB from rated power and sensitivity (https://www.denafrips.com/product-page/denafrips-hyperion-poweramp). Maker states 'Gain: 26 dB' (kept in notes, runbook: amp gain is derived)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.denafrips.com/product-page/denafrips-hyperion-poweramp",
+    "https://www.denafrips.com/hyperion",
+    "https://www.audiophonics.fr/en/power-amplifiers/denafrips-hyperion-12th-black-p-18916.html",
+    "https://www.richersounds.com/denafrips-hyperion-12th-black",
+    "https://www.richersounds.com/content/product_files/DENA_HYPE_12TH.pdf"
+  ],
+  "notes": "Hyperion 12th: fully discrete, true-balanced class AB stereo power amp, XLR input only (official store page 'Input: XLR'; no RCA), 4 mm binding posts. No bench measurements found (ASR, Stereophile, SoundStage!, HFN searched; only listening reviews). Damping factor/output impedance not published anywhere → outputImpedanceOhm null. Gain conflict: rated 26 dB (official + audiophonics) vs derived 22.96 dB from rated 1.8 Vrms sensitivity and 80 W/8 Ω (25.30 V) – derived value stored per runbook (as Apollo 12th), rated 26 dB in notes, verify; possibly sensitivity is per-leg or gain is defined differently. Power conflict at 4 Ω: 120 W (official landing page, richersounds, older spec PDF) vs 150 W (audiophonics) – 120 W stored. Older spec PDF (richersounds DENA_HYPE_12TH.pdf) gives 90 W/8 Ω, 20 kΩ, 1.9 Vrms, 25 dB – likely earlier revision, not used. Official: THD+N 0.00078%, S/N 125 dB, DR >121 dB, FR 10 Hz–80 kHz (−2.2 dB), crosstalk −110 dB."
+}

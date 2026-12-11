@@ -1,0 +1,235 @@
+{
+  "id": "denafrips-artemis",
+  "name": "Artemis",
+  "category": "headphone_amp",
+  "manufacturer": "Denafrips",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 66000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 66000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 66000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": 15.49,
+          "maxCurrentMa": 354,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 4000
+            },
+            {
+              "ohm": 50,
+              "mw": 3280
+            },
+            {
+              "ohm": 300,
+              "mw": 800
+            },
+            {
+              "ohm": 600,
+              "mw": 400
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": 15.49,
+          "maxCurrentMa": 354,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 4000
+            },
+            {
+              "ohm": 50,
+              "mw": 3280
+            },
+            {
+              "ohm": 300,
+              "mw": 800
+            },
+            {
+              "ohm": 600,
+              "mw": 400
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('RCA, Input Impedance 14kΩ'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('XLR1, XLR2, XLR3, Input Impedance 66kΩ'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: XLR1",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('XLR1, XLR2, XLR3, Input Impedance 66kΩ'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: XLR2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('XLR1, XLR2, XLR3, Input Impedance 66kΩ'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: XLR3",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('Output impedance: 10Ω', single figure not broken down per output); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: 6.3 mm single-ended",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('Output impedance: 10Ω', single figure not broken down per output); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: XLR4 balanced",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: √(0.8 W × 300 Ω) = √(0.4 W × 600 Ω) = 15.49 Vrms from rated '300Ω, 800mW RMS' / '600Ω, 400mW RMS' (https://www.denafrips.com/product-page/denafrips-artemis-hpa); maker does not say which output the power figures apply to – assumed balanced (this port: XLR4 balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(4 W / 32 Ω) = 354 mA from rated '32Ω, 4W RMS' (https://www.denafrips.com/product-page/denafrips-artemis-hpa); assumed balanced output (this port: XLR4 balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('32Ω, 4W RMS', '50Ω, 3.28W RMS', '300Ω, 800mW RMS', '600Ω, 400mW RMS'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; output not specified – assumed balanced (this port: XLR4 balanced)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('Output impedance: 10Ω', single figure not broken down per output); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; this port: dual XLR3 balanced",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(0.8 W × 300 Ω) = √(0.4 W × 600 Ω) = 15.49 Vrms from rated '300Ω, 800mW RMS' / '600Ω, 400mW RMS' (https://www.denafrips.com/product-page/denafrips-artemis-hpa); maker does not say which output the power figures apply to – assumed balanced (this port: dual XLR3 balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(4 W / 32 Ω) = 354 mA from rated '32Ω, 4W RMS' (https://www.denafrips.com/product-page/denafrips-artemis-hpa); assumed balanced output (this port: dual XLR3 balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.denafrips.com/product-page/denafrips-artemis-hpa ('32Ω, 4W RMS', '50Ω, 3.28W RMS', '300Ω, 800mW RMS', '600Ω, 400mW RMS'); same on https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier; output not specified – assumed balanced (this port: dual XLR3 balanced)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.denafrips.com/product-page/denafrips-artemis-hpa",
+    "https://audioessence.ch/en/products/denafrips-artemis-true-balanced-class-a-headphone-amplifier",
+    "https://6moons.com/audioreview_articles/denafrips3/2"
+  ],
+  "notes": "Pure class-A, true-balanced analogue headphone amp (no DAC, not a preamp – no line out per 6moons), 24-step attenuator. Inputs: RCA (14 kΩ) + XLR1/XLR2/XLR3 (66 kΩ). Outputs: 6.3 mm SE, XLR4 balanced, dual XLR3 balanced. Rated max power 4 W/32 Ω, 3.28 W/50 Ω, 800 mW/300 Ω, 400 mW/600 Ω (output not stated; stored on the balanced ports only, SE maxVrms/maxCurrent left null), Zout 10 Ω (one figure, applied to all outputs), THD+N 0.0014 %, S/N 121 dB A-wtd, DR >112 dB, 10 Hz–80 kHz (−1.1 dB). Derived: 15.49 Vrms (voltage-limited at 300/600 Ω), 354 mA at 32 Ω (12.8 V/50 Ω and 11.3 V/32 Ω show current/supply limiting). No gain, input sensitivity or bench measurement published → nulls. 6moons review (2019) has listening notes only (8 Toshiba 2SC5171/2SA1930 pairs per channel)."
+}

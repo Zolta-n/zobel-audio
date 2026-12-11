@@ -1,0 +1,95 @@
+{
+  "id": "denafrips-thallo-12th",
+  "name": "Thallo 12th",
+  "category": "power_amp",
+  "manufacturer": "Denafrips",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 120
+            },
+            {
+              "ohm": 4,
+              "watts": 220
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 24.72,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-thallo-poweramp ('Impedance 22k Ohms'); https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html ('22kΩ'); https://muzix.eu/pt/spd/DF-THALLO12-BLACK/DENAFRIPS-THALLO-12TH-High-End-Desktop-Stereo-Powe ('22k Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.denafrips.com/product-page/denafrips-thallo-poweramp ('Sensitivity 1.8Vrms'); https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html; https://muzix.eu/pt/spd/DF-THALLO12-BLACK/DENAFRIPS-THALLO-12TH-High-End-Desktop-Stereo-Powe",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.denafrips.com/product-page/denafrips-thallo-poweramp ('Sensitivity 1.8Vrms'); https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html; https://muzix.eu/pt/spd/DF-THALLO12-BLACK/DENAFRIPS-THALLO-12TH-High-End-Desktop-Stereo-Powe",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.denafrips.com/product-page/denafrips-thallo-poweramp ('120w RMS per channel into 8ohms / 220w into 4ohms'); https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html ('2x120W @ 8Ω', '2x220W @ 4Ω'); https://muzix.eu/pt/spd/DF-THALLO12-BLACK/DENAFRIPS-THALLO-12TH-High-End-Desktop-Stereo-Powe – official landing page https://www.denafrips.com/thallo says 200 W into 4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/denafrips-thallo-poweramp; https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html – lowest rated load is 4 Ω (no 2 Ω rating published)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(√(120 W × 8 Ω) / 1.8 V) = 20·log10(30.98/1.8) = 24.72 dB from rated power and sensitivity (https://www.denafrips.com/product-page/denafrips-thallo-poweramp). Maker states 'Gain: 26 dB' (kept in notes, runbook: amp gain is derived)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.denafrips.com/product-page/denafrips-thallo-poweramp",
+    "https://www.denafrips.com/thallo",
+    "https://audiophonics.fr/en/power-amplifiers/denafrips-thallo-12th-black-p-18911.html",
+    "https://muzix.eu/pt/spd/DF-THALLO12-BLACK/DENAFRIPS-THALLO-12TH-High-End-Desktop-Stereo-Powe"
+  ],
+  "notes": "Thallo 12th: official landing page and muzix call it a fully discrete, true-balanced class AB stereo power amp (devices.csv note says 'Class A' – audiophonics data sheet says 'Class A / AB'; official says AB). XLR input only ('Input: XLR'), 4 mm binding posts. No bench measurements found. Damping factor/output impedance not published → outputImpedanceOhm null. Gain conflict: rated 26 dB vs derived 24.72 dB from rated 1.8 Vrms and 120 W/8 Ω (30.98 V) – derived value stored per runbook (as Apollo 12th), rated 26 dB in notes, verify. 4 Ω power: 220 W (official store page, audiophonics, muzix) vs 200 W (official landing page) – 220 W stored. Official: THD+N 0.00125%, S/N 118 dB, FR 10 Hz–80 kHz (−2.2 dB)."
+}
