@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-12 00:45 (Asia/Shanghai) – batch 64, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (grado-sr60, sr80, sr325, rs1, gs1000, gs3000, signature-s150, s350, s550, s750, s950, hp100-se; eversolo-play, amp-f2, dmp-a8); needs_review: 0. Grado all rated (38 Ω; Classic 98/99.8 dB/mW, Signature 104–117 dB/mW), no bench data for 2026 X2 models. Measured: SoundStage! Eversolo Play (gain, Zout, Zin), Stereophile DMP-A8 (Zout, output level, analogue Zin). Grado queue done; Eversolo continues at eversolo-dmp-a6-gen-2 (684 todo rows left).
+- For the checker / owner: Signature S750 115 dB/mW (Grado, Turntable Lab) vs Audio Advisor 99.8 + 52 mm X driver (old copy?); SR80 pads F vs S; Play rated 60/110 W kept vs SoundStage! 75/142 W, phono Zin measured 11.6 kΩ (verify); AMP-F2 gain/Zout stored rated (21.5 dB, 0.136 Ω) not derived – DF >100 would give ≤0.08 Ω; 0.8 Ω min load likely bridged only; DMP-A8 RCA analogue Zin 5 kΩ (verify), line-in sensitivity null (+10 dB gain mode). Grado Hemp needs_review now looks inconsistent: Grado product pages publish "SPL 1mW" for all other 2026 models – recheck Hemp page.
+- Checked: 15 (batch-61 zmf-verite-closed; batch-62 ZMF Vérité Open, Caldera/Bokeh/Atrium Closed, Ori 3.0, Tessidera, Aegis; Denafrips Enyo/Ares/Pontus/Venus/Terminator/Terminator Plus 15th, Erato): 8 checked, 7 needs_review (Atrium Closed RAA 105.5 vs rated ~96 dB/mW; Aegis 4.4 mm/XLR balanced unstated; Enyo/Ares I2S 192k page vs 768k manual; Venus/Terminator Plus 2.0/4.0 vs 2.2/4.4 V; Erato 4.0 vs 4.46 V XLR). Fixes: Pontus 15th I2S 1536→768 kHz, Terminator 15th USB 768→1536 kHz and THD 0.0015→0.002 % (15th manuals: USB 1536 / I2S 768 family-wide). ZMF shop pages settled Caldera Closed 94 dB/mW, Bokeh Closed; Ori 3.0 squarespace host confirmed as ZMF's own. Remaining unchecked: batches 63/64.
+- Owner ideas: Denafrips 15th product pages look template-copied (I2S rates, Venus = Terminator Plus) – prefer manuals over pages for the family?; measured-wins when bench is ~9.5 dB off rating (Atrium Closed); rated vs derived amp gain (AMP-F2, Denafrips 12th) still open; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). eversolo.com product pages, hifinews.com, soundstagenetwork.com (cached copies used), denafrips.com manuals (filesusr.com), audio.com.pl, some shop.zmfheadphones.com pages unreachable.
+- Validator: 0 errors, 248 warnings (940 files; new 2: AMP-F2 min load 0.8 Ω and input sensitivity 2.7 V – as published).
+
 ## 2026-12-11 20:43 (Asia/Shanghai) – batch 63, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 14 (denafrips-iris-15th, hermes-15th, gaia-15th, arce, arcas, hestia-15th, hades-15th, athena-15th, hyperion-12th, thallo-12th, apollo-12th, artemis, neptune, poseidon); needs_review: 1 (grado-hemp – current Classic/X2 Hemp publishes only 38 Ω, no sensitivity rated or measured). All rated, no bench data for any model. Denafrips queue done; Grado continues at grado-sr60 (699 todo rows left).
