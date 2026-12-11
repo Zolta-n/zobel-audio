@@ -1,0 +1,124 @@
+{
+  "id": "zmf-aegis",
+  "name": "Aegis Amplifier",
+  "category": "headphone_amp",
+  "manufacturer": "ZMF",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 11,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.zmfheadphones.com/aegis-amp ('INPUT IMPEDANCE: 20kOhms'); same in https://shop.zmfheadphones.com/products/aegis-amplifier and https://www.hifipig.com/?p=259356",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.zmfheadphones.com/aegis-amp ('1/4\" Low: 5ohms : 1/4\" Med: 11ohms : 1/4\" High: 31ohms' – Low setting stored); same in https://shop.zmfheadphones.com/products/aegis-amplifier",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.zmfheadphones.com/aegis-amp ('XLR Low: 11ohms : XLR Med: 28ohms : XLR High: 85ohms' – Low setting stored); same in https://shop.zmfheadphones.com/products/aegis-amplifier; 4-pin XLR per https://www.hifipig.com/?p=259356",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.zmfheadphones.com/aegis-amp ('The 4.4 out has a voltage divider … Meant to be used on \"Low\" setting. Output impedance: 2ohms')",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.zmfheadphones.com/aegis-amp",
+    "https://shop.zmfheadphones.com/products/aegis-amplifier",
+    "https://www.hifipig.com/?p=259356",
+    "https://headfonics.com/zmf-headphones-aegis-review/"
+  ],
+  "notes": "Transformer-coupled tube headphone amp (stock JJ 6SL7 input, JJ EL34 output, GZ34/5AR4 rectifier; output/rectifier tubes rollable), $3,499.99. One RCA input pair (hifipig, headfonics), no XLR in, no preamp out mentioned. Outputs: 6.35 mm SE (port 0), 4-pin XLR balanced (port 1), 4.4 mm TRRRS with voltage divider for IEMs (port 2, trs balanced:true – no 4.4 connector type; balanced wiring assumed from 5-pole jack, verify). Zout selector Low/Med/High: 1/4\" 5/11/31 Ω, XLR 11/28/85 Ω, 4.4 mm 2 Ω (Low) – Low stored. Power only as a range: 'Average of 2 Watts, 1/4\" and XLR 1W to 2.5W, calculated based on headphones from 8 to 300 ohms' – no per-load figure, so maxVrms/maxCurrentMa not derivable (null). Gain not published. FR −3 dB 11 Hz–33 kHz; THD+N <0.05% @1 mW. No bench measurement found."
+}

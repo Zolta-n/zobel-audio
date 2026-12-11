@@ -1,0 +1,323 @@
+{
+  "id": "denafrips-erato",
+  "name": "Erato",
+  "category": "dac",
+  "manufacturer": "Denafrips",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 1536,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 45.2,
+          "jitterRejection": "reclocking"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "jitterRejection": "reclocking"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "jitterRejection": "reclocking"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "jitterRejection": "reclocking",
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "jitterRejection": "reclocking",
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1250,
+          "maxOutputVrms": 4.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 625,
+          "maxOutputVrms": 2.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 119,
+      "thdPlusNPct": 0.003,
+      "chipset": "Discrete true-balanced 24-bit R-2R + 6-bit DSD ladder (0.005% resistors), FPGA processing, STM32F446 USB"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.denafrips.com/product-page/erato ('USB2.0 Type B'; '44.1-1536 KHz USB Only'; 'DSD64-DSD1024 USB Only'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('USB2.0 Type B'; '44.1-1536 KHz USB Only'; 'DSD64-DSD1024 USB Only'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.denafrips.com/product-page/erato ('USB2.0 Type B'; '44.1-1536 KHz USB Only'; 'DSD64-DSD1024 USB Only'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('USB2.0 Type B'; '44.1-1536 KHz USB Only'; 'DSD64-DSD1024 USB Only'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.jitterRejection": {
+      "source": "https://www.denafrips.com/product-page/erato (FPGA with adaptive FIFO buffer and reclocking, femto crystal oscillators, 45.1548 MHz and 49.152 MHz as published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.jitterRejection": {
+      "source": "https://www.denafrips.com/product-page/erato (FPGA with adaptive FIFO buffer and reclocking, femto crystal oscillators, 45.1548 MHz and 49.152 MHz as published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('COAX x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.jitterRejection": {
+      "source": "https://www.denafrips.com/product-page/erato (FPGA with adaptive FIFO buffer and reclocking, femto crystal oscillators, 45.1548 MHz and 49.152 MHz as published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (1st)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.jitterRejection": {
+      "source": "https://www.denafrips.com/product-page/erato (FPGA with adaptive FIFO buffer and reclocking, femto crystal oscillators, 45.1548 MHz and 49.152 MHz as published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.denafrips.com/product-page/erato ('OPT x 2 (2nd)'; '24bit/44.1, 48, 88.2, 96, 176.4, 192 KHz All Input'; 'DSD64 All input'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.jitterRejection": {
+      "source": "https://www.denafrips.com/product-page/erato (FPGA with adaptive FIFO buffer and reclocking, femto crystal oscillators, 45.1548 MHz and 49.152 MHz as published)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated; input listed in https://www.denafrips.com/product-page/erato",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated; input listed in https://www.denafrips.com/product-page/erato",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/erato ('XLR ：4.0 V RMS，Output Impedance 1250 Ω'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.denafrips.com/product-page/erato ('RCA : 2.0V RMS, Output Impedance 625Ω'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.denafrips.com/product-page/erato ('XLR ：4.0 V RMS'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac; official page also lists 'Level and Gain : 4.46V RMS@0dBFS' (unclear which output) – verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.denafrips.com/product-page/erato ('RCA : 2.0V RMS'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.denafrips.com/product-page/erato ('Dynamic Range : ≥119dB'); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.denafrips.com/product-page/erato ('THD+N : ≤0.003%(A)' – upper bound stored); same in https://audioessence.ch/en/products/denafrips-erator-r2r-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.denafrips.com/product-page/erato ('Proprietary R2R + DSD Architecture', 'True balanced 24BIT R2R + 6BIT DSD (32 steps FIR Filters)', 0.005% resistors, FPGA)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.denafrips.com/product-page/erato",
+    "https://audioessence.ch/en/products/denafrips-erator-r2r-dac"
+  ],
+  "notes": "Entry R-2R DAC ($559). All values rated (official page, identical copy at audioessence.ch). Inputs: USB-B (STM32F446, Thesycon driver on Windows), 2× coax, 2× Toslink; outputs XLR + RCA, fixed level, NOS/OS, sharp/slow filter; no digital or clock output. maxBitDepth 24 = official '24bit/… All Input' (USB bit depth above 24 not stated). Official: S/N ≥119 dB(A), THD+N ≤0.003%(A), DR ≥119 dB, crosstalk ≤−87 dB, FR 20 Hz–70 kHz (+1/−3 dB); page also lists 'Level and Gain : 4.46V RMS@0dBFS', inconsistent with 4.0 Vrms XLR – XLR level marked verify. No bench measurements found (ASR, GoldenSound, Stereophile, SoundStage!, Hi-Fi News); hifiknights review is listening-only. USB transfer mode and galvanic isolation of USB/coax not stated."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "zmf-atrium-closed",
+  "name": "Atrium Closed",
+  "category": "headphone",
+  "manufacturer": "ZMF",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 327,
+          "sensitivity": {
+            "value": 105.5,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/zmf-atrium-closed-leater.php (measured, Leather Pad: impedance avg 40 Hz-15 kHz 331.3 / 322.3 Ω L/R, summary 326.8 Ω; 327.4 / 319.2 Ω at 1 kHz); identical impedance on https://reference-audio-analyzer.pro/en//report/hp/zmf-atrium-closed-fabric.php (Fabric Pad). Rated 300 Ω: https://www.headphonezone.in/products/zmf-atrium-closed, https://tmraudio.com/products/zmf-atrium-closed-back-headphones-8",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/zmf-atrium-closed-leater.php (measured, Leather Pad: avg 100 Hz-10 kHz 105.4 / 105.4 dB/mW L/R, summary 105.5 dB/mW; 110.3 dB/V). Fabric Pad report https://reference-audio-analyzer.pro/en//report/hp/zmf-atrium-closed-fabric.php gives 103.8 dB/mW avg. Rated ~96 dB/mW (headphonezone, TMR Audio) – see notes",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/zmf-atrium-closed-leater.php",
+    "https://reference-audio-analyzer.pro/en//report/hp/zmf-atrium-closed-fabric.php",
+    "https://www.headphonezone.in/products/zmf-atrium-closed",
+    "https://tmraudio.com/products/zmf-atrium-closed-back-headphones-8"
+  ],
+  "notes": "Closed-back dynamic, Biocellulose N52 Atrium-tuned driver, 490 g ± 30 g. Rated 300 Ω, ~96 dB/mW ('~' as published; headphonezone, TMR Audio). Stored values are RAA bench measurements: impedance 326.8 Ω avg (40 Hz-15 kHz; same on Leather and Fabric pad reports); sensitivity 105.5 dB/mW avg (100 Hz-10 kHz) with RAA 'Leather Pad', chosen because current stock pads are leather (headphonezone: 'ZMF Caldera Thin Lamb (Top And Side Perf) (Installed)', Caldera Suede secondary); RAA 'Fabric Pad' gives 103.8 dB/mW. RAA does not say whether its pads match the current stock pads and gives no test date. Measured sensitivity is ~9.5 dB above the rated ~96 dB/mW (RAA's rig often reads higher than maker figures) – status verify; rated value is the conservative alternative. Not the open-back Atrium (zmf-atrium). ZMF shop page not fetchable. Stock ZMF braided cable (dual mini-XLR at the cups; plug termination not stated on the sources read) modelled as unbalanced TRS like other headphone records."
+}
