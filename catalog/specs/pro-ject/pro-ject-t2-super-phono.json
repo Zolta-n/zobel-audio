@@ -1,0 +1,86 @@
+{
+  "id": "pro-ject-t2-super-phono",
+  "name": "T2 Super Phono",
+  "category": "turntable",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5,
+          "internalImpedanceOhm": 1130,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.63
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.audioadvisor.com/products/pro-ject-t2-superphono-turntable: Sumiko Rainier moving-magnet factory-installed (US); https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf (Pro-Ject user guide): Sumiko Rainier MM; https://henleyaudio.co.uk/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Info Sheet.pdf (EU/UK) same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.audioadvisor.com/products/sumiko-rainier-moving-magnet-phono-cartridge: 'Output Voltage: 5mV/1KHz'; https://www.musicdirect.com/equipment/phono-cartridges/sumiko-rainier-mm-phono-cartridge/ 'Output Voltage: 5.0mV'; Pro-Ject user guide https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf 'Output voltage 5mV'; https://www.audioadvisor.com/products/pro-ject-t2-superphono-turntable 'Cartridge output voltage: 5 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/sumiko-rainier-moving-magnet-phono-cartridge: 'Internal Impedance: 1,130Ω'; https://www.musicdirect.com/equipment/phono-cartridges/sumiko-rainier-mm-phono-cartridge/ 'Internal Impedance: 1,130Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/sumiko-rainier-moving-magnet-phono-cartridge: 'Load Impedance: 47KΩ'; https://www.musicdirect.com/equipment/phono-cartridges/sumiko-rainier-mm-phono-cartridge/ 'Load Impedance: 47kΩ'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf 'Recommended load 47 kohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Rainier 'Recommended load capacitance: 100-200pF' (https://www.audioadvisor.com/products/sumiko-rainier-moving-magnet-phono-cartridge; https://www.musicdirect.com/equipment/phono-cartridges/sumiko-rainier-mm-phono-cartridge/; Pro-Ject user guide https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf 'Capacitance 100pF – 200pF'; https://www.audioadvisor.com/products/pro-ject-t2-superphono-turntable 'Recommended capacitance: 100–200 pF') → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf: built-in MM preamp 'Output: typically 630mV/1kHz at 5mV/1kHz input'; https://www.audioadvisor.com/products/pro-ject-t2-superphono-turntable 'Typical preamp output: 630 mV at 1 kHz from a 5 mV input' – NOMINAL output with the 5 mV Rainier, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audioadvisor.com/products/pro-ject-t2-superphono-turntable",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Userguide.pdf",
+    "https://henleyaudio.co.uk/Media/downloads/products/PJAAT2SP/PJAAT2SP_Product Info Sheet.pdf",
+    "https://www.audioadvisor.com/products/sumiko-rainier-moving-magnet-phono-cartridge",
+    "https://www.musicdirect.com/equipment/phono-cartridges/sumiko-rainier-mm-phono-cartridge/"
+  ],
+  "notes": "T2 with built-in 'dual stage split-passive' MM phono preamp, PHONO/LINE switch on the RCA output box (one RCA pair + ground): outputs.0 = preamp off (cartridge direct), outputs.1 = preamp on (same jacks). Factory Sumiko Rainier MM in both US (Audio Advisor) and EU/UK (Pro-Ject user guide/info sheet) packages. Preamp (Pro-Ject user guide, Audio Advisor): gain 42 dB, typ. 630 mV @1 kHz from 5 mV, input 47 kΩ / 50 pF, noise floor -75 dB, RIAA ±0.3 dB 20 Hz–20 kHz; maxOutputVrms holds the nominal 630 mV, not a clipping maximum (verify); output impedance not published. Turntable S/N 67 dB. Sumiko Rainier data (retailer copies of Sumiko specs, Audio Advisor + Music Direct agree): 5 mV @1 kHz, 1,130 Ω internal impedance, 47 kΩ, 100–200 pF (150 pF midpoint stored, derived/verify); inductance not published; Sumiko's own spec page not reached. No bench measurements found. Published preamp gain 42 dB (Pro-Ject user guide + Audio Advisor, consistent with 630 mV/5 mV = 42.0 dB) is NOT stored in outputs.1.gainDb because it exceeds the validator's hard line_out range (max 40 dB); gainDb is optional and the level is carried by maxOutputVrms – owner to decide whether line_out gainDb range should cover built-in phono stages."
+}

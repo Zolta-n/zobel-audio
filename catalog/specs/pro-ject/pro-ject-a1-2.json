@@ -1,0 +1,95 @@
+{
+  "id": "pro-ject-a1-2",
+  "name": "A1.2",
+  "category": "turntable",
+  "manufacturer": "Pro-Ject",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4,
+          "internalImpedanceOhm": 750,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 350
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.2,
+          "gainDb": 34
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.project-audio.com/en/product/a1-2/: Ortofon OM10 MM; https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf (Pro-Ject A1.2 user guide): Ortofon OM10 MM; US retailers https://www.turntablelab.com/collections/turntables-lab-picks-alpha/products/pro-ject-a1-2-automatic-turntable and https://listenup.com/products/pro-ject-automat-a1-2-fully-automatic-turntable: Ortofon OM10 pre-adjusted",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://ortofon.com/pages/om-series (Ortofon OM series data): OM 10 'Output voltage at 1000 Hz, 5 cm/sec. 4 mV'; https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same; https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf 'Output voltage 4mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/pages/om-series: OM 10 'Internal impedance, DC resistance 750 Ohm' (inductance 450 mH); https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/pages/om-series: OM 10 'Recommended load resistance 47 kOhm'; https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 same; https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf '47kohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Ortofon's OM 10 'Recommended load capacitance 200-500 pF' (https://ortofon.com/pages/om-series) → (200+500)/2 = 350 pF; https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10 lists 200-600 pF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf: built-in MM preamp 'Output voltage typically 200mV/1kHz at 5mV/1kHz input'; https://listenup.com/products/pro-ject-automat-a1-2-fully-automatic-turntable same – NOMINAL output at 5 mV input, not a clipping maximum (with the 4 mV OM10 ≈160 mV)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf: phono preamp 'Gain 34dB'; https://listenup.com/products/pro-ject-automat-a1-2-fully-automatic-turntable 'Gain: 34 dB' – NB inconsistent with the published 200 mV from 5 mV (= 32.0 dB)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.project-audio.com/en/product/a1-2/",
+    "https://www.richersounds.com/content/product_files/A1_2_Userguide.pdf",
+    "https://www.project-audio.com/wp-content/uploads/2025/03/A1.2-EN.pdf",
+    "https://www.turntablelab.com/collections/turntables-lab-picks-alpha/products/pro-ject-a1-2-automatic-turntable",
+    "https://listenup.com/products/pro-ject-automat-a1-2-fully-automatic-turntable",
+    "https://ortofon.com/pages/om-series",
+    "https://phono.cz/en/record-player-turntable-cartridges/ortofon-om-10"
+  ],
+  "notes": "Automat A1.2, fully automatic belt drive 33/45, with built-in switchable MM phono preamp (ON/OFF switch reached through the platter; confirmed by project-audio.com and user guide). Fixed RCA cable + earth wire: outputs.0 = preamp off (cartridge direct), outputs.1 = preamp on (same cable). Factory Ortofon OM10 MM per project-audio.com product page, user guide and US retailers (Turntable Lab, ListenUp) – used here; Pro-Ject's A1.2 EN info PDF says 'Pick it MM E (or Ortofon OM10)', so some (EU?) batches may ship with Pick it MM E (3.8 mV @3.54 cm/s). Preamp (user guide, ListenUp): gain 34 dB, typ. 200 mV @1 kHz from 5 mV (that ratio = 32 dB – published figures disagree by 2 dB, both rated values stored, verify), input 47 kΩ/100 pF, noise floor -68 dB, RIAA ±0.5 dB; maxOutputVrms holds nominal 200 mV, not clipping; output impedance not published. OM 10 data from Ortofon OM series page: 4 mV @5 cm/s, 750 Ω, 450 mH, 47 kΩ, 200–500 pF (350 pF midpoint, derived/verify; phono.cz 200–600 pF). S/N 65 dB. No bench measurements found."
+}
