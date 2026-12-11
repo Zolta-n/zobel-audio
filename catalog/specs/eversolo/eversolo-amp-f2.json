@@ -1,0 +1,118 @@
+{
+  "id": "eversolo-amp-f2",
+  "name": "AMP-F2",
+  "category": "power_amp",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 2.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 11000,
+          "inputSensitivityVrms": 2.7
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 145
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": 0.8,
+          "outputImpedanceOhm": 0.136,
+          "gainDb": 21.5,
+          "inputSensitivityVrms": 2.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/prnt-evampf2: input impedance 22 kΩ (XLR); https://www.audiophonics.fr/-p-18515.html '22 kΩ (XLR)'; https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier lists 'XLR 22K9' (typo for 22 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/prnt-evampf2: 'Input sensitivity 2.7V'; https://www.audiophonics.fr/-p-18515.html and https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier same – single figure, not split by input; applied to both XLR and RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/prnt-evampf2: input impedance 11 kΩ (RCA); https://www.audiophonics.fr/-p-18515.html same; https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier 'RCA 11KQ' (typo for 11 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/prnt-evampf2: 'Input sensitivity 2.7V'; https://www.audiophonics.fr/-p-18515.html and https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier same – single figure, applied to both inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier: '145W RMS at 8 ohms (1% THD)', '250W RMS at 4 ohms (1% THD)' per channel stereo; https://www.audioadvisor.com/prnt-evampf2 and https://www.audiophonics.fr/-p-18515.html same. Bridged (BTL) 280 W/4 Ω, 450 W/2 Ω not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier: 'Minimum load impedance 0.80Ω'; https://www.audioadvisor.com/prnt-evampf2 and https://www.audiophonics.fr/-p-18515.html same. Not stated whether this applies to stereo or BTL mode; stereo power is only rated to 4 Ω (2 Ω only as 450 W BTL, i.e. ~1 Ω per half)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier: 'Output impedance 0.1362Ω (5 Hz to 100 kHz)'; https://www.audioadvisor.com/prnt-evampf2 and https://www.audiophonics.fr/-p-18515.html 0.136 Ω. RUNBOOK 8/DF path: rated DF >100 (https://www.audioadvisor.com/prnt-evampf2; https://www.audiophonics.fr/-p-18515.html) → ≤0.08 Ω; the direct (higher, conservative) 0.136 Ω kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier: 'Gain 21.5dB'; https://www.audioadvisor.com/prnt-evampf2 and https://www.audiophonics.fr/-p-18515.html same. Cross-check derived: √(145 W × 8 Ω) = 34.06 V / 2.7 V = ×12.6 = 22.0 dB (consistent within 0.5 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audioadvisor.com/prnt-evampf2: 'Input sensitivity 2.7V'; https://www.audiophonics.fr/-p-18515.html; https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audioadvisor.com/prnt-evampf2",
+    "https://www.audiophonics.fr/-p-18515.html",
+    "https://www.audioadvice.com/eversolo-amp-f2-audio-power-amplifier",
+    "https://speakerdecision.com/amplifiers/Eversolo-AMP-F2"
+  ],
+  "notes": "Eversolo AMP-F2 stereo Class D power amp, Starke Sound NS600 module (TI PurePath Ultra-HD), switching up to 600 kHz. Inputs: inputs.0 XLR balanced (22 kΩ), inputs.1 RCA (11 kΩ); 12 V trigger in/out not modelled. Output: two pairs of binding posts per channel (one speaker_out port). Rated: 145 W/8 Ω, 250 W/4 Ω per ch @1% THD; BTL mono 280 W/4 Ω, 450 W/2 Ω @1%; gain 21.5 dB; sensitivity 2.7 V; THD 0.003% @10 W/1 kHz; SNR >110 dB A-wtd (4 Ω, 250 W); DF >100; Zout 0.136 Ω (5 Hz–100 kHz); min load 0.8 Ω; max current 16.5 A/ch (33 A BTL); FR 10 Hz–20 kHz (–1 dB); idle ≤14 W. Rated only – no bench measurement found (no ASR/Stereophile/SoundStage/HFN test of the F2; Stereophile tested the AMP-F10 only). Checker: (1) min load 0.8 Ω likely refers to BTL/module limit – consider 2 or 4 Ω for stereo; (2) Zout: 0.136 Ω rated direct vs ≤0.08 Ω from DF >100 – 0.136 kept; (3) sensitivity 2.7 V assumed same for XLR and RCA. Official page https://www.eversolo.com/en/products/amp-f2 unreachable (fetch blocked); retailer copies (Audio Advisor, Audiophonics, Audio Advice) agree."
+}

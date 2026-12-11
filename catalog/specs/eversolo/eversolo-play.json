@@ -1,0 +1,336 @@
+{
+  "id": "eversolo-play",
+  "name": "Play",
+  "category": "integrated",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 106000,
+          "inputSensitivityVrms": 1.98,
+          "maxInputVrms": 2
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "both",
+          "inputImpedanceOhm": 11600,
+          "gainDb": 39.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 60
+            },
+            {
+              "ohm": 4,
+              "watts": 110
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.067,
+          "gainDb": 20.9,
+          "inputSensitivityVrms": 1.98
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1.1,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 104,
+      "thdPlusNPct": 0.0022,
+      "chipset": "AKM AK4493SEQ"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'Input impedance (line level, RCA)' ~106k ohms (L) / 109k ohms (R) – lower channel stored. Not published by Eversolo.",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'Input sensitivity (60W 8 ohms, max volume)' 1.98 Vrms (L and R); rated 'Input sensitivity 2V' (https://www.richersounds.com/content/product_files/EversoloPlay.pdf; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Analog Line In: max input 2Vrms'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx and https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same (input feeds an ADC – SoundStage: 'all analog signals are digitized at the Play's inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: phono input 'configurable MM or MC' (RCA); https://www.richersounds.com/content/product_files/EversoloPlay.pdf: Phono MM/MC gain 60/74 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: phono MM input impedance ~11.7k (L) / 11.6k (R) ohms, MC ~11.6k ohms – lowest stored. Unusually low vs the 47k MM norm; not published by Eversolo",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'Gain (default phono preamplifier)' MM 39.6 dB (MC 53.5 dB); measured total phono→speaker 60.5 dB (MM) / 74.4 dB (MC) minus 20.9 dB amp gain. Rated total gain MM 60 dB / MC 74 dB (https://www.richersounds.com/content/product_files/EversoloPlay.pdf) − rated amp gain 20.8 dB = 39.2 dB MM",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same (coax in); DoP64 → dsd",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same; https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-more-measurements: optical and coaxial inputs accepted data up to 192kHz (Play CD Edition, same platform)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same – DoP64 = DSD64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same (optical in); DoP64 → dsd",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same; https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-more-measurements: optical and coaxial inputs accepted data up to 192kHz (Play CD Edition)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Optical/Coaxial: up to PCM 192kHz/24bit, DOP64'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx same; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same – DoP64 = DSD64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Continuous power 60W RMS @ 8Ω, 110W RMS @ 4Ω' (rated 0.1% THD per https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article spec column); https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx, https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review, https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications same. Measured (https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article): 75 W @1% THD+N 8 Ω (limited by ADC clipping, analog in), 142 W @0.1% 4 Ω – rated kept as conservative continuous figures",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: lowest rated load '110W RMS @ 4Ω'; no explicit minimum published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article measured damping factor 128 (L) / 119 (R) at 1 kHz, 8-ohm reference → Zout = 8/119 = 0.067 Ω (worse channel); https://hifinews.com/node/134890 (Hi-Fi News) measured 'a flat 0.065ohm (20Hz-1kHz)' rising to 0.35 Ω at 10 kHz and 1.75 Ω at 20 kHz. Rated DF >107 → ≤0.075 Ω",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: amplifier gain 20.9 dB (L and R), line input, max volume (digital volume after ADC); rated 'gain 20.8dB' (https://www.richersounds.com/content/product_files/EversoloPlay.pdf; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 1.98 Vrms for 60 W/8 Ω at max volume; rated 2 V (https://www.richersounds.com/content/product_files/EversoloPlay.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'Output Impedance (sub-out)' 1.1 ohm (left only measured; mono sub out RCA)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Coaxial out: up to PCM 192kHz/24bit, DOP64'; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Coaxial out: up to PCM 192kHz/24bit, DOP64'; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'Coaxial out: up to PCM 192kHz/24bit, DOP64'; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: coax out DOP64 = DSD64 = 2.8 MHz; https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: 'USB Audio out: up to DSD512 native, PCM 768kHz/32bit (UAC DACs only)'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx, https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: USB Audio out 'PCM 768kHz/32bit'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx, https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: USB Audio out 'PCM 768kHz/32bit'; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx, https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/EversoloPlay.pdf: USB Audio out 'DSD512 native' = 22.6 MHz; https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx, https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'Dynamic range (60W 8 ohms, A-weighted, digital 24/96)' 106 dB (L) / 104 dB (R) – worse channel stored; measured at the speaker output (no line out), 16/44.1: 96/95 dB. Rated amp SNR >109 dB A-wtd (https://www.richersounds.com/content/product_files/EversoloPlay.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: 'THD+N ratio (A-weighted, digital 24/96)' <0.0017% (L) / <0.0022% (R) at 10 W/8 Ω, speaker output – worse channel stored. Rated THD <0.0037% @5 W 1 kHz (https://www.richersounds.com/content/product_files/EversoloPlay.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article",
+    "https://hifinews.com/node/134890",
+    "https://www.richersounds.com/content/product_files/EversoloPlay.pdf",
+    "https://audiot.co.uk/p-34242-eversolo-play-streaming-amplifier-with-room-correction-audio-t.aspx",
+    "https://audio46.com/blogs/headphones/eversolo-play-all-in-one-streamer-amplifier-review",
+    "https://www.stereonet.com/reviews/eversolo-play-streaming-amplifier-review",
+    "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications",
+    "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-more-measurements"
+  ],
+  "notes": "Eversolo Play (standard, no CD drive; Play CD Edition is a separate row). Class D (TI module), AKM AK4493SEQ DAC; ALL analogue inputs (line + phono) are digitised by an ADC (SoundStage) – volume is digital. Ports: inputs.0 RCA line in (max 2 Vrms), inputs.1 RCA phono MM/MC (MM gain 39.6 dB stored; MC 53.5 dB measured; rated totals 60/74 dB incl. 20.8 dB amp gain; rated sensitivity 5 mV MM / 0.5 mV MC; measured MM overload margin 13.6 dB re 5 mV), inputs.2 coax, inputs.3 Toslink (192/24 + DoP64). HDMI ARC (PCM 192/24), Bluetooth 5.x (SBC/AAC), USB-A storage, Ethernet/Wi-Fi not modelled; no USB-B computer input. Outputs: outputs.0 speaker (rated 60 W/8 Ω, 110 W/4 Ω @0.1% THD; SoundStage measured 75 W @1% 8 Ω (ADC-clip limited) and 142 W @0.1% 4 Ω), outputs.1 mono RCA sub out (Zout 1.1 Ω measured, level not published; crossover 40–500 Hz), outputs.2 coax out (192/24, DoP64), outputs.3 USB audio out (768/32, DSD512, UAC DACs). NO headphone jack and NO full-range pre-out (Stereonet reviewer, Audio T spec list, audio46 review). Rated: SNR >109 dB A-wtd, THD <0.0037% @5 W, DF >107, crosstalk <-108 dB, FR ±0.25 dB 20 Hz–20 kHz. Measured (SoundStage NRC, APx555, Sept 2025): S/N 97–98 dB A-wtd (analog, 60 W/8 Ω), DF falls to ~10 at 20 kHz; Hi-Fi News: Zout 0.065 Ω flat to 1 kHz, 1.75 Ω at 20 kHz, response –3.8 dB at 20 kHz into 2 Ω. dac section measured via speaker output (no line out). Checker: phono input impedance ~11.6 kΩ (measured) is unusually low for MM – status verify. Unreachable: eversolo.com product page (fetch blocked), hifinews.com lab report page (blocked), Stereophile Play CD main measurements page (blocked)."
+}

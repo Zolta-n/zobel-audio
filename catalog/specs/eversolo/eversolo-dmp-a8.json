@@ -1,0 +1,502 @@
+{
+  "id": "eversolo-dmp-a8",
+  "name": "DMP-A8",
+  "category": "source",
+  "manufacturer": "Eversolo",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 4.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 2.1
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 101,
+          "maxOutputVrms": 4.36
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 51,
+          "maxOutputVrms": 2.18
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 128,
+      "thdPlusNPct": 9.4e-05,
+      "chipset": "AKM AK4499EX + AK4191EQ"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements: balanced analog input impedance '18k ohms from 20Hz to 20kHz'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: balanced XLR analog input 'max 4.2Vrms'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements: unbalanced analog input impedance 5k ohms at 20 Hz and 1 kHz, 3.5k ohms at 20 kHz (1 kHz value stored; low – checker note)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: unbalanced RCA analog input 'max 2.1Vrms'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB (computer) 'PCM up to 32bit/768kHz, native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx USB-B same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB (computer) 'PCM up to 32bit/768kHz, native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx USB-B same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB (computer) 'PCM up to 32bit/768kHz, native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx USB-B same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB (computer) 'PCM up to 32bit/768kHz, native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx USB-B same – DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/) – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (coax input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/) – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 1 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/) – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: 'Optical/Coaxial: PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same (optical input 2 of 2; two coax + two Toslink per https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier and https://6moons.com/audioreview_articles/eversolo-dmp-a8/) – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements: output impedance 101 ohms balanced across the audioband",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements-page-2: 1 kHz at 0dBFS, volume '0dB': 4.36V balanced; rated XLR output 4.2 V (https://www.audioadvisor.com/prnt-evdmpa8; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx). Volume goes to +10 dB: clipping 17 V bal into 100 kΩ (https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements: output impedance 51 ohms unbalanced across the audioband",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements-page-2: 1 kHz at 0dBFS, volume '0dB': 2.18V single-ended; rated RCA 2.1 V (https://www.audioadvisor.com/prnt-evdmpa8; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx). Clipping 8.5 V SE (https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB audio out 'PCM up to 32bit/768kHz and native DSD512' (UAC DACs); https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB audio out 'PCM up to 32bit/768kHz and native DSD512' (UAC DACs); https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB audio out 'PCM up to 32bit/768kHz and native DSD512' (UAC DACs); https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: USB audio out 'PCM up to 32bit/768kHz and native DSD512' (UAC DACs); https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same – DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: IIS (I2S over HDMI) out 'PCM up to 32bit/768kHz and native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same; https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier 'an I2S bus to feed a high-end DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: IIS (I2S over HDMI) out 'PCM up to 32bit/768kHz and native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same; https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier 'an I2S bus to feed a high-end DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: IIS (I2S over HDMI) out 'PCM up to 32bit/768kHz and native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same; https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier 'an I2S bus to feed a high-end DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: IIS (I2S over HDMI) out 'PCM up to 32bit/768kHz and native DSD512'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same; https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier 'an I2S bus to feed a high-end DAC' – DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.formats": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.dsdMaxRateMhz": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: Optical/coaxial output 'PCM up to 24bit/192kHz, DSD64 (DoP)'; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same – DoP64 = 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: XLR 'Dynamic range/SNR >128dB' (RCA >125 dB); https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same; https://audioreview.frieve.com/products/en/eversolo-dmp-a8/ lists 128 dB. Stereophile measured A-wtd S/N 107.5 dB re 4 V at '+10dB' volume (https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements) – different condition, not a DR figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.audioadvisor.com/prnt-evdmpa8: THD+N '<0.000094% (-120dB)' XLR and RCA; https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx same. Stereophile (https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements): distortion beneath noise floor below 2 V; 2nd harmonic –120 dB (0.0001%) at 4 V/600 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements",
+    "https://www.stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier-measurements-page-2",
+    "https://stereophile.com/content/eversolo-dmp-a8-streaming-preamplifier",
+    "https://www.audioadvisor.com/prnt-evdmpa8",
+    "https://audiot.co.uk/p-34237-eversolo-dmp-a8-streamer-dac-and-pre-amplifier-audio-t.aspx",
+    "https://6moons.com/audioreview_articles/eversolo-dmp-a8/",
+    "https://audioreview.frieve.com/products/en/eversolo-dmp-a8/"
+  ],
+  "notes": "Eversolo DMP-A8 ORIGINAL (2023/24; not Gen 2). Streaming DAC/preamp: AKM AK4191EQ + AK4499EX, XMOS XU316 USB, OPA1612, relay R-2R analog volume (0.5–3 dB steps, analog gain up to +10 dB); analog inputs NOT digitised (6moons: 'no A/D conversion'). Inputs: inputs.0 XLR, inputs.1 RCA analog; inputs.2 USB-B (768/32, DSD512); inputs.3–4 2× coax, inputs.5–6 2× Toslink (192/24, DoP64). HDMI ARC in (PCM 192/24), Bluetooth 5.0 (incl. LDAC), USB-A OTG/storage, Ethernet/Wi-Fi not modelled. Outputs: outputs.0 XLR, outputs.1 RCA; outputs.2 USB audio, outputs.3 I2S over HDMI (768/32, DSD512), outputs.4 coax, outputs.5 Toslink (192/24, DoP64). No headphone output. Line-out maxOutputVrms = measured 0 dBFS level at volume '0dB' (4.36/2.18 V; rated 4.2/2.1 V); with +10 dB analog gain the outputs clip at 17 V bal / 8.5 V SE (Stereophile). Measured (Stereophile 2024): Zout 101 Ω bal / 51 Ω SE; analog-in gain –0.06 dB at '0dB'; ~21 bits resolution; separation >130 dB LF / 97 dB @20 kHz. Rated: DR/SNR >128 dB XLR, >125 dB RCA; THD+N <0.000094%; crosstalk >121 dB; FR ±0.25 dB. Line-in sensitivity left null (volume up to +10 dB makes 'full output' input level undefined). Checker: RCA input impedance measured only ~5 kΩ (3.5 kΩ at 20 kHz) – low, status verify. Unreachable: eversolo.com product page (fetch blocked), Hi-Fi News lab report and SoundStage! NRC measurements (host blocked). No ASR review found."
+}
