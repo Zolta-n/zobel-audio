@@ -11,8 +11,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.27
         }
       },
       {
@@ -21,8 +21,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.27
         }
       },
       {
@@ -32,7 +32,7 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "mm",
-          "inputImpedanceOhm": null,
+          "inputImpedanceOhm": 47000,
           "gainDb": 45
         }
       },
@@ -236,9 +236,9 @@
       "corroborated": true
     },
     "outputs.0.gainDb": {
-      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/PreBox-S3-EN.pdf: 'Line Preamp Gain 4.5 dB' (line in → variable out, max volume assumed); https://www.project-audio.com/wp-content/uploads/2026/01/PreBox-S3-DE.pdf '4,5dB'; https://www.hifiverse.io/components/amplifiers/preamplifiers/pre-box-s3 same",
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/PreBox-S3-EN.pdf: 'Line Preamp Gain 4.5 dB' (line in → variable out, max volume assumed); https://www.project-audio.com/wp-content/uploads/2026/01/PreBox-S3-DE.pdf '4,5dB'; https://www.hifiverse.io/components/amplifiers/preamplifiers/pre-box-s3 same; https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf and https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf spec tables 'Gain: 4,5dB' (only gain figure besides phono 45 dB)",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.3.maxVrms": {
@@ -262,6 +262,34 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf: 'Line input impedance: 50kohms' (2 pairs RCA); https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf same (50 kOhm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf: 'Line input sensitivity: 270 mV'; https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf same – reference output level not stated (identical to MaiA S3 spec text; with 4.5 dB gain 270 mV gives only ~0.45 V out), possible template carry-over",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf: 'Line input impedance: 50kohms' (2 pairs RCA); https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf same (50 kOhm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf: 'Line input sensitivity: 270 mV'; https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf same – reference output level not stated (identical to MaiA S3 spec text; with 4.5 dB gain 270 mV gives only ~0.45 V out), possible template carry-over",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf: 'Phono input impedance: 47kohms'; https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf same (47 kOhm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "sources": [
@@ -271,35 +299,12 @@
     "https://www.hifipig.com/pro-ject-pre-box-s3-preamplifier/",
     "https://www.hifiverse.io/components/amplifiers/preamplifiers/pre-box-s3",
     "https://www.richersounds.com/pro-ject-pre-box-s3-black/",
-    "https://www.whathifi.com/hi-fi/pro-jects-compact-box-of-tricks-has-all-the-connections-youll-need-for-modern-audio-sources"
+    "https://www.whathifi.com/hi-fi/pro-jects-compact-box-of-tricks-has-all-the-connections-youll-need-for-modern-audio-sources",
+    "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Userguide.pdf",
+    "https://www.project-audio.com/wp-content/uploads/2026/01/Pre-Box-S3-Anleitung.pdf"
   ],
-  "notes": "Jan 2026 compact preamp hub. Ports: inputs.0–1 RCA line, inputs.2 MM phono (RCA), inputs.3 USB-C async, inputs.4 coax, inputs.5–6 Toslink; HDMI eARC (with CEC) and Bluetooth 5.0 (aptX, aptX HD 24/48, A2DP) not modellable (no connector type). Outputs: outputs.0 variable RCA pre out, outputs.1 fixed 3.5 mm line out (trs, unbalanced), outputs.2 RCA subwoofer out, outputs.3 6.3 mm headphone (16–600 Ω). DAC Cirrus Logic CS4344 (dual-mono per hifiverse), all digital inputs 24/192 PCM; no DSD mentioned. Rated (system, path unspecified): FR 20 Hz–20 kHz −0.4 dB; separation −72 dB 10 kHz; S/N 110 dB (120 dB A); THD <0.007% – not assigned to dac section because the measured path is not stated. Line gain 4.5 dB stored on the variable out. Headphone maxVrms/maxCurrentMa derived from the only rated point (70 mW/32 Ω) and are lower bounds → verify. 12 V trigger out (2.5 mm), RS232; 18 V/500 mA PSU. NOT FOUND (Pro-Ject EN/DE spec sheets, StereoNET, Hifi Pig, What Hi-Fi, Richer Sounds, hifiverse all silent): phono input impedance/capacitance (47 kΩ NOT assumed), line input impedance and sensitivity, all line-out output impedances and max output levels, headphone output impedance. No bench test found. Richer Sounds spec table lists 'Moving Coil' – contradicts all Pro-Ject docs (MM only), ignored.",
+  "notes": "Jan 2026 compact preamp hub. Ports: inputs.0–1 RCA line, inputs.2 MM phono (RCA), inputs.3 USB-C async, inputs.4 coax, inputs.5–6 Toslink; HDMI eARC (with CEC) and Bluetooth 5.0 (aptX, aptX HD 24/48, A2DP) not modellable (no connector type). Outputs: outputs.0 variable RCA pre out, outputs.1 fixed 3.5 mm line out (trs, unbalanced), outputs.2 RCA subwoofer out, outputs.3 6.3 mm headphone (16–600 Ω). DAC Cirrus Logic CS4344 (dual-mono per hifiverse), all digital inputs 24/192 PCM; no DSD mentioned. Rated (system, path unspecified): FR 20 Hz–20 kHz −0.4 dB; separation −72 dB 10 kHz; S/N 110 dB (120 dB A); THD <0.007% – not assigned to dac section because the measured path is not stated. Line gain 4.5 dB stored on the variable out. Headphone maxVrms/maxCurrentMa derived from the only rated point (70 mW/32 Ω) and are lower bounds → verify. 12 V trigger out (2.5 mm), RS232; 18 V/500 mA PSU. NOT FOUND (Pro-Ject EN/DE spec sheets, StereoNET, Hifi Pig, What Hi-Fi, Richer Sounds, hifiverse all silent): phono input impedance/capacitance (47 kΩ NOT assumed), line input impedance and sensitivity, all line-out output impedances and max output levels, headphone output impedance. No bench test found. Richer Sounds spec table lists 'Moving Coil' – contradicts all Pro-Ject docs (MM only), ignored. CHECKER (2026-12-11): Pro-Ject user guide EN + Anleitung DE (Jan 2026) publish line Zin 50 kΩ, line sensitivity 270 mV, phono Zin 47 kΩ ('MM, MI or high-output MC') – filled (null → value); sensitivity kept verify (reference level unstated, same text as MaiA S3). Line gain 4.5 dB verify → filled. Guides also give noise floor −108 dBV (−111 dBV A), THD <0.007% at 1 kHz/0 dBFS. Output Zouts/max levels, phono capacitance, HP Zout still unpublished.",
   "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 2,
-      "field": "inputImpedanceOhm"
-    },
     {
       "portType": "outputs",
       "index": 0,
