@@ -115,9 +115,10 @@
       "corroborated": true
     },
     "inputs.0.maxBitDepth": {
-      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc – USB input bit depth not stated explicitly (PCM line reads '24bits … on All Outputs'; muzix.eu lists '24bit 768kHz DSD512'); CHECKER verify, USB may accept 32-bit",
+      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th (page titled IRIS 15TH: '24bits / 44.1 … 192KHz On All Output', 'Up to 768KHz On USB Input & Up to 384KHz on I²S Output') + Iris DDC manual V2.0 2021 https://cdn.shopify.com/s/files/1/0153/8863/files/IRIS-User-Manual.pdf (USB PCM 24-bit 44.1–768 kHz; I²S 24-bit 44.1–384 kHz) + muzix.eu ('24bit 768kHz DSD512'); 32-bit only in audiophonics product title, not in its spec table",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.dsdMaxRateMhz": {
       "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc ('768kHz on USB Input'; 'DSD512 on USB Input and I²S Output'; 24-bit per the 'on All Inputs/Outputs' PCM line)",
@@ -220,9 +221,10 @@
       "corroborated": true
     },
     "outputs.3.maxBitDepth": {
-      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc (PCM line '24bits … on All Outputs'); CHECKER: audiophonics/muzix product titles say '32bit' for I2S – not stated as a spec",
+      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th (page titled IRIS 15TH: '24bits / 44.1 … 192KHz On All Output', 'Up to 768KHz On USB Input & Up to 384KHz on I²S Output') + Iris DDC manual V2.0 2021 https://cdn.shopify.com/s/files/1/0153/8863/files/IRIS-User-Manual.pdf (USB PCM 24-bit 44.1–768 kHz; I²S 24-bit 44.1–384 kHz) + muzix.eu ('24bit 768kHz DSD512'); 32-bit only in audiophonics product title, not in its spec table",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.dsdMaxRateMhz": {
       "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc ('384kHz on I²S Output'; 'DSD512 / 22.5792MHz on USB Input and I²S Output'; 24-bit per PCM line)",
@@ -243,9 +245,10 @@
       "corroborated": true
     },
     "outputs.4.maxBitDepth": {
-      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc (PCM line '24bits … on All Outputs'); CHECKER: audiophonics/muzix product titles say '32bit' for I2S – not stated as a spec",
+      "source": "https://www.denafrips.com/product-page/denafrips-iris-12th (page titled IRIS 15TH: '24bits / 44.1 … 192KHz On All Output', 'Up to 768KHz On USB Input & Up to 384KHz on I²S Output') + Iris DDC manual V2.0 2021 https://cdn.shopify.com/s/files/1/0153/8863/files/IRIS-User-Manual.pdf (USB PCM 24-bit 44.1–768 kHz; I²S 24-bit 44.1–384 kHz) + muzix.eu ('24bit 768kHz DSD512'); 32-bit only in audiophonics product title, not in its spec table",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.4.dsdMaxRateMhz": {
       "source": "https://www.denafrips.com/product-page/denafrips-iris-12th and https://audioessence.ch/en/products/denafrips-iris-15th-premium-ddc ('384kHz on I²S Output'; 'DSD512 / 22.5792MHz on USB Input and I²S Output'; 24-bit per PCM line)",
@@ -262,5 +265,5 @@
     "https://www.denafrips.com/iris15th",
     "https://www.muzix.eu/us/spd/DF-IRIS15-BLACK/DENAFRIPS-IRIS-15TH-Premium-Quality-Digital-Audio"
   ],
-  "notes": "Entry Denafrips USB DDC (15th anniversary gen), $559. Official store URL slug says iris-12th but page is titled IRIS 15TH. Single input: USB 2.0-B (768 kHz / DSD512, Thesycon driver on Windows, STM32F446 MCU). Outputs: coax (RCA), Toslink, 1×AES/EBU – 24/192 + DSD64 DoP; I²S on HDMI (LVDS, outputs.3) and I²S on RJ45 (LVCMOS, outputs.4) – 384 kHz / DSD512. External clock in (BNC 75 Ω, 45.1584/49.152 MHz) not modelled. Clock: official spec text says OCXO, marketing page (denafrips.com/iris15th) and audiophonics say TCXO – verify; no jitter/ppm published. 'Optical Isolated All Digital Input Interfaces' stored as galvanicIsolation on the USB input. No bench measurement of the Iris 15th found (GoldenSound measured the original Gaia in 2021 only). Audiophonics lists 'Iris 15th' PCM I2S 384k, same as official; muzix says '24bit 768kHz DSD512' max. I²S pinout not published."
+  "notes": "Entry Denafrips USB DDC (15th anniversary gen), $559. Official store URL slug says iris-12th but page is titled IRIS 15TH. Single input: USB 2.0-B (768 kHz / DSD512, Thesycon driver on Windows, STM32F446 MCU). Outputs: coax (RCA), Toslink, 1×AES/EBU – 24/192 + DSD64 DoP; I²S on HDMI (LVDS, outputs.3) and I²S on RJ45 (LVCMOS, outputs.4) – 384 kHz / DSD512. External clock in (BNC 75 Ω, 45.1584/49.152 MHz) not modelled. Clock: official spec text says OCXO, marketing page (denafrips.com/iris15th) and audiophonics say TCXO – verify; no jitter/ppm published. 'Optical Isolated All Digital Input Interfaces' stored as galvanicIsolation on the USB input. No bench measurement of the Iris 15th found (GoldenSound measured the original Gaia in 2021 only). Audiophonics lists 'Iris 15th' PCM I2S 384k, same as official; muzix says '24bit 768kHz DSD512' max. I²S pinout not published. CHECKED 2026-12-12: all values re-confirmed vs official page (re-fetched), audioessence, audiophonics spec table, Iris 2021 manual; bit-depth verify→filled (24-bit). Clock: official spec line says OCXO, marketing page /iris15th says TCXO FEMTO – not a stored field. 15th DDC manual (filesusr.com) unreachable."
 }
