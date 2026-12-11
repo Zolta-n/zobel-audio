@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-11 08:44 (Asia/Shanghai) – batch 60, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (pro-ject-debut-evo-2, debut-carbon-the-original, debut-pro-b, debut-pro-s-balanced, debut-reference-10, e1-2, t2, t2-super-phono, a1-2, a2, xa-b, rpm-1-carbon, rpm-3-carbon, phono-box-s3-b, phono-box-ds3-b); needs_review: 0. Measured: HFN Phono Box S3 B (XLR gain, output Zout/max); rest rated. Pro-Ject continues at pro-ject-tube-box-ds3-b (744 todo rows left).
+- For the checker / owner: Pick it MM EVO / S2 MM / S2 C internal impedance unpublished (null; S2 MM 1.3 kΩ only at auditorium.de); E1.2 Pick it MM E 3.8 mV rated at 3.54 cm/s (not 5 cm/s); T2 Super Phono 42 dB gain in notes only (validator line_out hard limit 40 dB); A1.2 rated 34 dB vs 200 mV/5 mV = 32 dB, OM10 vs Pick it MM E per region?; XA B single 5-pin DIN stored as rca + xlr ports; Debut PRO S Balanced mini-XLR not stored (stock MM, as X8); phono stages store one picked setting (verify) – Huei stores max gain, pick one convention; DS3 B output Zout/max unpublished.
+- Checked: 15 (batch-57 holo-audio-cyan-2; batch-58 holo-audio-red, Sony MDR-7506/MV1/IER-Z1R/MDR-M1/IER-M500/MDR-CD900ST/IER-M9, Denon PMA-600NE/900HNE/1700NE, DCD-1700NE/600NE/900NE): 13 checked, 2 needs_review (Holo Red USB-out bit depth 32 vs 24; MDR-7506 impedance 63/24 Ω rated vs 75/47 Ω RAA). Fix: IER-M9 sensitivity 103 dB/mW rated → 124.8 dB/V (RAA 1 kHz). verify → filled: Cyan 2 AES/EBU balanced, DCD-1700NE max out (2.36 V CD / 2.50 V SACD), DCD-900NE chipset + digital out. Remaining unchecked: denon-dnp-2000ne and batches 59/60.
+- Owner ideas: raise line_out gain limit for turntables with phono stage; DIN and mini-XLR connector types; IEM measured-wins (IER-M9 first); CD "DR" field mixes measured S/N (DCD-1700NE 110.1) and rated DR (101) – ranking not like-for-like; engine ignores HP Zout in headphoneLink (PMA-1700NE 440 Ω); PMA-600NE/900HNE manual vs info sheet line sensitivity/Zin; RPM 3 Carbon Amethyst package row?; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). project-audio.com category page, Debut EVO 2 US PI PDF, RPM1Carbon-EN.pdf, Henley E1.2 sheet, HFN XA B lab page (Henley copy used), RAA MDR-7506 report, holoaudio.com, audio.com.pl, hifi.de unreachable.
+- Validator: 0 errors, 214 warnings (882 files; new 3: A1.2 line out 0.2 V/34 dB, Phono Box S3 B XLR max out 20.5 V measured – expected).
+
 ## 2026-12-11 04:50 (Asia/Shanghai) – batch 59, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (denon-dp-400, dp-450usb, dp-500bt, dp-300f, dcd-3000ne, pma-3000ne, home-amp, ah-d9200, ah-d7200, ah-d5200; pro-ject-rpm-5-carbon, t1-evo, x1-b, x2-b, x8); needs_review: 0; skipped: 1 (denon-dp-3000ne, sold without cartridge – out of scope per runbook, owner can revert). Measured: RAA AH-D9200, HFN+RAA AH-D5200; rest rated. Denon queue done; Pro-Ject continues at pro-ject-debut-evo-2 (759 todo rows left).
