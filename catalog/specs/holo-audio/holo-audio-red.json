@@ -122,19 +122,17 @@
       "corroborated": true
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512')",
+      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512') – CHECKER: rapalloav's 'USB is limited by linux kernel … DSD512 and PCM768K' refers to the Pi/streamer USB path, while in DDC mode the Pi is bypassed (GoldenSound); no source states USB-B input rates explicitly, device-wide ceiling used",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "verify"
     },
     "inputs.0.dsdMaxRateMhz": {
-      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512')",
+      "source": "https://rapalloav.co.nz/?p=264463 ('Digital inputs USB 2.0'; 'USB is limited by linux kernel and also support DSD512 and PCM768K'; DDC mode: power-cycle with USB source connected); https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html (device-wide 'PCM up to 32bit 768kHz', 'Native DSD up to DSD512') – CHECKER: rapalloav's 'USB is limited by linux kernel … DSD512 and PCM768K' refers to the Pi/streamer USB path, while in DDC mode the Pi is bypassed (GoldenSound); no source states USB-B input rates explicitly, device-wide ceiling used",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "verify"
     },
     "inputs.0.maxBitDepth": {
-      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' (bit depth not stated per interface; https://rapalloav.co.nz/?p=264463 says '16-24bit 44.1-768kHz' – conflict, 32 kept from audiophonics/elise '32bit 768kHz' https://eliseaudio.com/en-us/products/holo-audio-red)",
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html and https://eliseaudio.com/en-us/products/holo-audio-red: device-wide 'PCM up to 32bit 768kHz'. CONFLICT: https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en ('16-24bit 44.1-768kHz') and https://rapalloav.co.nz/?p=264463 ('16-24bit 44.1-768kHz') say 24-bit; no per-output figure published (USB-B input not specified separately)",
       "confidence": "rated",
       "status": "verify"
     },
@@ -157,7 +155,7 @@
       "corroborated": true
     },
     "outputs.0.maxBitDepth": {
-      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' – no per-output bit depth published (https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en none; https://rapalloav.co.nz/?p=264463 says 16-24bit)",
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html and https://eliseaudio.com/en-us/products/holo-audio-red: device-wide 'PCM up to 32bit 768kHz'. CONFLICT: https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en ('16-24bit 44.1-768kHz') and https://rapalloav.co.nz/?p=264463 ('16-24bit 44.1-768kHz') say 24-bit; no per-output figure published",
       "confidence": "rated",
       "status": "verify"
     },
@@ -168,7 +166,7 @@
       "corroborated": true
     },
     "outputs.1.maxSampleRateKhz": {
-      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'USB: PCM 1.536Mhz / DSD1024'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: USB out 'up to 1.536Mhz PCM and DSD1024' (USB out reclocked by the RED's clock, clean 5 V supply)",
+      "source": "https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en: 'USB: PCM 1.536Mhz / DSD1024'; https://goldensound.audio/2023/02/09/holo-red-streamer-ddc-measurements/: USB out 'up to 1.536Mhz PCM and DSD1024' (USB out reclocked by the RED's clock, clean 5 V supply); checker 2026-12-11: confirmed on both pages – GoldenSound (Feb 2023) already states 1.536 MHz/DSD1024 for USB out, magnahifi 'Native DSD64 – 1024 (USB OUT)'; rapalloav 'future release' text is stale launch copy",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -180,7 +178,7 @@
       "corroborated": true
     },
     "outputs.1.maxBitDepth": {
-      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html: device-wide 'PCM up to 32bit 768kHz' – no per-output bit depth published for USB out",
+      "source": "https://www.audiophonics.fr/en/streamers/holo-audio-red-streamer-digital-interface-i2s-spdif-usb-airplay-2-32bit-768khz-dsd512-p-17091.html and https://eliseaudio.com/en-us/products/holo-audio-red: device-wide 'PCM up to 32bit 768kHz'. CONFLICT: https://magnahifi.com/holoaudio-red-network-streamer-ddc-i2s-dsd1024/?clang=en ('16-24bit 44.1-768kHz') and https://rapalloav.co.nz/?p=264463 ('16-24bit 44.1-768kHz') say 24-bit; no per-output figure published",
       "confidence": "rated",
       "status": "verify"
     },
@@ -289,5 +287,5 @@
     "https://rapalloav.co.nz/?p=264463",
     "https://eliseaudio.com/en-us/products/holo-audio-red"
   ],
-  "notes": "Holo Audio Red network streamer / DDC (Raspberry Pi CM4 core, linear PSU, RED OS), no DAC and no analogue output. Ports: inputs.0 USB-B (USB-to-digital DDC mode); Ethernet and microSD not modelled. outputs.0 I2S over HDMI (Holo pinout, DIP switches), outputs.1 USB-A audio out, outputs.2 coax RCA, outputs.3 coax BNC, outputs.4 AES/EBU XLR, outputs.5 Toslink. Rates per magnahifi spec table (I2S 768 kHz + DSD512 native/DSD256 DoP; USB out 1536 kHz + DSD1024; coax/opt/AES 192 kHz/24-bit + DSD64 DoP), corroborated by GoldenSound. DSD1024 on USB out was a later firmware addition (rapalloav: 'future release will support up to DSD1024 / 1.5Mhz'; retailer pages contradict themselves DSD512 vs 1024) – checker verify. Bit depth for I2S/USB/USB-in = 32 from device-wide '32bit 768kHz' (audiophonics, elise); rapalloav lists 16-24bit – verify. GoldenSound APx555 bench (2023): coax jitter 'the best of any device I've tested' at 44.1/48 kHz, but no ps figure published, so intrinsicJitterPs not filled; clock accuracy unpublished. magnahifi mentions USB 'full isolation' without saying which port – galvanicIsolation not set. kitsunehifi.com product page not fetchable (provenance block)."
+  "notes": "Holo Audio Red network streamer / DDC (Raspberry Pi CM4 core, linear PSU, RED OS), no DAC and no analogue output. Ports: inputs.0 USB-B (USB-to-digital DDC mode); Ethernet and microSD not modelled. outputs.0 I2S over HDMI (Holo pinout, DIP switches), outputs.1 USB-A audio out, outputs.2 coax RCA, outputs.3 coax BNC, outputs.4 AES/EBU XLR, outputs.5 Toslink. Rates per magnahifi spec table (I2S 768 kHz + DSD512 native/DSD256 DoP; USB out 1536 kHz + DSD1024; coax/opt/AES 192 kHz/24-bit + DSD64 DoP), corroborated by GoldenSound. DSD1024 on USB out was a later firmware addition (rapalloav: 'future release will support up to DSD1024 / 1.5Mhz'; retailer pages contradict themselves DSD512 vs 1024) – checker verify. Bit depth for I2S/USB/USB-in = 32 from device-wide '32bit 768kHz' (audiophonics, elise); rapalloav lists 16-24bit – verify. GoldenSound APx555 bench (2023): coax jitter 'the best of any device I've tested' at 44.1/48 kHz, but no ps figure published, so intrinsicJitterPs not filled; clock accuracy unpublished. magnahifi mentions USB 'full isolation' without saying which port – galvanicIsolation not set. kitsunehifi.com product page not fetchable (provenance block). Checked 2026-12-11 (batch 60): magnahifi, GoldenSound, audiophonics, rapalloav, elise re-opened. USB-out 1536 kHz/DSD1024 confirmed (GoldenSound + magnahifi; rapalloav 'future release' stale) – kept filled. I2S 768 kHz/DSD512, S/PDIF 192 kHz/24-bit/DSD64 DoP confirmed. Fixed field_meta: magnahifi does publish '16-24bit 44.1-768kHz' (earlier text said none). OPEN (needs_review): bit depth 32 (audiophonics/elise headline) vs 24 (magnahifi/rapalloav) for I2S/USB out/USB in unsettled, holoaudio.com not reachable; USB-B input rates only device-wide (now verify). elise also claims I2S DSD1024 – contradicted by GoldenSound/magnahifi, DSD512 kept."
 }

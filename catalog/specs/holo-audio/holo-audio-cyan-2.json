@@ -70,7 +70,7 @@
       {
         "domain": "digital",
         "connector": "aes",
-        "balanced": false,
+        "balanced": true,
         "specs": {
           "kind": "digital_in",
           "formats": [
@@ -285,5 +285,5 @@
     "https://www.audiophonics.fr/en/dac-without-volume/holo-audio-cyan-2-p-18584.html",
     "https://chameleon-audio.com/?p=4139"
   ],
-  "notes": "Fixed-output balanced R2R DAC (NOS only per GoldenSound, −3 dB at 20 kHz at 44.1k), no volume, no headphone out, no variants. Inputs: USB-B (galvanically isolated), 1× I2S (HDMI-style), coax RCA, Toslink, AES/EBU. Measured (GoldenSound/headphones.com, Mar 2025): Zout 40 Ω XLR / 20 Ω RCA (= rated), SINAD 111 dB (rated THD+N 0.0005%/−106 dB – measured kept, stored as %), DR AES17 126.4 dB (rated 127), SNR 127.1 dB, DSD128 THD+N ≈ −116 dB (rated −114). GoldenSound notes it 'seemingly does not use a PLL for its non-USB inputs' – jitterRejection not stored (hedged). Output level 2.5 V RCA / 5.0 V XLR is rated only (not measured). Kitsune product page could not be fetched. Checker: verify SINAD→% conversion and rated output level."
+  "notes": "Fixed-output balanced R2R DAC (NOS only per GoldenSound, −3 dB at 20 kHz at 44.1k), no volume, no headphone out, no variants. Inputs: USB-B (galvanically isolated), 1× I2S (HDMI-style), coax RCA, Toslink, AES/EBU. Measured (GoldenSound/headphones.com, Mar 2025): Zout 40 Ω XLR / 20 Ω RCA (= rated), SINAD 111 dB (rated THD+N 0.0005%/−106 dB – measured kept, stored as %), DR AES17 126.4 dB (rated 127), SNR 127.1 dB, DSD128 THD+N ≈ −116 dB (rated −114). GoldenSound notes it 'seemingly does not use a PLL for its non-USB inputs' – jitterRejection not stored (hedged). Output level 2.5 V RCA / 5.0 V XLR is rated only (not measured). Kitsune product page could not be fetched. Checker: verify SINAD→% conversion and rated output level. Checked 2026-12-11 (batch 60): GoldenSound/headphones.com re-opened – SINAD 111 dB (1 kHz 0 dBFS, 192 kHz input), DR 126.4, SNR 127.1, Zout 40/20 Ω confirmed; 100×10^(−111/20) = 0.000282% correct. audiophonics + chameleon re-opened: inputs, 2.5/5.0 Vrms, 0.0005%, DNR 127, 20/40 Ω confirmed. Fix: AES/EBU input balanced false → true (house convention, as other Holo records)."
 }

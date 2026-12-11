@@ -55,9 +55,9 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/denon-dcdpma-1700ne-sacd-playeramplifier-lab-report (lab table): 'Maximum output level 2.36Vrms' at 0 dBFS (HFN body text says 2.50 V – likely the SACD figure; table value stored). Rated: 2.0 V into 10 kΩ, SACD and CD (https://manuals.denon.com/DCD1700NE/NA/EN/YRWWSYgzkdztfj.php; https://www.audioadvice.com/denon-dcd-1700ne-super-audio-cd-player)",
+      "source": "https://www.hifinews.com/content/denon-dcdpma-1700ne-sacd-playeramplifier-lab-report (lab table): 'Maximum output level / Impedance 2.36Vrms / 97ohm' = CD at 0 dBFS. HFN body text '2.50V' is the SACD figure (text: SACD max output and 110.6 dB S/N are ~+0.5 dB ahead of CD; 20·log10(2.50/2.36)=0.5 dB). CD figure stored. Rated: 2.0 V into 10 kΩ, SACD and CD (https://manuals.denon.com/DCD1700NE/NA/EN/YRWWSYgzkdztfj.php; https://www.audioadvice.com/denon-dcd-1700ne-super-audio-cd-player)",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.1.formats": {
       "source": "derived: CD/SACD player with no digital inputs; coax (0.5 Vp-p/75 Ω) and optical (−15 to −21 dBm) outputs are specified only electrically (https://manuals.denon.com/DCD1700NE/NA/EN/YRWWSYgzkdztfj.php). Red Book CD-DA = 16-bit/44.1 kHz PCM is the guaranteed minimum; SACD DSD is not output digitally (standard SACD copy protection, not stated in the manual) and whether data-disc hi-res files (WAV/FLAC up to 192 kHz) are output at native rate is not published",
@@ -90,9 +90,9 @@
       "status": "verify"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://www.hifinews.com/content/denon-dcdpma-1700ne-sacd-playeramplifier-lab-report (lab table): A-wtd S/N ratio 110.1 dB (CD) / 110.6 dB (SACD) – stored as dynamic range/SNR per DacSection definition. Rated (https://manuals.denon.com/DCD1700NE/NA/EN/YRWWSYgzkdztfj.php): DR 101 dB CD / 112 dB SACD (audible range), S/N 117 dB CD / 119 dB SACD",
+      "source": "https://www.hifinews.com/content/denon-dcdpma-1700ne-sacd-playeramplifier-lab-report (lab table): 'A-wtd S/N ratio (CD / SACD) 110.1dB / 110.6dB' – CD value stored; DacSection.dynamicRangeDb is defined as 'Dynamic range / SNR … A-weighted', so the measured A-wtd S/N qualifies (measured wins over rated). Rated (https://manuals.denon.com/DCD1700NE/NA/EN/YRWWSYgzkdztfj.php): DR 101 dB CD / 112 dB SACD (audible range), S/N 117 dB CD / 119 dB SACD",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "dac.chipset": {
       "source": "https://www.audioadvice.com/denon-dcd-1700ne-super-audio-cd-player: 'TI Advanced Current Segment PCM1795(192k/32bit) ×1'; https://en.homecinesolutions.fr/p/25694-denon-dcd-1700ne-sort: 'Burr-Brown PCM1795 192 kHz/32-bit'",
@@ -115,5 +115,5 @@
     "https://www.audioadvice.com/denon-dcd-1700ne-super-audio-cd-player",
     "https://en.homecinesolutions.fr/p/25694-denon-dcd-1700ne-sort"
   ],
-  "notes": "SACD/CD player (no digital inputs, no USB port, no headphone jack – manual spec page and Audio Advice list only analogue RCA out + coax/optical out; plays data discs: DSD 2.8/5.6 MHz, WAV/FLAC ≤192 kHz, ALAC ≤96 kHz, MP3/WMA/AAC). Ports: outputs.0 fixed RCA, outputs.1 coax out, outputs.2 Toslink out. Measured (HFN lab report DCD/PMA-1700NE): 2.36 Vrms/97 Ω (text says 2.50 V), A-wtd S/N 110.1 dB CD / 110.6 dB SACD, THD 1 kHz 0.00085% (0 dBFS)/0.0035% (−30 dBFS), distortion & noise 20 kHz 0.00070%/0.0016%, FR CD +0.0/−1.8 dB 20 Hz–20 kHz, SACD −13.6 dB at 100 kHz, jitter 114 ps CD / 56 ps SACD, 14 W. Rated (manuals.denon.com DCD1700NE spec page): 2.0 V/10 kΩ, S/N 117/119 dB, DR 101/112 dB, THD 0.0016%/0.0010% (CD/SACD), FR CD 2 Hz–20 kHz ±0.5 dB, SACD 2 Hz–50 kHz −3 dB, coax 0.5 Vp-p/75 Ω, optical −15…−21 dBm, 24 W. NOT FOUND: THD+N at 1 kHz (only THD rated/measured), digital-out rates beyond CD. FOR THE CHECKER: HFN table 2.36 V vs text 2.50 V (measured, verify); dac.dynamicRangeDb stores measured A-wtd S/N (CD), rated DR is 101 dB CD; digital-out 44.1/16 derived."
+  "notes": "SACD/CD player (no digital inputs, no USB port, no headphone jack – manual spec page and Audio Advice list only analogue RCA out + coax/optical out; plays data discs: DSD 2.8/5.6 MHz, WAV/FLAC ≤192 kHz, ALAC ≤96 kHz, MP3/WMA/AAC). Ports: outputs.0 fixed RCA, outputs.1 coax out, outputs.2 Toslink out. Measured (HFN lab report DCD/PMA-1700NE): 2.36 Vrms/97 Ω (text says 2.50 V), A-wtd S/N 110.1 dB CD / 110.6 dB SACD, THD 1 kHz 0.00085% (0 dBFS)/0.0035% (−30 dBFS), distortion & noise 20 kHz 0.00070%/0.0016%, FR CD +0.0/−1.8 dB 20 Hz–20 kHz, SACD −13.6 dB at 100 kHz, jitter 114 ps CD / 56 ps SACD, 14 W. Rated (manuals.denon.com DCD1700NE spec page): 2.0 V/10 kΩ, S/N 117/119 dB, DR 101/112 dB, THD 0.0016%/0.0010% (CD/SACD), FR CD 2 Hz–20 kHz ±0.5 dB, SACD 2 Hz–50 kHz −3 dB, coax 0.5 Vp-p/75 Ω, optical −15…−21 dBm, 24 W. NOT FOUND: THD+N at 1 kHz (only THD rated/measured), digital-out rates beyond CD. FOR THE CHECKER: HFN table 2.36 V vs text 2.50 V (measured, verify); dac.dynamicRangeDb stores measured A-wtd S/N (CD), rated DR is 101 dB CD; digital-out 44.1/16 derived. CHECKER 2026-12-11: re-opened HFN lab report, Denon NA manual spec page and Audio Advice – all stored values confirmed. 2.36 V vs 2.50 V settled: table 2.36 V is CD, text 2.50 V is SACD (+0.5 dB) – maxOutputVrms verify→filled. dac.dynamicRangeDb 110.1 dB = HFN measured A-wtd S/N (CD), kept per field definition 'DR/SNR' and measured-over-rated rule; rated DR is 101 dB (CD) – note this is not like-for-like with rated-DR-only Denon CD records (DCD-600NE/900NE 101 dB). Digital-out 44.1/16 left verify (hi-res data-disc digital output rate unpublished)."
 }

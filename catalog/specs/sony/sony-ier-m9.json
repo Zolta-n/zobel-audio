@@ -13,8 +13,8 @@
           "kind": "headphone_load",
           "nominalImpedanceOhm": 20,
           "sensitivity": {
-            "value": 103,
-            "unit": "dB/mW"
+            "value": 124.8,
+            "unit": "dB/V"
           }
         }
       }
@@ -23,22 +23,22 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)'); https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)')",
+      "source": "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)'); https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications ('20ohms(at 1kHz)'); RAA bench https://reference-audio-analyzer.pro/en/report/hp/sony-ier-m9.php 'Resistance at 1 kHz 19.2 19.1 ohm' (min 16.2/16.6, max 29.5/29.8 Ω over 40 Hz–15 kHz)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivity": {
-      "source": "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications ('103dB / mW'); https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications ('103dB / mW')",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/sony-ier-m9.php: 'Sensitivity at 1 kHz 125.4 124.2 dB/V SPL' (L/R) → mean 124.8 dB/V stored (band avg 100 Hz–10 kHz 109.2/108.6 dB/mW not used). Rated 103 dB/mW @20 Ω ≈120.0 dB/V (https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications, https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications '103dB / mW')",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [],
   "sources": [
     "https://www.sony-asia.com/electronics/in-ear-headphones/ier-m9/specifications",
-    "https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications"
+    "https://www.sony.com.tw/en/electronics/in-ear-headphones/ier-m9/specifications",
+    "https://reference-audio-analyzer.pro/en/report/hp/sony-ier-m9.php"
   ],
-  "notes": "5-BA in-ear monitor (2018). Two detachable cables: 3.5 mm stereo mini plug and 4.4 mm balanced standard plug – modelled as one unbalanced TRS headphone_load (4.4 mm not in connector enum). Rated 20 Ω @1 kHz, 103 dB/mW (≈120 dB/V). Multi-BA IEM: impedance likely varies with frequency (no bench impedance curve found) – Zout of the source matters. sony.ca spec page did not load (redirected to homepage). Rated only."
+  "notes": "5-BA in-ear monitor (2018). Two detachable cables: 3.5 mm stereo mini plug and 4.4 mm balanced standard plug – modelled as one unbalanced TRS headphone_load (4.4 mm not in connector enum). Rated 20 Ω @1 kHz, 103 dB/mW (≈120 dB/V). Multi-BA IEM: impedance likely varies with frequency (no bench impedance curve found) – Zout of the source matters. sony.ca spec page did not load (redirected to homepage). Rated only. Check 2026-12-11: sensitivity 103 dB/mW rated → 124.8 dB/V measured. RAA lab bench (Roman Kuznetsov, not cited at collection) measured 125.4/124.2 dB/V SPL @1 kHz, ~4.8 dB above the rated 103 dB/mW (≈120 dB/V at 20 Ω), so measured stored per house rule (as AKG K701). Rated 20 Ω confirmed by RAA 19.2/19.1 Ω @1 kHz; impedance swings 16.2–29.8 Ω over 40 Hz–15 kHz (multi-BA) – low source Zout advised. Sony Asia and Taiwan spec pages re-confirmed 20 Ω / 103 dB/mW."
 }
