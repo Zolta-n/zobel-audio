@@ -23,8 +23,8 @@
         "specs": {
           "kind": "phono_in",
           "cartridgeType": "both",
-          "inputImpedanceOhm": 11600,
-          "gainDb": 39.2
+          "inputImpedanceOhm": 9900,
+          "gainDb": 39.6
         }
       },
       {
@@ -151,12 +151,12 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "Not published for the CD Edition; Stereophile's phono measurement page was unreachable. Value is SoundStage's bench measurement of the non-CD Play (https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article: MM ~11.7k/11.6k Ω, MC ~11.6k Ω). Shared phono stage inferred from identical rated phono specs (60/74 dB, 5/0.5 mV) for both models (https://fidelity-hh.de/en/products/play-cd-edition; https://www.richersounds.com/content/product_files/EversoloPlay.pdf). Unusually low for MM",
-      "confidence": "inferred",
-      "status": "verify"
+      "source": "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-phono-stage-measurements: input impedance 9.9k ohms at 20 Hz and 1 kHz, 9.5k ohms at 20 kHz, in both MM and MC modes (1 kHz value stored). Not published by Eversolo. (SoundStage! measured 11.6–11.7 kΩ on the non-CD Play – not used here)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.1.gainDb": {
-      "source": "derived: rated total phono gain MM 60 dB (https://fidelity-hh.de/en/products/play-cd-edition) − rated amplifier gain 20.8 dB (https://fidelity-hh.de/en/products/play-cd-edition) = 39.2 dB (phono stage alone, MM; MC 74 − 20.8 = 53.2 dB). Consistent with SoundStage's measurement of the non-CD Play: MM 39.6 dB / MC 53.5 dB (https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article)",
+      "source": "derived from measured: Stereophile phono gain MM 60.5 dB at the loudspeaker output, volume max (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-phono-stage-measurements) − measured amplifier gain 20.9 dB (https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements) = 39.6 dB (phono stage alone, MM; MC is 14.1 dB higher = 53.7 dB). Rated: MM 60 dB total − rated amp gain 20.8 dB = 39.2 dB (https://fidelity-hh.de/en/products/play-cd-edition). Matches SoundStage! non-CD Play measured 39.6 dB",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -312,11 +312,12 @@
   ],
   "sources": [
     "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-measurements",
+    "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-phono-stage-measurements",
     "https://www.stereophile.com/content/eversolo-play-cd-edition-streaming-integrated-amplifier-specifications",
     "https://fidelity-hh.de/en/products/play-cd-edition",
     "https://www.richersounds.com/eversolo-play-cd-edition-black/",
     "https://www.audioadvisor.com/collections/eversolo/products/eversolo-play-cd-edition-streaming-amplifier",
     "https://soundstagenetwork.com/index.php?Itemid=154&amp=&amp=&amp=&amp=&catid=97%3Aamplifier-measurements&id=3024%3Aeversolo-play-streaming-amplifier-measurements&option=com_content&view=article"
   ],
-  "notes": "Eversolo Play CD Edition = Play streaming amp + slot CD drive. Class D, AKM AK4493SEQ; analogue inputs digitised by ADC (per SoundStage on the Play), digital volume. Ports: inputs.0 RCA line (max 2 Vrms), inputs.1 RCA phono MM/MC, inputs.2 coax, inputs.3 Toslink (192/24, DoP64); HDMI ARC, Bluetooth, USB-A, Ethernet/Wi-Fi, 12 V trigger not modelled. Outputs: speaker, outputs.1 RCA sub out (level not published; crossover 30–500 Hz), coax out, USB audio out. No headphone jack (Audio Advisor). Stereophile (bench, CD Edition): gain 20.9 dB, line Zin 90 kΩ (74 kΩ @20 kHz), Zout 0.06→1 Ω, clipping 74 W/8 Ω (81 W @20 kHz), Standby at 105 W/4 Ω, S/N 79.7 dB A-wtd ref 2.83 V, THD+N 0.009% @20 W/8 Ω, −3 dB 16 kHz into 2 Ω, inverted polarity at speaker outs. Rated: 60/110 W @8/4 Ω (Richer Sounds says 120 W/4 Ω), SNR >109 dB, THD <0.0037% @5 W, DF >107, gain 20.8 dB. dac DR/THD+N not stored: Stereophile 'More Measurements' (DAC) page unreachable – SoundStage Play values (104 dB DR, 0.0022%) could be reused if checker confirms. Checker: phono Zin 11.6 kΩ is inferred from the non-CD Play (verify); powerW is measured clipping (rated 60/110). Unreachable: Stereophile phono-stage and more-measurements pages, eversolo.com."
+  "notes": "Eversolo Play CD Edition = Play streaming amp + slot CD drive. Class D, AKM AK4493SEQ; analogue inputs digitised by ADC (per SoundStage on the Play), digital volume. Ports: inputs.0 RCA line (max 2 Vrms), inputs.1 RCA phono MM/MC, inputs.2 coax, inputs.3 Toslink (192/24, DoP64); HDMI ARC, Bluetooth, USB-A, Ethernet/Wi-Fi, 12 V trigger not modelled. Outputs: speaker, outputs.1 RCA sub out (level not published; crossover 30–500 Hz), coax out, USB audio out. No headphone jack (Audio Advisor). Stereophile (bench, CD Edition): gain 20.9 dB, line Zin 90 kΩ (74 kΩ @20 kHz), Zout 0.06→1 Ω, clipping 74 W/8 Ω (81 W @20 kHz), Standby at 105 W/4 Ω, S/N 79.7 dB A-wtd ref 2.83 V, THD+N 0.009% @20 W/8 Ω, −3 dB 16 kHz into 2 Ω, inverted polarity at speaker outs. Rated: 60/110 W @8/4 Ω (Richer Sounds says 120 W/4 Ω), SNR >109 dB, THD <0.0037% @5 W, DF >107, gain 20.8 dB. dac DR/THD+N not stored: Stereophile 'More Measurements' (DAC) page unreachable – SoundStage Play values (104 dB DR, 0.0022%) could be reused if checker confirms. Unreachable: Stereophile more-measurements (DAC) page, eversolo.com. Check 2026-12-12: Stereophile phono-stage measurements page now reachable – phono Zin fixed 11600 (inferred from non-CD Play, verify) → 9900 Ω measured (9.9k at 20 Hz/1 kHz, 9.5k at 20 kHz, MM and MC); phono gain 39.2 (rated-derived) → 39.6 dB derived from measured 60.5 − 20.9 dB. Stereophile phono: overload margin 12.5 dB (MM ref 5 mV, MC ref 0.5 mV), S/N MM 83.9 dB A-wtd, MC 70.1 dB A-wtd; RIAA +0.3 dB upper bass, +0.5 dB at 20 kHz. Main measurements page re-read: gain 20.9 dB, line Zin 90k/74k, Zout 0.06→1 Ω, sub-out 0.8 Ω, 74 W/8 Ω at 1% clip, Standby at 105 W/4 Ω – all confirmed. Rated 60/110 W, gain 20.8 dB, 2 V, max in 2 Vrms, DF >107, coax/optical 192/24 DoP64, USB out DSD512/768-32 confirmed (fidelity-hh, Stereophile specs, Audio Advisor); AK4493SEQ, MM/MC and 120 W/4 Ω (Richer Sounds) confirmed. powerW stays measured (runbook rule 3, measured < rated at 4 Ω) – differs from eversolo-play (rated) pending owner policy. Audio Advisor body text mentions RCA pre-outs but its spec list, Richer Sounds and Stereophile show only a sub out – kept as sub out."
 }

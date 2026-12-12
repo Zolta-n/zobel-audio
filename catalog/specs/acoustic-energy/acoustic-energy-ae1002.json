@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 87,
+          "sensitivityDb_2_83V_1m": 84.0,
           "powerHandlingW": 120
         }
       }
@@ -28,10 +28,9 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.acoustic-energy.co.uk/products/100-series/: 'Sensitivity 87dB' – no reference condition stated; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review, https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/ same. Stored as-is (if it is 1 W into 6 Ω the 2.83 V value would be 88.3 dB, so 87 is the conservative reading). Erin's Audio Corner measured the AE100 Mk2 but values are only in graphs",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "https://www.spinorama.org/speakers/Acoustic%20Energy%20AE100%20Mk2/ErinsAudioCorner/index_eac.html: 'Measured: 84.0 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)', computed by spinorama.org from Erin's Audio Corner Klippel NFS data of the AE100 Mk2 (https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/). Rated 87 dB, reference unstated (https://www.acoustic-energy.co.uk/products/100-series/, https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review) – measured kept per RUNBOOK rule 3",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.powerHandlingW": {
       "source": "https://www.acoustic-energy.co.uk/products/100-series/: 'Power Handling 120w'; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf, https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/ same",
@@ -51,7 +50,8 @@
     "https://www.acoustic-energy.co.uk/products/100-series/",
     "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE100-2-Info-Sheet.pdf",
     "https://www.stereonet.com/au/reviews/acoustic-energy-ae100-mk-ii-standmount-loudspeakers-review",
-    "https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/"
+    "https://erinsaudiocorner.com/loudspeakers/acoustic_energy_ae100_mk2/",
+    "https://www.spinorama.org/speakers/Acoustic%20Energy%20AE100%20Mk2/ErinsAudioCorner/index_eac.html"
   ],
-  "notes": "Acoustic Energy AE100² (= AE100 Mk II; AE's page links Mk II reviews for it): 2-way, 125 mm paper cone + 25 mm fabric dome, crossover 2.9 kHz, FR 51 Hz–26 kHz, peak SPL 112 dB. Rated only; Erin's Audio Corner has measurements (impedance/sensitivity) but only as graph images – checker could read min impedance and 2.83 V sensitivity there. Min impedance not published (null). Stereonet reviewer suggests ≥40 W RMS. Not the Mk1 AE100 (4 Ω, 75 W)."
+  "notes": "Acoustic Energy AE100² (= AE100 Mk II; AE's page links Mk II reviews for it): 2-way, 125 mm paper cone + 25 mm fabric dome, crossover 2.9 kHz, FR 51 Hz–26 kHz, peak SPL 112 dB. Rated only; Erin's Audio Corner has measurements (impedance/sensitivity) but only as graph images – checker could read min impedance and 2.83 V sensitivity there. Min impedance not published (null). Stereonet reviewer suggests ≥40 W RMS. Not the Mk1 AE100 (4 Ω, 75 W). Check 2026-12-12: sensitivity fixed 87 (rated, reference unstated, verify) → 84.0 dB/2.83 V/1 m measured (spinorama.org average 300 Hz–3 kHz from Erin's Audio Corner Klippel data); rated 87 dB kept in field source. 6 Ω, 120 W, 87 dB re-confirmed on AE page, AE info sheet and Erin's spec list; 2022 launch spec table (ecoustics) same; Stereonet: ≥40 W RMS recommended. Min impedance still null – Erin's impedance is graph-only and spinorama has no impedance data."
 }

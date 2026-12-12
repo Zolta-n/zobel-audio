@@ -241,9 +241,10 @@
       "corroborated": true
     },
     "inputs.3.galvanicIsolation": {
-      "source": "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/: 'AES/EBU and coaxial are electrically isolated' (single source)",
+      "source": "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/: 'AES/EBU and coaxial are electrically isolated'; https://www.safeandsoundhq.com/products/eversolo-dac-r8-r2r-dac-preamplifier-and-headphone-amplifier: 'The S/PDIF coaxial input is isolated as well'; https://mychooz.com/en/news/eversolo-dac-r8-250935: 'The AES/EBU and coaxial inputs have electrical isolation'",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.4.formats": {
       "source": "https://www.av-connection.com/?PGr=21685: 'AES/EBU, coaxial and optical: PCM up to 192 kHz/24-bit and DSD64 DoP' (optical); https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/ wired inputs top out at 24-bit/192kHz. https://bloomaudio.com/products/eversolo-dac-r8 says 192 kHz/32-bit – 24-bit kept",
@@ -275,14 +276,16 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.av-connection.com/?PGr=21685: 'XLR output: 5 Vrms' (single source; Eversolo convention = level at 0 dBFS)",
+      "source": "https://www.av-connection.com/?PGr=21685: 'XLR output: 5 Vrms'; https://www.audioadvice.com/products/eversolo-dac-r8-sonic-masterpiece-originr2r%E2%84%A2-high-fidelity-digital-to-analog-converter: XLR '5 Vrms @ 0 dBFS'; https://www.audiophonics.fr/en/dac-with-volume/eversolo-dac-r8-p-22694.html: 'XLR: 5Vrms'",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://www.av-connection.com/?PGr=21685: 'RCA output: 2.5 Vrms' (single source)",
+      "source": "https://www.av-connection.com/?PGr=21685: 'RCA output: 2.5 Vrms'; https://www.audioadvice.com/products/eversolo-dac-r8-sonic-masterpiece-originr2r%E2%84%A2-high-fidelity-digital-to-analog-converter: RCA '2.5 Vrms @ 0 dBFS'; https://www.audiophonics.fr/en/dac-with-volume/eversolo-dac-r8-p-22694.html: 'RCA: 2.5Vrms'; https://mychooz.com/en/news/eversolo-dac-r8-250935: RCA 'Output Level: 2.5 Vrms @ 0 dBFS'",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.maxVrms": {
       "source": "https://www.av-connection.com/?PGr=21685: 'Headphone output at high gain: Up to 7 Vrms'. Cross-check: 0.16 W @ 300 Ω (https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/) → √(0.16×300) = 6.93 V",
@@ -337,7 +340,11 @@
     "https://darko.audio/2026/11/eversolos-dac-r8-goes-r2r-but-doesnt-stream/",
     "https://audiomatome.com/en/news/2026-11-14-eversolo-dac-r8/",
     "https://speakerdecision.com/blog/Eversolo-DAC-R8-1280-Dollar-R2R-DAC-and-Preamp-With-No-Analog-Inputs",
-    "https://en.homecinesolutions.fr/p/33429-eversolo-dac-r8"
+    "https://en.homecinesolutions.fr/p/33429-eversolo-dac-r8",
+    "https://www.audioadvice.com/products/eversolo-dac-r8-sonic-masterpiece-originr2r%E2%84%A2-high-fidelity-digital-to-analog-converter",
+    "https://www.audiophonics.fr/en/dac-with-volume/eversolo-dac-r8-p-22694.html",
+    "https://www.safeandsoundhq.com/products/eversolo-dac-r8-r2r-dac-preamplifier-and-headphone-amplifier",
+    "https://mychooz.com/en/news/eversolo-dac-r8-250935"
   ],
-  "notes": "Eversolo DAC-R8 R2R DAC/preamp/headphone amp (launched Nov 2026, no streaming). OriginR2R discrete 5+20-bit ladder, FPGA (NOS/OS/BEST), fully balanced R2R volume, OPA1612 buffers, 10 MHz OCXO + PLL, ext. 10/25 MHz clock in, O-Core linear PSU. Inputs: inputs.0 USB-B, inputs.1 I2S (768/32, DSD512); inputs.2 AES/EBU, inputs.3 coax, inputs.4 Toslink (192/24, DoP64). HDMI ARC/eARC (192/24) and Bluetooth 5.4 (aptX Adaptive) not modelled. NO analogue inputs (Eversolo table/Darko/SpeakerDecision; homecinesolutions and eCoustics wrongly list RCA/XLR in). Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 6.35 mm SE headphone. Rated only, no bench test yet: XLR 5 V / RCA 2.5 V (av-connection only – verify), HP up to 7 Vrms, 1 W 16/32 Ω, 160 mW 300 Ω, THD+N 0.000316% XLR, SNR/DR 130 dB XLR (SpeakerDecision table says 127 – that is RCA/HP). Line and HP output impedance unpublished. Unreachable: eversolo.com product page (not fetchable), audio46 (client error)."
+  "notes": "Eversolo DAC-R8 R2R DAC/preamp/headphone amp (launched Nov 2026, no streaming). OriginR2R discrete 5+20-bit ladder, FPGA (NOS/OS/BEST), fully balanced R2R volume, OPA1612 buffers, 10 MHz OCXO + PLL, ext. 10/25 MHz clock in, O-Core linear PSU. Inputs: inputs.0 USB-B, inputs.1 I2S (768/32, DSD512); inputs.2 AES/EBU, inputs.3 coax, inputs.4 Toslink (192/24, DoP64). HDMI ARC/eARC (192/24) and Bluetooth 5.4 (aptX Adaptive) not modelled. NO analogue inputs (Eversolo table/Darko/SpeakerDecision; homecinesolutions and eCoustics wrongly list RCA/XLR in). Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 6.35 mm SE headphone. Rated only, no bench test yet: XLR 5 V / RCA 2.5 V (av-connection only – verify), HP up to 7 Vrms, 1 W 16/32 Ω, 160 mW 300 Ω, THD+N 0.000316% XLR, SNR/DR 130 dB XLR (SpeakerDecision table says 127 – that is RCA/HP). Line and HP output impedance unpublished. Unreachable: eversolo.com product page (not fetchable), audio46 (client error). Check 2026-12-12: XLR 5 V / RCA 2.5 V now corroborated (Audio Advice, Audiophonics spec table, mychooz RCA); coax isolation corroborated (Safe and Sound, mychooz). Analogue inputs settled: NONE – av-connection, Audio Advice, Bloom, SpeakerDecision (Total Analog Inputs 0) and the Audiophonics spec table list digital inputs only; Audiophonics prose claiming XLR/RCA analogue in contradicts its own table. HP 7 V, 1 W 16/32 Ω, 0.16 W 300 Ω, THD+N 0.000316%, DR 130 dB confirmed. Audio46 unreachable."
 }

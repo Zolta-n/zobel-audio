@@ -144,9 +144,10 @@
       "corroborated": true
     },
     "outputs.1.galvanicIsolation": {
-      "source": "https://www.richersounds.com/eversolo-t8-black/: 'an isolated IIS output'",
+      "source": "https://www.richersounds.com/eversolo-t8-black/: 'an isolated IIS output'; https://audio46.com/products/eversolo-t8-streaming-transport: 'The IIS port is isolated'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.formats": {
       "source": "https://www.audioadvisor.com/products/eversolo-t8-streaming-transport: 'AES/EBU: up to 24-bit/192kHz PCM and DoP64'; https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: S/PDIF and AES/EBU '192kHz and DSD 64 (DoP)'",
@@ -173,9 +174,10 @@
       "corroborated": true
     },
     "outputs.2.galvanicIsolation": {
-      "source": "https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: 'The USB, coaxial, and AES/EBU outputs are isolated' (single source)",
+      "source": "https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: 'The USB, coaxial, and AES/EBU outputs are isolated' (single source); corroborated by https://audio46.com/products/eversolo-t8-streaming-transport ('fully isolated AES/EBU digital audio output', 'coaxial isolation output interface') and https://hifiplus.com/articles/eversolo-officially-launches-the-t8-professional-grade-streaming-transport-leading-the-art-of-sound/ ('studio-grade AES/EBU isolated output', 'coaxial isolated transmission')",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.formats": {
       "source": "https://www.audioadvisor.com/products/eversolo-t8-streaming-transport: 'Coaxial: up to 24-bit/192kHz PCM and DoP64'; https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: S/PDIF and AES/EBU '192kHz and DSD 64 (DoP)'; https://www.richersounds.com/eversolo-t8-black/ coax '24 bit/192kHz and DSD64'",
@@ -202,9 +204,10 @@
       "corroborated": true
     },
     "outputs.3.galvanicIsolation": {
-      "source": "https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: 'The USB, coaxial, and AES/EBU outputs are isolated' (single source)",
+      "source": "https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: 'The USB, coaxial, and AES/EBU outputs are isolated' (single source); corroborated by https://audio46.com/products/eversolo-t8-streaming-transport ('fully isolated AES/EBU digital audio output', 'coaxial isolation output interface') and https://hifiplus.com/articles/eversolo-officially-launches-the-t8-professional-grade-streaming-transport-leading-the-art-of-sound/ ('studio-grade AES/EBU isolated output', 'coaxial isolated transmission')",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.4.formats": {
       "source": "https://www.audioadvisor.com/products/eversolo-t8-streaming-transport: 'Optical: up to 24-bit/192kHz PCM and DoP64'; https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review: S/PDIF and AES/EBU '192kHz and DSD 64 (DoP)'; https://www.richersounds.com/eversolo-t8-black/ optical '24 bit/192kHz and DSD64'",
@@ -241,7 +244,9 @@
     "https://www.audioadvisor.com/products/eversolo-t8-streaming-transport",
     "https://www.stereonet.com/reviews/eversolo-t8-streaming-transport-review",
     "https://www.richersounds.com/eversolo-t8-black/",
-    "https://hifinews.com/content/eversolo-t8dac-z10-streamerdac-lab-report"
+    "https://hifinews.com/content/eversolo-t8dac-z10-streamerdac-lab-report",
+    "https://audio46.com/products/eversolo-t8-streaming-transport",
+    "https://hifiplus.com/articles/eversolo-officially-launches-the-t8-professional-grade-streaming-transport-leading-the-art-of-sound/"
   ],
-  "notes": "Eversolo T8 streaming transport (digital outputs only, no analogue out, no digital audio inputs; network = Ethernet, SFP fibre, Wi-Fi; 2× USB 3.0 storage + internal SSD bays not modelled). Outputs: outputs.0 USB audio (USB-A host; Richer Sounds lists 'USB-B' – likely error), outputs.1 I2S over HDMI-type connector (8 pin modes), outputs.2 AES/EBU XLR, outputs.3 coax, outputs.4 Toslink. Clock: Accusilicon AS318-B femtosecond oscillators (no ppm published); no external clock input (StereoNET). Rated only: no standalone bench test of the transport's output jitter. Hi-Fi News lab report (T8 + DAC-Z10 as a pair) measured 4 ps jitter at the DAC via the T8's isolated USB out, 7 ps via I2S – a system figure, so intrinsicJitterPs left unset. Checker: isolation of AES/coax is StereoNET-only (Richer Sounds names only USB and IIS); one connector per output type assumed from Richer Sounds spec table. Unreachable: eversolo.com product page (not fetchable), Audio Advisor collection pages (client error)."
+  "notes": "Eversolo T8 streaming transport (digital outputs only, no analogue out, no digital audio inputs; network = Ethernet, SFP fibre, Wi-Fi; 2× USB 3.0 storage + internal SSD bays not modelled). Outputs: outputs.0 USB audio (USB-A host; Richer Sounds lists 'USB-B' – likely error), outputs.1 I2S over HDMI-type connector (8 pin modes), outputs.2 AES/EBU XLR, outputs.3 coax, outputs.4 Toslink. Clock: Accusilicon AS318-B femtosecond oscillators (no ppm published); no external clock input (StereoNET). Rated only: no standalone bench test of the transport's output jitter. Hi-Fi News lab report (T8 + DAC-Z10 as a pair) measured 4 ps jitter at the DAC via the T8's isolated USB out, 7 ps via I2S – a system figure, so intrinsicJitterPs left unset. Checker: isolation of AES/coax is StereoNET-only (Richer Sounds names only USB and IIS); one connector per output type assumed from Richer Sounds spec table. Unreachable: eversolo.com product page (not fetchable), Audio Advisor collection pages (client error). Check 2026-12-12: AES/EBU and coax isolation now corroborated by Audio46 spec copy and the hi-fi+ launch article (status filled); I2S isolation also stated by Audio46. Formats re-confirmed (Audio Advisor, StereoNET, Richer Sounds: USB/IIS 768/32 DSD512; AES/coax/opt 192/24 DoP64). Optical isolation stays derived (Toslink). No value changes."
 }
