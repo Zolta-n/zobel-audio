@@ -1,0 +1,69 @@
+{
+  "id": "audio-technica-hotaru",
+  "name": "Hotaru (AT-FTT)",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.2,
+          "gainDb": 36
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://content.abt.com/documents/175791/audio-technica-turntable-AT-FTT-spec-sheet.pdf (A-T AT-FTT spec sheet): 'LINE: 200 mV (at 1 kHz, 5 cm/sec)'; https://www.abt.com/Audio-Technica-Hotaru-All-in-One-Floating-Record-Player-ATFTT/p/235729.html 'Pre-amp LINE output level 200 mV (at 1 kHz, 5 cm/sec)' – NOMINAL level with factory cartridge at reference groove velocity, not a clipping max; fixed vs volume-controlled not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://content.abt.com/documents/175791/audio-technica-turntable-AT-FTT-spec-sheet.pdf: phono preamp gain 'MM: 36 dB' ('MC: 56 dB'); https://www.abt.com/Audio-Technica-Hotaru-All-in-One-Floating-Record-Player-ATFTT/p/235729.html same – MM setting stored (factory VM cartridge); consistent with 3.2 mV × 36 dB ≈ 20·log10(200/3.2) = 35.9 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://content.abt.com/documents/175791/audio-technica-turntable-AT-FTT-spec-sheet.pdf",
+    "https://www.audio-technica.co.jp/analog-naturally/hotaru/en/",
+    "https://www.abt.com/Audio-Technica-Hotaru-All-in-One-Floating-Record-Player-ATFTT/p/235729.html"
+  ],
+  "notes": "Limited-edition all-in-one floating (magnetic-repulsion platter) belt-drive record player: turntable + factory AT-VM740xML (limited black special spec; 3.2 mV @1 kHz 5 cm/s, 47 kΩ, VTF 1.8-2.2 g per A-T spec sheet – differs from the standard VM740ML) + built-in MM/MC phono stage (MM 36 dB / MC 56 dB, switch under platter) + integrated amp and built-in speakers (2× 63.5 mm + 2× 31 mm tweeters, 80 Hz-20 kHz, 82 dB/1 W/1 m, 'maximum output 50 W (25 W + 25 W)'). Like mcintosh-mti100, only externally connectable ports are modelled: NO phono-level output exists, so no phono_out; outputs.0 = LINE OUT RCA stereo (200 mV nominal, 36 dB MM gain), outputs.1 = SUB OUT mono RCA (no level/impedance/crossover published). Internal amp/speakers not modelled (no speaker terminals). Unknown whether line out is fixed or volume-controlled – verify. Cartridge DC resistance/capacitance for the special-spec VM740xML not published. A-T JP page and Abt say no Bluetooth/USB. No bench data. Spec sheet via Abt CDN (A-T official PDF)."
+}

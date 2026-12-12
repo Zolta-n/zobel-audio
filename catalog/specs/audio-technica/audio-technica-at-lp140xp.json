@@ -1,0 +1,63 @@
+{
+  "id": "audio-technica-at-lp140xp",
+  "name": "AT-LP140XP",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://audio-technica.com/en-gb/at-lp140xp: factory AT-XP3 dual magnet DJ cartridge on AT-HS6; https://www.zajadacz.de/documents/AZ_DB_AT_AT-LP140XP_Datasheet_EN.pdf: AT-XP3 type 'VM Dual Magnet'; https://audio-technica.com/en-eu/at-xp3: AT-XP3 dual magnet",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://audio-technica.com/en-eu/at-xp3: 'Output Voltage 5.5 mV (at 1 kHz, 5 cm/sec)'; https://audio-technica.com/en-gb/at-lp140xp: '5.5 mV nominal at 1 kHz, 5 cm/sec'; https://www.zajadacz.de/documents/AZ_DB_AT_AT-LP140XP_Datasheet_EN.pdf same; https://www.zzounds.com/item--AUTATXP3 '5.5 mV (1 kHz, 5 cm/sec.)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://audio-technica.com/en-eu/at-xp3: 'Recommended Load Impedance 47,000 Ω'; https://www.zzounds.com/item--AUTATXP3 and https://www.zajadacz.de/documents/AZ_DB_AT_AT-LP140XP_Datasheet_EN.pdf '47,000 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Audio-Technica AT-XP3 'Recommended Load Capacitance 100-200 pF' (https://audio-technica.com/en-eu/at-xp3; https://www.zzounds.com/item--AUTATXP3) → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audio-technica.com/en-gb/at-lp140xp",
+    "https://www.zajadacz.de/documents/AZ_DB_AT_AT-LP140XP_Datasheet_EN.pdf",
+    "https://audio-technica.com/en-eu/at-xp3",
+    "https://www.zzounds.com/item--AUTATXP3"
+  ],
+  "notes": "Professional DJ direct-drive turntable (high-torque DC motor). Factory AT-XP3 dual moving magnet DJ cartridge (0.6 mil conical) pre-mounted on AT-HS6. Phono-level RCA output only, no built-in preamp (A-T: designed for components with a dedicated phono input). Cartridge data from A-T AT-XP3 page (en-eu) + zZounds + Zajadacz (German distributor) datasheet: 5.5 mV @1 kHz 5 cm/s, 47 kΩ, 100-200 pF (150 pF midpoint stored, derived/verify), coil impedance 6.7 kΩ @1 kHz, inductance 550 mH, VTF 2.0-4.0 g (3.0 g std). DC resistance not published by A-T or retailers, so internalImpedanceOhm is null (coil impedance 6.7 kΩ not stored – different quantity). Turntable S/N >50 dB. Rated data only; no bench measurements found. US product page not reachable (fetch blocked); en-gb page used."
+}

@@ -1,0 +1,123 @@
+{
+  "id": "audio-technica-at-lp120xusb",
+  "name": "AT-LP120XUSB",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4.0,
+          "internalImpedanceOhm": 485,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.24,
+          "gainDb": 36
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://audio-technica.com/en-gb/at-vm95e: AT-VM95E Dual Moving Magnet (VM type) stereo cartridge; factory AT-VM95E per turntable spec page; https://audio-technica.com/at-lp120xusb and https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: AT-VM95E Dual Magnet cartridge on AT-HS6 headshell",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://audio-technica.com/en-gb/at-vm95e: 'Output voltage 4.0 mV (@ 1 kHz, 5 cm/sec)'; https://www.zzounds.com/item--AUTATVM95E?siid=249420 '4.0 mV (1 kHz, 5 cm/sec)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-gb/at-vm95e: 'DC resistance 485 Ω' (coil impedance 3.3 kΩ @1 kHz, inductance 550 mH) – DC resistance stored, as for other MM records; https://www.zzounds.com/item--AUTATVM95E?siid=249420 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://audio-technica.com/en-gb/at-vm95e: 'Recommended load impedance 47,000 Ω'; https://www.zzounds.com/item--AUTATVM95E?siid=249420 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Audio-Technica AT-VM95E 'Recommended load capacitance 100-200 pF' (https://audio-technica.com/en-gb/at-vm95e; https://www.zzounds.com/item--AUTATVM95E?siid=249420) → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audio-technica.com/at-lp120xusb; https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: line output 240 mV nominal at 1 kHz, 5 cm/sec (preamp on, MM) – NOMINAL output at the reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://audio-technica.com/at-lp120xusb; https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: 'Phono pre-amp gain: 36 dB nominal, RIAA equalized' (MM); consistent with 20·log10(240/4.0) = 35.6 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://audio-technica.com/at-lp120xusb; https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: USB A/D '16-bit 44.1 kHz or 48 kHz USB selectable' (PCM)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://audio-technica.com/at-lp120xusb; https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: '16-bit/44.1 kHz or 48 kHz USB selectable' → 48 kHz max",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://audio-technica.com/at-lp120xusb; https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp: '16-bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audio-technica.com/at-lp120xusb",
+    "https://www.fullcompass.com/prod/564016-audio-technica-at-lp120xusb-fully-manual-dc-servo-direct-drive-turntable-with-usb-output-and-on-board-preamp",
+    "https://audio-technica.com/en-gb/at-vm95e",
+    "https://www.zzounds.com/item--AUTATVM95E?siid=249420"
+  ],
+  "notes": "Fully manual DC-servo direct-drive turntable, factory AT-VM95E (dual moving magnet, 0.3x0.7 mil elliptical) on AT-HS6 headshell. Built-in switchable MM phono preamp on one RCA pair: outputs.0 = PHONO (cartridge direct, 4 mV nominal @1 kHz 5 cm/s), outputs.1 = LINE (same jacks, 240 mV nominal, 36 dB RIAA gain). outputs.1.maxOutputVrms holds the nominal 240 mV at 5 cm/s, not a clipping maximum (validator WARN expected) – verify; preamp output impedance not published. outputs.2 = USB-B audio interface to a computer (USB 1.1, A/D 16-bit 44.1/48 kHz selectable, PCM) – a device-side port for recording into a PC, not a transport for an external DAC. Cartridge data from Audio-Technica's AT-VM95E page (en-gb) + zZounds copy: 4.0 mV, 47 kΩ, 100-200 pF (150 pF midpoint stored, derived/verify), DC resistance 485 Ω (stored), coil 3.3 kΩ / 550 mH @1 kHz, VTF 1.8-2.2 g. Rated data only; no bench measurements of the preamp found. audio-technica.com/en-us product page itself not reachable (fetch blocked); international audio-technica.com/at-lp120xusb page used."
+}

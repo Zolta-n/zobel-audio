@@ -1,0 +1,493 @@
+{
+  "id": "rme-adi-2-pro-ex",
+  "name": "ADI-2 Pro EX",
+  "category": "dac",
+  "manufacturer": "RME",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 1.23,
+          "maxInputVrms": 12.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 1.23,
+          "maxInputVrms": 12.28
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 12.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 6.9
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 10,
+          "maxCurrentMa": 260,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2100
+            },
+            {
+              "ohm": 32,
+              "mw": 1900
+            },
+            {
+              "ohm": 300,
+              "mw": 370
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.1,
+          "maxVrms": 10,
+          "maxCurrentMa": 260,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2100
+            },
+            {
+              "ohm": 32,
+              "mw": 1900
+            },
+            {
+              "ohm": 300,
+              "mw": 370
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 19.5,
+          "maxCurrentMa": 411,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2700
+            },
+            {
+              "ohm": 32,
+              "mw": 4200
+            },
+            {
+              "ohm": 300,
+              "mw": 1400
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 123,
+      "thdPlusNPct": 0.00018,
+      "chipset": "AKM AK4493 (DA); AK5574 (AD)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1 Analog inputs: 'Input impedance balanced: 18 kOhm, unbalanced: 9 kOhm' – XLR (combo socket), balanced value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: most sensitive reference level +4 dBu @ 0 dBFS (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1 'Input sensitivity switchable +24 dBu, +19 dBu, +13 dBu, +4 dBu @ 0 dBFS'; https://rme-audio.de/converter/adi-2-pro-ex.html) → 0.7746 V × 10^(4/20) = 1.23 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "derived: highest reference level +24 dBu @ 0 dBFS (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1; https://rme-audio.de/converter/adi-2-pro-ex.html) → 0.7746 V × 10^(24/20) = 12.28 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1 Analog inputs: 'Input impedance balanced: 18 kOhm, unbalanced: 9 kOhm' – TRS (combo socket), balanced value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: most sensitive reference level +4 dBu @ 0 dBFS (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1 'Input sensitivity switchable +24 dBu, +19 dBu, +13 dBu, +4 dBu @ 0 dBFS'; https://rme-audio.de/converter/adi-2-pro-ex.html) → 0.7746 V × 10^(4/20) = 1.23 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "derived: highest reference level +24 dBu @ 0 dBFS (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.1; https://rme-audio.de/converter/adi-2-pro-ex.html) → 0.7746 V × 10^(24/20) = 12.28 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://rme-audio.de/converter/adi-2-pro-ex.html: 'Class Compliant (UAC 2)', 'DSD record and Direct DSD playback (256 / 11.2 MHz)'; https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 19 DSD via USB (DSD64/128/256)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf intro: 'In stereo mode sample rates up to 768 kHz are supported'; §33.5 'Internally supported sample rates: 44.1 kHz up to 768 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 4: 'Latest 32 bit / 768 kHz converters'; USB class compliant UAC2 (https://rme-audio.de/converter/adi-2-pro-ex.html)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://rme-audio.de/converter/adi-2-pro-ex.html: 'Direct DSD playback (256 / 11.2 MHz)'; https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 19: DSD256 at 705.6/768 kHz (DoP) – DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.3 Digital inputs (AES/EBU (XLR via DB-9 breakout)); PCM only stored – DSD/DoP over SPDIF/AES not stated in the sources read",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.8: 'Both AES and SPDIF are limited to 192 kHz'; §33.3 'Lock Range: 28 kHz – 200 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard); RME states no bit depth for these inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.3 Digital inputs (SPDIF coaxial (RCA via DB-9 breakout)); PCM only stored – DSD/DoP over SPDIF/AES not stated in the sources read",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.8: 'Both AES and SPDIF are limited to 192 kHz'; §33.3 'Lock Range: 28 kHz – 200 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard); RME states no bit depth for these inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.3 Digital inputs (SPDIF optical (TOSLINK, ADAT compatible)); PCM only stored – DSD/DoP over SPDIF/AES not stated in the sources read",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.8: 'Both AES and SPDIF are limited to 192 kHz'; §33.3 'Lock Range: 28 kHz – 200 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard); RME states no bit depth for these inputs",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (TOSLINK) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 1/2 XLR: 'Output impedance: 200 Ohm'; https://rme-audio.de/converter/adi-2-pro-ex.html same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "derived: max reference level +24 dBu @ 0 dBFS (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 'Output level switchable +24 dBu, +19 dBu, +13 dBu, +4 dBu @ 0 dBFS'; https://rme-audio.de/converter/adi-2-pro-ex.html) → 0.7746 V × 10^(24/20) = 12.28 Vrms (max-level setting; Hi-Fi setting +4 dBu = 1.23 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 1/2 TRS (rear): 'Output impedance: 100 Ohm unbalanced, 200 Ohm balanced' – balanced value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "derived: https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 TRS (rear) 'Maximum output level: +19 dBu'; https://rme-audio.de/converter/adi-2-pro-ex.html '+19 dBu' → 0.7746 V × 10^(19/20) = 6.90 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Output impedance: 0.1 Ohm'; ch. 8.1 'output impedance of only 0.1 Ohms'; https://rme-audio.de/converter/adi-2-pro-ex.html same (PH 1/2, 6.3 mm TRS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Output level at 0 dBFS, Ref Level +19 dBu, load 100 Ohm or up: +22 dBu (10 V)' (Hi-Power on; Hi-Power off +7 dBu / 1.73 V); ch. 8.1 '+22 dBu (10 Volt)' – max-level setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'maximum output current of around 260 mA per channel'. Conflicts with rated 2.1 W @ 16 Ω (√(2.1/16) = 362 mA) – conservative manual figure kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Maximum output power @ 0.1% THD+N' 16 Ω 2.1 W, 32 Ω 1.9 W, 300 Ω 0.37 W per channel (footnoted *); https://rme-audio.de/converter/adi-2-pro-ex.html 1.9 W @ 32 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Output impedance: 0.1 Ohm'; ch. 8.1 'output impedance of only 0.1 Ohms'; https://rme-audio.de/converter/adi-2-pro-ex.html same (PH 3/4, 6.3 mm TRS)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Output level at 0 dBFS, Ref Level +19 dBu, load 100 Ohm or up: +22 dBu (10 V)' (Hi-Power on; Hi-Power off +7 dBu / 1.73 V); ch. 8.1 '+22 dBu (10 Volt)' – max-level setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'maximum output current of around 260 mA per channel'. Conflicts with rated 2.1 W @ 16 Ω (√(2.1/16) = 362 mA) – conservative manual figure kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Maximum output power @ 0.1% THD+N' 16 Ω 2.1 W, 32 Ω 1.9 W, 300 Ω 0.37 W per channel (footnoted *); https://rme-audio.de/converter/adi-2-pro-ex.html 1.9 W @ 32 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Balanced Phones mode: 'Output impedance: 0.2 Ohm'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxVrms": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Balanced Phones mode: 'Output level at 0 dBFS, Hi-Power On, load 150 Ohm or up: +28 dBu (19.5 V)' – max-level setting (Hi-Power off +13 dBu / 3.46 V)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxCurrentMa": {
+      "source": "derived from rated balanced 2.7 W @ 16 Ω (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2): I = √(2.7/16) = 0.411 A = 411 mA (32 Ω 4.2 W → 362 mA)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.4.powerMw": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Balanced Phones mode 'Maximum output power @ 0.1% THD+N': 16 Ω 2.7 W, 32 Ω 4.2 W, 300 Ω 1.4 W per channel; https://rme-audio.de/converter/adi-2-pro-ex.html 4.2 W @ 32 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4 Digital outputs (AES/EBU out); PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4: sample rate '44 kHz up to 200 kHz' (192 kHz standard max); ch. 8.8 'Both AES and SPDIF are limited to 192 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.6.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4 Digital outputs (SPDIF coaxial out); PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.6.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4: sample rate '44 kHz up to 200 kHz' (192 kHz standard max); ch. 8.8 'Both AES and SPDIF are limited to 192 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.6.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.7.formats": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4 Digital outputs (SPDIF optical out); PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.7.maxSampleRateKhz": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.4: sample rate '44 kHz up to 200 kHz' (192 kHz standard max); ch. 8.8 'Both AES and SPDIF are limited to 192 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.7.maxBitDepth": {
+      "source": "derived: AES3 / IEC 60958 audio sample word carries max 24 bits (interface standard)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.7.galvanicIsolation": {
+      "source": "optical (TOSLINK) is inherently galvanically isolated",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 1/2 XLR: 'Signal to Noise ratio (SNR) @ +13/19/24 dBu: 120 dB RMS unweighted, 123 dBA'; https://rme-audio.de/converter/adi-2-pro-ex.html same – A-weighted SNR stored as DR (no separate DR figure)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 1/2 XLR: 'THD+N @ 0 dBFS: -115 dB, 0.00018 %'; https://rme-audio.de/converter/adi-2-pro-ex.html same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.rme-audio.de/downloads/adi2proex_e.pdf",
+    "https://rme-audio.de/converter/adi-2-pro-ex.html"
+  ],
+  "notes": "2-ch AD/DA converter, DAC and Extreme Power headphone amp/preamp (manual 'User's Guide ADI-2 Pro EX v4.0'). Chips AK4493 DA / AK5574 AD per rme-audio.de. Ports: inputs.0/1 = the two combo XLR/TRS servo-balanced analogue inputs (AD side; 18 kΩ bal / 9 kΩ unbal; ref +24/+19/+13/+4 dBu @ 0 dBFS; AD SNR 122 dBA, THD+N −116 dB @ −1 dBFS); inputs.2 USB-C (UAC2, 2-ch up to 768 kHz, 8-ch mode ≤192 kHz, DSD256 DoP/Direct DSD); inputs.3–5 AES (XLR), SPDIF coax (RCA) via DB-9 breakout and TOSLINK (SPDIF/ADAT), ≤192 kHz. Outputs: outputs.0 XLR (200 Ω, max +24 dBu = 12.28 V at max ref level – stored; +4 dBu Hi-Fi setting = 1.23 V), outputs.1 rear TRS impedance-balanced (200 Ω bal / 100 Ω unbal, max +19 dBu = 6.90 V), outputs.2/3 front 6.3 mm PH 1/2 and PH 3/4 (0.1 Ω, Hi-Power +22 dBu/10 V, off +7 dBu), outputs.4 Balanced Phones mode = both front jacks combined via adapter (not a separate socket; 0.2 Ω, +28 dBu/19.5 V), outputs.5–7 digital outs (AES, coax, optical). All values rated (RME manual §33 + product page); no bench test of the EX found (ASR/Stereophile none; SoS/gearnews news only). Verify: manual text 260 mA phones current vs 2.1 W @ 16 Ω rating (362 mA); 300 Ω power ratings slightly above V²/R at +22/+28 dBu (footnoted). SPDIF/AES DoP not confirmed (PCM only stored); USB mode/jitter handling (SteadyClock) not modelled. Unreachable: rme-audio.de via curl (proxy), adi24proex_e.pdf."
+}

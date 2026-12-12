@@ -1,0 +1,64 @@
+{
+  "id": "audio-technica-at-lpa2",
+  "name": "AT-LPA2",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.35,
+          "internalImpedanceOhm": 12,
+          "recommendedLoadImpedanceOhm": 100,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.audio-technica.co.jp/document/AT-LPA2/en/Content/Turntable/AT-LPA2/specifications/spec-cartridge-headshell.html (A-T AT-LPA2 user manual, cartridge spec): 'Cartridge model AT-OC9XEN', 'Cartridge type MC'; https://www.zzounds.com/item--AUDATLPA2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.audio-technica.co.jp/document/AT-LPA2/en/Content/Turntable/AT-LPA2/specifications/spec-cartridge-headshell.html: 'Output voltage 0.35 mV (1 kHz, 5 cm/sec.)'; https://www.audio-technica.com/en-us/at-oc9xen '0.35 mV (at 1 kHz, 5 cm/sec)'; https://www.zzounds.com/item--AUDATLPA2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.audio-technica.com/en-us/at-oc9xen: 'Coil Impedance 12 ohms (1 kHz)', 'DC Resistance 12 ohms'; https://www.americanmusical.com/p/audio-technica-at-oc9xen-dual-moving-coil-cartridge same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.audio-technica.co.jp/document/AT-LPA2/en/Content/Turntable/AT-LPA2/specifications/spec-cartridge-headshell.html: 'Recommended load impedance ≥ 100 ohms (when head amplifier connected)'; https://www.audio-technica.com/en-us/at-oc9xen 'Min. 100 ohms' – stored as the rated minimum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.audio-technica.co.jp/document/AT-LPA2/en/Content/Turntable/AT-LPA2/specifications/spec-cartridge-headshell.html",
+    "https://www.audio-technica.com/en-us/at-oc9xen",
+    "https://www.zzounds.com/item--AUDATLPA2",
+    "https://www.americanmusical.com/p/audio-technica-at-oc9xen-dual-moving-coil-cartridge"
+  ],
+  "notes": "Fully manual belt-drive turntable, acrylic, factory AT-OC9XEN dual moving-coil cartridge on aluminium headshell (cartridge 7.6 g, VTF 1.8-2.2 g). NO built-in phono preamp – RCA phono output only (needs MC phono stage or SUT). Cartridge data: 0.35 mV @1 kHz 5 cm/s (A-T LPA2 manual spec page + AT-OC9XEN page + zzounds), recommended load '≥100 Ω (when head amplifier connected)' – stored 100 Ω as rated minimum, verify; coil impedance and DC resistance both 12 Ω (A-T OC9XEN page, American Musical copy). A-T lists coil inductance as '25 mH' – implausible for a 12 Ω MC (likely µH), not stored, checker note. Load capacitance not published (normally irrelevant for MC). No bench measurements found (What Hi-Fi review, no lab data). Rated data only."
+}
