@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-12 16:47 (Asia/Shanghai) – batch 68, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (audio-technica-at-lp70x, lp70xbt, lp60x, lp60xbt, sb727, peq30; musical-fidelity-a1-2024, m6x-dac, mx-dac, mx-hpa, m2si, m3si, m8xi, nu-vista-600-2, nu-vista-800-2); needs_review: 0. Measured: SoundStage! AT-PEQ30; Stereophile + HFN A1, M8xi, Nu-Vista 800.2; HFN M6x DAC, MX-DAC, MX-HPA, M2si, Nu-Vista 600.2; rest rated. A-T queue done; Musical Fidelity continues at musical-fidelity-m6x-vinyl (624 todo rows left).
+- For the checker / owner: LP70X/LP70XBT cartridge DCR + 150 pF midpoint taken from standalone AT-VM95C page; LP60X/LP60XBT/SB727 output modelled as 3.5 mm trs (older manual says RCA – verify), 47 kΩ from AT3600L manual; SB727 portable (owner may skip). A1 measured gain ~35.5/24 dB vs rated 42/32, MC Zin 18 kΩ measured vs 1 kΩ rated; M6x DAC HFN output assumed XLR; M2si/M3si gain + sensitivity unpublished (null – engine can't compute gain; M3si rated only); M8xi/800.2 2 Ω only peak rating (kept out of powerW), M8xi DAC DR = HFN S/N; 600.2 RCA sensitivity assumed = XLR, Stereophile "measurements" page may be HFN text; 800.2 RCA Zin stored 17 kΩ at 20 kHz (41 kΩ midband).
+- Checked: 15 (batch-66 Acoustic Energy AE109², AE309², AE320², AE500², AE509², AE520², AE1/AE2 40th, Corinium; Leak Stereo 130, Stereo 230, CDT, TruStream, Sandwich 100; batch-67 Sandwich 150): 12 checked, 3 needs_review (AE109²/AE309²/AE320² sensitivity reference 1 W vs 2.83 V unsettled). Fixes: AE109² min Z null → 5.3 Ω measured (Stereoplay 8/2022); Stereo 130 HP max 4.74 → 4.5 V rated (Leak manual); CDT 16-bit derived → rated; Corinium 92 dB/2.83 V confirmed (verify cleared); AE1 40th recommended amp 50–150 W added; AE500² second table confirmed AE300² copy. Remaining unchecked: batch 67 rest/68.
+- Owner ideas: one rule for AE sensitivity reference (AE309² converted, AE320²/AE520² not); MF amps without published gain (M2si/M3si) need a policy; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). musicalfidelity.com product pages/manuals, hifinews.com /content/ (node/ copies + Henley reprint used), soundstagenetwork M6x page, audio.com.pl unreachable.
+- Validator: 0 errors, 282 warnings (1000 files; new 14: A-T nominal line levels 0.15–0.252 V and 36 dB phono gain (family precedent), A1 MM Zin 53 kΩ measured and 4 Ω < 8 Ω class-A power, M3si MM 50 kΩ, M8xi gain 43.8 dB – expected).
+
 ## 2026-12-12 12:38 (Asia/Shanghai) – batch 67, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (leak-sandwich-150, sandwich-250; rme-adi-2-4-pro-ex, adi-2-pro-ex; audio-technica-at-lp120xusb, lp120xbt-usb, lp140xp, lp5x, lp8x, lp7x, lpa2, hotaru, lpw50bt-rw, lpw40wn, lp3xbt); needs_review: 0. All rated – no bench data found for any of the 15. Leak queue done; RME done; A-T turntables continue at audio-technica-at-lp70x (639 todo rows left).
