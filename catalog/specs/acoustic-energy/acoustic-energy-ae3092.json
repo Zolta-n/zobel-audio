@@ -1,0 +1,56 @@
+{
+  "id": "acoustic-energy-ae3092",
+  "name": "AE309²",
+  "category": "speaker",
+  "manufacturer": "Acoustic Energy",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90.3,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.acoustic-energy.co.uk/products/acoustic-energy-300-series/: 'Impedance 6ohms'; https://www.acoustic-energy.co.uk/wp-content/uploads/Advance-Flyer-AE309².pdf, https://www.acoustic-energy.co.uk/wp-content/uploads/Hi-Fi-AE309²-July-2025.pdf (hi-fi+ issue 245 spec box 'Impedance: 6 ohms') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 89 dB/1 W at 6 Ω (https://www.acoustic-energy.co.uk/wp-content/uploads/Hi-Fi-AE309²-July-2025.pdf, hi-fi+ issue 245 text: 'a sensitivity of 89dB/w'; spec box and maker list '89dB' without reference: https://www.acoustic-energy.co.uk/products/acoustic-energy-300-series/, https://www.acoustic-energy.co.uk/wp-content/uploads/Advance-Flyer-AE309².pdf) → 2.83 V into 6 Ω = 1.335 W → 89 + 10·log10(2.83²/6) = 89 + 1.25 = 90.3 dB/2.83 V/1 m. Per-watt reference only from hi-fi+ text; if AE's 89 dB is already per 2.83 V the true value is 89",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.acoustic-energy.co.uk/products/acoustic-energy-300-series/: 'Power Handling 120w'; https://www.acoustic-energy.co.uk/wp-content/uploads/Advance-Flyer-AE309².pdf, https://www.acoustic-energy.co.uk/wp-content/uploads/Hi-Fi-AE309²-July-2025.pdf ('Power Handling: 120w') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.acoustic-energy.co.uk/products/acoustic-energy-300-series/",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Advance-Flyer-AE309².pdf",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Hi-Fi-AE309²-July-2025.pdf",
+    "https://audiot.co.uk/p-33058-acoustic-energy-ae309-floorstanding-speakers-audio-t.aspx"
+  ],
+  "notes": "Acoustic Energy AE309² (= AE309 Mk2, 300 Series gen 2, 2025): 2.5-way slim floorstander, 2× 125 mm paper/coconut-fibre bass-mid + 29 mm fabric dome, crossover 285 Hz / 3.8 kHz, FR 33 Hz–29 kHz, peak SPL 112 dB. Rated only – no bench measurement found (hi-fi+, What Hi-Fi, The Ear have no lab data). Min impedance not published (null). No recommended amp range published (hi-fi+ says it benefits from extra power); power handling 120 W rated. Checker: sensitivity reference only from hi-fi+ text ('89dB/w') – derived 90.3 dB marked verify (same approach as acoustic-energy-ae300-mk2). Flyer text says 120 mm drivers, spec table 125 mm."
+}

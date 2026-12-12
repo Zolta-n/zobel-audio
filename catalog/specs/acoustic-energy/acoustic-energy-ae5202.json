@@ -1,0 +1,55 @@
+{
+  "id": "acoustic-energy-ae5202",
+  "name": "AE520²",
+  "category": "speaker",
+  "manufacturer": "Acoustic Energy",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/: 'Impedance 6 ohms'; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE520².pdf: 'Impedance: 6ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/ and https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE520².pdf: 'Sensitivity: 92dB' – no reference condition stated. Stored as-is (if it is 1 W into 6 Ω the 2.83 V value would be 92 + 10·log10(2.83²/6) = 93.3 dB, so 92 is the conservative reading)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/ and https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE520².pdf: 'Power Handling: 200w'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.acoustic-energy.co.uk/products/500-series/",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE520².pdf"
+  ],
+  "notes": "Acoustic Energy AE520² (500 Series gen 2 flagship, available Dec 2026, replaces AE520): 3-way floorstander, 2× 165 mm carbon-fibre bass, 125 mm carbon-fibre mid, 29 mm soft dome, crossover 220 Hz / 3.6 kHz, FR 28 Hz–28 kHz (±6 dB). Rated only – brand-new model, no bench measurement or review found. Min impedance and recommended amp range not published (null). Checker: sensitivity reference (1 W vs 2.83 V) not stated by AE – marked verify."
+}

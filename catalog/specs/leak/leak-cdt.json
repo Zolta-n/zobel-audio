@@ -1,0 +1,74 @@
+{
+  "id": "leak-cdt",
+  "name": "CDT",
+  "category": "source",
+  "manufacturer": "Leak",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 48,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD/USB transport with no DAC and no DSD playback (USB formats WAV/MP3/AAC/WMA only: https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx; https://www.musicdirect.com/equipment/disc-player/leak-cdt-cd-transport/) → PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx: sampling frequency CD 44.1 kHz, USB 44.1 kHz and 48 kHz; https://www.musicdirect.com/equipment/disc-player/leak-cdt-cd-transport/ same; Leak catalogue https://soundfield.com.tw/upload/product/221006030791.pdf same. 48 kHz applies to USB-stick playback only; CD = 44.1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: no bit depth published (https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx, https://www.musicdirect.com/equipment/disc-player/leak-cdt-cd-transport/); Red Book CD = 16 bit – conservative lower bound (24-bit WAV via USB not confirmed)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "derived: as outputs.0 – transport without DAC, no DSD (https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx) → PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx: CD 44.1 kHz, USB 44.1/48 kHz; https://www.musicdirect.com/equipment/disc-player/leak-cdt-cd-transport/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: no bit depth published; Red Book CD = 16 bit – conservative lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audiot.co.uk/p-29113-leak-cdt-cd-and-usb-digital-transport-audio-t.aspx",
+    "https://www.musicdirect.com/equipment/disc-player/leak-cdt-cd-transport/",
+    "https://soundfield.com.tw/upload/product/221006030791.pdf"
+  ],
+  "notes": "CD transport (no internal DAC, no analogue output – Audio T: 'Analogue audio outputs: None'). Ports: outputs.0 coax S/PDIF, outputs.1 optical S/PDIF; front USB-A for memory sticks (WAV/MP3/WMA/AAC, FAT12/16/32; compressed up to 320 kbps, 48 kHz) is a playback source, not modelled as a port. Rated digital output: 500 mVpp ±50 mV, 75 Ω (coax), FR −0.01 dB 20 Hz–20 kHz; TCXO clock (no jitter figure). Sample rate 44.1 kHz (CD) / 44.1 or 48 kHz (USB). No bench measurements found (no Stereophile/HFN/ASR test; Headfonia, StereoNET, AVForums reviews have none). FOR THE CHECKER: bit depth not published – 16-bit stored as derived lower bound (verify). Lineup note: shown sold out on leakaudio.com at lineup check."
+}

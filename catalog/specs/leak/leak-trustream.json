@@ -1,0 +1,194 @@
+{
+  "id": "leak-trustream",
+  "name": "TruStream",
+  "category": "source",
+  "manufacturer": "Leak",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm", "dsd"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": 2.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 54,
+          "maxOutputVrms": 4.15
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.35,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114.6,
+      "thdPlusNPct": 0.00035,
+      "intrinsicJitterPs": 10,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf (Leak TruStream manual): PCM 44.1–768 kHz; DSD64/128/256 (DoP) and DSD512 (PC USB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: PCM sampling 44.1 kHz–768 kHz, 'Max sampling 768kHz/32bit' (705.6/768 kHz noted for app streaming; PC USB-C is the only external digital input)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: max sampling 768 kHz/32 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: 'DSD512 (PC USB)' → 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: output impedance 120 Ω (RCA) (HFN measured only the XLR output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: output level (0 dBFS, 1 kHz) 0–2.05 Vrms (RCA), variable",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/135113 (HFN TruStream lab report): 54 Ω source impedance (balanced); rated 56 Ω XLR (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://hifinews.com/node/135113: maximum output 4.15 Vrms (balanced XLR); rated 0–4.1 Vrms at 0 dBFS (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: headphone output impedance 2.35 Ω, load 20–600 Ω, THD <0.01% (1 kHz, 50 mW)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: coaxial/optical digital out, max sampling 192 kHz/24-bit (PCM; no DoP stated)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: digital output max sampling 192 kHz/24-bit; 500 ±50 mVpp, 75 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: digital output max sampling 192 kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: coaxial/optical digital out, max 192 kHz/24-bit (PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: digital output max sampling 192 kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: digital output max sampling 192 kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/135113: A-wtd S/N ratio 114.6 dB (network and USB; text '115dB') – HFN's S/N re 0 dBFS used as DR. Rated S/N 116 dB (RCA), >120 dB (XLR) A-wtd (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf); measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/135113: distortion 0.00035% at 1 kHz, 0 dBFS (0.00071% at −30 dBFS; 20 kHz 0.00045%) – HFN distortion figure (THD), XLR output; rated THD <0.001% (1 kHz, 2.05 Vrms) (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/135113: digital jitter 8 ps (48 kHz), 9 ps (96 kHz), 10 ps (192 kHz) – worst case stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: ESS Sabre ES9038Q2M 32-bit DAC; https://www.hifipig.com/leak-trustream-network-audio-player/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 2, "field": "maxVrms" },
+    { "portType": "outputs", "index": 2, "field": "maxCurrentMa" }
+  ],
+  "sources": [
+    "https://hifinews.com/node/135113",
+    "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf",
+    "https://www.richersounds.com/leak-trustream-walnut/",
+    "https://www.hifipig.com/leak-trustream-network-audio-player/"
+  ],
+  "notes": "Network streamer/DAC (2026) with Silent Angel streaming platform (Wi-Fi 5, Gigabit Ethernet, Roon Ready, AirPlay 2, Spotify/TIDAL/Qobuz Connect – not modelled), ES9038Q2M DAC, current-feedback headphone amp. Ports: inputs.0 USB-C (PC) – no S/PDIF/HDMI inputs (Richer Sounds, Hi-Fi Pig); outputs.0 RCA, outputs.1 XLR balanced (both variable; muted when headphones are inserted), outputs.2 6.35 mm headphone (20–600 Ω), outputs.3 coax, outputs.4 optical S/PDIF out (24/192, 500 mVpp, 75 Ω). Two rear USB-A (storage up to 4 TB FAT32/exFAT, also USB audio out to an external DAC – no rate published, not modelled), Ethernet, 12 V trigger not modelled. Bench (HFN lab report, PM): XLR 4.15 V/54 Ω, A-wtd S/N 114.6 dB, distortion 0.00035% (1 kHz, 0 dBFS), jitter 8–10 ps, FR 0 to −0.2 dB 20 Hz–20 kHz, −3.3 dB at 90 kHz (192 kHz), 9 W/1 W standby. Rated (manual): RCA 2.05 V/120 Ω, XLR 4.1 V/56 Ω, S/N 116 dB RCA / >120 dB XLR, THD <0.001%, FR ±0.5 dB, HP Zout 2.35 Ω. FOR THE CHECKER: headphone maximum voltage/power not published (null); HFN gives no headphone data. HFN original URL https://hifinews.com/content/leak-trustreamstereo-230-streameramplifier-trustream-lab-report refused (client_error); node/135113 copy used. Darko launch article (https://darko.audio/2026/03/leak-announces-trustream-streaming-dac/) not fetchable (provenance block)."
+}

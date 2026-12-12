@@ -1,0 +1,362 @@
+{
+  "id": "leak-stereo-130",
+  "name": "Stereo 130",
+  "category": "integrated",
+  "manufacturer": "Leak",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.48
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.48
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 41.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm", "dsd"],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            { "ohm": 8, "watts": 44 },
+            { "ohm": 4, "watts": 52 }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 31.9,
+          "inputSensitivityVrms": 0.48
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 4.74,
+          "maxCurrentMa": 137,
+          "powerMw": [
+            { "ohm": 32, "mw": 600 },
+            { "ohm": 150, "mw": 150 },
+            { "ohm": 250, "mw": 90 }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx: input impedance 10 kOhm (AUX); https://www.lenc.com.au/products/leak-stereo-130: '10Kohm (AUX)'; https://www.musicdirect.com/equipment/amplification/integrated-amp/leak-stereo-130-integrated-amplifier/ same; Leak catalogue https://soundfield.com.tw/upload/product/221006030791.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Input Sensitivity: 480mV (RCA AUX IN)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx, https://www.musicdirect.com/equipment/amplification/integrated-amp/leak-stereo-130-integrated-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "same as inputs.0 (AUX1/AUX2 share the spec line): https://www.lenc.com.au/products/leak-stereo-130 '10Kohm (AUX)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "same as inputs.0: https://www.lenc.com.au/products/leak-stereo-130 '480mV (RCA AUX IN)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130, https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx: 'phono MM'; Leak catalogue https://soundfield.com.tw/upload/product/221006030791.pdf: Moving Magnet only (JFET RIAA stage)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: '47Kohm //100pF (phono MM)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: '47Kohm //100pF (phono MM)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: rated sensitivities 480 mV (AUX) and 4.1 mV (phono MM) for full output at max volume (https://www.lenc.com.au/products/leak-stereo-130; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx) → phono stage gain = 20·log10(480/4.1) = 41.4 dB (same method gives 41.2 dB for the Stereo 230, rated +41 dB and measured 41.3 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Optical, Coaxial: 44.1kHz~192kHz; USB: 44.1kHz~384kHz (PCM)/DSD64, DSD128, DSD256' → coax PCM; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Optical, Coaxial: 44.1kHz~192kHz'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx, https://www.musicdirect.com/equipment/amplification/integrated-amp/leak-stereo-130-integrated-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.richersounds.com/leak-stereo-130-silver/: optical and coaxial inputs handle 24-bit/192 kHz (Leak spec table gives no bit depth)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "same as inputs.3: https://www.lenc.com.au/products/leak-stereo-130; 2× optical per https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx and https://www.richersounds.com/leak-stereo-130-silver/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Optical, Coaxial: 44.1kHz~192kHz'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.richersounds.com/leak-stereo-130-silver/: optical and coaxial 24-bit/192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "same as inputs.4 (second optical input): https://www.lenc.com.au/products/leak-stereo-130; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Optical, Coaxial: 44.1kHz~192kHz'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.richersounds.com/leak-stereo-130-silver/: optical and coaxial 24-bit/192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'USB: 44.1kHz~384kHz (PCM)/DSD64, DSD128, DSD256'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'USB: 44.1kHz~384kHz (PCM)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx, https://www.richersounds.com/leak-stereo-130-silver/ (32-bit/384 kHz) same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.richersounds.com/leak-stereo-130-silver/: USB input decodes up to 32-bit/384 kHz (Leak spec table gives no bit depth)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'DSD64, DSD128, DSD256' → DSD256 = 11.3 MHz; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx, https://www.richersounds.com/leak-stereo-130-silver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://alpha-audio.net/review/the-best-amplifier-for-1000-euro-2022-edition/6/ (Alpha Audio bench): 44 W at 0.07% THD+N into 8 Ω; 4 Ω output 'peaking around 52 watts' (0.15–0.16% THD+N) – reviewer notes it falls well short of the stated 65 W. Rated 2×45 W/8 Ω, 2×65 W/4 Ω (https://www.lenc.com.au/products/leak-stereo-130; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx). Measured kept per runbook; Alpha Audio's power criterion is not a stated 1% clip point",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Rated Output Power: 2 x 45W (8ohm)/2x65W (4ohm)' – rated into 8 and 4 Ω only; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 45 W/8 Ω → √(45×8) = 18.97 Vrms; rated AUX sensitivity 480 mV (https://www.lenc.com.au/products/leak-stereo-130; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx) → 20·log10(18.97/0.48) = 31.9 dB (Stereo 230 measured 32.7 dB with the same topology)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'Input Sensitivity: 480mV (RCA AUX IN)'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx: pre-out level 2.3 V max; Leak catalogue https://soundfield.com.tw/upload/product/221006030791.pdf: pre-out 2.3 V max (labels partly scrambled in PDF text). Lenc and Music Direct copies print a garbled '4' without unit",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived lower bound from rated HP power as listed by https://www.headfonia.com/leak-stereo-130-cdt-review/ (spec list, 'Maximum headphone power output: into 150 ohms 150mW, into 250 ohms 90mW', THD 0.003%) → √(0.150×150) = 4.74 V, √(0.090×250) = 4.74 V. Leak's own spec tables (Lenc, Audio T) give no headphone figures",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived lower bound from https://www.headfonia.com/leak-stereo-130-cdt-review/ '600mW into 32 ohms' → √(0.6/32) = 0.137 A = 137 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.headfonia.com/leak-stereo-130-cdt-review/: 'Maximum headphone power output: Into 32 ohms (THD:0.003%): 600mW; Into 150 ohms: 150mW; Into 250 ohms: 90mW' (presumably maker data; not found on Leak/retailer spec tables)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.lenc.com.au/products/leak-stereo-130: 'ESS Sabre32 Reference ES9018K2M'; https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx, https://www.richersounds.com/leak-stereo-130-silver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 1, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 2, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 3, "field": "formats" },
+    { "portType": "outputs", "index": 3, "field": "maxSampleRateKhz" },
+    { "portType": "outputs", "index": 3, "field": "maxBitDepth" },
+    { "portType": "outputs", "index": 4, "field": "formats" },
+    { "portType": "outputs", "index": 4, "field": "maxSampleRateKhz" },
+    { "portType": "outputs", "index": 4, "field": "maxBitDepth" },
+    { "portType": "dac", "index": 0, "field": "dynamicRangeDb" },
+    { "portType": "dac", "index": 0, "field": "thdPlusNPct" }
+  ],
+  "sources": [
+    "https://alpha-audio.net/review/the-best-amplifier-for-1000-euro-2022-edition/6/",
+    "https://www.lenc.com.au/products/leak-stereo-130",
+    "https://audiot.co.uk/p-29110-stereo-130-amplifier.aspx",
+    "https://www.musicdirect.com/equipment/amplification/integrated-amp/leak-stereo-130-integrated-amplifier/",
+    "https://www.richersounds.com/leak-stereo-130-silver/",
+    "https://soundfield.com.tw/upload/product/221006030791.pdf",
+    "https://www.headfonia.com/leak-stereo-130-cdt-review/"
+  ],
+  "notes": "Class AB integrated (2020) with JFET MM phono, ES9018K2M DAC, current-feedback headphone amp, tone controls, Bluetooth 4.0 aptX (not modelled). Ports (Audio T / Music Direct spec): inputs.0–1 RCA AUX1/AUX2, inputs.2 MM phono, inputs.3 coax, inputs.4–5 two optical, inputs.6 USB-B. Outputs: speakers, outputs.1 RCA pre-out, outputs.2 headphone jack (3.5 mm per Richer Sounds), outputs.3 coax and outputs.4 optical S/PDIF out (no rate/format published – null). Rated: 45 W/8 Ω, 65 W/4 Ω; THD <0.005% (30 W/8 Ω); S/N ≥108 dB A-wtd ref 45 W; pre-out THD <0.003%, S/N >110 dB; FR 20 Hz–20 kHz ±0.5 dB. Only bench data: Alpha Audio 2022 multitest (power only: 44 W/8 Ω, ~52 W/4 Ω, below the 65 W rating) – stored as measured, verify. No Stereophile/HFN/ASR/SoundStage! measurements of the 130 found (Stereophile and HFN only measured the Stereo 230). No damping factor, pre-out or headphone output impedance published → null. FOR THE CHECKER: (1) powerW uses Alpha Audio values whose THD criterion (0.07%/0.16%) isn't a 1% clip point – decide whether rated 45/65 W should be stored instead; (2) headphone power figures only from Headfonia's spec list (not on Leak/retailer tables) – maxVrms/maxCurrentMa derived from them; (3) pre-out 2.3 V only from Audio T and the Leak catalogue PDF (text labels scrambled), other retailers print '4'; (4) phono gain derived from the sensitivity ratio. hifiengine manual page (https://www.hifiengine.com/manual_library/leak/stereo-130.shtml) refused (client_error)."
+}

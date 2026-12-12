@@ -1,0 +1,55 @@
+{
+  "id": "acoustic-energy-ae5092",
+  "name": "AE509²",
+  "category": "speaker",
+  "manufacturer": "Acoustic Energy",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 175
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/: 'Impedance 8 ohms'; https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE509².pdf: 'Impedance: 8ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/ and https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE509².pdf: 'Sensitivity: 89dB' – no reference condition stated. At the rated 8 Ω, 1 W = 2.83 V, so the value is the same under either reading",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.acoustic-energy.co.uk/products/500-series/ and https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE509².pdf: 'Power Handling: 175w'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.acoustic-energy.co.uk/products/500-series/",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-Advance-Flyer-AE509².pdf"
+  ],
+  "notes": "Acoustic Energy AE509² (500 Series gen 2, available Dec 2026, replaces AE509): 2-way floorstander, 2× 125 mm carbon-fibre bass/mid + 29 mm soft dome, crossover 3.4 kHz, FR 32 Hz–28 kHz (±6 dB). Rated only – brand-new model, no bench measurement or review found. Min impedance and recommended amp range not published (null). Not the gen-1 AE509."
+}

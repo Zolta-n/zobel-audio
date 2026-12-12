@@ -1,0 +1,351 @@
+{
+  "id": "leak-stereo-230",
+  "name": "Stereo 230",
+  "category": "integrated",
+  "manufacturer": "Leak",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 8230,
+          "inputSensitivityVrms": 0.562
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 8230,
+          "inputSensitivityVrms": 0.562
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 45000,
+          "inputCapacitancePf": 100,
+          "gainDb": 41.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm", "dsd"],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            { "ohm": 8, "watts": 80 },
+            { "ohm": 4, "watts": 120 }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 32.7,
+          "inputSensitivityVrms": 0.562
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 90,
+          "maxOutputVrms": 2.3,
+          "gainDb": 0.6
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 4.5,
+          "maxCurrentMa": null,
+          "gainDb": 10.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.002,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: line input impedance 8.23 kΩ across the audioband (specified 10 kΩ: https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf, https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/135112 (HFN Stereo 230 lab report): input sensitivity 562 mV for 75 W (and 64 mV for 0 dBW); rated 550 mV at max volume (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf; manual https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf). Consistent with Stereophile measured gain 32.7 dB (√(75×8)=24.5 V / 43.2 = 0.567 V)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "same as inputs.0 (AUX2 assumed identical to AUX1; Stereophile measured 'the line inputs'): https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements 8.23 kΩ; rated 10 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "same as inputs.0: https://hifinews.com/node/135112 562 mV for 75 W; rated 550 mV",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: 'Phono (MM)', moving magnet only; https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf same (Stereophile spec sidebar says MM or high-output MC – i.e. still an MM-gain input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: phono input impedance 45 kΩ at 20 Hz and 1 kHz, 39.2 kΩ at 20 kHz; rated 47 kΩ // 100 pF (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: 'Phono MM 4.8mV, 47kΩ // 100pF'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf: 47 kΩ / 100 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: phono max gain 74 dB to speaker outputs minus line→speaker gain 32.7 dB = 41.3 dB phono-stage gain (also phono→pre-out 41.8 dB minus line→pre-out 0.6 dB = 41.2 dB). Rated '+41dB' (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: optical/coax 44.1–192 kHz (PCM); https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: S/PDIF PCM up to 24-bit/192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: S/PDIF input locks to sample rates up to 192 kHz; rated 44.1–192 kHz (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: S/PDIF PCM up to 24-bit/192 kHz (Leak leaflet/manual give no bit depth)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "same as inputs.3 (optical/coax share the spec line): https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf; https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: S/PDIF locks up to 192 kHz; rated 44.1–192 kHz (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: S/PDIF PCM up to 24-bit/192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: USB (PC) 44.1–768 kHz PCM, DSD64/128/256/512; https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: USB PCM up to 32-bit/768 kHz, DSD512",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: USB accepted 24- and 32-bit data at 44.1–768 kHz; rated 768 kHz (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf). Leaflet overview text says 384 kHz – spec table/Stereophile 768 kHz kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: USB accepted 24- and 32-bit data; https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: 32-bit/768 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: DSD64/128/256/512 via USB → DSD512 = 22.6 MHz; https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: DSD512 (leaflet overview text says DSD256 – spec table kept)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: clipping (1% THD+N, both channels driven) 80 W/8 Ω, 120 W/4 Ω. HFN (https://hifinews.com/node/135112): <1% THD 92 W/8 Ω, 140 W/4 Ω; dynamic 120/215/345/365 W into 8/4/2/1 Ω. Rated 75 W/8 Ω, 115 W/4 Ω (<1% THD) (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf). Lower (Stereophile) measured pair stored",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: power rated into 8 and 4 Ω only; https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/135112: output impedance 0.01–0.015 Ω (20 Hz–20 kHz), 0.26 Ω at 100 kHz – upper audioband value stored. Stereophile (https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements) 0.11 Ω (20 Hz/1 kHz) to 0.14 Ω (20 kHz) but INCLUDING 6 ft of spaced-pair speaker cable. No damping factor published by Leak",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: line input → speaker terminals 32.7 dB (volume max, 1 kHz, 8 Ω); HFN 562 mV for 75 W/8 Ω → 20·log10(24.49/0.562) = 32.8 dB (https://hifinews.com/node/135112); rated '+32dB' power amp gain (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/135112: 562 mV for 75 W (line input, volume max); rated 550 mV (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: preamp output impedance 90 Ω, 20 Hz–20 kHz; rated 100 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: pre-out 2.3 V max at max volume; https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf: pre-out level 2.3 Vrms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: line input → preamp output 0.6 dB at max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: headphone output impedance 5 Ω at all audio frequencies; rated 4.7 Ω (https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf: headphone level adjustable up to 4.5 V (load not stated; rated load range 16–600 Ω per leaflet https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf). Stereophile only notes the HP output clips at 0 dBFS with volume at max (no clipping voltage given)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements: line input → headphone output 10.37 dB at max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: DAC S/N >115 dB (A-wtd) – lower bound, used as DR proxy. Stereophile measured resolution ~19 bits (https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements) – no DR figure",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf: DAC THD <0.002% (1 kHz, 0 dBFS) – THD upper bound, not THD+N",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf spec table: ES9038Q2M (overview text says ES9018 – error); https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications: ESS ES9038Q2M; https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf: ESS Sabre32 Reference ES9038Q2M",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 2, "field": "maxCurrentMa" },
+    { "portType": "outputs", "index": 3, "field": "formats" },
+    { "portType": "outputs", "index": 3, "field": "maxSampleRateKhz" },
+    { "portType": "outputs", "index": 3, "field": "maxBitDepth" },
+    { "portType": "outputs", "index": 4, "field": "formats" },
+    { "portType": "outputs", "index": 4, "field": "maxSampleRateKhz" },
+    { "portType": "outputs", "index": 4, "field": "maxBitDepth" }
+  ],
+  "sources": [
+    "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-measurements",
+    "https://stereophile.com/content/leak-stereo-230-integrated-amplifier-specifications",
+    "https://hifinews.com/node/135112",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/LEAK STEREO 230 Leaflet 220419.pdf",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/STEREO 230 User Manual 221219_R12-Rain-1.pdf",
+    "https://audioinfluence.com.au/products/leak-230-stereo"
+  ],
+  "notes": "Class AB integrated with MM phono, ES9038Q2M DAC (MQA), headphone amp, tone controls, Bluetooth 5.0 aptX HD (not modelled). Ports (manual rear panel): inputs.0–1 RCA AUX1/AUX2, inputs.2 MM phono, inputs.3 coax, inputs.4 optical, inputs.5 USB-B; HDMI ARC input not modelled (no connector type). Outputs: speakers, outputs.1 RCA pre-out (variable), outputs.2 6.35 mm headphone (16–600 Ω loads; Stereophile spec sidebar), outputs.3 coax and outputs.4 optical S/PDIF out (no rate/format published – null). USB-A (firmware), 12 V trigger in/out not modelled. Bench data from Stereophile (JA) and HFN (PM) lab reports; rated in brackets: power 80/120 W measured at 1% (75/115 W rated; HFN 92/140 W, dynamic 345 W/2 Ω, 365 W/1 Ω), line Zin 8.23 kΩ (10 kΩ), sensitivity 562 mV (550 mV), gain 32.7 dB (+32 dB), phono Zin 45 kΩ (47 kΩ//100 pF), phono gain 41.3 dB (+41 dB), pre-out Zout 90 Ω (100 Ω), HP Zout 5 Ω (4.7 Ω). Stereophile notes ~12 dB too much gain on the digital inputs (−20 dBFS gives 9.81 V at the speakers, volume max) and HP output clipping at 0 dBFS at max volume. Line S/N 91 dB A-wtd re 2.83 V (Stereophile); rated line S/N >110 dB, phono >75 dB. FOR THE CHECKER: speaker Zout – HFN 0.01–0.015 Ω at terminals vs Stereophile 0.11–0.14 Ω incl. 6 ft cable; HFN stored (verify). HP maxVrms 4.5 V is Leak's 'adjustable up to 4.5V' wording (no load stated); HP max current not published. dac.dynamicRangeDb is the rated DAC S/N proxy. HFN original URL https://hifinews.com/content/leak-trustreamstereo-230-streameramplifier-stereo-230-lab-report refused (client_error); node/135112 copy used."
+}
