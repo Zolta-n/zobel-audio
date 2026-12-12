@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-13 00:38 (Asia/Shanghai) – batch 70, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (musical-fidelity-m3scd, m2scd, mx-stream, v90-dac, v90-bha, v90-lps, nu-vista-pre, nu-vista-pas, nu-vista-pam, nu-vista-vinyl-s, nu-vista-vinyl-2, nu-vista-dac, ls3-5a; primaluna-evo-400-integrated, evo-100-dac); needs_review: 0. Measured: HFN M2scd, Nu-Vista PRE/PAS, Vinyl S, Vinyl 2, Nu-Vista DAC, PrimaLuna EVO 100 DAC; Stereophile V90-DAC, EVO 400; rest rated. Musical Fidelity queue done; PrimaLuna continues at primaluna-evo-100-integrated (594 todo rows left).
+- For the checker / owner: Nu-Vista PRE XLR max out null (HFN 39 V / rated 56 V exceed validator hard limit 30 V – raise limit?), its input sensitivity stored for 1 V out; Zout rising at LF: Vinyl 2 / Nu-Vista DAC / EVO 100 DAC store midband (15 Ω / 12 Ω / 2.38 kΩ) while Vinyl S stores upper 1.1 kΩ – pick one convention (EVO 100 12.2 kΩ LF > validator 10 kΩ); Vinyl S measured XLR gain 46/66.5 dB vs rated 40/60 (likely RCA ref); V90-DAC DR/THD+N from Ken Rockwell (not a runbook source – verify); V90-BHA 0.75 W assigned to balanced out, xlr4 = mini-XLR; Nu-Vista PAM gain 16x vs 23.5 dB inconsistent, price basis each/pair; PAS 2 Ω from peak rating; EVO 400 63 W at 1% vs rated 70 W at 3%, Zin 33k measured vs 100k; MX-Stream 352.8 vs 384 kHz; LS3/5A power handling estimated_typical.
+- Checked: 15 (batch-68 A-T LP70XBT, LP60X, LP60XBT, SB727, PEQ30; MF A1, M6x DAC, MX-DAC, MX-HPA, M2si, M3si, M8xi, Nu-Vista 600.2/800.2; batch-69 M6x Vinyl): 15 checked, 0 needs_review. Fixes: M8xi RCA Zin 21 → 25 kΩ and Nu-Vista 800.2 RCA Zin 17 → 41 kΩ (20 kHz figures replaced by 1 kHz values); MX-HPA 6.35 mm Zout 4 → 4.05 Ω (HFN table). LP60X/LP60XBT 3.5 mm output settled; LP70XBT DCR and A1 Zout/gain/MC Zin verify cleared; M6x Vinyl 2 RCA + 1 XLR confirmed. Remaining unchecked: batch 69 (rest)/70.
+- Owner ideas: sweep older records for 20 kHz input-impedance values (rotel-ra-6000 phono, A1 MC flagged); selectable phono load setting choice and MF amps without published gain still open; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). primaluna-usa.com, some hifinews.com /content/ pages, henleyaudio.co.uk product pages, M2si manual PDF unreachable (search-result copies used).
+- Validator: 0 errors, 300 warnings (1030 files; new 10: Nu-Vista PRE/Vinyl S/Vinyl 2 XLR max out 21.9–28 V, PAS/PAM input sensitivity 3.22/4.3 V, LS3/5A 79.8 dB/2.83 V – expected).
+
 ## 2026-12-12 20:45 (Asia/Shanghai) – batch 69, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (musical-fidelity-m6x-vinyl, b1xi, m5xi, m6xi, m6si500, m6s-pre, m6s-prx, m6scd, m8spre, m8s-500s, m8s-700m, m8x-dac, m8x-vinyl, m3x-dac, m3x-vinyl); needs_review: 0. Measured: HFN M8x DAC (XLR level/Zout, S/N, THD), M8x Vinyl (gain, XLR max/Zout), M3x Vinyl (gain, max out, Zout); M6s PRX 4 Ω ~300 W via stereoplay quote (verify); rest rated. Musical Fidelity continues at musical-fidelity-m3scd (609 todo rows left).
