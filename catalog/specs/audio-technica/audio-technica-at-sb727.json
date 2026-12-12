@@ -1,0 +1,45 @@
+{
+  "id": "audio-technica-at-sb727",
+  "name": "AT-SB727 Sound Burger",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.15,
+          "gainDb": 36
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "https://audio-technica.com/en-eu/at-sb727: 'Output level 150 mV nominal at 1 kHz, 5 cm/sec (No phono-output)' – NOMINAL level at reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://audio-technica.com/en-eu/at-sb727: 'Phono pre-amp gain 36 dB nominal, RIAA equalised' (fixed internal preamp, VM cartridge)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audio-technica.com/en-eu/at-sb727"
+  ],
+  "notes": "Portable battery belt-drive turntable (3.6 V Li-ion, ~12 h), VM-type cartridge with replaceable stylus ATN3600LC. Built-in fixed phono preamp; line output ONLY ('No phono-output'), so no phono_out port – cartridge data not exposed to the system. outputs.0 = 3.5 mm stereo line jack (3.5 mm-to-RCA cable included), 150 mV nominal, 36 dB RIAA gain. line maxOutputVrms is nominal reference-groove level, not clipping max (WARN expected). Not published: line output impedance. S/N >50 dB (DIN-B). Bluetooth 5.2 (A2DP/AVRCP, SBC) not modelled. USB-C jack is charging input only. No bench measurements found. Rated data, single A-T source (en-eu)."
+}

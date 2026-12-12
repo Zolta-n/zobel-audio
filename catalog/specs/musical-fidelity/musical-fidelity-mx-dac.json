@@ -1,0 +1,261 @@
+{
+  "id": "musical-fidelity-mx-dac",
+  "name": "MX-DAC",
+  "category": "dac",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 45,
+          "maxOutputVrms": 3.78
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 111.2,
+      "thdPlusNPct": 0.0014,
+      "intrinsicJitterPs": 9,
+      "chipset": "TI PCM1795 (+ SRC4392 upsampling to 192 kHz)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.musicalfidelity.com/mx-dac: USB-B asynchronous, PCM up to 24/192 plus DSD64/DSD128; https://hifinews.com/node/131481 tested USB PCM and discusses DSD128",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: USB up to 192 kHz; https://hifinews.com/node/131481 measured USB at 48/96/192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-dac: USB up to 24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: DSD64 and DSD128 → 5.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.usbMode": {
+      "source": "https://www.musicalfidelity.com/mx-dac: 'asynchronous' USB; manual https://www.musicalfidelity.com/uploads/catalogerfiles/mx-dac/4_MX-DAC_manual_issue_1.pdf: 'an asynchronous PCM/DSD USB input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) 32–192 kHz, 16–24-bit stereo PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) up to 192 kHz; https://hifinews.com/node/131481 measured S/PDIF at 48/96/192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) 16–24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) 32–192 kHz, 16–24-bit stereo PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) up to 192 kHz; https://hifinews.com/node/131481 measured S/PDIF at 48/96/192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-dac: coax (2×) 16–24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) 32–192 kHz, 16–24-bit stereo PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) up to 192 kHz; https://hifinews.com/node/131481 measured S/PDIF at 48/96/192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) 16–24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) 32–192 kHz, 16–24-bit stereo PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) up to 192 kHz; https://hifinews.com/node/131481 measured S/PDIF at 48/96/192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-dac: Toslink (2×) 16–24-bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/131481: maximum output level/impedance 3.78 Vrms / 45 Ω (XLR) – text '3.8 V from a 45 Ω source impedance'. Maker publishes no output impedance (https://www.musicalfidelity.com/mx-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/node/131481: 3.78 Vrms (XLR, 0 dBFS); rated XLR 4 Vrms (https://www.musicalfidelity.com/mx-dac)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.musicalfidelity.com/mx-dac: RCA single-ended 2 Vrms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/131481: A-wtd S/N 111.2 dB (S/PDIF) / 111.1 dB (USB), used as DR/SNR proxy; maker body text claims −116 dB A-wtd (https://www.musicalfidelity.com/mx-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/131481: distortion 0.0014% at 1 kHz/0 dBFS (0.00025% at −30 dBFS; 0.012% at 20 kHz/0 dBFS). Rated PCM THD <0.002%, THD+N <0.003% (https://www.musicalfidelity.com/mx-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/131481: digital jitter 9 ps (LPCM and USB), measured at the analogue output",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.musicalfidelity.com/mx-dac: TI PCM1795 DAC with SRC4392 upsampling to 192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/131481",
+    "https://www.musicalfidelity.com/mx-dac",
+    "https://www.musicalfidelity.com/uploads/catalogerfiles/mx-dac/4_MX-DAC_manual_issue_1.pdf"
+  ],
+  "notes": "Compact DAC, no headphone output, no analogue inputs, no Bluetooth; external 5 V/2 A PSU; two filters (gradual/sharp). Ports (maker page/manual): inputs.0 USB-B async (PCM 24/192, DSD64/128), inputs.1–2 2× coax, inputs.3–4 2× Toslink (32–192 kHz, 16–24-bit). Outputs: outputs.0 XLR (4 V rated), outputs.1 RCA (2 V rated). Bench (HFN lab, PM, £499 at test): XLR 3.78 Vrms / 45 Ω, A-wtd S/N 111.2 dB, THD 0.0014% 1 kHz 0 dBFS (0.012% 20 kHz), jitter 9 ps, response +1.0 dB/75 kHz at 192 kHz (steep filter). FOR THE CHECKER: RCA output impedance not published or measured (null). Maker page lists both −3 dB 2 Hz–90 kHz and 2 Hz–40 kHz, and separation −110 vs −104 dB (inconsistent maker data, not stored)."
+}

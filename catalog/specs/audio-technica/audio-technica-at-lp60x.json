@@ -1,0 +1,91 @@
+{
+  "id": "audio-technica-at-lp60x",
+  "name": "AT-LP60X",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.15,
+          "gainDb": 36
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://audio-technica.com/en-gb/at-lp60x and https://audio-technica.com/en-ca/at-lp60x and https://www.zzounds.com/item--AUTATLP60X?siid=253722 and https://manualmachine.com/audiotechnica/atlp60x/7202982-users-manual: 'Integral Dual (Moving) Magnet phono cartridge with replaceable diamond stylus (ATN3600L)'; manual 'Cartridge type VM' (cartridge named AT3600L in parts list) – MM-type",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://audio-technica.com/en-gb/at-lp60x and https://audio-technica.com/en-ca/at-lp60x and https://www.zzounds.com/item--AUTATLP60X?siid=253722 and https://manualmachine.com/audiotechnica/atlp60x/7202982-users-manual: 'Pre-amp \"PHONO\": 2.5 mV nominal at 1 kHz, 5 cm/sec' – turntable-specific rating; stand-alone AT3600L is listed at 3.5-4.2 mV elsewhere, the turntable figure is kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://manuals.plus/asin/B01681SDF8: A-T AT3600L cartridge instruction manual 'Load impedance 47K ohm' – stand-alone cartridge document (copy on manuals.plus), not stated in the turntable specs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audio-technica.com/en-gb/at-lp60x and https://audio-technica.com/en-ca/at-lp60x and https://www.zzounds.com/item--AUTATLP60X?siid=253722 and https://manualmachine.com/audiotechnica/atlp60x/7202982-users-manual: 'Pre-amp \"LINE\": 150 mV nominal at 1 kHz, 5 cm/sec' – NOMINAL line-mode level at reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://audio-technica.com/en-gb/at-lp60x and https://audio-technica.com/en-ca/at-lp60x and https://www.zzounds.com/item--AUTATLP60X?siid=253722 and https://manualmachine.com/audiotechnica/atlp60x/7202982-users-manual: 'Phono pre-amp gain 36 dB nominal, RIAA equalized' – consistent with 20·log10(150/2.5) = 35.6 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audio-technica.com/en-gb/at-lp60x",
+    "https://audio-technica.com/en-ca/at-lp60x",
+    "https://www.zzounds.com/item--AUTATLP60X?siid=253722",
+    "https://manualmachine.com/audiotechnica/atlp60x/7202982-users-manual",
+    "https://manuals.plus/asin/B01681SDF8"
+  ],
+  "notes": "Fully automatic belt-drive turntable with integral dual-magnet (VM/MM) cartridge AT3600L, replaceable stylus ATN3600L(C). Switchable built-in phono preamp on one 3.5 mm stereo output jack (current A-T pages: detachable 3.5 mm-to-dual-RCA cable; connector modelled as trs – verify, some older manual copies describe RCA output terminals): outputs.0 = PHONO (2.5 mV nominal @1 kHz 5 cm/s), outputs.1 = LINE (same jack, 150 mV nominal, 36 dB RIAA gain; levels imply 35.6 dB). line maxOutputVrms is nominal reference-groove level, not clipping max (WARN expected). Not published by A-T for the turntable: cartridge DC resistance, recommended load capacitance, line-mode output impedance; 47 kΩ load taken from the stand-alone AT3600L instruction manual (verify). S/N >50 dB (DIN-B).  No bench measurements found. Rated data only."
+}

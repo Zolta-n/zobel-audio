@@ -1,0 +1,90 @@
+{
+  "id": "audio-technica-at-lp70x",
+  "name": "AT-LP70X",
+  "category": "turntable",
+  "manufacturer": "Audio-Technica",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 4.0,
+          "internalImpedanceOhm": 485,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.252,
+          "gainDb": 36
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf and https://audio-technica.com/en-ca/at-lp70X: 'equipped with an AT-VM95C Dual Moving Magnet Stereo Cartridge. The cartridge cannot be removed.' / 'Cartridge type VM' – MM-type; https://audio-technica.com/en-eu/at-vm95c",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf and https://audio-technica.com/en-ca/at-lp70X: 'PHONO: 4.0 mV nominal at 1 kHz, 5 cm/sec'; https://audio-technica.com/en-eu/at-vm95c: 'Output voltage 4.0 mV (@ 1 kHz, 5 cm/sec)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://audio-technica.com/en-eu/at-vm95c: 'DC resistance 485 Ω' (coil impedance 3.3 kΩ @1 kHz, 550 mH) – DC resistance stored as for other MM records; value is for the stand-alone AT-VM95C, the fixed cartridge on this turntable is named AT-VM95C by A-T",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf and https://audio-technica.com/en-ca/at-lp70X: 'Recommended load impedance 47,000 ohms'; https://audio-technica.com/en-eu/at-vm95c: '47,000 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of A-T AT-VM95C 'Recommended load capacitance 100-200 pF' (https://audio-technica.com/en-eu/at-vm95c) → (100+200)/2 = 150 pF",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf and https://audio-technica.com/en-ca/at-lp70X: 'LINE: 252 mV nominal at 1 kHz, 5 cm/sec' – NOMINAL line-mode level at reference groove velocity, not a clipping maximum",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf and https://audio-technica.com/en-ca/at-lp70X: 'Phono pre-amp gain 36 dB nominal, RIAA equalized' – consistent with 20·log10(252/4.0) = 36.0 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://docs.audio-technica.com/all/AT-LP70X-UM-EN.pdf",
+    "https://audio-technica.com/en-ca/at-lp70X",
+    "https://audio-technica.com/en-eu/at-vm95c"
+  ],
+  "notes": "Fully automatic belt-drive turntable, fixed (non-removable) AT-VM95C dual moving magnet cartridge, 0.6 mil bonded conical, replacement stylus AT-VMN95C. Switchable built-in phono preamp ('Pre-amplifier selector switch' PHONO/LINE) on one pair of RCA output terminals with detachable RCA cable: outputs.0 = PHONO (4.0 mV @1 kHz 5 cm/s), outputs.1 = LINE (same jacks, 252 mV nominal, 36 dB RIAA gain – levels and gain consistent). line maxOutputVrms is nominal reference-groove level, not clipping max (WARN expected). Cartridge DC resistance and 100-200 pF load (150 pF midpoint, derived) taken from A-T's stand-alone AT-VM95C page, since the turntable spec lists only type/output/47 kΩ – verify. Not published: line-mode output impedance. S/N >55 dB. W&F <0.25% WTD. No bench measurements found (What Hi-Fi / Digital Trends reviews have no lab data). Rated data only."
+}

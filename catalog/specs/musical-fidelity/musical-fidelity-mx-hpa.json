@@ -1,0 +1,197 @@
+{
+  "id": "musical-fidelity-mx-hpa",
+  "name": "MX-HPA",
+  "category": "headphone_amp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 4,
+          "maxVrms": 9.3,
+          "maxCurrentMa": 220,
+          "powerMw": [
+            {
+              "ohm": 25,
+              "mw": 1215
+            }
+          ],
+          "gainDb": 13.7
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 4,
+          "maxVrms": 9.3,
+          "maxCurrentMa": 220,
+          "powerMw": [
+            {
+              "ohm": 25,
+              "mw": 1215
+            }
+          ],
+          "gainDb": 13.7
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 19,
+          "maxCurrentMa": 474,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 1800
+            }
+          ],
+          "gainDb": 24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://musicalfidelity.com/mx-hpa: input impedance 50 kΩ (line inputs, one pair XLR + one pair RCA); manual https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf and https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXHPA/MFIMMXHPA_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived from rated figures (https://musicalfidelity.com/mx-hpa; https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf): max output 19 Vrms / 10^(24 dB HI gain/20) = 19/15.85 = 1.20 Vrms. HFN measured gain is ~10 dB lower (bal in → SE out, https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf); maker quotes 300 mV 'nominal' line input. XLR input assumed same gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://musicalfidelity.com/mx-hpa: input impedance 50 kΩ (line inputs, one pair XLR + one pair RCA); manual https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf and https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXHPA/MFIMMXHPA_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived from rated figures (https://musicalfidelity.com/mx-hpa; https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf): max output 19 Vrms / 10^(24 dB HI gain/20) = 19/15.85 = 1.20 Vrms. HFN measured gain is ~10 dB lower (bal in → SE out, https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf); maker quotes 300 mV 'nominal' line input. RCA input assumed same gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf (Hi-Fi News lab report reprint): output impedance ~3.5–4 Ω across 20 Hz–20 kHz, 6.35 mm output; upper value stored. Not published by maker (https://musicalfidelity.com/mx-hpa). Output 1 assumed identical",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: maximum output 9.3 Vrms at 1% THD into 47 kΩ (6.35 mm). Maker rates 19 Vrms max (balanced, 54 Vpp) (https://musicalfidelity.com/mx-hpa)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived from HFN measured 1215 mW into 25 Ω at 1% THD (https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf): I = √(1.215/25) = 0.2205 A ≈ 220 mA (V = 5.51 Vrms)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: 1215 mW into 25 Ω at 1% THD (6.35 mm output)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: gain measured +13.7 dB (HI) / +7.7 dB (LO), balanced XLR in → 6.35 mm out; notional +24/+18 dB (https://musicalfidelity.com/mx-hpa). HI stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf (Hi-Fi News lab report reprint): output impedance ~3.5–4 Ω across 20 Hz–20 kHz, 6.35 mm output; upper value stored. Not published by maker (https://musicalfidelity.com/mx-hpa). Output 2 assumed identical",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: maximum output 9.3 Vrms at 1% THD into 47 kΩ (6.35 mm). Maker rates 19 Vrms max (balanced, 54 Vpp) (https://musicalfidelity.com/mx-hpa)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived from HFN measured 1215 mW into 25 Ω at 1% THD (https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf): I = √(1.215/25) = 0.2205 A ≈ 220 mA (V = 5.51 Vrms)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: 1215 mW into 25 Ω at 1% THD (6.35 mm output)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf: gain measured +13.7 dB (HI) / +7.7 dB (LO), balanced XLR in → 6.35 mm out; notional +24/+18 dB (https://musicalfidelity.com/mx-hpa). HI stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://musicalfidelity.com/mx-hpa: maximum output voltage 19 Vrms 20 Hz–20 kHz at onset of clipping, 54 Vpp balanced (54/2√2 = 19.1 Vrms – consistent); manual https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf same. Not measured balanced by HFN",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from rated 1.8 W/ch into 8 Ω (https://musicalfidelity.com/mx-hpa; https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf): I = √(1.8/8) = 0.474 A = 474 mA. Output configuration of the 1.8 W rating not stated (assigned to balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://musicalfidelity.com/mx-hpa: 1.8 W per channel into 8 Ω (27 dBW), 10 W peak for one cycle; manual https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf and https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXHPA/MFIMMXHPA_Product Info Sheet.pdf same. Configuration (bal/SE) not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://musicalfidelity.com/mx-hpa: gain HI 24 dB (15×), LO 18 dB (8×) at max volume; https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf same. HFN measured 13.7/7.7 dB bal-in → SE-out (https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf); a balanced output would be ~6 dB higher (≈19.7 dB) – still below rated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://test11.avcomfort.ru/uploads/instructions/audio/108179/HFN_MF_MX-HPA_web.pdf",
+    "https://musicalfidelity.com/mx-hpa",
+    "https://img.audiomania.ru/data/musical_fidelity_mx-hpa.pdf",
+    "https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXHPA/MFIMMXHPA_Product Info Sheet.pdf"
+  ],
+  "notes": "Fully balanced class-A headphone amp, analogue only (no DAC, no pre-out/loop-out). Ports (manual issue 1.1): inputs.0 XLR, inputs.1 RCA (front bal/RCA toggle), 50 kΩ. Two front Neutrik combo sockets (Output 1/2) each taking a 6.35 mm jack or 3-pin XLR, auto-switching: outputs.0 6.35 mm on socket 1, outputs.1 6.35 mm on socket 2 (SE, can drive two headphones), outputs.2 balanced = pair of 3-pin XLR plugs across both sockets (connector 'xlr', not xlr4). Bench (Hi-Fi News lab report, reprint PDF hosted by a Russian retailer): SE 1215 mW/25 Ω at 1%, 9.3 Vrms max into 47 kΩ, Zout 3.5–4 Ω, gain +13.7/+7.7 dB (bal in → SE out), S/N 98.6 dB A re 0 dBV. Rated: 1.8 W/8 Ω, 19 Vrms (54 Vpp bal), gain 24/18 dB, S/N >120 dB A, THD+N <0.005% (site also says <0.003%). FOR THE CHECKER: balanced output not measured – Zout null, maxVrms/gain rated, current derived from 1.8 W/8 Ω (configuration unstated). Input sensitivity derived from rated 19 V / 24 dB (verify). Output 2 SE values copied from HFN's single 6.35 mm measurement. HFN original web page not located; maker manual URL on musicalfidelity.com refused (provenance) – audiomania.ru copy of manual issue 1.1 used."
+}
