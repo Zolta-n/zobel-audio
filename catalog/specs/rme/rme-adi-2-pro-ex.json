@@ -162,7 +162,7 @@
           "kind": "headphone_out",
           "outputImpedanceOhm": 0.2,
           "maxVrms": 19.5,
-          "maxCurrentMa": 411,
+          "maxCurrentMa": 260,
           "powerMw": [
             {
               "ohm": 16,
@@ -367,9 +367,10 @@
       "corroborated": true
     },
     "outputs.2.maxCurrentMa": {
-      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'maximum output current of around 260 mA per channel'. Conflicts with rated 2.1 W @ 16 Ω (√(2.1/16) = 362 mA) – conservative manual figure kept",
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'a maximum output current of around 260 mA per channel'; corroborated by §34.20 +15 dBu at 16 Ω (4.36 V/16 Ω = 272 mA). 2.1 W @ 16 Ω (362 mA) is a CEA-2006 burst figure – §33.2 footnote: continuous output at 16 Ω lower as the required current triggers Overload",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.powerMw": {
       "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Maximum output power @ 0.1% THD+N' 16 Ω 2.1 W, 32 Ω 1.9 W, 300 Ω 0.37 W per channel (footnoted *); https://rme-audio.de/converter/adi-2-pro-ex.html 1.9 W @ 32 Ω",
@@ -390,9 +391,10 @@
       "corroborated": true
     },
     "outputs.3.maxCurrentMa": {
-      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'maximum output current of around 260 mA per channel'. Conflicts with rated 2.1 W @ 16 Ω (√(2.1/16) = 362 mA) – conservative manual figure kept",
+      "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1: 'a maximum output current of around 260 mA per channel'; corroborated by §34.20 +15 dBu at 16 Ω (4.36 V/16 Ω = 272 mA). 2.1 W @ 16 Ω (362 mA) is a CEA-2006 burst figure – §33.2 footnote: continuous output at 16 Ω lower as the required current triggers Overload",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.3.powerMw": {
       "source": "https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2 Phones: 'Maximum output power @ 0.1% THD+N' 16 Ω 2.1 W, 32 Ω 1.9 W, 300 Ω 0.37 W per channel (footnoted *); https://rme-audio.de/converter/adi-2-pro-ex.html 1.9 W @ 32 Ω",
@@ -411,7 +413,7 @@
       "status": "filled"
     },
     "outputs.4.maxCurrentMa": {
-      "source": "derived from rated balanced 2.7 W @ 16 Ω (https://www.rme-audio.de/downloads/adi2proex_e.pdf §33.2): I = √(2.7/16) = 0.411 A = 411 mA (32 Ω 4.2 W → 362 mA)",
+      "source": "derived: per-channel output-stage limit 'around 260 mA per channel' (https://www.rme-audio.de/downloads/adi2proex_e.pdf ch. 8.1) applies to the bridged load (load current = each amp's current); 411 mA from 2.7 W @ 16 Ω is a CEA-2006 burst figure – §33.2 footnote: at 16 Ω and 32 Ω balanced continuous power is lower due to the required current",
       "confidence": "derived",
       "status": "verify"
     },
@@ -489,5 +491,5 @@
     "https://www.rme-audio.de/downloads/adi2proex_e.pdf",
     "https://rme-audio.de/converter/adi-2-pro-ex.html"
   ],
-  "notes": "2-ch AD/DA converter, DAC and Extreme Power headphone amp/preamp (manual 'User's Guide ADI-2 Pro EX v4.0'). Chips AK4493 DA / AK5574 AD per rme-audio.de. Ports: inputs.0/1 = the two combo XLR/TRS servo-balanced analogue inputs (AD side; 18 kΩ bal / 9 kΩ unbal; ref +24/+19/+13/+4 dBu @ 0 dBFS; AD SNR 122 dBA, THD+N −116 dB @ −1 dBFS); inputs.2 USB-C (UAC2, 2-ch up to 768 kHz, 8-ch mode ≤192 kHz, DSD256 DoP/Direct DSD); inputs.3–5 AES (XLR), SPDIF coax (RCA) via DB-9 breakout and TOSLINK (SPDIF/ADAT), ≤192 kHz. Outputs: outputs.0 XLR (200 Ω, max +24 dBu = 12.28 V at max ref level – stored; +4 dBu Hi-Fi setting = 1.23 V), outputs.1 rear TRS impedance-balanced (200 Ω bal / 100 Ω unbal, max +19 dBu = 6.90 V), outputs.2/3 front 6.3 mm PH 1/2 and PH 3/4 (0.1 Ω, Hi-Power +22 dBu/10 V, off +7 dBu), outputs.4 Balanced Phones mode = both front jacks combined via adapter (not a separate socket; 0.2 Ω, +28 dBu/19.5 V), outputs.5–7 digital outs (AES, coax, optical). All values rated (RME manual §33 + product page); no bench test of the EX found (ASR/Stereophile none; SoS/gearnews news only). Verify: manual text 260 mA phones current vs 2.1 W @ 16 Ω rating (362 mA); 300 Ω power ratings slightly above V²/R at +22/+28 dBu (footnoted). SPDIF/AES DoP not confirmed (PCM only stored); USB mode/jitter handling (SteadyClock) not modelled. Unreachable: rme-audio.de via curl (proxy), adi24proex_e.pdf."
+  "notes": "2-ch AD/DA converter, DAC and Extreme Power headphone amp/preamp (manual 'User's Guide ADI-2 Pro EX v4.0'). Chips AK4493 DA / AK5574 AD per rme-audio.de. Ports: inputs.0/1 = the two combo XLR/TRS servo-balanced analogue inputs (AD side; 18 kΩ bal / 9 kΩ unbal; ref +24/+19/+13/+4 dBu @ 0 dBFS; AD SNR 122 dBA, THD+N −116 dB @ −1 dBFS); inputs.2 USB-C (UAC2, 2-ch up to 768 kHz, 8-ch mode ≤192 kHz, DSD256 DoP/Direct DSD); inputs.3–5 AES (XLR), SPDIF coax (RCA) via DB-9 breakout and TOSLINK (SPDIF/ADAT), ≤192 kHz. Outputs: outputs.0 XLR (200 Ω, max +24 dBu = 12.28 V at max ref level – stored; +4 dBu Hi-Fi setting = 1.23 V), outputs.1 rear TRS impedance-balanced (200 Ω bal / 100 Ω unbal, max +19 dBu = 6.90 V), outputs.2/3 front 6.3 mm PH 1/2 and PH 3/4 (0.1 Ω, Hi-Power +22 dBu/10 V, off +7 dBu), outputs.4 Balanced Phones mode = both front jacks combined via adapter (not a separate socket; 0.2 Ω, +28 dBu/19.5 V), outputs.5–7 digital outs (AES, coax, optical). All values rated (RME manual §33 + product page); no bench test of the EX found (ASR/Stereophile none; SoS/gearnews news only). Checker (batch 68): §33 spec lines re-read verbatim from adi2proex_e.pdf (18/9 kΩ, +24…+4 dBu, 200 Ω, +19 dBu TRS, 0.1/0.2 Ω, +22 dBu/10 V, +28 dBu/19.5 V, 2.1/1.9/0.37 W and 2.7/4.2/1.4 W, SNR 120/123 dBA, THD+N −115 dB) – all confirmed. 260 mA settled: power ratings are CEA-2006 burst values (§33.2 footnote), §34.20 +15 dBu @ 16 Ω ≈ 272 mA continuous. Fix: balanced phones maxCurrentMa 411 → 260 mA (same per-channel limit; derived/verify). 300 Ω powers slightly above V²/R are burst figures (footnoted). SPDIF/AES DoP not confirmed (PCM only stored); USB mode/jitter handling (SteadyClock) not modelled. Unreachable: rme-audio.de via curl (proxy), adi24proex_e.pdf."
 }

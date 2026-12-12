@@ -69,9 +69,9 @@
       "corroborated": true
     },
     "outputs.1.gainDb": {
-      "source": "https://www.audio-technica.com/en-eu/at-lpw50bt: 'Phono Pre-Amp Gain 35 dB nominal, RIAA equalized' (also https://www.audio-technica.com/en-gb/at-lpw50bt); note 20·log10(200/4.0) = 34.0 dB from the published levels",
+      "source": "https://www.audio-technica.com/en-eu/at-lpw50bt: 'Phono Pre-Amp Gain 35 dB nominal, RIAA equalized' (also https://www.audio-technica.com/en-gb/at-lpw50bt); note 20·log10(200/4.0) = 34.0 dB from the published levels; checker 2026-12-12: 35 dB re-confirmed on A-T en-eu and en-gb pages – the 1 dB gap to 20·log10(200/4.0)=34.0 dB is A-T's own rounding (both figures labelled 'nominal'), rated value kept",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     }
   },
@@ -88,5 +88,5 @@
     "https://www.audio-technica.com/en-eu/at-vm95e",
     "https://online.flippingbook.com/view/420781538/51/"
   ],
-  "notes": "Manual belt-drive turntable (rosewood), carbon arm, factory AT-VM95E (black) VM/MM cartridge on AT-HS4 headshell. Switchable built-in phono preamp on one RCA pair: outputs.0 = PHONO (cartridge direct, 4.0 mV @1 kHz 5 cm/s), outputs.1 = LINE (same jacks, 200 mV nominal @1 kHz 5 cm/s, rated 35 dB RIAA gain). Conflict: published levels imply 20·log10(200/4.0) = 34.0 dB vs rated 35 dB – rated 35 dB stored, verify. line maxOutputVrms is the nominal reference-groove level, not a clipping max (validator WARN expected). Cartridge data from A-T AT-VM95E page and A-T 2025 cartridge catalogue: 47 kΩ, 100-200 pF (150 pF midpoint stored, derived), DC resistance 485 Ω, coil 3.3 kΩ/550 mH @1 kHz. Not published: line-mode output impedance. Bluetooth 5.2 transmitter (A2DP, SBC only) not modelled – no wireless port type. W&F <0.15% WRMS, S/N >60 dB. No bench measurements found (What Hi-Fi review has no lab data). Rated data only."
+  "notes": "Manual belt-drive turntable (rosewood), carbon arm, factory AT-VM95E (black) VM/MM cartridge on AT-HS4 headshell. Switchable built-in phono preamp on one RCA pair: outputs.0 = PHONO (cartridge direct, 4.0 mV @1 kHz 5 cm/s), outputs.1 = LINE (same jacks, 200 mV nominal @1 kHz 5 cm/s, rated 35 dB RIAA gain). Conflict: published levels imply 20·log10(200/4.0) = 34.0 dB vs rated 35 dB – rated 35 dB stored, verify. line maxOutputVrms is the nominal reference-groove level, not a clipping max (validator WARN expected). Cartridge data from A-T AT-VM95E page and A-T 2025 cartridge catalogue: 47 kΩ, 100-200 pF (150 pF midpoint stored, derived), DC resistance 485 Ω, coil 3.3 kΩ/550 mH @1 kHz. Not published: line-mode output impedance. Bluetooth 5.2 transmitter (A2DP, SBC only) not modelled – no wireless port type. W&F <0.15% WRMS, S/N >60 dB. No bench measurements found (What Hi-Fi review has no lab data). Rated data only. Checked 2026-12-12 (batch 69): cartridge type/4.0 mV/485 Ω/47 kΩ/100-200 pF re-confirmed on A-T AT-VM95E page + 2025 catalogue; phono 4.0 mV, line 200 mV, gain 35 dB re-confirmed on A-T en-eu and en-gb pages. 35 vs 34.0 dB gap is in A-T's own nominal figures – rated 35 dB kept, gain verify cleared. Capacitance 150 pF (midpoint convention) and nominal-not-max line level remain verify by policy."
 }
