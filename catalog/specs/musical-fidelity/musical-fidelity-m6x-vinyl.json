@@ -1,0 +1,274 @@
+{
+  "id": "musical-fidelity-m6x-vinyl",
+  "name": "M6x Vinyl",
+  "category": "preamp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1200,
+          "inputCapacitancePf": 470,
+          "gainDb": 60
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1200,
+          "inputCapacitancePf": 470,
+          "gainDb": 60
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 50,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1200,
+          "inputCapacitancePf": 470,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 10
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 20
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (RCA input 1, MM setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM input impedance 47 kΩ; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf 47 kΩ; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf '47KΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM capacitance 'selectable 50–400 pF' (steps not published); lowest setting stored – a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: rated MM sensitivity '5 mV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/5) = 40 dB to the RCA output at nominal (+6 dB gain switch off); XLR output +6 dB (1 V nominal)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (RCA input 1, MC setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC input impedance '25 Ω to 1.2 kΩ selectable' (steps not published; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf, https://upscaleaudio.com/products/musical-fidelity-m6x-vinyl-phonostage, https://www.stereonet.com/zh/reviews/musical-fidelity-m6x-vinyl-phono-stage-review same range) – top of range stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC capacitance '470 pF fixed'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "derived: rated MC sensitivity '500 µV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/0.5) = 60 dB to the RCA output (+6 dB gain switch off)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (RCA input 2, MM setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM input impedance 47 kΩ; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf 47 kΩ; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf '47KΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM capacitance 'selectable 50–400 pF' (steps not published); lowest setting stored – a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: rated MM sensitivity '5 mV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/5) = 40 dB to the RCA output at nominal (+6 dB gain switch off); XLR output +6 dB (1 V nominal)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (RCA input 2, MC setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC input impedance '25 Ω to 1.2 kΩ selectable' (steps not published; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf, https://upscaleaudio.com/products/musical-fidelity-m6x-vinyl-phonostage, https://www.stereonet.com/zh/reviews/musical-fidelity-m6x-vinyl-phono-stage-review same range) – top of range stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC capacitance '470 pF fixed'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "derived: rated MC sensitivity '500 µV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/0.5) = 60 dB to the RCA output (+6 dB gain switch off)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (XLR balanced input, MM setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM input impedance 47 kΩ; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf 47 kΩ; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf '47KΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MM capacitance 'selectable 50–400 pF' (steps not published); lowest setting stored – a setting choice",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: rated MM sensitivity '5 mV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/5) = 40 dB to the RCA output at nominal (+6 dB gain switch off); XLR output +6 dB (1 V nominal)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf: each of the three inputs individually set to MM or MC (XLR balanced input, MC setting); https://www.musicalfidelity.com/products/m6series/m6x-vinyl same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC input impedance '25 Ω to 1.2 kΩ selectable' (steps not published; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf, https://upscaleaudio.com/products/musical-fidelity-m6x-vinyl-phonostage, https://www.stereonet.com/zh/reviews/musical-fidelity-m6x-vinyl-phono-stage-review same range) – top of range stored as a setting choice",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: MC capacitance '470 pF fixed'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.gainDb": {
+      "source": "derived: rated MC sensitivity '500 µV in for 500 mV out (at 1 kHz)' (https://www.musicalfidelity.com/products/m6series/m6x-vinyl; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf) → 20·log10(500/0.5) = 60 dB to the RCA output (+6 dB gain switch off)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: RCA output '500 mV nom, 10 V max'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf same; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.musicalfidelity.com/products/m6series/m6x-vinyl: XLR balanced output '1 V nom, 20 V max'; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf same; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.musicalfidelity.com/products/m6series/m6x-vinyl",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Product Info Sheet.pdf",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_User Guide.pdf",
+    "https://upscaleaudio.com/products/musical-fidelity-m6x-vinyl-phonostage",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM6XVINYL/MFIGM6XVINYL_Hi-Fi Choice Review.pdf",
+    "https://www.stereonet.com/zh/reviews/musical-fidelity-m6x-vinyl-phono-stage-review"
+  ],
+  "notes": "Discrete MM/MC phono stage, 3 cartridge inputs (2× RCA single-ended, 1× XLR balanced), each individually switchable MM/MC with its own stored loading; RCA and XLR outputs usable simultaneously; ground-lift switch; RIAA or RIAA/IEC selectable; +6 dB gain button. Ports: inputs.0/1 RCA-1 MM/MC, inputs.2/3 RCA-2 MM/MC, inputs.4/5 XLR MM/MC; outputs.0 RCA, outputs.1 XLR. Rated only – no bench test found (HFN lab report exists for M8x Vinyl/Nu-Vista Vinyl, not M6x Vinyl; Hi-Fi Choice and StereoNET reviews have no measurements; audio.com.pl test PDF blocked). Rated: MM 5 mV/500 mV (40 dB), 47 kΩ, 50–400 pF, THD <0.005%, overload margin 26 dB, S/N >101 dB; MC 0.5 mV/500 mV (60 dB), 25 Ω–1.2 kΩ, 470 pF, THD <0.02%, overload 26 dB, S/N >90 dB; RCA out 0.5 V nom/10 V max, XLR out 1 V nom/20 V max. gainDb DERIVED from the sensitivity pairs and refers to the RCA output with +6 dB off (XLR output and +6 dB setting give 6 dB more). Setting choices (verify): MM capacitance 50 pF (lowest of 50–400 pF), MC load 1.2 kΩ (top of 25 Ω–1.2 kΩ; individual steps not published). MISSING: output impedance of both outputs not published. User guide wording is slightly inconsistent (intro: 'one balanced input and output as well as two single-ended inputs'; rear-panel list just says RCA L/R + XLR L/R) – port count follows the intro and MF page ('three cartridge inputs: one balanced, two single-ended').",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "id": "musical-fidelity-m8x-dac",
+  "name": "M8x DAC",
+  "category": "dac",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 96,
+          "maxOutputVrms": 4.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 10.95,
+          "maxCurrentMa": 698,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 3900
+            },
+            {
+              "ohm": 32,
+              "mw": 3200
+            },
+            {
+              "ohm": 300,
+              "mw": 400
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 101.4,
+      "thdPlusNPct": 0.00014,
+      "intrinsicJitterPs": 8,
+      "chipset": "2× ESS ES9038Q2M (dual differential, dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: USB 'up to 768kHz' PCM, 'DSD256 via DoP and native DSD512'; https://www.musicalfidelity.com/products/m8series/m8x-dac and https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: 'USB PCM sample rates: up to 768kHz'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk//wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_HiFi%20News%20Review.pdf: HFN caption gives USB-B as '768kHz/24-bit and DSD512'. Maker info sheet/page give no USB bit depth (only S/PDIF/AES 'up to 24bit'); DAC chips are 32-bit and US retailers market it as '32-bit' – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: native DSD512 → 22.6 MHz (DSD256 via DoP); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: '1x Asynchronous USB'; https://www.musicalfidelity.com/products/m8series/m8x-dac: asynchronous, USB Audio Class 2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) 'up to 24bit/192kHz PCM, MQA 384kHz, DoP DSD64'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 192 kHz PCM (MQA to 384 kHz not stored); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 24-bit; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) DoP DSD64 → 2.8 MHz; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) 'up to 24bit/192kHz PCM, MQA 384kHz, DoP DSD64'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 192 kHz PCM (MQA to 384 kHz not stored); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 24-bit; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) DoP DSD64 → 2.8 MHz; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) 'up to 24bit/192kHz PCM, MQA 384kHz, DoP DSD64'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 192 kHz PCM (MQA to 384 kHz not stored); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) up to 24-bit; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Optical (3×) DoP DSD64 → 2.8 MHz; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Coaxial (1×) 'up to 24bit/192kHz PCM, MQA 384kHz, DoP DSD64'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Coaxial (1×) up to 192 kHz PCM (MQA to 384 kHz not stored); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Coaxial (1×) up to 24-bit; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: Coaxial (1×) DoP DSD64 → 2.8 MHz; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: AES/EBU (1×) 'up to 24bit/192kHz PCM, MQA 384kHz, DoP DSD64'; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: AES/EBU (1×) up to 192 kHz PCM (MQA to 384 kHz not stored); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: AES/EBU (1×) up to 24-bit; https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: AES/EBU (1×) DoP DSD64 → 2.8 MHz; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/134874: max output level/impedance 4.1 Vrms / 95–96 Ω, measured at the XLR output (upper value stored); https://www.henleyaudio.co.uk//wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_HiFi%20News%20Review.pdf same ('source impedance 96 ohm'). Rated DAC output impedance <100 Ω (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/node/134874: 4.1 Vrms (XLR, 0 dBFS); rated XLR 4 V RMS at 0 dBFS (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf; https://www.musicalfidelity.com/products/m8series/m8x-dac)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: DAC 'Output impedance: < 100 ohms' (upper bound; spec line not assigned to RCA or XLR); https://www.musicalfidelity.com/products/m8series/m8x-dac; https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac. RCA not measured by HFN",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: 'Output, digital 0dB level: RCA 2V RMS'; https://www.musicalfidelity.com/products/m8series/m8x-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: headphone 'Output impedance: < 5 ohms' (upper bound, not split per output); https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: headphone 'Output impedance: < 5 ohms' (upper bound, not split per output); https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived from rated balanced 400 mW / 300 Ω (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf; https://www.musicalfidelity.com/products/m8series/m8x-dac): V = √(0.4×300) = 10.95 Vrms – lower bound for the open-circuit maximum (no max voltage published)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived from rated balanced 3.9 W / 8 Ω (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf; https://www.musicalfidelity.com/products/m8series/m8x-dac): I = √(3.9/8) = 0.698 A = 698 mA (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: 'Power (balanced output): 3.9W / 8 ohms; 3.2W / 32 ohms; 400mW / 300 ohms'; https://www.musicalfidelity.com/products/m8series/m8x-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/134874: A-wtd S/N 101.4 dB (used as DR/SNR proxy; https://hifinews.com/node/134873 text 101.5 dB). Rated SNR >100 dB A-wt at 1 kHz/0 dBFS (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/134874: distortion 0.00014% at 1 kHz/0 dBFS (0.00035% at −30 dBFS; 20 kHz 0.00055%). Rated THD+N <0.001% at 1 kHz/0 dBFS (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/134874: digital jitter <5 / 6 / 8 ps at 48 / 96 / 192 kHz – worst (192 kHz) value stored; https://www.henleyaudio.co.uk//wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_HiFi%20News%20Review.pdf '<8 psec at all sample rates'. Rated '<100 femtoseconds p-p' (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf) – clock-spec, not comparable",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf: 2× ES9038Q2M (dual mono) with 8 digital filters; https://hifinews.com/node/134873: 'a pair of ES9038Q2M DACs operating in differential mode'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/134874",
+    "https://www.henleyaudio.co.uk//wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_HiFi%20News%20Review.pdf",
+    "https://hifinews.com/node/134873",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM8XDAC/MFIMM8XDAC_Product Info Sheet.pdf",
+    "https://www.musicalfidelity.com/products/m8series/m8x-dac",
+    "https://upscaleaudio.com/products/musical-fidelity-m8x-32-bit-dual-mono-dac",
+    "https://www.whathifi.com/hi-fi/dacs/music-fidelitys-high-end-m8x-dac-wants-to-transform-digital-signals-into-breathtaking-analogue-sound"
+  ],
+  "notes": "Dual-mono DAC/headphone amp with MQA (USB and S/PDIF), 8 PCM filters, switchable upsampling/oversampling bypass, fixed/variable outputs (variable mode via button; reverts to fixed after power loss). No analogue inputs, no streaming. Ports (Henley/MF info sheet): inputs.0 USB-B async UAC2 (768 kHz PCM, DSD512 native / DSD256 DoP), inputs.1–3 3× Toslink, inputs.4 coax, inputs.5 AES/EBU (all 24/192 PCM, MQA 384 kHz, DoP DSD64), inputs.6 HDMI-type I2S 'CD input' for the M8 CD transport (with 16.9344 MHz MCLK out) – formats/rates not published (null). Outputs: outputs.0 XLR (4 V rated), outputs.1 RCA (2 V rated), outputs.2 front 6.35 mm headphone, outputs.3 4-pin XLR balanced headphone (3.9 W/8 Ω, 3.2 W/32 Ω, 400 mW/300 Ω; HP THD <0.005% at −6 dBFS, S/N >96 dB A). Bench (HFN lab, PM, XLR output): 4.1 Vrms / 95–96 Ω (rated <100 Ω), A-wtd S/N 101.4 dB (rated >100), THD 0.00014% 1 kHz 0 dBFS (rated THD+N <0.001%), jitter <5–8 ps, response −0.6 dB/45 kHz, −13 dB/90 kHz; HFN notes the oversampling-bypass mode clips with 0 dBFS inputs. Maker also rates channel separation >114 dB/10 kHz, FR −0.1 dB 10 Hz–20 kHz, 70 W max consumption (HFN measured 19 W). FOR THE CHECKER: (1) USB bit depth 24 comes only from the HFN caption – maker silent, verify; (2) unbalanced 6.35 mm headphone: maker only says '2000 mW with unbalanced headphones' with no load → maxVrms/maxCurrent null; (3) HP Zout <5 Ω applied to both HP outputs; RCA Zout is the shared '<100 Ω' upper bound; (4) S/PDIF galvanic isolation/jitter handling: HFN mentions an Altera-based reclocker, not stored. HFN lab report read via node/134874 and the Henley PDF reprint."
+}

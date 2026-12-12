@@ -1,0 +1,151 @@
+{
+  "id": "musical-fidelity-m6s-prx",
+  "name": "M6s PRX",
+  "category": "power_amp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 230
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.038,
+          "gainDb": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRX_Manual.pdf: 'Input impedance 50k ohms' (single figure for all inputs) (RCA input A)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRX_Manual.pdf: 'Input impedance 50k ohms' (single figure for all inputs) (RCA input B)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRX_Manual.pdf: 'Input impedance 50k ohms' (single figure for all inputs – applied to XLR, verify) (XLR input)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: rated 230 W/ch (24 dBW) – https://musicalfidelity.com/products/m6series/m6sprx; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM6SPRX/MFIMM6SPRX_Product Info Sheet.pdf; https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRX_Manual.pdf (43 Vrms rated output voltage → 43²/8 = 231 W, consistent). 4 Ω: ~300 W measured by stereoplay 10/2019 (Roland Kraft), as quoted by https://www.hifi-regler.de/tests/musical_fidelity_m6sprx.php ('ca. 300 W an 4 Ohm') – second-hand quote of a bench figure, no 4 Ω rating published (verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 210 (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM6SPRX/MFIMM6SPRX_Product Info Sheet.pdf) → 8 / 210 = 0.038 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://musicalfidelity.com/products/m6series/m6sprx",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMM6SPRX/MFIMM6SPRX_Product Info Sheet.pdf",
+    "https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRX_Manual.pdf",
+    "https://www.hifi-regler.de/tests/musical_fidelity_m6sprx.php"
+  ],
+  "notes": "Class-AB stereo power amp (M6s series). Ports (MF page, Henley sheet, manual Issue 1 19 Sep 2018): inputs.0–1 RCA line (Input A/B), inputs.2 XLR line; outputs.0 speakers (2 pairs of 4 mm binding posts per channel, one port), outputs.1 RCA LOOP OUT (passes the input signal on to a second amp – passive/buffered not stated; null). Rated: 230 W/ch 8 Ω (24 dBW), 43 Vrms output voltage, 140 A p-p, DF 210, THD <0.007% 20 Hz–20 kHz, S/N >120 dB A (re full power), 10 Hz–100 kHz +0/–0.1 dB (Henley) / –1 dB (MF), Zin 50 kΩ. No input sensitivity or gain published and no full bench report found, so gainDb / inputSensitivityVrms are null; no 4 Ω or 2 Ω rating and no minimum load stated (ratedMinImpedanceOhm null). FOR THE CHECKER: (1) 4 Ω 300 W is stereoplay's measured figure relayed by the German retailer hifi-regler (original magazine not online) – keep or drop; (2) Zin 50 kΩ is one figure for all inputs, XLR verify; (3) manual PDF text is mirrored/garbled – values decoded (230 W, 50 kΩ, 43 V). Henley product page not fetchable (proxy)."
+}

@@ -1,0 +1,202 @@
+{
+  "id": "musical-fidelity-m6si500",
+  "name": "M6si500",
+  "category": "integrated",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 38000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 38000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 38000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 38000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.032,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf: line input impedance 38 kΩ (CD; one figure for all line inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf: line input impedance 38 kΩ (TUNER; one figure for all line inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf: line input impedance 38 kΩ (AUX/HT; one figure for all line inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf: line input impedance 38 kΩ (TAPE; one figure for all line inputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf: '500 Watts per channel into 8 Ohms (27dBW)'; https://www.musicalfidelity.com/products/m6series/m6500i same; https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/5_MF_M6si500_Productinfo.pdf same; https://www.audioadvisor.com/prnt-mfm6si500-blk same. No 4/2 Ω rating in MF documents (https://soundstagehifi.com/index.php/equipment-reviews/443-musical-fidelity-m6-500i-integrated-amplifier quotes 850 W/4 Ω for the predecessor-named M6 500i – not stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '>250' (https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf) → 8/250 = 0.032 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/4_M6si500_manual.pdf",
+    "https://www.musicalfidelity.com/products/m6series/m6500i",
+    "https://www.musicalfidelity.com/uploads/catalogerfiles/m6500i/5_MF_M6si500_Productinfo.pdf",
+    "https://www.audioadvisor.com/prnt-mfm6si500-blk",
+    "https://soundstagehifi.com/index.php/equipment-reviews/443-musical-fidelity-m6-500i-integrated-amplifier"
+  ],
+  "notes": "Dual-mono class-AB 500 W integrated, line-only (no phono, no DAC, no headphone output). Ports per manual: inputs.0–3 RCA CD, TUNER, AUX/HT (HT bypass switch), TAPE; inputs.4 XLR balanced. Outputs: speakers (2 pairs binding posts per channel, one port), outputs.1 RCA fixed line/TAPE out, outputs.2 RCA PRE OUT (variable). MF product page spec list says '4 x line level RCA' only, but its own text, the manual, product info sheet and Audio Advisor all list 1× XLR. Rated only – no bench test found (SoundStage! Hi-Fi review of the M6 500i has no NRC measurements). Rated: 500 W/8 Ω (27 dBW), 64 Vrms at clipping (179 V p-p), 100 A peak, DF >250, 6 output pairs/ch, line Zin 38 kΩ, THD <0.01%, S/N >100 dB A. Model appears to be the renamed M6 500i (MF URL /m6500i); SoundStage! quotes 850 W/4 Ω for the M6 500i – not stored. MISSING: 4 Ω/2 Ω power and minimum load (ratedMinImpedanceOhm null); line input sensitivity / gain; XLR Zin (only one 38 kΩ figure, applied to RCA); fixed/pre-out Zout and level. Zout 0.032 Ω is an upper bound from DF >250.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

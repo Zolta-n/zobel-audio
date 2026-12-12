@@ -1,0 +1,150 @@
+{
+  "id": "musical-fidelity-m8s-500s",
+  "name": "M8s-500s",
+  "category": "power_amp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.024,
+          "gainDb": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf: line input 'Input impedance 50 kΩ' (single figure); https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf: 'Eingangsimpedanz: 50 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf: line input 'Input impedance 50 kΩ' (single figure – applied to XLR, verify); https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf: 'Eingangsimpedanz: 50 kOhm'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://musicalfidelity.com/products/m8series/m8-500s: '500 Watts per channel into 8 Ohms (27 dBW)'; https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_Product Info Sheet.pdf same; https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf: 500 W/8 Ω, 63.4 Vrms at clipping onset (63.4²/8 = 502 W, consistent). 4 Ω only 'almost doubles' (no figure) – not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor >330 (https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf; https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf '> 330') → 8 / 330 = 0.024 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://musicalfidelity.com/products/m8series/m8-500s",
+    "https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_Product Info Sheet.pdf",
+    "https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf",
+    "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf"
+  ],
+  "notes": "Dual-mono class-AB stereo power amp, 6 output pairs/ch. Ports (MF page, Henley sheet, user guide): inputs.0 RCA, inputs.1 XLR; outputs.0 speakers (two sets of 4 mm binding posts per channel, one port), outputs.1 XLR loop out, outputs.2 RCA loop out (loop-throughs, no specs – null). Rated: 500 W/ch 8 Ω (27 dBW), 63.4 Vrms (179 V p-p) at clipping onset, 200 A p-p, DF >330, THD+N <0.007% typ 20 Hz–20 kHz, S/N >120 dB A, 10 Hz–80 kHz +0/–1 dB, Zin 50 kΩ; idle 150 W, max 2000 W. 4 Ω power only described as 'almost doubles' (MF/Henley; Polish dealer copy 'blisko 1000 W przy 4 ohmach') – not stored. No input sensitivity/gain, no minimum load rating published → gainDb, inputSensitivityVrms, ratedMinImpedanceOhm null. No bench data reachable: Audio.com.pl lab test 3107 (M8sPRE + M8s-500s) is robots-blocked; no HFN/Stereophile report found. FOR THE CHECKER: Zout is the DF-derived upper bound; Zin 50 kΩ one figure applied to XLR (verify); user guide trigger-in spec says ±4.5 vs ±4 V in two places (irrelevant to engine)."
+}

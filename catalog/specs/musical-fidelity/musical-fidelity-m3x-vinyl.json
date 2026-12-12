@@ -1,0 +1,99 @@
+{
+  "id": "musical-fidelity-m3x-vinyl",
+  "name": "M3x Vinyl",
+  "category": "preamp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 40.1
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 60.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 97,
+          "maxOutputVrms": 10.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.musicalfidelity.com/products/m3series/m3x-vinyl: one RCA input pair, MM/MC selectable (front touch switch) – modelled as MM and MC ports on one socket; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/products/m3series/m3x-vinyl: MM '47KΩ' (capacitance 50–400 pF selectable, not stored); https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf HFN lab table: MM 47 kΩ, 50/100/200/300/350/400 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf (HFN lab report): MM gain +40.1 dB default, +46.0 dB with +6 dB boost – default stored. Rated '40 or 46dB with +6dB function' (https://www.musicalfidelity.com/products/m3series/m3x-vinyl)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.musicalfidelity.com/products/m3series/m3x-vinyl: same RCA input in MC mode; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf (HFN lab table): MC loading 25, 50, 100, 400, 800 Ω, 1 kΩ (six settings) – top setting stored; maker says '25Ω to 1,2KΩ selectable' (https://www.musicalfidelity.com/products/m3series/m3x-vinyl) – 1 kΩ vs 1.2 kΩ top value disagrees",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf (HFN lab report): MC gain +60.0 dB default, +65.9 dB with +6 dB boost – default stored. Rated '60 or 66dB with +6dB function' (https://www.musicalfidelity.com/products/m3series/m3x-vinyl)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf (HFN lab report): output impedance 97 Ω at 1 kHz rising to 2.325 kΩ at 20 Hz (coupling-capacitor rise) – 1 kHz value stored; not published by maker",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf (HFN lab report): max output 10.8 V re 1% THD; rated '500mV nom 10V max' (https://www.musicalfidelity.com/products/m3series/m3x-vinyl)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGM3XVINYL/MFIGM3XVINYL_Hi-Fi News Review.pdf",
+    "https://hifinews.com/node/131928",
+    "https://www.musicalfidelity.com/products/m3series/m3x-vinyl"
+  ],
+  "notes": "MM/MC phono stage, RCA only (no XLR): one RCA input pair (inputs.0 MM mode / inputs.1 MC mode on the same socket), one RCA output (500 mV nom / 10 V max). Front touch switches for MM/MC, loading, IEC subsonic filter and +6 dB gain boost. Rated (MF page): gain MM 40/46 dB, MC 60/66 dB; sensitivity 5 mV (MM) / 500 µV (MC) for 500 mV out; MM 47 kΩ, 50–400 pF; MC 25 Ω–1.2 kΩ; S/N 95 dB MM / 80 dB MC; THD+N <0.028% MM / <0.28% MC; RIAA ±0.2 dB MM / ±0.3 dB MC. Bench (HFN lab, May 2021, £1200 at test): gain MM 40.1/46.0 dB, MC 60.0/65.9 dB; overload 111/57 mV MM, 11.5/5.7 mV MC; max out 10.8 V; Zout 97 Ω (1 kHz) to 2.325 kΩ (20 Hz); S/N 92.9 dB MM / 73.0 dB MC (A-wtd re 0 dBV); THD 0.00028–0.025%; RIAA ±0.2 dB 20 Hz–100 kHz; 5 W. FOR THE CHECKER: (1) output impedance stored at the 1 kHz value 97 Ω – it rises to 2.3 kΩ at 20 Hz, so bass loss into low-Zin inputs is possible; (2) MC Zin stored as top setting 1 kΩ (HFN list) vs maker '1.2 kΩ'; (3) MM capacitance selectable, not stored; MC capacitance not published. HFN review page read via Henley PDF reprint (lab figures) – hifinews.com/node/131928 cited for the review itself."
+}

@@ -1,0 +1,150 @@
+{
+  "id": "musical-fidelity-m8s-700m",
+  "name": "M8s-700m",
+  "category": "power_amp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 700
+            },
+            {
+              "ohm": 4,
+              "watts": 1300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.038,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m8-700m/4_M8s700m_manual.pdf: line input 'Input impedance 50k Ohms' (single figure, not split RCA/XLR); https://henleyaudio.co.uk/brands/musical-fidelity/products/m8s-700m-amplifiers: 'Input Impedance (Unbalanced Input): 50000 Ω'; https://www.hifiverse.io/components/amplifiers/power-amps-mono/m8s-700m: 'input impedance is 50 kohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/uploads/catalogerfiles/m8-700m/4_M8s700m_manual.pdf: line input 'Input impedance 50k Ohms' – one figure for the line inputs, applied to the XLR input too (no separate balanced figure published; https://henleyaudio.co.uk/brands/musical-fidelity/products/m8s-700m-amplifiers lists it for the unbalanced input only)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: https://www.musicalfidelity.com/uploads/catalogerfiles/m8-700m/4_M8s700m_manual.pdf '700 Watts per channel into 8 Ohms (28 dBW)' (= per unit, mono); https://www.henleyaudio.co.uk/Media/downloads/products/MFIMM8S700M/MFIMM8S700M_Product Info Sheet.pdf, https://www.musicalfidelity.com/products/m8series/m8-700m, https://upscaleaudio.com/products/musical-fidelity-m8-700m-monoblock-power-amplifier-each same. 4 Ω: maker description text only – https://www.henleyaudio.co.uk/Media/downloads/products/MFIMM8S700M/MFIMM8S700M_Product Info Sheet.pdf 'just on 1300 watts into 4 ohms', https://www.musicalfidelity.com/products/m8series/m8-700m and https://upscaleaudio.com/products/musical-fidelity-m8-700m-monoblock-power-amplifier-each 'about 1300 watts into 4 ohms' (not in the formal spec table)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker gives a power figure for: ~1300 W into 4 Ω (https://www.henleyaudio.co.uk/Media/downloads/products/MFIMM8S700M/MFIMM8S700M_Product Info Sheet.pdf; https://www.musicalfidelity.com/products/m8series/m8-700m). No 2 Ω rating or minimum-load statement published",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / damping factor 210 (https://www.musicalfidelity.com/uploads/catalogerfiles/m8-700m/4_M8s700m_manual.pdf 'Damping factor 210'; https://henleyaudio.co.uk/brands/musical-fidelity/products/m8s-700m-amplifiers 'Damping Factor: 210') = 0.038 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.musicalfidelity.com/uploads/catalogerfiles/m8-700m/4_M8s700m_manual.pdf",
+    "https://henleyaudio.co.uk/brands/musical-fidelity/products/m8s-700m-amplifiers",
+    "https://www.henleyaudio.co.uk/Media/downloads/products/MFIMM8S700M/MFIMM8S700M_Product Info Sheet.pdf",
+    "https://www.musicalfidelity.com/products/m8series/m8-700m",
+    "https://upscaleaudio.com/products/musical-fidelity-m8-700m-monoblock-power-amplifier-each",
+    "https://www.theabsolutesound.com/articles/musical-fidelity-m8-preamplifier-and-m8700m-amplifier/",
+    "https://www.grobi.tv/media/pdf/d6/2f/53/MUSICAL-FIDELITY-M8s700m-Test-Fairaudio-12-2013.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-mono/m8s-700m"
+  ],
+  "notes": "Mono block: one channel per unit (internally bridged, 'bridged mono configuration' per manual / TAS); record is per unit – a stereo system needs two, price £3,599 is per unit. Maker's '700 W per channel' = per unit. Ports (manual connections list; Fairaudio 'je 1 x Cinch- und XLR-Input, je 1 x Cinch- und XLR-Loop-Out'): inputs.0 RCA, inputs.1 XLR; outputs.0 speaker (2 pairs of binding posts, one port), outputs.1 RCA and outputs.2 XLR line LOOP-THROUGH outputs (Henley: 'Fixed Analogue Output(s): 1 x RCA + 1 x XLR') – no Zout/level published (null); MF page/info sheet list '2x RCA' inputs, which appears to count the RCA loop socket. Trigger in/out not modelled. Rated: 700 W/8 Ω (28 dBW), ~1300 W/4 Ω (text only), 78 Vrms onset of clipping 20 Hz–20 kHz (√(700×8)=74.8 V, consistent), 220 V p-p, 350 A p-p, DF 210, 10 output pairs, Zin 50 kΩ, THD+N <0.005% 20 Hz–20 kHz, S/N >120 dB A, FR +0/−1 dB 10 Hz–80 kHz. No bench measurements found (HFN reviewed the predecessor-named 'M8700m' in 2013 but that page returned client_error; Fairaudio 12/2013 and TAS give no measurements). FOR THE CHECKER: gainDb and input sensitivity not published anywhere found (null); 4 Ω power is marketing text ('about'/'just on'); XLR Zin assumed equal to the single 50 kΩ figure."
+}
