@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-12 08:47 (Asia/Shanghai) – batch 66, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (acoustic-energy-ae1202, ae1092, ae3092, ae3202, ae5002, ae5092, ae5202, ae1-40th-anniversary, ae2-40th-anniversary, corinium; leak-stereo-130, stereo-230, cdt, trustream, sandwich-100); needs_review: 0. Measured: HFN AE1 40th (83.7 dB/2.83 V vs rated 87, min Z 5.14 Ω), HFN AE2 40th (87.9 dB, min Z 3.71 Ω); Stereophile + HFN Stereo 230; HFN TruStream; Alpha Audio Stereo 130 power only; rest rated. Acoustic Energy queue done; Leak continues at leak-sandwich-150 (654 todo rows left).
+- For the checker / owner: AE sensitivity reference mostly unstated – AE109²/AE309² converted from 1 W at 6 Ω (90.3, verify), AE320²/AE520² stored 92 as published (93.3 if per 1 W), Corinium brochure 92 dB/2.83 V vs HFC 92 dB/1 W/4 Ω (=95.0); AE500² page has a second table (6 Ω/86 dB, AE300² copy-paste) – flyer 8 Ω/87 dB used; min Z null on all AE gen-2 models. Stereo 230 Zout 0.015 Ω (HFN, terminals) vs Stereophile 0.11–0.14 Ω incl. cable; Stereo 130 power measured at <0.2% THD (not clip) and HP V/I derived from Headfonia mW only; TruStream HFN THD not THD+N; CDT bit depth 16 derived; Sandwich 100 power estimated_typical.
+- Checked: 15 (batch-64 Grado SR80/SR325/RS1/GS1000/GS3000, Signature S150/S350/S550/S750/S950/HP100 SE, Eversolo Play/AMP-F2/DMP-A8; batch-65 eversolo-dmp-a6-gen-2): 14 checked, 1 needs_review (AMP-F2 0.8 Ω min load stereo vs BTL unstated). Fix: DMP-A6 Gen 2 max out 5.2/2.6 → 5.0/2.5 V, THD+N 0.000092 % (Eversolo manual v1.0 vs retailers); A6 Gen 2 coax/optical = 1 each confirmed. S750 115 dB/mW settled (Audio Advisor 99.8 = old X-series block). Grado Hemp needs_review confirmed correct (no SPL line on its page). Play/DMP-A8 measured-low Zin verify flags cleared. Remaining unchecked: batches 65 (rest)/66.
+- Owner ideas: eversolo.com/files manuals and shop.eversolo.com work as maker sources when product pages lack specs; measured vs rated powerW still open (Play SS! 72 W at 0.1% kept rated; Stereo 130 Alpha Audio 44 W stored measured); earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). hifinews.com /content/ URLs (node/ copies used), acoustic-energy-corinium.co.uk, leakaudio.com, HFN Corinium boxout, HFN Play/DMP-A8 pages unreachable.
+- Validator: 0 errors, 250 warnings (970 files; no new warnings).
+
 ## 2026-12-12 04:46 (Asia/Shanghai) – batch 65, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (eversolo-dmp-a6-gen-2, dmp-a6-master-gen-2, dmp-a8-gen-2, dmp-a8-master-gen-2, dmp-a10, t8, t10, dac-z10, dac-r8, amp-f8, amp-f10, play-cd, se100; acoustic-energy-ae300-mk2, ae1002); needs_review: 0. Measured: Stereophile DMP-A6 Master Gen 2 (out level, Zout), AMP-F10 (gain, Zout, clip power, Zin), Play CD Edition (gain, Zin, Zout, clip); HFN DAC-Z10 (XLR level/Zout, S/N); Alpha Audio DMP-A10 DR; rest rated. Eversolo queue done; Acoustic Energy continues at acoustic-energy-ae1202 (669 todo rows left).
