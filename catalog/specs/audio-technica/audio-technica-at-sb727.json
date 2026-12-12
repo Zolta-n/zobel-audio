@@ -23,12 +23,14 @@
     "outputs.0.maxOutputVrms": {
       "source": "https://audio-technica.com/en-eu/at-sb727: 'Output level 150 mV nominal at 1 kHz, 5 cm/sec (No phono-output)' – NOMINAL level at reference groove velocity, not a clipping maximum",
       "confidence": "rated",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.0.gainDb": {
       "source": "https://audio-technica.com/en-eu/at-sb727: 'Phono pre-amp gain 36 dB nominal, RIAA equalised' (fixed internal preamp, VM cartridge)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
@@ -39,7 +41,8 @@
     }
   ],
   "sources": [
-    "https://audio-technica.com/en-eu/at-sb727"
+    "https://audio-technica.com/en-eu/at-sb727",
+    "https://www.americanmusical.com/p/audio-technica-at-sb727-portable-turntable"
   ],
-  "notes": "Portable battery belt-drive turntable (3.6 V Li-ion, ~12 h), VM-type cartridge with replaceable stylus ATN3600LC. Built-in fixed phono preamp; line output ONLY ('No phono-output'), so no phono_out port – cartridge data not exposed to the system. outputs.0 = 3.5 mm stereo line jack (3.5 mm-to-RCA cable included), 150 mV nominal, 36 dB RIAA gain. line maxOutputVrms is nominal reference-groove level, not clipping max (WARN expected). Not published: line output impedance. S/N >50 dB (DIN-B). Bluetooth 5.2 (A2DP/AVRCP, SBC) not modelled. USB-C jack is charging input only. No bench measurements found. Rated data, single A-T source (en-eu)."
+  "notes": "Portable battery belt-drive turntable (3.6 V Li-ion, ~12 h), VM-type cartridge with replaceable stylus ATN3600LC. Built-in fixed phono preamp; line output ONLY ('No phono-output'), so no phono_out port – cartridge data not exposed to the system. outputs.0 = 3.5 mm stereo line jack (3.5 mm-to-RCA cable included), 150 mV nominal, 36 dB RIAA gain. line maxOutputVrms is nominal reference-groove level, not clipping max (WARN expected). Not published: line output impedance. S/N >50 dB (DIN-B). Bluetooth 5.2 (A2DP/AVRCP, SBC) not modelled. USB-C jack is charging input only. No bench measurements found. Rated data, single A-T source (en-eu). Checked 2026-12-13 (batch 69): 150 mV nominal (No phono-output), 36 dB RIAA, VM cartridge, ATN3600L stylus, S/N >50 dB DIN-B, 3.6 V Li-ion ~12 h, '3.5 mm male to dual RCA male' cable re-confirmed on A-T en-eu page; output level and gain corroborated by American Musical Supply retailer copy. No values changed."
 }
