@@ -1,0 +1,57 @@
+{
+  "id": "musical-fidelity-ls3-5a",
+  "name": "LS3/5A",
+  "category": "speaker",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 15,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 79.8,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Product Info Sheet.pdf: 'Impedance: 15 Ohms'; https://www.musicalfidelity.com/products/loudspeakers/ls3-5a same; https://cdn.shopify.com/s/files/1/1184/5420/files/MusicalFidelity-LS3-5A-Datenblatt.pdf 'Nennimpedanz: 15 Ohm'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Hi-Fi Choice Review.pdf 'nominal impedance of 15ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 82.5 dB/1 W/1 m at 15 Ω (https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Hi-Fi Choice Review.pdf 'Claimed sensitivity: 82.5dB/1W/1m (15ohm)'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Product Info Sheet.pdf and https://www.musicalfidelity.com/products/loudspeakers/ls3-5a '82.5dB/W/M'; https://cdn.shopify.com/s/files/1/1184/5420/files/MusicalFidelity-LS3-5A-Datenblatt.pdf same). 2.83 V into 15 Ω = 0.534 W → 82.5 + 10·log10(2.83²/15) = 82.5 − 2.72 = 79.8 dB/2.83 V/1 m (inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Musical Fidelity publishes no power handling; top of recommended amplifier power '20-150W' (https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Product Info Sheet.pdf; https://www.musicalfidelity.com/products/loudspeakers/ls3-5a; https://cdn.shopify.com/s/files/1/1184/5420/files/MusicalFidelity-LS3-5A-Datenblatt.pdf). Note: the BBC LS3/5a spec itself states 'Amplifier requirements: 50W maximum' (https://www.stereophile.com/content/bbc-ls35a-loudspeaker-bbc-ls35a-specifications) – 150 W is likely optimistic for continuous power",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Product Info Sheet.pdf",
+    "https://www.musicalfidelity.com/products/loudspeakers/ls3-5a",
+    "https://cdn.shopify.com/s/files/1/1184/5420/files/MusicalFidelity-LS3-5A-Datenblatt.pdf",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGLS35A/MFIGLS35A_Hi-Fi Choice Review.pdf",
+    "https://www.stereophile.com/content/bbc-ls35a-loudspeaker-bbc-ls35a-specifications"
+  ],
+  "notes": "Two-way sealed BBC-licence LS3/5A (15 Ω version): 110 mm cone woofer, 19 mm dome tweeter, 12 mm birch-ply cabinet, 190×305×165 mm, 4.9 kg. Rated: 15 Ω, 82.5 dB/1 W/1 m (HFC: '(15ohm)'), 80 Hz–20 kHz ±3 dB, recommended amplifier 20–150 W. Sensitivity converted from the 1 W figure at 15 Ω to 79.8 dB/2.83 V (derived). No bench measurement of this model found (HFN/Stereophile lab reports exist only for Falcon/Rogers versions). FOR THE CHECKER: (1) minimum impedance not published → null (LS3/5a designs typically stay well above 8 Ω, but no source for this model); (2) power handling 150 W is the top of the recommended amp range per runbook convention, but the BBC LS3/5a spec gives 50 W max amplifier – flagged verify; (3) if MF's '82.5dB/W/M' is actually a 2.83 V figure, the stored value is 2.7 dB too low – HFC's '(15ohm)' qualifier supports the 1 W reading."
+}

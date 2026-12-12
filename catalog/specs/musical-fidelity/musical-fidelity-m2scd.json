@@ -1,0 +1,114 @@
+{
+  "id": "musical-fidelity-m2scd",
+  "name": "M2scd",
+  "category": "source",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 52,
+          "maxOutputVrms": 2.04
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 108.7,
+      "thdPlusNPct": 0.002,
+      "chipset": "TI/Burr-Brown PCM1795"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report: lab table 'Output impedance (20Hz–20kHz) … (46-52ohm, CD)'; text '50ohm source impedance'. Stored the 52 Ω upper end. Rated 50 Ω (https://www.audioadvisor.com/collections/cd-players-and-transports/products/musical-fidelity-m2scd-compact-disc-player-silver; manual https://manualmachine.com/musicalfidelity/m2scd/8079650-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report: '109dB A-wtd S/N from a maximum 2.04V output'. Rated 2.2 V r.m.s. nominal (https://www.audioadvisor.com/collections/cd-players-and-transports/products/musical-fidelity-m2scd-compact-disc-player-silver; https://manualmachine.com/musicalfidelity/m2scd/8079650-user-manual)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report: 'A-wtd S/N ratio (re. 0dBFs) 108.7dB (CD)'. HFN A-wtd S/N stored as dynamic range (precedent MX-DAC). Rated >117 dB A (https://www.audioadvisor.com/collections/cd-players-and-transports/products/musical-fidelity-m2scd-compact-disc-player-silver)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report: distortion 0.0015–0.002% over the top 20 dB of range (midrange, Graph 2); table 0.0018–0.0031% (20 Hz–20 kHz, 0 dBFS, CD). Stored the 0.002% midrange upper bound (HFN quotes THD, not THD+N). Rated THD <0.003% 10 Hz–20 kHz (https://www.audioadvisor.com/collections/cd-players-and-transports/products/musical-fidelity-m2scd-compact-disc-player-silver)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report: 'based around the Burr-Brown PCM1795 DAC'",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/content/musical-fidelity-m2scdm2si-cd-playeramplifier-lab-report",
+    "https://www.audioadvisor.com/collections/cd-players-and-transports/products/musical-fidelity-m2scd-compact-disc-player-silver",
+    "https://manualmachine.com/musicalfidelity/m2scd/8079650-user-manual"
+  ],
+  "notes": "CD-only player (no digital or analogue inputs; the M3scd adds inputs), 24-bit delta-sigma dual differential 8x oversampling, PCM1795 per HFN. Ports (manual / Audio Advisor copy of maker specs): outputs.0 RCA line out (fixed), outputs.1 coax S/PDIF out, outputs.2 Toslink out. Bench (Hi-Fi News lab report, M2scd/M2si joint test, £799 each): 2.04 V max out, Zout 46–52 Ω (20 Hz–20 kHz), A-wtd S/N 108.7 dB, distortion 0.0018–0.0031% (0 dBFS, 20 Hz–20 kHz), +0.1 dB at 20 kHz, jitter 117 ps = at the 16-bit test limit (116 ps) so not stored. Rated: 2.2 V, 50 Ω, S/N >117 dB A, THD <0.003%, jitter <135 ps p-p, separation >105 dB, 20 W max consumption. FOR THE CHECKER: digital-output sample rate/bit depth not published (CD source implies 16/44.1, but whether the S/PDIF output carries the 192 kHz upsampled stream is not stated) – left null. HFN page shows no issue date. dac.dynamicRangeDb is HFN S/N (verify). Rated S/N 117 dB vs measured 108.7 dB – measured kept."
+}

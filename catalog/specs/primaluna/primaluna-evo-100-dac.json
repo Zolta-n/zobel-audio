@@ -1,0 +1,237 @@
+{
+  "id": "primaluna-evo-100-dac",
+  "name": "EVO 100 DAC",
+  "category": "dac",
+  "manufacturer": "PrimaLuna",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 176.4,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 176.4,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 2380,
+          "maxOutputVrms": 2.15
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 104.9,
+      "thdPlusNPct": 1.07,
+      "intrinsicJitterPs": 160,
+      "chipset": "TI/Burr-Brown PCM1792A (+ SRC4192 upsampler to 24/192)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac: PCM 44.1–192 kHz, 'DSD64-128 (DoP)' on USB; https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac, https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac: PCM 44.1–192 kHz; https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac; https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac; https://www.lenc.com.au/products/primaluna-evo-100-tube-dac",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: USB 'PCM 16–32 bit'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac and https://www.lenc.com.au/products/primaluna-evo-100-tube-dac give one '16-24 bit' line for all inputs – conflict, 32 stored, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac: USB DSD64–DSD128 via DoP → 5.6 MHz; https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac, https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Asynchronous USB Audio 2.0 Class'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Coaxial (RCA): PCM 16–24 bit 44.1–192 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac; https://www.lenc.com.au/products/primaluna-evo-100-tube-dac 44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Coaxial (RCA): PCM 16–24 bit 44.1–192 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: DSD64 (DoP) on non-USB inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Coaxial (RCA): PCM 16–24 bit 44.1–192 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Coaxial (RCA): PCM 16–24 bit 44.1–192 kHz, DSD64 DoP' → 2.8 MHz; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac DSD64 (DoP)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Optical (TOSLINK): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac and https://www.lenc.com.au/products/primaluna-evo-100-tube-dac give a single 44.1–192 kHz line for all inputs – per-input 176.4 kHz figure stored (more specific, lower), verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Optical (TOSLINK): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: DSD64 (DoP) on non-USB inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Optical (TOSLINK): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'Optical (TOSLINK): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP' → 2.8 MHz; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac DSD64 (DoP)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'AES/EBU (XLR): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac and https://www.lenc.com.au/products/primaluna-evo-100-tube-dac give a single 44.1–192 kHz line for all inputs – per-input 176.4 kHz figure stored (more specific, lower), verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'AES/EBU (XLR): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: DSD64 (DoP) on non-USB inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'AES/EBU (XLR): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac and https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac: 'AES/EBU (XLR): PCM 16–24 bit 44.1–176.4 kHz, DSD64 DoP' → 2.8 MHz; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac DSD64 (DoP)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/131255: 'Output impedance is excessively high at 2.38kohm through mid and treble'; table '2.15Vrms / 2.35-12.2kohm' (12.2 kΩ = LF rise, above validator hard range) – midband 2.38 kΩ stored. Rated 2.7 kΩ (https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac; https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac)",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/node/131255: max output 2.15 Vrms (0 dBFS; only output is stereo RCA per https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac, https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac, https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac, https://www.lenc.com.au/products/primaluna-evo-100-tube-dac). Maker output voltage not published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/131255: A-wtd S/N 104.9 dB (S/PDIF) / 105.0 dB (USB) – lower value stored as DR/SNR proxy. Rated S/N ≥90 dB 20 Hz–20 kHz (https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac; https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/131255: distortion 1.07% at 1 kHz/0 dBFS (0.025% at −30 dBFS; min 0.014% at −35 to −40 dBFS) – tube output stage. Rated THD ≤1.8% (Fs 192 kHz) (https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac; https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/131255: digital jitter 160 ps (48 kHz) / 80 ps (96 kHz) – worst value stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac: 'TI (Burr Brown) PCM1792A', upsampling 'TI (Burr Brown) SRC4192'; https://www.lenc.com.au/products/primaluna-evo-100-tube-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/131255",
+    "https://hifinews.com/node/131252",
+    "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-100-tube-dac",
+    "https://www.theaudiotailor.com.au/products/primaluna-evo-100-tube-dac",
+    "https://www.stoneaudio.co.uk/products/primaluna-evo-100-dac",
+    "https://www.lenc.com.au/products/primaluna-evo-100-tube-dac"
+  ],
+  "notes": "Tube-output DAC (EVO 100 Tube DAC): PCM1792A + SRC4192 upsampling to 24/192, tube SuperTubeClock, 2× 12AX7 + 2× 12AU7 output stage, 2× 5AR4 rectifiers. Ports: inputs.0 USB-B (async UAC2, PCM to 192 kHz, DSD64/128 DoP), inputs.1 coax (192 kHz), inputs.2 Toslink, inputs.3 AES/EBU (176.4 kHz per TAT/Stone); one input of each type. outputs.0 stereo RCA only (no XLR, no headphone, no digital out). Rated (retailer copies of maker sheet): Zout 2.7 kΩ, THD ≤1.8% (Fs 192 kHz), S/N ≥90 dB, FR 20 Hz–40 kHz ±0.5 dB; output voltage not published. Bench (HFN lab, PM): 2.15 Vrms / 2.35–12.2 kΩ (2.38 kΩ mid/treble), A-wtd S/N 104.9/105.0 dB (S/PDIF/USB), THD 1.07% (0 dBFS) / 0.025% (−30 dBFS) 1 kHz, FR −1.6 to +0.1 dB 20 Hz–20 kHz, −0.5 dB/45 kHz, −7.4 dB/90 kHz, jitter 160/80 ps, 53 W. FOR THE CHECKER: (1) very high source impedance (2.38 kΩ midband, 12.2 kΩ at LF) – the engine's loading check matters; 12.2 kΩ cannot be stored (validator hard max 10 kΩ); (2) THD 1.07% stored as dac.thdPlusNPct is real (tube stage, near full scale) – far above typical solid-state DACs, not a unit error; (3) USB bit depth 32 vs 24 and optical/AES 176.4 vs 192 kHz conflict between retailer copies; (4) primaluna-usa.com not fetchable from this agent (provenance block)."
+}

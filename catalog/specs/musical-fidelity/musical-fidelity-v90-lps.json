@@ -1,0 +1,107 @@
+{
+  "id": "musical-fidelity-v90-lps",
+  "name": "V90-LPS",
+  "category": "preamp",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "gainDb": 57.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 470,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.musicalfidelity.com/v90-lps; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_User Guide.pdf: separate 'MM' RCA input pair (MM RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/v90-lps: 'Input impedance: 47kOhm (MM)'; same in https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_Product Info Sheet.pdf and https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_User Guide.pdf (MM RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.musicalfidelity.com/v90-lps: 'Input capacitance: 100pf (MM)'; hifi.de spec table 100 pF (https://hifi.de/test/musical-fidelity-v90-lps-test-141884) (MM RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: rated 'Input sensitivity 3.0mV (MM) for 300mV out' (https://www.musicalfidelity.com/v90-lps; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_Product Info Sheet.pdf) → 20·log10(300/3.0) = 40.0 dB; hifi.de spec table gain 40 dB (MM) (https://hifi.de/test/musical-fidelity-v90-lps-test-141884) (MM RCA)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.musicalfidelity.com/v90-lps; https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_User Guide.pdf: separate 'MC' RCA input pair (MC RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.musicalfidelity.com/v90-lps: 'Input impedance: ... 100Ohm (MC)'; same in https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_Product Info Sheet.pdf and https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_User Guide.pdf (MC RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "derived: rated 'Input sensitivity 400µV (MC) for 300mV out' (https://www.musicalfidelity.com/v90-lps; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_Product Info Sheet.pdf) → 20·log10(300/0.4) = 57.5 dB; hifi.de spec table gain 57 dB (MC) (https://hifi.de/test/musical-fidelity-v90-lps-test-141884) (MC RCA)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.nubert.de/down/99/d7/dd/1675329257/musical-fidelity-v90-lps-datenblatt.pdf: 'Ausgangswiderstand: 470 Ohm' (German retailer datasheet; not on MF page / Henley info sheet / user guide)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.musicalfidelity.com/v90-lps",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_Product Info Sheet.pdf",
+    "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIGV90LPS/MFIGV90LPS_User Guide.pdf",
+    "https://www.nubert.de/down/99/d7/dd/1675329257/musical-fidelity-v90-lps-datenblatt.pdf",
+    "https://hifi.de/test/musical-fidelity-v90-lps-test-141884"
+  ],
+  "notes": "Compact MM/MC phono stage, external 12 V DC 500 mA PSU. Ports (user guide rear panel): inputs.0 RCA MM, inputs.1 RCA MC (separate socket pairs, front/rear MM/MC selector), outputs.0 RCA line out; ground post. No balanced I/O. Rated (MF page, Henley info sheet, user guide): MM 47 kΩ / 100 pF, 3.0 mV for 300 mV out; MC 100 Ω, 400 µV for 300 mV out; THD 0.01% @1 kHz 300 mV out; S/N >80 dB A MM / >70 dB A MC; overload margin 15 dB MM / 22 dB MC; RIAA ±0.25 dB; FR +0/−0.1 dB 20 Hz–20 kHz. Gains derived from the 300 mV reference (40.0 / 57.5 dB); hifi.de spec table states 40 / 57 dB (corroborates). Output impedance 470 Ω only on the German retailer datasheet (Nubert) – not on MF/Henley sheets. No bench measurement found (hifi.de test is listening-only). FOR THE CHECKER: (1) maxOutputVrms not published anywhere found (null) – input overload margins (15/22 dB) are not an output clipping figure; (2) 470 Ω Zout single-source (retailer datasheet) – verify; (3) MC load fixed 100 Ω."
+}

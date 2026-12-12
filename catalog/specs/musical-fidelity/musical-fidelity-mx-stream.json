@@ -1,0 +1,89 @@
+{
+  "id": "musical-fidelity-mx-stream",
+  "name": "MX-Stream",
+  "category": "source",
+  "manufacturer": "Musical Fidelity",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 352.8,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://www.musicalfidelity.com/mx-stream: 'Audio formats: PCM 32bit/352.8kHz, DSD256'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Product Info Sheet.pdf same; https://www.audioadvisor.com/content/pdf/Musical_Fidelity_MX_Stream_Manual.pdf (manual issue 4) same; https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Hi-Fi Critic Review.pdf: passes 'up to 352.8kHz/32 bit and DSD256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://www.musicalfidelity.com/mx-stream, https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Product Info Sheet.pdf, https://www.audioadvisor.com/content/pdf/Musical_Fidelity_MX_Stream_Manual.pdf spec lists: 'PCM 32bit/352.8kHz'; https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Hi-Fi Critic Review.pdf 352.8 kHz. Maker prose elsewhere says 'up to 32bit/384kHz' – conflict, stored the spec-list figure",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://www.musicalfidelity.com/mx-stream: 'PCM 32bit/352.8kHz'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Product Info Sheet.pdf same; https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Hi-Fi Critic Review.pdf 32 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://www.musicalfidelity.com/mx-stream: 'DSD256' (= 11.2896 MHz, stored 11.3); https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Product Info Sheet.pdf same; https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Hi-Fi Critic Review.pdf DSD256. DoP vs native not stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "formats"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.musicalfidelity.com/mx-stream",
+    "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Product Info Sheet.pdf",
+    "https://www.audioadvisor.com/content/pdf/Musical_Fidelity_MX_Stream_Manual.pdf",
+    "https://www.henleyaudio.co.uk/Media/downloads/products/MFIMMXSTREAM/MFIMMXSTREAM_Hi-Fi Critic Review.pdf",
+    "https://hifi.de/test/musical-fidelity-mx-stream-test-148549"
+  ],
+  "notes": "Digital-only streamer / network bridge (Roon Ready, UPnP, Tidal/Qobuz etc.), no internal DAC and no analogue, coax, optical or AES outputs. Its only audio output is an 'audio optimized USB A' host port to an external USB DAC (outputs.0); HDMI is video (display) only. inputs.0 = 'PC-Detox' USB device input (manual: 'USB B'; HFC review says USB-C, maker sheet 'Micro USB B') that takes a computer/phone and re-clocks it out to the DAC on the USB-A port – format limits not published (null). 2× USB-A for storage, Ethernet, Wi-Fi, Bluetooth and 16 GB storage not modelled as ports. External 18 V PSU. No jitter or clock figures published (only 'near-zero jitter' marketing claims); no bench measurement found. FOR THE CHECKER: max PCM rate conflict 352.8 kHz (spec lists, HFC) vs 384 kHz (maker prose) – 352.8 stored (verify). Reviews (HFC, hifi.de) wrongly call the output USB-B; maker sheet/manual say USB-A."
+}
