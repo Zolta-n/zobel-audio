@@ -92,7 +92,8 @@
             "pcm"
           ],
           "maxSampleRateKhz": 96,
-          "maxBitDepth": 24
+          "maxBitDepth": 24,
+          "usbMode": "async"
         }
       }
     ],
@@ -240,19 +241,22 @@
       "status": "verify"
     },
     "inputs.7.formats": {
-      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: 'USB Eingang: bis 24bit, 96kHz'; https://www.musicalfidelity.com/products/m6series/m6spre/https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf: 1× USB type B",
+      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: 'USB Eingang: bis 24bit, 96kHz'; https://www.musicalfidelity.com/products/m6series/m6spre/https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf: 1× USB type B; https://www.hifi-fabrik.de/media/bda/musicalfidelity/Musical Fidelity M6sPRE Bedienungsanleitung.pdf (German manual, Technische Daten) 'USB Eingang: bis 24bit, 96kHz'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.7.maxSampleRateKhz": {
-      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: USB input up to 96 kHz",
+      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: USB input up to 96 kHz; https://www.hifi-fabrik.de/media/bda/musicalfidelity/Musical Fidelity M6sPRE Bedienungsanleitung.pdf (German manual, Technische Daten) 'USB Eingang: bis 24bit, 96kHz'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.7.maxBitDepth": {
-      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: USB input up to 24 bit",
+      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: USB input up to 24 bit; https://www.hifi-fabrik.de/media/bda/musicalfidelity/Musical Fidelity M6sPRE Bedienungsanleitung.pdf (German manual, Technische Daten) 'USB Eingang: bis 24bit, 96kHz'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "https://www.musicalfidelity.com/products/m6series/m6spre: output impedance 47 Ω (manual value not legible in extracted text, https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf)",
@@ -260,7 +264,7 @@
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.musicalfidelity.com/products/m6series/m6spre: output voltage 9.5 Vrms RCA; https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf: 9.5 Vrms (26 V p-p) RCA",
+      "source": "https://www.musicalfidelity.com/products/m6series/m6spre: output voltage 9.5 Vrms RCA; https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf: 9.5 Vrms (26 V p-p) RCA (CHECK 2026-12-13: manual text extracts as reversed '5.9Vrms' = 9.5 Vrms; 26 V p-p ≈ 9.2 Vrms, consistent)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -285,6 +289,11 @@
       "source": "derived: rated max output 19 Vrms ÷ rated XLR input sensitivity 4.4 V (https://www.musicalfidelity.com/products/m6series/m6spre; https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf) = ×4.318 → 12.71 dB (volume max)",
       "confidence": "derived",
       "status": "filled"
+    },
+    "inputs.7.usbMode": {
+      "source": "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf: 'asynchrone 24 Bit / 96 kHz USB-Eingang'",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -307,7 +316,8 @@
   "sources": [
     "https://www.musicalfidelity.com/products/m6series/m6spre",
     "https://audioadvisor.com/content/pdf/Musical_Fidelity_M6sPRE_Manual.pdf",
-    "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf"
+    "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musicalfidelity-m6spre-datenblatt.pdf",
+    "https://www.hifi-fabrik.de/media/bda/musicalfidelity/Musical Fidelity M6sPRE Bedienungsanleitung.pdf"
   ],
-  "notes": "Class-A solid-state line preamp with MM/MC phono and USB-B input. Ports: inputs.0–3 RCA line (CD, Tuner, AUX/HT, Tape in – MF: 4 RCA; hifi-regler: 3 + 1 HT-switchable), inputs.4–5 XLR (1 HT-switchable), inputs.6 RCA phono MM/MC (switch), inputs.7 USB-B (24/96 per hifi-regler sheet). Outputs: outputs.0 RCA variable pre-out, outputs.1 XLR variable pre-out, outputs.2 RCA fixed TAPE out (no specs published – null). No headphone output. No bench measurement found (stereoplay 10/2019 and image hifi 5/2019 reviewed it; no measured values available online). All values rated (MF product page + manual): Zin 75k RCA / 150k XLR, sensitivity 2.2 V RCA / 4.4 V XLR for full output, overload margin 12 dB (maxInputVrms derived), max out 9.5/19 Vrms, Zout 47 Ω, S/N >96 dB A, THD+N <0.005% RCA (MF page says 0.0004% XLR, manual/hifi-regler <0.004% – page typo). Phono: 3.5 mV MM / 440 µV MC sensitivity (reference output not stated, so phono gain NOT derived – null), 47 kΩ, S/N 81 dB A, overload 29 dB. FOR THE CHECKER: (1) Zout 47 Ω is a single figure, applied to RCA and XLR (XLR verify); (2) phono 47 kΩ is the MM figure, MC load not published; (3) HT-bypass mode (unity gain to power amp) not modelled; (4) USB rates only from the German distributor sheet. Henley product page/info sheet not fetchable (proxy)."
+  "notes": "Class-A solid-state line preamp with MM/MC phono and USB-B input. Ports: inputs.0–3 RCA line (CD, Tuner, AUX/HT, Tape in – MF: 4 RCA; hifi-regler: 3 + 1 HT-switchable), inputs.4–5 XLR (1 HT-switchable), inputs.6 RCA phono MM/MC (switch), inputs.7 USB-B (24/96 per hifi-regler sheet). Outputs: outputs.0 RCA variable pre-out, outputs.1 XLR variable pre-out, outputs.2 RCA fixed TAPE out (no specs published – null). No headphone output. No bench measurement found (stereoplay 10/2019 and image hifi 5/2019 reviewed it; no measured values available online). All values rated (MF product page + manual): Zin 75k RCA / 150k XLR, sensitivity 2.2 V RCA / 4.4 V XLR for full output, overload margin 12 dB (maxInputVrms derived), max out 9.5/19 Vrms, Zout 47 Ω, S/N >96 dB A, THD+N <0.005% RCA (MF page says 0.0004% XLR, manual/hifi-regler <0.004% – page typo). Phono: 3.5 mV MM / 440 µV MC sensitivity (reference output not stated, so phono gain NOT derived – null), 47 kΩ, S/N 81 dB A, overload 29 dB. FOR THE CHECKER: (1) Zout 47 Ω is a single figure, applied to RCA and XLR (XLR verify); (2) phono 47 kΩ is the MM figure, MC load not published; (3) HT-bypass mode (unity gain to power amp) not modelled; (4) USB rates only from the German distributor sheet. Henley product page/info sheet not fetchable (proxy). CHECK 2026-12-13: line Zin 75k/150k, sensitivity 2.2/4.4 V, overload 12 dB, out 9.5/19 Vrms, Zout 47 Ω (no RCA/XLR split), phono 3.5 mV/440 µV, 47 kΩ MM only, 29 dB overload confirmed on MF page + manual; USB 24/96 now corroborated by hifi-fabrik German manual, usbMode async added (hifi-regler). Remaining verify: XLR Zout 47 Ω, MC load unpublished."
 }

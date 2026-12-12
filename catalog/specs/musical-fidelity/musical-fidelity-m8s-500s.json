@@ -39,7 +39,7 @@
               "watts": 500
             }
           ],
-          "ratedMinImpedanceOhm": null,
+          "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.024,
           "gainDb": null,
           "inputSensitivityVrms": null
@@ -91,6 +91,12 @@
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker describes operation into: https://musicalfidelity.com/products/m8series/m8-500s 'delivers 500wpc, which almost doubles into 4ohms'; https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf 'an 4 Ohm fast verdoppeln'. No 2 Ω statement (same convention as M8s-700m)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
@@ -103,11 +109,6 @@
       "portType": "inputs",
       "index": 1,
       "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "ratedMinImpedanceOhm"
     },
     {
       "portType": "outputs",
@@ -146,5 +147,5 @@
     "https://henleyaudio.co.uk/Media/downloads/products/MFIMM8S500S/MFIMM8S500S_User Guide.pdf",
     "https://www.hifi-regler.de/fm/products/musical_fidelity/downloads/musical_fidelity_m8s500s_datenblatt.pdf"
   ],
-  "notes": "Dual-mono class-AB stereo power amp, 6 output pairs/ch. Ports (MF page, Henley sheet, user guide): inputs.0 RCA, inputs.1 XLR; outputs.0 speakers (two sets of 4 mm binding posts per channel, one port), outputs.1 XLR loop out, outputs.2 RCA loop out (loop-throughs, no specs – null). Rated: 500 W/ch 8 Ω (27 dBW), 63.4 Vrms (179 V p-p) at clipping onset, 200 A p-p, DF >330, THD+N <0.007% typ 20 Hz–20 kHz, S/N >120 dB A, 10 Hz–80 kHz +0/–1 dB, Zin 50 kΩ; idle 150 W, max 2000 W. 4 Ω power only described as 'almost doubles' (MF/Henley; Polish dealer copy 'blisko 1000 W przy 4 ohmach') – not stored. No input sensitivity/gain, no minimum load rating published → gainDb, inputSensitivityVrms, ratedMinImpedanceOhm null. No bench data reachable: Audio.com.pl lab test 3107 (M8sPRE + M8s-500s) is robots-blocked; no HFN/Stereophile report found. FOR THE CHECKER: Zout is the DF-derived upper bound; Zin 50 kΩ one figure applied to XLR (verify); user guide trigger-in spec says ±4.5 vs ±4 V in two places (irrelevant to engine)."
+  "notes": "Dual-mono class-AB stereo power amp, 6 output pairs/ch. Ports (MF page, Henley sheet, user guide): inputs.0 RCA, inputs.1 XLR; outputs.0 speakers (two sets of 4 mm binding posts per channel, one port), outputs.1 XLR loop out, outputs.2 RCA loop out (loop-throughs, no specs – null). Rated: 500 W/ch 8 Ω (27 dBW), 63.4 Vrms (179 V p-p) at clipping onset, 200 A p-p, DF >330, THD+N <0.007% typ 20 Hz–20 kHz, S/N >120 dB A, 10 Hz–80 kHz +0/–1 dB, Zin 50 kΩ; idle 150 W, max 2000 W. 4 Ω power only described as 'almost doubles' (MF/Henley; Polish dealer copy 'blisko 1000 W przy 4 ohmach') – not stored. No input sensitivity/gain, no formal minimum load rating published → gainDb, inputSensitivityVrms null. No bench data reachable: Audio.com.pl lab test 3107 (M8sPRE + M8s-500s) is robots-blocked; no HFN/Stereophile report found. FOR THE CHECKER: Zout is the DF-derived upper bound; Zin 50 kΩ one figure applied to XLR (verify); user guide trigger-in spec says ±4.5 vs ±4 V in two places (irrelevant to engine). Check 2026-12-13: MF page, Henley user guide and hifi-regler datasheet re-opened – 500 W/8 Ω, 63.4 V, DF >330, Zin 50 kΩ, RCA+XLR in (RCA/BALANCED selector) and XLR+RCA loop outs confirmed. Fix: ratedMinImpedanceOhm null → 4 (maker 4 Ω statement, as on M8s-700m). XLR Zin verify kept."
 }

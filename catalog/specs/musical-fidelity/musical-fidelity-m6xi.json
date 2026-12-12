@@ -137,7 +137,7 @@
               "watts": 320
             }
           ],
-          "ratedMinImpedanceOhm": 2,
+          "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.163,
           "gainDb": null
         }
@@ -296,20 +296,21 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf: spec section 'Continuous power @ 1% THD: 220W per channel into 8 Ohms; 320W per channel into 4 Ohms' (1 kHz); https://www.audioadvisor.com/products/musical-fidelity-m6xi-integrated-amplifier 220/320 W; https://the-ear.net/news/musical-fidelity-m5xi-m6xi-amplifier-evolution/ 220 W (320 W at 4 Ω); https://www.stereonet.com/reviews/musical-fidelity-m6xi-integrated-amplifier-review 220/320 W. CONFLICT: https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Manual.pdf and the info sheet's 'In Brief' blocks say 230 W/8 Ω, 390 W/4 Ω, 760 W peaks/2 Ω (likely carried over from M6si) – lower, more widely published figure stored",
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf: spec section 'Continuous power @ 1% THD: 220W per channel into 8 Ohms; 320W per channel into 4 Ohms' (1 kHz); https://www.audioadvisor.com/products/musical-fidelity-m6xi-integrated-amplifier 220/320 W; https://the-ear.net/news/musical-fidelity-m5xi-m6xi-amplifier-evolution/ 220 W (320 W at 4 Ω); https://www.stereonet.com/reviews/musical-fidelity-m6xi-integrated-amplifier-review 220/320 W. CONFLICT: https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Manual.pdf and the info sheet's 'In Brief' blocks say 230 W/8 Ω, 390 W/4 Ω, 760 W peaks/2 Ω (likely carried over from M6si) – lower, more widely published figure stored; CHECK 2026-12-13: settled – https://www.musicdirect.com/integrated-amp/musical-fidelity-m6xi-dual-mono-integrated-amplifier/ (maker spec copy) gives the same spec block (220/320 W 1%, 210/300 W 0.09%, peak 280/450 W, 43 Vrms, DF 49, no 2 Ω figure). The manual's 230/390 W, 760 W peaks/2 Ω and DF 180 are predecessor (M6si) carry-over: the Henley-hosted M5xi manual (https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM5XI/MFIM5XI_Product Manual.pdf) shows the same pattern (280 W/4 Ω, 520 W peaks/2 Ω, DF 180) against MF's own M5xi spec 240 W/DF 47",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.0.ratedMinImpedanceOhm": {
-      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Manual.pdf: '760W peaks into 2 ohms' (also in https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf 'In Brief') → 2 Ω lowest rated load (peak rating only, no explicit minimum stated)",
+      "source": "https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf spec section and https://www.musicdirect.com/integrated-amp/musical-fidelity-m6xi-dual-mono-integrated-amplifier/: continuous/peak power rated into 8 and 4 Ω only → 4 Ω lowest rated load (no explicit minimum stated). CHECK 2026-12-13: was 2 Ω from '760W peaks into 2 ohms', which appears only in the manual/'In Brief' blocks that carry the predecessor M6si figures – changed 2 → 4 Ω",
       "confidence": "rated",
       "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: damping factor 49 (8 Ω) per https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf spec section → 8/49 = 0.163 Ω. CONFLICT: https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Manual.pdf states damping factor 180 → 0.044 Ω; higher (worse-case) Zout stored",
+      "source": "derived: damping factor 49 (8 Ω) per https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Info Sheet.pdf spec section → 8/49 = 0.163 Ω. CONFLICT: https://www.henleyaudio.co.uk/wwwroot/Media/downloads/products/MFIM6XI/MFIM6XI_Product Manual.pdf states damping factor 180 → 0.044 Ω; higher (worse-case) Zout stored; CHECK 2026-12-13: DF 49 (8 Ohms) confirmed in https://www.musicdirect.com/integrated-amp/musical-fidelity-m6xi-dual-mono-integrated-amplifier/ spec copy – DF 180 treated as M6si carry-over (see powerW), settled",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "sources": [
@@ -318,9 +319,10 @@
     "https://www.audioadvisor.com/products/musical-fidelity-m6xi-integrated-amplifier",
     "https://the-ear.net/news/musical-fidelity-m5xi-m6xi-amplifier-evolution/",
     "https://www.stereonet.com/reviews/musical-fidelity-m6xi-integrated-amplifier-review",
-    "https://www.richersounds.com/musical-fidelity-m6xi-black/"
+    "https://www.richersounds.com/musical-fidelity-m6xi-black/",
+    "https://www.musicdirect.com/integrated-amp/musical-fidelity-m6xi-dual-mono-integrated-amplifier/"
   ],
-  "notes": "Dual-mono class-AB integrated (successor of M6si, 2026) with MM/MC phono and DAC (PCM 24/192; chip not published). No headphone output (manual suggests a headphone amp on LINE OUT). Ports per manual rear panel: inputs.0–3 RCA AUX1/HT, AUX2, CD, TUNER; inputs.4 XLR balanced; inputs.5/6 PHONO RCA as MM/MC (selector switch); inputs.7 coax, inputs.8 optical, inputs.9 USB-C async (24/192 PCM); HDMI eARC, trigger, RS232, USB-A power not modelled. Outputs: speakers (one port), outputs.1 RCA LINE OUT fixed, outputs.2 RCA PRE OUT variable. Rated only – no bench test found. FOR THE CHECKER: Musical Fidelity's own documents contradict each other. Henley product info sheet spec section: 220/320 W @8/4 Ω 1% THD (0.09%: 210/300 W; peak 280/450 W), 43 Vrms at clipping, 45 A p-p, DF 49. Manual (and the sheet's 'In Brief' blocks): 230/390 W, 0.09% 210/350 W, 760 W peaks/2 Ω, DF 180. Stored 220/320 W (also Audio Advisor, the-ear, StereoNET, Richer Sounds) and Zout from DF 49 (0.163 Ω; DF 180 would give 0.044 Ω) – both verify. Line Zin 40 kΩ stated once for 'line input' – applied to RCA; XLR Zin left null (not stated separately). Rated S/N >107 dB A, THD+N <0.007%; phono MM 3 mV/50 kΩ/220 pF/40 dB, MC 0.4 mV/1 kΩ/60 dB, S/N >87 dB A. MISSING: line input sensitivity / voltage gain (gainDb null); XLR Zin; line/pre-out Zout and level. ratedMinImpedanceOhm 2 Ω from the 2 Ω PEAK rating (verify).",
+  "notes": "Dual-mono class-AB integrated (successor of M6si, 2026) with MM/MC phono and DAC (PCM 24/192; chip not published). No headphone output (manual suggests a headphone amp on LINE OUT). Ports per manual rear panel: inputs.0–3 RCA AUX1/HT, AUX2, CD, TUNER; inputs.4 XLR balanced; inputs.5/6 PHONO RCA as MM/MC (selector switch); inputs.7 coax, inputs.8 optical, inputs.9 USB-C async (24/192 PCM); HDMI eARC, trigger, RS232, USB-A power not modelled. Outputs: speakers (one port), outputs.1 RCA LINE OUT fixed, outputs.2 RCA PRE OUT variable. Rated only – no bench test found. FOR THE CHECKER: Musical Fidelity's own documents contradict each other. Henley product info sheet spec section: 220/320 W @8/4 Ω 1% THD (0.09%: 210/300 W; peak 280/450 W), 43 Vrms at clipping, 45 A p-p, DF 49. Manual (and the sheet's 'In Brief' blocks): 230/390 W, 0.09% 210/350 W, 760 W peaks/2 Ω, DF 180. Stored 220/320 W (also Audio Advisor, Music Direct, the-ear, StereoNET, Richer Sounds) and Zout from DF 49 (0.163 Ω; DF 180 would give 0.044 Ω). Line Zin 40 kΩ stated once for 'line input' – applied to RCA; XLR Zin left null (not stated separately). Rated S/N >107 dB A, THD+N <0.007%; phono MM 3 mV/50 kΩ/220 pF/40 dB, MC 0.4 mV/1 kΩ/60 dB, S/N >87 dB A. MISSING: line input sensitivity / voltage gain (gainDb null); XLR Zin; line/pre-out Zout and level. ratedMinImpedanceOhm 4 Ω (lowest load in the spec section; verify). CHECK 2026-12-13: spec-section figures (220/320 W, DF 49) settled – Music Direct spec copy agrees, and the manual's 230/390/760 W + DF 180 block is M6si carry-over (same pattern in the Henley-hosted M5xi manual vs MF's M5xi spec); verify cleared. ratedMinImpedanceOhm 2 → 4 Ω (2 Ω peak figure only in the carry-over block).",
   "missing_fields": [
     {
       "portType": "inputs",

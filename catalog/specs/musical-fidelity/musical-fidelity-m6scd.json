@@ -124,7 +124,8 @@
     ],
     "dac": {
       "dynamicRangeDb": 117,
-      "thdPlusNPct": 0.003
+      "thdPlusNPct": 0.003,
+      "chipset": "PCM1795"
     }
   },
   "field_meta": {
@@ -235,24 +236,28 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: output impedance 50 Ω (balanced or single-ended)",
+      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: output impedance 50 Ω (balanced or single-ended); https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf (MF German datasheet copy): 50 Ω",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: RCA output 2.2 Vrms nominal (0 dBFS)",
+      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: RCA output 2.2 Vrms nominal (0 dBFS); https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf (MF German datasheet copy): 2.2 V RMS RCA",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: output impedance 50 Ω (balanced or single-ended)",
+      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: output impedance 50 Ω (balanced or single-ended); https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf (MF German datasheet copy): 50 Ω",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: XLR output 4.4 Vrms nominal (0 dBFS)",
+      "source": "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: XLR output 4.4 Vrms nominal (0 dBFS); https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf (MF German datasheet copy): 4.4 V RMS XLR",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.formats": {
       "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM6SCD/MFIMM6SCD_Product Info Sheet.pdf: '1x RCA coaxial connector (Digital SPDIF)'; https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf: coax S/PDIF out up to 24/192",
@@ -285,21 +290,29 @@
       "status": "filled"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM6SCD/MFIMM6SCD_Product Info Sheet.pdf: 'Signal to Noise Ratio: >117dB' (A-weighted per https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf); rated S/N stored as dynamic range (lower bound), no separate dynamic-range figure published",
+      "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM6SCD/MFIMM6SCD_Product Info Sheet.pdf: 'Signal to Noise Ratio: >117dB' (A-weighted per https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf); rated S/N stored as dynamic range (lower bound), no separate dynamic-range figure published; https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf: '> 117 dB(A)'. Check 2026-12-13: value confirmed in three copies – status cleared (rated S/N used as DR, as in most catalog records)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "dac.thdPlusNPct": {
       "source": "https://henleyaudio.co.uk/Media/downloads/products/MFIMM6SCD/MFIMM6SCD_Product Info Sheet.pdf: 'THD(+ noise): <0.003% 10Hz to 20 kHz'; https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf same (upper bound)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://audio.com.pl/files/ioo/2050-Musical Fidelity M6scd  M6si.pdf (Audio magazine review, M6scd sidebar): 'Przetwornik C/A to Burr Brown PCM1795' (main text misprints 'PCM1975'); maker only says '32 bit Delta-Sigma dual differential'",
+      "confidence": "measured",
+      "status": "filled"
     }
   },
   "missing_fields": [],
   "sources": [
     "https://henleyaudio.co.uk/Media/downloads/products/MFIMM6SCD/MFIMM6SCD_Product Info Sheet.pdf",
-    "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf"
+    "https://img.audiomania.ru/data/musical_fidelity_m6s_cd.pdf",
+    "https://www.nubert.de/down/02/82/3b/1675329237/musical-fidelity-m6-scd-datenblatt.pdf",
+    "https://audio.com.pl/files/ioo/2050-Musical Fidelity M6scd  M6si.pdf"
   ],
-  "notes": "CD player + DAC (CD only, no SACD/streaming), 192 kHz upsampling, '32 bit Delta-Sigma (bit stream) dual differential 8x over-sampling' DAC – chip not named (dac.chipset not set). Ports (Henley info sheet + manual Issue 1, Sep 2014): inputs.0–1 coax S/PDIF (24/192), inputs.2–3 Toslink (24/96), inputs.4 USB-B async (24/96); outputs.0 RCA (2.2 V), outputs.1 XLR (4.4 V), both fixed level, Zout 50 Ω; outputs.2 coax out (24/192), outputs.3 Toslink out (24/96). Trigger in/out not modelled. No headphone output. Rated performance: S/N >117 dB A, THD+N <0.003% 10 Hz–20 kHz, linearity <0.1 dB to –96 dB, channel separation 105 dB, jitter <135 ps peak-to-peak (p-p, not RMS – not stored in intrinsicJitterPs). No bench measurement found (stereoplay 11/2017 review excerpt has no lab data). FOR THE CHECKER: output voltages/Zout come only from the manual mirror at audiomania.ru (Henley sheet omits them); dac.dynamicRangeDb is the rated S/N (verify)."
+  "notes": "CD player + DAC (CD only, no SACD/streaming), 192 kHz upsampling, '32 bit Delta-Sigma (bit stream) dual differential 8x over-sampling' DAC – chip not named by MF (dac.chipset PCM1795 from Audio.com.pl review). Ports (Henley info sheet + manual Issue 1, Sep 2014): inputs.0–1 coax S/PDIF (24/192), inputs.2–3 Toslink (24/96), inputs.4 USB-B async (24/96); outputs.0 RCA (2.2 V), outputs.1 XLR (4.4 V), both fixed level, Zout 50 Ω; outputs.2 coax out (24/192), outputs.3 Toslink out (24/96). Trigger in/out not modelled. No headphone output. Rated performance: S/N >117 dB A, THD+N <0.003% 10 Hz–20 kHz, linearity <0.1 dB to –96 dB, channel separation 105 dB, jitter <135 ps peak-to-peak (p-p, not RMS – not stored in intrinsicJitterPs). No bench measurement found (stereoplay 11/2017 review excerpt has no lab data). FOR THE CHECKER: output voltages/Zout come only from the manual mirror at audiomania.ru (Henley sheet omits them); dac.dynamicRangeDb is the rated S/N (verify). Check 2026-12-13: Henley sheet + audiomania manual re-opened, all values match; output V/Zout now corroborated by nubert.de MF datasheet; DR verify cleared; chipset PCM1795 added (Audio.com.pl review; no lab data for the CD there)."
 }
