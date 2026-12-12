@@ -1,0 +1,413 @@
+{
+  "id": "cyrus-40-amp",
+  "name": "40 AMP",
+  "category": "integrated",
+  "manufacturer": "Cyrus",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 72
+            },
+            {
+              "ohm": 6,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 111
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 40.0,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 113,
+      "chipset": "ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN1, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN1)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN2, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN2)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN3, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN3)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN4, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN4)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Phono MM Input'; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf same; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf rear panel 'Phono/MM' with ground terminal",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '2 x Digital Coaxial Inputs', 'SPDIF Supported Formats 16/44.1k - 24/192k' (PCM); https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf S/PDIF 16/44.1k–24/192k (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Digital Optical Input', 'Optical Supported Formats 16/44.1k - 24/96k' (PCM). Manual/PIG give a generic S/PDIF 24/192k (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf) – the optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Digital Optical Input', 'Optical Supported Formats 16/44.1k - 24/96k' (PCM). Manual/PIG give a generic S/PDIF 24/192k (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf) – the optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Digital Optical Input', 'Optical Supported Formats 16/44.1k - 24/96k' (PCM). Manual/PIG give a generic S/PDIF 24/192k (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf) – the optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) interface is inherently galvanically isolated (src/types.ts convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Asynchronous USB-B Input', 'USB Supported Formats 16/44.1k -32/384k', 'DSD Supported Formats up to DSD256', 'DOP ... up to DOP128'; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Asynchronous USB-B Input', 'USB Supported Formats 16/44.1k -32/384k', 'DSD Supported Formats up to DSD256', 'DOP ... up to DOP128'; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Asynchronous USB-B Input', 'USB Supported Formats 16/44.1k -32/384k', 'DSD Supported Formats up to DSD256', 'DOP ... up to DOP128'; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.dsdMaxRateMhz": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Asynchronous USB-B Input', 'USB Supported Formats 16/44.1k -32/384k', 'DSD Supported Formats up to DSD256', 'DOP ... up to DOP128'; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.usbMode": {
+      "source": "https://cyrusaudio.com/products/40-amp/: '1 x Asynchronous USB-B Input', 'USB Supported Formats 16/44.1k -32/384k', 'DSD Supported Formats up to DSD256', 'DOP ... up to DOP128'; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω 72 W and 4 Ω 111 W MEASURED by Alpha Audio (Prism dScope III; https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo/4: 'We measure 111 watts at 4 Ohms and 72 watts at 8 Ohms'; spec table on https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo/3 says 112 W measured at 4 Ω; clipping criterion not stated). 6 Ω 100 W RATED (https://cyrusaudio.com/products/40-amp/ '2 x 100W (2 x 113W with 40 PSU) into 6 Ω'; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://cyrusaudio.com/wp-content/uploads/2025/07/40-series-brochure-English-v2.0.pdf) – Cyrus rates 6 Ω only. Alpha Audio's 'specified' 81 W/8 Ω, 124 W/4 Ω have no maker source (not used)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 70 W into 8 Ω = √(70×8) = 23.66 V; rated sensitivity 0.237 V (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf) → 20·log10(23.66/0.237) = 40.0 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf: 237 mV for 70 W into 8 Ω (not for full power)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf: 'Digital S/N (pre-out, 0dB FS) >113dBA' (rated S/N re full scale used as dynamic range); https://www.hifipig.com/?p=214414 '>113dBA'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://cyrusaudio.com/products/40-amp/",
+    "https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf",
+    "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf",
+    "https://cyrusaudio.com/wp-content/uploads/2025/07/40-series-brochure-English-v2.0.pdf",
+    "https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo",
+    "https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo/3",
+    "https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo/4",
+    "https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated",
+    "https://www.hifipig.com/?p=214414",
+    "https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review"
+  ],
+  "notes": "Class AB integrated with ESS ES9039Q2M DAC, MM phono, headphone amp; optional 40 PSU upgrade (113 W/6 Ω). Ports (Cyrus page/PIG/manual): inputs.0–3 RCA line AN1–4, inputs.4 MM phono (RCA), inputs.5–6 coax, inputs.7 optical, inputs.8 USB-B async; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 RCA fixed out, outputs.3 front headphone jack. HDMI eARC input NOT modelled (no port type in schema; PCM via eARC, no published rate). Rated: 100 W/6 Ω (only load rated), 237 mV for 70 W/8 Ω, Zin 28 kΩ, S/N 105 dBA (line), THD+N <0.002% (pre, and 2/3 power 8 Ω), DAC S/N >113 dBA & THD <0.001% at pre-out 0 dBFS, FR 0.1 Hz–>100 kHz −3 dB, 500 W max. Bench (Alpha Audio dScope): 72 W/8 Ω, 111–112 W/4 Ω, ~0.05% THD, noise floor −110/−115 dB. FOR THE CHECKER/OWNER: (1) no damping factor, phono gain/Zin, headphone or pre/fixed-out specs published anywhere found – nulls; (2) ratedMinImpedanceOhm null: Cyrus rates 6 Ω only (Alpha Audio drove 4 Ω); (3) dac.dynamicRangeDb 113 is Cyrus' 'S/N (pre-out, 0dB FS) >113dBA' – verify; (4) headphone jack 3.5 mm per manual/hifiverse vs '¼\"' per Hi-Fi Pig (connector trs either way); (5) PIG dated Oct 2024, launched 2025; no HFN/Stereophile/ASR bench test found; hifichoice.com review unreachable (client_error)."
+}

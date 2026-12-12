@@ -1,0 +1,169 @@
+{
+  "id": "primaluna-evo-100-power-amplifier",
+  "name": "EVO 100 Power Amplifier",
+  "category": "tube_amp_pp",
+  "manufacturer": "PrimaLuna",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.88
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 40
+            }
+          ],
+          "ratedMinImpedanceOhm": 8,
+          "outputImpedanceOhm": null,
+          "gainDb": 26.2,
+          "inputSensitivityVrms": 0.88
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": null,
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": null,
+          "inputSensitivityVrms": 0.88
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": null,
+          "ratedMinImpedanceOhm": 16,
+          "outputImpedanceOhm": null,
+          "gainDb": null,
+          "inputSensitivityVrms": 0.88
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Input Impedance: 100kΩ'; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Input Sensitivity: 880 mV' (stereo); https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same – input for rated power",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier: 'Power: Stereo (8Ω, 1% THD), 40 watts x 2 (EL34)'; https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Stereo, Ultra-linear: 40 watts x 2 (EL34)' – stereo mode, 8 Ω tap",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 40 W/8 Ω → √(40·8) = 17.89 V; ÷ rated sensitivity 0.88 V (https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier) = 20.33× → 20·log10 = 26.16 dB (8 Ω tap, stereo)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Outputs: 4, 8, & 16Ω (stereo)'; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same – lowest load for the 8 Ω tap taken as its nominal (tap convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Input Sensitivity: 880 mV'; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.ratedMinImpedanceOhm": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Outputs: 4, 8, & 16Ω (stereo)'; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same – 4 Ω tap nominal",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Input Sensitivity: 880 mV' (rated at 8 Ω; applied to this tap – verify); https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.ratedMinImpedanceOhm": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Outputs: 4, 8, & 16Ω (stereo)'; https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same – 16 Ω tap nominal",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp: 'Input Sensitivity: 880 mV' (rated at 8 Ω; applied to this tap – verify); https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "powerW"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "powerW"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "gainDb"
+    }
+  ],
+  "sources": [
+    "https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-100-tube-power-amplifier",
+    "https://upscaleaudio.com/products/primaluna-evo-100-tube-poweramp"
+  ],
+  "notes": "Push-pull class AB tube power amp, 4× EL34 + 2× 12AX7 + 2× 12AU7, Adaptive AutoBias (6L6/KT88/KT120/KT150 compatible), stereo/mono switchable. Stored = STEREO mode, Ultra-linear. Ports: inputs.0 RCA (no XLR on EVO 100); outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap, outputs.2 = 16 Ω tap. Rated (Music Direct + Upscale copy of maker specs): 40 W×2 stereo UL (8 Ω, 1% THD); MONO 82 W (8 Ω, 1% THD) via 2/4/8 Ω mono taps, mono S/N 93 dB; sensitivity 880 mV; Zin 100 kΩ; FR 12 Hz–85 kHz ±1 dB / 10 Hz–95 kHz ±3 dB; THD <0.1% @ 1 W, <2% @ full power; S/N 92 dB stereo; 270 W (280 W mono) consumption. No triode mode listed. No bench measurements found (no Stereophile/HFN/SoundStage/ASR test of the EVO 100 power amp). FOR THE CHECKER: (1) no damping factor / output impedance published → outputImpedanceOhm null on all taps; (2) power and gain only rated for the 8 Ω tap – 4/16 Ω taps' powerW/gain null; (3) gain 26.2 dB is derived from rated power and sensitivity; (4) primaluna-usa.com not fetchable (provenance block) – maker figures from retailer copies."
+}

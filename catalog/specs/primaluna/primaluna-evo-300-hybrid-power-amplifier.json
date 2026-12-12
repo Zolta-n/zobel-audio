@@ -1,0 +1,116 @@
+{
+  "id": "primaluna-evo-300-hybrid-power-amplifier",
+  "name": "EVO 300 Hybrid Power Amplifier",
+  "category": "power_amp",
+  "manufacturer": "PrimaLuna",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30700,
+          "inputSensitivityVrms": 0.805
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5300,
+          "inputSensitivityVrms": 0.901
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 115
+            },
+            {
+              "ohm": 4,
+              "watts": 160
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.045,
+          "gainDb": 31.1,
+          "inputSensitivityVrms": 0.805
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements: unbalanced input impedance '30.7k ohms at 20Hz and 1kHz', 25k ohms at 20 kHz (stereo). Rated 32 kΩ RCA stereo (https://www.hifipig.com/?p=231327; https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open) – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifipig.com/?p=231327: spec table 'Input sensitivity 805 mV (RCA) … for stereo' (mono 1330 mV) – at High gain (√(100·8)=28.3 V ÷ 0.805 = 30.9 dB ≈ rated 30 dB H / measured 31.1 dB)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements: balanced input impedance '5.3k ohms across the audioband, versus a specified 49k ohms'. Rated 49 kΩ XLR stereo (https://www.hifipig.com/?p=231327) but 4.9 kΩ on https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open and https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-hybrid-tube-power-amplifier – measured kept (agrees with the 4.9 kΩ figure)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.hifipig.com/?p=231327: spec table 'Input sensitivity … 901mV (XLR) for stereo' (mono 1340 mV) – High gain; consistent with Stereophile balanced High gain 29.9 dB (https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements): 28.3 V ÷ 0.901 → 29.9 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements: clipping (1% THD+N, 1 kHz, both channels, Stereo) '115W (20.6dBW)' into 8 Ω and '160W (19dBW)' into 4 Ω. Rated >100 W/8 Ω (typ. 115 W), >150 W/4 Ω (typ. 160 W) (https://www.hifipig.com/?p=231327; https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open) – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open: 'Output Power (8 Ohm, 4 Ohm) … Stereo: 100 W, 150 W'; https://www.hifipig.com/?p=231327 same – lowest rated load 4 Ω (no 2 Ω rating)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements: Stereo output impedance '0.045 ohms at 20Hz and 1kHz, 0.095 ohms at 20kHz'. Rated damping factor 300 (1 kHz, stereo) (https://www.hifipig.com/?p=231327; https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open) → 8/300 = 0.027 Ω derived – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements: Stereo, High gain, single-ended '31.1dB' (balanced 29.9 dB; Low gain 25.3 dB SE / 24.2 dB bal). Rated 'Total gain 30 dB (H), 24 dB (L)' (https://www.hifipig.com/?p=231327; https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open). High gain stored to match the rated sensitivity (High-gain figures) – verify default setting",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifipig.com/?p=231327: 'Input sensitivity 805 mV (RCA), 901mV (XLR) for stereo' – RCA figure, High gain",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier-measurements",
+    "https://www.hifipig.com/?p=231327",
+    "https://upscaleaudio.com/products/primaluna-evo-300-hybrid-poweramp-open",
+    "https://www.musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-hybrid-tube-power-amplifier",
+    "https://stereophile.com/content/primaluna-evo-300-hybrid-power-amplifier"
+  ],
+  "notes": "Hybrid power amp: 6× 12AU7 tube input/driver + solid-state output, stereo/mono switchable, High/Low gain switch. Stored = STEREO mode. Ports: inputs.0 RCA, inputs.1 XLR; outputs.0 = stereo speaker terminals (separate mono posts used when bridged, not modelled). Rated (Hifi Pig spec table, Upscale, Music Direct copy of maker specs): stereo >100 W/8 Ω (typ. 115), >150 W/4 Ω (typ. 160); MONO >220 W/8 Ω (typ. 245), >300 W/4 Ω (typ. 303); Zin stereo 32 kΩ RCA / 49 kΩ XLR (Hifi Pig) or 4.9 kΩ XLR (Upscale/Music Direct), mono 18 kΩ RCA / 50 kΩ XLR; sensitivity stereo 805 mV RCA / 901 mV XLR, mono 1330/1340 mV; gain 30 dB High / 24 dB Low; DF 300 stereo / 150 mono (1 kHz); FR 10 Hz–80 kHz ±3 dB; THD <0.2% @100 W/8 Ω; S/N 105 dB A. Bench (Stereophile): stereo 115 W/8 Ω, 160 W/4 Ω (1% THD+N); MONO 250 W/8 Ω, 305 W/4 Ω; gain stereo Low 25.3 dB SE / 24.2 dB bal, High 31.1 dB SE / 29.9 dB bal; mono bal 24.2/30.0 dB, mono SE ~6 dB lower; Zin bal 5.3 kΩ, SE 30.7 kΩ (25 kΩ at 20 kHz); Zout stereo 0.045 Ω (0.095 Ω @20 kHz), mono 0.056 Ω (0.17 Ω @20 kHz); S/N 86 dB A-wtd re 1 W (Low gain, stereo); non-inverting, XLR pin 2 hot. FOR THE CHECKER: (1) gain/sensitivity stored at HIGH gain (rated sensitivity is High-gain); Low gain is ~6 dB less; (2) XLR Zin 5.3 kΩ measured – Hifi Pig's 49 kΩ looks like a typo vs Upscale/Music Direct 4.9 kΩ; low load for tube preamps (e.g. 2.8 kΩ Zout EVO 200 pre on RCA – this amp's RCA is 30.7 kΩ); (3) Music Direct spec block mislabels power rows (Mono 115/245, Stereo 160/300) – ignored; body text there claims 2/4/8/16 Ω outputs, not confirmed; (4) HFN lab report (hifinews.com …evo-300-hybrid-power-amplifier-lab-report) and Stereophile specifications sidebar not fetchable; primaluna-usa.com blocked."
+}

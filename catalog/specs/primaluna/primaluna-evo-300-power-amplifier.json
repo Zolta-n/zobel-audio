@@ -1,0 +1,190 @@
+{
+  "id": "primaluna-evo-300-power-amplifier",
+  "name": "EVO 300 Power Amplifier",
+  "category": "tube_amp_pp",
+  "manufacturer": "PrimaLuna",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.87
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.87
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 44
+            }
+          ],
+          "ratedMinImpedanceOhm": 8,
+          "outputImpedanceOhm": null,
+          "gainDb": 26.7,
+          "inputSensitivityVrms": 0.87
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": null,
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": null,
+          "inputSensitivityVrms": 0.87
+        }
+      },
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": null,
+          "ratedMinImpedanceOhm": 16,
+          "outputImpedanceOhm": null,
+          "gainDb": null,
+          "inputSensitivityVrms": 0.87
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp: 'Input impedance: 100 kΩ'; https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier 'Input Impedance: 100kΩ'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '100 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp: 'Input sensitivity: 870 mV stereo, 880 mV mono'; https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier 'Input Sensitivity: 870mV (stereo), 880mV (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '0,87V' – stereo figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp / https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: single 'Input Impedance: 100kΩ' figure, not split by connector – assumed for the XLR input too",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Input Sensitivity: 870mV (stereo)' – single figure, not split by connector; assumed for the XLR input too",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Power Stereo Ultra-linear: 44 watts x 2 (EL34), (8Ω, 1% THD)'; https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp same; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '2 x 44W'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Outputs: 4, 8, & 16 Ohm (stereo); 2, 4, & 8 Ohm (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf 'Wyjścia głośnikowe Stereo: 4/8/16 Ohm' – lowest load for the 8 Ω tap taken as its nominal (EVO 400 tap convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 20·log10(√(44 W·8 Ω)/0.87 V) = 20·log10(18.76/0.87) = 26.68 dB (rated stereo UL 44 W/8 Ω and 870 mV from https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp: 'Input sensitivity: 870 mV stereo, 880 mV mono'; https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier 'Input Sensitivity: 870mV (stereo), 880mV (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '0,87V' – stereo figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.ratedMinImpedanceOhm": {
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Outputs: 4, 8, & 16 Ohm (stereo); 2, 4, & 8 Ohm (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf 'Wyjścia głośnikowe Stereo: 4/8/16 Ohm' – lowest load for the 4 Ω tap taken as its nominal (EVO 400 tap convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp: 'Input sensitivity: 870 mV stereo, 880 mV mono'; https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier 'Input Sensitivity: 870mV (stereo), 880mV (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '0,87V' – stereo figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.ratedMinImpedanceOhm": {
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Outputs: 4, 8, & 16 Ohm (stereo); 2, 4, & 8 Ohm (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf 'Wyjścia głośnikowe Stereo: 4/8/16 Ohm' – lowest load for the 16 Ω tap taken as its nominal (EVO 400 tap convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.inputSensitivityVrms": {
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp: 'Input sensitivity: 870 mV stereo, 880 mV mono'; https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier 'Input Sensitivity: 870mV (stereo), 880mV (mono)'; https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf '0,87V' – stereo figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "powerW"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "powerW"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "gainDb"
+    }
+  ],
+  "sources": [
+    "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier",
+    "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp",
+    "https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf"
+  ],
+  "notes": "All-tube push-pull stereo power amp, 4× EL34 + 6× 12AU7, Adaptive AutoBias (KT88/KT120/KT150 accepted), UL/triode switchable, front-panel stereo/mono switch. STORED CONFIGURATION = STEREO: outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap, outputs.2 = 16 Ω tap (maker rates power only into 8 Ω – 4/16 Ω tap power, gain, Zout null). Inputs: inputs.0 = RCA, inputs.1 = XLR (balanced). MONO mode (not modelled): 85 W UL / 45 W triode (EL34, 8 Ω, 1%), taps 2/4/8 Ω, sensitivity 880 mV, THD <0.17% @1 W. Rated stereo: 44 W×2 UL / 22 W×2 triode (EL34, 8 Ω, 1% THD), 870 mV, 100 kΩ, FR 10 Hz–70 kHz ±1 dB (8 Hz–75 kHz ±3 dB), THD <0.1% @1 W, <2% @ rated, S/N 91 dB (Upscale: 95 dB) / 105 dBA, 290 W (EL34). No damping factor published; no bench measurement found (Stereophile/HFN measured only the EVO 300 Hybrid power amp). FOR THE CHECKER: (1) Zout null; (2) gain derived from rated; (3) XLR Zin/sensitivity assumed equal to the single published figure. primaluna-usa.com not fetchable."
+}
