@@ -87,7 +87,7 @@
       "status": "filled"
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: PCM sampling 44.1 kHz–768 kHz, 'Max sampling 768kHz/32bit' (705.6/768 kHz noted for app streaming; PC USB-C is the only external digital input)",
+      "source": "https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf: PCM sampling 44.1 kHz–768 kHz, 'Max sampling 768kHz/32bit' (705.6/768 kHz noted for app streaming; PC USB-C is the only external digital input). Check: manual/Music Direct wording '44.1kHz-768kHz (705.6kHz/768kHz Fixed-point supported via App streaming)' leaves open whether 705.6/768 kHz work on PC USB-C (DSD512 explicitly 'PC USB'); HFN tested only to 192 kHz – unresolved, keep verify",
       "confidence": "rated",
       "status": "verify"
     },
@@ -164,7 +164,7 @@
       "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://hifinews.com/node/135113: distortion 0.00035% at 1 kHz, 0 dBFS (0.00071% at −30 dBFS; 20 kHz 0.00045%) – HFN distortion figure (THD), XLR output; rated THD <0.001% (1 kHz, 2.05 Vrms) (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf)",
+      "source": "https://hifinews.com/node/135113: distortion 0.00035% at 1 kHz, 0 dBFS (0.00071% at −30 dBFS; 20 kHz 0.00045%) – HFN distortion figure (THD), XLR output; rated THD <0.001% (1 kHz, 2.05 Vrms) (https://manuals.coolblue.nl/f7/leak-trustream-walnoot.pdf). Check: HFN labels it 'Distortion' (THD); with 114.6 dB A-wtd S/N (noise ≈0.00019%) THD+N would be ≈0.0004% – within ~1 dB, kept",
       "confidence": "measured",
       "status": "filled"
     },
@@ -190,5 +190,5 @@
     "https://www.richersounds.com/leak-trustream-walnut/",
     "https://www.hifipig.com/leak-trustream-network-audio-player/"
   ],
-  "notes": "Network streamer/DAC (2026) with Silent Angel streaming platform (Wi-Fi 5, Gigabit Ethernet, Roon Ready, AirPlay 2, Spotify/TIDAL/Qobuz Connect – not modelled), ES9038Q2M DAC, current-feedback headphone amp. Ports: inputs.0 USB-C (PC) – no S/PDIF/HDMI inputs (Richer Sounds, Hi-Fi Pig); outputs.0 RCA, outputs.1 XLR balanced (both variable; muted when headphones are inserted), outputs.2 6.35 mm headphone (20–600 Ω), outputs.3 coax, outputs.4 optical S/PDIF out (24/192, 500 mVpp, 75 Ω). Two rear USB-A (storage up to 4 TB FAT32/exFAT, also USB audio out to an external DAC – no rate published, not modelled), Ethernet, 12 V trigger not modelled. Bench (HFN lab report, PM): XLR 4.15 V/54 Ω, A-wtd S/N 114.6 dB, distortion 0.00035% (1 kHz, 0 dBFS), jitter 8–10 ps, FR 0 to −0.2 dB 20 Hz–20 kHz, −3.3 dB at 90 kHz (192 kHz), 9 W/1 W standby. Rated (manual): RCA 2.05 V/120 Ω, XLR 4.1 V/56 Ω, S/N 116 dB RCA / >120 dB XLR, THD <0.001%, FR ±0.5 dB, HP Zout 2.35 Ω. FOR THE CHECKER: headphone maximum voltage/power not published (null); HFN gives no headphone data. HFN original URL https://hifinews.com/content/leak-trustreamstereo-230-streameramplifier-trustream-lab-report refused (client_error); node/135113 copy used. Darko launch article (https://darko.audio/2026/03/leak-announces-trustream-streaming-dac/) not fetchable (provenance block)."
+  "notes": "Network streamer/DAC (2026) with Silent Angel streaming platform (Wi-Fi 5, Gigabit Ethernet, Roon Ready, AirPlay 2, Spotify/TIDAL/Qobuz Connect – not modelled), ES9038Q2M DAC, current-feedback headphone amp. Ports: inputs.0 USB-C (PC) – no S/PDIF/HDMI inputs (Richer Sounds, Hi-Fi Pig); outputs.0 RCA, outputs.1 XLR balanced (both variable; muted when headphones are inserted), outputs.2 6.35 mm headphone (20–600 Ω), outputs.3 coax, outputs.4 optical S/PDIF out (24/192, 500 mVpp, 75 Ω). Two rear USB-A (storage up to 4 TB FAT32/exFAT, also USB audio out to an external DAC – no rate published, not modelled), Ethernet, 12 V trigger not modelled. Bench (HFN lab report, PM): XLR 4.15 V/54 Ω, A-wtd S/N 114.6 dB, distortion 0.00035% (1 kHz, 0 dBFS), jitter 8–10 ps, FR 0 to −0.2 dB 20 Hz–20 kHz, −3.3 dB at 90 kHz (192 kHz), 9 W/1 W standby. Rated (manual): RCA 2.05 V/120 Ω, XLR 4.1 V/56 Ω, S/N 116 dB RCA / >120 dB XLR, THD <0.001%, FR ±0.5 dB, HP Zout 2.35 Ω. FOR THE CHECKER: headphone maximum voltage/power not published (null); HFN gives no headphone data. HFN original URL https://hifinews.com/content/leak-trustreamstereo-230-streameramplifier-trustream-lab-report refused (client_error); node/135113 copy used. Darko launch article (https://darko.audio/2026/03/leak-announces-trustream-streaming-dac/) not fetchable (provenance block). CHECK 2026-12-12: all values re-confirmed against HFN node/135113 and the Leak manual (coolblue copy); Music Direct/Audio Advisor/Richer Sounds agree. No HP voltage/power anywhere. USB-C 768 kHz ceiling ambiguous (may be app-streaming only). No values changed."
 }

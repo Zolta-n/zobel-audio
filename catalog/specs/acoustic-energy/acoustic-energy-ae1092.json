@@ -12,7 +12,7 @@
         "specs": {
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
-          "minImpedanceOhm": null,
+          "minImpedanceOhm": 5.3,
           "sensitivityDb_2_83V_1m": 90.3,
           "powerHandlingW": 175
         }
@@ -27,6 +27,11 @@
       "status": "filled",
       "corroborated": true
     },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.acoustic-energy.co.uk/wp-content/uploads/Stereoplay-Germany-AE109%C2%B2-August-2022.pdf (stereoplay 8/2022 lab box: 'Impedanz-∆ 5,3 - 13,0 Ω'; text 'Echte 6-Ohm-Box')",
+      "confidence": "measured",
+      "status": "filled"
+    },
     "inputs.0.sensitivityDb_2_83V_1m": {
       "source": "derived: rated 89 dB/1 W/1 m at 6 Ω (https://alpha-audio.net/review/review-acoustic-energy-ae109%C2%B2-festival-at-home/ spec table: '89dB / watt / meter'; maker lists '89dB' without reference: https://www.acoustic-energy.co.uk/products/100-series/, https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE109-2-Info-Sheet.pdf; https://the-ear.net/review-hardware/acoustic-energy-ae1092-floorstanding-loudspeakers/ same) → 2.83 V into 6 Ω = 1.335 W → 89 + 10·log10(2.83²/6) = 89 + 1.25 = 90.3 dB/2.83 V/1 m. 1 W reference only from Alpha Audio's transcription; if AE's 89 dB is already per 2.83 V the true value is 89",
       "confidence": "derived",
@@ -39,18 +44,13 @@
       "corroborated": true
     }
   },
-  "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "minImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://www.acoustic-energy.co.uk/products/100-series/",
     "https://www.acoustic-energy.co.uk/wp-content/uploads/Acoustic-Energy-AE109-2-Info-Sheet.pdf",
     "https://alpha-audio.net/review/review-acoustic-energy-ae109%C2%B2-festival-at-home/",
-    "https://the-ear.net/review-hardware/acoustic-energy-ae1092-floorstanding-loudspeakers/"
+    "https://the-ear.net/review-hardware/acoustic-energy-ae1092-floorstanding-loudspeakers/",
+    "https://www.acoustic-energy.co.uk/wp-content/uploads/Stereoplay-Germany-AE109%C2%B2-August-2022.pdf"
   ],
-  "notes": "Acoustic Energy AE109² (= AE109 Mk2): 2.5-way slim floorstander, 2× 125 mm paper cone + 25 mm fabric dome, crossover 275 Hz / 2.5 kHz, FR 41 Hz–26 kHz, peak SPL 115 dB. Rated only – no bench measurement found (Alpha Audio and The Ear reviews have no lab data). Min impedance not published (null). No recommended amp range published; power handling 175 W rated. Checker: sensitivity reference (1 W vs 2.83 V) only stated by Alpha Audio – derived 90.3 dB marked verify (same approach as acoustic-energy-ae300-mk2)."
+  "notes": "Acoustic Energy AE109² (= AE109 Mk2): 2.5-way slim floorstander, 2× 125 mm paper cone + 25 mm fabric dome, crossover 275 Hz / 2.5 kHz, FR 41 Hz–26 kHz, peak SPL 115 dB. Stereoplay 8/2022 lab: impedance 5.3–13.0 Ω (min Z 5.3 Ω measured), 100 dB SPL max level needing 18.3 V / 4.1 A (≈56 W into 6 Ω), −3 dB 60 Hz / −6 dB 37 Hz; no sensitivity figure (measurement distance for max level not stated, so not used to derive sensitivity). Alpha Audio and The Ear reviews have no lab data. No recommended amp range published; power handling 175 W rated. Checker: sensitivity reference (1 W vs 2.83 V) only stated by Alpha Audio – derived 90.3 dB marked verify (same approach as acoustic-energy-ae300-mk2). Check 2026-12-12: AE page/info sheet 6 Ω, 89 dB (no reference), 175 W re-confirmed; Alpha Audio '89dB / watt / meter' confirmed; min Z null → 5.3 Ω measured (stereoplay). Sensitivity reference still unsettled (90.3 derived vs 89) – needs_review, same question as AE300²."
 }
