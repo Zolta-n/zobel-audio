@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-13 16:38 (Asia/Shanghai) – batch 74, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (proac-response-d20r, d2r, d30rs, db1, tablette-10-signature, response-db3, studio-sm100, response-dt8, response-d48r, k1, k3, k6, k6-signature, k10; burson-soloist-prime); needs_review: 0. Measured: Stereophile Response D2R, Audio (PL) K6; rest rated. ProAc queue done; Burson continues at burson-soloist-voyager (534 todo rows left).
+- For the checker / owner: ProAc rates "dB linear for 1 W at 1 m" – converted +3 dB on the 4 Ω models (DT8, D48R, K3, K6 Sig, K10 → 92–94.5 dB/2.83 V); bench data shows ProAc figures optimistic (D2R 85 measured vs 88.5 rated, K6 ~87 vs 93 derived), so 4 Ω values may be 3–6 dB high – verify whether ProAc's "1 W" is really 2.83 V; K6 measured from a review possibly of the 2016 K6; min impedance null on all ProAc except D2R/K6; power handling everywhere estimated_typical (top of amp range); one record per D/R tweeter pair (same electrical specs; DB1R priced in a higher tier – split row for price?); Burson Soloist Prime from one retailer spec table (Burson lab report blocked), 9 W/100 Ω inconsistent with 20 V max out, 4.4 mm power and RCA Zin assumed = XLR.
+- Checked: 15 (batch-72 Cyrus 80 PRE, 40 PPA, Pass INT-25, XP-17, XA25, XP-12, HPA-1c, INT-60, INT-250, XA30.8, XA60.8; batch-73 XA100.8, XA160.8, XA200.8, X150.8): 13 checked, 2 needs_review (Cyrus 80 PRE too thin, v2.0 manual unreachable; XA200.8 Stereophile says RCA gain 6 dB lower → sens ~4.57 V vs 2.29 V stored). Fixes: XP-17 max out 22 V → null (XP-27 figure from a shared sheet); INT-60 4 Ω clipping note; X150.8 rated power verify cleared. Moon Audio 4 Ω ratings accepted as Pass figures. Remaining unchecked: batch 73 (rest)/74.
+- Owner ideas: settle Zout measured-with-cable vs DF-derived (XA25/XA60.8 measured, XA100/160/200.8 DF); ProAc 1 W basis at 4 Ω; Pass INT gain 29/35 web vs 30/36 manual and shipping setting; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). proac-loudspeakers.com, cyrusaudio.com, passlabs.com, bursonaudio.com downloads, audio.com.pl blocked from curl (catalogue PDF read via WebFetch); audio.com.pl K3 lab PDF, Burson lab report, Stereophile HPA-1 measurements, hifitest.de X150.8 unreachable.
+- Validator: 0 errors, 336 warnings (1087 files; new 0, XP-17 22 V warnings removed).
+
 ## 2026-12-13 12:38 (Asia/Shanghai) – batch 73, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (pass-labs-xa100-8, xa160-8, xa200-8, x150-8, x250-8, x350-8, x260-8, x600-8, xs150, xs300, xp-22, xp-32, xs-pre-2, xp-27, xs-phono); needs_review: 0. Measured: Stereophile XA200.8, XP-22, XP-27; Secrets (hometheaterhifi) X600.8, Xs 300; Alpha Audio X150.8 (partial); rest rated. Pass Labs queue done; ProAc continues at proac-response-d20r (549 todo rows left).
