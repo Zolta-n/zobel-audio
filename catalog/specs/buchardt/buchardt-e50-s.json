@@ -1,0 +1,57 @@
+{
+  "id": "buchardt-e50-s",
+  "name": "E50-S",
+  "category": "speaker",
+  "manufacturer": "Buchardt",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 4,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://buchardtaudio.com/products/e50-s: 'Impedance 4 ohms - does not dip under 4 ohm'; https://hifiplus.com/articles/buchardt-audio-introduces-the-e50-s/ 'Impedance: 4 ohms, minimum 4 ohms'; https://www.stereonet.com/news/buchardt-audio-unveils-new-e50-s-standmount-loudspeaker and https://darko.audio/2026/09/buchardts-e50-s-swaps-deep-bass-for-sensitivity/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://buchardtaudio.com/products/e50-s: '4 ohms - does not dip under 4 ohm'; https://hifiplus.com/articles/buchardt-audio-introduces-the-e50-s/ 'minimum 4 ohms'; https://www.stereonet.com/news/buchardt-audio-unveils-new-e50-s-standmount-loudspeaker 'said not to dip below that figure'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://buchardtaudio.com/products/e50-s: 'Sensitivity In-Room 91dB / Anechoic 88dB' – no reference condition stated; anechoic figure stored (https://hifiplus.com/articles/buchardt-audio-introduces-the-e50-s/, https://www.stereonet.com/news/buchardt-audio-unveils-new-e50-s-standmount-loudspeaker, https://darko.audio/2026/09/buchardts-e50-s-swaps-deep-bass-for-sensitivity/ same). If it were 1 W into 4 Ω the 2.83 V value would be 88 + 10·log10(2.83²/4) = 91.0 dB, so 88 is the conservative reading",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Buchardt publishes no power handling. Recommended amplifier power by room (Buchardt via https://www.stereonet.com/news/buchardt-audio-unveils-new-e50-s-standmount-loudspeaker; https://www.ecoustics.com/products/buchardt-audio-e50-s-bookshelf-speakers/): small room 15 W, medium 45 W, large room '100+ W' into 4 Ω – 100 W (top named figure, range open-ended) used. https://darko.audio/2026/09/buchardts-e50-s-swaps-deep-bass-for-sensitivity/: 'anything from a 15wpc tube amplifier upwards'",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://buchardtaudio.com/products/e50-s",
+    "https://www.stereonet.com/news/buchardt-audio-unveils-new-e50-s-standmount-loudspeaker",
+    "https://hifiplus.com/articles/buchardt-audio-introduces-the-e50-s/",
+    "https://darko.audio/2026/09/buchardts-e50-s-swaps-deep-bass-for-sensitivity/",
+    "https://www.ecoustics.com/products/buchardt-audio-e50-s-bookshelf-speakers/"
+  ],
+  "notes": "Flagship passive 2-way standmount (2025), sibling of the E50: 1\" custom Scan-Speak textile dome in waveguide + 7.5\" custom Satori TeXtreme woofer + 2× 6\" passive radiators, crossover 2,000 Hz 3rd-order Butterworth, 38 Hz–22 kHz in-room, 395×200×284 mm, 9 kg. Rated only (Buchardt, corroborated by StereoNET/hi-fi+/Darko): 4 Ω, does not dip below 4 Ω, 88 dB anechoic / 91 dB in-room (reference not stated – verify). No bench measurement found. Power handling = 100 W from Buchardt's room-size guide (15/45/100+ W, open-ended) – estimated_typical, verify."
+}

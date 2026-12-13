@@ -1,0 +1,255 @@
+{
+  "id": "moon-341",
+  "name": "341",
+  "category": "integrated",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9500,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9500,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9500,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9500,
+          "inputSensitivityVrms": 0.283
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0188,
+          "gainDb": 40,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf: rear-panel 'PHONO' single-ended RCA for MM and MC cartridges (menu-selected); https://www.ecoustics.com/products/moon-341-integrated-amplifier/: MM/MC menu presets",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf: same PHONO RCA input in MC mode (menu-selected); https://www.ecoustics.com/products/moon-341-integrated-amplifier/: MM/MC menu presets",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Input impedance 9.5 kΩ' – one figure for all line inputs (also https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf, https://listenup.com/products/moon-341-integrated-amplifier). Sibling 371 (same rated 9.5 kΩ) measured ~8 kΩ RCA but 19.2 kΩ XLR (Stereophile) – per-input split unpublished (RCA A1)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 V ÷ rated gain 40 dB (×100) = 0.283 V (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf). Moon rates 'Input sensitivity 0.3 V – 4 V' – lower end agrees; 4 V presumably with input offset/level trim",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Input impedance 9.5 kΩ' – one figure for all line inputs (also https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf, https://listenup.com/products/moon-341-integrated-amplifier). Sibling 371 (same rated 9.5 kΩ) measured ~8 kΩ RCA but 19.2 kΩ XLR (Stereophile) – per-input split unpublished (RCA A2)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 V ÷ rated gain 40 dB (×100) = 0.283 V (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf). Moon rates 'Input sensitivity 0.3 V – 4 V' – lower end agrees; 4 V presumably with input offset/level trim",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Input impedance 9.5 kΩ' – one figure for all line inputs (also https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf, https://listenup.com/products/moon-341-integrated-amplifier). Sibling 371 (same rated 9.5 kΩ) measured ~8 kΩ RCA but 19.2 kΩ XLR (Stereophile) – per-input split unpublished (RCA A3)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 V ÷ rated gain 40 dB (×100) = 0.283 V (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf). Moon rates 'Input sensitivity 0.3 V – 4 V' – lower end agrees; 4 V presumably with input offset/level trim",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Input impedance 9.5 kΩ' – one figure for all line inputs (also https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf, https://listenup.com/products/moon-341-integrated-amplifier). Sibling 371 (same rated 9.5 kΩ) measured ~8 kΩ RCA but 19.2 kΩ XLR (Stereophile) – per-input split unpublished (XLR BALANCED)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 V ÷ rated gain 40 dB (×100) = 0.283 V (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf). Moon rates 'Input sensitivity 0.3 V – 4 V' – lower end agrees; 4 V presumably with input offset/level trim",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Output Power (Stereo 8 Ω) 100 W', '(Stereo 4 Ω) 200 W'; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf; https://listenup.com/products/moon-341-integrated-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 4 Ω is the lowest rated load (no 2 Ω rating published; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 425 (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf) → 8/425 = 0.0188 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://simaudio.com/en/product/341-integrated-amplifier/: 'Gain 40 dB'; https://hometheaterhifi.com/press-releases/introducing-the-moon-341-integrated-amplifier/; https://listenup.com/products/moon-341-integrated-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100×8) = 28.28 V ÷ rated gain 40 dB (×100) = 0.283 V (https://simaudio.com/en/product/341-integrated-amplifier/; https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf). Moon rates 'Input sensitivity 0.3 V – 4 V' – lower end agrees; 4 V presumably with input offset/level trim",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://simaudio.com/en/product/341-integrated-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2026/10/User-Guide-341.pdf",
+    "https://listenup.com/products/moon-341-integrated-amplifier",
+    "https://www.ecoustics.com/products/moon-341-integrated-amplifier/",
+    "https://hometheaterhifi.com/press-releases/introducing-the-moon-341-integrated-amplifier/"
+  ],
+  "notes": "Compass Collection integrated (announced 15 Oct 2026, successor of 340i/340i X). No DAC/streaming (ecoustics; Ethernet = MOONLink control only, USB = service). Ports per User Guide rear panel: inputs.0/1 PHONO RCA as MM/MC (one physical input, menu presets), inputs.2–4 RCA A1–A3, inputs.5 XLR BALANCED; outputs.0 speakers, outputs.1 ANALOG OUTPUT variable pre-out (connector not stated in the guide – modelled RCA like the 371's 'Preamp Outs on RCA'; verify), outputs.2 front ¼\" TRS headphone. Rated only (simaudio.com / User Guide / ListenUp / ecoustics agree): 100 W/8 Ω, 200 W/4 Ω, gain 40 dB, Zin 9.5 kΩ (single figure), sensitivity '0.3–4 V', DF 425, THD 0.009% @1 W / 0.003% @100 W, S/N 108 dB. No bench test found (too new, reviews from 29 Oct 2026). NOT PUBLISHED: phono gain/loading (MM/MC presets only), pre-out level/Zout, headphone specs. FOR THE CHECKER: (1) Zin 9.5 kΩ applied to RCA and XLR – on the sibling 371 (same rated figures) Stereophile measured ~8 kΩ RCA vs 19.2 kΩ XLR and 37.5 dB gain vs rated 40 dB, so the 341 may behave the same; (2) phono presets likely as 371 (40/60 dB, 47 kΩ/100 pF MM, 1 kΩ MC) but unconfirmed for the 341 – left null."
+}

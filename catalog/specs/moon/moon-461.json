@@ -1,0 +1,116 @@
+{
+  "id": "moon-461",
+  "name": "461",
+  "category": "power_amp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0188,
+          "gainDb": 31,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Input Impedance 22 kΩ' – one figure, not split RCA/XLR (https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf; https://soundnews.net/?p=15656 same) (UNBAL. INPUT RCA)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Input Sensitivity 1 V' (one figure for both inputs; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf, https://soundnews.net/?p=15656 same). Check: √(150×8) = 34.64 V ÷ 10^(31/20) = 0.976 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Input Impedance 22 kΩ' – one figure, not split RCA/XLR (https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf; https://soundnews.net/?p=15656 same) (BAL. INPUT XLR)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Input Sensitivity 1 V' (one figure for both inputs; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf, https://soundnews.net/?p=15656 same). Check: √(150×8) = 34.64 V ÷ 10^(31/20) = 0.976 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Output Power (Stereo 8 Ω) 150 W', '(Stereo 4 Ω) 300 W'; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf; https://soundnews.net/?p=15656 same (stereo mode; bridged mono 450 W/8 Ω not modelled)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 4 Ω is the lowest rated stereo load (no 2 Ω rating; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 425 (https://simaudio.com/en/product/461-power-amplifier/; https://soundnews.net/?p=15656) → 8/425 = 0.0188 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Gain 31 dB'; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf; https://soundnews.net/?p=15656 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/461-power-amplifier/: 'Input Sensitivity 1 V' (one figure for both inputs; https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf, https://soundnews.net/?p=15656 same). Check: √(150×8) = 34.64 V ÷ 10^(31/20) = 0.976 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://simaudio.com/en/product/461-power-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2026/05/User-Guide-461.pdf",
+    "https://soundnews.net/?p=15656",
+    "https://www.whathifi.com/au/hi-fi/moons-new-491-streaming-preamp-and-461-stereo-power-amp-is-a-formidable-combination-our-first-impressions-left-us-wanting-more"
+  ],
+  "notes": "Compass stereo power amp (class AB, MDCA, dual-mono MHP supplies), switchable stereo / bridged mono / bi-amp mono. Ports per User Guide: inputs.0 UNBAL. RCA, inputs.1 BAL. XLR (rear INPUT switch selects one), outputs.0 speaker binding posts. Rated only – no bench test found (no Stereophile/HFN/SoundStage!/ASR lab data as of Dec 2026). Rated: 150 W/8 Ω, 300 W/4 Ω stereo; bridged mono 450 W/8 Ω (not modelled, no bridged 4 Ω rating); gain 31 dB; sensitivity 1 V (consistent with 150 W @ 31 dB); Zin 22 kΩ; DF 425; THD+N 0.005% @1 W / 0.003% @150 W; S/N 114 dB; FR 2 Hz–100 kHz (simaudio.com; soundnews says 5 Hz). FOR THE CHECKER: Zin 22 kΩ is a single figure applied to both RCA and XLR (verify – balanced is often higher on Moon amps)."
+}

@@ -1,0 +1,358 @@
+{
+  "id": "moon-371",
+  "name": "371",
+  "category": "integrated",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 43000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 980,
+          "inputCapacitancePf": 0,
+          "gainDb": 60
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 8000,
+          "inputSensitivityVrms": 0.377
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 19200,
+          "inputSensitivityVrms": 0.377
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 135
+            },
+            {
+              "ohm": 4,
+              "watts": 265
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.05,
+          "gainDb": 37.5,
+          "inputSensitivityVrms": 0.377
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null,
+          "gainDb": 6
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 327,
+          "maxVrms": null,
+          "maxCurrentMa": null,
+          "gainDb": 37.5
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 108.9,
+      "thdPlusNPct": 0.002,
+      "intrinsicJitterPs": 10,
+      "chipset": "ESS ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf: 'PHONO' RCA, MM/MC switchable; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements: MM input impedance measured 43k ohms at 20 Hz and 1 kHz, 34.4k at 20 kHz (spec 47k; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier: fixed MM loading 47k ohms/100 pF)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier: 'fixed loading settings: 47k ohms and 100pF for moving magnet cartridges'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: 'MM or MC configurations, with 40dB and 60dB gain'; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier ~40 dB MM; https://www.whathifi.com/hi-fi/music-streamers/moon-371 40 dB. Stereophile (https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements) measured 45.7 dB phono→RCA out at max volume, minus 6 dB measured RCA line gain (https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements) ≈ 39.7 dB – consistent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf: same PHONO RCA input in MC mode; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements: MC input impedance measured 980 ohms 20 Hz–20 kHz (spec 1000 ohms; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier: '1k ohms and 0pF for moving coil')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier: MC loading '1k ohms and 0pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: MC 60 dB; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier ~60 dB; https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements: measured MC gain 20 dB higher than MM",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: unbalanced input 8k ohms at 20 Hz and 1 kHz, 7.5k at 20 kHz (spec 9.5k, https://simaudio.com/en/product/371-network-player-amplifier/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω (https://simaudio.com/en/product/371-network-player-amplifier/) → 28.28 V ÷ measured gain 37.5 dB (×74.99, https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements, same for RCA and XLR) = 0.377 V. Rated 'Input sensitivity 0.3 V – 4 V' / gain 40 dB would give 0.283 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: balanced input impedance 19.2k ohms across the audioband (rated single figure 9.5 kΩ, https://simaudio.com/en/product/371-network-player-amplifier/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω (https://simaudio.com/en/product/371-network-player-amplifier/) → 28.28 V ÷ measured gain 37.5 dB (×74.99, https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements, same for RCA and XLR) = 0.377 V. Rated 'Input sensitivity 0.3 V – 4 V' / gain 40 dB would give 0.283 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf: optical and coax (S/PDIF) inputs carry two-channel PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF / AES3 (IEC 60958) audio words are max 24 bit – interface limit, not a Moon figure",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf: S/PDIF coax inputs carry two-channel PCM (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: 'two coaxial (to 192kHz)' (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF / AES3 (IEC 60958) audio words are max 24 bit – interface limit, not a Moon figure",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf: S/PDIF coax inputs carry two-channel PCM (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: 'two coaxial (to 192kHz)' (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: S/PDIF / AES3 (IEC 60958) audio words are max 24 bit – interface limit, not a Moon figure",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: clipping (1% THD+N) 135 W/8 Ω (21.3 dBW), 265 W/4 Ω (21.2 dBW). HFN lab (https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf) <1% THD: 140 W/8 Ω, 260 W/4 Ω; dynamic 140/254/395/105 W (8/4/2/1 Ω). Rated 100 W/8 Ω, 200 W/4 Ω (https://simaudio.com/en/product/371-network-player-amplifier/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/371-network-player-amplifier/: 4 Ω is the lowest rated load (no 2 Ω rating; HFN drove 2 Ω/1 Ω dynamically, https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: 0.02 ohm at 20 Hz and 1 kHz, 0.05 ohm at 20 kHz (20 kHz worst case stored); HFN lab 0.018–0.048 Ω 20 Hz–20 kHz (https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf). Rated DF 425 → 8/425 = 0.019 Ω",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: 37.5 dB into 8 Ω from balanced and unbalanced inputs, volume at maximum (rated 40 dB, https://simaudio.com/en/product/371-network-player-amplifier/; HFN https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: '+31.5dB' with Offset 0 dB – volume position not stated)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω (https://simaudio.com/en/product/371-network-player-amplifier/) → 28.28 V ÷ measured gain 37.5 dB (×74.99, https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements, same for RCA and XLR) = 0.377 V. Rated 'Input sensitivity 0.3 V – 4 V' / gain 40 dB would give 0.283 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: RCA (preamp) output impedance 50 ohms 20 Hz–20 kHz; HFN (https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf) 'Output imp. Pre 49ohm'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: voltage gain to RCA output 6 dB (volume max)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: headphone output impedance 327 ohms, 20 Hz–20 kHz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements: headphone output gain 37.5 dB into 100k ohms (volume max)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: HFN lab 'A-wtd S/N ratio (DAC) 108.9dB' – S/N used as dynamic-range proxy (rated S/N 108 dB is for the amp, https://simaudio.com/en/product/371-network-player-amplifier/)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: HFN lab 'Distortion (DAC, 0dBFs) 0.0008-0.002%' (20 Hz–20 kHz) – worst case stored; published as distortion, not THD+N. Stereophile (https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements) 19.1 kHz harmonics ≤ –90 dB",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: 'Digital jitter (48kHz / 96kHz) <10psec / <10psec' – upper bound stored; Stereophile (https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements) J-test showed no jitter sidebands (no number)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier: 'ESS ES9039Q2M two-channel converter chip'; https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf: 'ES9039Q2M-based DAC board'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-measurements",
+    "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier-more-measurements",
+    "https://stereophile.com/content/moon-simaudio-371-streaming-integrated-amplifier",
+    "https://simaudio.com/wp-content/uploads/2026/04/HFN-May-Simaudio-MOON-371_Reprint-LOW.pdf",
+    "https://simaudio.com/en/product/371-network-player-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2025/09/User-Guide-371-3.pdf",
+    "https://www.whathifi.com/hi-fi/music-streamers/moon-371",
+    "https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/simaudio-moon-371-network-player-amplifier-review/"
+  ],
+  "notes": "Compass network player amplifier (MiND 2 streaming, ES9039Q2M DAC, MM/MC phono, headphone). Ports (User Guide rear panel; Stereophile/What Hi-Fi/HFN): inputs.0/1 PHONO RCA as MM/MC (one physical input), inputs.2 RCA A1, inputs.3 XLR, inputs.4 optical (1×; Stereophile and What Hi-Fi list one Toslink), inputs.5/6 coax S/PDIF ×2; HDMI ARC (48 kHz per HFN), USB-C host (storage, to 384 kHz/DSD256), Ethernet/MiND, Bluetooth not modelled. Outputs: speakers, outputs.1 RCA variable pre-out, outputs.2 ¼\" TRS headphone (mutes speakers). Bench (Stereophile + HFN lab) kept over rated: power 135/265 W (HFN 140/260) vs rated 100/200 W; gain 37.5 dB vs rated 40 dB; Zin RCA 8 kΩ / XLR 19.2 kΩ vs rated 9.5 kΩ; phono Zin 43 kΩ MM / 980 Ω MC vs 47k/1k; amp A-wtd S/N 86.2 dB re 2.83 V (Stereophile), 89.7 dB (HFN). DAC: HFN S/N 108.9 dB, 0.0008–0.002%, <10 ps jitter; Stereophile ~19-bit resolution, IMD –114 dB. Phono gain stored as rated 40/60 dB (Stereophile-consistent). FOR THE CHECKER: (1) headphone Zout 327 Ω is the measured value (series-resistor fed from the power amp – unusual, validator WARN expected); headphone max V/current not measured (gain equals speaker gain, speaker clipped at 32.9 V); (2) pre-out max level not measured/published; (3) optical max sample rate unpublished (User Guide format table lost its checkmarks); (4) HFN '+31.5 dB' gain at Offset 0 dB vs Stereophile 37.5 dB at max volume – Stereophile kept; (5) User Guide extraction suggested 2× optical – reviews say 1, modelled 1."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "moon-641",
+  "name": "641",
+  "category": "integrated",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      { "domain": "line", "connector": "rca", "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 22000, "inputSensitivityVrms": 0.3 } },
+      { "domain": "line", "connector": "rca", "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 22000, "inputSensitivityVrms": 0.3 } },
+      { "domain": "line", "connector": "rca", "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 22000, "inputSensitivityVrms": 0.3 } },
+      { "domain": "line", "connector": "rca", "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 22000, "inputSensitivityVrms": 0.3 } },
+      { "domain": "line", "connector": "xlr", "balanced": true,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 22000, "inputSensitivityVrms": 0.3 } }
+    ],
+    "outputs": [
+      { "domain": "speaker", "connector": "speaker_binding", "balanced": false,
+        "specs": { "kind": "speaker_out",
+          "powerW": [ { "ohm": 8, "watts": 125 }, { "ohm": 4, "watts": 250 } ],
+          "ratedMinImpedanceOhm": 4, "outputImpedanceOhm": 0.011, "gainDb": 40, "inputSensitivityVrms": 0.3 } },
+      { "domain": "line", "connector": "rca", "balanced": false,
+        "specs": { "kind": "line_out", "outputImpedanceOhm": null, "maxOutputVrms": null } }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Impedance 22 kΩ' (single figure, not split RCA/XLR); same on https://simaudio.com/en/product/641-integrated-amplifier/ (RCA input A1 of 4)", "confidence": "rated", "status": "filled", "corroborated": true },
+    "inputs.0.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound stored (= level for full 125 W/8 Ω; consistent with 40 dB gain: √(125×8)=31.6 V / 10^(40/20) = 0.316 V)", "confidence": "rated", "status": "filled" },
+    "inputs.1.inputImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Impedance 22 kΩ' (RCA input A2 of 4)", "confidence": "rated", "status": "filled", "corroborated": true },
+    "inputs.1.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound stored (RCA input A2)", "confidence": "rated", "status": "filled" },
+    "inputs.2.inputImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Impedance 22 kΩ' (RCA input A3 of 4)", "confidence": "rated", "status": "filled", "corroborated": true },
+    "inputs.2.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound stored (RCA input A3)", "confidence": "rated", "status": "filled" },
+    "inputs.3.inputImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Impedance 22 kΩ' (RCA input A4 of 4)", "confidence": "rated", "status": "filled", "corroborated": true },
+    "inputs.3.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound stored (RCA input A4)", "confidence": "rated", "status": "filled" },
+    "inputs.4.inputImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: single 'Input Impedance 22 kΩ' applied to the BALANCED (XLR) input (count 1 per https://hometheaterhifi.com/reviews/amplifier/moon-681-network-player-dac-and-moon-641-integrated-amplifier-review/ and https://www.whathifi.com/reviews/moon-641) – balanced Zin not stated separately, verify", "confidence": "rated", "status": "verify" },
+    "inputs.4.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound applied to the XLR input (not stated per input type), verify", "confidence": "rated", "status": "verify" },
+    "outputs.0.powerW": { "source": "https://simaudio.com/en/product/641-integrated-amplifier/ and https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 125 W/8 Ω, 250 W/4 Ω stereo; same on https://hometheaterhifi.com/reviews/amplifier/moon-681-network-player-dac-and-moon-641-integrated-amplifier-review/", "confidence": "rated", "status": "filled", "corroborated": true },
+    "outputs.0.ratedMinImpedanceOhm": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: lowest rated load 4 Ω (no 2 Ω rating)", "confidence": "rated", "status": "filled" },
+    "outputs.0.outputImpedanceOhm": { "source": "derived: 8 Ω / damping factor 700 (https://simaudio.com/en/product/641-integrated-amplifier/, manual) = 0.0114 Ω", "confidence": "derived", "status": "filled" },
+    "outputs.0.gainDb": { "source": "https://simaudio.com/en/product/641-integrated-amplifier/: 'Gain 40 dB' (manual same); cross-check 20·log10(31.6 V / 0.3 V) = 40.5 dB from rated 125 W/8 Ω and 300 mV sensitivity", "confidence": "rated", "status": "filled", "corroborated": true },
+    "outputs.0.inputSensitivityVrms": { "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf: 'Input Sensitivity 300 mV – 6 V' – lower bound = full rated power", "confidence": "rated", "status": "filled" }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 1, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 1, "field": "maxOutputVrms" }
+  ],
+  "sources": [
+    "https://simaudio.com/en/product/641-integrated-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-641-_En.pdf",
+    "https://hometheaterhifi.com/reviews/amplifier/moon-681-network-player-dac-and-moon-641-integrated-amplifier-review/",
+    "https://www.whathifi.com/reviews/moon-641"
+  ],
+  "notes": "North Collection 125 W integrated (pre + power only; companion streamer is 681). Ports: inputs.0–3 RCA A1–A4, inputs.4 one balanced XLR (count from HomeTheaterHifi/What Hi-Fi; manual just says 'BALANCED'); outputs.0 speakers, outputs.1 RCA line out switchable Variable/Fixed (no XLR out, no headphone, no phono, no DAC; RJ-45 for control). Rated (simaudio.com + manual 2025-10-20): 125 W/8 Ω, 250 W/4 Ω, gain 40 dB, 300 mV–6 V sensitivity, Zin 22 kΩ, DF 700, S/N 109 dB, THD+N 0.008% @1 W / 0.003% @125 W, IMD 0.06%, 2 Hz–90 kHz −3 dB. No bench measurement found (What Hi-Fi/Trusted Reviews/HomeTheaterHifi/Enjoy the Music are listening reviews; no HFN/Stereophile/SoundStage lab). FOR THE CHECKER: (1) '6 V' upper bound probably = max input, not stored as maxInputVrms; (2) XLR Zin/sensitivity assumed equal to the single published figure; (3) line-out Zout/level unpublished."
+}

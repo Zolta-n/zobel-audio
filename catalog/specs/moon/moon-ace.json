@@ -1,0 +1,406 @@
+{
+  "id": "moon-ace",
+  "name": "ACE",
+  "category": "integrated",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22100,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22100,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22100,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 85
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 37,
+          "inputSensitivityVrms": 0.37
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "intrinsicJitterPs": 150,
+      "chipset": "ESS Sabre ES9010K2M (2×)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual (ACE Nēo manual 2016, spec p.30): 'Input impedance 22,100 Ω'; same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (RCA A1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Input sensitivity 370 mV – 3.0 V RMS' – lower bound stored (= full power); same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (RCA A1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual (ACE Nēo manual 2016, spec p.30): 'Input impedance 22,100 Ω'; same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (RCA A2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Input sensitivity 370 mV – 3.0 V RMS' – lower bound stored (= full power); same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (RCA A2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual (ACE Nēo manual 2016, spec p.30): 'Input impedance 22,100 Ω'; same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (front 3.5 mm 'MP IN') – single figure applied to the front 3.5 mm input, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Input sensitivity 370 mV – 3.0 V RMS' – lower bound stored (= full power); same on https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf and https://listenup.com/products/moon-ace-streaming-integrated-amplifier (front 3.5 mm 'MP IN') – single figure applied to the front 3.5 mm input, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Moving magnet phono' section; MM only (rear 'PHONO' RCA pair)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: MM phono 'Input impedance 47K ohms'; https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player 47 kOhm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: MM phono 'Input capacitance 100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.gainDb": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: MM phono 'Gain 40 dB' (overload 58 mV RMS at 40 dB); https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player 40 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: PCM and DSD64/128/256 via USB; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf 'DSD64, DSD128 & DSD256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'PCM 44.1–384 kHz (352.8 and 384 kHz via USB only)'; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf '44.1 - 384kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '16–32 bit (32-bit via USB only)'; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf '16 - 32 bits'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DSD256 (USB only) = 11.3 MHz; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf 'DSD256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.usbMode": {
+      "source": "https://manuals.online/moon/amplifier/ace-neo-series/user-manual/1vtn4: 'Fully asynchronous DAC'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DSD is USB-only (DSD64 also via MiND network) → PCM only on S/PDIF coax 1",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '352.8 and 384 kHz via USB only' → 192 kHz is the highest remaining PCM rate for S/PDIF coax 1; per-input chart garbled in all manual copies – verify (optical may be lower)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '32-bit via USB only' → 24-bit on S/PDIF coax 1 – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.formats": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DSD is USB-only (DSD64 also via MiND network) → PCM only on S/PDIF coax 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '352.8 and 384 kHz via USB only' → 192 kHz is the highest remaining PCM rate for S/PDIF coax 2; per-input chart garbled in all manual copies – verify (optical may be lower)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '32-bit via USB only' → 24-bit on S/PDIF coax 2 – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.formats": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DSD is USB-only (DSD64 also via MiND network) → PCM only on TosLink optical 1",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '352.8 and 384 kHz via USB only' → 192 kHz is the highest remaining PCM rate for TosLink optical 1; per-input chart garbled in all manual copies – verify (optical may be lower)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '32-bit via USB only' → 24-bit on TosLink optical 1 – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.formats": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DSD is USB-only (DSD64 also via MiND network) → PCM only on TosLink optical 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '352.8 and 384 kHz via USB only' → 192 kHz is the highest remaining PCM rate for TosLink optical 2; per-input chart garbled in all manual copies – verify (optical may be lower)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '32-bit via USB only' → 24-bit on TosLink optical 2 – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: '50 W per channel into 8 Ω, 85 W per channel into 4 Ω'; https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player 50/85 W; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf, https://listenup.com/products/moon-ace-streaming-integrated-amplifier, https://www.safeandsoundhq.com/products/simaudio-ace-all-in-one-music-player 50 W/8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: lowest rated load 4 Ω (85 W)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Gain 37 dB'; https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf, https://listenup.com/products/moon-ace-streaming-integrated-amplifier 37 dB. Note: rated 370 mV for 50 W/8 Ω (20 V) implies 34.7 dB – Simaudio figures inconsistent by ~2 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Input sensitivity 370 mV – 3.0 V RMS' – lower bound",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: DAC 'Dynamic range 115 dB' (S/N 110 dB); https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player DAC S/N 115 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://manualmachine.com/moon/aceneo/20817245-owners-manual: 'Intrinsic jitter < 150 ps RMS' – upper bound stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.safeandsoundhq.com/products/simaudio-ace-all-in-one-music-player: '2x ESS Sabre ES9010K2M'; https://manualmachine.com/moon/aceneo/20817245-owners-manual and https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player 'ESS9010'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://simaudio.com/en/product/ace-all-in-one-music-player",
+    "https://manualmachine.com/moon/aceneo/20817245-owners-manual",
+    "https://simaudio.com/wp-content/uploads/2018/04/102_en_detail_v_all-in-one-music-player.pdf",
+    "https://manuals.online/moon/amplifier/ace-neo-series/user-manual/1vtn4",
+    "https://addictedtoaudio.com.au/products/simaudio-moon-ace-all-in-one-music-player",
+    "https://listenup.com/products/moon-ace-streaming-integrated-amplifier",
+    "https://www.safeandsoundhq.com/products/simaudio-ace-all-in-one-music-player"
+  ],
+  "notes": "ACE All-in-One (formerly 'Nēo ACE'; current page/retailers show same 50 W, 37 dB, 22.1 kΩ, ES9010 spec, now with MiND 2 streaming – AirPlay 2, Roon Ready, Spotify/TIDAL Connect, MQA per ListenUp). simaudio.com product page shows no specs; figures from the ACE Nēo owner's manual (date code 20160426) + Simaudio detail sheet (2018) + retailer copies. Ports (manual p.25): inputs.0–1 RCA A1/A2, inputs.2 front 3.5 mm MP IN, inputs.3 MM phono RCA (47 kΩ/100 pF/40 dB, overload 58 mV), inputs.4 USB-B, inputs.5–6 coax, inputs.7–8 optical; Bluetooth aptX and MiND Ethernet/Wi-Fi not modelled; outputs.0 speakers, outputs.1 RCA OUTPUT (variable pre/sub out, tracks volume), outputs.2 6.3 mm headphone (mutes speakers/pre-out). Rated: 50 W/8 Ω, 85 W/4 Ω, 37 dB, 370 mV–3 V, S/N 100 dB, THD 0.02%; DAC DR 115 dB, S/N 110 dB, THD 0.001% @0 dBFS (THD only, not THD+N – not stored), jitter <150 ps. No bench measurement found (no Stereophile/HFN/SoundStage lab of ACE). FOR THE CHECKER: (1) no damping factor/Zout, pre-out or headphone data published – null; (2) coax/optical 192/24 inferred from 'USB-only' rules (verify; per-input chart unreadable); (3) 37 dB vs 34.7 dB implied by 370 mV; (4) confirm the current MiND 2 unit has unchanged electrical specs (current spec sheet not reachable)."
+}

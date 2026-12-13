@@ -1,0 +1,54 @@
+{
+  "id": "buchardt-p300",
+  "name": "P300",
+  "category": "speaker",
+  "manufacturer": "Buchardt",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://buchardtaudio.com/products/p300: 'Impedance 4 ohms'; https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ '4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://buchardtaudio.com/products/p300: 'Sensitivity 86 dB' – neither reference condition nor in-room/anechoic stated (Buchardt quotes both for newer models, in-room = anechoic + 3 dB); https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ '86 dB, 4 ohms'. Stored as-is; a 1 W/4 Ω reading would give 89.0 dB at 2.83 V, an in-room reading ~83 dB anechoic",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Buchardt publishes no power handling; top of recommended amplifier power '50 - 200 W' (https://buchardtaudio.com/products/p300; https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ same)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://buchardtaudio.com/products/p300",
+    "https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/"
+  ],
+  "notes": "Compact 2-way passive-radiator standmount (2022): 0.74\" fabric dome in CDC aluminium waveguide + 6\" paper-cone woofer + 5×8\" long-stroke passive radiator, crossover 2,900 Hz, 37 Hz–40 kHz ±3 dB in-room, 365×180×280 mm, 6.3 kg. Rated only (Buchardt, ecoustics same): 4 Ω, 86 dB (reference and in-room/anechoic basis not stated – verify), recommended amp 50–200 W. No min impedance published; no bench measurement found (TAS review text not accessible). Power handling = top of amp range (estimated_typical, verify)."
+}

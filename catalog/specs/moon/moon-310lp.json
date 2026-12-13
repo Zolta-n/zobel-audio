@@ -1,0 +1,130 @@
+{
+  "id": "moon-310lp",
+  "name": "310LP",
+  "category": "preamp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "inputCapacitancePf": 0,
+          "gainDb": 54
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: MM setting of the single RCA input ('leave the jumpers at 47kΩ for MM')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: MM load 47 kΩ (selectable 10/100/470/1k/47k Ω); https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1668-simaudio-moon-310lp-phono-preamplifier same list",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: factory default 40 dB at the RCA output (gain 40/54/60/66 dB RCA; XLR output +6 dB = 46/60/66/72 dB); https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1668-simaudio-moon-310lp-phono-preamplifier, https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf 40–72 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: MC setting of the same RCA input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: MC 'try 10Ω to 1kΩ' – top of MC range stored (house convention, as primaluna-evo-100-phonostage-v2); selectable 10/100/470/1k Ω (spec table lists 47 Ω as lowest – conflict) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: suggested MC capacitance 0 pF (selectable 0/100/470 pF)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf: MC gain 54/60/66 dB at RCA output (manual: 54 dB for >1.5 mV, 60 dB for 0.7–1.5 mV, 66 dB for ≤0.7 mV) – lowest MC setting stored; XLR output +6 dB; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1668-simaudio-moon-310lp-phono-preamplifier same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/neo-310lp-phono-preamplifier/: 'Output impedance 50Ω' (not split RCA/XLR)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/neo-310lp-phono-preamplifier/: single 'Output impedance 50Ω' applied to the balanced XLR output – verify (balanced Zout often 2×)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://simaudio.com/en/product/neo-310lp-phono-preamplifier/",
+    "https://simaudio.com/wp-content/uploads/2018/03/310LP_Manual_EN.pdf",
+    "https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1668-simaudio-moon-310lp-phono-preamplifier"
+  ],
+  "notes": "Solid-state MM/MC phono stage (balanced output stage), upgradable with 320S external PSU. Ports (manual): ONE RCA phono input (inputs.0 MM, inputs.1 MC of the same socket), outputs.0 RCA, outputs.1 XLR (XLR adds +6 dB to every gain setting). Rated (simaudio.com page + manual + 2019 chart): gain 40/54/60/66 dB RCA (46/60/66/72 XLR), load 10(or 47)/100/470/1k/47k Ω, 0/100/470 pF, RIAA/IEC, Zout 50 Ω, overload 58/11/6/3 mV @40/54/60/66 dB, S/N 110 dBr @40 dB / 88 dBr @66 dB, THD 0.001%, IMD 0.009%, ±0.5 dB. No bench measurement found (SoundStage! review 1668 points to a separate lab article not located; Audio (PL) test PDF on audio.com.pl blocked by robots). FOR THE CHECKER: (1) MM default capacitance not stated – null; (2) max output unpublished; (3) MC impedance top-of-range and lowest MC gain stored per house convention; (4) XLR Zout assumed = 50 Ω; (5) lowest load 10 Ω (manual settings/SoundStage) vs 47 Ω (manual spec table)."
+}
