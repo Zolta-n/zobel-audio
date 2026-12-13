@@ -1,0 +1,54 @@
+{
+  "id": "proac-k6",
+  "name": "K6",
+  "category": "speaker",
+  "manufacturer": "ProAc",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf (K6 page: 'Nominal Impedance 4Ω'); https://audio.com.pl/files/4/1/4/414-pro_ac_k.pdf maker table 'Impedancja znamionowa [Ω] 4'; https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/proac-k6-66859 '4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "ProAc publishes no power handling; top of 'Recommended Amplifiers 10 - 250W' (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf; https://www.proac-loudspeakers.com/products/k6/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://audio.com.pl/files/4/1/4/414-pro_ac_k.pdf (Audio, Poland, lab test of K6): 'w naszym pomiarze osiągnęliśmy ok. 87-88 dB ... przy napięciu 2,83 V' – lower end of the published measured range stored (conservative)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://audio.com.pl/files/4/1/4/414-pro_ac_k.pdf (Audio, Poland, lab test of K6): '3-omowe minimum przy stu kilkudziesięciu hercach' (3 Ω minimum at ~100–200 Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf",
+    "https://www.proac-loudspeakers.com/products/k6/",
+    "https://audio.com.pl/files/4/1/4/414-pro_ac_k.pdf",
+    "https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/proac-k6-66859"
+  ],
+  "notes": "3-way floorstander: 2× 165 mm polymer-impregnated Kevlar bass, 50 mm soft-dome mid with CNC aluminium air coupling, ProAc ribbon tweeter. Rated (ProAc catalogue issue 26 + product page): 4 Ω nominal, 90 dB linear 1 W/1 m (= 93.0 dB/2.83 V derived at 4 Ω), recommended amps 10–250 W, FR 25 Hz–30 kHz; no power-handling or minimum-impedance figure published. Bench (Audio magazine, Poland, audio.com.pl PDF 414; the review calls K6 the first/only K-series model, i.e. the original 2016-era K6 – same model name/driver line-up as current catalogue): measured sensitivity ~87–88 dB at 2.83 V/1 m, minimum impedance 3 Ω at ~150 Hz. Measured sensitivity is ~5–6 dB below the converted rating (93.0 dB), so the measured figure is kept per runbook (87 dB, lower end of the stated range); the magazine's own maker-data table even prints 88 dB/1 W. Rated 90 dB/1 W kept here for reference. Power handling = top of recommended amp range (estimated_typical/verify). Prices: see devices.csv."
+}

@@ -1,0 +1,225 @@
+{
+  "id": "burson-soloist-prime",
+  "name": "Soloist Prime",
+  "category": "headphone_amp",
+  "manufacturer": "Burson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 22000,
+          "inputSensitivityVrms": 4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 20,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 12000
+            },
+            {
+              "ohm": 100,
+              "mw": 9000
+            },
+            {
+              "ohm": 150,
+              "mw": 5000
+            },
+            {
+              "ohm": 300,
+              "mw": 2000
+            }
+          ],
+          "gainDb": 14
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 20,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 12000
+            },
+            {
+              "ohm": 100,
+              "mw": 9000
+            },
+            {
+              "ohm": 150,
+              "mw": 5000
+            },
+            {
+              "ohm": 300,
+              "mw": 2000
+            }
+          ],
+          "gainDb": 14
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 13.86,
+          "maxCurrentMa": 433.0,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 6000
+            },
+            {
+              "ohm": 100,
+              "mw": 4500
+            },
+            {
+              "ohm": 150,
+              "mw": 2500
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Input Impedance 22K' – single figure, not split per input; applied to XLR",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Input sensitivity 4 Vrms for 12 W @ 32 Ω' (consistent with 14 dB gain: √(12·32)=19.6 V ÷ 10^(14/20)=3.9 V); single figure, not split per input; applied to XLR",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Input Impedance 22K' – single figure, not split per input; applied to RCA",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Input sensitivity 4 Vrms for 12 W @ 32 Ω' (consistent with 14 dB gain: √(12·32)=19.6 V ÷ 10^(14/20)=3.9 V); single figure, not split per input; applied to RCA",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Output Impedance 0.5 Ω' (one figure for all headphone outputs; damping factor '>50 @ 32 Ω' implies <0.64 Ω, consistent)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): High gain XLR 12 W/32 Ω, 9 W/100 Ω, 5 W/150 Ω, 2 W/300 Ω; https://bloomaudio.com/products/burson-audio-soloist-prime-voyager '12W@32ohm per channel, XLR'; https://bursonaudio.com/products/soloist-prime-voyager/ '12W XLR'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): gain line 'High 14 dB (20 V)'; corroborated by √(12 W·32 Ω)=19.6 V. NOTE rated 9 W/100 Ω implies 30 V and 2 W/300 Ω 24.5 V – inconsistent with 20 V, lower stated 20 V kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated 12 W into 32 Ω XLR (https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'); https://bloomaudio.com/products/burson-audio-soloist-prime-voyager) = √(12/32) = 0.612 A = 612.4 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): gain 'High 14 dB (20 V), Medium 8 dB (14 V), IEM 3 dB (6 V)' – high gain stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Output Impedance 0.5 Ω' (one figure for all headphone outputs; damping factor '>50 @ 32 Ω' implies <0.64 Ω, consistent)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): High gain XLR 12 W/32 Ω, 9 W/100 Ω, 5 W/150 Ω, 2 W/300 Ω; https://bloomaudio.com/products/burson-audio-soloist-prime-voyager '12W@32ohm per channel, XLR'; https://bursonaudio.com/products/soloist-prime-voyager/ '12W XLR' – XLR rating applied to the balanced 4.4 mm jack (spec table only names XLR)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): gain line 'High 14 dB (20 V)'; corroborated by √(12 W·32 Ω)=19.6 V. NOTE rated 9 W/100 Ω implies 30 V and 2 W/300 Ω 24.5 V – inconsistent with 20 V, lower stated 20 V kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated 12 W into 32 Ω XLR (https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'); https://bloomaudio.com/products/burson-audio-soloist-prime-voyager) = √(12/32) = 0.612 A = 612.4 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): gain 'High 14 dB (20 V), Medium 8 dB (14 V), IEM 3 dB (6 V)' – high gain stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): 'Output Impedance 0.5 Ω' (one figure for all headphone outputs; damping factor '>50 @ 32 Ω' implies <0.64 Ω, consistent)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager'): High gain SE 6 W/32 Ω, 4.5 W/100 Ω, 2.5 W/150 Ω, 1 W/300 Ω; https://bursonaudio.com/products/soloist-prime-voyager/ '6W SE'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(P·R) from rated 6 W into 32 Ω SE (https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager')) = √(6·32) = 13.86 V (= 20 V balanced ÷ √2); 1 W/300 Ω rating would imply 17.3 V – lower figure kept",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated 6 W into 32 Ω SE (https://www.eliteaudiouk.com/product-page/burson-soloist-voyager (retailer copy of Burson spec table for 'Burson SOLOIST PRIME Voyager')) = √(6/32) = 0.433 A = 433.0 mA",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.eliteaudiouk.com/product-page/burson-soloist-voyager",
+    "https://bloomaudio.com/products/burson-audio-soloist-prime-voyager",
+    "https://bursonaudio.com/products/soloist-prime-voyager/",
+    "https://apos.audio/products/burson-soloist-prime-headphone-power-amplifier",
+    "https://www.worldwidestereo.com/products/burson-audio-soloist-prime-balanced-headphone-power-amp-deluxe"
+  ],
+  "notes": "Voyager-series pure Class-A headphone power amplifier (no volume control – level set upstream; no preamp/line outputs; true dual-mono, MOSFET output, V7 Vivid Pro discrete opamps). Ports per Elite Audio UK and Bloom Audio spec lists: inputs.0 XLR balanced, inputs.1 RCA (plus 3.5 mm 12 V trigger, not modelled); outputs.0 4-pin XLR, outputs.1 4.4 mm (connector enum has no 4.4 mm → trs + balanced), outputs.2 6.35 mm SE. Three gain/output modes on the same jacks: High 14 dB (20 V; 12 W/32 Ω XLR, 6 W SE), Medium 8 dB (14 V; 3 W/32 Ω XLR, 2 W/100, 1.5 W/150, 500 mW/300 Ω; SE half), IEM 3 dB (6 V; dedicated independently powered IEM module: 1 W/32 Ω XLR, 500/250/100 mW at 100/150/300 Ω; SE 500/250/125/60 mW) – High-gain values stored. SE gain not published separately (gainDb omitted on outputs.2). Rated: Zout 0.5 Ω, Zin 22 kΩ, input sensitivity 4 Vrms for 12 W/32 Ω, FR 0–48 kHz ±1 dB, THD <0.0005%, SNR >105 dB high gain / >100 dB IEM, damping factor >50 @32 Ω. Full spec table only found on a single retailer page (Elite Audio UK; URL slug says soloist-voyager but page title/content is Soloist PRIME Voyager with 12/3/1 W modes); bursonaudio.com page has an empty spec tab ('see lab report in Downloads' – downloads not reachable); Bloom Audio corroborates 12/3/1 W @32 Ω XLR, SNR, and the input/output jack list. Rated power at 100/150/300 Ω implies more voltage (24.5–30 V) than the stated 20 V max – the checker should look for the Burson lab report. Variants Deluxe (Super Charger 5A PSU, IEM module 2× TPA6120A2) and Max (Fusion Core 24 V GaN PSU, fully discrete Class-A IEM module) – no separate electrical specs published, so one record. No bench measurement found."
+}

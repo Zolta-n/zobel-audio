@@ -1,0 +1,54 @@
+{
+  "id": "proac-response-db3",
+  "name": "Response DB3",
+  "category": "speaker",
+  "manufacturer": "ProAc",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "ProAc catalogue issue 26 pp. 12-13 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) ('Nominal impedance 8 ohms'); https://www.proac-loudspeakers.com/products/response-db3/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "ProAc catalogue issue 26 pp. 12-13 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) and https://www.proac-loudspeakers.com/products/response-db3/: '88.5 dB linear for 1 watt at 1 metre', nominal 8 Ω. Conversion (src/units.ts inverse of sensitivityDb1W): 2.83 V into 8 Ω = 1.00 W → dB/2.83V = 88.5 + 10·log10(2.83²/8) = 88.5 + 0.0 = 88.5 dB. No bench measurement found.",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "ProAc publishes no power handling; upper end of 'Recommended amplifiers 20-100 watts' (ProAc catalogue issue 26 pp. 12-13, https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf; https://www.proac-loudspeakers.com/products/response-db3/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf",
+    "https://www.proac-loudspeakers.com/products/response-db3/"
+  ],
+  "notes": "2-way standmount (127 mm Pagina Mica bass/mid, 25 mm silk dome), rated 38 Hz–30 kHz, rec. amp 20–100 W, bi-wire terminals. 8.8 kg. Rated 8 Ω nominal, 88.5 dB 'linear' 1 W/1 m → 88.5 dB/2.83V/1m (derived, identical at 8 Ω). ProAc publishes no minimum impedance and no lab report (Stereophile/HFN/SoundStage/Erin/ASR) was found for this model → minImpedanceOhm null. Power handling not published → 100 W estimated/verify."
+}

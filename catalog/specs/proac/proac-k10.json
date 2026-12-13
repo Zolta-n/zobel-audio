@@ -1,0 +1,53 @@
+{
+  "id": "proac-k10",
+  "name": "K10",
+  "category": "speaker",
+  "manufacturer": "ProAc",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 94.5,
+          "powerHandlingW": 500
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf (K10 page: 'Nominal Impedance 4Ω')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "ProAc publishes no power handling; top of 'Recommended Amplifiers 10 - 500W' (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf; https://www.proac-loudspeakers.com/products/k10/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: catalogue issue 26 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) rates '91.5dB linear for 1 Watt at 1 Metre' at 4 Ω nominal; 2.83 V into 4 Ω = 2 W, so dB@2.83V = dB/1W + 10·log10(2.83²/4) = 91.5 + 3.0 = 94.5 dB (inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf",
+    "https://www.proac-loudspeakers.com/products/k10/",
+    "https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/proac-k10--66862"
+  ],
+  "notes": "3-way flagship floorstander: 2× 200 mm polished Kevlar-weave bass, 75 mm light-diaphragm mid with open felt back, ProAc ribbon tweeter. Rated (ProAc catalogue issue 26 + product page): 4 Ω nominal, 91.5 dB linear 1 W/1 m → 94.5 dB/2.83 V derived (4 Ω, +3.0 dB), recommended amps 10–500 W, FR 20 Hz–30 kHz. No power-handling or minimum-impedance figure published; no bench measurement found (Stereophile/SoundStage!/HFN/ASR/Erin none). CAUTION for checker: the sibling K6 measured ~87–88 dB/2.83 V in Audio (Poland) vs 93 dB derived from its 90 dB/1 W rating, so ProAc's 'dB linear for 1 W' ratings look optimistic; also ProAc 4 Ω floorstanders typically dip to ~3 Ω (K6 measured 3 Ω) – minImpedance left null.  Power handling = top of recommended amp range (estimated_typical/verify)."
+}

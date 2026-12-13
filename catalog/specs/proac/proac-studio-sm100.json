@@ -1,0 +1,54 @@
+{
+  "id": "proac-studio-sm100",
+  "name": "Studio SM100",
+  "category": "speaker",
+  "manufacturer": "ProAc",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "ProAc catalogue issue 26 pp. 8-9 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) ('Nominal impedance 8 ohms'); https://proac-loudspeakers.com/products/studio-sm100",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "ProAc catalogue issue 26 pp. 8-9 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) and https://proac-loudspeakers.com/products/studio-sm100: '88 dB linear for 1 watt at 1 metre', nominal 8 Ω. Conversion (src/units.ts inverse of sensitivityDb1W): 2.83 V into 8 Ω = 1.00 W → dB/2.83V = 88 + 10·log10(2.83²/8) = 88 + 0.0 = 88 dB. No bench measurement found.",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "ProAc publishes no power handling; upper end of 'Recommended amplifiers 30-150 watts' (ProAc catalogue issue 26 pp. 8-9, https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf; https://proac-loudspeakers.com/products/studio-sm100)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf",
+    "https://proac-loudspeakers.com/products/studio-sm100"
+  ],
+  "notes": "2-way standmount (165 mm treated cone with new rubber surround and basket, 25 mm silk dome), rated 35 Hz–30 kHz, rec. amp 30–150 W, bi-wire terminals. Successor of the 1994 Studio 100 (same cabinet size and same rated 8 Ω / 88 dB / 30–150 W). Stereophile measured that older Studio 100 (https://www.stereophile.com/content/proac-studio-100-loudspeaker-measurements: ~86 dB(B)/W/m estimated, min 6.75 Ω at 200 Hz), but the SM100 has revised drivers, so those figures are NOT used here – reference only. Rated 8 Ω nominal, 88 dB 'linear' 1 W/1 m → 88 dB/2.83V/1m (derived, identical at 8 Ω). ProAc publishes no minimum impedance and no lab report (Stereophile/HFN/SoundStage/Erin/ASR) was found for this model → minImpedanceOhm null. Power handling not published → 150 W estimated/verify."
+}
