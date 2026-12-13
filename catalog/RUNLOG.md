@@ -2,7 +2,7 @@
 
 Newest first.
 
-## 2026-12-14 04:38 (Asia/Shanghai) – batch 75, scheduled
+## 2026-12-13 20:38 (Asia/Shanghai) – batch 75, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (burson-soloist-voyager, conductor-voyager, timekeeper-voyager, soloist-gt4, conductor-gt4, timekeeper-gt4, soloist-stellar, conductor-stellar, playmate-3, funk; ferrum-oor, wandla, erco-gen-2, wandla-goldensound-edition-gen-2, wandla-hp); needs_review: 0. Measured: HFN Conductor Voyager (6.35 mm out), Timekeeper Voyager, OOR (+GoldenSound/headphones.com); Stereophile + headphones.com WANDLA; rest rated. Burson queue done; Ferrum continues at ferrum-broen (519 todo rows left).
 - For the checker / owner: Burson publishes no gain/input sensitivity on headphone amps; Soloist Voyager and GT4 share an identical spec table (copy-paste?); retailer Burson tables shift/swap between models (WWS vs Apos); Timekeeper Voyager rated 29 dB vs HFN 24.4 dB (does 29 dB include input buffer? same for GT4); Stellar/Playmate 3/Funk power tables don't fit one Vmax – Vmax from 300 Ω row, Imax from 16 Ω row (derived, verify); Conductor Stellar analogue in/sub out only on some retailers (not modelled); Funk DSD/Toslink claim on Burson page not modelled. OOR bench power maybe with HYPSOS PSU; ERCO Gen 2 DR 117 vs 120 dB (lower kept); WANDLA GSE Gen 2 THD+N −118/−115 dB and 8 V vs "4–10 V adjustable"; Gen 1 Ferrum measurements not transferred.
