@@ -40,7 +40,7 @@
             }
           ],
           "ratedMinImpedanceOhm": 8,
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 2.0,
           "gainDb": 26.7,
           "inputSensitivityVrms": 0.87
         }
@@ -87,12 +87,12 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp / https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: single 'Input Impedance: 100kΩ' figure, not split by connector – assumed for the XLR input too",
+      "source": "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp / https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: single 'Input Impedance: 100kΩ' figure, not split by connector – assumed for the XLR input too; maker manual (https://www.bigtv.ru/storage/goodsDocuments/632/632003/632003_1_1591451572.pdf) also gives one figure for 'Stereo RCA & XLR' – still unconfirmed for XLR",
       "confidence": "rated",
       "status": "verify"
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Input Sensitivity: 870mV (stereo)' – single figure, not split by connector; assumed for the XLR input too",
+      "source": "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier: 'Input Sensitivity: 870mV (stereo)' – single figure, not split by connector; assumed for the XLR input too; maker manual (https://www.bigtv.ru/storage/goodsDocuments/632/632003/632003_1_1591451572.pdf) also gives one figure for 'Stereo RCA & XLR' – still unconfirmed for XLR",
       "confidence": "rated",
       "status": "verify"
     },
@@ -109,7 +109,7 @@
       "corroborated": true
     },
     "outputs.0.gainDb": {
-      "source": "derived: 20·log10(√(44 W·8 Ω)/0.87 V) = 20·log10(18.76/0.87) = 26.68 dB (rated stereo UL 44 W/8 Ω and 870 mV from https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier)",
+      "source": "derived: 20·log10(√(44 W·8 Ω)/0.87 V) = 20·log10(18.76/0.87) = 26.68 dB (rated stereo UL 44 W/8 Ω and 870 mV from https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier). Maker manual (https://www.bigtv.ru/storage/goodsDocuments/632/632003/632003_1_1591451572.pdf) states gain 26 dB (EL34) alongside an older 40 W UL rating (20·log10(√(40·8)/0.87) = 26.3 dB); current 44 W rating kept",
       "confidence": "derived",
       "status": "filled"
     },
@@ -142,14 +142,14 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / DF 4 = 2.0 Ω; damping factor '4 KD (1 kHz)' from PrimaLuna EVO power amplifier owner's manual (Durob Audio 2019, retailer copy https://www.bigtv.ru/storage/goodsDocuments/632/632003/632003_1_1591451572.pdf); load/tap not stated – assumed 8 Ω tap",
+      "confidence": "derived",
+      "status": "filled"
     }
   },
   "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "outputImpedanceOhm"
-    },
     {
       "portType": "outputs",
       "index": 1,
@@ -184,7 +184,8 @@
   "sources": [
     "https://musicdirect.com/equipment/amplification/power-amp/primaluna-evo-300-tube-power-amplifier",
     "https://upscaleaudio.com/collections/primaluna/products/primaluna-evo-300-tube-poweramp",
-    "https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf"
+    "https://audioplaza.pl/products/38620-primaluna-evo-300-poweramp-koncowka-mocy-czarna-salon-poznan-wroclaw.pdf",
+    "https://www.bigtv.ru/storage/goodsDocuments/632/632003/632003_1_1591451572.pdf"
   ],
-  "notes": "All-tube push-pull stereo power amp, 4× EL34 + 6× 12AU7, Adaptive AutoBias (KT88/KT120/KT150 accepted), UL/triode switchable, front-panel stereo/mono switch. STORED CONFIGURATION = STEREO: outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap, outputs.2 = 16 Ω tap (maker rates power only into 8 Ω – 4/16 Ω tap power, gain, Zout null). Inputs: inputs.0 = RCA, inputs.1 = XLR (balanced). MONO mode (not modelled): 85 W UL / 45 W triode (EL34, 8 Ω, 1%), taps 2/4/8 Ω, sensitivity 880 mV, THD <0.17% @1 W. Rated stereo: 44 W×2 UL / 22 W×2 triode (EL34, 8 Ω, 1% THD), 870 mV, 100 kΩ, FR 10 Hz–70 kHz ±1 dB (8 Hz–75 kHz ±3 dB), THD <0.1% @1 W, <2% @ rated, S/N 91 dB (Upscale: 95 dB) / 105 dBA, 290 W (EL34). No damping factor published; no bench measurement found (Stereophile/HFN measured only the EVO 300 Hybrid power amp). FOR THE CHECKER: (1) Zout null; (2) gain derived from rated; (3) XLR Zin/sensitivity assumed equal to the single published figure. primaluna-usa.com not fetchable."
+  "notes": "All-tube push-pull stereo power amp, 4× EL34 + 6× 12AU7, Adaptive AutoBias (KT88/KT120/KT150 accepted), UL/triode switchable, front-panel stereo/mono switch. STORED CONFIGURATION = STEREO: outputs.0 = 8 Ω tap, outputs.1 = 4 Ω tap, outputs.2 = 16 Ω tap (maker rates power only into 8 Ω – 4/16 Ω tap power, gain, Zout null). Inputs: inputs.0 = RCA, inputs.1 = XLR (balanced). MONO mode (not modelled): 85 W UL / 45 W triode (EL34, 8 Ω, 1%), taps 2/4/8 Ω, sensitivity 880 mV, THD <0.17% @1 W. Rated stereo: 44 W×2 UL / 22 W×2 triode (EL34, 8 Ω, 1% THD), 870 mV, 100 kΩ, FR 10 Hz–70 kHz ±1 dB (8 Hz–75 kHz ±3 dB), THD <0.1% @1 W, <2% @ rated, S/N 91 dB (Upscale: 95 dB) / 105 dBA, 290 W (EL34). No damping factor published; no bench measurement found (Stereophile/HFN measured only the EVO 300 Hybrid power amp). FOR THE CHECKER: (1) Zout null; (2) gain derived from rated; (3) XLR Zin/sensitivity assumed equal to the single published figure. primaluna-usa.com not fetchable. Check 2026-12-13: 44 W UL/8 Ω 1%, 870 mV, 100 kΩ, RCA+XLR, 4/8/16 Ω taps re-confirmed (Music Direct, Upscale, Audio Tailor, hi-fi+). Maker manual (2019, retailer copy) lists 40 W UL stereo, gain 26 dB, DF 4 and 870/880 mV as EL34/KT88 (retailers say stereo/mono); 44 W kept (all current sources), outputs.0 Zout 2.0 Ω derived from DF 4. Gain 26.7 dB derived arithmetic OK."
 }

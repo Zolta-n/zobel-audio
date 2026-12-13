@@ -12,7 +12,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 0.237
+          "inputSensitivityVrms": 0.245
         }
       },
       {
@@ -22,7 +22,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 0.237
+          "inputSensitivityVrms": 0.245
         }
       },
       {
@@ -32,7 +32,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 0.237
+          "inputSensitivityVrms": 0.245
         }
       },
       {
@@ -42,7 +42,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 28000,
-          "inputSensitivityVrms": 0.237
+          "inputSensitivityVrms": 0.245
         }
       },
       {
@@ -91,7 +91,7 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": 96,
+          "maxSampleRateKhz": 192,
           "maxBitDepth": 24,
           "galvanicIsolation": true
         }
@@ -137,7 +137,7 @@
           "ratedMinImpedanceOhm": null,
           "outputImpedanceOhm": null,
           "gainDb": 40.0,
-          "inputSensitivityVrms": 0.237
+          "inputSensitivityVrms": 0.245
         }
       },
       {
@@ -185,10 +185,9 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN1)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: rated 237 mV for 70 W/8 Ω (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated) = gain ×99.8 (40.0 dB); full rated output 100 W/6 Ω = √600 = 24.49 V → 24.49 / 99.8 = 0.245 V (schema: sensitivity for full output; was 0.237 V at the 70 W reference) (AN1)",
+      "confidence": "derived",
+      "status": "verify"
     },
     "inputs.1.inputImpedanceOhm": {
       "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN2, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
@@ -197,10 +196,9 @@
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN2)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: rated 237 mV for 70 W/8 Ω (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated) = gain ×99.8 (40.0 dB); full rated output 100 W/6 Ω = √600 = 24.49 V → 24.49 / 99.8 = 0.245 V (schema: sensitivity for full output; was 0.237 V at the 70 W reference) (AN2)",
+      "confidence": "derived",
+      "status": "verify"
     },
     "inputs.2.inputImpedanceOhm": {
       "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN3, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
@@ -209,10 +207,9 @@
       "corroborated": true
     },
     "inputs.2.inputSensitivityVrms": {
-      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN3)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: rated 237 mV for 70 W/8 Ω (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated) = gain ×99.8 (40.0 dB); full rated output 100 W/6 Ω = √600 = 24.49 V → 24.49 / 99.8 = 0.245 V (schema: sensitivity for full output; was 0.237 V at the 70 W reference) (AN3)",
+      "confidence": "derived",
+      "status": "verify"
     },
     "inputs.3.inputImpedanceOhm": {
       "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input impedance 28 kΩ; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '28 kOhm' (AN4, RCA per https://alpha-audio.net/review/cyrus-40-amp-and-40-psu-diverse-duo 'Analog RCA' / https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review 'RCA analogue inputs')",
@@ -221,10 +218,9 @@
       "corroborated": true
     },
     "inputs.3.inputSensitivityVrms": {
-      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf (spec p.14): line input sensitivity 237 mV for 70 W into 8 Ω (NOT full rated power); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated '237 mV' (AN4)",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: rated 237 mV for 70 W/8 Ω (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf; https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated) = gain ×99.8 (40.0 dB); full rated output 100 W/6 Ω = √600 = 24.49 V → 24.49 / 99.8 = 0.245 V (schema: sensitivity for full output; was 0.237 V at the 70 W reference) (AN4)",
+      "confidence": "derived",
+      "status": "verify"
     },
     "inputs.4.cartridgeType": {
       "source": "https://cyrusaudio.com/products/40-amp/: '1 x Phono MM Input'; https://cyrusaudio.com/wp-content/uploads/2024/08/40-AMP-PIG-V1.0-2Oct24.pdf same; https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf rear panel 'Phono/MM' with ground terminal",
@@ -329,8 +325,8 @@
       "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf: 237 mV for 70 W into 8 Ω (not for full power)",
-      "confidence": "rated",
+      "source": "derived: 237 mV for 70 W/8 Ω (https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf) scaled to full rated 100 W/6 Ω: √(100×6)=24.49 V ÷ 99.8 (40.0 dB) = 0.245 V (assumes constant gain)",
+      "confidence": "derived",
       "status": "verify"
     },
     "dac.dynamicRangeDb": {
@@ -338,6 +334,11 @@
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
+    },
+    "inputs.7.formats,inputs.7.maxSampleRateKhz,inputs.7.maxBitDepth": {
+      "source": "https://www.richersounds.com/content/product_files/40AMPManualEnglishv2_0.pdf 'Sample rate range (SPDIF) 16/44.1k to 24/192k'; https://cyrusaudio.com/products/40-amp/ 'SPDIF Supported Formats 16/44.1k - 24/192k' (no optical-specific line on re-check 2026-12-13); https://www.hifiverse.io/components/amplifiers/integrated/40-amp-integrated 'coaxial and optical inputs accept 16/44.1 to 24/192'. Earlier '24/96 optical' line not found on any source – but the 80 AMP v2.0 manual limits its optical to 24/96, so verify",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -409,5 +410,5 @@
     "https://www.hifipig.com/?p=214414",
     "https://www.stereonet.com/reviews/cyrus-audio-40-amp-integrated-amplifier-review"
   ],
-  "notes": "Class AB integrated with ESS ES9039Q2M DAC, MM phono, headphone amp; optional 40 PSU upgrade (113 W/6 Ω). Ports (Cyrus page/PIG/manual): inputs.0–3 RCA line AN1–4, inputs.4 MM phono (RCA), inputs.5–6 coax, inputs.7 optical, inputs.8 USB-B async; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 RCA fixed out, outputs.3 front headphone jack. HDMI eARC input NOT modelled (no port type in schema; PCM via eARC, no published rate). Rated: 100 W/6 Ω (only load rated), 237 mV for 70 W/8 Ω, Zin 28 kΩ, S/N 105 dBA (line), THD+N <0.002% (pre, and 2/3 power 8 Ω), DAC S/N >113 dBA & THD <0.001% at pre-out 0 dBFS, FR 0.1 Hz–>100 kHz −3 dB, 500 W max. Bench (Alpha Audio dScope): 72 W/8 Ω, 111–112 W/4 Ω, ~0.05% THD, noise floor −110/−115 dB. FOR THE CHECKER/OWNER: (1) no damping factor, phono gain/Zin, headphone or pre/fixed-out specs published anywhere found – nulls; (2) ratedMinImpedanceOhm null: Cyrus rates 6 Ω only (Alpha Audio drove 4 Ω); (3) dac.dynamicRangeDb 113 is Cyrus' 'S/N (pre-out, 0dB FS) >113dBA' – verify; (4) headphone jack 3.5 mm per manual/hifiverse vs '¼\"' per Hi-Fi Pig (connector trs either way); (5) PIG dated Oct 2024, launched 2025; no HFN/Stereophile/ASR bench test found; hifichoice.com review unreachable (client_error)."
+  "notes": "Class AB integrated with ESS ES9039Q2M DAC, MM phono, headphone amp; optional 40 PSU upgrade (113 W/6 Ω). Ports (Cyrus page/PIG/manual): inputs.0–3 RCA line AN1–4, inputs.4 MM phono (RCA), inputs.5–6 coax, inputs.7 optical, inputs.8 USB-B async; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 RCA fixed out, outputs.3 front headphone jack. HDMI eARC input NOT modelled (no port type in schema; PCM via eARC, no published rate). Rated: 100 W/6 Ω (only load rated), 237 mV for 70 W/8 Ω, Zin 28 kΩ, S/N 105 dBA (line), THD+N <0.002% (pre, and 2/3 power 8 Ω), DAC S/N >113 dBA & THD <0.001% at pre-out 0 dBFS, FR 0.1 Hz–>100 kHz −3 dB, 500 W max. Bench (Alpha Audio dScope): 72 W/8 Ω, 111–112 W/4 Ω, ~0.05% THD, noise floor −110/−115 dB. FOR THE CHECKER/OWNER: (1) no damping factor, phono gain/Zin, headphone or pre/fixed-out specs published anywhere found – nulls; (2) ratedMinImpedanceOhm null: Cyrus rates 6 Ω only (Alpha Audio drove 4 Ω); (3) dac.dynamicRangeDb 113 is Cyrus' 'S/N (pre-out, 0dB FS) >113dBA' – verify; (4) headphone jack 3.5 mm per manual/hifiverse vs '¼\"' per Hi-Fi Pig (connector trs either way); (5) PIG dated Oct 2024, launched 2025; no HFN/Stereophile/ASR bench test found; hifichoice.com review unreachable (client_error). Check 2026-12-13: manual v2.0 (Richer Sounds), Cyrus product page, PIG, brochure, hifiverse, Hi-Fi Pig, Alpha Audio p.3/p.4 re-opened – 100 W/6 Ω (113 W with PSU), 237 mV for 70 W/8 Ω, 28 kΩ, SPDIF/USB rates, DSD256, >113 dBA, 72 W/8 Ω and 111 W/4 Ω measured (Alpha table 112 W; PSU status of table not stated) confirmed; gain 40.0 dB derivation correct. FIXES: line-in and speaker-out sensitivity 0.237 → 0.245 V derived for full rated 100 W/6 Ω (schema = full output, house precedent); optical 96 → 192 kHz (cited 'Optical 24/96k' line not on Cyrus page; manual/hifiverse say coax+optical 24/192) – verify. Thin record (phono/HP/pre-out/DF unpublished) but no doubtful value. hifichoice.com page still unreachable."
 }
