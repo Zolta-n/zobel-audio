@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-14 08:38 (Asia/Shanghai) – batch 76, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (buchardt-s400-mk3, e50, e50-s, p300; moon-641, ace, 110lp-v2, 310lp, 250i-v2, 341, 371, 461, 491, 681); needs_review: 1 (ferrum-broen: no max PCM/DSD rate per output published, no bench test). Measured: Stereophile + HFN Moon 371; Erin's (via spinorama) Buchardt E50 sensitivity; rest rated. Ferrum, Buchardt queues done; Moon continues at moon-761 (504 todo rows left).
+- For the checker / owner: Buchardt never states 1 W vs 2.83 V (4 Ω models stored as-is, verify) and P300 86 dB may be in-room; E50 nominal 6 Ω from maker text ("4/6"), 200 W from ecoustics only; E50-S 100 W from open-ended "100+ W" room guide. Moon ACE/250i v2 rated 37 dB vs 34.7 dB from 370 mV/50 W (kept 37, verify); ACE specs from 2016 Nēo docs (current MiND 2 unchanged?); Moon one Zin for RCA+XLR on 341/461/641 while 371 measured XLR ~2× RCA; 371 gain 37.5 measured vs HFN 31.5 vs rated 40; 110LP v2/310LP/491 MC settings are chosen presets (verify); 681 max out 6.5 V = top gain setting; 491 "0.3–5 V" sensitivity not stored.
+- Checked: 15 (batch-74 ProAc Tablette 10 Sig, DB3, SM100, DT8, D48R, K1, K3, K6, K6 Sig, K10, Burson Soloist Prime; batch-75 Soloist Voyager, Conductor Voyager, Timekeeper Voyager, Soloist GT4): 9 checked, 6 needs_review (ProAc 4 Ω DT8/D48R/K3/K6 Sig/K10: +3 dB "1 W" conversion likely ~3 dB high – K6 4 Ω measured 87–88 vs 90 rated, 8 Ω models 3–4 dB under rating, so ProAc "1 W" ≈ 2.83 V; Timekeeper Voyager: rated 29 dB/12 dB boost fit neither HFN gain mode 18.4/24.4 dB). No values changed; K6 Audio (PL) test confirmed as original 2011 K6 (same model) → sens verify→filled. Remaining unchecked: batch 75 (rest)/76.
+- Owner ideas: rule "ProAc 1 W ratings = 2.83 V" (would settle 5 needs_review, drop to 90/89/90/91.5 dB); Timekeeper Voyager/GT4 gain rule (measured vs rated); same 1 W question now for Buchardt; schema lacks 4.4 mm connector type; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). BROEN Quick Guide PDF image-only; audio.com.pl PDFs (310LP, K3) blocked; HFN 371 lab page failed (Simaudio reprint used); Stereophile 371 spec sidebar blocked; bursonaudio.com/soloist-voyager and WWS blocked by fetch link check.
+- Validator: 0 errors, 341 warnings (1116 files; new 2: Moon 371 HP Zout 327 Ω and HP gain 37.5 dB – measured, expected).
+
 ## 2026-12-13 20:38 (Asia/Shanghai) – batch 75, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (burson-soloist-voyager, conductor-voyager, timekeeper-voyager, soloist-gt4, conductor-gt4, timekeeper-gt4, soloist-stellar, conductor-stellar, playmate-3, funk; ferrum-oor, wandla, erco-gen-2, wandla-goldensound-edition-gen-2, wandla-hp); needs_review: 0. Measured: HFN Conductor Voyager (6.35 mm out), Timekeeper Voyager, OOR (+GoldenSound/headphones.com); Stereophile + headphones.com WANDLA; rest rated. Burson queue done; Ferrum continues at ferrum-broen (519 todo rows left).
