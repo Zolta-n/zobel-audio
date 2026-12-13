@@ -115,7 +115,7 @@
     ],
     "dac": {
       "thdPlusNPct": 0.0018,
-      "chipset": "ESS ES9039 (variant not stated)"
+      "chipset": "ESS ES9039Q2M"
     }
   },
   "field_meta": {
@@ -150,7 +150,7 @@
       "corroborated": true
     },
     "inputs.1.formats": {
-      "source": "Toslink listed as input on https://apos.audio/products/burson-playmate-3-class-a-headphone-amp-pre-amp-dac, https://www.adorama.com/burson-audio-playmate-3-headphone-amplifier/p/brp172stand, https://www.bursonaudio.com/?p=60500; S/PDIF optical carries PCM – no rate/format published",
+      "source": "Toslink listed as input on https://apos.audio/products/burson-playmate-3-class-a-headphone-amp-pre-amp-dac, https://www.adorama.com/burson-audio-playmate-3-headphone-amplifier/p/brp172stand, https://www.bursonaudio.com/?p=60500; S/PDIF optical carries PCM – no rate/format published; Burson manual P-172 https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Burson-Audio/Anleitungen/burson-audio-playmate-3-anleitung-eng.pdf lists only USB + TOSLINK inputs (no coax, no rate)",
       "confidence": "rated",
       "status": "verify"
     },
@@ -209,6 +209,11 @@
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "Burson Playmate 3 (P-172) user manual https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Burson-Audio/Anleitungen/burson-audio-playmate-3-anleitung-eng.pdf: 'The ES9039Q2m has pre-programmed digital filters' (manual also cites 'the official ESS9038 datasheet' – template text); https://www.worldwidestereo.com/products/burson-audio-playmate-3-usb-dac-headphone-amplifier 'ESS9039 High-Resolution DAC'",
+      "confidence": "rated",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -238,7 +243,9 @@
     "https://www.adorama.com/burson-audio-playmate-3-headphone-amplifier/p/brp172stand",
     "https://www.pragmaticaudio.com/reviews/2025/10/burson-playmate-3/",
     "https://bloomaudio.com/collections/desktop-dac-amp-combos/products/burson-audio-playmate-3",
-    "https://www.bursonaudio.com/?p=60500"
+    "https://www.bursonaudio.com/?p=60500",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Burson-Audio/Anleitungen/burson-audio-playmate-3-anleitung-eng.pdf",
+    "https://www.worldwidestereo.com/products/burson-audio-playmate-3-usb-dac-headphone-amplifier"
   ],
-  "notes": "Party-series DAC + 3 W single-ended Class-A headphone amp + preamp (30 W idle bias), ESS9039, XMOS USB-C, op-amp rolling (Standard NE5532 / Deluxe V7 Vivid). Ports per Pragmatic Audio review + retailer lists: inputs.0 USB-C, inputs.1 Toslink, front 3.5 mm headset jack with mic (outputs.1; mic input not modelled); outputs.0 6.35 mm, outputs.2 one RCA pair, menu-selectable Pre-Out (variable) or DAC Out (fixed). No balanced outputs. DOUBT: Pragmatic's spec table lists a coax input that its rear-panel description omits; Bloom/Apos/Adorama list USB + Toslink only – coax not modelled. Rated: HP Zout <2 Ω, pre-out 15 Ω, Zin 38 kΩ (for the headset/aux input), THD <0.002%, THD+N 0.0018%, channel separation 128 dB @1 kHz, FR 0–35 kHz, HP SNR 95–98 dB. Power high/low gain: 3.5 W/1 W @16, 2.5 W/800 mW @32, 600/200 mW @100, 400/150 mW @150, 150/80 mW @300 – high stored. Power table is not constant-voltage (7.5–8.9 V at low Z, 6.7 V at 300 Ω) – maxVrms from 300 Ω row. 3.5 mm headset jack assumed to share the 6.35 mm rating (verify). Toslink rate, line-out level, gain dB, DAC dynamic range not published. Identical HP power table to the Funk. No bench measurement found."
+  "notes": "Party-series DAC + 3 W single-ended Class-A headphone amp + preamp (30 W idle bias), ESS9039, XMOS USB-C, op-amp rolling (Standard NE5532 / Deluxe V7 Vivid). Ports per Pragmatic Audio review + retailer lists: inputs.0 USB-C, inputs.1 Toslink, front 3.5 mm headset jack with mic (outputs.1; mic input not modelled); outputs.0 6.35 mm, outputs.2 one RCA pair, menu-selectable Pre-Out (variable) or DAC Out (fixed). No balanced outputs. DOUBT: Pragmatic's spec table lists a coax input that its rear-panel description omits; Bloom/Apos/Adorama list USB + Toslink only – coax not modelled. Rated: HP Zout <2 Ω, pre-out 15 Ω, Zin 38 kΩ (for the headset/aux input), THD <0.002%, THD+N 0.0018%, channel separation 128 dB @1 kHz, FR 0–35 kHz, HP SNR 95–98 dB. Power high/low gain: 3.5 W/1 W @16, 2.5 W/800 mW @32, 600/200 mW @100, 400/150 mW @150, 150/80 mW @300 – high stored. Power table is not constant-voltage (7.5–8.9 V at low Z, 6.7 V at 300 Ω) – maxVrms from 300 Ω row. 3.5 mm headset jack assumed to share the 6.35 mm rating (verify). Toslink rate, line-out level, gain dB, DAC dynamic range not published. Identical HP power table to the Funk. No bench measurement found. Check 2026-12-14 (batch 77): Apos, Adorama, WWS, Pragmatic re-read – USB 768k/32-bit DSD512 async, Toslink, HP Zout <2 Ω, pre-out 15 Ω, Zin 38 kΩ, 3.5 W/1 W @16 … 150/80 mW @300 Ω (high/low gain), THD+N 0.0018% all match. Burson manual (P-172) confirms USB + Toslink only (coax in Pragmatic table = error), one RCA pair with Pre Out / DAC Out modes, High '@ 3W' / Low '@ 1W'; it names ES9039Q2M → chipset string updated from 'ES9039 (variant not stated)'. Optical rate and line-out level still unpublished. No numeric value changed."
 }

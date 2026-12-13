@@ -12,7 +12,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 94000,
-          "inputSensitivityVrms": 3.59,
+          "inputSensitivityVrms": 3.92,
           "maxInputVrms": 19
         }
       },
@@ -36,8 +36,8 @@
         "specs": {
           "kind": "headphone_out",
           "outputImpedanceOhm": 0.3,
-          "maxVrms": 21.91,
-          "maxCurrentMa": 365.1,
+          "maxVrms": 23.87,
+          "maxCurrentMa": 515.4,
           "powerMw": [
             {
               "ohm": 60,
@@ -103,7 +103,7 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: rated balanced max output √(1.6 W·300 Ω) = 21.91 Vrms (https://ferrum.audio/oor/) ÷ 10^(15.7/20) measured high-gain balanced-in/out gain (https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report: +15.7 dB; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/: 15.6 dB) = 3.59 Vrms. Ferrum recommends 3–12 Vrms on XLR",
+      "source": "derived: balanced max output 23.87 Vrms (outputs.0.maxVrms, measured basis) ÷ 10^(15.7/20) measured high-gain balanced-in/out gain (https://www.hifinews.com/node/132358: +15.7 dB; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/: 15.6 dB) = 23.87 / 6.095 = 3.92 Vrms. Ferrum recommends 3–12 Vrms on XLR",
       "confidence": "derived",
       "status": "verify"
     },
@@ -113,9 +113,9 @@
       "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://ferrum.audio/oor/ and https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf: 'input impedance 94 kΩ' (single figure, applied to RCA)",
+      "source": "https://ferrum.audio/oor/ and https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf: 'input impedance 94 kΩ' (single figure, applied to RCA); retailer copies of the Ferrum table give one figure for the unit: https://audio46.com/products/ferrum-oor-analogue-headphone-amplifier, https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ferrum-oor-balanced-preamplifier-headphone-amplifier-p-15538.html",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.1.maxInputVrms": {
@@ -130,12 +130,13 @@
       "corroborated": true
     },
     "outputs.0.maxVrms": {
-      "source": "derived: √(P·R) from rated balanced 1.6 W into 300 Ω (https://ferrum.audio/oor/, https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf) = √(1.6·300) = 21.91 Vrms (rated 8 W/60 Ω gives the same 21.91 V). Bench (likely with optional HYPSOS PSU) is higher: https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements 1.9 W/300 Ω ≈ 23.9 V",
+      "source": "derived from measured: √(P·R) from https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements measured balanced 1.9 W into 300 Ω = √(1.9·300) = 23.87 Vrms. Corroborated by https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/ (~2 W/300 Ω ≈ 24.5 V) and https://www.hifinews.com/node/132358 (24 V max XLR out, stock 24 V PSU). https://www.hifinews.com/content/ferrum-oor-headphone-preamp-hypsos-effect: lab tests used the stock PSU and HYPSOS (22–30 V) changed neither max voltage nor power, so the bench figure is not HYPSOS-dependent. Rated 1.6 W/300 Ω (= 21.91 V, https://audio46.com/products/ferrum-oor-analogue-headphone-amplifier, https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ferrum-oor-balanced-preamplifier-headphone-amplifier-p-15538.html) noted only",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.maxCurrentMa": {
-      "source": "derived: √(P/R) from rated balanced 8 W into 60 Ω (https://ferrum.audio/oor/, https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf) = √(8/60) = 0.3651 A = 365.1 mA. Bench (likely with HYPSOS) is higher: https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements 8.5 W/32 Ω ≈ 515 mA; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/ ~9.5 W/32 Ω",
+      "source": "derived from measured: √(P/R) from https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements measured balanced 8.5 W into 32 Ω = √(8.5/32) = 0.5154 A = 515.4 mA (lower of two benches; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/ ~9.5 W/32 Ω ≈ 545 mA). Not HYPSOS-dependent per https://www.hifinews.com/content/ferrum-oor-headphone-preamp-hypsos-effect. Rated 8 W/60 Ω implies 365.1 mA. Open point: HFN's SE figure 2.6 W/32 Ω (285 mA) is lower than half-bridge logic would suggest – output limits may differ per jack",
       "confidence": "derived",
       "status": "verify"
     },
@@ -146,7 +147,7 @@
       "corroborated": true
     },
     "outputs.0.gainDb": {
-      "source": "https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report: measured +15.7 dB at '+dB' setting, balanced in/out; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/: 15.6 dB high gain; rated +16 dB (https://ferrum.audio/oor/)",
+      "source": "https://www.hifinews.com/node/132358: measured +15.7 dB at '+dB' setting, balanced in/out; https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/: 15.6 dB high gain; rated +16 dB (https://ferrum.audio/oor/)",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
@@ -157,12 +158,12 @@
       "status": "filled"
     },
     "outputs.1.maxVrms": {
-      "source": "https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report: measured maximum output (<1% THD) 12 V 'unloaded SE headphone out' (also 242 mW/600 Ω = 12.05 V). Rated 400 mW/300 Ω implies 10.95 V",
+      "source": "https://www.hifinews.com/node/132358: measured maximum output (<1% THD) 12 V 'unloaded SE headphone out' (also 242 mW/600 Ω = 12.05 V). Rated 400 mW/300 Ω implies 10.95 V",
       "confidence": "measured",
       "status": "filled"
     },
     "outputs.1.maxCurrentMa": {
-      "source": "derived: √(P/R) from https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report measured 2600 mW into 32 Ω (<1% THD) = √(2.6/32) = 0.285 A = 285.0 mA. HFN does not name the output; SE inferred because its 242 mW/600 Ω (12.05 V) matches the 12 V SE max. Rated SE 2 W/60 Ω = 182.6 mA",
+      "source": "derived: √(P/R) from https://www.hifinews.com/node/132358 measured 2600 mW into 32 Ω (<1% THD) = √(2.6/32) = 0.285 A = 285.0 mA. HFN does not name the output; SE inferred because its 242 mW/600 Ω (12.05 V) matches the 12 V SE max. Rated SE 2 W/60 Ω = 182.6 mA",
       "confidence": "derived",
       "status": "verify"
     },
@@ -185,20 +186,20 @@
       "corroborated": true
     },
     "outputs.2.maxOutputVrms": {
-      "source": "https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report: measured maximum output (<1% THD) 24 V balanced XLR (preamp)",
+      "source": "https://www.hifinews.com/node/132358: measured maximum output (<1% THD) 24 V balanced XLR (preamp)",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.3.outputImpedanceOhm": {
-      "source": "https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements: measured RCA pre-out 22 Ω; rated 22 Ω (https://ferrum.audio/oor/, https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf); https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report also states 22 Ω preamp source impedance",
+      "source": "https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements: measured RCA pre-out 22 Ω; rated 22 Ω (https://ferrum.audio/oor/, https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf); https://www.hifinews.com/node/132358 also states 22 Ω preamp source impedance",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.3.maxOutputVrms": {
-      "source": "https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report: measured maximum output (<1% THD) 12 V RCA",
+      "source": "https://www.hifinews.com/node/132358: measured maximum output (<1% THD) 12 V RCA",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -211,9 +212,12 @@
   "sources": [
     "https://ferrum.audio/oor/",
     "https://ferrum.audio/wp-content/uploads/2022/04/instrukcja-OOR-100422.pdf",
-    "https://hifinews.com/content/ferrum-oor-headphone-preamp-lab-report",
+    "https://www.hifinews.com/node/132358",
     "https://headphones.com/blogs/reviews/ferrum-oor-hypsos-review-and-measurements",
-    "https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/"
+    "https://goldensound.audio/2021/10/27/ferrum-oor-and-hypsos-measurements/",
+    "https://www.hifinews.com/content/ferrum-oor-headphone-preamp-hypsos-effect",
+    "https://audio46.com/products/ferrum-oor-analogue-headphone-amplifier",
+    "https://www.audiophonics.fr/en/desktop-headphone-amplifiers/ferrum-oor-balanced-preamplifier-headphone-amplifier-p-15538.html"
   ],
-  "notes": "Fully balanced analogue headphone amp/preamp (no DAC). Ports per manual: rear XLR in, RCA in, XLR pre-out, RCA pre-out (bypass switch), FPL 4-pin DC + 5.5/2.5 DC; front 4-pin XLR and 6.35 mm headphone. Bench data: HiFi News lab report (stock config, PSU not stated) and GoldenSound/headphones.com (APx555, 'mostly OOR/HYPSOS stacked'). Balanced headphone maxVrms/maxCurrentMa kept at RATED-derived values (21.91 V / 365 mA) because the higher bench figures (8.5–9.5 W/32 Ω, 1.9–2 W/300 Ω) were most likely taken with the optional HYPSOS supply – checker please confirm PSU; SE values from HFN measurement. Gain: balanced −4/+6/+16 dB rated (measured −4.25/+5.6/+15.7 dB, HFN), SE −10/0/+10 dB rated; high setting stored. Rated THD 0.00028% @100 mW/50 Ω, DR 130 dB A-wt; measured A-wt S/N 98.5 dB re 0 dBV (HFN), THD+N −114 dB at 4 V/300 Ω (headphones.com). RCA-input sensitivity not derivable (gain is published per output, not per input path; Ferrum recommends 1.5–6 Vrms RCA vs 3–12 Vrms XLR). Preamp-out max levels are HFN maxima at <1% THD, not a nominal level. Preamp gain not stored. No ASR review found."
+  "notes": "Fully balanced analogue headphone amp/preamp (no DAC). Ports per manual: rear XLR in, RCA in, XLR pre-out, RCA pre-out (bypass switch), FPL 4-pin DC + 5.5/2.5 DC; front 4-pin XLR and 6.35 mm headphone. Bench data: HiFi News lab report (stock config, PSU not stated) and GoldenSound/headphones.com (APx555, 'mostly OOR/HYPSOS stacked'). SE values from HFN measurement. Gain: balanced −4/+6/+16 dB rated (measured −4.25/+5.6/+15.7 dB, HFN), SE −10/0/+10 dB rated; high setting stored. Rated THD 0.00028% @100 mW/50 Ω, DR 130 dB A-wt; measured A-wt S/N 98.5 dB re 0 dBV (HFN), THD+N −114 dB at 4 V/300 Ω (headphones.com). RCA-input sensitivity not derivable (gain is published per output, not per input path; Ferrum recommends 1.5–6 Vrms RCA vs 3–12 Vrms XLR). Preamp-out max levels are HFN maxima at <1% THD, not a nominal level. Preamp gain not stored. No ASR review found. CHECK 2026-12-14 (batch 77): HFN 'Hypsos Effect' page states all HFN lab tests used the stock 24 V supply and HYPSOS (22–30 V) changed neither gain, max voltage nor power – so the PSU doubt is settled; balanced headphone maxVrms 21.91 → 23.87 V and maxCurrentMa 365.1 → 515.4 mA now derived from headphones.com measured 1.9 W/300 Ω and 8.5 W/32 Ω (measured beats rated; GoldenSound ~2 W/~9.5 W agrees, HFN 24 V XLR max agrees); XLR-in sensitivity 3.59 → 3.92 V follows. HFN table also lists 0.663–0.667 Ω output impedance (jack unstated) vs headphones.com 0.15 Ω SE / 0.3 Ω bal – kept headphones.com. Rated 94 kΩ, power and gain table confirmed via audio46/Audiophonics; ferrum.audio pages not reachable at check."
 }

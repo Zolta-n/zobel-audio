@@ -14,7 +14,7 @@
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": null,
           "sensitivityDb_2_83V_1m": 87,
-          "powerHandlingW": null
+          "powerHandlingW": 200
         }
       }
     ],
@@ -28,7 +28,12 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://buchardtaudio.com/products/s400-mk3: 'Sensitivity In-Room 90dB / Anechoic 87dB' – no reference condition stated; anechoic figure stored. If it were 1 W into 4 Ω the 2.83 V value would be 87 + 10·log10(2.83²/4) = 90.0 dB, so 87 is the conservative reading. Press copy differs: https://www.ecoustics.com/products/buchardt-audio-s400-mk3/ '88 dB', https://www.hifiverse.io/components/loudspeakers/bookshelf/s400-mk3 table '88 dB at 1 W/1m' (its own text repeats 87 anechoic / 90 in-room)",
+      "source": "https://buchardtaudio.com/products/s400-mk3: 'Sensitivity In-Room 90dB / Anechoic 87dB' – no reference condition stated; anechoic figure stored. If it were 1 W into 4 Ω the 2.83 V value would be 87 + 10·log10(2.83²/4) = 90.0 dB, so 87 is the conservative reading. Press copy differs: https://www.ecoustics.com/products/buchardt-audio-s400-mk3/ '88 dB', https://www.hifiverse.io/components/loudspeakers/bookshelf/s400-mk3 table '88 dB at 1 W/1m' (its own text repeats 87 anechoic / 90 in-room). Brand convention check (2026-12-14): Buchardt's unqualified/anechoic figures sit AT or ABOVE independent 2.83 V/1 m bench values – S400 MkII (4 Ω) rated 87 dB vs Erin's 84.7 dB/2.83 V (https://www.spinorama.org/speakers/Buchardt%20Audio%20S400%20MKII/ErinsAudioCorner/index_eac.html), E50 rated 84 anechoic/85 vs Erin's 83.1 dB/2.83 V – so a '1 W into 4 Ω' reading (+3 dB) is ruled out; rated anechoic figure is a 2.83 V-equivalent (possibly 1–2 dB optimistic)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.areadvd.de/news/brandneu-buchardt-audio-s400-mk3-hightech-regallautsprecher-jetzt-zum-vorbestellerpreis/: '350 Watt kurzzeitig und 200 Watt dauerhaft belastbar' (German launch news, Buchardt data; not on buchardtaudio.com, which gives no power figure) – continuous 200 W stored",
       "confidence": "rated",
       "status": "verify"
     }
@@ -38,17 +43,14 @@
       "portType": "inputs",
       "index": 0,
       "field": "minImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "powerHandlingW"
     }
   ],
   "sources": [
     "https://buchardtaudio.com/products/s400-mk3",
     "https://www.ecoustics.com/products/buchardt-audio-s400-mk3/",
-    "https://www.hifiverse.io/components/loudspeakers/bookshelf/s400-mk3"
+    "https://www.hifiverse.io/components/loudspeakers/bookshelf/s400-mk3",
+    "https://www.areadvd.de/news/brandneu-buchardt-audio-s400-mk3-hightech-regallautsprecher-jetzt-zum-vorbestellerpreis/",
+    "https://www.spinorama.org/speakers/Buchardt%20Audio%20S400%20MKII/ErinsAudioCorner/index_eac.html"
   ],
-  "notes": "2-way rear-ported standmount (complete redesign vs S400 MkII passive-radiator design): 1\" waveguided aluminium dome + 7.5\" SB Acoustics Satori Papyrus paper-cone woofer, crossover 2,200 Hz (woofer 1st order, tweeter quasi-1st order), 33 Hz–20 kHz in-room, 392×198×280 mm, 8.5 kg. Rated only (Buchardt): 4 Ω, 87 dB anechoic / 90 dB in-room, reference not stated (verify). No min impedance published. Power handling left null: Buchardt publishes none and gives no upper amp limit – ecoustics quotes 'From 30 watts – upper limit depends on use case, contact Buchardt'; Buchardt links only an external power calculator. No bench measurement found (Erin's Audio Corner/spinorama cover only S400 and S400 MkII)."
+  "notes": "2-way rear-ported standmount (complete redesign vs S400 MkII passive-radiator design): 1\" waveguided aluminium dome + 7.5\" SB Acoustics Satori Papyrus paper-cone woofer, crossover 2,200 Hz (woofer 1st order, tweeter quasi-1st order), 33 Hz–20 kHz in-room, 392×198×280 mm, 8.5 kg. Rated only (Buchardt): 4 Ω, 87 dB anechoic / 90 dB in-room, reference not stated (verify). No min impedance published. Power handling left null: Buchardt publishes none and gives no upper amp limit – ecoustics quotes 'From 30 watts – upper limit depends on use case, contact Buchardt'; Buchardt links only an external power calculator. No bench measurement found (Erin's Audio Corner/spinorama cover only S400 and S400 MkII). | Check 2026-12-14 (batch 77): buchardtaudio.com not re-openable (fetch provenance block); 4 Ω and 87 anechoic/90 in-room re-confirmed via hifiverse (its '88 dB at 1 W' table row conflicts with its own text; ecoustics 88). Sensitivity verify cleared: Buchardt ratings measure at/below 2.83 V (S400 MkII 87 rated vs 84.7 Erin; E50 84 vs 83.1), so not a 1 W/4 Ω figure. Fix: power handling null → 200 W continuous rated (areadvd launch news, 350 W short-term; press copy only, verify). Still no MK3 bench data; min Z unpublished."
 }

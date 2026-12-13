@@ -14,7 +14,7 @@
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": null,
           "sensitivityDb_2_83V_1m": 86,
-          "powerHandlingW": 200
+          "powerHandlingW": 150
         }
       }
     ],
@@ -28,14 +28,14 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://buchardtaudio.com/products/p300: 'Sensitivity 86 dB' – neither reference condition nor in-room/anechoic stated (Buchardt quotes both for newer models, in-room = anechoic + 3 dB); https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ '86 dB, 4 ohms'. Stored as-is; a 1 W/4 Ω reading would give 89.0 dB at 2.83 V, an in-room reading ~83 dB anechoic",
+      "source": "https://buchardtaudio.com/products/p300: 'Sensitivity 86 dB' – neither reference condition nor in-room/anechoic stated (Buchardt quotes both for newer models, in-room = anechoic + 3 dB); https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ '86 dB, 4 ohms'. Stored as-is; a 1 W/4 Ω reading would give 89.0 dB at 2.83 V, an in-room reading ~83 dB anechoic; https://www.areadvd.de/tests/test-buchardt-audio-zweiwege-regallautsprecher-p300-ueberragende-performance-ab-1-400-eur-paarpreis/ 'Wirkungsgrad (2,83 V / 1 m): 86 dB' – but the same outlet labels the E50-S in-room 91 dB as '2,83V/1m', so the label does not settle in-room vs anechoic. Brand convention check (2026-12-14): Buchardt's unqualified/anechoic figures sit AT or ABOVE independent 2.83 V/1 m bench values – S400 MkII (4 Ω) rated 87 dB vs Erin's 84.7 dB/2.83 V (https://www.spinorama.org/speakers/Buchardt%20Audio%20S400%20MKII/ErinsAudioCorner/index_eac.html), E50 rated 84 anechoic/85 vs Erin's 83.1 dB/2.83 V – so a '1 W into 4 Ω' reading (+3 dB) is ruled out; rated anechoic figure is a 2.83 V-equivalent (possibly 1–2 dB optimistic)",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "Buchardt publishes no power handling; top of recommended amplifier power '50 - 200 W' (https://buchardtaudio.com/products/p300; https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/ same)",
-      "confidence": "estimated_typical",
+      "source": "https://www.areadvd.de/tests/test-buchardt-audio-zweiwege-regallautsprecher-p300-ueberragende-performance-ab-1-400-eur-paarpreis/: 'Belastbarkeit (Musik/Dauer (IEC 268-5)): 250 W / 150 W' (review technical-data block, Buchardt data; not on buchardtaudio.com) – continuous 150 W stored. Recommended amplifier 50–200 W (https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/) is an amp range, not handling",
+      "confidence": "rated",
       "status": "verify"
     }
   },
@@ -48,7 +48,8 @@
   ],
   "sources": [
     "https://buchardtaudio.com/products/p300",
-    "https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/"
+    "https://www.ecoustics.com/products/buchardt-audio-p300-bookshelf-loudspeaker/",
+    "https://www.areadvd.de/tests/test-buchardt-audio-zweiwege-regallautsprecher-p300-ueberragende-performance-ab-1-400-eur-paarpreis/"
   ],
-  "notes": "Compact 2-way passive-radiator standmount (2022): 0.74\" fabric dome in CDC aluminium waveguide + 6\" paper-cone woofer + 5×8\" long-stroke passive radiator, crossover 2,900 Hz, 37 Hz–40 kHz ±3 dB in-room, 365×180×280 mm, 6.3 kg. Rated only (Buchardt, ecoustics same): 4 Ω, 86 dB (reference and in-room/anechoic basis not stated – verify), recommended amp 50–200 W. No min impedance published; no bench measurement found (TAS review text not accessible). Power handling = top of amp range (estimated_typical, verify)."
+  "notes": "Compact 2-way passive-radiator standmount (2022): 0.74\" fabric dome in CDC aluminium waveguide + 6\" paper-cone woofer + 5×8\" long-stroke passive radiator, crossover 2,900 Hz, 37 Hz–40 kHz ±3 dB in-room, 365×180×280 mm, 6.3 kg. Rated only (Buchardt, ecoustics same): 4 Ω, 86 dB (reference and in-room/anechoic basis not stated – verify), recommended amp 50–200 W. No min impedance published; no bench measurement found (TAS review text not accessible). Power handling = top of amp range (estimated_typical, verify). | Check 2026-12-14 (batch 77): ecoustics re-confirms 4 Ω, 86 dB, amp 50–200 W, FR in-room; buchardtaudio.com not re-openable (provenance block); TAS review body not accessible; areadvd review has no measurements. Fix: power handling 200 W (estimated, top of amp range) → 150 W continuous rated (areadvd IEC 268-5 250/150 W; press only, verify). Sensitivity 86 kept, verify: areadvd labels it 2.83 V/1 m, and Buchardt ratings are not 1 W/4 Ω figures (bench of S400 MkII/E50), but in-room vs anechoic still unknown (if in-room, ~83 dB anechoic). No bench data, min Z unpublished."
 }

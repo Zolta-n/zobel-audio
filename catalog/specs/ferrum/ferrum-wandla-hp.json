@@ -27,10 +27,12 @@
         "specs": {
           "kind": "digital_in",
           "formats": [
-            "pcm"
+            "pcm",
+            "dsd"
           ],
           "maxSampleRateKhz": 768,
-          "maxBitDepth": 32
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
         }
       },
       {
@@ -53,10 +55,12 @@
         "specs": {
           "kind": "digital_in",
           "formats": [
-            "pcm"
+            "pcm",
+            "dsd"
           ],
           "maxSampleRateKhz": 192,
-          "maxBitDepth": 24
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
         }
       },
       {
@@ -143,37 +147,41 @@
   },
   "field_meta": {
     "inputs.0.formats": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (USB-C 32-bit/768 kHz, DSD512, DoP256)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (USB-C 32-bit/768 kHz, DSD512, DoP256)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.maxBitDepth": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (USB-C 32-bit/768 kHz, DSD512, DoP256)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.dsdMaxRateMhz": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: USB-C up to PCM 768 kHz/32-bit, DSD512 (DoP256); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (USB-C 32-bit/768 kHz, DSD512, DoP256)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.formats": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: I2S up to 768 kHz/32-bit (HP page does not list DSD on I2S)",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (retailer copy of the Ferrum spec table): I2S up to 32-bit/768 kHz PCM, DSD512, DoP256 (check 2026-12-14: DSD added; ferrum.audio HP page as read in batch 75 did not list DSD on I2S)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.1.maxSampleRateKhz": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: I2S up to 768 kHz/32-bit (HP page does not list DSD on I2S)",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (retailer copy of the Ferrum spec table): I2S up to 32-bit/768 kHz PCM, DSD512, DoP256 (check 2026-12-14: DSD added; ferrum.audio HP page as read in batch 75 did not list DSD on I2S)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.1.maxBitDepth": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: I2S up to 768 kHz/32-bit (HP page does not list DSD on I2S)",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (retailer copy of the Ferrum spec table): I2S up to 32-bit/768 kHz PCM, DSD512, DoP256 (check 2026-12-14: DSD added; ferrum.audio HP page as read in batch 75 did not list DSD on I2S)",
       "confidence": "rated",
       "status": "filled"
     },
@@ -193,67 +201,76 @@
       "status": "filled"
     },
     "inputs.3.formats": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: coaxial S/PDIF up to 192 kHz/24-bit",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: coaxial S/PDIF up to 24-bit/192 kHz PCM, DoP64 → DSD64 = 2.8 MHz (check 2026-12-14: DSD added; earlier ferrum.audio source: coax 192 kHz/24-bit)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.3.maxSampleRateKhz": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: coaxial S/PDIF up to 192 kHz/24-bit",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: coaxial S/PDIF up to 24-bit/192 kHz PCM, DoP64 → DSD64 = 2.8 MHz (check 2026-12-14: DSD added; earlier ferrum.audio source: coax 192 kHz/24-bit)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.3.maxBitDepth": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: coaxial S/PDIF up to 192 kHz/24-bit",
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: coaxial S/PDIF up to 24-bit/192 kHz PCM, DoP64 → DSD64 = 2.8 MHz (check 2026-12-14: DSD added; earlier ferrum.audio source: coax 192 kHz/24-bit)",
       "confidence": "rated",
       "status": "filled"
     },
     "inputs.4.formats": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored; https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: optical up to 24-bit/96 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.4.maxSampleRateKhz": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored; https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: optical up to 24-bit/96 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.4.maxBitDepth": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: optical 96 kHz/24-bit guaranteed; up to 192 kHz 'may work' depending on cable/transmitter – guaranteed value stored; https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: optical up to 24-bit/96 kHz",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.5.inputImpedanceOhm": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: analog RCA input 47 kΩ",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: analog RCA input 47 kΩ; same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: 47 kΩ",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.5.maxInputVrms": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: analog RCA input Vmax 9.5 VRMS (2–3.5 VRMS recommended)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: analog RCA input Vmax 9.5 VRMS (2–3.5 VRMS recommended); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: max 9.5 Vrms, recommended 2–3.5 Vrms",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: 44 Ω balanced",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: 44 Ω balanced; same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: 44 Ω balanced",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: ~10 VRMS balanced at 0 dBFS (PRO; RED mode ~4 V)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: ~10 VRMS balanced at 0 dBFS (PRO; RED mode ~4 V); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: 10 Vrms balanced at 0 dBFS (reduced level 4 V)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: 22 Ω unbalanced",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: 22 Ω unbalanced; same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: 22 Ω unbalanced",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: ~5 VRMS unbalanced at 0 dBFS (PRO; RED mode ~2 V)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: ~5 VRMS unbalanced at 0 dBFS (PRO; RED mode ~2 V); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: 5 Vrms unbalanced at 0 dBFS (reduced level 2 V)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.2.outputImpedanceOhm": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: headphone output impedance ~1 Ω balanced (0.5 Ω unbalanced); same in https://audio46.com/blogs/headphones/ferrum-wandla-hp-headphone-amplifier-review",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: headphone output impedance ~1 Ω balanced (0.5 Ω unbalanced); same in https://audio46.com/blogs/headphones/ferrum-wandla-hp-headphone-amplifier-review; https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier and https://www.theaudiotailor.com.au/blogs/reviews/ferrum-wandla-hp-review-flagship-audio-quality-without-the-super-flagship-price same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -275,12 +292,24 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: digital dynamic range ~122 dB A-wt (analogue 127 dB)",
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: digital dynamic range ~122 dB A-wt (analogue 127 dB); same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: digital dynamic range 122 dB A-weighted",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: DAC THD+N −115 dB unweighted = 10^(−115/20)·100 = 0.000178 %; same at https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: DAC THD+N −115 dB unweighted",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier (retailer copy of the Ferrum spec table): I2S up to 32-bit/768 kHz PCM, DSD512, DoP256 (check 2026-12-14: DSD added; ferrum.audio HP page as read in batch 75 did not list DSD on I2S)",
       "confidence": "rated",
       "status": "filled"
     },
-    "dac.thdPlusNPct": {
-      "source": "https://ferrum.audio/wandla-hp-headphone-amplifier-2/: DAC THD+N −115 dB unweighted = 10^(−115/20)·100 = 0.000178 %",
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier: coaxial S/PDIF up to 24-bit/192 kHz PCM, DoP64 → DSD64 = 2.8 MHz (check 2026-12-14: DSD added; earlier ferrum.audio source: coax 192 kHz/24-bit)",
       "confidence": "rated",
       "status": "filled"
     }
@@ -296,7 +325,8 @@
     "https://ferrum.audio/wandla-hp-headphone-amplifier-2/",
     "https://bloomaudio.com/collections/all/products/ferrum-wandla-2-hp",
     "https://audio46.com/blogs/headphones/ferrum-wandla-hp-headphone-amplifier-review",
-    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Ferrum/Anleitungen/Ferrum-WANDLA-HP-Schnellstartanleitung-ENG.pdf"
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Ferrum/Anleitungen/Ferrum-WANDLA-HP-Schnellstartanleitung-ENG.pdf",
+    "https://apos.audio/products/ferrum-wandla-hp-dac-preamplifier-and-headphone-amplifier"
   ],
-  "notes": "WANDLA HP = WANDLA DAC/preamp with built-in headphone amp (retailers also call it 'WANDLA 2.0 HP'). Single front headphone jack: 4.4 mm TRRRS balanced (connector enum has no 4.4 mm → trs + balanced); 6.35 mm SE only through the included adapter (quick-start guide, Bloom, Audio46) – SE rated 1.5 W/16, 1.4 W/32, 1 W/50, 0.2 W/300 Ω, Zout 0.5 Ω (implies ~7.75 V / ~306 mA), not modelled as a separate port. Rear: XLR + RCA out, RCA analogue in, AES, Toslink, coax, USB-C, I2S, HDMI ARC (not modelled), trigger, DC. All values RATED from ferrum.audio – no bench measurement of WANDLA HP found; standard-WANDLA measurements (Stereophile, headphones.com) NOT transferred. Headphone gain settings not published (gainDb omitted). Rated HP THD 0.00016 % @10 mW/50 Ω bal; DAC THD −121 dB. PRO line-out mode stored. HP page does not list DSD on I2S or DoP on AES/coax (WANDLA manual does) – stored as PCM only. Analogue-input sensitivity not published. Ferrum WANDLA HP full manual (ferrum.audio/support) not reached."
+  "notes": "WANDLA HP = WANDLA DAC/preamp with built-in headphone amp (retailers also call it 'WANDLA 2.0 HP'). Single front headphone jack: 4.4 mm TRRRS balanced (connector enum has no 4.4 mm → trs + balanced); 6.35 mm SE only through the included adapter (quick-start guide, Bloom, Audio46) – SE rated 1.5 W/16, 1.4 W/32, 1 W/50, 0.2 W/300 Ω, Zout 0.5 Ω (implies ~7.75 V / ~306 mA), not modelled as a separate port. Rear: XLR + RCA out, RCA analogue in, AES, Toslink, coax, USB-C, I2S, HDMI ARC (not modelled), trigger, DC. All values RATED from ferrum.audio – no bench measurement of WANDLA HP found; standard-WANDLA measurements (Stereophile, headphones.com) NOT transferred. Headphone gain settings not published (gainDb omitted). Rated HP THD 0.00016 % @10 mW/50 Ω bal; DAC THD −121 dB. PRO line-out mode stored. HP page does not list DSD on I2S or DoP on AES/coax (WANDLA manual does) – stored as PCM only. Analogue-input sensitivity not published. Ferrum WANDLA HP full manual (ferrum.audio/support) not reached. | Check 2026-12-14 (batch 77): ferrum.audio product page and quick-start PDF not re-openable (fetch provenance block); every value re-confirmed against Apos (verbatim Ferrum spec table) and Bloom (power table, THD) – all match. Fix: I2S now PCM+DSD512 (22.6 MHz) and coax PCM+DoP64 (2.8 MHz) per Apos copy of the Ferrum table (were PCM only). AES 192/24 only from batch-75 ferrum.audio reading (Apos gives no AES rate). ARC 24/192 not modelled. Still no bench measurement of WANDLA HP (searched ASR, Stereophile, headphones.com – only standard WANDLA/GSE). Headphone V/I derivation re-checked: √(0.75·300)=15.0 V, √(1.5/16)=306 mA; 3.5 W/50 Ω → 13.2 V consistent."
 }
