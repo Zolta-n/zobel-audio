@@ -37,7 +37,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 110,
-          "maxOutputVrms": 22
+          "maxOutputVrms": null
         }
       },
       {
@@ -47,7 +47,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 220,
-          "maxOutputVrms": 22
+          "maxOutputVrms": null
         }
       }
     ]
@@ -99,30 +99,32 @@
       "status": "filled",
       "corroborated": true
     },
-    "outputs.0.maxOutputVrms": {
-      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf: 'Maximum Output 22 volts rms' – single unqualified value on the combined XP-17/XP-27 sheet, not split RCA/XLR; not in the manual (https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf)",
-      "confidence": "rated",
-      "status": "verify"
-    },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: '220 Ohms balanced'; https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf '220 Ohms Bal'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
-    },
-    "outputs.1.maxOutputVrms": {
-      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf: 'Maximum Output 22 volts rms' – single value on combined XP-17/XP-27 sheet, not split RCA/XLR",
-      "confidence": "rated",
-      "status": "verify"
     }
   },
-  "missing_fields": [],
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
   "sources": [
     "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf",
     "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf",
     "https://www.passlabs.com/products/xp-17/",
     "https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/",
-    "https://www.electori.co.jp/pass/XP-17.pdf"
+    "https://www.electori.co.jp/pass/XP-17.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass_Labs_XP17_Manual.pdf"
   ],
-  "notes": "Single-chassis MM/MC phono stage. Ports: ONE RCA phono input (inputs.0 MM mode, inputs.1 MC mode of the same jack); outputs.0 RCA, outputs.1 XLR (both usable). Rated (manual/spec sheet): gain 56/66/76 dB balanced, 50/60/70 dB unbalanced; Zin 47 kΩ fixed + 10/27/47/100/250/500/750/1k Ω parallel; C 100 pF fixed + 100/220/320 pF (to 750 pF); Zout 110 Ω RCA / 220 Ω XLR; max out 22 Vrms; RIAA ±0.1 dB 20 Hz–20 kHz; THD+N 0.004%; noise −93 dB ref 10 mV (MM), −85 dB ref 1 mV (MC). No bench measurements found (no Stereophile/HFN/ASR test; hometheaterhifi, hifi-advice, positive-feedback reviews are listening-only). FOR THE CHECKER: (1) phono_in gain is tied to the OUTPUT used (XLR = RCA + 6 dB) – stored RCA figures, MM = 50 dB (lowest), MC = 60 dB (middle); (2) 22 Vrms max output is one unqualified value on a combined XP-17/XP-27 sheet – may apply to XLR only (gives WARN >12 V); (3) MC Zin stored at 1 kΩ (top of MC range)."
+  "notes": "Single-chassis MM/MC phono stage. Ports: ONE RCA phono input (inputs.0 MM mode, inputs.1 MC mode of the same jack); outputs.0 RCA, outputs.1 XLR (both usable). Rated (manual/spec sheet): gain 56/66/76 dB balanced, 50/60/70 dB unbalanced; Zin 47 kΩ fixed + 10/27/47/100/250/500/750/1k Ω parallel; C 100 pF fixed + 100/220/320 pF (to 750 pF); Zout 110 Ω RCA / 220 Ω XLR; max out 22 Vrms; RIAA ±0.1 dB 20 Hz–20 kHz; THD+N 0.004%; noise −93 dB ref 10 mV (MM), −85 dB ref 1 mV (MC). No bench measurements found (no Stereophile/HFN/ASR test; hometheaterhifi, hifi-advice, positive-feedback reviews are listening-only). FOR THE CHECKER: (1) phono_in gain is tied to the OUTPUT used (XLR = RCA + 6 dB) – stored RCA figures, MM = 50 dB (lowest), MC = 60 dB (middle); (2) 22 Vrms max output is one unqualified value on a combined XP-17/XP-27 sheet – may apply to XLR only (gives WARN >12 V); (3) MC Zin stored at 1 kΩ (top of MC range). Checker 2026-12-13: maxOutputVrms 22 → null on RCA and XLR. The only source (combined XP-17/XP-27 sheet Product_specs_17_27_0.pdf) is a flattened two-column table with a single unlabelled \"22 volts rms\"; the same 22 V together with \"150/150 ohms\" and \"53 dB (47 SE)\" is the XP-25/XP-27 column on https://www.passlabs.com/wp-content/uploads/2020/02/xp-phono_specs.pdf and in Stereophile's XP-27 specs (https://www.stereophile.com/content/pass-labs-xp-27-phono-preamplifier-specifications), and neither the XP-17 manual nor hometheaterhifi lists a max output – so 22 V is most likely the XP-27 figure. Likewise the −93 dB (MM)/−85 dB (MC) noise figures above are listed by Stereophile for the XP-27 (XP-17 manual gives only '0.004%' distortion and noise). Gains 50/60/70 dB RCA (56/66/76 XLR), Zin 47 kΩ + 10 Ω–1 kΩ, 100–750 pF, Zout 110 Ω RCA/220 Ω XLR re-confirmed against the manual (moon-audio copy https://moon-audio.com/cdn/shop/files/Pass_Labs_XP17_Manual.pdf) and hometheaterhifi."
 }
