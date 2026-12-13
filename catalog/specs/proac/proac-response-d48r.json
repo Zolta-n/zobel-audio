@@ -30,7 +30,7 @@
     "inputs.0.sensitivityDb_2_83V_1m": {
       "source": "ProAc catalogue issue 26 pp. 24-25 (https://www.proac-loudspeakers.com/wp-content/uploads/2026/03/ProAc-Product-Catalogue-Issue-26-v2026.2_compressed.pdf) and https://www.proac-loudspeakers.com/products/response-d48/: '90 dB linear for 1 watt at 1 metre', nominal 4 Ω. Conversion (src/units.ts inverse of sensitivityDb1W): 2.83 V into 4 Ω = 2.00 W → dB/2.83V = 90 + 10·log10(2.83²/4) = 90 + 3.02 = 93 dB. Assumes ProAc's '1 W' is a true watt into 4 Ω; no bench measurement found to confirm.",
       "confidence": "derived",
-      "status": "filled",
+      "status": "verify",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
@@ -51,5 +51,5 @@
     "https://www.proac-loudspeakers.com/products/response-d48/",
     "https://www.hifitest.de/test/ausstattungsliste/lautsprecher-stereo/proac-response-d48-66856"
   ],
-  "notes": "Floorstander, two 165 mm bass/mid + ProAc 60×10 mm ribbon tweeter, rated 20 Hz–30 kHz, rec. amp 10–250 W, bi-wire terminals, 39 kg. The D48D (25 mm silk dome) shares every published electrical spec (4 Ω, 90 dB 1 W/1 m, 10–250 W) – the catalogue states the tweeter is the only difference – so this one record covers both; no separate variant row needed for electrical data. Rated 4 Ω nominal, 90 dB 'linear' 1 W/1 m → 93 dB/2.83V/1m (derived, +3.0 dB for 4 Ω). ProAc publishes no minimum impedance and no lab report (Stereophile/HFN/SoundStage/Erin/ASR) was found for this model → minImpedanceOhm null. Power handling not published → 250 W estimated/verify."
+  "notes": "Floorstander, two 165 mm bass/mid + ProAc 60×10 mm ribbon tweeter, rated 20 Hz–30 kHz, rec. amp 10–250 W, bi-wire terminals, 39 kg. The D48D (25 mm silk dome) shares every published electrical spec (4 Ω, 90 dB 1 W/1 m, 10–250 W) – the catalogue states the tweeter is the only difference – so this one record covers both; no separate variant row needed for electrical data. Rated 4 Ω nominal, 90 dB 'linear' 1 W/1 m → 93 dB/2.83V/1m (derived, +3.0 dB for 4 Ω). ProAc publishes no minimum impedance and no lab report (Stereophile/HFN/SoundStage/Erin/ASR) was found for this model → minImpedanceOhm null. Power handling not published → 250 W estimated/verify. Check 2026-12-14: rated values re-confirmed (ProAc catalogue issue 26 p.25, product page, hifitest.de: 4 Ω, 90 dB linear 1 W/1 m, 10–250 W); +3.02 dB conversion correct per src/units.ts IF ProAc's '1 W' is a true watt into 4 Ω. Doubtful: ProAc never states the basis, no bench measurement exists for this model, and sibling bench data point the other way – Stereophile measured 8 Ω ProAcs 3.5–4 dB below rating (D2R 85 vs 88.5, D28 84.6 vs 88.5, Response 38 84.5 vs 88), and Audio (PL) measured the 4 Ω K6 (same 90 dB '1 W' rating) at ~87–88 dB/2.83 V, i.e. below even the unconverted 90. So 93 dB/2.83 V is probably 3–6 dB optimistic; value left unchanged (no source to replace it), sensitivity status set to verify, record needs_review."
 }

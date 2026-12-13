@@ -59,7 +59,7 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'",
+      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'; checker 2026-12-14: table value 1743 mV is high gain, low gain 3400 mV in brackets",
       "confidence": "measured",
       "status": "filled"
     },
@@ -90,7 +90,7 @@
       "status": "verify"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'",
+      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'; checker 2026-12-14: table value 1743 mV is high gain, low gain 3400 mV in brackets",
       "confidence": "measured",
       "status": "filled"
     }
@@ -112,5 +112,5 @@
     "https://bursonaudio.com/products/timekeeper-voyager",
     "https://soundnews.net/?p=10888"
   ],
-  "notes": "Voyager-series monoblock power amp (V-400), sold as a pair (£6200 pair in MAX form per HFN; $4,999 Standard / $5,999 Max pair per Bloom) – record is ONE monoblock (one channel). Class AB with first ~30 W Class A (soundnews); switchable V7 discrete Class-A input buffer = gain boost; Fusion Core GaN PSU. Ports: inputs.0 XLR, inputs.1 RCA (selected by button; 12 V trigger in/out not modelled); outputs.0 one pair of speaker terminals. Measured (HFN lab report node/135144): 155 W/8 Ω, 275 W/4 Ω (<1% THD; text also says 281 W – that is the dynamic figure), dynamic 155/281/460/542 W into 8/4/2/1 Ω, 23.3 A; Zout 0.045–0.048 Ω (0.073 Ω at 100 kHz); FR –0.05 to –0.1 dB 20 Hz–20 kHz; 1.74 V balanced for 100 W in high gain (+24.4 dB); A-wtd S/N 100 dB low gain / 96 dB high gain re 0 dBW (table prints 96.0/116.0 dB re 0 dBW/100 W); THD 0.0014–0.004% at 1 W; idle 75 W. Rated (WWS/Peter Tyson/Bloom copies): 100 W/8 Ω, 200 W/4 Ω, gain 29 dB, Zin 100 kΩ SE / 200 kΩ bal (Apos: 40 kΩ), Zout <0.015 Ω, SNR 110 dB, THD <0.03% @1 kHz, FR 20 Hz–20 kHz. OPEN DOUBTS: rated 29 dB vs measured 24.4 dB (high gain) – maybe rated with buffer on and RCA/XLR difference; RCA input sensitivity not measured → null; low-gain sensitivity ≈ 1.74 V × 10^(6/20) not stored. Maker page heading says Class-AB, body Class-A."
+  "notes": "Voyager-series monoblock power amp (V-400), sold as a pair (£6200 pair in MAX form per HFN; $4,999 Standard / $5,999 Max pair per Bloom) – record is ONE monoblock (one channel). Class AB with first ~30 W Class A (soundnews); switchable V7 discrete Class-A input buffer = gain boost; Fusion Core GaN PSU. Ports: inputs.0 XLR, inputs.1 RCA (selected by button; 12 V trigger in/out not modelled); outputs.0 one pair of speaker terminals. Measured (HFN lab report node/135144): 155 W/8 Ω, 275 W/4 Ω (<1% THD; text also says 281 W – that is the dynamic figure), dynamic 155/281/460/542 W into 8/4/2/1 Ω, 23.3 A; Zout 0.045–0.048 Ω (0.073 Ω at 100 kHz); FR –0.05 to –0.1 dB 20 Hz–20 kHz; 1.74 V balanced for 100 W in high gain (+24.4 dB); A-wtd S/N 100 dB low gain / 96 dB high gain re 0 dBW (table prints 96.0/116.0 dB re 0 dBW/100 W); THD 0.0014–0.004% at 1 W; idle 75 W. Rated (WWS/Peter Tyson/Bloom copies): 100 W/8 Ω, 200 W/4 Ω, gain 29 dB, Zin 100 kΩ SE / 200 kΩ bal (Apos: 40 kΩ), Zout <0.015 Ω, SNR 110 dB, THD <0.03% @1 kHz, FR 20 Hz–20 kHz. OPEN DOUBTS: rated 29 dB vs measured 24.4 dB (high gain) – maybe rated with buffer on and RCA/XLR difference; RCA input sensitivity not measured → null; low-gain sensitivity ≈ 1.74 V × 10^(6/20) not stored. Maker page heading says Class-AB, body Class-A. Check 2026-12-14: HFN lab report (hifinews.com/node/135144) re-read – 155/275 W (<1% THD, 8/4 Ω), dynamic 155/281/460/542 W, 23.3 A, Zout 0.045–0.048 Ω, input sensitivity table '1743 mV (3400 mV)' for 100 W = high gain (low gain) → high gain +24.4 dB, low gain ≈18.4 dB (3.4 V), i.e. the buffer adds ~6 dB on XLR, matching the HFN review text (+6 dB XLR / +3 dB RCA, node/135142). Burson/Peter Tyson rate gain 29 dB and the boost as 12 dB XLR / 6 dB SE – neither figure matches the bench (29 dB is not reached in either mode); measured 24.4 dB/1.74 V kept. Rated 100/200 W, 100/200 kΩ, <0.015 Ω re-confirmed on Peter Tyson. Units OK (one monoblock, W per channel). No value changed."
 }
