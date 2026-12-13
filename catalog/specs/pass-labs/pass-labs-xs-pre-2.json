@@ -1,0 +1,114 @@
+{
+  "id": "pass-labs-xs-pre-2",
+  "name": "Xs Pre 2",
+  "category": "preamp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 30,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 60,
+          "maxOutputVrms": null,
+          "gainDb": 10.5
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/xs-pre-2/: 'Input Impedance 20KOhms RCA, 40KOhms XLR'; https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier, https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier, https://www.monoandstereo.com/?p=86108 same. Number of XLR inputs not published – one port per connector type",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/xs-pre-2/: 'Input Impedance 20KOhms RCA, 40KOhms XLR'; https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier, https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier, https://www.monoandstereo.com/?p=86108 same. Number of RCA inputs not published – one port per connector type",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/xs-pre-2/: 'Output Impedance 30 Ohms RCA, 60 Ohms XLR'; https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier, https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier, https://www.monoandstereo.com/?p=86108 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/xs-pre-2/: 'Output Impedance 30 Ohms RCA, 60 Ohms XLR'; https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier, https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier, https://www.monoandstereo.com/?p=86108 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.passlabs.com/products/xs-pre-2/: 'Gain 10.5dB Balanced'; https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier, https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier, https://www.monoandstereo.com/?p=86108 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.passlabs.com/products/xs-pre-2/",
+    "https://www.vinylrevival.com.au/products/pass-labs-xs-pre-2-preamplifier",
+    "https://audioconnection.com.au/products/pass-labs-xs-pre2-3-chassis-preamplifier",
+    "https://www.monoandstereo.com/?p=86108"
+  ],
+  "notes": "Flagship dual-mono Class A line preamp (retailers/Mono & Stereo: three-box, three transformers; devices.csv says two-chassis – check). Rated (passlabs.com, Vinyl Revival, Audio Connection, Mono & Stereo): gain 10.5 dB bal; Zin 20 kΩ RCA / 40 kΩ XLR; Zout 30 Ω RCA / 60 Ω XLR; THD ≤0.001% @ 1 V 1 kHz; residual noise <15 µV; FR ±0.05 dB 10 Hz–20 kHz; volume 100 dB range in 0.5 dB steps. No manual/spec PDF for the Xs Pre 2 found (passlabs.com page has no download; electori 'Xspreamp.pdf' is the original Xs Preamp: 5 XLR + 5 RCA in, 2+2 out, 120 Ω out, 9.5 dB – NOT used). No bench test found (Stereophile 'XS marks the spot' covers the original Xs Pre). FOR THE CHECKER: input/output COUNTS unpublished – modelled as one XLR + one RCA input and one RCA + one XLR output. MISSING: max output, input sensitivity, RCA gain."
+}

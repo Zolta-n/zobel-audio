@@ -1,0 +1,113 @@
+{
+  "id": "pass-labs-xa100-8",
+  "name": "XA100.8",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.41
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.41
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 26,
+          "inputSensitivityVrms": 1.41
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100' for XA100.8; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf: '50 Kohms single-ended and 100 Kohms balanced'; https://www.passlabs.com/products/xa100-8-2/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 1.41' for XA100.8; https://www.passlabs.com/products/xa100-8-2/ same. Check: √(100·8) ÷ 10^(26/20) = 1.42 V – consistent. Pass quotes one gain for SE & BAL",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100' for XA100.8; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf: '50 Kohms single-ended and 100 Kohms balanced'; https://www.passlabs.com/products/xa100-8-2/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 1.41' for XA100.8; https://www.passlabs.com/products/xa100-8-2/ same. Check: √(100·8) ÷ 10^(26/20) = 1.42 V – consistent. Pass quotes one gain for SE & BAL",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Power Output /ch (8 ohm) 100' (also https://www.passlabs.com/products/xa100-8-2/); https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf (Pass spec sheet copy hosted by retailer Moon Audio): 'Power Output /ch (4 ohm) 200'. No bench measurement found",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf: 4 Ω power row is the lowest rated load (no 2 Ω rating; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf gives no explicit minimum, only asks for ≥8 Ω total when paralleling speakers)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 200 (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.passlabs.com/products/xa100-8-2/) → 8/200 = 0.04 Ω. No measured value found",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Gain (dB) 26'; https://www.passlabs.com/products/xa100-8-2/; https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf – all 26 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 1.41' for XA100.8; https://www.passlabs.com/products/xa100-8-2/ same. Check: √(100·8) ÷ 10^(26/20) = 1.42 V – consistent. Pass quotes one gain for SE & BAL",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf",
+    "https://www.passlabs.com/products/xa100-8-2/",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf"
+  ],
+  "notes": "Pure class-A MONO power amp (record describes one monoblock; listed price is per pair). Ports: inputs.0 RCA (50 kΩ), inputs.1 XLR (100 kΩ) – manual: RCA use needs the gold jumper shorting XLR pin 3 to ground. Rated (Point8 spec sheet + product page): 100 W/8 Ω, 200 W/4 Ω (4 Ω row from Moon Audio copy of the Pass spec sheet; passlabs.com page/PDF list 8 Ω only), gain 26 dB, full power at 1.41 V, Zin 50k SE/100k bal, DF 200 (→0.04 Ω), 1% THD at full power, 1.5 Hz–100 kHz. Idle draw 500 W per passlabs.com/PDF (Moon Audio sheet 450 W, 2020 brochure 420 W). No bench measurements found (Stereophile/SoundStage!/HFN/ASR searched)."
+}

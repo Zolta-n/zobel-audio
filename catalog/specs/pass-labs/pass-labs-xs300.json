@@ -1,0 +1,117 @@
+{
+  "id": "pass-labs-xs300",
+  "name": "Xs 300",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.455
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 2.455
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 340
+            },
+            {
+              "ohm": 4,
+              "watts": 550
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": null,
+          "gainDb": 26,
+          "inputSensitivityVrms": 2.455
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf: '100 Kohms single-ended and 200 Kohms balanced'; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers '200k ohms bal, 100k ohms single-ended'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xs-preamplifier-and-xs-300-pure-class-a-monoblock-power-amplifiers/ '200 kOhms XLR, 100 kOhms RCA' (SE 100 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω (https://www.passlabs.com/products/xs300/) → √(300·8) = 48.99 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs300/; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers) = 2.455 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf: '100 Kohms single-ended and 200 Kohms balanced'; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers '200k ohms bal, 100k ohms single-ended'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xs-preamplifier-and-xs-300-pure-class-a-monoblock-power-amplifiers/ '200 kOhms XLR, 100 kOhms RCA' (BAL 200 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω (https://www.passlabs.com/products/xs300/) → √(300·8) = 48.99 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs300/; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers) = 2.455 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hometheaterhifi.com/reviews/amplifier/pass-labs-xs-preamplifier-and-xs-300-pure-class-a-monoblock-power-amplifiers/: bench – 8 Ω hard knee at 300 W, clipping at 340 W; 4 Ω hard knee at 500 W, clipping at 550 W. Rated 300 W/8 Ω, 600 W/4 Ω (https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xs-preamplifier-and-xs-300-pure-class-a-monoblock-power-amplifiers/), 1200 W/2 Ω (https://stereophile.com/content/pass-labs-xs-300-delivers-2kw-all-day-long) – measured clipping kept (4 Ω measured BELOW rating; knee 500 W)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-labs-xs-300-delivers-2kw-all-day-long: '300 W into 8 ohms, 600 W into 4 ohms, and 1200 W into 2 ohms' → 2 Ω lowest rated load (news item, not on product page; https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf: 'any normal loudspeaker')",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/products/xs300/: 'Gain (dB) 26'; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers 'Gain: 26dB'; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω (https://www.passlabs.com/products/xs300/) → √(300·8) = 48.99 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs300/; https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers) = 2.455 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hometheaterhifi.com/reviews/amplifier/pass-labs-xs-preamplifier-and-xs-300-pure-class-a-monoblock-power-amplifiers/",
+    "https://www.passlabs.com/products/xs300/",
+    "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf",
+    "https://www.theabsolutesound.com/articles/pass-xs-preamp-and-xs-300-mono-power-amplifiers",
+    "https://stereophile.com/content/pass-labs-xs-300-delivers-2kw-all-day-long",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+    "https://www.ecoustics.com/products/pass-labs-xs-150-xs-300-mono/"
+  ],
+  "notes": "Pure class-A MONO power amp, two chassis per channel; record describes one monoblock, listed price is per pair. Inputs XLR/RCA (product page; RCA needs XLR pin 3–1 jumper, https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf) → inputs.0 RCA, inputs.1 XLR. Measured (Secrets/hometheaterhifi bench): clipping 340 W/8 Ω (knee 300 W), 550 W/4 Ω (knee 500 W); THD+N 0.02% @5 V, 0.1% @20 V (1 kHz); IMD 0.09% @5 V; noise ~−120 dB. No measured gain/Zout/Zin. Rated: 300 W/8 Ω, 600 W/4 Ω, 1200 W/2 Ω (Stereophile news), gain 26 dB, Zin 100 k SE / 200 k bal, peak current 48 A (TAS), consumption 900 W (TAS: 1000 W). Measured power kept over rated. MISSING: no damping factor/output impedance published."
+}

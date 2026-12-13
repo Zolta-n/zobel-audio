@@ -1,0 +1,121 @@
+{
+  "id": "pass-labs-x260-8",
+  "name": "X260.8",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 260
+            },
+            {
+              "ohm": 4,
+              "watts": 520
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.053,
+          "gainDb": 26,
+          "inputSensitivityVrms": 2.2
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100'; https://www.passlabs.com/products/x260-8/ same; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '50 Kohms single-ended and 100 Kohms balanced' (SE 50 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 2.2' (also https://www.passlabs.com/products/x260-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(260·8) = 45.61 V ÷ 10^(26/20) = 2.286 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100'; https://www.passlabs.com/products/x260-8/ same; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '50 Kohms single-ended and 100 Kohms balanced' (BAL 100 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 2.2' (also https://www.passlabs.com/products/x260-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(260·8) = 45.61 V ÷ 10^(26/20) = 2.286 V (Pass gain is the same SE and BAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf (dealer copy of Pass spec sheet): 'Power Output /ch (8 ohm) 260', '(4 ohm) 520'; https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf and https://www.passlabs.com/products/x260-8/: 260 W/8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf: lowest rated load 520 W @ 4 Ω (no explicit minimum; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf says the amp drives 'any normal loudspeaker' and asks for ≥8 Ω total when paralleling speakers on monoblocks)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 150 (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.passlabs.com/products/x260-8/; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf) → 8/150 = 0.053 Ω",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Gain (dB) 26'; https://www.passlabs.com/products/x260-8/; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 2.2' (also https://www.passlabs.com/products/x260-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(260·8) = 45.61 V ÷ 10^(26/20) = 2.286 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf",
+    "https://www.passlabs.com/products/x260-8/",
+    "https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+    "https://enjoythemusic.com/superioraudio/equipment/0722/Pass_Labs_X2608_Monoblock_Amplifier_Review.htm",
+    "https://positive-feedback.com/reviews/hardware-reviews/pass-labs-x260-8-monoblock-amplifiers/"
+  ],
+  "notes": "Class-AB MONO power amp (record describes one monoblock; listed price is per pair). Inputs: one RCA + one XLR (XLR pin 3–1 shorting jumper for RCA use, https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf). Rated only – no lab bench measurement found. Rated: 260 W/8 Ω, 520 W/4 Ω (moon-audio spec-sheet copy and Enjoy the Music spec box), gain 26 dB, Zin 50 k SE / 100 k bal (Enjoy the Music prints '50 Ohms/100 Ohms' – kΩ typo), DF 150 (→0.053 Ω), full power at 2.2 V (rated; maths from 260 W and 26 dB gives 2.29 V – Pass figure stored), 1.5 Hz–100 kHz, class A for first ~34 W (EtM), idle 370 W. Weight 100 lb (product page) vs 88 lb (brochure)."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "pass-labs-xa200-8",
+  "name": "XA200.8",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 55000,
+          "inputSensitivityVrms": 2.29
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.29
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 258
+            },
+            {
+              "ohm": 4,
+              "watts": 480
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 24.85,
+          "inputSensitivityVrms": 2.29
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements: 'The unbalanced input impedance is specified as 50k ohms; my estimate was 55k ohms at 20Hz and 1kHz, 38k ohms at 20kHz'. Rated 50 kΩ SE (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf)",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) → √(200·8) = 40.0 V ÷ 10^(24.85/20) (measured balanced gain, https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements) = 2.29 V. Rated 'Full Pwr @ 26 dB gain 2.00 V' (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf). RCA gain not measured: Stereophile drove the unbalanced test via XLR pins 1–3 jumpered and says gain is 'expected' 6 dB lower that way; Pass rates one 26 dB gain for SE & BAL and Stereophile measured identical bal/unbal gain on the XA60.8 (https://stereophile.com/content/pass-laboratories-xa608-monoblock-power-amplifier-measurements) – balanced gain applied",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements: balanced input impedance 100k ohms at 20 Hz and 1 kHz, 93k ohms at 20 kHz. Rated 100 kΩ bal (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf) – agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) → √(200·8) = 40.0 V ÷ 10^(24.85/20) (measured balanced gain, https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements) = 2.29 V. Rated 'Full Pwr @ 26 dB gain 2.00 V' (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements: clipping (1% THD+N) 258 W (24.1 dBW)/8 Ω, 480 W (23.8 dBW)/4 Ω, 700 W (22.4 dBW)/2 Ω (2 Ω not stored – not rated). Rated 200 W/8 Ω, 400 W/4 Ω (https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf; 8 Ω also https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications: '200W into 8 ohms, 400W into 4 ohms' → 4 Ω lowest rated load (also https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf gives no explicit minimum). Stereophile measured 700 W into 2 Ω (https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 200 (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications) → 8/200 = 0.04 Ω. Stereophile measured 0.11 Ω at 20 Hz/1 kHz, 0.15 Ω at 20 kHz (https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements; JA's Zout is normally taken at the end of the speaker cable) – DF-derived stored per Pass precedent guidance, measured noted",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements: gain 'slightly lower than the specified 26dB, at 24.85dB for the balanced input' (1 kHz, 8 Ω). Rated 26 dB (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) → √(200·8) = 40.0 V ÷ 10^(24.85/20) (measured balanced gain, https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements) = 2.29 V. Rated 'Full Pwr @ 26 dB gain 2.00 V' (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf",
+    "https://www.passlabs.com/products/xa200-8/",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+    "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-measurements",
+    "https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications"
+  ],
+  "notes": "Pure class-A MONO power amp (record describes one monoblock; listed price is per pair). Ports: inputs.0 RCA, inputs.1 XLR (one each – https://stereophile.com/content/pass-laboratories-xa2008-monoblock-power-amplifier-specifications); RCA use needs the gold jumper shorting XLR pin 3 to ground (https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf). Measured (Stereophile, JA): gain 24.85 dB balanced; Zin 100k bal (93k @ 20 kHz), unbal estimated 55k (38k @ 20 kHz); Zout 0.11 Ω (0.15 Ω @ 20 kHz); clipping 258 W/8 Ω, 480 W/4 Ω, 700 W/2 Ω at 1% THD+N; S/N 92.1 dB A-wtd re 1 W; ≤0.1% THD below 100 W; −3 dB ~120 kHz; non-inverting. Rated: 200 W/8 Ω, 400 W/4 Ω, gain 26 dB, full power at 2.00 V, Zin 50k SE/100k bal, DF 200 (→0.04 Ω), 1.5 Hz–100 kHz, idle 760 W (Moon Audio sheet 750 W). Stored: measured power/gain/Zin; Zout DF-derived (measured 0.11 Ω noted); sensitivity derived from rated 200 W and measured gain (2.29 V vs rated 2.00 V). FOR THE CHECKER: Stereophile says unbalanced gain 'expected' 6 dB lower when driven via jumpered XLR – RCA-jack gain unmeasured, balanced gain applied to RCA."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "pass-labs-x600-8",
+  "name": "X600.8",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 3.46
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 3.46
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 700
+            },
+            {
+              "ohm": 4,
+              "watts": 1050
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 26,
+          "inputSensitivityVrms": 3.46
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100'; https://www.passlabs.com/products/x600-8/ same; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '50 Kohms single-ended and 100 Kohms balanced' (SE 50 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 3.46' (also https://www.passlabs.com/products/x600-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(600·8) = 69.28 V ÷ 10^(26/20) = 3.472 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50/100'; https://www.passlabs.com/products/x600-8/ same; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '50 Kohms single-ended and 100 Kohms balanced' (BAL 100 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 3.46' (also https://www.passlabs.com/products/x600-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(600·8) = 69.28 V ÷ 10^(26/20) = 3.472 V (Pass gain is the same SE and BAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/pass-labs-x600-8-600-watt-monoblock-power-amplifier/: bench – 700 W rms at 1% THD+N into 8 Ω; 1,050 W rms at clipping into 4 Ω. Rated 600 W/8 Ω, 1,200 W/4 Ω (same page maker specs; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf; https://enjoythemusic.com/superioraudio/equipment/0126/Pass_Laboratories_X600_8_Mono_Amplifier_Review.htm; 600 W/8 Ω https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) – measured kept (4 Ω measured BELOW rating)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf: lowest rated load 1200 W @ 4 Ω; https://hometheaterhifi.com/reviews/amplifier/power-amplifier/pass-labs-x600-8-600-watt-monoblock-power-amplifier/ '1,200 Watts RMS into 4 Ohms' (no explicit minimum; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf asks for ≥8 Ω total when paralleling speakers on monoblocks)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 200 (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.passlabs.com/products/x600-8/; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf) → 8/200 = 0.04 Ω",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Gain (dB) 26'; https://www.passlabs.com/products/x600-8/; https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Full Pwr @ 26 dB gain (V) 3.46' (also https://www.passlabs.com/products/x600-8/, https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf). Check: √(600·8) = 69.28 V ÷ 10^(26/20) = 3.472 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf",
+    "https://www.passlabs.com/products/x600-8/",
+    "https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Spec_Sheet.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+    "https://hometheaterhifi.com/reviews/amplifier/power-amplifier/pass-labs-x600-8-600-watt-monoblock-power-amplifier/",
+    "https://enjoythemusic.com/superioraudio/equipment/0126/Pass_Laboratories_X600_8_Mono_Amplifier_Review.htm"
+  ],
+  "notes": "Class-AB MONO power amp (record describes one monoblock; listed price is per pair). Inputs: one RCA + one XLR, two sets of speaker terminals (Secrets maker specs); XLR pin 3–1 jumper for RCA use (https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf). Measured (Secrets/hometheaterhifi bench): 700 W at 1% THD+N/8 Ω, 1,050 W at clipping/4 Ω; THD+N 0.023% (5 V/8 Ω), 0.082% (5 V/4 Ω); IMD 0.083% (5 V/8 Ω); 10 Hz–50 kHz −1.5 dB. No measured gain/Zout/Zin. Rated: 600 W/8 Ω, 1,200 W/4 Ω, 1% THD at full power, first 50 W class A, gain 26 dB, Zin 50 k SE / 100 k bal, DF 200 (→0.04 Ω), full power at 3.46 V, 1.5 Hz–100 kHz, idle 600 W (moon sheet 550 W). Measured power kept over rated."
+}

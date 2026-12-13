@@ -1,0 +1,111 @@
+{
+  "id": "pass-labs-xs150",
+  "name": "Xs 150",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.736
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.736
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 26,
+          "inputSensitivityVrms": 1.736
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf: '100 Kohms single-ended and 200 Kohms balanced' (Xs amp owner's manual, both models); https://www.ecoustics.com/products/pass-labs-xs-150-xs-300-mono/ '200 k-ohm balanced' (SE 100 kΩ)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.passlabs.com/products/xs150/) → √(150·8) = 34.64 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs150/) = 1.736 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf: '100 Kohms single-ended and 200 Kohms balanced' (Xs amp owner's manual, both models); https://www.ecoustics.com/products/pass-labs-xs-150-xs-300-mono/ '200 k-ohm balanced' (BAL 200 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.passlabs.com/products/xs150/) → √(150·8) = 34.64 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs150/) = 1.736 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.passlabs.com/products/xs150/: 'Power Output /ch (8 ohm) 150'; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf; https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf; https://www.ecoustics.com/products/pass-labs-xs-150-xs-300-mono/ 150 W. No 4 Ω/2 Ω rating found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/products/xs150/: 'Gain (dB) 26'; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf; https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω (https://www.passlabs.com/products/xs150/) → √(150·8) = 34.64 V ÷ 10^(26/20) (rated gain 26 dB, https://www.passlabs.com/products/xs150/) = 1.736 V. No full-power voltage published",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.passlabs.com/products/xs150/",
+    "https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/05/brochure-pass-labs-2020-website.pdf",
+    "https://www.ecoustics.com/products/pass-labs-xs-150-xs-300-mono/",
+    "https://audioholics.com/amplifier-reviews/pass-labs-xs-300-150-amps"
+  ],
+  "notes": "Pure class-A MONO power amp, two chassis per channel (amp + PSU); record describes one monoblock, listed price is per pair. Inputs: XLR/RCA (product page); RCA use needs XLR pin 3–1 jumper (https://www.passlabs.com/wp-content/uploads/2019/12/Xs-amp_om.pdf) → inputs.0 RCA, inputs.1 XLR. Rated only – no bench measurement found. Rated: 150 W/8 Ω, gain 26 dB, Zin 100 k SE / 200 k bal, 112 output devices/ch, 700 W consumption. MISSING: no 4 Ω/2 Ω rating, no minimum load (manual: 'any normal loudspeaker'), no damping factor/output impedance published. Sensitivity derived from rated power and gain. Sister Xs 300 is rated 300/600/1200 W into 8/4/2 Ω, so Xs 150 likely doubles too – not stored."
+}
