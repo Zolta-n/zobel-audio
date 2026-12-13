@@ -1,0 +1,115 @@
+{
+  "id": "burson-timekeeper-gt4",
+  "name": "Timekeeper GT4",
+  "category": "power_amp",
+  "manufacturer": "Burson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp: 'Input impedance: 100 kΩ single-ended / 200 kΩ balanced'; https://bloomaudio.com/products/burson-audio-timekeeper-gt4 'BAL: 200 kΩ'; https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max 'Balanced: 200 k Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 Vrms; ÷ rated gain 29 dB (×28.18) = 1.004 Vrms (gain + power from https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp, https://bloomaudio.com/products/burson-audio-timekeeper-gt4, https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max). Buffer-off assumption: retailers list input buffer +12 dB XLR / +6 dB RCA when on – unclear whether the 29 dB 'overall gain' includes it",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp: '100 kΩ single-ended'; https://bloomaudio.com/products/burson-audio-timekeeper-gt4 'SE: 100 kΩ'; https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max 'Single-ended: 100 k Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 Vrms; ÷ rated gain 29 dB (×28.18) = 1.004 Vrms (gain + power from https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp, https://bloomaudio.com/products/burson-audio-timekeeper-gt4, https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max). Buffer-off assumption: retailers list input buffer +12 dB XLR / +6 dB RCA when on – unclear whether the 29 dB 'overall gain' includes it",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp: 'Output power: 100 W @ 8 Ω / 200 W @ 4 Ω'; same on https://bloomaudio.com/products/burson-audio-timekeeper-gt4, https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max, https://www.worldwidestereo.com/products/burson-audio-timekeeper-gt4-balanced-monoblock-power-amplifiers-with-super-charger-psus-standard-pair; https://bursonaudio.com/?p=60197 '200W into 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker rates (200 W @ 4 Ω) – https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp, https://bloomaudio.com/products/burson-audio-timekeeper-gt4; no lower load or stability rating published",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp: 'Output impedance: <0.015 Ω, 20 Hz to 20 kHz'; https://bloomaudio.com/products/burson-audio-timekeeper-gt4 '<0.015Ω, 20 Hz-20 kHz'; https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max '<0.015 Ohm' – upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp: 'Overall gain: 29 dB'; https://bloomaudio.com/products/burson-audio-timekeeper-gt4 'Gain: 29dB'; https://www.worldwidestereo.com/products/burson-audio-timekeeper-gt4-balanced-monoblock-power-amplifiers-with-super-charger-psus-standard-pair 'Gain: 29dB'. Input buffer adds 12 dB XLR / 6 dB RCA when on (https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp, https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max; https://bursonaudio.com/?p=60197 says buffer adds 6 dB) – not stated whether 29 dB includes it",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 100 W/8 Ω → √(100·8) = 28.28 Vrms; ÷ rated gain 29 dB (×28.18) = 1.004 Vrms (gain + power from https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp, https://bloomaudio.com/products/burson-audio-timekeeper-gt4, https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max). Buffer-off assumption: retailers list input buffer +12 dB XLR / +6 dB RCA when on – unclear whether the 29 dB 'overall gain' includes it",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://apos.audio/products/burson-timekeeper-gt4-200w-class-ab-mono-block-power-amp",
+    "https://bloomaudio.com/products/burson-audio-timekeeper-gt4",
+    "https://www.adorama.com/burson-audio-timekeeper-gt4-power-amplifier/p/brr400max",
+    "https://www.worldwidestereo.com/products/burson-audio-timekeeper-gt4-balanced-monoblock-power-amplifiers-with-super-charger-psus-standard-pair",
+    "https://bursonaudio.com/?p=60197"
+  ],
+  "notes": "GT4 'Grand Tourer' single-channel (monoblock) Class-AB MOSFET power amp with switchable Class-A input buffer; record is per unit – stereo needs two (Bloom sells as 'Mono Power Amp Pair', $4,999 Max package incl. two units). Ports per retailer spec lists: inputs.0 XLR, inputs.1 RCA ('1 x RCA single-ended / 1 x XLR balanced'); outputs.0 speaker binding posts. No loop/through outputs listed. Rated only (Apos, Bloom, Adorama, WorldWide Stereo copies of the Burson table; bursonaudio.com spec tab is empty): 100 W/8 Ω, 200 W/4 Ω, gain 29 dB, buffer on +12 dB XLR / +6 dB SE (Burson page text: +6 dB), Zin 100 kΩ SE / 200 kΩ bal, Zout <0.015 Ω (DF ≈ 533 @ 8 Ω implied), THD <0.03% @1 kHz, SNR 110 dB, FR 20 Hz–20 kHz, idle 100 W. No input sensitivity published – derived ≈1.0 Vrms from 29 dB gain + 100 W/8 Ω (buffer off). No bench measurement found (no ASR/Stereophile/SoundStage/HFN report). FOR THE CHECKER: (1) does 29 dB include the input buffer, and is XLR gain the same as RCA (buffer adds 12 vs 6 dB)? (2) 4 Ω min is the lowest rated load, not a stability spec."
+}

@@ -1,0 +1,305 @@
+{
+  "id": "ferrum-erco-gen-2",
+  "name": "ERCO Gen 2",
+  "category": "dac",
+  "manufacturer": "Ferrum",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 9.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 44,
+          "maxOutputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 22,
+          "maxOutputVrms": 2
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.3,
+          "maxVrms": 18.97,
+          "maxCurrentMa": 349.3,
+          "powerMw": [
+            {
+              "ohm": 50,
+              "mw": 6100
+            },
+            {
+              "ohm": 300,
+              "mw": 1200
+            }
+          ],
+          "gainDb": 17.8
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.3,
+          "maxVrms": 9.49,
+          "maxCurrentMa": 184.4,
+          "powerMw": [
+            {
+              "ohm": 50,
+              "mw": 1700
+            },
+            {
+              "ohm": 300,
+              "mw": 300
+            }
+          ],
+          "gainDb": 11.8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "chipset": "ESS Sabre ES9028PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: USB-C up to PCM 768 kHz/32-bit, DSD512, DoP256",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: USB-C up to PCM 768 kHz/32-bit, DSD512, DoP256",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: USB-C up to PCM 768 kHz/32-bit, DSD512, DoP256",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: USB-C up to PCM 768 kHz/32-bit, DSD512, DoP256",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: coaxial S/PDIF up to PCM 192 kHz/24-bit, DoP64",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: coaxial S/PDIF up to PCM 192 kHz/24-bit, DoP64",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: coaxial S/PDIF up to PCM 192 kHz/24-bit, DoP64",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: coaxial S/PDIF up to PCM 192 kHz/24-bit, DoP64",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: optical 96 kHz/24-bit guaranteed; up to 192 kHz/DoP64 'may work' – guaranteed value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: optical 96 kHz/24-bit guaranteed; up to 192 kHz/DoP64 'may work' – guaranteed value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: optical 96 kHz/24-bit guaranteed; up to 192 kHz/DoP64 'may work' – guaranteed value stored",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: analog RCA input impedance 47 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxInputVrms": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: analog RCA input Vmax 9.5 VRMS (2–3.5 VRMS recommended)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: pre-amp output impedance 44 Ω balanced",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: XLR 4 VRMS at 0 dBFS / 1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: pre-amp output impedance 22 Ω unbalanced",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: RCA 2 VRMS at 0 dBFS / 1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: headphone output impedance '< 0.3 Ω' (upper bound stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(P·R) from rated balanced 1.2 W into 300 Ω (https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf) = √(1.2·300) = 18.97 Vrms (6.1 W/50 Ω implies 17.46 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated balanced 6.1 W into 50 Ω (https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf) = √(6.1/50) = 0.3493 A = 349.3 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: balanced 6.1 W into 50 Ω, 1.2 W into 300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: balanced gain −5.8 / +6 / +17.8 dB, high setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: headphone output impedance '< 0.3 Ω' (one figure for both jacks, upper bound stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: √(P·R) from rated unbalanced 300 mW into 300 Ω (https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf) = √(0.3·300) = 9.49 Vrms (1.7 W/50 Ω implies 9.22 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated unbalanced 1.7 W into 50 Ω (https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf) = √(1.7/50) = 0.1844 A = 184.4 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: unbalanced 1.7 W into 50 Ω, 300 mW into 300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "https://ferrum.audio/erco-2/ and https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf: unbalanced gain −11.8 / 0 / +11.8 dB, high setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://ferrum.audio/erco-2/: digital dynamic range 117 dB A-wt; manual v1.2 (https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf) states 120 dB – lower (current product page) value stored",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
+    }
+  ],
+  "sources": [
+    "https://ferrum.audio/erco-2/",
+    "https://ferrum.audio/wp-content/uploads/2024/05/instrukcja-ERCO-gen2-v1_2.pdf",
+    "https://bloomaudio.com/collections/all/products/ferrum-erco-2"
+  ],
+  "notes": "ERCO Gen 2 DAC/headphone amp/preamp, ES9028PRO. Ports per manual v1.2: rear XLR + RCA analogue out, RCA analogue in, Toslink, coax, USB-C (data only), bypass switch, 3.5 mm trigger, FPL + 5.5/2.5 DC; front 4.4 mm TRRRS balanced (connector enum has no 4.4 mm → trs + balanced) and 6.35 mm TRS. All values RATED – no bench measurement of Gen 2 found (HiFi News lab report, Headfonia, hifistatement, 6moons cover the original ERCO Gen 1 and were NOT transferred). Headphone maxVrms/maxCurrentMa derived from the rated power table (largest V from 300 Ω, largest I from 50 Ω). Rated THD bal < 0.00018 % @1/100 mW/16 Ω, SE < 0.00032 % @1 mW / < 0.00057 % @100 mW; THD+N not published. DR conflict: product page 129 dB analogue / 117 dB digital vs manual v1.2 130 / 120 dB – lower stored, checker to confirm. Analogue-input sensitivity not published (Red Book 2 V recommended)."
+}

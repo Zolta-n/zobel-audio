@@ -1,0 +1,290 @@
+{
+  "id": "burson-soloist-stellar",
+  "name": "Soloist Stellar",
+  "category": "headphone_amp",
+  "manufacturer": "Burson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 12.25,
+          "maxCurrentMa": 707.1,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 8000
+            },
+            {
+              "ohm": 32,
+              "mw": 5000
+            },
+            {
+              "ohm": 100,
+              "mw": 3500
+            },
+            {
+              "ohm": 150,
+              "mw": 1100
+            },
+            {
+              "ohm": 300,
+              "mw": 500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 8.83,
+          "maxCurrentMa": 500.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4000
+            },
+            {
+              "ohm": 32,
+              "mw": 2500
+            },
+            {
+              "ohm": 100,
+              "mw": 2000
+            },
+            {
+              "ohm": 150,
+              "mw": 520
+            },
+            {
+              "ohm": 300,
+              "mw": 260
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 8.83,
+          "maxCurrentMa": 500.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4000
+            },
+            {
+              "ohm": 32,
+              "mw": 2500
+            },
+            {
+              "ohm": 100,
+              "mw": 2000
+            },
+            {
+              "ohm": 150,
+              "mw": 520
+            },
+            {
+              "ohm": 300,
+              "mw": 260
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp: 'Input impedance: 40 KOhms'; https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand same – single figure, not split per input; applied to XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp: 'Input impedance: 40 KOhms'; https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand same – single figure, not split per input; applied to RCA",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain XLR 500 mW into 300 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(0.5·300) = 12.25 Vrms (highest-impedance rating = voltage-limited case). Other ratings imply 16 Ω→11.3 V, 32 Ω→12.6 V, 100 Ω→18.7 V, 150 Ω→12.8 V, 300 Ω→12.2 V – table internally inconsistent (100 Ω row high); 300 Ω figure kept (conservative)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain XLR 8 W into 16 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(8/16) = 0.7071 A = 707.1 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): High gain XLR 8 W/16 Ω, 5 W/32 Ω, 3.5 W/100 Ω, 1.1 W/150 Ω, 500 mW/300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain SE 260 mW into 300 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(0.26·300) = 8.83 Vrms. Other ratings imply 16 Ω→8.0 V, 32 Ω→8.9 V, 100 Ω→14.1 V, 150 Ω→8.8 V, 300 Ω→8.8 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain SE 4 W into 16 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(4/16) = 0.5 A = 500.0 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): High gain SE 4 W/16 Ω, 2.5 W/32 Ω, 2 W/100 Ω, 520 mW/150 Ω, 260 mW/300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain SE 260 mW into 300 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(0.26·300) = 8.83 Vrms. Other ratings imply 16 Ω→8.0 V, 32 Ω→8.9 V, 100 Ω→14.1 V, 150 Ω→8.8 V, 300 Ω→8.8 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain SE 4 W into 16 Ω (https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table)) = √(4/16) = 0.5 A = 500.0 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp and https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand (identical copies of the Burson spec table): High gain SE 4 W/16 Ω, 2.5 W/32 Ω, 2 W/100 Ω, 520 mW/150 Ω, 260 mW/300 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/products/burson-soloist-stellar-8w-xlr-class-a-headphone-pre-amp",
+    "https://www.adorama.com/burson-audio-soloist-stellar-8w-xlr-class-a-headphone-amplifier/p/brs220stand",
+    "https://bloomaudio.com/collections/all/products/burson-audio-soloist-stellar",
+    "https://bursonaudio.com/products/soloist-stellar/"
+  ],
+  "notes": "Stellar-series fully discrete Class-A headphone amp + preamp (no DAC); MJE15032 output devices, dual PGA2320 volume, TPA6120A2 IEM stage, 2-level gain + IEM mode. Ports per Apos/Adorama spec table: inputs.0 XLR, inputs.1 RCA (plus 'Mic Bypass' for gaming headsets – not modelled); outputs.0 4-pin XLR, outputs.1 6.35 mm SE, outputs.2 3.5 mm SE (headphones 'XLR / 6.35mm / 3.5mm'; no 4.4 mm listed), outputs.3 XLR pre-out, outputs.4 RCA pre-out, outputs.5 RCA mono subwoofer out. Rated (retailer copies of Burson table; bursonaudio.com spec tab empty, Bloom links a spec PDF on cdn.shopify.com that was unreachable): Zin 40 kΩ, HP Zout 0.5 Ω, 'Output impedance (Pre Out): 1 Ohm / 20 Ohm' – not stated which jack/mode gets which, so pre-out Zout left null; THD <0.0015%, THD+N 0.0005% @1 kHz, SNR 105 dB high gain / 120 dB IEM, FR 0–55 kHz ±1 dB. Power (XLR/SE) Medium: 3 W/1.5 W @16, 1.6 W/800 mW @32, 1 W/300 mW @100, 300/170 mW @150, 170/85 mW @300; IEM: 1 W/500 mW @16 … 50/30 mW @300 – High stored. Gain dB, input sensitivity and pre-out level not published. Rated power table is internally inconsistent (100 Ω row implies 18.7 V XLR vs ~12 V elsewhere) – maxVrms taken from the 300 Ω row. 3.5 mm jack assumed to carry the SE rating (verify). No bench measurement found."
+}

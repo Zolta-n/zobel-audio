@@ -1,0 +1,390 @@
+{
+  "id": "burson-conductor-stellar",
+  "name": "Conductor Stellar",
+  "category": "dac",
+  "manufacturer": "Burson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 12.25,
+          "maxCurrentMa": 707.1,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 8000
+            },
+            {
+              "ohm": 32,
+              "mw": 5000
+            },
+            {
+              "ohm": 100,
+              "mw": 3500
+            },
+            {
+              "ohm": 150,
+              "mw": 1100
+            },
+            {
+              "ohm": 300,
+              "mw": 500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 8.83,
+          "maxCurrentMa": 500.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4000
+            },
+            {
+              "ohm": 32,
+              "mw": 2500
+            },
+            {
+              "ohm": 100,
+              "mw": 2000
+            },
+            {
+              "ohm": 150,
+              "mw": 520
+            },
+            {
+              "ohm": 300,
+              "mw": 260
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 8.83,
+          "maxCurrentMa": 500.0,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4000
+            },
+            {
+              "ohm": 32,
+              "mw": 2500
+            },
+            {
+              "ohm": 100,
+              "mw": 2000
+            },
+            {
+              "ohm": 150,
+              "mw": 520
+            },
+            {
+              "ohm": 300,
+              "mw": 260
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0005,
+      "chipset": "ESS ES9039PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'PCM ≤ 768kHz @ 16, 24 or 32bits', 'Native DSD 64 / 128 / 256 / 512', 'DoP64 … DoP512'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'XMOS … up to DSD512 and PCM up to 32-bit/768kHz'; https://bursonaudio.com/products/conductor-stellar/ 'DSD 512 | PCM 768K' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'PCM ≤ 768kHz @ 16, 24 or 32bits', 'Native DSD 64 / 128 / 256 / 512', 'DoP64 … DoP512'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'XMOS … up to DSD512 and PCM up to 32-bit/768kHz'; https://bursonaudio.com/products/conductor-stellar/ 'DSD 512 | PCM 768K' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'PCM ≤ 768kHz @ 16, 24 or 32bits', 'Native DSD 64 / 128 / 256 / 512', 'DoP64 … DoP512'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'XMOS … up to DSD512 and PCM up to 32-bit/768kHz'; https://bursonaudio.com/products/conductor-stellar/ 'DSD 512 | PCM 768K' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'PCM ≤ 768kHz @ 16, 24 or 32bits', 'Native DSD 64 / 128 / 256 / 512', 'DoP64 … DoP512'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'XMOS … up to DSD512 and PCM up to 32-bit/768kHz'; https://bursonaudio.com/products/conductor-stellar/ 'DSD 512 | PCM 768K' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier: 'COAX & Toslink / SPDIF: up to 24bit 192K'; https://www.ecoustics.com/products/burson-audio-conductor-stellar/ 'Coaxial and optical inputs support up to 24-bit/192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain XLR 500 mW into 300 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(0.5·300) = 12.25 Vrms (highest-impedance rating = voltage-limited case). Other ratings imply 16 Ω→11.3 V, 32 Ω→12.6 V, 100 Ω→18.7 V, 150 Ω→12.8 V, 300 Ω→12.2 V – table internally inconsistent (100 Ω row high); 300 Ω figure kept (conservative)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain XLR 8 W into 16 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(8/16) = 0.7071 A = 707.1 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): High gain XLR 8 W/16 Ω, 5 W/32 Ω, 3.5 W/100 Ω, 1.1 W/150 Ω, 500 mW/300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain SE 260 mW into 300 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(0.26·300) = 8.83 Vrms. Other ratings imply 16 Ω→8.0 V, 32 Ω→8.9 V, 100 Ω→14.1 V, 150 Ω→8.8 V, 300 Ω→8.8 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain SE 4 W into 16 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(4/16) = 0.5 A = 500.0 mA",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): High gain SE 4 W/16 Ω, 2.5 W/32 Ω, 2 W/100 Ω, 520 mW/150 Ω, 260 mW/300 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): 'Output impedance (Headphone Amp): 0.5 Ohm' – one figure for all headphone jacks",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: √(P·R) from rated High-gain SE 260 mW into 300 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(0.26·300) = 8.83 Vrms. Other ratings imply 16 Ω→8.0 V, 32 Ω→8.9 V, 100 Ω→14.1 V, 150 Ω→8.8 V, 300 Ω→8.8 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: √(P/R) from rated High-gain SE 4 W into 16 Ω (https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error)) = √(4/16) = 0.5 A = 500.0 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac and https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand (same table as Soloist Stellar; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier lists the same figures shifted one load step – 8 W at 32 Ω – treated as a copy error): High gain SE 4 W/16 Ω, 2.5 W/32 Ω, 2 W/100 Ω, 520 mW/150 Ω, 260 mW/300 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/burson-audio-conductor-stellar/: 'Pre-out: 1 ohm, DAC-out: 20 ohms'; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier 'Output Impedance (Pre Out / DAC Out): 1 Ohm / 20 Ohm' – pre-out figure; not split XLR/RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/burson-audio-conductor-stellar/: 'Pre-out: 1 ohm, DAC-out: 20 ohms'; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier 'Output Impedance (Pre Out / DAC Out): 1 Ohm / 20 Ohm' – pre-out figure; not split XLR/RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/burson-audio-conductor-stellar/: 'Pre-out: 1 ohm, DAC-out: 20 ohms'; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier 'Output Impedance (Pre Out / DAC Out): 1 Ohm / 20 Ohm' – DAC (line) out figure; not split XLR/RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.6.outputImpedanceOhm": {
+      "source": "https://www.ecoustics.com/products/burson-audio-conductor-stellar/: 'Pre-out: 1 ohm, DAC-out: 20 ohms'; https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier 'Output Impedance (Pre Out / DAC Out): 1 Ohm / 20 Ohm' – DAC (line) out figure; not split XLR/RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://bloomaudio.com/products/burson-audio-conductor-stellar, https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac, https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand: 'THD+N: 0.0005% @ 1kHz, 0dBFS' – identical figure appears on the analogue-only Soloist Stellar, so likely the headphone/amp chain, not the DAC line out alone",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 6,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
+  "sources": [
+    "https://bloomaudio.com/products/burson-audio-conductor-stellar",
+    "https://www.worldwidestereo.com/products/burson-audio-conductor-stellar-balanced-usb-dac-headphone-amplifier",
+    "https://www.ecoustics.com/products/burson-audio-conductor-stellar/",
+    "https://apos.audio/products/burson-conductor-stellar-8w-xlr-class-a-head-amp-pre-amp-dac",
+    "https://www.adorama.com/burson-audio-conductor-stellar-8w-headphone-amplifier/p/brs280stand",
+    "https://bursonaudio.com/products/conductor-stellar/"
+  ],
+  "notes": "Stellar-series DAC + 8 W Class-A headphone amp + preamp; ESS9039PRO, XMOS USB-C, Bluetooth 5.0 (CSR8675; LDAC/aptX HD/AAC to 24/96 – no connector enum, not modelled), headset mic input (not modelled). Ports per WorldWide Stereo/eCoustics/Bloom: inputs.0 USB-C, inputs.1 coax, inputs.2 Toslink; outputs.0 4-pin XLR, outputs.1 6.35 mm, outputs.2 3.5 mm, outputs.3 XLR pre-out, outputs.4 RCA pre-out, outputs.5 XLR line (DAC) out, outputs.6 RCA line (DAC) out. DOUBT: Apos/Adorama/Addicted To Audio list instead 'Inputs 1x XLR, 1x RCA, 1x Mic Bypass' and 'Outputs 1x XLR Preamp, 1x RCA Preamp, 1x RCA Subwoofer mono out' – identical to the Soloist Stellar table, probably copied; analogue inputs/sub out NOT modelled. Rated: HP Zout 0.5 Ω; pre-out 1 Ω, DAC-out 20 Ω (eCoustics split); THD <0.0015%, THD+N 0.0005%; SNR 105 dB high gain / 120 dB IEM (WWS: >100 dB IEM); FR 0–55 kHz. Power XLR/SE High 8/4 W @16 … 500/260 mW @300; Medium/IEM tables as Soloist Stellar – High stored; maxVrms from 300 Ω row (table inconsistent at 100 Ω). Line-out level, gain dB, DAC dynamic range not published. USB mode not stated. bursonaudio.com spec tab empty; page metadata shows $3,499 vs $1,799 list. No bench measurement found."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "burson-timekeeper-voyager",
+  "name": "Timekeeper Voyager",
+  "category": "power_amp",
+  "manufacturer": "Burson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.74
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 155
+            },
+            {
+              "ohm": 4,
+              "watts": 275
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.048,
+          "gainDb": 24.4,
+          "inputSensitivityVrms": 1.74
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair: 'Input impedance Single-ended: 100 kΩ / Balanced: 200 kΩ'; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp and https://bloomaudio.com/products/burson-timekeeper-voyager same. CONFLICT: https://apos.audio/products/burson-timekeeper-voyager-200w-class-ab-mono-block-power-amp says '40kΩ' (single figure) – three sources agree on 100/200 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair: 'Input impedance Single-ended: 100 kΩ / Balanced: 200 kΩ'; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp and https://bloomaudio.com/products/burson-timekeeper-voyager same. CONFLICT: https://apos.audio/products/burson-timekeeper-voyager-200w-class-ab-mono-block-power-amp says '40kΩ' (single figure) – three sources agree on 100/200 kΩ",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/node/135144 (HFN lab report): 'Power output (<1% THD, 8/4ohm) 155W / 275W' (per monoblock; dynamic 155/281/460/542 W into 8/4/2/1 Ω, 23.3 A max current). Rated 100 W/8 Ω, 200 W/4 Ω (https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp; https://hifinews.com/node/135142)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "maker rates power into 8 and 4 Ω only (https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp) → 4 Ω lowest rated load (no explicit minimum stated); HFN dynamic test delivered 460 W/2 Ω and 542 W/1 Ω (https://hifinews.com/node/135144)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/135144 (HFN lab report): 'Output impedance (20Hz–20kHz/100kHz) 0.045–0.048ohm / 0.073ohm' – upper band value stored. Rated '<0.015Ω, 20 Hz to 20 kHz' (https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp; https://bloomaudio.com/products/burson-timekeeper-voyager)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://hifinews.com/node/135144 (HFN lab report): 'Burson offers two gain settings and the higher +24.4dB mode will be more useful for most users' (balanced in). CONFLICT: rated 'Gain: 29dB' (https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair; https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp) – measured kept; HFN review says buffer adds +6 dB (XLR) / +3 dB (RCA) (https://hifinews.com/node/135142); WWS says 12 dB XLR / 6 dB SE",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/135144 (HFN lab report): '(a 1.74V balanced input is required for the rated 100W output)' in the higher +24.4 dB gain mode; table 'Input sensitivity (for 0dBW/100W) 170mV / 1743mV'",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/135144",
+    "https://hifinews.com/node/135142",
+    "https://www.worldwidestereo.com/products/burson-audio-timekeeper-voyager-balanced-monoblock-power-amplifiers-pair",
+    "https://petertyson.co.uk/burson-timekeeper-voyager-max-monoblock-power-amp",
+    "https://bloomaudio.com/products/burson-timekeeper-voyager",
+    "https://apos.audio/products/burson-timekeeper-voyager-200w-class-ab-mono-block-power-amp",
+    "https://bursonaudio.com/products/timekeeper-voyager",
+    "https://soundnews.net/?p=10888"
+  ],
+  "notes": "Voyager-series monoblock power amp (V-400), sold as a pair (£6200 pair in MAX form per HFN; $4,999 Standard / $5,999 Max pair per Bloom) – record is ONE monoblock (one channel). Class AB with first ~30 W Class A (soundnews); switchable V7 discrete Class-A input buffer = gain boost; Fusion Core GaN PSU. Ports: inputs.0 XLR, inputs.1 RCA (selected by button; 12 V trigger in/out not modelled); outputs.0 one pair of speaker terminals. Measured (HFN lab report node/135144): 155 W/8 Ω, 275 W/4 Ω (<1% THD; text also says 281 W – that is the dynamic figure), dynamic 155/281/460/542 W into 8/4/2/1 Ω, 23.3 A; Zout 0.045–0.048 Ω (0.073 Ω at 100 kHz); FR –0.05 to –0.1 dB 20 Hz–20 kHz; 1.74 V balanced for 100 W in high gain (+24.4 dB); A-wtd S/N 100 dB low gain / 96 dB high gain re 0 dBW (table prints 96.0/116.0 dB re 0 dBW/100 W); THD 0.0014–0.004% at 1 W; idle 75 W. Rated (WWS/Peter Tyson/Bloom copies): 100 W/8 Ω, 200 W/4 Ω, gain 29 dB, Zin 100 kΩ SE / 200 kΩ bal (Apos: 40 kΩ), Zout <0.015 Ω, SNR 110 dB, THD <0.03% @1 kHz, FR 20 Hz–20 kHz. OPEN DOUBTS: rated 29 dB vs measured 24.4 dB (high gain) – maybe rated with buffer on and RCA/XLR difference; RCA input sensitivity not measured → null; low-gain sensitivity ≈ 1.74 V × 10^(6/20) not stored. Maker page heading says Class-AB, body Class-A."
+}
