@@ -1,0 +1,128 @@
+{
+  "id": "pass-labs-xp-17",
+  "name": "XP-17",
+  "category": "preamp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 50
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 60
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 110,
+          "maxOutputVrms": 22
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 220,
+          "maxOutputVrms": 22
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: one phono input, loading 'a couple ohms to 47k-Ohms' (MM/MC by loading + gain); RCA input per https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ 'RCA input, with both RCA and Balanced outputs'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: fixed 47 kΩ input, resistors 10/27/47/100/250/500/750/1k Ω switched in parallel; 'input impedance: 10 - 47K Ohms'; https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf '10-47KOhms'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: fixed 100 pF plus switchable 100/220/320 pF (100–750 pF total) – base value stored; https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf '100pF - 750pF'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: 'Gain: 76, 66, 56 dB balanced, 70, 60, 50 unbalanced' – lowest setting via RCA out stored for MM (XLR out +6 dB = 56 dB); https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same; https://www.passlabs.com/products/xp-17/ '56, 66, 76dB'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: same single RCA input loaded down to ~10 Ω for MC (MC mode of inputs.0)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: selectable 10, 27, 47, 100, 250, 500, 750, 1k Ω in parallel with 47 kΩ (combinations, '>200 values') – top of the MC resistor range stored (house convention); https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ '10 – 47K Ohms'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: unbalanced 50/60/70 dB, balanced 56/66/76 dB – middle setting via RCA out stored for MC (XLR out = 66 dB); https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: 'output impedance: 110 Ohms RCA, 220 Ohms balanced'; https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf '110 Ohms SE, 220 Ohms Bal'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same (Japanese distributor sheet https://www.electori.co.jp/pass/XP-17.pdf garbled/reversed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf: 'Maximum Output 22 volts rms' – single unqualified value on the combined XP-17/XP-27 sheet, not split RCA/XLR; not in the manual (https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf: '220 Ohms balanced'; https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf '220 Ohms Bal'; https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf: 'Maximum Output 22 volts rms' – single value on combined XP-17/XP-27 sheet, not split RCA/XLR",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2021/01/XP-17_new.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2019/12/Product_specs_17_27_0.pdf",
+    "https://www.passlabs.com/products/xp-17/",
+    "https://hometheaterhifi.com/reviews/amplifier/pass-labs-xp-17-phono-preamplifier-review/",
+    "https://www.electori.co.jp/pass/XP-17.pdf"
+  ],
+  "notes": "Single-chassis MM/MC phono stage. Ports: ONE RCA phono input (inputs.0 MM mode, inputs.1 MC mode of the same jack); outputs.0 RCA, outputs.1 XLR (both usable). Rated (manual/spec sheet): gain 56/66/76 dB balanced, 50/60/70 dB unbalanced; Zin 47 kΩ fixed + 10/27/47/100/250/500/750/1k Ω parallel; C 100 pF fixed + 100/220/320 pF (to 750 pF); Zout 110 Ω RCA / 220 Ω XLR; max out 22 Vrms; RIAA ±0.1 dB 20 Hz–20 kHz; THD+N 0.004%; noise −93 dB ref 10 mV (MM), −85 dB ref 1 mV (MC). No bench measurements found (no Stereophile/HFN/ASR test; hometheaterhifi, hifi-advice, positive-feedback reviews are listening-only). FOR THE CHECKER: (1) phono_in gain is tied to the OUTPUT used (XLR = RCA + 6 dB) – stored RCA figures, MM = 50 dB (lowest), MC = 60 dB (middle); (2) 22 Vrms max output is one unqualified value on a combined XP-17/XP-27 sheet – may apply to XLR only (gives WARN >12 V); (3) MC Zin stored at 1 kΩ (top of MC range)."
+}

@@ -1,0 +1,139 @@
+{
+  "id": "pass-labs-hpa-1c",
+  "name": "HPA-1c",
+  "category": "headphone_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 3.08
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 3.08
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 7.75,
+          "maxCurrentMa": 418,
+          "powerMw": [
+            {
+              "ohm": 20,
+              "mw": 3500
+            },
+            {
+              "ohm": 300,
+              "mw": 200
+            }
+          ],
+          "gainDb": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/hpa-1c/: 'Input Impedance 50K Ohm'; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review maker specs '50K Ohm'. (Predecessor HPA-1 measured 46k ohms, https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: max output voltage 7.75 V (from rated 200 mW/300 Ω, https://www.passlabs.com/products/hpa-1c/) ÷ 10^(8/20) (rated gain 8 dB) = 3.08 V – voltage at which the headphone output reaches its rated 300 Ω power at full volume",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/hpa-1c/: 'Input Impedance 50K Ohm'; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review maker specs '50K Ohm'. (Predecessor HPA-1 measured 46k ohms, https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: max output voltage 7.75 V (from rated 200 mW/300 Ω, https://www.passlabs.com/products/hpa-1c/) ÷ 10^(8/20) (rated gain 8 dB) = 3.08 V – voltage at which the headphone output reaches its rated 300 Ω power at full volume",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/products/hpa-1c/: 'Output Impedance < 2 ohms' (upper bound stored); https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review same. Predecessor HPA-1 (same core amp circuit per https://www.passlabs.com/products/hpa-1c/) measured 1.35 Ω (https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: rated 200 mW into 300 Ω (https://www.passlabs.com/products/hpa-1c/; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review) → √(0.2·300) = 7.75 V (20 Ω rating gives √(3.5·20) = 8.37 V; HPA-1 measured ~10 V max, https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements) – conservative lower figure stored",
+      "confidence": "derived",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: rated 3500 mW into 20 Ω (https://www.passlabs.com/products/hpa-1c/; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review) → √(3.5/20) = 0.418 A = 418 mA",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.passlabs.com/products/hpa-1c/: 'Output Power into 20 ohms 3500 mW', 'into 300 ohms 200 mW'; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review same (body text also says 'up to 2 watts into 32 ohms', not stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/products/hpa-1c/: 'Gain 8 dB'; https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review same. HPA-1 measured 8.35 dB (https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.passlabs.com/products/hpa-1c/",
+    "https://www.moon-audio.com/blogs/expert-advice/pass-labs-hpa-1c-headphone-amplifier-review",
+    "https://www.passlabs.com/wp-content/uploads/2020/12/HPA-1_om.pdf",
+    "https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-specifications",
+    "https://www.stereophile.com/content/pass-labs-hpa-1-headphone-amplifier-measurements",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf"
+  ],
+  "notes": "Class-A headphone amp / line preamp, successor of HPA-1 (upgraded PSU, grounding, servo regulation; maker says core amplifier circuit unchanged, ~10 dB lower noise). Ports: 2 RCA line inputs, 1 switchable RCA preamp output (outputs.1), 1 locking Neutrik 1/4\" headphone jack (outputs.0, single-ended) – per HPA-1 manual/Stereophile HPA-1 spec sidebar and Moon Audio HPA-1c review ('No balanced connections'); HPA-1c-specific manual not published. Rated (HPA-1c page): gain 8 dB, 3500 mW/20 Ω, 200 mW/300 Ω, THD+N <0.005% at 1 V, Zin 50 kΩ, Zout <2 Ω, 10 Hz–100 kHz −1 dB. No HPA-1c bench test found; predecessor HPA-1 (Stereophile) measured: Zout 1.35 Ω (headphone), 48–55 Ω (preamp out), gain 8.35 dB, Zin 46 kΩ, ~10 V max into 30 Ω at 1% THD+N – NOT stored (different model), for the checker. maxVrms/maxCurrent derived from power ratings. MISSING: preamp-output impedance and max level for HPA-1c.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

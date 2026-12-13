@@ -1,0 +1,457 @@
+{
+  "id": "cyrus-80-amp",
+  "name": "80 AMP",
+  "category": "integrated",
+  "manufacturer": "Cyrus",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 0.237
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "both",
+          "inputImpedanceOhm": null,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 40.0,
+          "inputSensitivityVrms": 0.347
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 113,
+      "chipset": "ES9039Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input impedance Line 28kΩ'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf. Applied to RCA AN1 (4 x RCA per https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf / Hi-Fi Choice details panel https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input sensitivity (70W/8Ω) Line 237mV' – reference is 70 W into 8 Ω, NOT full rated power (150 W/8 Ω); same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf (AN1)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input impedance Line 28kΩ'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf. Applied to RCA AN2 (4 x RCA per https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf / Hi-Fi Choice details panel https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input sensitivity (70W/8Ω) Line 237mV' – reference is 70 W into 8 Ω, NOT full rated power (150 W/8 Ω); same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf (AN2)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input impedance Line 28kΩ'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf. Applied to RCA AN3 (4 x RCA per https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf / Hi-Fi Choice details panel https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input sensitivity (70W/8Ω) Line 237mV' – reference is 70 W into 8 Ω, NOT full rated power (150 W/8 Ω); same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf (AN3)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input impedance Line 28kΩ'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf. Applied to RCA AN4 (4 x RCA per https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf / Hi-Fi Choice details panel https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf (spec table): 'Input sensitivity (70W/8Ω) Line 237mV' – reference is 70 W into 8 Ω, NOT full rated power (150 W/8 Ω); same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf (AN4)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://cyrusaudio.com/products/80-amp/: 'MM/MC Phono Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: PHONO input accepts moving-magnet or moving-coil cartridges, selected in the INPUT menu (RCA L/R + ground terminal)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 1 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 1 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 1 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 2 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 2 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (SPDIF) 16/44.1k to 24/192k', 'PCM stereo' (coax 2 of 2; 2 x coax per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.formats": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 1 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 1 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 1 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) interface is inherently galvanically isolated (src/types.ts convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 2 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 2 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Optical: 16/44.1k to 24/96k' (PCM stereo) (optical 2 of 2; 2 x optical per https://cyrusaudio.com/products/80-amp/ and https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf). Earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf gives only generic SPDIF 24/192 – optical-specific 24/96 kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "optical (Toslink) interface is inherently galvanically isolated (src/types.ts convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://cyrusaudio.com/products/80-amp/: '1 x Asynchronous USB-B Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (USB) 16/44.1k to 32/384k', 'DSD up to DSD256' (11.3 MHz), 'DOP up to DOP128'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://cyrusaudio.com/products/80-amp/: '1 x Asynchronous USB-B Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (USB) 16/44.1k to 32/384k', 'DSD up to DSD256' (11.3 MHz), 'DOP up to DOP128'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://cyrusaudio.com/products/80-amp/: '1 x Asynchronous USB-B Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (USB) 16/44.1k to 32/384k', 'DSD up to DSD256' (11.3 MHz), 'DOP up to DOP128'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.dsdMaxRateMhz": {
+      "source": "https://cyrusaudio.com/products/80-amp/: '1 x Asynchronous USB-B Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (USB) 16/44.1k to 32/384k', 'DSD up to DSD256' (11.3 MHz), 'DOP up to DOP128'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.usbMode": {
+      "source": "https://cyrusaudio.com/products/80-amp/: '1 x Asynchronous USB-B Input'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'Sample rate range (USB) 16/44.1k to 32/384k', 'DSD up to DSD256' (11.3 MHz), 'DOP up to DOP128'; same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "150 W/ch into 8 Ω: https://cyrusaudio.com/products/80-amp/ '150W into 8 ohms'; https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf '150 W, two channels driven, 8 Ω'; https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf '150W into 8 ohms'; Hi-Fi Choice details panel '2x 150W (8ohm)' (https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf). CONFLICT: earlier manual https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf says 'Power output, 6 Ohms, 2 channels driven: 150W' – 8 Ω kept (later v2.0 manual + product page)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: 70 W into 8 Ω = √(70×8) = 23.66 V; rated sensitivity 0.237 V for 70 W/8 Ω (https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf) → 20·log10(23.66/0.237) = 39.99 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: full rated output 150 W/8 Ω needs 0.237 V × √(150/70) = 0.347 V (rated 237 mV for 70 W/8 Ω, https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf; assumes constant gain up to rated power)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf: 'S/N ratio (pre-out, 0dB FS) >113dBA' (rated S/N re full scale used as dynamic range); same in https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://cyrusaudio.com/products/80-amp/",
+    "https://cyrusaudio.com/wp-content/uploads/2026/10/80-AMP-Manual-English-v2.0.pdf",
+    "https://cyrusaudio.com/wp-content/uploads/2026/08/80-AMP-Manual-English.pdf",
+    "https://cyrusaudio.com/wp-content/uploads/2026/12/80AMP_Product_Guide.pdf",
+    "https://cyrusaudio.com/wp-content/uploads/2026/11/hifi-choice-80-amp-review-single-1.pdf",
+    "https://cyrusaudio.com/wp-content/uploads/2026/02/product-brochure-web.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/80-amp"
+  ],
+  "notes": "Full-width Class A/B streaming integrated (BluOS, AirPlay 2, Roon Ready, MQA, Bluetooth 5.0 in/out), ESS ES9039Q2M DAC, MM/MC phono, headphone amp. Ports (product page, product guide, v2.0 manual, Hi-Fi Choice panel): inputs.0–3 RCA line AN1–4, inputs.4 XLR balanced line (1 pair), inputs.5 RCA phono MM/MC (menu-selected), inputs.6–7 coax, inputs.8–9 optical (manual menu lists Coax 1/2, Optical 1/2; DIG1–4 mapping not stated), inputs.10 USB-B async; outputs.0 speakers (1 pair), outputs.1 RCA pre out, outputs.2 XLR pre out, outputs.3 front 6.3 mm headphone jack. HDMI eARC input, Bluetooth, USB-A media port and network NOT modelled (no port type). Rated (manual v2.0): 150 W/ch 8 Ω 2ch driven, 237 mV for 70 W/8 Ω, Zin 28 kΩ (line), FR 0.1 Hz–>100 kHz −3 dB, S/N 105 dBA (line), THD+N <0.002% (pre-amp, and 1 kHz 2/3 power 8 Ω), DAC S/N >113 dBA & THD <0.001% at pre-out 0 dBFS (THD only, not THD+N – dac.thdPlusNPct left empty), 500 W max consumption, 20 kg. FOR THE CHECKER/OWNER: (1) 237 mV/70 W/8 Ω and 28 kΩ are character-for-character the 40 AMP's figures and the 80 PRE manual carries the same '70W/8Ω' line – likely template carry-over; gain 40.0 dB and full-power sensitivity 0.347 V are derived from it, all status verify; (2) first manual (Aug 2026) rates 150 W into 6 Ω, v2.0 manual/product page/guide/HFC say 8 Ω – 8 Ω kept; hifiverse meta text also says 200 W (conflicting, not used); (3) no damping factor, min load, phono gain/Zin, XLR Zin/sensitivity, pre-out or headphone specs published anywhere found – nulls; (4) dac.dynamicRangeDb = rated S/N re 0 dBFS. No bench test found (Hi-Fi Choice review has no lab section; no HFN/Stereophile/ASR/Alpha Audio test found as of 2026-12-13)."
+}

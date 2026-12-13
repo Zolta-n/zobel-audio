@@ -1,0 +1,92 @@
+{
+  "id": "pass-labs-xa25",
+  "name": "XA25",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.35
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 130
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 20.4,
+          "inputSensitivityVrms": 1.35
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements: unbalanced input impedance 'the specified 47k ohms at low and middle frequencies', 34 kΩ at 20 kHz. Rated 47 kΩ (https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf; https://moon-audio.com/cdn/shop/files/pass-labs-xa25-manual.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 25 W/8 Ω (https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf) = √(25×8) = 14.14 V; measured gain 20.4 dB (https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements) → 14.14 / 10^(20.4/20) = 1.35 V (for rated class-A power, not clipping)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements: clipping at 1% THD+N '80Wpc into 8 ohms (19dBW) and 130Wpc into 4 ohms (18.1dBW)'; 2 Ω not measured. Rated 25 W rms/8 Ω, 50 W rms/4 Ω, 200 W peak/2 Ω (https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf). Stereophile review text '100Wpc (!) into 2 ohms' is the reviewer's, not a maker rms rating – not used",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf: '200 Watt peak into 2 ohms' (only rms ratings are 8 and 4 Ω)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements: '0.08 ohm at 20Hz and 1kHz, rising very slightly to 0.1 ohm at 20kHz' – INCLUDES 6 ft of speaker cable; 20 kHz value stored. Rated damping factor 500 (https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf) → 8/500 = 0.016 Ω (amp alone)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements: 'The gain at the speaker terminals was to spec at 20.4dB'; rated 20 dB (https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf; https://www.passlabs.com/products/xa25/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(25×8) / 10^(20.4/20) = 1.35 V (rated 25 W, measured gain), see inputs.0",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier-measurements",
+    "https://stereophile.com/content/pass-laboratories-xa25-power-amplifier",
+    "https://www.passlabs.com/wp-content/uploads/2020/12/XA25_om.pdf",
+    "https://moon-audio.com/cdn/shop/files/pass-labs-xa25-manual.pdf",
+    "https://www.passlabs.com/products/xa25/"
+  ],
+  "notes": "Stereo class-A power amp, 4 output devices/ch. Ports: inputs.0 single RCA input ('single ended (RCA / Cinch) input' – manual; Stereophile 'single-ended inputs only'); outputs.0 speaker terminals. Rated (owner's manual): 25 W rms/8 Ω, 50 W rms/4 Ω, 200 W peak/2 Ω, gain 20 dB, Zin 47 kΩ, DF 500, 0.1% THD @ 25 W. Bench (Stereophile): gain 20.4 dB, Zin 47 kΩ (34 kΩ @ 20 kHz), Zout 0.08–0.1 Ω incl. 6 ft cable, clipping 80 W/8 Ω, 130 W/4 Ω, non-inverting, S/N 97.3 dBA. FOR THE CHECKER: (1) powerW is measured 1% clipping, 3× the 25 W class-A rating; (2) outputImpedanceOhm 0.1 is Stereophile's figure including speaker cable – maker DF 500 implies 0.016 Ω; owner may prefer the derived value to avoid double-counting cable; (3) ratedMinImpedanceOhm 2 rests on the maker's 2 Ω PEAK rating; (4) inputSensitivityVrms derived for the 25 W rating (≈2.4 V would reach 80 W clipping)."
+}

@@ -1,0 +1,135 @@
+{
+  "id": "pass-labs-int-25",
+  "name": "INT-25",
+  "category": "integrated",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 0.77
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 0.77
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 46000,
+          "inputSensitivityVrms": 0.77
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 60
+            },
+            {
+              "ohm": 4,
+              "watts": 98
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 25.4,
+          "inputSensitivityVrms": 0.77
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements: measured 46 kΩ at 20 Hz and 1 kHz, 37 kΩ at 20 kHz (RCA input 1 of 3; all inputs RCA per https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf 'Inputs: Three (3) RCA' and https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-specifications). Rated 48 kΩ (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/131588: HFN lab 'Input sensitivity (for 0dBW/25W) 151mV / 770mV' – 770 mV for rated 25 W/8 Ω (RCA input 1 of 3); consistent with measured 25.4 dB gain",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements: measured 46 kΩ at 20 Hz and 1 kHz, 37 kΩ at 20 kHz (RCA input 2 of 3; all inputs RCA per https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf 'Inputs: Three (3) RCA' and https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-specifications). Rated 48 kΩ (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/131588: HFN lab 'Input sensitivity (for 0dBW/25W) 151mV / 770mV' – 770 mV for rated 25 W/8 Ω (RCA input 2 of 3); consistent with measured 25.4 dB gain",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements: measured 46 kΩ at 20 Hz and 1 kHz, 37 kΩ at 20 kHz (RCA input 3 of 3; all inputs RCA per https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf 'Inputs: Three (3) RCA' and https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-specifications). Rated 48 kΩ (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/131588: HFN lab 'Input sensitivity (for 0dBW/25W) 151mV / 770mV' – 770 mV for rated 25 W/8 Ω (RCA input 3 of 3); consistent with measured 25.4 dB gain",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements: clipping at 1% THD+N, both channels driven, 1 kHz: 60 W/8 Ω (17.8 dBW), 98 W/4 Ω (16.9 dBW). HFN lab (https://hifinews.com/node/131588) <1% THD: 68 W/8 Ω, 120 W/4 Ω (text says 65 W/8 Ω); dynamic 75/147/281/255 W into 8/4/2/1 Ω. Rated 25 W/8 Ω, 50 W/4 Ω (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf) = class-A rating",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf: lowest rated load '50 Watts rms @ 4 ohms' (no 2 Ω rating); HFN drove 2 Ω and 1 Ω dynamically (https://hifinews.com/node/131588)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/131588: HFN lab 'Output imp. (20Hz–20kHz/100kHz) 0.010–0.015ohm / 0.081ohm' – 20 kHz worst case stored. Agrees with rated damping factor 500 (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf) → 8/500 = 0.016 Ω. Stereophile measured 0.06–0.08 Ω INCLUDING 6 ft speaker cable (https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements: 'maximum voltage gain into 8 ohms was 25.4dB'; HFN lab +25.5 dB (https://hifinews.com/node/131588). Rated 26 dB (https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf); passlabs.com page says '29/35' (https://www.passlabs.com/products/int-25/) – conflicts with manual and both benches, not used",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/node/131588: HFN lab 770 mV for 25 W/8 Ω (rated power)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-measurements",
+    "https://stereophile.com/content/pass-labs-int-25-integrated-amplifier-specifications",
+    "https://hifinews.com/node/131588",
+    "https://www.passlabs.com/wp-content/uploads/2023/03/INT-25_om_2023.pdf",
+    "https://www.passlabs.com/products/int-25/"
+  ],
+  "notes": "25 W class-A (JFET/MOSFET) stereo integrated, XA25-derived. Ports (manual/Stereophile): inputs.0–2 RCA line (no XLR); outputs.0 speaker terminals (Furutech binding posts). No pre out, no headphone jack, no phono. Rated (owner's manual 2023): 25 W/8 Ω, 50 W/4 Ω, gain 26 dB, Zin 48 kΩ, DF 500, 0.1% THD @ 25 W/8 Ω. Bench – Stereophile: gain 25.4 dB, Zin 46 kΩ (37 kΩ @ 20 kHz), Zout 0.06–0.08 Ω incl. cable, clipping 60 W/8 Ω, 98 W/4 Ω (1% THD+N), non-inverting, S/N 86.9 dBA re 2.83 V. HFN lab: 68 W/8 Ω, 120 W/4 Ω (<1%), dynamic 75/147/281/255 W (8/4/2/1 Ω), Zout 0.010–0.015 Ω, gain +25.5 dB, 770 mV for 25 W, S/N 103.5 dBA re 25 W. FOR THE CHECKER: (1) powerW is Stereophile's 1% clipping (conservative vs HFN 68/120 W) – far above the 25 W class-A rating; (2) passlabs.com lists gain '29/35' which contradicts the manual (26 dB) and both benches – ignored; (3) Zout from HFN (Stereophile figure includes cable)."
+}

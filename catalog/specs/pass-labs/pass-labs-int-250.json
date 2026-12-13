@@ -1,0 +1,241 @@
+{
+  "id": "pass-labs-int-250",
+  "name": "INT-250",
+  "category": "integrated",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 45000,
+          "inputSensitivityVrms": 1.414
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 250
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.053,
+          "gainDb": 30,
+          "inputSensitivityVrms": 1.414
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "[Input 1 XLR] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg' (balanced input: per leg – differential impedance may be ~90 kΩ, verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "[Input 1 RCA] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure, applies to all inputs); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "[Input 2 XLR] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg' (balanced input: per leg – differential impedance may be ~90 kΩ, verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "[Input 2 RCA] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure, applies to all inputs); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "[Input 3 RCA] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure, applies to all inputs); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "[Input 4 RCA] https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: 'Input impedance 45 Kohm' (single figure, applies to all inputs); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs '45 kOhm per leg'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω → √(250·8) = 44.72 V ÷ 10^(30/20) (rated low gain 30 dB) = 1.414 V (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf); at 36 dB setting 0.71 V – verify which gain setting",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: '250 Watts rms @ 8 ohms', '500 Watts rms @ 4 ohms' (1% @ 250 W, 8 Ω, 1 kHz); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ maker specs 250 Wpc/8 Ω, 500 Wpc/4 Ω; https://www.passlabs.com/products/int-250/ 250 W/8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf: lowest rated load 500 W rms @ 4 ohms (no explicit minimum stated); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 150 (https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf; https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/) → 8/150 = 0.053 Ω",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.passlabs.com/products/int-250/: 'Gain 30/36 dB'; https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf '30/36dB'; https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf 30/36. Stored the lower figure. Pass INT gain is jumper-selectable (Stereophile measured the sister INT-60 at 28.6 dB vs its 29/35 dB rating, https://stereophile.com/content/pass-laboratories-int-60-integrated-amplifier-measurements); https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/ instead labels it '30db/36dB (balanced/single ended)' – interpretation unclear, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(250·8) = 44.72 V ÷ 10^(30/20) = 1.414 V (rated power and low gain from https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2020/12/INT-250_om.pdf",
+    "https://www.passlabs.com/products/int-250/",
+    "https://hometheaterhifi.com/reviews/amplifier/integrated-amplifiers/pass-labs-int-250-integrated-amplifier-review/",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf",
+    "https://stereophile.com/content/pass-laboratories-int-60-integrated-amplifier-measurements"
+  ],
+  "notes": "Class-AB stereo integrated, 250 Wpc/8 Ω. Line-only: no phono, DAC or headphone output. Ports per owner's manual: inputs 1 and 2 have XLR and RCA (internally linked – use one; XLR shorting jumpers when RCA used), inputs 3 and 4 RCA only → inputs.0 In1 XLR, inputs.1 In1 RCA, inputs.2 In2 XLR, inputs.3 In2 RCA, inputs.4 In3 RCA, inputs.5 In4 RCA. Preamp outputs (live when on, muted with amp; for sub/bi-amp) modelled as outputs.1 RCA + outputs.2 XLR – Secrets lists '2 (single ended and balanced for each)', count per type not certain. Rated only: no lab bench of gain/Zin/Zout/clipping found (Secrets review measured only THD+N 0.04% @60 Hz, 0.05% @1 kHz, 0.18% @10 kHz at 5 V/8 Ω; IMD 0.04%). Rated: 250 W/8 Ω, 500 W/4 Ω, 1% THD @ 250 W, gain 30/36 dB, DF 150, Zin 45 kΩ (per leg), residual noise <250 µV, −6 dB @ 80 kHz. Gain stored as 30 dB (low setting) – verify; Zout 0.053 Ω from DF. MISSING: preamp-output impedance and max level.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "pass-labs-xa30-8",
+  "name": "XA30.8",
+  "category": "power_amp",
+  "manufacturer": "Pass Labs",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 0.765
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.765
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 94
+            },
+            {
+              "ohm": 4,
+              "watts": 156
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.21,
+          "gainDb": 26.3,
+          "inputSensitivityVrms": 0.765
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50 /100'; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '50 Kohms single-ended and 100 Kohms balanced'; https://www.passlabs.com/products/xa30-8/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf (Hi-Fi News lab report reprint on passlabs.com): input sensitivity 765 mV for rated 30 W/8 Ω (137 mV for 0 dBW). Rated 'Full Pwr @ 26 dB gain 0.77 V' (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf) – agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf: 'Input Impedance (SE & BAL Kohms) 50 /100'; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf '100 Kohms balanced'; https://www.passlabs.com/products/xa30-8/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf: 765 mV for 30 W/8 Ω (input not stated – assumed same for XLR, Pass gain is identical bal/unbal per https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf); rated 0.77 V (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf)",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf: power output (<1% THD) 94 W/8 Ω, 156 W/4 Ω (dynamic 105/205/357/470 W into 8/4/2/1 Ω, not stored). Rated 30 W/8 Ω (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.passlabs.com/products/xa30-8/), 60 W/4 Ω (https://www.enjoythemusic.com/superioraudio/equipment/1114/Pass_Laboratories_XA30_8_Power_Amplifier.htm maker spec box) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.enjoythemusic.com/superioraudio/equipment/1114/Pass_Laboratories_XA30_8_Power_Amplifier.htm: maker specs '30 Watts per channel @ 8 Ohm (60 @ 4 Ohm)' → 4 Ω lowest rated load (no explicit minimum; https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf only asks for ≥8 Ω total when paralleling speakers). HFN dynamic power to 1 Ω (https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf: output impedance 0.185–0.21 ohm (20 Hz–20 kHz), 0.78 ohm at 100 kHz – upper in-band value stored. Rated damping factor 150 (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.enjoythemusic.com/superioraudio/equipment/1114/Pass_Laboratories_XA30_8_Power_Amplifier.htm) → 8/150 = 0.053 Ω – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf input sensitivity 137 mV for 0 dBW (2.828 V/8 Ω) → 20·log10(2.828/0.137) = 26.3 dB (30 W: √240 = 15.49 V / 0.765 V → 26.1 dB). Rated 26 dB (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf; https://www.enjoythemusic.com/superioraudio/equipment/1114/Pass_Laboratories_XA30_8_Power_Amplifier.htm)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf: 765 mV for rated 30 W/8 Ω; rated 0.77 V (https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.passlabs.com/wp-content/uploads/2025/06/HFN-July-Pass-Labs-XA30.8_Reprint-LOW.pdf",
+    "https://hifinews.com/content/pass-labs-xa308-power-amplifier-lab-report",
+    "https://www.passlabs.com/wp-content/uploads/2022/01/Point8_specs_010122.pdf",
+    "https://www.passlabs.com/wp-content/uploads/2020/10/Point-8-OM_200924.pdf",
+    "https://www.passlabs.com/products/xa30-8/",
+    "https://www.enjoythemusic.com/superioraudio/equipment/1114/Pass_Laboratories_XA30_8_Power_Amplifier.htm",
+    "https://moon-audio.com/cdn/shop/files/Pass-Labs_Product_Brochure.pdf"
+  ],
+  "notes": "Pure class-A stereo power amp, 30 Wpc/8 Ω rated. Inputs per HFN/manual: one RCA and one XLR per channel (XLR needs shorting jumper pin 3–1 when RCA used) → inputs.0 RCA, inputs.1 XLR. Measured (Hi-Fi News lab report, reprint PDF hosted by Pass Labs; hifinews.com page itself unreachable): 94 W/8 Ω, 156 W/4 Ω continuous <1% THD; dynamic 105/205/357/470 W into 8/4/2/1 Ω; Zout 0.185–0.21 Ω (20 Hz–20 kHz); sensitivity 137 mV (0 dBW) / 765 mV (30 W); S/N 88.5 dB re 0 dBW A-wtd; THD 0.022–0.18% at 10 W/8 Ω; idle draw 265 W. Rated: 30 W/8 Ω, 60 W/4 Ω (enjoythemusic spec box), gain 26 dB, Zin 50 k SE / 100 k bal (Enjoy the Music prints '50 Ohm/100 Ohm' – kΩ typo), DF 150 (→0.053 Ω), 0.77 V for full power, 1% THD at full power, 1.5 Hz–100 kHz. Measured power/Zout kept over rated. No measured input impedance.",
+  "missing_fields": []
+}
