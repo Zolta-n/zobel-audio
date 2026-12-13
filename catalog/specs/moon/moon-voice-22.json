@@ -1,0 +1,57 @@
+{
+  "id": "moon-voice-22",
+  "name": "Voice 22",
+  "category": "speaker",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.5,
+          "sensitivityDb_2_83V_1m": 90.2,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Hi-Fi News lab report https://www.hifinews.com/node/132782 ('the nominal a low 4ohm'; 'impedance is sub-8ohm from 100Hz-13kHz'; min 3.5 Ω @185 Hz, EPDR 1.6 Ω/117 Hz); Stereophile measurements text (https://www.everand.com/article/638128414/Measurements): 'nominal impedance lies below 3 ohms for much of the bass and midrange'. Maker rates 6 Ω (https://simaudio.com/en/product/voice-22/; https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf; https://www.stereophile.com/node/288023)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Hi-Fi News lab report https://www.hifinews.com/node/132782: 'Impedance modulus: minimum & maximum (20Hz–20kHz) 3.5ohm @ 185Hz 28ohm @ 76Hz'; phase −57° @ 88 Hz, EPDR 1.6 Ω/117 Hz (Stereophile https://www.everand.com/article/638128414/Measurements: EPDR minima 1.63 Ω/117 Hz, 1.9 Ω/34 Hz). Maker publishes no minimum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report https://www.hifinews.com/node/132782 ('Sensitivity (SPL/1m/2.83V – 1kHz/Mean/IEC) 90.2dB / 88.4dB / 86.0dB'; text: 90.2 dB 'boosted by the lift in response at 1kHz', 'more representative 88.4dB from 500Hz-8kHz') – 1 kHz figure stored per house convention. Stereophile (https://www.everand.com/article/638128414/Measurements): '88dB(B)/2.83V/m'. Rated 89 dB/2.83 V/1 m (https://simaudio.com/en/product/voice-22/; https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf) – already at 2.83 V, no conversion",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Moon publishes no power handling; upper end of 'Recommended Power 50W – 150W' (https://simaudio.com/en/product/voice-22/; https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf; https://hometheaterhifi.com/reviews/speaker/bookshelf/moon-voice-22-bookshelf-loudspeaker-review/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.hifinews.com/node/132782",
+    "https://www.everand.com/article/638128414/Measurements",
+    "https://simaudio.com/en/product/voice-22/",
+    "https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf",
+    "https://www.stereophile.com/node/288023",
+    "https://hometheaterhifi.com/reviews/speaker/bookshelf/moon-voice-22-bookshelf-loudspeaker-review/",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1677-simaudio-moon-voice-22-loudspeakers"
+  ],
+  "notes": "2-way bass-reflex standmount (29 mm soft dome with waveguide, 155 mm polypropylene woofer, XO 1.5 kHz), single-wire binding posts; optional Stand 22. Rated (simaudio.com, manual 2021-08-09): 89 dB/2.83 V/1 m, 6 Ω, rec. amp 50–150 W, 55 Hz–24 kHz ±3 dB, 45 Hz–30 kHz −6 dB. Measured HFN: 90.2 dB @1 kHz / 88.4 dB mean / 86.0 dB IEC, nominal 4 Ω, min 3.5 Ω @185 Hz, EPDR 1.6 Ω/117 Hz, LF 47 Hz −6 dB; Stereophile (JA, May 2023, text via Everand): 88 dB(B), EPDR 1.63 Ω/117 Hz. Measured beats rated → nominal 4 Ω (rated 6 Ω). FOR THE CHECKER: (1) sensitivity: HFN 1 kHz 90.2 stored per convention but HFN mean 88.4 and Stereophile 88 suggest ~88 is more representative – consider 88.4; (2) power handling estimated from top of rec. amp range; (3) Stereophile measurement page itself not fetched (URL not reachable), Everand copy used; SoundStage!/NRC measurement page blocked."
+}

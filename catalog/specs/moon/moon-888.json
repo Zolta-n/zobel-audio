@@ -1,0 +1,114 @@
+{
+  "id": "moon-888",
+  "name": "888",
+  "category": "power_amp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 16000,
+          "inputSensitivityVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 990
+            },
+            {
+              "ohm": 4,
+              "watts": 1300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.03,
+          "gainDb": 32,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements: unbalanced input impedance measured 16k ohms at 20 Hz and 1 kHz, 10k at 20 kHz (rated 24 kΩ single figure – https://simaudio.com/en/product/888-power-amplifier/; https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf; https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/888-power-amplifier/: 'Input Sensitivity 2.4 V RMS' (https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf same). Check: √(888×8) = 84.3 V ÷ 10^(31/20) = 2.38 V – consistent with rated 31 dB gain. Unbalanced gain measured 3 dB lower (29 dB, https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements) → ≈3.0 V needed via RCA – rated figure kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements: balanced input impedance measured 32k ohms at 20 Hz and 1 kHz, 24k at 20 kHz (rated 24 kΩ – https://simaudio.com/en/product/888-power-amplifier/; https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf; https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/888-power-amplifier/: 'Input Sensitivity 2.4 V RMS' (https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf same). Check: √(888×8) = 84.3 V ÷ 10^(31/20) = 2.38 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements: max power at 1% THD+N: 990 W (30 dBW) into 8 Ω; 1300 W (28.1 dBW, Stereophile dBW convention re 8 Ω) into 4 Ω; 2 Ω not determined (protection cut in). Rated 888 W/8 Ω, 1776 W/4 Ω (https://simaudio.com/en/product/888-power-amplifier/; https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf; https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications) – measured 4 Ω figure is 27% BELOW rating",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/888-power-amplifier//https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf/https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications: 4 Ω is the lowest rated load (no 2 Ω rating, no minimum-load statement); Stereophile protection tripped at 2 Ω (https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements: output impedance (incl. 6 ft speaker cable) measured 0.03 Ω at 20 Hz and 1 kHz, 0.085 Ω at 20 kHz. No damping factor rated by Moon",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements: voltage gain measured 32 dB balanced, 29 dB unbalanced, at 1 kHz into 8 Ω. Balanced value stored; rated 31 dB (https://simaudio.com/en/product/888-power-amplifier/; https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf; https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/888-power-amplifier/: 'Input Sensitivity 2.4 V RMS' (https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf same). Check: √(888×8) = 84.3 V ÷ 10^(31/20) = 2.38 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-measurements",
+    "https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-specifications",
+    "https://www.stereophile.com/content/moon-simaudio-888-monoblock-power-amplifier-page-2",
+    "https://simaudio.com/en/product/888-power-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2018/10/888_Manual_EN.pdf"
+  ],
+  "notes": "Flagship monoblock (fully balanced, differential). One record = one mono unit. Ports per Stereophile spec sidebar + manual: inputs.0 RCA, inputs.1 XLR (BAL/UNBAL switch), outputs.0 speaker binding posts (2 pairs, bi-wirable – one port). 12 V trigger not modelled. Bench: Stereophile (2019, serials T10337070/71) kept over rated: 990 W/8 Ω, 1300 W/4 Ω at 1% THD+N (rated 888/1776 W – 4 Ω well under rating, protection tripped at 2 Ω); gain 32 dB XLR / 29 dB RCA (rated 31); Zin XLR 32 kΩ / RCA 16 kΩ (rated 24 kΩ); Zout 0.03 Ω incl. cable (no DF published); S/N 89.8 dB A-wtd re 1 W. Rated: THD 0.04% 20 Hz–20 kHz at full power, IMD 0.006%, S/N 120 dB at full power, FR 10 Hz–200 kHz. FOR THE CHECKER: (1) speaker_out gain stored = balanced 32 dB; RCA path is 29 dB; (2) 4 Ω measured 1300 W vs rated 1776 W; (3) reviewed sample is 2019 production – current unit assumed unchanged (manual dated 2018); (4) price check: devices.csv $60,000 'starting at' vs Stereophile 2019 $118,888/pair."
+}

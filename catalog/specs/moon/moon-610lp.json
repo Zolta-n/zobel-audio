@@ -1,0 +1,197 @@
+{
+  "id": "moon-610lp",
+  "name": "610LP",
+  "category": "preamp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 0,
+          "gainDb": 54
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 0,
+          "gainDb": 54
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory defaults (47 kΩ, 100 pF, 40 dB, RIAA) described as suitable for most moving-magnet cartridges (RCA input)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default resistive load 47 kΩ (64 settings 12.1 Ω–47 kΩ); https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf and https://simaudio.com/en/product/610lp-phono-preamplifier/ same range (RCA input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default capacitance 100 pF (16 settings 0–1120 pF) (RCA input)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default gain 40 dB (16 settings 40–70 dB); https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf and https://simaudio.com/en/product/610lp-phono-preamplifier/ 40–70 dB (RCA input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: MC setting of the same RCA socket (DIP-switch configured)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: worked example for an MC cartridge whose maker recommends 100 Ω (DIP switch 3 ON); no fixed MC value – set per cartridge from 64 settings 12.1 Ω–47 kΩ, 'never use the 47kΩ' for MC (RCA input) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: set capacitance to 0 pF for moving-coil cartridges (RCA input)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: MC gain 54 dB for high-output (>1.5 mV), 60 dB for 0.7–1.5 mV, ≥66 dB for ≤0.7 mV – lowest MC recommendation stored (house convention, as moon-310lp) (RCA input) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory defaults (47 kΩ, 100 pF, 40 dB, RIAA) described as suitable for most moving-magnet cartridges (XLR input) – same DIP settings apply to the balanced XLR input (only one input type usable at a time); balanced MM use not discussed, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default resistive load 47 kΩ (64 settings 12.1 Ω–47 kΩ); https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf and https://simaudio.com/en/product/610lp-phono-preamplifier/ same range (XLR input) – same DIP settings apply to the balanced XLR input (only one input type usable at a time); balanced MM use not discussed, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default capacitance 100 pF (16 settings 0–1120 pF) (XLR input) – same DIP settings apply to the balanced XLR input (only one input type usable at a time); balanced MM use not discussed, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: factory default gain 40 dB (16 settings 40–70 dB); https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf and https://simaudio.com/en/product/610lp-phono-preamplifier/ 40–70 dB (XLR input) – same DIP settings apply to the balanced XLR input (only one input type usable at a time); balanced MM use not discussed, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: MC setting of the same XLR socket (DIP-switch configured)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: worked example for an MC cartridge whose maker recommends 100 Ω (DIP switch 3 ON); no fixed MC value – set per cartridge from 64 settings 12.1 Ω–47 kΩ, 'never use the 47kΩ' for MC (XLR input) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: set capacitance to 0 pF for moving-coil cartridges (XLR input)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.gainDb": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: MC gain 54 dB for high-output (>1.5 mV), 60 dB for 0.7–1.5 mV, ≥66 dB for ≤0.7 mV – lowest MC recommendation stored (house convention, as moon-310lp) (XLR input) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: 'Output Impedance 50Ω' (single figure); https://simaudio.com/en/product/610lp-phono-preamplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf: single 'Output Impedance 50Ω' applied to the balanced XLR output – verify (balanced Zout often 2×); https://simaudio.com/en/product/610lp-phono-preamplifier/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://simaudio.com/en/product/610lp-phono-preamplifier/",
+    "https://simaudio.com/wp-content/uploads/2018/10/610LP_Manual_EN.pdf",
+    "https://simaudio.com/wp-content/uploads/2018/10/2019_Phono_Preamp_Comparison_Chart.pdf",
+    "https://www.soundstagehifi.com/index.php/equipment-reviews/856-moon-by-simaudio-evolution-610lp-phono-stage"
+  ],
+  "notes": "Fully balanced dual-mono MM/MC phono stage (ex-'Evolution 610LP'), optional 820S PSU. Ports (manual 20182106): ONE RCA and ONE XLR phono input – only one usable at a time (XLR dummy jumpers); inputs.0/1 RCA MM/MC, inputs.2/3 XLR MM/MC (same DIP settings); outputs.0 RCA, outputs.1 XLR. Rated (simaudio.com, manual, 2019 chart): gain 40–70 dB (16 steps), load 12.1 Ω–47 kΩ (64), 0–1120 pF (16), RIAA/IEC, Zout 50 Ω, overload 100 mV RCA / 200 mV XLR @40 dB and 2.5/5 mV @70 dB (product page typo 'V RMS'), S/N 112 dBr @40 / 93 dBr @70 dB, THD 0.001%, IMD 0.002%, ±0.1 dB. No bench measurement found (SoundStage! 2015 review is listening-only). FOR THE CHECKER: (1) max output unpublished (sibling 810LP rates 10 V RCA / 20 V XLR with identical overload specs – not transferred); (2) MC load = manual's 100 Ω example, MC gain = lowest recommendation; (3) XLR Zout assumed 50 Ω; (4) XLR overload 2× RCA – XLR-input gain relationship not stated."
+}

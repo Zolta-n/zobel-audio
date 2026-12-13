@@ -1,0 +1,78 @@
+{
+  "id": "audiolab-6000cdt",
+  "name": "6000CDT",
+  "category": "source",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: Red Book CD-only transport (SoundStage! Simplifi: 'only reads Red Book CDs', https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport) outputs CD-DA = PCM; coaxial output per https://audiolab.co.uk/6000cdt",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://audiolab.co.uk/6000cdt: 'Max sampling rate 44.1 kHz'; https://www.audioadvisor.com/products/audiolab-6000cdt-cd-transport 'Max Sampling Rate: 44.1 KHz'; https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport both outputs limited to 44.1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: Red Book CD-DA is 16-bit PCM; transport only reads Red Book CDs (https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport); bit depth not published by Audiolab",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "derived: Red Book CD-only transport (SoundStage! Simplifi: 'only reads Red Book CDs', https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport) outputs CD-DA = PCM; optical output per https://audiolab.co.uk/6000cdt",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://audiolab.co.uk/6000cdt: 'Max sampling rate 44.1 kHz'; https://www.audioadvisor.com/products/audiolab-6000cdt-cd-transport 'Max Sampling Rate: 44.1 KHz'; https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport both outputs limited to 44.1 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: Red Book CD-DA is 16-bit PCM; transport only reads Red Book CDs (https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport); bit depth not published by Audiolab",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audiolab.co.uk/6000cdt",
+    "https://www.audioadvisor.com/products/audiolab-6000cdt-cd-transport",
+    "https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1022-audiolab-6000cdt-cd-transport"
+  ],
+  "notes": "Dedicated CD transport (2019; CD only, no DAC, no analogue out – devices.csv product_type 'CD / SACD player' should read CD transport). Listed as discontinued on audiolab.co.uk; successor 6000CDT MKII. Ports: outputs.0 S/PDIF coax (differential line driver), outputs.1 Toslink; 12 V trigger in/out not modelled. Rated: digital out 75 ±1 Ω, level 550 ±50 mVpp (audiolab.co.uk) vs 600 ±50 mVpp (Audio Advisor, SoundStage!), max 44.1 kHz, 15 W max consumption. No jitter figure published ('vanishingly low', TCXO clock); no bench measurement found (SoundStage! Simplifi review is listening only). 16-bit derived from the CD format."
+}

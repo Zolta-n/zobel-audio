@@ -1,0 +1,117 @@
+{
+  "id": "moon-761",
+  "name": "761",
+  "category": "power_amp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 400
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 31,
+          "inputSensitivityVrms": 1.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Input Impedance 47 kΩ' – one figure, not split RCA/XLR (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same). Sibling 861 (same 47 kΩ rating) measured 25 kΩ RCA / 47 kΩ XLR at 1 kHz (https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements) – RCA may be lower (UNBALANCED INPUT RCA)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Input Sensitivity 1.1 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same). Check: √(200×8) = 40.0 V ÷ 10^(31/20) = 1.13 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Input Impedance 47 kΩ' – one figure, not split RCA/XLR (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same). Sibling 861 (same 47 kΩ rating) measured 25 kΩ RCA / 47 kΩ XLR at 1 kHz (https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements) – RCA may be lower (BALANCED INPUT XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Input Sensitivity 1.1 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same). Check: √(200×8) = 40.0 V ÷ 10^(31/20) = 1.13 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Output Power (Stereo 8 Ω) 200 W', '(Stereo 4 Ω) 400 W'; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same; https://www.soundstagehifi.com/index.php/equipment-reviews/2048-simaudio-moon-761-stereo-mono-amplifier reviewer spec list 200 W/ch 8 Ω, 400 W/ch 4 Ω (stereo mode; mono 600 W/8 Ω not modelled)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf: 4 Ω is the lowest rated stereo load (no 2 Ω rating, no minimum-load statement); https://simaudio.com/en/product/761-power-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 800 (https://simaudio.com/en/product/761-power-amplifier/; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf; https://www.soundstagehifi.com/index.php/equipment-reviews/2048-simaudio-moon-761-stereo-mono-amplifier) → 8/800 = 0.01 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Gain 31 dB'; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same; https://www.soundstagehifi.com/index.php/equipment-reviews/2048-simaudio-moon-761-stereo-mono-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/761-power-amplifier/: 'Input Sensitivity 1.1 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf same). Check: √(200×8) = 40.0 V ÷ 10^(31/20) = 1.13 V – consistent with rated 31 dB gain",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://simaudio.com/en/product/761-power-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-761-_En.pdf",
+    "https://www.soundstagehifi.com/index.php/equipment-reviews/2048-simaudio-moon-761-stereo-mono-amplifier",
+    "https://stereonet.com/reviews/moon-791-761-pre-power-amplifier-review",
+    "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements"
+  ],
+  "notes": "North Collection stereo power amp (dual mono, MDCA, no global feedback), switchable stereo / bridged mono. Ports per manual: inputs.0 UNBALANCED RCA, inputs.1 BALANCED XLR (BAL./UNBAL. switch selects one), outputs.0 speaker binding posts (one pair per channel). 12 V trigger, RJ-45 network, AC/DC coupling switch not modelled. Rated only – the SoundStage! Hi-Fi review (Aug 2026) links to SoundStage! Audio-Electronics Lab measurements (soundstagenetwork.com article id 3055) which could not be fetched (tool provenance block); reviewer says the sample exceeded its 4 Ω rating on the bench but gives no numbers. Rated: 200 W/8 Ω, 400 W/4 Ω stereo; mono 600 W/8 Ω (not modelled, no mono 4 Ω rating); gain 31 dB; sensitivity 1.1 V (consistent); Zin 47 kΩ; DF 800 → Zout 0.01 Ω; THD+N 0.002% @1 W / 0.001% @200 W; S/N 117 dB; FR 2 Hz–100 kHz. FOR THE CHECKER: (1) Zin 47 kΩ is one figure applied to RCA and XLR – the sibling 861 measured only 25 kΩ on RCA (Stereophile), so RCA marked verify; (2) open the SoundStage! lab page for measured power/gain/Zout."
+}

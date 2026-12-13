@@ -1,0 +1,428 @@
+{
+  "id": "audiolab-7000a",
+  "name": "7000A",
+  "category": "integrated",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.82
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.82
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.82
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.72
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 49
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 70
+            },
+            {
+              "ohm": 4,
+              "watts": 110
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 0.82
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0005,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: preamp 'Input impedance 10kΩ (line)' (RCA line input 1 of 3); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Input sensitivity 820mV (line)' (RCA line input 1); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same. Not reconcilable with the rated stage gains (+6 dB line + 29 dB power = 35 dB → ~0.42 V for 70 W) – see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: preamp 'Input impedance 10kΩ (line)' (RCA line input 2 of 3); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Input sensitivity 820mV (line)' (RCA line input 2); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same. Not reconcilable with the rated stage gains (+6 dB line + 29 dB power = 35 dB → ~0.42 V for 70 W) – see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: preamp 'Input impedance 10kΩ (line)' (RCA line input 3 of 3); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Input sensitivity 820mV (line)' (RCA line input 3); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same. Not reconcilable with the rated stage gains (+6 dB line + 29 dB power = 35 dB → ~0.42 V for 70 W) – see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: power amplifier section 'Gain +29dB … Input sensitivity 720mV' – applied to the RCA power-amp input; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same (note 0.72 V × 29 dB = 20.3 V ≈ 51 W, below the rated 70 W)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://www.audiolab.co.uk/7000a: '1 phono (MM)' input; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf '1x stereo RCA MM phono'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Input impedance … 47kΩ//100pF (phono MM)'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://www.audiolab.co.uk/7000a: '47kΩ//100pF (phono MM)'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: rated preamp gain +55 dB (phono MM) minus +6 dB (line) = 49 dB phono-stage gain (https://www.audiolab.co.uk/7000a; https://www.stassen.nl/images/Audiolab 7000A specs.pdf); cross-check rated sensitivities 3.1 mV vs 820 mV → 48.4 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Optical and coax 44.1–192kHz' (DSD listed for USB only) – coax input 1 of 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000a: optical/coax 44.1–192 kHz (coax 1); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf S/PDIF 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Optical and coax 44.1–192kHz' (DSD listed for USB only) – coax input 2 of 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000a: optical/coax 44.1–192 kHz (coax 2); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf S/PDIF 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Optical and coax 44.1–192kHz' (DSD listed for USB only) – optical input 1 of 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000a: optical/coax 44.1–192 kHz (optical 1); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Optical and coax 44.1–192kHz' (DSD listed for USB only) – optical input 2 of 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000a: optical/coax 44.1–192 kHz (optical 2); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://www.audiolab.co.uk/7000a: USB 'PCM 44.1–768kHz, plus DSD64 through DSD512'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf 'USB Type B: PCM up to 32-bit/768kHz, DSD up to DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000a: USB PCM 768 kHz; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf same; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf: Audiolab 7000A product info doc (dealer-hosted) 'USB Type B: PCM up to 32-bit/768kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.dsdMaxRateMhz": {
+      "source": "https://www.audiolab.co.uk/7000a: USB up to DSD512 → 22.6 MHz; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.audiolab.co.uk/7000a: '70W/ch into 8Ω, 110W into 4Ω (THD <1%)'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf '2 x 70 W … 2 x 110 W'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived (RCA line input): rated 70 W/8 Ω → √(70×8) = 23.66 Vrms; rated line sensitivity 820 mV (https://www.audiolab.co.uk/7000a) → 20·log10(23.66/0.82) = 29.2 dB. Rated stage gains (+6 dB line pre + 29 dB power) would give 35 dB – conflict, see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: 'Input sensitivity 820mV (line)'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: preamp 'output impedance 100Ω'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.audiolab.co.uk/7000a: preamp 'Output 2.3V max'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/7000a: headphone 'output impedance 10Ω', load 20–600 Ω (6.3 mm jack). CONFLICT: Benelux distributor sheet https://www.stassen.nl/images/Audiolab 7000A specs.pdf says 4.7 Ω – maker page stored (higher, conservative)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.audiolab.co.uk/7000a: DAC 'THD <0.0005% (1kHz, 0dBFS)' – published as THD, not THD+N (upper bound); https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.audiolab.co.uk/7000a: 'ES9038Q2M'; https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf 'ES9038Q2M 32-bit Sabre'; https://www.stassen.nl/images/Audiolab 7000A specs.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
+  "sources": [
+    "https://www.audiolab.co.uk/7000a",
+    "https://www.stassen.nl/images/Audiolab 7000A specs.pdf",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/7000A Product Info Doc 230207_R0_Yuan.pdf"
+  ],
+  "notes": "Class-AB 70/110 W integrated (2023) with ES9038Q2M DAC, MM phono, HDMI ARC, headphone amp. All values RATED/derived – no bench measurement found (no ASR/Stereophile/SoundStage!/HFN/Hi-Fi World lab report; Polish Audio magazine test audio.com.pl 3318 blocked by robots; StereoNET/HifiPig/What Hi-Fi listening only). Ports (audiolab.co.uk/7000a; Audiolab product info doc): inputs.0–2 RCA line, inputs.3 RCA power-amp in, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 Toslink, inputs.9 USB-B; HDMI ARC and Bluetooth 5.0 aptX/aptX HD not modelled; no XLR. Outputs: speaker (one pair), outputs.1 RCA pre-out, outputs.2 6.3 mm headphone. Rated: power-amp THD <0.003% @40 W, S/N >110 dB; pre THD <0.0005%, phono +55 dB/3.1 mV, S/N >76 dB; DAC 2.1 Vrms; max current 11 A (audiolab.co.uk) vs 9 A (Stassen/product info doc). NOT FOUND: damping factor/speaker Zout, DAC S/N or DR, power-amp-in impedance, headphone level/current/power. FOR THE CHECKER: Audiolab's sensitivity figures don't add up – 820 mV line (→ 29.2 dB, stored, verify) vs +6 dB pre + 29 dB power (→ 35 dB, ~0.42 V); power-amp 720 mV × 29 dB = only ~51 W. On the sister 6000A Play, Hi-Fi World measured 300 mV, matching the stage-gain sum, not the rated line sensitivity – so 35 dB may be right here too; a measurement is needed. Headphone Zout 10 Ω (maker) vs 4.7 Ω (Stassen sheet). S/PDIF 24-bit derived from the interface standard. An NDA-marked pre-release spec sheet on gear4music was ignored."
+}

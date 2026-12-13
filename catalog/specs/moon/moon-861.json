@@ -1,0 +1,119 @@
+{
+  "id": "moon-861",
+  "name": "861",
+  "category": "power_amp",
+  "manufacturer": "Moon (Simaudio)",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 25000,
+          "inputSensitivityVrms": 1.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 1.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 360
+            },
+            {
+              "ohm": 4,
+              "watts": 650
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": 31.4,
+          "inputSensitivityVrms": 1.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements: single-ended input impedance measured 25k ohms at 20 Hz and 1 kHz, 15k at 20 kHz (rated 47 kΩ single figure – https://simaudio.com/en/product/861-power-amplifier/; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/861-power-amplifier/: 'Input Sensitivity 1.4 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications '1.4 V at full rated output' same). Check: √(300×8) = 49.0 V ÷ 10^(31/20) = 1.38 V – consistent with rated 31 dB; with measured 31.4 dB gain the sensitivity to rated 300 W is 1.32 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements: balanced input impedance measured 47k ohms in bass and midrange, 38k at the top of the audioband; rated 47 kΩ (https://simaudio.com/en/product/861-power-amplifier/; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/861-power-amplifier/: 'Input Sensitivity 1.4 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications '1.4 V at full rated output' same). Check: √(300×8) = 49.0 V ÷ 10^(31/20) = 1.38 V – consistent with rated 31 dB; with measured 31.4 dB gain the sensitivity to rated 300 W is 1.32 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements: max power at 1% THD+N, both channels driven, stereo: 360 W (25.56 dBW) into 8 Ω at 1 kHz, 650 W (25 dBW) into 4 Ω. Rated 300 W/8 Ω, 600 W/4 Ω (https://simaudio.com/en/product/861-power-amplifier/; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications). 2 Ω (1020 W one channel driven) not stored – Moon rates no 2 Ω load",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://simaudio.com/en/product/861-power-amplifier//https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf/https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications: 4 Ω is the lowest rated stereo load (no 2 Ω rating, no minimum-load statement)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements: output impedance measured 0.008 Ω at 20 Hz and 1 kHz, 0.03 Ω at 20 kHz (stereo; mono double). Rated DF 900 (https://simaudio.com/en/product/861-power-amplifier/; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications) → 8/900 = 0.0089 Ω – agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements: voltage gain measured 31.4 dB at 1 kHz into 8 Ω (stereo; mono +6 dB); https://hifinews.com/node/135280: transconductance stage '+31.4dB gain'. Rated 31 dB (https://simaudio.com/en/product/861-power-amplifier/; https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://simaudio.com/en/product/861-power-amplifier/: 'Input Sensitivity 1.4 V' (https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf; https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications '1.4 V at full rated output' same). Check: √(300×8) = 49.0 V ÷ 10^(31/20) = 1.38 V – consistent with rated 31 dB; with measured 31.4 dB gain the sensitivity to rated 300 W is 1.32 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-measurements",
+    "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier-specifications",
+    "https://www.stereophile.com/content/moon-861-stereomono-power-amplifier",
+    "https://simaudio.com/en/product/861-power-amplifier/",
+    "https://simaudio.com/wp-content/uploads/2023/05/20251020-User-Manual-861-_En.pdf",
+    "https://hifinews.com/node/135279",
+    "https://hifinews.com/node/135280"
+  ],
+  "notes": "North Collection stereo power amp (MDCA, dual mono), switchable stereo / bridged mono. Ports per manual + Stereophile spec sidebar: inputs.0 RCA, inputs.1 XLR (BAL./UNBAL. switch), outputs.0 speaker binding posts (one pair per channel, spade lugs). 12 V trigger, RJ-45/MOONLink, AC/DC coupling switch not modelled. Bench (Stereophile, serial 311A22426220) kept over rated: 360 W/8 Ω, 650 W/4 Ω at 1% THD+N (rated 300/600 W); 1020 W/2 Ω one channel (not stored, no 2 Ω rating); mono 1150 W/8 Ω (rated 800 W/8 Ω, 1400 W/4 Ω; not modelled); gain 31.4 dB (rated 31); Zin RCA 25 kΩ / XLR 47 kΩ (rated 47 kΩ); Zout 0.008 Ω (DF 900 → 0.0089 Ω); S/N 96.6 dB A-wtd re 1 W; THD+N 0.0008% at 50 W/8 Ω. Rated THD+N 0.002% @1 W, S/N 119 dB. Manual says THD 0.001% @200 W and IMD 0.006% vs web page 0.001% @300 W / 0.002% – minor discrepancy. HFN lab report (hifinews.com/node/135282) could not be fetched (site client error) – checker may add HFN power/Zout figures."
+}
