@@ -65,7 +65,7 @@
           ],
           "ratedMinImpedanceOhm": 2,
           "outputImpedanceOhm": 0.044,
-          "gainDb": 23.5,
+          "gainDb": 24.1,
           "inputSensitivityVrms": 4.3
         }
       },
@@ -157,9 +157,9 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "https://henleyaudio.co.uk/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_Product Info Sheet.pdf: 'Gain: 16x (23.5dB)'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_User Guide.pdf same (note 16× = 24.1 dB; 69 V/4.3 V = 16.0×)",
-      "confidence": "rated",
-      "status": "verify"
+      "source": "derived: rated 600 W/8 Ω → √(600×8) = 69.3 Vrms (maker also rates 69 Vrms) ÷ rated 4.3 Vrms for full output = 16.1× → 20·log10 = 24.1 dB; agrees with maker 'Gain: 16x' (=24.1 dB); maker's '(23.5dB)' in the same line is inconsistent with both (https://henleyaudio.co.uk/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_Product Info Sheet.pdf)",
+      "confidence": "derived",
+      "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
       "source": "https://henleyaudio.co.uk/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_Product Info Sheet.pdf: 'Input sensitivity 4.3V RMS for full output'; https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_User Guide.pdf same",
@@ -194,5 +194,5 @@
     "https://henleyaudio.co.uk/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_Product Info Sheet.pdf",
     "https://henleyaudio.co.uk/wwwroot/Media/downloads/products/MFINNUVISTAPAM/MFINNUVISTAPAM_User Guide.pdf"
   ],
-  "notes": "Mono block (bridged, balanced, discrete; 'Channel separation N/A (mono)' per user guide); record is per unit – a stereo system needs two. Price basis (each/pair) still unconfirmed. Ports (info sheet + user guide): inputs.0–1 RCA, inputs.2–3 XLR ('4 fully independent inputs'); outputs.0 speaker (2 pairs of 4 mm binding posts, bridged – neither terminal grounded; one port), outputs.1 RCA and outputs.2 XLR loop-through outputs – no Zout/level published (null). Trigger, PSU links not modelled. Rated only (Henley info sheet + user guide): >600 W/8 Ω, 1000 W/4 Ω, 1500 W peaks into 2 Ω, 69 Vrms (√(600×8)=69.3 V, consistent), 150 A p-p, DF 180, gain '16x (23.5dB)' (16× is 24.1 dB; 69 V / 4.3 V = 16.0×), Zin 100 kΩ, 4.3 Vrms for full output, S/N >108 dB A, THD+N <0.003%, FR +0/−1 dB 5 Hz–50 kHz, 5+5 output pairs. No bench measurement found (HFN lab reviewed PRE/PAS only). MF product page not reachable/has no data; Henley product page fetch blocked. FOR THE CHECKER: (1) gain stored as the maker's 23.5 dB (dB figure vs 16× disagree by 0.6 dB); (2) 2 Ω min from a peak rating; (3) XLR Zin assumed equal to the single 100 kΩ figure."
+  "notes": "Mono block (bridged, balanced, discrete; 'Channel separation N/A (mono)' per user guide); record is per unit – a stereo system needs two. Price basis (each/pair) still unconfirmed. Ports (info sheet + user guide): inputs.0–1 RCA, inputs.2–3 XLR ('4 fully independent inputs'); outputs.0 speaker (2 pairs of 4 mm binding posts, bridged – neither terminal grounded; one port), outputs.1 RCA and outputs.2 XLR loop-through outputs – no Zout/level published (null). Trigger, PSU links not modelled. Rated only (Henley info sheet + user guide): >600 W/8 Ω, 1000 W/4 Ω, 1500 W peaks into 2 Ω, 69 Vrms (√(600×8)=69.3 V, consistent), 150 A p-p, DF 180, gain '16x (23.5dB)' (16× is 24.1 dB; 69 V / 4.3 V = 16.0×), Zin 100 kΩ, 4.3 Vrms for full output, S/N >108 dB A, THD+N <0.003%, FR +0/−1 dB 5 Hz–50 kHz, 5+5 output pairs. No bench measurement found (HFN lab reviewed PRE/PAS only). MF product page not reachable/has no data; Henley product page fetch blocked. FOR THE CHECKER: (1) gain stored as the maker's 23.5 dB (dB figure vs 16× disagree by 0.6 dB); (2) 2 Ω min from a peak rating; (3) XLR Zin assumed equal to the single 100 kΩ figure. | CHECK 2026-12-13: outputs.0.gainDb 23.5→24.1 dB (derived from rated 69.3 V at 600 W/8 Ω ÷ 4.3 V sensitivity = 16.1×, matching the maker's '16x'; the '(23.5dB)' label is the outlier, probably copied from the PAS whose HFN-measured gain is 23.5 dB). All other values re-confirmed on Henley info sheet. Price basis settled: What Hi-Fi launch news gives £20,499 / $23,930.50 / €22,000 'each' (https://whathifi.com/news/musical-fidelity-revitalises-nu-vista-range-with-high-end-hi-fi-separates). 2 Ω min load is from the '1500W peaks into 2 ohms' rating (not stored as powerW) – no bench data, kept verify."
 }
