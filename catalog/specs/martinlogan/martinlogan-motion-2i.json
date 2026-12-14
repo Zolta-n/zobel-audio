@@ -14,7 +14,7 @@
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
           "sensitivityDb_2_83V_1m": 86,
-          "powerHandlingW": 100
+          "powerHandlingW": 50
         }
       }
     ],
@@ -34,9 +34,9 @@
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "MartinLogan publishes no power handling; top of recommended amp power '20–100 watts' (https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf; https://www.martinlogan.com/en/product/motion-2i '20—100 watts per channel')",
-      "confidence": "estimated_typical",
-      "status": "verify"
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure_motion2i_4i_6i_8i.pdf: Motion 2i spec block (3.5\" poly cone, 86 dB @2.83 V/m, 6 Ω, 20–100 W) 'Maximum Input Power 50 Watts'; manual and product page give only recommended amp power 20–100 W",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -51,5 +51,5 @@
     "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf",
     "https://audioholics.com/tower-speaker-reviews/ml-motion-2017"
   ],
-  "notes": "Compact 2-way bookshelf/LCR (2017): 0.94\"×1\" Folded Motion tweeter (2.8\"×1.25\" diaphragm), 3.5\" poly-cone woofer, crossover 3,800 Hz. Rated only: 6 Ω, 86 dB at 2.83 V/m, recommended amp 20–100 W. Frequency response 115 Hz–23 kHz ±3 dB (manual) vs 110 Hz–23 kHz (product page). No bench measurement found (Audioholics 2017 article is a preview with no data). FOR THE CHECKER: (1) min impedance unpublished → null; (2) power handling 100 W = top of amp range, verify; (3) model is 2017 vintage, possibly run-out stock (see CSV note)."
+  "notes": "Compact 2-way bookshelf/LCR (2017): 0.94\"×1\" Folded Motion tweeter (2.8\"×1.25\" diaphragm), 3.5\" poly-cone woofer, crossover 3,800 Hz. Rated only: 6 Ω, 86 dB at 2.83 V/m, recommended amp 20–100 W. Frequency response 115 Hz–23 kHz ±3 dB (manual) vs 110 Hz–23 kHz (product page). No bench measurement found (Audioholics 2017 article is a preview with no data). FOR THE CHECKER: (1) min impedance unpublished → null; (2) power handling 100 W = top of amp range, verify; (3) model is 2017 vintage, possibly run-out stock (see CSV note). CHECK 2026-12-15: power handling 100 W (estimated, top of amp range) → 50 W rated (brochure 'Maximum Input Power'); other values reconfirmed."
 }

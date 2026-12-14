@@ -13,8 +13,8 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 90,
-          "powerHandlingW": 150
+          "sensitivityDb_2_83V_1m": 87.5,
+          "powerHandlingW": 75
         }
       }
     ],
@@ -28,15 +28,14 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf: '90 dB @ 2.83 volts/ meter'; https://martinlogan.com/en/product/motion-4i: '90 dB/2.83 volts/meter'; https://audioholics.com/tower-speaker-reviews/ml-motion-2017 same",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "ASR (Klippel NFS) data via https://www.spinorama.org/speakers/MartinLogan%20Motion%204i/ASR/index_asr.html: 'Measured: 87.5 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)'; ASR review thread https://www.audiosciencereview.com/forum/index.php?threads/martinlogan-motion-4i-review-bookshelf-speaker.18805/ unreachable at check (fetch provenance block); spinorama sensitivity accepted as measured as for checked martinlogan-motion-xt-b100. Rated 90 dB @ 2.83 volts/meter (https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf, https://martinlogan.com/en/product/motion-4i, https://www.martinlogan.com/pdf/brochures/brochure_motion2i_4i_6i_8i.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.powerHandlingW": {
-      "source": "MartinLogan publishes no power handling; top of recommended amp power '20–150 watts' (https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf; https://martinlogan.com/en/product/motion-4i '20—150 watts per channel')",
-      "confidence": "estimated_typical",
-      "status": "verify"
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure_motion2i_4i_6i_8i.pdf: Motion 4i spec block (4\" paper cone, 90 dB, 4 Ω, 20–150 W, 2,900 Hz) 'Maximum Input Power 75 Watts'; manual and product page give only recommended amp power 20–150 W",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -49,7 +48,9 @@
   "sources": [
     "https://martinlogan.com/en/product/motion-4i",
     "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf",
-    "https://audioholics.com/tower-speaker-reviews/ml-motion-2017"
+    "https://audioholics.com/tower-speaker-reviews/ml-motion-2017",
+    "https://www.martinlogan.com/pdf/brochures/brochure_motion2i_4i_6i_8i.pdf",
+    "https://www.spinorama.org/speakers/MartinLogan%20Motion%204i/ASR/index_asr.html"
   ],
-  "notes": "Compact 2-way bookshelf/LCR (2017): 1\"×1.4\" Folded Motion tweeter (5.25\"×1.75\" diaphragm), 4\" paper-cone woofer, crossover 2,900 Hz, 70 Hz–23 kHz ±3 dB. Rated only: 4 Ω, 90 dB at 2.83 V/m, recommended amp 20–150 W. No bench measurement found (Audioholics preview has no data; Residential Systems review not checked for measurements). Do NOT transfer old Motion 4 (non-i) data. FOR THE CHECKER: (1) min impedance unpublished → null; (2) power handling 150 W = top of amp range, verify; (3) 90 dB from a 4\" woofer at 4 Ω is high – rating unverified; (4) 2017 model, possibly run-out stock."
+  "notes": "Compact 2-way bookshelf/LCR (2017): 1\"×1.4\" Folded Motion tweeter (5.25\"×1.75\" diaphragm), 4\" paper-cone woofer, crossover 2,900 Hz, 70 Hz–23 kHz ±3 dB. MEASURED: ASR Klippel NFS (via spinorama.org) 87.5 dB at 2.83 V/1 m (300 Hz–3 kHz mean) – rated 90 dB at 2.83 V/m is 2.5 dB optimistic. Rated: 4 Ω, recommended amp 20–150 W, maximum input power 75 W (Motion 2i/4i/6i/8i brochure). Min impedance unpublished → null (ASR thread not reachable at check). Do NOT transfer old Motion 4 (non-i) data. 2017 model, possibly run-out stock. Check 2026-12-15: sensitivity 90 rated → 87.5 measured (ASR/spinorama); power handling 150 estimated_typical/verify → 75 W rated (brochure 'Maximum Input Power')."
 }

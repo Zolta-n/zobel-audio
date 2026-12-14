@@ -150,9 +150,10 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: analogue input '1 x RCA, 9.5kΩ impedance'",
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: analogue input '1 x RCA, 9.5kΩ impedance'; MK2 design brief (https://audiomonkey.ro/cdn/shop/files/I15-Prisma-MK2-Design-Brief-17112021.pdf) 'Input Impedance: RCA 9.5 kΩ' and '1 pair RCA (L & R)' + '1 3.5mm stereo jack' same (check 2026-12-15)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
       "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same) → 21.91 / 10^(42.5/20) = 0.164 V",
@@ -253,7 +254,7 @@
       "status": "filled"
     },
     "inputs.6.maxSampleRateKhz": {
-      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: USB-B 'up to 384kHz/32 bit'; https://www.primare.net/products/i15-prisma/ 'PCM up to 384 kHz' same",
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: USB-B 'up to 384kHz/32 bit'; https://www.primare.net/products/i15-prisma/ 'PCM up to 384 kHz' same. Note: MK2 design brief (https://audiomonkey.ro/cdn/shop/files/I15-Prisma-MK2-Design-Brief-17112021.pdf, Nov 2021) gives 'USB-B: up to 384 kHz/24 bit; DSD 5.6/128' – current user guide/product page (32 bit, DSD256) kept",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -343,7 +344,8 @@
     "https://www.hifireport.com/primare-i15-prisma-mk2-review/",
     "https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma",
     "https://www.hifinews.com/content/primare-i15-prisma-networked-amplifier-lab-report",
-    "https://www.soundandvision.com/content/primare-prisma-i15-integrated-amplifierdac-review"
+    "https://www.soundandvision.com/content/primare-prisma-i15-integrated-amplifierdac-review",
+    "https://audiomonkey.ro/cdn/shop/files/I15-Prisma-MK2-Design-Brief-17112021.pdf"
   ],
-  "notes": "Compact class-D streaming integrated (Hypex UcD102 'special version', ESS ES9028Q2M DAC, Prisma network). Ports (primare.net MK2 user guide): inputs.0 RCA line, inputs.1 3.5 mm stereo jack line (Lydspecialisten: analogue/digital combo jack), inputs.2 coax, inputs.3–5 Toslink, inputs.6 USB-B; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 coax digital out. No headphone output, no phono stage, no fixed line out. Not modelled: USB-A (192/24, DSD128), Ethernet/Wi-Fi, AirPlay 2, Chromecast, Spotify Connect, Bluetooth, IR/trigger/RS232. Rated: 2×60/100 W 8/4 Ω; gain pre 16.5 dB, speaker 42.5 dB; Zin RCA 9.5 kΩ, jack 15 kΩ; pre-out Zout 150 Ω; THD+N <0.05 % 20 Hz–20 kHz 10 W/8 Ω; S/N >90 dB digital / >80 dB analogue; FR 20 Hz–20 kHz −0.5 dB. Line sensitivity derived from rated power + rated gain (0.164 V). Sibling bench (original I15 Prisma, Hi-Fi News): 72/140 W 8/4 Ω, dynamic 72/140/255/161 W 8/4/2/1 Ω, Zout 0.058–0.066 Ω, A-wtd S/N 89.3 dB dig / 87.2 dB analogue, jitter 175/160 ps; only Zout applied (verify). FOR THE CHECKER: (1) analogue inputs '2 x RCA' on primare.net product page vs '1 x RCA + 1 x 3.5 mm jack' in the MK2 user guide and dealer copy – user guide followed; (2) RCA Zin 9.5 kΩ unusual (jack 15 kΩ) – verify; (3) Zout is the original I15 Prisma measurement; (4) DAC chip DNR 129 dB/THD+N −120 dB quoted by Primare are ES9028Q2M chip figures, not stored; (5) pre-out max level and coax-out rate unpublished; (6) speaker gain 42.5 dB slightly above validator typical range – maker figure."
+  "notes": "Compact class-D streaming integrated (Hypex UcD102 'special version', ESS ES9028Q2M DAC, Prisma network). Ports (primare.net MK2 user guide): inputs.0 RCA line, inputs.1 3.5 mm stereo jack line (Lydspecialisten: analogue/digital combo jack), inputs.2 coax, inputs.3–5 Toslink, inputs.6 USB-B; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 coax digital out. No headphone output, no phono stage, no fixed line out. Not modelled: USB-A (192/24, DSD128), Ethernet/Wi-Fi, AirPlay 2, Chromecast, Spotify Connect, Bluetooth, IR/trigger/RS232. Rated: 2×60/100 W 8/4 Ω; gain pre 16.5 dB, speaker 42.5 dB; Zin RCA 9.5 kΩ, jack 15 kΩ; pre-out Zout 150 Ω; THD+N <0.05 % 20 Hz–20 kHz 10 W/8 Ω; S/N >90 dB digital / >80 dB analogue; FR 20 Hz–20 kHz −0.5 dB. Line sensitivity derived from rated power + rated gain (0.164 V). Sibling bench (original I15 Prisma, Hi-Fi News): 72/140 W 8/4 Ω, dynamic 72/140/255/161 W 8/4/2/1 Ω, Zout 0.058–0.066 Ω, A-wtd S/N 89.3 dB dig / 87.2 dB analogue, jitter 175/160 ps; only Zout applied (verify). FOR THE CHECKER: (1) analogue inputs '2 x RCA' on primare.net product page vs '1 x RCA + 1 x 3.5 mm jack' in the MK2 user guide and dealer copy – user guide followed; (2) RCA Zin 9.5 kΩ unusual (jack 15 kΩ) – verify; (3) Zout is the original I15 Prisma measurement; (4) DAC chip DNR 129 dB/THD+N −120 dB quoted by Primare are ES9028Q2M chip figures, not stored; (5) pre-out max level and coax-out rate unpublished; (6) speaker gain 42.5 dB slightly above validator typical range – maker figure. CHECK 2026-12-15: all rated values re-confirmed against MK2 user guide, design brief, hifireport; analogue inputs = 1 RCA + 1 3.5 mm jack (user guide, design brief, hifireport; product page '2 x stereo analog pair' counts the jack); RCA Zin 9.5 kΩ in user guide + design brief → verify cleared; design brief USB-B 384/24 DSD128 vs user guide 384/32 DSD256 (user guide kept); Zout still sibling HFN I15 Prisma value (verify kept)."
 }
