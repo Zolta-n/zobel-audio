@@ -1,0 +1,58 @@
+{
+  "id": "martinlogan-neolith",
+  "name": "Neolith",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 1300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/pdf/brochures/spec-sheet-neolith.pdf 'Nominal: 4 ohms, 0.43 ohms @ 20 kHz'; https://martinlogan.com/en/product/neolith (same); Audioholics review https://www.audioholics.com/tower-speaker-reviews/martinlogan-neolith-loudspeaker-review (quotes same maker spec)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Rated 0.43 Ω @ 20 kHz: https://www.martinlogan.com/pdf/brochures/spec-sheet-neolith.pdf 'Nominal: 4 ohms, 0.43 ohms @ 20 kHz'; https://martinlogan.com/en/product/neolith (same). NOT stored: below validator hard floor 0.5 Ω – left null pending owner decision (see notes)",
+      "confidence": "rated",
+      "status": "needs_review",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.martinlogan.com/pdf/brochures/spec-sheet-neolith.pdf '90 dB/2.83 volts/meter'; https://martinlogan.com/en/product/neolith '90 dB/2.83 volts/meter'; Audioholics review quotes the same; Stereophile CES 2015 report https://stereophile.com/content/martinlogan%E2%80%99s-neolith: jumper 'set for moderate voltage sensitivity at 90dB/2.83 Volts/meter'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '20—1300 watts per channel' (https://martinlogan.com/en/product/neolith) / '50–1,300 watts per channel at 4 Ohms' (https://www.martinlogan.com/pdf/brochures/spec-sheet-neolith.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://www.martinlogan.com/pdf/brochures/spec-sheet-neolith.pdf",
+    "https://martinlogan.com/en/product/neolith",
+    "https://www.audioholics.com/tower-speaker-reviews/martinlogan-neolith-loudspeaker-review",
+    "https://stereophile.com/content/martinlogan%E2%80%99s-neolith"
+  ],
+  "notes": "Masterpiece flagship, fully passive hybrid ESL: 48 x 22 in CLS XStat panel, passive 15 in + 12 in woofers, crossovers 60 Hz and 250–400 Hz, 23 Hz–22 kHz ±3 dB, 175 kg each (spec sheet). Rear bass control (0/−4/−8 dB) and distance control (≤3/4/≥5 m). All values rated – no bench measurement of the Neolith found (Stereophile only a CES 2015 show report; Audioholics review has no lab data; a Hi-Fi News review exists per owners' forum but no lab report could be located online). MINIMUM IMPEDANCE: MartinLogan rates 0.43 Ω @ 20 kHz (spec sheet + product page + Audioholics agree). This is below the validator's hard range floor (0.5 Ω), so the field is left null and listed in missing_fields to keep the record valid; the rated value and source are kept in field_meta (status needs_review). Owner decision needed: widen the validator floor for ESLs, or accept null. Stereophile's CES note implies the sensitivity is jumper-selectable ('moderate' = 90 dB setting) – the spec sheet lists only 90 dB; other settings unpublished. Power handling 1300 W is the top of the recommended amp range (estimated_typical) – exceeds the validator's soft range. Recommended range differs: product page 20–1300 W, spec sheet 50–1,300 W at 4 Ω."
+}

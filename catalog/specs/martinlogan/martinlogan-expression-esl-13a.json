@@ -1,0 +1,55 @@
+{
+  "id": "martinlogan-expression-esl-13a",
+  "name": "Expression ESL 13A",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 0.7,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 600
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure-expression-esl-13a.pdf 'Nominal: 4 ohms, 0.7 ohms @ 20 kHz'; https://martinlogan.com/en/product/expression-esl-13a '4 Ohms, 0.7 at 20kHz Compatible with 4, 6, or 8 Ohm rated amplifiers'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure-expression-esl-13a.pdf '0.7 ohms @ 20 kHz'; https://martinlogan.com/en/product/expression-esl-13a '0.7 at 20kHz' (no bench measurement of this model found)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure-expression-esl-13a.pdf '91 dB / 2.83 volts / meter'; https://martinlogan.com/en/product/expression-esl-13a '91 dB/2.83 volts/meter'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '20—600 watts per channel' (https://martinlogan.com/en/product/expression-esl-13a) / '50–600 Watts per channel at 4 ohms' (https://www.martinlogan.com/pdf/brochures/brochure-expression-esl-13a.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.martinlogan.com/pdf/brochures/brochure-expression-esl-13a.pdf",
+    "https://martinlogan.com/en/product/expression-esl-13a",
+    "https://www.avnirvana.com/threads/martinlogan-expression-13a-electrostatic-speaker-review-with-arc.388"
+  ],
+  "notes": "Hybrid ESL with POWERED woofers: XStat CLS panel driven by the external amp; 2x 10 in aluminium-cone woofers each on an internal 300 W Class-D amp (2 x 300 W/ch into 4 Ω, 2 x 600 W peak; ARC room correction), crossover 300 Hz, 24 Hz–23 kHz ±3 dB, 46.8 kg (brochure). Modelled as a passive speaker: the speaker_load is the amp-facing load (panel + passive crossover). All values rated – no bench impedance/sensitivity measurement of the 13A found (AV NIRVANA review shows frequency response only; Stereophile measured the 15A, not the 13A). Impedance falls to 0.7 Ω at 20 kHz. Recommended amp range: product page 20–600 W, brochure 50–600 W at 4 Ω. Note: the sister 15A rated 92 dB but Stereophile estimated only ~87 dB – the 13A's 91 dB rating may be similarly optimistic (not measured, so not applied)."
+}

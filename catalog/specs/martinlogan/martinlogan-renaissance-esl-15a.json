@@ -1,0 +1,55 @@
+{
+  "id": "martinlogan-renaissance-esl-15a",
+  "name": "Renaissance ESL 15A",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 0.52,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 700
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/pdf/brochures/brochure-renaissance-esl-15a.pdf 'Nominal: 4 ohms, 0.5 ohms @ 20 kHz'; Stereophile measurements https://stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-measurements: specified nominal 4 Ω 'appear correct' (checked against 0.1% 10 Ω reference)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Stereophile measurements https://stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-measurements: using a 0.1%-tolerance 10 Ω reference, the specified minimum magnitude of 0.52 Ω at 20 kHz appears correct (impedance graphs not published). Rated: 0.5 Ω @ 20 kHz (brochure https://www.martinlogan.com/pdf/brochures/brochure-renaissance-esl-15a.pdf; https://hometheaterhifi.com/?p=121220), 0.52 Ω (Stereophile spec sidebar https://www.stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Stereophile measurements https://stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-measurements: absolute sensitivity not measurable (uncalibrated mic chain); comparison with LS3/5a reference at same distance/voltage via C-weighted SPL app read 4.5 dB higher, 'suggests' about 87 dB/2.83 V/m vs specified 92 dB. APPROXIMATE – see notes. Rated: 92 dB/2.83 volts/meter (brochure)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '50–700 Watts per channel at 4 ohms' (https://www.martinlogan.com/pdf/brochures/brochure-renaissance-esl-15a.pdf) / '20 – 700 watts per channel' (https://hometheaterhifi.com/?p=121220, Stereophile spec sidebar)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-measurements",
+    "https://www.stereophile.com/content/martinlogan-masterpiece-renaissance-esl-15a-loudspeaker-specifications",
+    "https://www.martinlogan.com/pdf/brochures/brochure-renaissance-esl-15a.pdf",
+    "https://hometheaterhifi.com/?p=121220"
+  ],
+  "notes": "Hybrid ESL with POWERED woofers: 46 in XStat CLS panel driven by the external amp; 2x 12 in aluminium-cone woofers each on an internal 500 W Class-D amp (2 x 500 W/ch into 4 Ω, 2 x 1,000 W peak; ARC room correction), crossover 300 Hz, 22 Hz–21 kHz ±3 dB, 63.5 kg (brochure). Modelled as a passive speaker: the speaker_load is the amp-facing load (panel + passive crossover); woofers need mains power, not amp power. Rated: 4 Ω, 0.5 Ω @ 20 kHz, 92 dB/2.83 V/m, 50–700 W at 4 Ω (product/review copies say 20–700 W). Stereophile (measured in reviewer's room) confirmed 4 Ω nominal and 0.52 Ω @ 20 kHz minimum against a precision reference – stored 0.52 measured. SENSITIVITY: Stereophile could only estimate ~87 dB/2.83 V/m (relative to LS3/5a, C-weighted phone app), 5 dB below the rated 92 dB; per the keep-measured rule 87 is stored but marked verify because the method is approximate – checker/owner to decide between 87 (measured, approximate) and 92 (rated). Lower value is the conservative choice for amp-power maths."
+}

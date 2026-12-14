@@ -1,0 +1,56 @@
+{
+  "id": "martinlogan-motion-foundation-f2",
+  "name": "Motion Foundation F2",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/en/product/motion-foundation-f2: Impedance '4 ohms'; https://www.audioadvisor.com/content/pdf/ML_Foundation_Series_Owners_Manual.pdf (Foundation Series owner's manual, Rev. #000 ©2023) and https://martinlogan.com/uploads/documents/brochures/ML-Foundation-Series-Brochure-REV3.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audioadvisor.com/content/pdf/ML_Foundation_Series_Owners_Manual.pdf and https://martinlogan.com/uploads/documents/brochures/ML-Foundation-Series-Brochure-REV3.pdf: 'Sensitivity (2.83 volts/meter)' 92 dB; https://www.martinlogan.com/en/product/motion-foundation-f2 and https://www.martinlogan.com/uploads/documents/others/ML-Foundation-F2-Spec-Sheet.pdf give '92 dB' without reference",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '15 - 200 watts' (https://www.martinlogan.com/en/product/motion-foundation-f2; https://www.martinlogan.com/uploads/documents/others/ML-Foundation-F2-Spec-Sheet.pdf; https://www.audioadvisor.com/content/pdf/ML_Foundation_Series_Owners_Manual.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.martinlogan.com/en/product/motion-foundation-f2",
+    "https://www.martinlogan.com/uploads/documents/others/ML-Foundation-F2-Spec-Sheet.pdf",
+    "https://www.audioadvisor.com/content/pdf/ML_Foundation_Series_Owners_Manual.pdf",
+    "https://martinlogan.com/uploads/documents/brochures/ML-Foundation-Series-Brochure-REV3.pdf"
+  ],
+  "notes": "3-way floorstander: Gen2 Folded Motion Tweeter S, 5.5\" aluminium-cone midrange, 3× 6.5\" (16.5 cm) aluminium-cone woofers, crossover 330/3,600 Hz, 36 Hz–23 kHz ±3 dB. Rated only: 4 Ω, 92 dB at 2.83 V/m (reference in owner's manual and brochure), recommended amp 15–200 W. No bench measurement found. The F2 spec-sheet PDF was not opened (product page, manual and brochure agree). FOR THE CHECKER: (1) minimum impedance not published → null; (2) same 92 dB rating as the smaller F1 – unverified by any measurement; (3) power handling 200 W = top of recommended amp range, verify."
+}
