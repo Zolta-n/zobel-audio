@@ -1,5 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import { isSupabaseConfigured } from "@/lib/env";
+import { fetchAllRows } from "@/lib/fetchAllRows";
 
 /**
  * Cookie-free read of the publicly visible catalogue.
@@ -27,16 +28,18 @@ export async function getPublicCatalogEntries(): Promise<PublicCatalogEntry[]> {
       process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     );
 
-    const { data, error } = await supabase
-      .from("components")
-      .select("id, updated_at")
-      .neq("active", false)
-      .or("created_by.is.null,verified.is.true")
-      .order("id");
+    // Paged: the catalogue is past PostgREST's 1000-row response cap.
+    const data = await fetchAllRows<{ id: string; updated_at: string | null }>((from, to) =>
+      supabase
+        .from("components")
+        .select("id, updated_at")
+        .neq("active", false)
+        .or("created_by.is.null,verified.is.true")
+        .order("id")
+        .range(from, to),
+    );
 
-    if (error) throw error;
-
-    return (data ?? []).map((row) => ({
+    return data.map((row) => ({
       id: row.id as string,
       updatedAt: row.updated_at ? new Date(row.updated_at as string) : null,
     }));
