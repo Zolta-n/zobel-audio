@@ -1,0 +1,105 @@
+# Nightly sync of the agents' verified catalog into production Supabase.
+#
+# Takes the latest catalog/spec-collection branch, validates it, builds the SQL
+# with scripts/catalog-to-sql.mjs and applies it in one transaction:
+#   - only `checked` rows are imported (--only-checked)
+#   - old components still used by saved chains/favorites are kept (--keep-used)
+#   - aborts without changing anything if more than MAX_DELETE components
+#     would be deleted (--max-delete)
+#   - unchanged rows are not rewritten, so a run with no new data is a no-op
+#
+# Needs the repository secret SUPABASE_DB_URL (Supabase → Connect → Session
+# pooler URI, with the database password filled in).
+# Manual run: Actions → "Catalog sync" → Run workflow (tick "dry run" to test).
+
+name: Catalog sync
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # daily 02:30 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: apply in a transaction, report, then roll back"
+        type: boolean
+        default: false
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  MAX_DELETE: "5"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out app (import script)
+        uses: actions/checkout@v4
+        with:
+          path: app
+
+      - name: Check out catalog
+        uses: actions/checkout@v4
+        with:
+          ref: catalog/spec-collection
+          path: catalog-src
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate catalog
+        run: node catalog/validate.mjs > validate.log 2>&1 || { tail -50 validate.log; exit 1; }
+        working-directory: catalog-src
+
+      - name: Build SQL
+        run: |
+          node app/scripts/catalog-to-sql.mjs --only-checked --keep-used --max-delete=$MAX_DELETE \
+            catalog-src/catalog catalog-import.sql
+          echo "Catalog commit: $(git -C catalog-src rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Apply to Supabase
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::error::Repository secret SUPABASE_DB_URL is not set"; exit 1
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            sed -i 's/^commit;$/rollback;/' catalog-import.sql
+            echo "**Dry run** – rolled back, nothing changed." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          status=0
+          psql "$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -f catalog-import.sql > psql.log 2>&1 || status=$?
+          # The first INSERT loads the temp table (every row); the last one is
+          # the upsert, i.e. how many components were added or changed.
+          grep -E 'NOTICE|ERROR|^DELETE|^INSERT|ROLLBACK|COMMIT' psql.log | tail -6 || true
+          {
+            echo '```'
+            grep -E 'NOTICE|ERROR|^DELETE|^INSERT|ROLLBACK|COMMIT' psql.log | tail -6 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $status
+
+      - name: Report result
+        if: always()
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          [ -n "$SUPABASE_DB_URL" ] || exit 0
+          psql "$SUPABASE_DB_URL" -X -A -t -c "select 'components: ' || count(*) || ' (verified ' || count(*) filter (where verified) || ')' from public.components where active is not false;" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep generated SQL
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-import-sql
+          path: catalog-import.sql
+          retention-days: 14
