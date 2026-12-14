@@ -1,0 +1,429 @@
+{
+  "id": "audiolab-omnia",
+  "name": "Omnia",
+  "category": "integrated",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.72
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 39
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 75
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 37.0,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114,
+      "thdPlusNPct": 0.0006,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Input Impedance 10K (Line)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf line input impedance 10K; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Line: 10 Kilohms' (AUX1 RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated stage gains '+8dB' preamp line + '+29dB' power amp = 37 dB (https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf); rated '2 x 50W (8ohm, THD < 1%)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf) → √(50×8) = 20.0 Vrms; 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '720 mV') equals the power-amp section figure (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; sibling 6000A Play (same 50 W / +8 / +29 dB architecture) measured 300 mV by Hi-Fi World (see audiolab-6000a-play.json) (AUX1)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Input Impedance 10K (Line)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf line input impedance 10K; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Line: 10 Kilohms' (AUX2 RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated stage gains '+8dB' preamp line + '+29dB' power amp = 37 dB (https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf); rated '2 x 50W (8ohm, THD < 1%)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf) → √(50×8) = 20.0 Vrms; 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '720 mV') equals the power-amp section figure (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; sibling 6000A Play (same 50 W / +8 / +29 dB architecture) measured 300 mV by Hi-Fi World (see audiolab-6000a-play.json) (AUX2)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Input Impedance 10K (Line)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf line input impedance 10K; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Line: 10 Kilohms' (AUX3 RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated stage gains '+8dB' preamp line + '+29dB' power amp = 37 dB (https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf); rated '2 x 50W (8ohm, THD < 1%)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf) → √(50×8) = 20.0 Vrms; 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '720 mV') equals the power-amp section figure (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; sibling 6000A Play (same 50 W / +8 / +29 dB architecture) measured 300 mV by Hi-Fi World (see audiolab-6000a-play.json) (AUX3)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: '720mV' in the power amplifier block; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf power amp 'Gain +29dB', 'Input sensitivity 720mV'; consistent: 0.72 V × 10^(29/20) = 20.3 V ≈ √(50×8) = 20 V (Power-IN RCA)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: '3.1mV (Phone MM, Volume = 0dB)', '47K // 100pF (Phono MM)' – MM only; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '1x Stereo RCA (Phono MM) with Ground Screw'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: '47K // 100pF (Phono MM)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Phono (MM): 47 Kilohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: '47K // 100pF (Phono MM)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: rated preamp gain '+47dB (Phono MM)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf) is phono-input-to-pre-out (3.1 mV × 10^(47/20) = 0.69 V ≈ the 720 mV power-amp sensitivity, matching rated '3.1mV (Phone MM, Volume = 0dB)'); phono stage alone = 47 − 8 dB line gain = 39 dB (phono → line level). Same convention as audiolab-6000a-mkii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.5.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: S/PDIF COAX1 PCM; DSD listed for PC USB only ('PC USB: 44.1kHz - 768kHz (PCM) / DSD64 … DSD512')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Optical / Coaxial: 44.1kHz ---192kHz'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf optical and coaxial 44.1–192kHz; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Optical and coaxial: 44.1 to 192 kHz' (COAX1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: bit depth not published for S/PDIF; 24-bit is the S/PDIF (IEC 60958) word-length limit at the rated 192 kHz – same convention as audiolab-7000a / 6000a-mkii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.6.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: S/PDIF COAX2 PCM; DSD listed for PC USB only ('PC USB: 44.1kHz - 768kHz (PCM) / DSD64 … DSD512')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Optical / Coaxial: 44.1kHz ---192kHz'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf optical and coaxial 44.1–192kHz; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Optical and coaxial: 44.1 to 192 kHz' (COAX2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: bit depth not published for S/PDIF; 24-bit is the S/PDIF (IEC 60958) word-length limit at the rated 192 kHz – same convention as audiolab-7000a / 6000a-mkii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.7.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: S/PDIF OPT1 PCM; DSD listed for PC USB only ('PC USB: 44.1kHz - 768kHz (PCM) / DSD64 … DSD512')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Optical / Coaxial: 44.1kHz ---192kHz'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf optical and coaxial 44.1–192kHz; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Optical and coaxial: 44.1 to 192 kHz' (OPT1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "derived: bit depth not published for S/PDIF; 24-bit is the S/PDIF (IEC 60958) word-length limit at the rated 192 kHz – same convention as audiolab-7000a / 6000a-mkii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.8.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: S/PDIF OPT2 PCM; DSD listed for PC USB only ('PC USB: 44.1kHz - 768kHz (PCM) / DSD64 … DSD512')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Optical / Coaxial: 44.1kHz ---192kHz'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf optical and coaxial 44.1–192kHz; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Optical and coaxial: 44.1 to 192 kHz' (OPT2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "derived: bit depth not published for S/PDIF; 24-bit is the S/PDIF (IEC 60958) word-length limit at the rated 192 kHz – same convention as audiolab-7000a / 6000a-mkii",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "Toslink optical input – inherently galvanically isolated (src/types.ts DigitalIn doc); optical inputs per https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "Toslink optical input – inherently galvanically isolated (src/types.ts DigitalIn doc); optical inputs per https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'PC USB: 44.1kHz - 768kHz (PCM) / DSD64, DSD128, DSD256, DSD512'; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'PC USB: 44.1kHz - 768kHz (PCM)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Up to 768 kHz / 32-Bit (PCM)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html: 'Up to 768 kHz / 32-Bit (PCM)'; https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf 'ES9038Q2M 32-bit DAC' (bit depth per input not stated on the maker sheet)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.dsdMaxRateMhz": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: PC USB 'DSD512' → 22.6 MHz; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'Up to 22.5792 MHz / 1-Bit (DSD)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: '2 x 50W (8ohm, THD < 1%)' and '2 x 75W (4ohm, THD < 1%)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '50 W at 8 Ohms', '75 W at 4 Ohms'; https://m.audiomania.ru/images/content/HFC_490_Audiolab.pdf 'Claimed power output: 2x 50W (8ohm)' / '75W into 4ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated stage gains '+8dB' preamp line + '+29dB' power amp = 37 dB (https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf); rated '2 x 50W (8ohm, THD < 1%)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf) → √(50×8) = 20.0 Vrms; Audiolab's rated '720mV (Line, Volume = 0dB)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '720 mV') equals the power-amp section figure (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; sibling 6000A Play (same 50 W / +8 / +29 dB architecture) measured 300 mV by Hi-Fi World (see audiolab-6000a-play.json) – line input → speaker gain 37 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated stage gains '+8dB' preamp line + '+29dB' power amp = 37 dB (https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf); rated '2 x 50W (8ohm, THD < 1%)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf) → √(50×8) = 20.0 Vrms; 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' (https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html '720 mV') equals the power-amp section figure (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; sibling 6000A Play (same 50 W / +8 / +29 dB architecture) measured 300 mV by Hi-Fi World (see audiolab-6000a-play.json) (line input to full rated power)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Output Impedance 100ohm' (preamp block); https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf preamp output impedance 100 ohms",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'Output Voltage 2.3V max. (Volume = 0dB)'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf max output 2.3V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: headphone 'Output Impedance 10ohm', 'Load Impedance 20-600ohm'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same; https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf: DAC SNR '>114dB (A-weighted)'; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'D/A Output: 114 dB (A-Weighted)' – rated SNR stored as DR per DacSection doc; NOTE https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf places the >114 dB figure in the power-amp block and https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf leaves it unlabelled",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: DAC '< 0.0006% (1kHz @ 0dBFS)' – published as THD, not THD+N (upper bound); https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf: 'ES9038Q2M 32-bit DAC'; https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf ES9038Q2M; https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html 'ESS9038Q2M SABRE32 Reference DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.audiolab.co.uk/cdn/shop/files/AH_Omnia_User_Manual_260519_I36_online.pdf",
+    "https://cdn.shopify.com/s/files/1/0277/0534/4078/files/Omnia_Specificatiesheet.pdf",
+    "https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf",
+    "https://www.bhphotovideo.com/c/product/1686979-REG/audiolab_omnia_s_integrated_amp_with_cd.html",
+    "https://m.audiomania.ru/images/content/HFC_490_Audiolab.pdf"
+  ],
+  "notes": "All-in-one (2021): Class-AB 50/75 W integrated + CD drive (6000CDT-based transport, CD/CD-R/CD-RW) + DTS Play-Fi streamer + ES9038Q2M USB DAC + MM phono + headphone amp. All values RATED/derived – no bench measurement found (no ASR/Stereophile/HFN/SoundStage!/Hi-Fi World/audio.com.pl lab report; Hi-Fi Choice 490, What Hi-Fi, Trusted Reviews, STEREO/AUDIO 2022 via hifi-regler: listening/spec copy only). Ports (manual rear panel; B&H): inputs.0–2 RCA AUX1–3, inputs.3 RCA Power-IN, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 Toslink, inputs.9 USB-B; CD, Ethernet/Wi-Fi (≤192 kHz), USB-A storage (≤48 kHz) and Bluetooth 5.0 aptX/aptX LL not modelled; no XLR. Outputs: speaker (one pair), outputs.1 RCA pre-out, outputs.2 front 6.3 mm headphone; 12 V trigger in/out not modelled. Rated: 50/75 W 8/4 Ω THD<1%, max current 9 A, power-amp +29 dB / 720 mV, THD <0.003% @40 W 8 Ω; preamp +8 dB line / +47 dB MM, MM 3.1 mV, 47 k//100 pF, S/N >110 dB line / >76 dB MM, pre-out 2.3 V / 100 Ω, THD <0.0004%; DAC 2.1 Vrms, THD <0.0006%; HP Zout 10 Ω, 20–600 Ω, THD <0.01% @50 mW. NOT FOUND: damping factor/speaker Zout, Power-IN impedance, headphone max V/current/power. FOR THE CHECKER: (1) line sensitivity/gain stored DERIVED 0.283 V / 37 dB from stage gains (verify) instead of rated 720 mV (= power-amp section figure; same conflict as 6000A Play, where Hi-Fi World measured 300 mV). (2) Phono gain 39 dB derived (47 − 8). (3) SNR assignment differs between sources: manual gives power amp >114 dB, product doc/B&H give DAC >114 dB and power amp >110 dB – 114 stored as DAC (verify). (4) Product doc (https://signals.uk.com/wp-content/uploads/2021/11/Omnia-New-Product-Doc-161121.pdf) paraphrase lists headphone 'Gain +29dB' – unconfirmed, not stored. (5) B&H lists '2x Optical' + '2x Coaxial' digital OUTPUTS, but the manual's rear-panel list has none – treated as a B&H copy error, not modelled. (6) audiolab.co.uk/products/omnia not fetchable (provenance block); manual from audiolab.co.uk CDN used. Devices.csv note says Omnia may be running out (Richer Sounds clearance)."
+}

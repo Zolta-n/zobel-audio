@@ -1,0 +1,54 @@
+{
+  "id": "dynaudio-evoke-30",
+  "name": "Evoke 30",
+  "category": "speaker",
+  "manufacturer": "Dynaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.2,
+          "sensitivityDb_2_83V_1m": 89.2,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dynaudio.com/home-audio/evoke/evoke-20 (Evoke series spec tables, Evoke 30 column): rated impedance 4 Ω; Hifimaailma maker table 'Nimellisimpedanssi 4 Ohm' (https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Evoke/Hifimaailma_2021-04_dynaudio_evoke_series.pdf?hsLang=de)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Evoke/Hifimaailma_2021-04_dynaudio_evoke_series.pdf?hsLang=de (Hifimaailma, measurements 'Aalto-yliopisto ja Mauri Eronen'): 'Minimi-impedanssi 3,2 Ohm @ 214 Hz'. Dynaudio publishes no minimum for Evoke 30",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Evoke/Hifimaailma_2021-04_dynaudio_evoke_series.pdf?hsLang=de: 'Herkkyys (1 m, 2,83 V) 89,2 dB' (measured). Rated 88 dB @ 2.83V/1m (https://dynaudio.com/home-audio/evoke/evoke-20, Evoke 30 column) – measured is 1.2 dB above rated; single bench source",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://dynaudio.com/home-audio/evoke/evoke-20 (Evoke 30 column): IEC long-term power handling 200 W; Hifimaailma maker table 'Suurin suositeltava teho 200 W'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://dynaudio.com/home-audio/evoke/evoke-20",
+    "https://dynaudio.com/home-audio/evoke/evoke-30",
+    "https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Evoke/Hifimaailma_2021-04_dynaudio_evoke_series.pdf?hsLang=de"
+  ],
+  "notes": "2.5-way rear-ported floorstander: 28 mm Cerotar soft dome with Hexis + 2× 14 cm MSP (mid/bass + bass), crossover (1,200)/2,300 Hz 2nd order, 40 Hz–23 kHz ±3 dB, 15.5 kg (Dynaudio series spec table, read from the Evoke 20 page which carries all Evoke tables; the Evoke 30 page itself was not fetched separately). Rated: 4 Ω, 88 dB/2.83 V/1 m, IEC long-term 200 W; no minimum impedance published. Bench (Hifimaailma 2021 Evoke series group test): 89.2 dB/2.83 V/1 m, min 3.2 Ω @ 214 Hz – measured values stored per runbook. Sensitivity marked verify because the measured value is above the rating and no second bench source was found (no Stereophile/HFN/audio.com.pl/Erin test of Evoke 30 located; hifiplus review has no lab data). If the checker prefers the conservative figure, rated 88 dB is the alternative."
+}

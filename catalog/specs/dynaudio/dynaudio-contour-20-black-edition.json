@@ -1,0 +1,60 @@
+{
+  "id": "dynaudio-contour-20-black-edition",
+  "name": "Contour 20 Black Edition",
+  "category": "speaker",
+  "manufacturer": "Dynaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86.2,
+          "powerHandlingW": 180
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dynaudio.com/home-audio/black-edition?hsLang=en: 'Rated Impedance (Ohm) 4'; https://www.stereophile.com/content/dynaudio-contour-20-black-edition-loudspeaker-specifications 'Impedance: 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Hi-Fi News lab report https://hifinews.com/node/134539: 'higher than the rated 86dB at 86.8dB/1kHz (or 86.2dB from 500Hz-8kHz)' – 500 Hz–8 kHz mean stored; corroborated by https://www.stereophile.com/content/dynaudio-contour-20-black-edition-loudspeaker-measurements 'specifies ... 86dB/2.83V/1m, which was confirmed by my B-weighted estimate' and rated 86 dB @ 2.83V/1m (https://dynaudio.com/home-audio/black-edition?hsLang=en)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://dynaudio.com/home-audio/black-edition?hsLang=en: 'IEC Long Term Power Handling (W) 180'; https://www.stereophile.com/content/dynaudio-contour-20-black-edition-loudspeaker-specifications 'IEC power handling: 180W'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://dynaudio.com/home-audio/black-edition?hsLang=en",
+    "https://www.stereophile.com/content/dynaudio-contour-20-black-edition-loudspeaker-specifications",
+    "https://www.stereophile.com/content/dynaudio-contour-20-black-edition-loudspeaker-measurements",
+    "https://hifinews.com/node/134539",
+    "https://dynaudio.com/magazine/2025/april/contour-20i-vs-contour-20be-ask-the-expert",
+    "https://dynaudio.com/home-audio/contour-i/contour-20i",
+    "https://stereophile.com/content/dynaudio-contour-20-loudspeaker-measurements"
+  ],
+  "notes": "2-way rear-ported standmount: 28 mm Esotar 3 with Hexis + 18 cm MSP woofer with neodymium magnet, crossover 3,600 Hz 2nd order, lower cutoff 50 Hz ±3 dB, 14.6 kg (Dynaudio). Rated: 4 Ω, min 4.6 Ω, 86 dB/2.83 V/1 m, IEC long-term 180 W. ELECTRICALLY DIFFERENT from Contour 20 (2016) and Contour 20i: per Dynaudio's 'Contour 20i vs. Contour 20 Black Edition' article the 20i uses an Esotar 2i tweeter, a large-ferrite-magnet woofer and a 2nd-order crossover with extra phase/impedance-correction parts (20i crossover 2,200 Hz per contour-20i page), while the BE uses the Esotar 3, a neodymium woofer, a different non-standard 2nd-order crossover (3,600 Hz) with fewer parts, and a much larger port in the same cabinet. Stereophile: original 2017 Contour 20 port tuned to 32 Hz vs BE 46 Hz. So no sibling measurements were transferred; all bench values here are of the BE itself (Stereophile, Oct 2025, and Hi-Fi News lab report). For reference only: Stereophile measured the original Contour 20 at 84.2 dB(B)/2.83 V/m and min 4 Ω @ 285 Hz. BE bench extras: Stereophile min EPDR 3.26 Ω @ 53 Hz, 2.24 Ω @ 125 Hz, 2.72 Ω at '372kHz' (likely 372 Hz typo); HFN IEC-weighted sensitivity 84.8 dB, 1 kHz 86.8 dB, impedance max 40 Ω @ 74 Hz, phase –57° @ 92 Hz. MIN IMPEDANCE LEFT NULL (validator rejects min > 1.05 × nominal): rated minimum 4.6 Ω (https://dynaudio.com/home-audio/black-edition?hsLang=en 'Minimum Impedance (Ohm) 4.6') and measured 4.73 Ω @ 192 Hz (Stereophile 'with a minimum value of 4.73 ohms at 192Hz') / 4.75 Ω @ 188 Hz (Hi-Fi News https://hifinews.com/node/134539) all exceed the 4 Ω nominal rating – same open owner question as ELAC S503.2 (rule for min Z above nominal). Note Stereophile's min EPDR 2.24 Ω @ 125 Hz, so the load is harder than the impedance magnitude alone suggests."
+}

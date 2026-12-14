@@ -1,0 +1,58 @@
+{
+  "id": "dynaudio-emit-30",
+  "name": "Emit 30",
+  "category": "speaker",
+  "manufacturer": "Dynaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86.1,
+          "powerHandlingW": 180
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://dynaudio.com/home-audio/emit/emit-30: 'Rated Impedance (Ohm) 4'; https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1316-dynaudio-emit-30-loudspeaker 'Nominal impedance: 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner Klippel NFS via spinorama https://www.spinorama.org/speakers/Dynaudio%20Emit%2030/ErinsAudioCorner/index_eac.html: 'Measured 86.1 dB, averaged over 300Hz–3kHz at 2.83V, measured at 1m' vs company 88 dB (https://dynaudio.com/home-audio/emit/emit-30: 'Sensitivity (dB @ 2.83V/1m) 88'). Generation check: spinorama vendor data 15.5 kg, 170×900×272 mm = current Emit 30 (Emit M30 was 18 kg, 204×960×275 mm, https://dynaudio.com/discontinued-models/emit-2015/m30)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://dynaudio.com/home-audio/emit/emit-30: 'IEC Long Term Power Handling (W) 180'; https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1316-dynaudio-emit-30-loudspeaker 'up to 180W'; AUDIO 04/2022 https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Emit/Test-PDF_Dynaudio_Emit_30_AUDIO_TEST_0422.pdf 'maximale Belastbarkeit von 180 Watt' (lt. Hersteller)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://dynaudio.com/home-audio/emit/emit-30",
+    "https://dynaudio.com/home-audio/emit",
+    "https://www.spinorama.org/speakers/Dynaudio%20Emit%2030/ErinsAudioCorner/index_eac.html",
+    "https://www.goodsound.soundstagenetwork.com/index.php/equipment-reviews/1316-dynaudio-emit-30-loudspeaker",
+    "https://link.dynaudio.com/hubfs/Reviews%20and%20awards/PDFs/Emit/Test-PDF_Dynaudio_Emit_30_AUDIO_TEST_0422.pdf",
+    "https://dynaudio.com/discontinued-models/emit-2015/m30"
+  ],
+  "notes": "Current Emit 30 (2020/21 refresh; successor to Emit M30: 2-way 1,800 Hz, 86 dB, 200 W, 18 kg). 2.5-way rear-ported floorstander: 28 mm Cerotar soft dome with Hexis + 2× 14 cm MSP, crossover (1,000)/3,500 Hz, 45 Hz–25 kHz ±3 dB (39 Hz–35 kHz −6 dB), 170×900×272 mm, 15.5 kg. Rated (Dynaudio): 4 Ω, 88 dB @ 2.83 V/1 m, 180 W IEC long-term. Erin's measured 86.1 dB (300 Hz–3 kHz average, 2.83 V/1 m) stored instead of rated 88 dB. AUDIO 04/2022 quotes 'Empfindlichkeit von maximal 87 dB' as maker data. Min impedance: no bench figure found (GoodSound review says NRC measurements were pending; none located; Erin's review page unreachable) – left null."
+}
