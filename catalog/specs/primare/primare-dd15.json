@@ -1,0 +1,81 @@
+{
+  "id": "primare-dd15",
+  "name": "DD15",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification: digital output coaxial (RCA), 'PCM'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD15_ENG.pdf '1x RCA, 1x TOSLINK'; CD-only (no SACD), so PCM only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification: 'PCM sample rate 44.1kHz' (digital outputs coaxial RCA + optical TOSlink); https://www.audioadvisor.com/collections/primare/products/primare-dd15-dedicated-cd-transport-titanium: 'Sample rate is the disc's native 44.1kHz, passed on without alteration'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: CD-only transport outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM unaltered (https://www.audioadvisor.com/collections/primare/products/primare-dd15-dedicated-cd-transport-titanium: native 44.1 kHz 'without alteration'); bit depth not stated by Primare (https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification: digital output optical (TOSlink), 'PCM'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD15_ENG.pdf '1x RCA, 1x TOSLINK'; CD-only (no SACD), so PCM only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification: 'PCM sample rate 44.1kHz' (digital outputs coaxial RCA + optical TOSlink); https://www.audioadvisor.com/collections/primare/products/primare-dd15-dedicated-cd-transport-titanium: 'Sample rate is the disc's native 44.1kHz, passed on without alteration'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD-only transport outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM unaltered (https://www.audioadvisor.com/collections/primare/products/primare-dd15-dedicated-cd-transport-titanium: native 44.1 kHz 'without alteration'); bit depth not stated by Primare (https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://primare.net/user-guides/dd15-compact-disc-transport-user-guide/technical-specification",
+    "https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD15_ENG.pdf",
+    "https://www.audioadvisor.com/collections/primare/products/primare-dd15-dedicated-cd-transport-titanium",
+    "https://primare.net/products/dd15/"
+  ],
+  "notes": "CD transport (no DAC, no analogue outputs): Philips CDM-M10 slot-load drive. Ports: outputs.0 coax (RCA) digital out, outputs.1 Toslink digital out; no inputs (RS232/IR/trigger not modelled). Rated only (primare.net user guide, in-akustik product description, Audio Advisor): PCM 44.1 kHz on both outputs, power <5 W (user guide) vs 10 W (product description). No bench measurement found (no jitter figure published). FOR THE CHECKER: (1) 16-bit derived from Red Book (Primare states only 44.1 kHz); (2) no jitter/clock data – intrinsicJitterPs left absent (optional)."
+}

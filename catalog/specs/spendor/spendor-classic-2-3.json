@@ -1,0 +1,57 @@
+{
+  "id": "spendor-classic-2-3",
+  "name": "Classic 2/3",
+  "category": "speaker",
+  "manufacturer": "Spendor",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 6.8,
+          "sensitivityDb_2_83V_1m": 88.0,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_2-3_2023.pdf ('Nominal impedance 8 ohms (min 6.8)'); https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf (same); https://audiot.co.uk/p-28610-spendor-classic-23-speakers-spendor-audio-t.aspx (8 Ω, min 6.8 Ω, 88 dB for 1 W at 1 m, 150 W unclipped programme, amp 25–200 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_2-3_2023.pdf ('Nominal impedance 8 ohms (min 6.8)'); https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf ('min 6.8'); https://audiot.co.uk/p-28610-spendor-classic-23-speakers-spendor-audio-t.aspx (min 6.8 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from rated 88 dB/1 W/1 m (https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_2-3_2023.pdf: 'Sensitivity 88dB for 1 watt at 1 metre'; same figure in https://audiot.co.uk/p-28610-spendor-classic-23-speakers-spendor-audio-t.aspx) at nominal 8 Ω: 88 + 10·log10(2.83²/8) = 88 + 0.005 = 88.00 → 88.0 dB/2.83 V/1 m (src/units.ts sensitivityDbPer1W inverted)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_2-3_2023.pdf ('150 watts unclipped programme'); https://audiot.co.uk/p-28610-spendor-classic-23-speakers-spendor-audio-t.aspx (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_2-3_2023.pdf",
+    "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf",
+    "https://spendoraudio.com/classic-loudspeakers",
+    "https://audiot.co.uk/p-28610-spendor-classic-23-speakers-spendor-audio-t.aspx"
+  ],
+  "notes": "2-way reflex standmount (successor to SP2/3R2, new bass unit, crossover and cabinet): 22 mm polyamide dome tweeter, 22 cm polyamide fibre-reinforced bass/mid, crossover 3.6 kHz; typical in-room 35 Hz–25 kHz; 543×273×338 mm, 14.5 kg. Rated (Classic 2/3 datasheet 2023): 8 Ω (min 6.8 Ω), 88 dB for 1 W/1 m, 150 W unclipped programme, amp 25–200 W. At 8 Ω, 88 dB/1 W/1 m = 88.0 dB/2.83 V/1 m (derived, +0.005 dB). No bench measurement found."
+}

@@ -1,0 +1,139 @@
+{
+  "id": "primare-r35",
+  "name": "R35",
+  "category": "preamp",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 66
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 11
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": 22.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf: Hi-Fi News caption 'Single phono inputs … are switched between MM/MC by a toggle' – MM setting of the one RCA input; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf: '2 x RCA' (L/R pair), MM/MC selector on back panel",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: MM 'adjustable 2.5, 47kΩ'; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf: 'The default setting for the input impedance is 47kΩ'; HFN lab table MM 47 kΩ (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: MM 100/200/300/400 pF; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf: default capacitance 100 pF (MC and MM settings)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: MM gain at 1 kHz RCA out 36/40/44 dB, XLR out 42/46/50 dB (three-position switch, no default stated) – RCA middle setting 40 dB stored; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf, https://primare.net/wp-content/uploads/2021/07/R35-Review-43-47-HVT-6-2021.pdf same; Hi-Fi News measured +42.1/+46.1/+50.2 dB single-ended in/balanced out (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf) = rated XLR +6 dB, confirming the RCA ladder",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf: MC setting of the same single RCA input (toggle MM/MC)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf: MC 10 Ω–47 kΩ in 21 steps (10…1k, 47k) via DIP switches 1–6; 'default setting for the input impedance is 47kΩ (MM and MM [sic] settings)' – default 47 kΩ stored; https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification '10Ω to 47kΩ in 21 steps'; HFN 'MC 10ohm–47kohm' (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf: MC 100 pF (switch 7 OFF) / 1 nF; default 100 pF (MC and MM settings); https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification same steps",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: MC gain RCA out 62/66/70 dB, XLR out 68/72/76 dB – RCA middle setting 66 dB stored; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf, https://primare.net/wp-content/uploads/2021/07/R35-Review-43-47-HVT-6-2021.pdf same; Hi-Fi News measured +68.5/+72.3/+76.5 dB single-ended in/balanced out (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf; https://www.hifinews.com/content/primare-r35-phono-preamplifier-marginal-gain max +76.5 dB)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: RCA outputs '100Ω'; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf same. HFN measured 80–93 Ω without naming the output (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: 'Maximum output level 11V rms' (one figure, output not named; applied to RCA since HFN measured 22 V balanced); https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification: XLR outputs '200Ω'; https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf same. HFN measured 80–93 Ω, output not named (https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf) – rated kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf: Hi-Fi News 'Max. output (re. 1% THD) 22.0V'; text 'its massive 22V (balanced) output'; https://www.hifinews.com/content/primare-r35-phono-preamplifier-marginal-gain '22 V balanced'. Rated max output 11 Vrms (https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification) is the single-ended figure",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://primare.net/user-guides/r35-phono-preamplifier-user-guide/technical-specification",
+    "https://www.richersounds.com/content/product_files/R35_User_Guide_Update_2.pdf",
+    "https://primare.net/wp-content/uploads/2020/09/HFN-May-Primare-R35-Reprint-LOW.pdf",
+    "https://www.hifinews.com/content/primare-r35-phono-preamplifier-marginal-gain",
+    "https://primare.net/wp-content/uploads/2021/07/R35-Review-43-47-HVT-6-2021.pdf",
+    "https://primare.net/reviews/r35-outstanding-product/",
+    "https://primare.net/products/r35/"
+  ],
+  "notes": "Solid-state MM/MC phono stage. Ports: ONE stereo RCA input (HFN: single input, MM/MC toggle) → inputs.0 MM and inputs.1 MC of the same socket; outputs.0 RCA, outputs.1 XLR (gain +6 dB vs RCA). Rated (primare.net user guide, R35 user guide Update 2): gain MM 36/40/44 dB RCA, 42/46/50 XLR; MC 62/66/70 RCA, 68/72/76 XLR; MM 2.5k/47 kΩ, 100–400 pF; MC 10 Ω–47 kΩ (21 steps), 100 pF/1 nF; defaults 47 kΩ/100 pF; Zout RCA 100 Ω, XLR 200 Ω; max output 11 Vrms; THD+N <0.02 % MM/<0.03 % MC; S/N 85 dB MM (5 mV)/76 dB MC (0.5 mV) A-wtd; RIAA ±0.2 dB; subsonic −3 dB 12 Hz. MEASURED Hi-Fi News 05/2020: gain +42.1/46.1/50.2 dB MM, +68.5/72.3/76.5 dB MC (balanced out), sensitivity 7.85 mV–149 µV re 0 dBV, overload MM 176/115/73 mV, MC 8.9/5.6/3.3 mV (1 % THD, low→high gain), max out 22.0 V, Zout 80–93 Ω, S/N 85.0 dB MM/77.1 dB MC, FR −0.10/+0.12 dB 20 Hz–20 kHz, THD 0.00035–0.0035 % MM. hifinews.com review/lab-report pages failed (client error) – data taken from Primare's HFN reprint PDF. FOR THE CHECKER: (1) gain stored = RCA middle setting (40/66 dB); balanced is +6 dB, no default gain stated; (2) MC load stored = factory default 47 kΩ (user guide sentence has 'MM and MM' typo); (3) HFN Zout 80–93 Ω not tied to an output – rated 100/200 Ω kept; (4) rated 11 Vrms assumed single-ended; (5) overload point unstorable (no field on phono_in)."
+}

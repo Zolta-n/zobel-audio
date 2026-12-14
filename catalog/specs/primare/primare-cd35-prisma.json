@@ -1,0 +1,151 @@
+{
+  "id": "primare-cd35-prisma",
+  "name": "CD35 Prisma",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 4.3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 370,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028PRO",
+      "dynamicRangeDb": 112.7,
+      "thdPlusNPct": 0.025,
+      "intrinsicJitterPs": 117
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf: 'XLR 100 Ω' output impedance; https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black: 'Balanced: 4.4 VRMS, impedance 100 Ω'. HFN measured '46ohm' without naming the output (https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report) – rated kept, see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News measured 4.3 V at 0 dBFS (output not named, but only the balanced output is rated ~4.4 V); rated balanced 4.4 Vrms (https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf, https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf: stereoplay 08/2018 measured 'Ausgangswiderstand (RCA) 370 Ω' on the CD35 Prisma; rated RCA 370 Ω (https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf; https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black 'Unbalanced: 2.2 VRMS, impedance 370 Ω')",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf: one RCA pair '2.2 Vrms' (fixed level; output selectable fixed/variable); https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black 'Unbalanced: 2.2 VRMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black: 'RCA coaxial' digital output, PCM; https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf '1 x RCA' digital out; no DSD output stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black: digital outputs 'RCA coaxial' and 'TOSlink optical (PCM sampling rate 44.1)'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf and https://primare.net/products/cd35-prisma/: '1 x RCA, 1 x TOSLINK' digital outputs. Rate stated for CD; whether streamed/USB hi-res (up to 192/24, DSD128) is passed to the digital outputs is not stated",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: outputs carry the CD data stream (Red Book CD = 16-bit/44.1 kHz PCM); Primare/retailer specs state only 'PCM sampling rate 44.1' (https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black: 'TOSlink optical (PCM sampling rate 44.1)'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf '1 x TOSLINK' digital out; no DSD output stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black: digital outputs 'RCA coaxial' and 'TOSlink optical (PCM sampling rate 44.1)'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf and https://primare.net/products/cd35-prisma/: '1 x RCA, 1 x TOSLINK' digital outputs. Rate stated for CD; whether streamed/USB hi-res (up to 192/24, DSD128) is passed to the digital outputs is not stated",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: outputs carry the CD data stream (Red Book CD = 16-bit/44.1 kHz PCM); Primare/retailer specs state only 'PCM sampling rate 44.1' (https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://primare.net/products/cd35-prisma/: DAC 'ESS Sabre ES9028PRO'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf and https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black '1x ESS Sabre ES9028PRO'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News A-wtd S/N 112.7 dB re 0 dBFS. stereoplay 08/2018 measured 'Rauschabstand (A-bew.) 117 dB' (https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf); rated S/N >110 dB AES17 (https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black). A-wtd S/N stored as no dynamic-range figure is published; lower (HFN) figure kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News distortion ~0.025 % through bass and midrange at the 0 dBFS output (0.0004 % at −10 dBFS); rated THD+N <0.01 % 20 Hz–20 kHz (https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf, https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News jitter 117 ps (CD replay)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report",
+    "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf",
+    "https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD35_Prisma_ENG.pdf",
+    "https://en.homecinesolutions.fr/p/20326-primare-cd35-prisma-black",
+    "https://primare.net/products/cd35-prisma/",
+    "https://primare.net/user-guides/cd35-prisma-compact-disc-player-user-guide/getting-started"
+  ],
+  "notes": "CD and network player: TEAC CD-5020A-AT drive, ESS ES9028PRO DAC, Prisma streaming module (LAN/WLAN/USB-A up to 192/24 + DSD128, AirPlay, Chromecast, Spotify Connect, Roon Ready, Bluetooth). Ports: outputs.0 XLR, outputs.1 RCA (fixed or variable level), outputs.2 coax digital out, outputs.3 Toslink digital out. Not modelled: USB-A (storage), 2x Ethernet, Wi-Fi, Bluetooth, RS232/IR/trigger – no S/PDIF or USB-B audio inputs (primare.net getting-started). Rated (in-akustik product description, homecinesolutions): XLR 4.4 Vrms/100 Ω, RCA 2.2 Vrms/370 Ω, THD+N <0.01 % 20 Hz–20 kHz, S/N >110 dB AES17, CD FR 20 Hz–20 kHz −0.3 dB. MEASURED: Hi-Fi News CD35/I35 Prisma lab report – 4.3 V at 0 dBFS, Zout 46 Ω (output not named), A-wtd S/N 112.7 dB, ~0.025 % at 0 dBFS bass/mid, 0.0004 % at −10 dBFS, jitter 117 ps (CD), 40 ps 'USB' and 30 ps 'S/PDIF' (not stored: the CD35 Prisma has no S/PDIF input, these likely refer to the I35 Prisma DAC), FR −0.02 to −0.18 dB 20 Hz–20 kHz; stereoplay 08/2018: S/N 117 dB A-wtd, RCA Zout 370 Ω. Same measurement set as primare-cd35.json (batch 82). primare.net CD35 Prisma tech-spec page and design-brief PDF were blocked for fetching. FOR THE CHECKER: (1) HFN Zout 46 Ω unlabelled – rated 100 Ω kept for XLR; (2) XLR max output stores HFN 4.3 V (rated 4.4 V); (3) HFN 0 dBFS distortion above rated <0.01 %; (4) digital outs 44.1 kHz rated for CD, 16-bit derived – hi-res pass-through of streamed audio unstated; (5) dac.dynamicRangeDb holds A-wtd S/N."
+}

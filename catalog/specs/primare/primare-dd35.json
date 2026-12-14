@@ -1,0 +1,81 @@
+{
+  "id": "primare-dd35",
+  "name": "DD35",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification: digital output coaxial (RCA), 'PCM'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD35_ENG.pdf '1x RCA, 1x TOSLINK'; CD-only (no SACD), so PCM only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification: 'PCM sample rate 44.1kHz' (digital outputs coaxial RCA + optical TOSlink); https://www.audioadvisor.com/products/primare-dd35-dedicated-cd-transport-black: 'Sample rate is the disc's native 44.1kHz, passed on without alteration'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: CD-only transport outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM unaltered (https://www.audioadvisor.com/products/primare-dd35-dedicated-cd-transport-black: native 44.1 kHz 'without alteration'); bit depth not stated by Primare (https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification: digital output optical (TOSlink), 'PCM'; https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD35_ENG.pdf '1x RCA, 1x TOSLINK'; CD-only (no SACD), so PCM only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification: 'PCM sample rate 44.1kHz' (digital outputs coaxial RCA + optical TOSlink); https://www.audioadvisor.com/products/primare-dd35-dedicated-cd-transport-black: 'Sample rate is the disc's native 44.1kHz, passed on without alteration'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD-only transport outputs the disc's Red Book CD-DA data = 16-bit/44.1 kHz PCM unaltered (https://www.audioadvisor.com/products/primare-dd35-dedicated-cd-transport-black: native 44.1 kHz 'without alteration'); bit depth not stated by Primare (https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://primare.net/user-guides/dd35-compact-disc-transport-user-guide/technical-specification",
+    "https://in-akustik.de/downloads/Primare_Produktbeschreibung_DD35_ENG.pdf",
+    "https://www.audioadvisor.com/products/primare-dd35-dedicated-cd-transport-black",
+    "https://primare.net/products/dd35/"
+  ],
+  "notes": "CD transport (no DAC, no analogue outputs): TEAC CD-5020A-AT drive, isolated supply for the digital output stage, internal I2S/S/PDIF interface with buffer memory (in-akustik product description). Ports: outputs.0 coax (RCA) digital out, outputs.1 Toslink digital out; no inputs (RS232/IR/trigger not modelled). Rated only (primare.net user guide, in-akustik product description, Audio Advisor): PCM 44.1 kHz, native rate 'passed on without alteration'. No bench measurement found (no jitter figure published; Audio Advisor only says 'jitter free'). FOR THE CHECKER: (1) the primare.net DD35 tech-spec page also lists 'D/A converter 1x ESS Sabre ES9028PRO' – apparently copied from the CD35; the product description and Audio Advisor ('it is a transport, so the conversion happens downstream') list no DAC/analogue outs, so no dac section; (2) 16-bit derived from Red Book; (3) power 7 W (user guide) vs 25 W (product description)."
+}
