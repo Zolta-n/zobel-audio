@@ -1,0 +1,349 @@
+{
+  "id": "primare-i15-prisma-mk2",
+  "name": "I15 Prisma MK2",
+  "category": "integrated",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9500,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 60
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.066,
+          "gainDb": 42.5,
+          "inputSensitivityVrms": 0.164
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": null,
+          "gainDb": 16.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: analogue input '1 x RCA, 9.5kΩ impedance'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same) → 21.91 / 10^(42.5/20) = 0.164 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: analogue input '1 x 3.5mm stereo jack, 15kΩ impedance' (https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma: '1 × 3.5 mm analog/digital' combo jack)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same) → 21.91 / 10^(42.5/20) = 0.164 V (same gain assumed for the jack input)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '1 x RCA up to 192kHz/24 bit'; DSD listed only for USB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: coax 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: coax 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '3 x Toslink up to 192kHz/24 bit' – optical 1 of 3 (https://www.primare.net/products/i15-prisma/, https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma: 3 x Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '3 x Toslink up to 192kHz/24 bit' – optical 2 of 3 (https://www.primare.net/products/i15-prisma/, https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma: 3 x Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '3 x Toslink up to 192kHz/24 bit' – optical 3 of 3 (https://www.primare.net/products/i15-prisma/, https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma: 3 x Toslink)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: Toslink 'up to 192kHz/24 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: USB-B 'up to 384kHz/32 bit, DSD256'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: USB-B 'up to 384kHz/32 bit'; https://www.primare.net/products/i15-prisma/ 'PCM up to 384 kHz' same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: USB-B '384kHz/32 bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: 'DSD256'; https://www.primare.net/products/i15-prisma/ 'DSD 256 (11.2 MHz)' → 11.3 MHz per src/types.ts DSD256 convention",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '2 x 60W into 8Ω, 2 x 100W into 4Ω'; https://www.primare.net/products/i15-prisma/, https://www.hifireport.com/primare-i15-prisma-mk2-review/, https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma same. Hi-Fi News measured the original I15 Prisma (same Hypex UcD102 platform, MK2 uses a modified version) at 72/140 W 8/4 Ω, dynamic 72/140/255/161 W 8/4/2/1 Ω (https://www.hifinews.com/content/primare-i15-prisma-networked-amplifier-lab-report) – not applied to the MK2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/primare-i15-prisma-networked-amplifier-lab-report: Hi-Fi News measured 0.058–0.066 Ω (20 Hz–20 kHz) on the ORIGINAL I15 Prisma – upper value stored; MK2 keeps the Hypex UcD102 module but a 'special version' with larger output-filter inductors (https://www.hifireport.com/primare-i15-prisma-mk2-review/), so sibling value, verify. No damping factor published by Primare",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: gain 'speaker output 42.5dB'; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same) → 21.91 / 10^(42.5/20) = 0.164 V (RCA)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: '1 x RCA preamplifier output, 150Ω impedance'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: gain 'preamp output 16.5dB'; https://www.hifireport.com/primare-i15-prisma-mk2-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification: digital output '1 x RCA'; https://www.primare.net/products/i15-prisma/ '1 x RCA digital out'; no DSD stated",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.primare.net/products/i15-prisma/: 'ESS ES9028Q2M'; https://www.hifireport.com/primare-i15-prisma-mk2-review/ (MK2 replaces the original's AK4490 with ES9028Q2M), https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.primare.net/products/i15-prisma/",
+    "https://primare.net/user-guides/i15-prisma-mk2-integrated-amplifier-user-guide/technical-specification",
+    "https://www.hifireport.com/primare-i15-prisma-mk2-review/",
+    "https://www.lydspecialisten.dk/products/primare-i15-mk2-prisma",
+    "https://www.hifinews.com/content/primare-i15-prisma-networked-amplifier-lab-report",
+    "https://www.soundandvision.com/content/primare-prisma-i15-integrated-amplifierdac-review"
+  ],
+  "notes": "Compact class-D streaming integrated (Hypex UcD102 'special version', ESS ES9028Q2M DAC, Prisma network). Ports (primare.net MK2 user guide): inputs.0 RCA line, inputs.1 3.5 mm stereo jack line (Lydspecialisten: analogue/digital combo jack), inputs.2 coax, inputs.3–5 Toslink, inputs.6 USB-B; outputs.0 speakers, outputs.1 RCA pre out (variable), outputs.2 coax digital out. No headphone output, no phono stage, no fixed line out. Not modelled: USB-A (192/24, DSD128), Ethernet/Wi-Fi, AirPlay 2, Chromecast, Spotify Connect, Bluetooth, IR/trigger/RS232. Rated: 2×60/100 W 8/4 Ω; gain pre 16.5 dB, speaker 42.5 dB; Zin RCA 9.5 kΩ, jack 15 kΩ; pre-out Zout 150 Ω; THD+N <0.05 % 20 Hz–20 kHz 10 W/8 Ω; S/N >90 dB digital / >80 dB analogue; FR 20 Hz–20 kHz −0.5 dB. Line sensitivity derived from rated power + rated gain (0.164 V). Sibling bench (original I15 Prisma, Hi-Fi News): 72/140 W 8/4 Ω, dynamic 72/140/255/161 W 8/4/2/1 Ω, Zout 0.058–0.066 Ω, A-wtd S/N 89.3 dB dig / 87.2 dB analogue, jitter 175/160 ps; only Zout applied (verify). FOR THE CHECKER: (1) analogue inputs '2 x RCA' on primare.net product page vs '1 x RCA + 1 x 3.5 mm jack' in the MK2 user guide and dealer copy – user guide followed; (2) RCA Zin 9.5 kΩ unusual (jack 15 kΩ) – verify; (3) Zout is the original I15 Prisma measurement; (4) DAC chip DNR 129 dB/THD+N −120 dB quoted by Primare are ES9028Q2M chip figures, not stored; (5) pre-out max level and coax-out rate unpublished; (6) speaker gain 42.5 dB slightly above validator typical range – maker figure."
+}

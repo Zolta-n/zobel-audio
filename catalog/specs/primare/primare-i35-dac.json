@@ -1,0 +1,515 @@
+{
+  "id": "primare-i35-dac",
+  "name": "I35 DAC",
+  "category": "integrated",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30000,
+          "inputSensitivityVrms": 0.52
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30000,
+          "inputSensitivityVrms": 0.52
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 170
+            },
+            {
+              "ohm": 4,
+              "watts": 306
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.012,
+          "gainDb": 42.5,
+          "inputSensitivityVrms": 0.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": null,
+          "gainDb": 16.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": null,
+          "gainDb": 0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9068A"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'unbalanced RCA 15 kΩ'; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'RCA 15kΩ'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same (RCA input 1 of 3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → √(150×8) = 34.64 Vrms; rated speaker gain 'RCA in 42.5dB' (https://r2.gear4music.com/media/103/1032692/download_1032692.pdf; https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification speaker output 42.5 dB) → 34.64 / 10^(42.5/20) = 0.260 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'unbalanced RCA 15 kΩ'; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'RCA 15kΩ'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same (RCA input 2 of 3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → √(150×8) = 34.64 Vrms; rated speaker gain 'RCA in 42.5dB' (https://r2.gear4music.com/media/103/1032692/download_1032692.pdf; https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification speaker output 42.5 dB) → 34.64 / 10^(42.5/20) = 0.260 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'unbalanced RCA 15 kΩ'; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'RCA 15kΩ'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same (RCA input 3 of 3)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → √(150×8) = 34.64 Vrms; rated speaker gain 'RCA in 42.5dB' (https://r2.gear4music.com/media/103/1032692/download_1032692.pdf; https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification speaker output 42.5 dB) → 34.64 / 10^(42.5/20) = 0.260 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'balanced XLR 30 kΩ'; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'XLR 30kΩ'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same (XLR input 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → 34.64 Vrms; rated speaker gain 'XLR in 36.5dB' (https://r2.gear4music.com/media/103/1032692/download_1032692.pdf; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black) → 34.64 / 10^(36.5/20) = 0.518 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'balanced XLR 30 kΩ'; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'XLR 30kΩ'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same (XLR input 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → 34.64 Vrms; rated speaker gain 'XLR in 36.5dB' (https://r2.gear4music.com/media/103/1032692/download_1032692.pdf; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black) → 34.64 / 10^(36.5/20) = 0.518 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: DM36 digital inputs 'two RCA coaxial up to 192 kHz/24 bit' – coax 1 of 2; DSD only listed for USB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: coax up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: coax up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: DM36 digital inputs 'two RCA coaxial up to 192 kHz/24 bit' – coax 2 of 2; DSD only listed for USB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: coax up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: coax up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: '4 x Toslink up to 192 kHz/24 bit' – optical 1 of 4",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: '4 x Toslink up to 192 kHz/24 bit' – optical 2 of 4",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: '4 x Toslink up to 192 kHz/24 bit' – optical 3 of 4",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: '4 x Toslink up to 192 kHz/24 bit' – optical 4 of 4",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: Toslink up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.11.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: USB-B 'up to 384 kHz/32 bit PCM and DSD256 (11.2MHz)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.maxBitDepth": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: USB-B 384 kHz/32 bit; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.11.dsdMaxRateMhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: USB-B 'DSD256 (11.2MHz)' → 11.3 MHz per src/types.ts DSD256 convention; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black DSD256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.11.maxSampleRateKhz": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: USB-B 'up to 384kHz/32 bit'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same. Conflict: primare.net I35 DAC user guide (https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification) says 'USB-B up to 768kHz/32-bit' – lower DM36 module figure kept (as in primare-i35-prisma)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.alpha-audio.net/review/review-primare-i35-met-dm36-dac-board/4/: Alpha Audio measured this model (I35 with DM36 DAC board, no network module) 170 W/8 Ω, 306 W/4 Ω (THD criterion not stated). Corroborated by stereoplay 08/2018 (https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf) on the I35 Prisma (same amp) 177/315 W 1 kHz 1 % (within 4 %/3 %); Hi-Fi News (https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report) 190/395 W. Rated 2×150/300 W 8/4 Ω (https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification, https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: power rated into 8 and 4 Ω only (2×150 W/8 Ω, 2×300 W/4 Ω); HFN dynamic power into 2/1 Ω not a rating",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News measured output impedance 0.005–0.012 Ω (20 Hz–20 kHz) on the 2018 I35 Prisma (same UFPD 2 I35 amplifier platform) – upper value stored; Primare publishes no damping factor",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://r2.gear4music.com/media/103/1032692/download_1032692.pdf: 'Speaker Out: RCA in 42.5dB; XLR in 36.5dB' – RCA stored; https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification 'speaker output 42.5 dB'; https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 150 W/8 Ω → 34.64 Vrms / 10^(42.5/20) = 0.260 V (RCA input)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: preamp RCA output 100 Ω; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'Line and Pre 100Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: preamp output gain 16.5 dB; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'Pre Out: RCA in 16.5dB; XLR in 10.5dB' – RCA stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: line RCA output 100 Ω; https://r2.gear4music.com/media/103/1032692/download_1032692.pdf 'Line and Pre 100Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification: 'line output 0 dB' gain (fixed-level output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://primare.net/product/dm36-digital-to-analog-converter-module/: '1 x RCA' digital output, passes digital inputs natively, 48 or 96 kHz selectable for analogue inputs; no DSD stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black: 'ESS ES9068A' (DM36 module); https://primare.net/product/dm36-digital-to-analog-converter-module/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://primare.net/user-guides/i35-dac-integrated-amplifier-user-guide/technical-specification",
+    "https://en.homecinesolutions.fr/p/26260-primare-i35-dac-dm36-black",
+    "https://primare.net/product/dm36-digital-to-analog-converter-module/",
+    "https://www.alpha-audio.net/review/review-primare-i35-met-dm36-dac-board/4/",
+    "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf",
+    "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report",
+    "https://r2.gear4music.com/media/103/1032692/download_1032692.pdf",
+    "https://primare.net/products/i35-dac/"
+  ],
+  "notes": "Current 'I35 DAC DM36': I35 UFPD 2 class-D integrated + DM36 DAC module (ESS ES9068A, MQA), no network module. Ports (I35 DAC user guide, homecinesolutions DM36 listing): inputs.0–2 RCA, inputs.3–4 XLR, inputs.5–6 coax, inputs.7–10 Toslink, inputs.11 USB-B; outputs.0 speakers, outputs.1 RCA PRE out (variable), outputs.2 RCA LINE out (fixed), outputs.3 coax digital out. No headphone output, no phono stage. IR/trigger/RS232 not modelled. MEASURED: Alpha Audio (this model, I35 + DM36) 170/306 W 8/4 Ω, channel separation 90 dB, −3 dB at 70 kHz, DM36 J-test jitter ~38 ps (not stored: J-test spectrum figure, not clock RMS jitter), DAC DR/THD+N only as graphs; stereoplay 08/2018 (I35 Prisma, DM35) 177/315 W; Hi-Fi News (I35 Prisma) 190/395 W, Zout 0.005–0.012 Ω. Rated: 2×150/300 W 8/4 Ω, Zin 15 kΩ RCA/30 kΩ XLR, gain pre 16.5/10.5 dB, speaker 42.5/36.5 dB RCA/XLR, line 0 dB, pre/line Zout 100 Ω, S/N >100 dB. Line sensitivity derived (0.26 V RCA, 0.52 V XLR). FOR THE CHECKER: (1) Zout from HFN on the 2018 I35 Prisma (same amp), marked verify; (2) USB-B 384 kHz (DM36 page, homecinesolutions) vs 768 kHz (I35 DAC user guide) – verify; (3) THD+N rated <0.05 % (user guide) vs <0.01 % (homecinesolutions); (4) pre/line-out max level, DAC dynamic range/THD+N, coax-out rate unpublished; (5) speaker gain 42.5 dB slightly above validator typical range – maker figure."
+}

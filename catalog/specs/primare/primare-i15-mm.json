@@ -1,0 +1,251 @@
+{
+  "id": "primare-i15-mm",
+  "name": "I15 MM",
+  "category": "integrated",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 150,
+          "gainDb": 40.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 0.16
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 60
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 42.5,
+          "inputSensitivityVrms": 0.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": null,
+          "gainDb": 16.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": null,
+          "gainDb": 0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://primare.net/product/i15-mm-integrated-amplifier-and-mm-phono-stage/: MM15 moving-magnet phono stage board fitted; https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation: MM15 takes over source A1 (label changes to PHONO); https://www.richersounds.com/content/product_files/I15_MM_User_Guide_3.pdf rear panel 'A1/PHONO'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: MM15 'resistive loading 47 kΩ'; https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf 'Resistance loading 47K Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: MM15 'capacitive loading 150 pF'; https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: MM15 'gain 40.5 dB at 1 kHz' (83 dB to speaker out); https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: 'five RCA inputs, 15 kΩ' – with MM15 fitted A1 becomes PHONO (https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation), leaving A2–A5 line (line input 1 of 4); https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1 'Input impedance 15K Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf) → 21.91 / 10^(42.5/20) = 0.164 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: 'five RCA inputs, 15 kΩ' – with MM15 fitted A1 becomes PHONO (https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation), leaving A2–A5 line (line input 2 of 4); https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1 'Input impedance 15K Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf) → 21.91 / 10^(42.5/20) = 0.164 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: 'five RCA inputs, 15 kΩ' – with MM15 fitted A1 becomes PHONO (https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation), leaving A2–A5 line (line input 3 of 4); https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1 'Input impedance 15K Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf) → 21.91 / 10^(42.5/20) = 0.164 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: 'five RCA inputs, 15 kΩ' – with MM15 fitted A1 becomes PHONO (https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation), leaving A2–A5 line (line input 4 of 4); https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1 'Input impedance 15K Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → √(60×8) = 21.91 Vrms; rated speaker gain 42.5 dB (https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf) → 21.91 / 10^(42.5/20) = 0.164 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: 60 W/ch into 8 Ω, 100 W/ch into 4 Ω; https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf, https://primare.net/product/i15-mm-integrated-amplifier-and-mm-phono-stage/ '2 x 60W/100W 8/4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1: 'Gain, Speaker Out: 42.5dB' (line input); https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf same. The I15 user guide (https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification) prints 'speaker output 83 dB' – that is the MM15 phono-to-speaker figure (40.5 + 42.5 = 83 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 60 W/8 Ω → 21.91 Vrms / 10^(42.5/20) = 0.164 V (line input)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: preamplifier output one RCA, 150 Ω; https://www.richersounds.com/content/product_files/I15_MM_User_Guide_3.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: preamp output gain 16.5 dB; https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf 'Gain, PRE Out 16.5dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: line output one RCA, 150 Ω; https://www.richersounds.com/content/product_files/I15_MM_User_Guide_3.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification: line output gain 0 dB; https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf 'Gain, Line Out 0dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://primare.net/user-guides/i15-analog-integrated-amplifier-user-guide/technical-specification",
+    "https://manualmachine.com/primare/i15black/27765073-primare-i15-mm-preliminary-specifications-1",
+    "https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_I15_ENG.pdf",
+    "https://primare.net/product/i15-mm-integrated-amplifier-and-mm-phono-stage/",
+    "https://primare.net/user-guides/mm15-moving-magnet-preamplifier-module-installation-instructions/installation",
+    "https://www.richersounds.com/content/product_files/I15_MM_User_Guide_3.pdf",
+    "https://primare.net/products/i15-mm/"
+  ],
+  "notes": "All-analogue I15 class-D integrated with the MM15 moving-magnet phono module fitted (no DAC, no network). Ports (primare.net product page, I15 MM user guide, MM15 install guide): inputs.0 MM phono (socket A1, which loses its line function when MM15 is fitted), inputs.1–4 RCA line (A2–A5); outputs.0 speakers, outputs.1 RCA PRE out (variable), outputs.2 RCA LINE out (fixed). No headphone output, no XLR. GND post, IR/trigger/RS232 not modelled. Rated only (I15 user guide, preliminary I15 MM spec sheet via manualmachine and in-akustik): 2×60/100 W 8/4 Ω, Zin 15 kΩ, gain speaker 42.5 dB (line), pre 16.5 dB, line 0 dB, pre/line Zout 150 Ω, THD+N <0.02 % 20 Hz–20 kHz 10 W/8 Ω, S/N >97 dB, crosstalk 80 dB @10 kHz, 20 Hz–20 kHz −0.7 dB; MM15: 40.5 dB @1 kHz (83 dB to speaker), 47 kΩ/150 pF, RIAA ±0.2 dB, S/N 78 dB. Line sensitivity derived from rated power + gain (0.16 V). No bench measurement found (HFN/S&V tested the older I15 Prisma, a different design – not used). FOR THE CHECKER: (1) user guide prints speaker gain '83 dB' – read as phono-to-speaker; 42.5 dB from the spec sheet stored; (2) speaker output impedance/damping factor unpublished (null); (3) pre/line-out max level and MM15 overload unpublished; (4) spec sheet labelled 'preliminary'."
+}

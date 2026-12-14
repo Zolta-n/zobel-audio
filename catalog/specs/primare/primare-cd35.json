@@ -1,0 +1,147 @@
+{
+  "id": "primare-cd35",
+  "name": "CD35",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 4.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 370,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028PRO",
+      "dynamicRangeDb": 112.7,
+      "thdPlusNPct": 0.025,
+      "intrinsicJitterPs": 117
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: 'Balanced 4.4 VRMS, 100Ω'; https://en.homecinesolutions.fr/p/20119-primare-cd35-black same. HFN measured '46ohm' (20 Hz–20 kHz) without naming the output (https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report) – see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: balanced output '4.4 VRMS' (0 dBFS, fixed mode); https://en.homecinesolutions.fr/p/20119-primare-cd35-black same; HFN measured 4.3 V at 0 dBFS (https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report), i.e. the balanced output",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf: stereoplay 08/2018 measured 'Ausgangswiderstand RCA 370 Ω' on the CD35 Prisma; rated unbalanced '370Ω' (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification, https://en.homecinesolutions.fr/p/20119-primare-cd35-black)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: unbalanced output '2.2 VRMS' (0 dBFS, fixed mode); https://en.homecinesolutions.fr/p/20119-primare-cd35-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: digital output coaxial (RCA) 'PCM 44.1kHz'; https://en.homecinesolutions.fr/p/20119-primare-cd35-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: coax 'PCM 44.1kHz'; https://en.homecinesolutions.fr/p/20119-primare-cd35-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "derived: output carries the CD data stream (Red Book CD = 16-bit/44.1 kHz PCM); Primare states only 'PCM 44.1kHz' (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: digital output optical (TOSlink) 'PCM 44.1kHz'; https://en.homecinesolutions.fr/p/20119-primare-cd35-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: TOSlink 'PCM 44.1kHz'; https://en.homecinesolutions.fr/p/20119-primare-cd35-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "derived: output carries the CD data stream (Red Book CD = 16-bit/44.1 kHz PCM); Primare states only 'PCM 44.1kHz' (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News A-wtd S/N 112.7 dB re 0 dBFS (CD35). stereoplay measured 117 dB A-wtd (https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf); rated S/N >110 dB AES17 (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification). S/N stored as no dynamic-range figure is published",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News 'about 0.025 % through bass and midrange at its 4.3V (0 dBFS) output' (table 0.0055–0.05 %; 0.0004 % at −10 dBFS); rated THD+N <0.01 % 20 Hz–20 kHz (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News 'Digital jitter (CD)' 117 ps (analogue-output J-test on CD replay)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification",
+    "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report",
+    "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf",
+    "https://en.homecinesolutions.fr/p/20119-primare-cd35-black",
+    "https://primare.net/products/cd35/"
+  ],
+  "notes": "CD-only player (TEAC CD-5020-AAT drive, ESS ES9028PRO DAC), no digital inputs, no SACD; network version is the separate CD35 Prisma row. Ports: outputs.0 XLR, outputs.1 RCA, outputs.2 coax digital out, outputs.3 Toslink digital out (44.1 kHz PCM). Output fixed or variable (C25 system remote). Rated (primare.net user guide): balanced 4.4 Vrms / 100 Ω, unbalanced 2.2 Vrms / 370 Ω, THD+N <0.01 %, S/N >110 dB AES17, 20 Hz–20 kHz −0.3 dB. MEASURED: Hi-Fi News (CD35/I35 Prisma lab report, 2018/19) 4.3 V at 0 dBFS, Zout 46 Ω (output not named), A-wtd S/N 112.7 dB, distortion ~0.025 % at 0 dBFS bass/mid, 0.0004 % at −10 dBFS, table 0.0055–0.05 %, jitter 117 ps (CD), −0.15 dB @20 kHz; stereoplay 08/2018 (CD35 Prisma) S/N 117 dB A-wtd, RCA Zout 370 Ω. FOR THE CHECKER: (1) HFN title names 'Prisma' and stereoplay tested the CD35 Prisma – same CD transport/DAC as CD35, applied here; (2) HFN Zout 46 Ω is unlabelled (balanced rated 100 Ω, RCA 370 Ω) – rated 100 Ω stored for XLR; (3) HFN 0 dBFS distortion (~0.025 %) is above the rated <0.01 % – measured stored; (4) digital-out bit depth 16 derived from Red Book; (5) dac.dynamicRangeDb holds A-wtd S/N."
+}

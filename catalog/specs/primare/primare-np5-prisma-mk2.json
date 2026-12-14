@@ -1,0 +1,85 @@
+{
+  "id": "primare-np5-prisma-mk2",
+  "name": "NP5 Prisma MK2",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: digital output 'Coaxial: RCA'; DSD 'converted to PCM' for output (https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification, https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf); DoP output only as a Roon Ready option (https://helpdesk.primare.net/hc/en-us/articles/4410176986770-What-are-the-differences-between-the-original-NP5-Prisma-and-the-NP5-Prisma-MK2-versions) – not counted as native DSD",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: output sample rate fixed or native, 44.1 kHz/16 bit up to 192 kHz/24 bit; https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf selectable 44.1/48/96/192 kHz 24 bit; https://test.alpha-audio.net/review/primare-np5-prism-mk2-small-powerhouse/4/ '192 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: up to '192kHz/24 bit'; https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf, https://test.alpha-audio.net/review/primare-np5-prism-mk2-small-powerhouse/4/ '24 bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: digital output 'Optical: TOSlink'; DSD 'converted to PCM' for output (https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification, https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf); DoP output only as a Roon Ready option (https://helpdesk.primare.net/hc/en-us/articles/4410176986770-What-are-the-differences-between-the-original-NP5-Prisma-and-the-NP5-Prisma-MK2-versions) – not counted as native DSD",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: output sample rate fixed or native, 44.1 kHz/16 bit up to 192 kHz/24 bit; https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf selectable 44.1/48/96/192 kHz 24 bit; https://test.alpha-audio.net/review/primare-np5-prism-mk2-small-powerhouse/4/ '192 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification: up to '192kHz/24 bit'; https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf, https://test.alpha-audio.net/review/primare-np5-prism-mk2-small-powerhouse/4/ '24 bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://primare.net/products/np5-prisma/",
+    "https://primare.net/user-guides/sp25-prisma-user-guide/technical-specification",
+    "https://audiomonkey.ro/cdn/shop/files/NP5-Prisma-MK2-Design-Brief-Rev13022024.pdf",
+    "https://helpdesk.primare.net/hc/en-us/articles/4410176986770-What-are-the-differences-between-the-original-NP5-Prisma-and-the-NP5-Prisma-MK2-versions",
+    "https://test.alpha-audio.net/review/primare-np5-prism-mk2-small-powerhouse/4/",
+    "https://hifiplus.com/articles/primare-np5-prisma-mk2-network-bridge-streamer/"
+  ],
+  "notes": "Digital-only network bridge/streamer (no DAC, no analogue output), external 5 V/2 A PSU. Ports: outputs.0 coax S/PDIF, outputs.1 Toslink; no digital audio inputs modelled. Not modelled: USB-A (192/24, DSD128 → PCM), Ethernet/Wi-Fi, AirPlay 2, Chromecast, Roon Ready, Spotify Connect, Bluetooth, RS232/RS232 link. Rated (primare.net NP5 Prisma MK2 user guide – URL slug 'sp25-prisma-user-guide' but page titled NP5 Prisma MK2 – and MK2 design brief): output rate fixed (44.1/48/96/192 kHz) or native, max 192 kHz/24 bit; DSD up to DSD128 converted to PCM; MQA passthrough; DoP output option with Roon. MK2 vs original (Primare helpdesk): different SRC/re-clocking chip after AKM supply loss, adds DoP and MQA passthrough, otherwise same. No bench measurement found (Alpha Audio/hi-fi+ reviews are listening only). FOR THE CHECKER: (1) DoP stored as not native DSD (formats pcm only); (2) no jitter/clock data published."
+}

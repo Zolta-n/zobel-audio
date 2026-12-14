@@ -1,0 +1,118 @@
+{
+  "id": "primare-cd15-prisma",
+  "name": "CD15 Prisma",
+  "category": "source",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.01,
+      "chipset": "AKM AK4490"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: analogue output '2.2 VRMS, 50Ω impedance'; https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf (German manual) 'Analogausgang 2,2 V RMS, 50Ω Impedanz' same. Conflict: in-akustik product description (https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf) and https://www.hifiverse.io/components/sources/cd-sacd-players/cd15-prisma give 'RCA 370 Ω' – user-guide figure kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: '2.2 VRMS' (nominal at 0 dBFS, fixed mode; output selectable fixed/variable per https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf); https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf, https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf, https://www.hifiverse.io/components/sources/cd-sacd-players/cd15-prisma same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: digital output 'Coaxial: RCA'; https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf same; CD/network PCM, no DSD output stated (DSD128 network/USB playback)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: digital output 'Optical: TOSlink'; https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf same; no DSD output stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: '1 x AKM AK4490'; https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf, https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf, https://www.hifiverse.io/components/sources/cd-sacd-players/cd15-prisma same. The in-akustik product description's design-brief text mentions an ES9028PRO (apparently copied from CD35) – AK4490 kept",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification: 'THD+N 20Hz – 20kHz <0.01%' (upper bound over the band, not a 1 kHz figure); https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf, https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://primare.net/products/cd15-prisma/",
+    "https://primare.net/user-guides/cd15-prisma-compact-disc-player-user-guide/technical-specification",
+    "https://in-akustik.de/downloads/Bedienungsanleitung_primare_CD15-Prisma.pdf",
+    "https://in-akustik.de/downloads/Primare_Produktbeschreibung_CD15_Prisma_ENG.pdf",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/cd15-prisma",
+    "https://on-mag.fr/index.php/topaudio/tests-auditions/19274-test-primare-cd15-prisma-et-dd15-lecteur-cd-et-lecteur-reseau-haut-de-gamme-ou-pur-drive-cd"
+  ],
+  "notes": "CD and network player (slot-load Philips CDM-M10 per hifiverse), AKM AK4490 DAC, Prisma streaming. Ports: outputs.0 RCA analogue out (fixed or variable level), outputs.1 coax digital out, outputs.2 Toslink digital out; no XLR, no headphone output, no digital audio inputs. Not modelled: USB-A (192/24, DSD128), Ethernet/Wi-Fi (192/24, DSD128), AirPlay, Chromecast, Spotify Connect, Bluetooth, RS232/IR/trigger. Rated only (primare.net user guide, German manual, in-akustik product description): 2.2 Vrms, Zout 50 Ω, THD+N <0.01 % 20 Hz–20 kHz, S/N >80 dB AES17, FR 20 Hz–20 kHz +0.1/−0.65 dB, PCM sample rate 44.1 kHz (CD). No bench measurement found (on-mag.fr review is listening only). FOR THE CHECKER: (1) Zout 50 Ω (user guide + manual) vs 370 Ω (in-akustik product description/hifiverse) – 50 Ω kept, verify; (2) DAC AK4490 (all spec tables) vs ES9028PRO in product-description prose; (3) digital-output max rate/bit depth unpublished (only '44.1 kHz' for CD; whether streamed hi-res passes to the digital outs is not stated); (4) S/N >80 dB not stored as dynamic range; THD+N stored as rated band upper bound (verify)."
+}
