@@ -40,13 +40,17 @@ const CATEGORIES = new Set([
 const args = process.argv.slice(2);
 const flags = new Set(args.filter((a) => a.startsWith("--")));
 const [catalogArg, outArg] = args.filter((a) => !a.startsWith("--"));
-const unknown = [...flags].filter((f) => !["--only-checked", "--keep-used"].includes(f));
+const maxDeleteArg = [...flags].find((f) => f.startsWith("--max-delete="));
+const MAX_DELETE = maxDeleteArg ? Number(maxDeleteArg.split("=")[1]) : null;
+const unknown = [...flags].filter((f) => !["--only-checked", "--keep-used"].includes(f) && f !== maxDeleteArg);
+if (MAX_DELETE !== null && !(Number.isInteger(MAX_DELETE) && MAX_DELETE >= 0)) unknown.push(maxDeleteArg);
 if (!catalogArg || !outArg || unknown.length) {
   console.error(
-    "usage: node scripts/catalog-to-sql.mjs [--only-checked] [--keep-used] <catalog-dir> <out.sql>\n" +
+    "usage: node scripts/catalog-to-sql.mjs [--only-checked] [--keep-used] [--max-delete=N] <catalog-dir> <out.sql>\n" +
     "  --only-checked  import only spec_status=checked (skip collected)\n" +
     "  --keep-used     old curated rows still used by chains/favorites are kept\n" +
-    "                  as they are; only unused ones are deleted",
+    "                  as they are; only unused ones are deleted\n" +
+    "  --max-delete=N  abort (change nothing) if more than N components would be deleted",
   );
   process.exit(2);
 }
@@ -146,6 +150,7 @@ declare
   n_del   int;
   n_nodes int;
   n_favs  int;
+  n_gone  int;
 begin
   select string_agg(c.id, ', ') into clash
     from public.components c join _catalog n using (id)
@@ -164,6 +169,15 @@ begin
    where c.created_by is null and not exists (select 1 from _catalog n where n.id = c.id);
   raise notice '% old curated components not in catalog; % chain nodes and % favorites use them (${KEEP_USED ? "used ones kept, rest deleted" : "all deleted"})',
     n_del, n_nodes, n_favs;
+${MAX_DELETE === null ? "" : `
+  select count(*) into n_gone from public.components c
+   where c.created_by is null and not exists (select 1 from _catalog n where n.id = c.id)${KEEP_USED ? `
+     and not exists (select 1 from public.chain_nodes cn where cn.component_id = c.id)
+     and not exists (select 1 from public.favorites f where f.component_id = c.id)` : ""};
+  if n_gone > ${MAX_DELETE} then
+    raise exception 'Would delete % components, more than --max-delete=${MAX_DELETE}; nothing changed', n_gone;
+  end if;
+`}
 end $$;
 
 ${KEEP_USED ? `-- --keep-used: old curated rows that saved chains or favorites still use are
@@ -193,8 +207,14 @@ on conflict (id) do update set
   manufacturer = excluded.manufacturer,
   specs        = excluded.specs,
   notes        = excluded.notes,
-  verified     = excluded.verified,
-  active       = true;
+  verified     = excluded.verified
+-- Rewrite only rows whose catalog data changed (keeps updated_at meaningful).
+-- \`active\` is left alone so an admin's hide/soft-delete survives re-imports.
+where (components.name, components.category, components.manufacturer,
+       components.specs, components.notes, components.verified)
+  is distinct from
+      (excluded.name, excluded.category, excluded.manufacturer,
+       excluded.specs, excluded.notes, excluded.verified);
 
 commit;
 `;
