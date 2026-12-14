@@ -154,7 +154,8 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 46,
-          "maxOutputVrms": 5.95
+          "maxOutputVrms": 5.95,
+          "gainDb": 0
         }
       },
       {
@@ -368,6 +369,11 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-1: HFN 'With a default unity gain (0dB), the 9000Q’s analogue preamp section includes a ±6dB ‘trim’ … the +6dB setting realising a 2V output from a (balanced) 1V input' – balanced in → balanced (XLR) out at default trim; output connector and volume position not named explicitly, hence verify. Consistent with rated XLR sensitivity 2 Vrms at volume 0 dB (manual)",
+      "confidence": "measured",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -433,5 +439,5 @@
     "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-1",
     "https://audiot.co.uk/p-32968-9000Q-Pre-Amplifier.aspx"
   ],
-  "notes": "Preamp/DAC/headphone amp (2024) with ES9038PRO, MM phono, Bluetooth 5.1 (aptX/aptX HD/LDAC, not modelled). Ports (manual + audiolab.co.uk): inputs.0–2 RCA AUX1–3 (AUX3 switchable to AV bypass, 0 dB), inputs.3 XLR (Normal/XLR Direct), inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 Toslink, inputs.9 USB-B; outputs.0–1 RCA pre (PRE1/PRE2), outputs.2 XLR pre, outputs.3 fixed-level RCA AUX out, outputs.4 6.3 mm headphone (mutes pre outs); 2×12 V trigger not modelled. Per-input trim −6…+6 dB, volume −78…0 dB, tone ±6 dB. MEASURED (Hi-Fi News lab report): max output 5.95 Vrms from 46 Ω (XLR), preamp A-wtd S/N 98.0 dB (re 0 dBV), DAC A-wtd S/N 114.5 dB (0 dBFS), distortion pre 0.0002–0.00054% (20 Hz–20 kHz, 0 dBV), DAC 0.0005–0.001% (0 dBFS) / 0.0003–0.0004% (−30 dBFS), jitter 9 ps at 48/96/192 kHz, response flat to 20 kHz, −0.7 dB 90 kHz; +6 dB trim gives 2 V out from 1 V balanced in. Rated: sensitivity 1 V line / 2 V XLR / 4.5 mV MM (volume 0 dB), Zout 120 Ω RCA / 100 Ω XLR, DAC S/N >113 dB RCA / >117 dB XLR Direct, THD <0.001% 1 kHz 0 dBFS, HP Zout 2.35 Ω, load 20–600 Ω, THD <0.01% @50 mW, 22 W. NOT FOUND: any input impedance (line/XLR/phono – 9000A's 10 kΩ and 47 k/100 pF not transferred: 9000Q has a new phono circuit), RCA pre max output, AUX out Zout/level, headphone max V/current/power, line gain. FOR THE CHECKER: XLR Zout stored measured 46 Ω (rated 100 Ω); XLR max 5.95 V measured – RCA pre max not published (likely ~half, not stored); DAC DR uses HFN A-wtd S/N (output not stated, probably XLR) as proxy; THD+N stored as rated ceiling 0.001% (HFN 1 kHz value not separated from the 20 Hz–20 kHz range)."
+  "notes": "Preamp/DAC/headphone amp (2024) with ES9038PRO, MM phono, Bluetooth 5.1 (aptX/aptX HD/LDAC, not modelled). Ports (manual + audiolab.co.uk): inputs.0–2 RCA AUX1–3 (AUX3 switchable to AV bypass, 0 dB), inputs.3 XLR (Normal/XLR Direct), inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 Toslink, inputs.9 USB-B; outputs.0–1 RCA pre (PRE1/PRE2), outputs.2 XLR pre, outputs.3 fixed-level RCA AUX out, outputs.4 6.3 mm headphone (mutes pre outs); 2×12 V trigger not modelled. Per-input trim −6…+6 dB, volume −78…0 dB, tone ±6 dB. MEASURED (Hi-Fi News lab report): max output 5.95 Vrms from 46 Ω (XLR), preamp A-wtd S/N 98.0 dB (re 0 dBV), DAC A-wtd S/N 114.5 dB (0 dBFS), distortion pre 0.0002–0.00054% (20 Hz–20 kHz, 0 dBV), DAC 0.0005–0.001% (0 dBFS) / 0.0003–0.0004% (−30 dBFS), jitter 9 ps at 48/96/192 kHz, response flat to 20 kHz, −0.7 dB 90 kHz; +6 dB trim gives 2 V out from 1 V balanced in. Rated: sensitivity 1 V line / 2 V XLR / 4.5 mV MM (volume 0 dB), Zout 120 Ω RCA / 100 Ω XLR, DAC S/N >113 dB RCA / >117 dB XLR Direct, THD <0.001% 1 kHz 0 dBFS, HP Zout 2.35 Ω, load 20–600 Ω, THD <0.01% @50 mW, 22 W. NOT FOUND: any input impedance (line/XLR/phono – 9000A's 10 kΩ and 47 k/100 pF not transferred: 9000Q has a new phono circuit), RCA pre max output, AUX out Zout/level, headphone max V/current/power, line gain. FOR THE CHECKER: XLR Zout stored measured 46 Ω (rated 100 Ω); XLR max 5.95 V measured – RCA pre max not published (likely ~half, not stored); DAC DR uses HFN A-wtd S/N (output not stated, probably XLR) as proxy; THD+N stored as rated ceiling 0.001% (HFN 1 kHz value not separated from the 20 Hz–20 kHz range). CHECK (batch 80, 2026-12-14): manual (AH_9000Q_User_Manual_260518_I19) re-confirms 1 V line/2 V XLR/4.5 mV MM at volume 0 dB, Zout 120 Ω RCA/100 Ω XLR, S/N >113 dB RCA/>117 dB XLR Direct, THD <0.001 % 1 kHz 0 dBFS, ES9038Pro, coax/optical 44.1–192 kHz, USB 44.1–768 kHz + DSD64–512, HP 2.35 Ω 20–600 Ω; Audio T re-confirms 24/192 S/PDIF, 32/768 USB, −6…+6 dB trim; HFN re-confirms 5.95 V/46 Ω XLR, DAC S/N 114.5 dB, jitter 9 ps, distortion 0.0005–0.001 % (distortion-only, so rated THD ceiling 0.001 % kept – batch-79 HFN rule). ADDED outputs.2.gainDb 0 dB (HFN 'default unity gain', balanced, verify). No input impedance published anywhere checked. Phono 46.9 dB stays derived/verify."
 }
