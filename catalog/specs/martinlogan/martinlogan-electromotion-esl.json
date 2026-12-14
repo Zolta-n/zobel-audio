@@ -1,0 +1,54 @@
+{
+  "id": "martinlogan-electromotion-esl",
+  "name": "ElectroMotion ESL",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 2.03,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://martinlogan.com/en/product/electromotion-esl '6 Ohms, 1.6 @ 20kHz'; https://www.martinlogan.com/pdf/brochures/brochure-electromotion-esl.pdf same; Sound & Vision spec page https://www.soundandvision.com/content/martinlogan-electromotion-esl-speaker-system-specs 'Nominal Impedance (ohms): 6'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Sound & Vision HT Labs Measures (ElectroMotion ESL L/R) https://www.soundandvision.com/node/98278 (= https://www.soundandvision.com/content/martinlogan-electromotion-esl-speaker-system-ht-labs-measures): 'Impedance reaches a minimum of 2.03 ohms at 17.2 kHz'. Rated: '1.6 @ 20kHz' (https://martinlogan.com/en/product/electromotion-esl; https://www.martinlogan.com/pdf/brochures/brochure-electromotion-esl.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Sound & Vision HT Labs Measures https://www.soundandvision.com/node/98278: 'L/R Sensitivity: 90 dB from 500 Hz to 2 kHz' (S&V bench is 2.83 V/1 m by house convention, not restated on the page). Rated 91 dB/2.83 volts/meter (https://martinlogan.com/en/product/electromotion-esl; https://www.martinlogan.com/pdf/brochures/brochure-electromotion-esl.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '20—300 watts per channel' (https://martinlogan.com/en/product/electromotion-esl; https://www.martinlogan.com/pdf/brochures/brochure-electromotion-esl.pdf; S&V spec page https://www.soundandvision.com/content/martinlogan-electromotion-esl-speaker-system-specs '20–300')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.soundandvision.com/node/98278",
+    "https://www.soundandvision.com/content/martinlogan-electromotion-esl-speaker-system-specs",
+    "https://martinlogan.com/en/product/electromotion-esl",
+    "https://www.martinlogan.com/pdf/brochures/brochure-electromotion-esl.pdf"
+  ],
+  "notes": "Passive hybrid ESL (entry model): XStat CLS panel 34 x 8.6 in, single 8 in paper-cone woofer (bass reflex), crossover 500 Hz, 42 Hz–22 kHz ±3 dB, 21.4 kg (brochure/product page). Rated: 6 Ω nominal, 1.6 Ω @ 20 kHz, 91 dB/2.83 V/m, 20–300 W. Measured (Sound & Vision HT Labs, older review of the same-named model, date not shown on fetched page): 90 dB (500 Hz–2 kHz), minimum 2.03 Ω @ 17.2 kHz – measured values stored per keep-measured rule. FOR THE CHECKER: (1) canonical S&V URL /content/...-ht-labs-measures was blocked to the fetcher (robots); values read from https://www.soundandvision.com/node/98278 (same article); (2) rated 1.6 Ω @ 20 kHz is lower than the measured 2.03 Ω @ 17.2 kHz (S&V sweep may end near 20 kHz) – consider preferring the rated 1.6 Ω for amp-safety, as with the ESL X record; (3) power handling 300 W = top of recommended amp range, verify; (4) confirm the S&V-measured unit is the current ElectroMotion ESL (not ESL X/C)."
+}

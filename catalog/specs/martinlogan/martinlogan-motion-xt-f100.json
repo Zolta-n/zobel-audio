@@ -1,0 +1,55 @@
+{
+  "id": "martinlogan-motion-xt-f100",
+  "name": "Motion XT F100",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 450
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://martinlogan.com/en/product/motion-xt-f100 '4 ohms'; https://www.kjwestone.co.uk/wp-content/uploads/2025/07/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf (Motion XT owner's manual Rev. #001 ©2023) same; Audioholics bench review https://www.audioholics.com/tower-speaker-reviews/martinlogan-xt-f100: impedance 'registers as a reasonable 4-ohm load' (no numeric minimum given)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.kjwestone.co.uk/wp-content/uploads/2025/07/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf: Sensitivity (2.83 volts/meter) '92 dB'; https://martinlogan.com/en/product/motion-xt-f100 and https://www.audioholics.com/tower-speaker-reviews/martinlogan-xt-f100 give '92 dB' without reference. No measured sensitivity found (Audioholics did not report one)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amplifier power '20 - 450 watts' (https://martinlogan.com/en/product/motion-xt-f100; https://www.kjwestone.co.uk/wp-content/uploads/2025/07/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://martinlogan.com/en/product/motion-xt-f100",
+    "https://www.kjwestone.co.uk/wp-content/uploads/2025/07/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf",
+    "https://www.audioholics.com/tower-speaker-reviews/martinlogan-xt-f100"
+  ],
+  "notes": "3-way floorstander: Gen2 Obsidian Folded Motion XT tweeter, 6.5 in Kevlar midrange, 3x 6.5 in aluminium-cone woofers, crossover 280/2,600 Hz, 31 Hz–25 kHz ±3 dB (owner's manual). Rated: 4 Ω, 92 dB/2.83 V/m, 20–450 W. Audioholics measured the impedance (graph only): 'reasonable 4-ohm load', EPDR 'closer to 2 ohms', slight wiggle near 150 Hz – no numeric minimum, so minImpedanceOhm left null. FOR THE CHECKER: (1) min impedance null – Audioholics graph may allow a reading; (2) sibling XT F200 measured ~3 dB below its 92 dB rating at Hi-Fi News, so this rated 92 dB may be optimistic; (3) power handling 450 W = top of recommended amp range, verify."
+}

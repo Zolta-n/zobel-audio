@@ -1,0 +1,118 @@
+{
+  "id": "primare-a35-2",
+  "name": "A35.2",
+  "category": "power_amp",
+  "manufacturer": "Primare",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14700,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 13000,
+          "inputSensitivityVrms": 4.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 215
+            },
+            {
+              "ohm": 4,
+              "watts": 455
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.012,
+          "gainDb": 25.8,
+          "inputSensitivityVrms": 2.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/primare-a352-power-amplifier-measurements: Stereophile (J. Atkinson) measured unbalanced input impedance 14.7 kΩ at low/mid frequencies, 13.5 kΩ at 20 kHz; rated 'RCA 15kΩ' (https://primare.net/user-guides/a35-2-stereo-amplifier-user-guide/technical-specification, https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf: 'RCA 200W 8Ω = 2V'; https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf same; consistent with Stereophile measured RCA gain 25.8 dB (https://stereophile.com/content/primare-a352-power-amplifier-measurements): √(200×8)=40 V / 10^(25.8/20) = 2.05 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/primare-a352-power-amplifier-measurements: Stereophile measured balanced input impedance 13 kΩ (20 Hz–20 kHz). Rated 'XLR 30kΩ' (https://primare.net/user-guides/a35-2-stereo-amplifier-user-guide/technical-specification, https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf, https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf) – measured kept, see notes",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf: 'XLR 200W 8Ω = 4V'; https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf same; consistent with Stereophile measured XLR gain 19.8 dB: 40 V / 10^(19.8/20) = 4.09 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report: Hi-Fi News continuous power <1 % THD 215 W/8 Ω, 455 W/4 Ω (dynamic 220/465/570/300 W 8/4/2/1 Ω); Stereophile https://stereophile.com/content/primare-a352-power-amplifier-measurements 1 % THD+N clipping 225 W/8 Ω, 460 W/4 Ω (agrees within 5 %); rated 2×200 W/8 Ω, 2×400 W/4 Ω (https://primare.net/user-guides/a35-2-stereo-amplifier-user-guide/technical-specification, https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf: stereo power rated into 8 and 4 Ω only; https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf no lower load stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report: Hi-Fi News measured 0.009–0.012 Ω (20 Hz–20 kHz) – upper value stored; rated '<0.02 Ω' (https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf); Stereophile 0.067 Ω includes 6 ft of speaker cable; no damping factor published",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/primare-a352-power-amplifier-measurements: Stereophile measured voltage gain 25.8 dB from RCA (19.8 dB from XLR); rated 'RCA 26dB; XLR 20dB' (https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf, https://primare.net/user-guides/a35-2-stereo-amplifier-user-guide/technical-specification); RCA stored",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf: 'RCA 200W 8Ω = 2V' (RCA input)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/primare-a352-power-amplifier-measurements",
+    "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report",
+    "https://primare.net/user-guides/a35-2-stereo-amplifier-user-guide/technical-specification",
+    "https://www.heimkino.de/media/pdf/40/eb/23/Primare_A35-2_Silber_Datenblatt.pdf",
+    "https://audiomonkey.ro/cdn/shop/files/Primare-A35.2-Design-Brief.pdf",
+    "https://primare.net/products/a35-2/"
+  ],
+  "notes": "Stereo class-D power amp (UFPD 2, APFC switch-mode PSU), 2-channel A35.2 (not the 8-channel A35.8). Ports: inputs.0 RCA, inputs.1 XLR; outputs.0 speakers (stereo mode). Bridged mono rated 800 W/8 Ω, 500 W/4 Ω, +6 dB gain – not modelled. Trigger in/out, RS232, auto-sense not modelled. MEASURED: Hi-Fi News (PRE35/A35.2 lab report) 215/455 W 8/4 Ω, dynamic 220/465/570/300 W 8/4/2/1 Ω, Zout 0.009–0.012 Ω, A-wtd S/N 79.0 dB re 0 dBW, THD 0.0008–0.010 %; Stereophile (J. Atkinson, 2020) gain 25.8 dB RCA/19.8 dB XLR, Zin 14.7 k (13.5 k @20 kHz) RCA / 13 k XLR, Zout 0.067 Ω incl. 6 ft cable, clipping 225/460 W 8/4 Ω, non-inverting. Rated (preliminary datasheet/design brief/user guide): 2×200/400 W 8/4 Ω, gain 26/20 dB, sensitivity 2 V RCA/4 V XLR for 200 W/8 Ω, Zin 15 k RCA/30 k XLR, Zout <0.02 Ω, THD+N <0.008 % 10 W/8 Ω, S/N >110 dB, 20 Hz–20 kHz −0.2 dB. FOR THE CHECKER: (1) XLR input impedance measured 13 kΩ vs rated 30 kΩ – measured stored per runbook, marked verify; (2) speaker gainDb stored for the RCA input (XLR is 6 dB lower: 19.8 dB measured); (3) measured power exceeds rating – measured stored; (4) all Primare spec documents are labelled 'preliminary'."
+}

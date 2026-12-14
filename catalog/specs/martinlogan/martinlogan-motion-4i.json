@@ -1,0 +1,55 @@
+{
+  "id": "martinlogan-motion-4i",
+  "name": "Motion 4i",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf (Motion 2i/4i owner's manual ©2017): '4 Ohms. Compatible with 4, 6, or 8 Ohm rated amplifiers.'; same on https://martinlogan.com/en/product/motion-4i and https://audioholics.com/tower-speaker-reviews/ml-motion-2017",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf: '90 dB @ 2.83 volts/ meter'; https://martinlogan.com/en/product/motion-4i: '90 dB/2.83 volts/meter'; https://audioholics.com/tower-speaker-reviews/ml-motion-2017 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of recommended amp power '20–150 watts' (https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf; https://martinlogan.com/en/product/motion-4i '20—150 watts per channel')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://martinlogan.com/en/product/motion-4i",
+    "https://www.martinlogan.com/pdf/manuals/manual_motion_2i_motion_4i.pdf",
+    "https://audioholics.com/tower-speaker-reviews/ml-motion-2017"
+  ],
+  "notes": "Compact 2-way bookshelf/LCR (2017): 1\"×1.4\" Folded Motion tweeter (5.25\"×1.75\" diaphragm), 4\" paper-cone woofer, crossover 2,900 Hz, 70 Hz–23 kHz ±3 dB. Rated only: 4 Ω, 90 dB at 2.83 V/m, recommended amp 20–150 W. No bench measurement found (Audioholics preview has no data; Residential Systems review not checked for measurements). Do NOT transfer old Motion 4 (non-i) data. FOR THE CHECKER: (1) min impedance unpublished → null; (2) power handling 150 W = top of amp range, verify; (3) 90 dB from a 4\" woofer at 4 Ω is high – rating unverified; (4) 2017 model, possibly run-out stock."
+}

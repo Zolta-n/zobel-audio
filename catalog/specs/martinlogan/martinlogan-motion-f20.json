@@ -1,0 +1,57 @@
+{
+  "id": "martinlogan-motion-f20",
+  "name": "Motion F20",
+  "category": "speaker",
+  "manufacturer": "MartinLogan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.martinlogan.com/uploads/documents/manuals/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf (Motion XT/Motion Series owner's manual Rev. #001 ©2023): Impedance '4 ohms'; same on https://www.martinlogan.com/en/product/motion-f20 and spec sheet https://www.stassen.nl/images/ML-Motion-F20-Spec-Sheet-rev0.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.martinlogan.com/uploads/documents/manuals/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf: 'Sensitivity (2.83 volts/meter)' 92 dB; https://www.martinlogan.com/en/product/motion-f20 and https://www.stassen.nl/images/ML-Motion-F20-Spec-Sheet-rev0.pdf give '92 dB' without reference",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "MartinLogan publishes no power handling; top of 'Recommended Amp Power 20 - 300 watts' (https://www.martinlogan.com/uploads/documents/manuals/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf; https://www.martinlogan.com/en/product/motion-f20; https://www.stassen.nl/images/ML-Motion-F20-Spec-Sheet-rev0.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.martinlogan.com/en/product/motion-f20",
+    "https://www.martinlogan.com/uploads/documents/manuals/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf",
+    "https://www.kjwestone.co.uk/wp-content/uploads/2025/07/Motion_XT_Motion_Series_Owners_Manual_REV1.pdf",
+    "https://www.stassen.nl/images/ML-Motion-F20-Spec-Sheet-rev0.pdf",
+    "https://soundandvision.com/node/122265"
+  ],
+  "notes": "3-way floorstander (2023 4th-gen Motion): 1\"×1.4\" Gen2 Obsidian Folded Motion tweeter, 5.5\" woven-fibreglass midrange, 2× 6.5\" aluminium-cone woofers, crossover 230/2,600 Hz, 35 Hz–25 kHz ±3 dB. Rated only: 4 Ω, 92 dB at 2.83 V/m (reference stated in the owner's manual; product page/spec sheet omit it), recommended amp 20–300 W. No bench measurement found (Sound & Vision review of F20/C10/B10 has no Test Bench; HFN lab-tested only the XT F200 and the B10). Do NOT transfer old Motion 20/20i data. FOR THE CHECKER: (1) min impedance unpublished → null; (2) power handling 300 W = top of amp range, verify; (3) sibling B10 measured ~4–5 dB below its identical 92 dB rating (HFN 87.9 dB) – the F20's 92 dB rating may be similarly optimistic, unverified."
+}
