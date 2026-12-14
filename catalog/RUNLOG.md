@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-14 16:38 (Asia/Shanghai) – batch 78, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (audiolab-7000cdt, 7000n-play, 9000cdt, 9000n, 3000a, 3000cd, 6000a-mkii, 6000cdt-mkii, 9000p, 9000q, 8300xp, 8300mb, 8300cdq, ppa7, d7); needs_review: 0. Measured: HFN 9000N, 9000P, 9000Q; Hi-Fi World 8300CDQ; rest rated. product_type fixed to CD transport (6000CDT, 6000CDT MKII, 7000CDT, 9000CDT) and CD player (with DAC) (3000CD). Audiolab continues at audiolab-d9 (474 todo rows left).
+- For the checker / owner: Audiolab "line sens at volume 0 dB" vs +8 dB line stage – 3000A stored 28.8 dB derived, 6000A MKII 0.283 V/37 dB derived (verify; same as 7000A/9000A question); 9000P rated RCA 29 dB = power stage only (HFN XLR 23.1 dB); 9000N/D7/3000CD/7000N DR = rated S/N; 9000N/9000Q/D7/PPA7 single 120 Ω Zout not split RCA/XLR; 8300CDQ max out stored at max volume (3/6 V measured vs 2.1/4.2 V rated) – rule for DACs with volume needed; 8300XP/MB Zin RCA/XLR swapped by some retailers/German manual; PPA7 100 pF/100 Ω chosen presets; CD transports 16-bit derived.
+- Checked: 15 (batch-76 Moon 641, ACE, 110LP v2, 310LP, 250i v2, 341, 371, 461, 491, 681; batch-77 761, 791, 861, 891, 888): 13 checked, 2 needs_review (341: sibling 371 measured 37.5 dB/8k RCA/19.2k XLR vs identical ratings 40 dB/9.5k; 791: rated max gain 13.5 dB web vs 10 dB manuals). Fixes: 791 THD+N 0.0003 → 0.0004 % (was IMD); 891 DAC THD+N 0.00008 → 0.0003 % (HFN figure distortion-only); 888 RCA sens 2.4 → 3.0 V from measured RCA gain. Settled: 37 dB on ACE/250i v2 (HFN 250i v1 36.5 dB), 110LP v2/491 MC presets are maker suggestions, 371 gain 37.5 dB, 681 6.5 V, 891 XLR Zout 96 Ω (both legs), 888 price per unit, 791 inputs 2 RCA + 1 XLR. Remaining unchecked: batch 77 (rest)/78.
+- Owner ideas: Moon single rated Zin → RCA only, XLR verify/null (Stereophile splits vary per model); Moon "max gain 13.5 dB" may include input offset (891 measured 9.7); RCA-sensitivity-from-measured-RCA-gain rule (888 fixed, Pass XA200.8/Xs 300 still needs_review); 250i v2 French manual 34 dB; earlier open items unchanged.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). simaudio.com PDFs 403 via curl (WebFetch OK); SoundStage! lab pages (310LP, 761, 791), HFN 861/371 lab nodes, soundnews, audio.com.pl 6000A MkII PDF, heimkino.de 8300 datasheets (Shopify redirect), cobra.fr unreachable; hifinews.com /content/ worked for 9000P/9000Q.
+- Validator: 0 errors, 346 warnings (1146 files; new 0).
+
 ## 2026-12-14 04:38 (Asia/Shanghai) – batch 77, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (moon-761, 791, 861, 891, 888, 850p, 610lp, 810lp, 260d, voice-22; audiolab-6000a-play, 7000a, 9000a, 6000cdt, 6000n-play); needs_review: 0. Measured: Stereophile 861, 888, 850P, 891 (+HFN); HFN + Stereophile Voice 22; HFN 9000A; Hi-Fi World 6000A Play, 6000N Play; rest rated. Moon queue done; Audiolab continues at audiolab-7000cdt (489 todo rows left).
