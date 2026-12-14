@@ -168,7 +168,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 118.9,
-      "thdPlusNPct": 8e-05,
+      "thdPlusNPct": 0.0003,
       "intrinsicJitterPs": 8,
       "chipset": "2× ESS ES9038PRO (8-channel, dual mono; MDE-3, FPGA)"
     }
@@ -251,9 +251,9 @@
       "status": "verify"
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://www.stereophile.com/content/moon-891-streaming-preamplifier-more-measurements: balanced output impedance measured 96 Ω at all audio frequencies. https://hifinews.com/node/135281: '12.5V from a 47ohm source' (XLR) – conflict (HFN may quote per leg); rated 50 Ω single figure (https://simaudio.com/en/product/891-network-player-preamplifier/; https://simaudio.com/wp-content/uploads/2023/05/User-Manual-891-_En-1.pdf); higher value stored",
+      "source": "https://www.stereophile.com/content/moon-891-streaming-preamplifier-more-measurements: balanced output impedance measured 96 Ω at all audio frequencies. https://hifinews.com/node/135281: '12.5V from a 47ohm source' (XLR) – conflict (HFN may quote per leg); rated 50 Ω single figure (https://simaudio.com/en/product/891-network-player-preamplifier/; https://simaudio.com/wp-content/uploads/2023/05/User-Manual-891-_En-1.pdf); higher value stored. Checker 2026-12-14 (batch 78): Stereophile states 96 Ω balanced (single-ended 50 Ω) – a differential source is the sum of both legs, and HFN's 47 Ω ≈ one leg (2 × 47 ≈ 94 ≈ 96). 96 Ω is what a downstream XLR input sees; kept",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.1.maxOutputVrms": {
       "source": "https://hifinews.com/node/135281: max balanced output 12.5 Vrms (lab table); https://www.stereophile.com/content/moon-891-streaming-preamplifier-more-measurements: balanced reached 12.1 V at 0.045% THD without clipping (1% not reached). Not published by Moon",
@@ -272,8 +272,8 @@
       "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://hifinews.com/node/135281: distortion 0.00008% at 1 kHz/0 dBFS (0.0009% at −30 dBFS; 20 kHz 0.00095%); https://www.stereophile.com/content/moon-891-streaming-preamplifier-measurements: 2nd/3rd harmonics near −120 dB (0.0001%). Rated THD+N 0.0003% (https://simaudio.com/en/product/891-network-player-preamplifier/; manual lists it as THD)",
-      "confidence": "measured",
+      "source": "https://www.stereophile.com/content/moon-891-streaming-preamplifier-specifications: 'THD+N: 0.0003%' (https://simaudio.com/en/product/891-network-player-preamplifier/ same). Checker 2026-12-14 (batch 78) fix 0.00008 → 0.0003: the HFN figure (https://hifinews.com/node/135281 lab table 'Distortion (1kHz, 0dBFs/–30dBFs) 0.00008% / 0.0009%') is distortion only, not THD+N – it lies below the 118.9 dB A-wtd noise floor (≈0.00011%), so cannot be a THD+N value. Stereophile harmonics ≈ −120 dB (0.0001%) agree the DAC beats the rating",
+      "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
@@ -426,7 +426,8 @@
     "https://hifinews.com/node/135281",
     "https://hifinews.com/node/135279",
     "https://simaudio.com/en/product/891-network-player-preamplifier/",
-    "https://simaudio.com/wp-content/uploads/2023/05/User-Manual-891-_En-1.pdf"
+    "https://simaudio.com/wp-content/uploads/2023/05/User-Manual-891-_En-1.pdf",
+    "https://www.stereophile.com/content/moon-891-streaming-preamplifier-specifications"
   ],
-  "notes": "North flagship network player / preamp / DAC (MiND 2, MDE-3 with 2× 8-ch ES9038PRO, MM/MC phono). Ports per manual + Stereophile + HFN: inputs.0/1 Phono/A1 RCA as MM/MC, inputs.2 A1 RCA line, inputs.3 A2 RCA, inputs.4 XLR, inputs.5 AES3, inputs.6/7 coax ×2, inputs.8/9 optical ×2, inputs.10 USB-B audio; HDMI eARC, USB-A host, 2× Ethernet, Wi-Fi/BT, 820S PSU socket not modelled. Outputs: outputs.0 RCA, outputs.1 XLR (each fixed/variable). No headphone output. Bench (Stereophile JA sidebars + HFN lab) kept over rated: Zin 11k RCA/44k XLR (rated 22k); Zout 50 Ω RCA, 96 Ω XLR (HFN 47 Ω; rated 50); max gain 9.66/9.75 dB (rated 13.5); max out ≥12.1 V (Stereophile, no clipping) / 12.5 V XLR (HFN); DAC 6.52 V at vol 80, 2.13 V Fixed (Stereophile; HFN 6.34 V XLR); phono 39k/103 Ω, 40.3/58.4 dB at Basic presets; DAC A-wtd S/N 118.9 dB (rated DR 125), distortion 0.00008%, jitter 5–8 ps; S/PDIF to 192 kHz; USB to 768 kHz (rated 384). Line input sensitivity not stored (no clipping point found). FOR THE CHECKER: XLR Zout 96 vs 47 Ω (HFN), USB 768 vs 384 kHz, RCA max out taken from Stereophile's 'very similar' remark."
+  "notes": "North flagship network player / preamp / DAC (MiND 2, MDE-3 with 2× 8-ch ES9038PRO, MM/MC phono). Ports per manual + Stereophile + HFN: inputs.0/1 Phono/A1 RCA as MM/MC, inputs.2 A1 RCA line, inputs.3 A2 RCA, inputs.4 XLR, inputs.5 AES3, inputs.6/7 coax ×2, inputs.8/9 optical ×2, inputs.10 USB-B audio; HDMI eARC, USB-A host, 2× Ethernet, Wi-Fi/BT, 820S PSU socket not modelled. Outputs: outputs.0 RCA, outputs.1 XLR (each fixed/variable). No headphone output. Bench (Stereophile JA sidebars + HFN lab) kept over rated: Zin 11k RCA/44k XLR (rated 22k); Zout 50 Ω RCA, 96 Ω XLR (HFN 47 Ω; rated 50); max gain 9.66/9.75 dB (rated 13.5); max out ≥12.1 V (Stereophile, no clipping) / 12.5 V XLR (HFN); DAC 6.52 V at vol 80, 2.13 V Fixed (Stereophile; HFN 6.34 V XLR); phono 39k/103 Ω, 40.3/58.4 dB at Basic presets; DAC A-wtd S/N 118.9 dB (rated DR 125), distortion 0.00008%, jitter 5–8 ps; S/PDIF to 192 kHz; USB to 768 kHz (rated 384). Line input sensitivity not stored (no clipping point found). FOR THE CHECKER: XLR Zout 96 vs 47 Ω (HFN), USB 768 vs 384 kHz, RCA max out taken from Stereophile's 'very similar' remark. CHECK 2026-12-14 (batch 78): Stereophile (both sidebars + spec sidebar) and HFN lab table re-read – Zin 11k/44k, Zout 50/96 Ω, gain 9.66/9.75 dB, 12.1/12.5 V, phono 39k/103 Ω, 40.3/58.4 dB, S/PDIF 192 kHz, USB 768 kHz, jitter 5/7/8 ps, S/N 118.9 dB confirmed. FIX: dac.thdPlusNPct 0.00008 → 0.0003 (rated THD+N; HFN 0.00008% is distortion without noise). XLR Zout settled: 96 Ω differential (HFN 47 Ω ≈ per leg)."
 }
