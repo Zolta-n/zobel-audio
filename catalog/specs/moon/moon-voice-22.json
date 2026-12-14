@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": 3.5,
-          "sensitivityDb_2_83V_1m": 90.2,
+          "sensitivityDb_2_83V_1m": 88.4,
           "powerHandlingW": 150
         }
       }
@@ -33,9 +33,10 @@
       "status": "filled"
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Hi-Fi News lab report https://www.hifinews.com/node/132782 ('Sensitivity (SPL/1m/2.83V – 1kHz/Mean/IEC) 90.2dB / 88.4dB / 86.0dB'; text: 90.2 dB 'boosted by the lift in response at 1kHz', 'more representative 88.4dB from 500Hz-8kHz') – 1 kHz figure stored per house convention. Stereophile (https://www.everand.com/article/638128414/Measurements): '88dB(B)/2.83V/m'. Rated 89 dB/2.83 V/1 m (https://simaudio.com/en/product/voice-22/; https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf) – already at 2.83 V, no conversion",
+      "source": "Hi-Fi News lab report https://www.hifinews.com/node/132782: 'Sensitivity (SPL/1m/2.83V – 1kHz/Mean/IEC) 90.2dB / 88.4dB / 86.0dB' – 500 Hz–8 kHz mean 88.4 dB stored (house rule for HFN figures, as in the Q Acoustics 5050/3050c and Paradigm Persona B fixes; HFN text says the 1 kHz value is 'boosted by the lift in response at 1kHz'). Stereophile (JA, May 2023, text via https://www.everand.com/article/638128414/Measurements): '88dB(B)/2.83V/m' – agrees within 0.4 dB. Rated 89 dB/2.83 V/1 m (https://simaudio.com/en/product/voice-22/) – already at 2.83 V, no conversion",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.powerHandlingW": {
       "source": "Moon publishes no power handling; upper end of 'Recommended Power 50W – 150W' (https://simaudio.com/en/product/voice-22/; https://cdn.shopify.com/s/files/1/0875/3864/files/2021-08-09_Voice-22-User-Manual_EN-Yo_WEB.pdf; https://hometheaterhifi.com/reviews/speaker/bookshelf/moon-voice-22-bookshelf-loudspeaker-review/)",
@@ -53,5 +54,5 @@
     "https://hometheaterhifi.com/reviews/speaker/bookshelf/moon-voice-22-bookshelf-loudspeaker-review/",
     "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1677-simaudio-moon-voice-22-loudspeakers"
   ],
-  "notes": "2-way bass-reflex standmount (29 mm soft dome with waveguide, 155 mm polypropylene woofer, XO 1.5 kHz), single-wire binding posts; optional Stand 22. Rated (simaudio.com, manual 2021-08-09): 89 dB/2.83 V/1 m, 6 Ω, rec. amp 50–150 W, 55 Hz–24 kHz ±3 dB, 45 Hz–30 kHz −6 dB. Measured HFN: 90.2 dB @1 kHz / 88.4 dB mean / 86.0 dB IEC, nominal 4 Ω, min 3.5 Ω @185 Hz, EPDR 1.6 Ω/117 Hz, LF 47 Hz −6 dB; Stereophile (JA, May 2023, text via Everand): 88 dB(B), EPDR 1.63 Ω/117 Hz. Measured beats rated → nominal 4 Ω (rated 6 Ω). FOR THE CHECKER: (1) sensitivity: HFN 1 kHz 90.2 stored per convention but HFN mean 88.4 and Stereophile 88 suggest ~88 is more representative – consider 88.4; (2) power handling estimated from top of rec. amp range; (3) Stereophile measurement page itself not fetched (URL not reachable), Everand copy used; SoundStage!/NRC measurement page blocked."
+  "notes": "2-way bass-reflex standmount (29 mm soft dome with waveguide, 155 mm polypropylene woofer, XO 1.5 kHz), single-wire binding posts; optional Stand 22. Rated (simaudio.com, manual 2021-08-09): 89 dB/2.83 V/1 m, 6 Ω, rec. amp 50–150 W, 55 Hz–24 kHz ±3 dB, 45 Hz–30 kHz −6 dB. Measured HFN: 90.2 dB @1 kHz / 88.4 dB mean / 86.0 dB IEC, nominal 4 Ω, min 3.5 Ω @185 Hz, EPDR 1.6 Ω/117 Hz, LF 47 Hz −6 dB; Stereophile (JA, May 2023, text via Everand): 88 dB(B), EPDR 1.63 Ω/117 Hz. Measured beats rated → nominal 4 Ω (rated 6 Ω). FOR THE CHECKER: (1) sensitivity: HFN 1 kHz 90.2 stored per convention but HFN mean 88.4 and Stereophile 88 suggest ~88 is more representative – consider 88.4; (2) power handling estimated from top of rec. amp range; (3) Stereophile measurement page itself not fetched (URL not reachable), Everand copy used; SoundStage!/NRC measurement page blocked. | Check 2026-12-14 (batch 79): re-opened HFN lab report (node/132782: 90.2/88.4/86.0 dB 1 kHz/mean/IEC at 2.83 V; min 3.5 Ω @185 Hz, max 28 Ω @76 Hz; phase −57°/+54°; text 'nominal a low 4ohm', EPDR 1.6 Ω/117 Hz), Stereophile measurements via Everand (88 dB(B)/2.83 V/m; EPDR minima 1.9/2.1/1.63/2.24 Ω) and simaudio.com (89 dB/2.83 V/1 m, 6 Ω, rec. 50–150 W, 55 Hz–24 kHz ±3 dB; page now shows CAD 4,000). FIX: sensitivity 90.2 → 88.4 dB/2.83 V (HFN 1 kHz → 500 Hz–8 kHz mean per house rule; corroborated by Stereophile 88 dB(B)) → measured/filled/corroborated. Nominal 4 Ω and min 3.5 Ω confirmed (Everand text 'below 3 ohms for much of the bass and midrange' is ambiguous – likely refers to EPDR; HFN modulus kept). Power handling 150 W estimated_typical/verify unchanged (maker publishes none). Stereophile.com and SoundStage! measurement pages not reached."
 }

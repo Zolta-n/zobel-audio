@@ -71,7 +71,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 115,
-      "thdPlusNPct": 5e-05,
+      "thdPlusNPct": 0.001,
       "intrinsicJitterPs": 18,
       "chipset": "ESS ES9038PRO"
     }
@@ -165,9 +165,10 @@
       "status": "filled"
     },
     "dac.thdPlusNPct": {
-      "source": "https://cdn.shopify.com/s/files/1/0749/7708/3672/files/HFN_Mar_Audiolab_9000N_Reprint.pdf: HFN distortion 1 kHz 0 dBFS 0.00005% (−30 dBFS 0.0003%; 20 kHz 0 dBFS 0.0003%) – HFN distortion mapped to THD+N per family precedent. Rated THD <0.001% @2.05 V (https://www.sevenoakssoundandvision.co.uk/p-61236-audiolab-9000n-play-wireless-music-streamer.aspx)",
-      "confidence": "measured",
-      "status": "filled"
+      "source": "https://fidelity-hh.de/en/collections/marken/products/9000-n: 'THD <0.001% (1kHz @ 2.05Vrms)' – rated ceiling, published as THD (upper bound); https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000n-wireless-audio-streaming-player 'Less than 0.001%'; https://www.sevenoakssoundandvision.co.uk/p-61236-audiolab-9000n-play-wireless-music-streamer.aspx (collector source, same table). HFN 1 kHz 0 dBFS 0.00005% (https://cdn.shopify.com/s/files/1/0749/7708/3672/files/HFN_Mar_Audiolab_9000N_Reprint.pdf) is distortion-only (below the 115 dB A-wtd noise floor ≈0.00018%), so not usable as THD+N",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     },
     "dac.intrinsicJitterPs": {
       "source": "https://cdn.shopify.com/s/files/1/0749/7708/3672/files/HFN_Mar_Audiolab_9000N_Reprint.pdf: HFN jitter 18 ps (48 kHz) / 12 ps (96 kHz) / 9 ps (192 kHz) – 48 kHz figure stored (worst case, as for audiolab-9000a)",
@@ -186,7 +187,8 @@
     "https://cdn.shopify.com/s/files/1/0749/7708/3672/files/HFN_Mar_Audiolab_9000N_Reprint.pdf",
     "https://www.hifinews.com/node/133859",
     "https://www.sevenoakssoundandvision.co.uk/p-61236-audiolab-9000n-play-wireless-music-streamer.aspx",
-    "https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000n-wireless-audio-streaming-player"
+    "https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000n-wireless-audio-streaming-player",
+    "https://fidelity-hh.de/en/collections/marken/products/9000-n"
   ],
-  "notes": "Flagship network streamer/DAC (2024), ES9038PRO with OP275G output op-amps, MQA, UPnP/OpenHome, own app (not Play-Fi). Ports: inputs.0 USB-B (PC); outputs.0 RCA, outputs.1 XLR, outputs.2 coax (500 ±50 mVpp, 75 Ω), outputs.3 Toslink; USB-A (drive playback), Wi-Fi/Ethernet and 12 V triggers not modelled; no coax/optical/HDMI inputs, no headphone out. MEASURED (Hi-Fi News Mar 2025 lab report, Audiolab-hosted reprint): XLR max 4.22 Vrms, XLR Zout 115 Ω, A-wtd S/N 115.0 dB USB / 114.9 dB network, distortion 0.00005% (1 kHz 0 dBFS), jitter 18/12/9 ps (48/96/192 kHz), response +0.0/−0.4 dB 20 Hz–20 kHz, −9.6 dB 45 kHz, separation >105 dB. RATED (Sevenoaks spec table, Audio Advisor agree): variable 0–2.05 V, Zout 120 Ω, THD <0.001%, S/N >116 dB RCA / >120 dB XLR, PCM 768/32, DSD512 native, digital out 192/24. FOR THE CHECKER: RCA 2.05 V assumed from the single rated range (XLR ~2× measured); HFN gave no RCA figures; USB-B rates are device-wide figures (verify; 705.6/768 kHz stated 'via app streaming'); USB mode (async) not published; measured S/N (115) is below rated XLR >120 dB. audiolab.co.uk/9000n page not fetched; hifinews.com /content/ lab page not fetched (reprint used)."
+  "notes": "Flagship network streamer/DAC (2024), ES9038PRO with OP275G output op-amps, MQA, UPnP/OpenHome, own app (not Play-Fi). Ports: inputs.0 USB-B (PC); outputs.0 RCA, outputs.1 XLR, outputs.2 coax (500 ±50 mVpp, 75 Ω), outputs.3 Toslink; USB-A (drive playback), Wi-Fi/Ethernet and 12 V triggers not modelled; no coax/optical/HDMI inputs, no headphone out. MEASURED (Hi-Fi News Mar 2025 lab report, Audiolab-hosted reprint): XLR max 4.22 Vrms, XLR Zout 115 Ω, A-wtd S/N 115.0 dB USB / 114.9 dB network, distortion 0.00005% (1 kHz 0 dBFS), jitter 18/12/9 ps (48/96/192 kHz), response +0.0/−0.4 dB 20 Hz–20 kHz, −9.6 dB 45 kHz, separation >105 dB. RATED (Sevenoaks spec table, Audio Advisor agree): variable 0–2.05 V, Zout 120 Ω, THD <0.001%, S/N >116 dB RCA / >120 dB XLR, PCM 768/32, DSD512 native, digital out 192/24. FOR THE CHECKER: RCA 2.05 V assumed from the single rated range (XLR ~2× measured); HFN gave no RCA figures; USB-B rates are device-wide figures (verify; 705.6/768 kHz stated 'via app streaming'); USB mode (async) not published; measured S/N (115) is below rated XLR >120 dB. audiolab.co.uk/9000n page not fetched; hifinews.com /content/ lab page not fetched (reprint used). | Check 2026-12-14 (batch 79): FIXED dac.thdPlusNPct 0.00005 → 0.001 % (rated THD ceiling; HFN 0.00005% is distortion-only and lies below the measured 115 dB A-wtd S/N noise floor ≈0.00018%, so impossible as THD+N – same rule as Moon 891 fix). Confirmed vs HFN reprint spec box: XLR 4.22 Vrms/115 Ω ('XLR out'), A-wtd S/N 115.0/114.9 dB (USB/network; no DR given – S/N proxy kept), jitter 18/12/9 ps, ES9038PRO, USB-B for PC, 768 kHz/DSD512, digital out 192/24. Confirmed vs Audio Advisor + fidelity-hh.de (same table as Sevenoaks): 0–2.05 Vrms, single 120 Ω, S/N >116 RCA/>120 XLR, PCM to 768/32, native DSD64–512, digital out 24/192. Single rated 120 Ω/2.05 V kept on RCA (verify), measured on XLR. Sevenoaks page not re-fetchable (fetch provenance block); fidelity-hh.de used as replacement corroboration."
 }
