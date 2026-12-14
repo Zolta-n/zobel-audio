@@ -1,0 +1,114 @@
+{
+  "id": "audiolab-9000p",
+  "name": "9000P",
+  "category": "power_amp",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.005
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 113
+            },
+            {
+              "ohm": 4,
+              "watts": 188
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 29.0,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/9000p: 'Input impedance 10k ohms'; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf same (not split RCA/XLR)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/products/9000p: 'Input sensitivity 1Vrms (RCA)'; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/9000p: 'Input impedance 10k ohms' – single figure not split by RCA/XLR, applied to XLR as well; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf same",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report: HFN 'Input sensitivity (for 0dBW/100W) 199mV / 2005mV' via balanced input; rated '2Vrms (XLR)' (https://www.audiolab.co.uk/products/9000p; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report: HFN 'Power output (<1% THD, 8/4ohm) 113W / 188W'; dynamic 145/270/285/155 W into 8/4/2/1 Ω. Rated 2×100 W/8 Ω, 2×160 W/4 Ω THD<1% (https://www.audiolab.co.uk/products/9000p; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/9000p: stereo power rated into 8 and 4 Ω only ('2 x 160W into 4 ohms'); HFN dynamic 285 W/2 Ω, 155 W/1 Ω for reference (https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report: HFN 'Output impedance (20Hz–20kHz/100kHz) 0.029–0.080ohm / 0.66ohm' – upper audioband value stored (9000A precedent). No damping factor published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audiolab.co.uk/products/9000p: 'Gain 29dB (RCA) / 23dB (XLR)'; https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf same; consistent with rated 1 Vrms RCA for 100 W/8 Ω (28.28 V → 29.0 dB). HFN measured +23.1 dB via XLR (https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report), matching the rated XLR 23 dB; RCA gain not measured",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/products/9000p: 'Input sensitivity 1Vrms (RCA)' (RCA reference, matches gainDb); XLR 2 Vrms rated / 2.005 V measured (https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audiolab.co.uk/products/9000p",
+    "https://www.musicdirect.com/content/pdfs/AALB9000PB-manual.pdf",
+    "https://hifinews.com/content/audiolab-9000q9000p-preampdac-power-amp-9000p-lab-report",
+    "https://audiot.co.uk/p-32970-audiolab-9000p-power-amplifier-audiolab-audio-t.aspx"
+  ],
+  "notes": "Class-AB stereo/bridgeable power amp (2024), 9000-series platform shared with 9000A. Ports (audiolab.co.uk + manual): inputs.0 RCA, inputs.1 XLR, 12 V trigger (not modelled); one pair of speaker terminals. Bridged mono rated 300 W/8 Ω, 380 W/4 Ω (THD<1%) – not modelled (stereo mode stored). MEASURED (Hi-Fi News lab report, 9000Q/9000P): 113/188 W 8/4 Ω <1% THD (rated 100/160), dynamic 145/270/285/155 W 8/4/2/1 Ω, 12.5 A current limit, Zout 0.029–0.080 Ω 20 Hz–20 kHz (0.66 Ω 100 kHz), sensitivity 199 mV/2005 mV for 0 dBW/100 W via XLR (fixed gain ~+23.1 dB, same as 9000A), A-wtd S/N 92.4/112.2 dB, distortion 0.00045–0.011% 20 Hz–20 kHz @10 W/8 Ω, response −0.15 dB 20 kHz/−1.75 dB 100 kHz. Rated: gain 29 dB RCA/23 dB XLR, sensitivity 1 V RCA/2 V XLR, input impedance '10k ohms' (not split RCA/XLR), THD <0.002% 1 kHz, S/N >112 dB A-wtd, 20 Hz–20 kHz ±0.3 dB. No damping factor published (Zout from HFN). FOR THE CHECKER: speaker gainDb stored for RCA (rated 29 dB; HFN measured only XLR, 23.1 dB – consistent with rated XLR 23 dB); XLR input impedance taken from the single unsplit 10 kΩ figure (verify)."
+}

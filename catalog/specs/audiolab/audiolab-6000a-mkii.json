@@ -1,0 +1,389 @@
+{
+  "id": "audiolab-6000a-mkii",
+  "name": "6000A MKII",
+  "category": "integrated",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.72
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 75
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 37.0,
+          "inputSensitivityVrms": 0.283
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.35,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 116,
+      "thdPlusNPct": 0.001,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: preamp 'Input impedance 10K (Line)' (RCA line 1); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated stage gains +8 dB (preamp, line) + 29 dB (power amp) = 37 dB (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); rated 50 W/8 Ω → √(50×8) = 20.0 Vrms → 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' equals the power-amp section sensitivity (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; the sibling 6000A Play measured 300 mV (Hi-Fi World, see audiolab-6000a-play.json)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: preamp 'Input impedance 10K (Line)' (RCA line 2); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated stage gains +8 dB (preamp, line) + 29 dB (power amp) = 37 dB (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); rated 50 W/8 Ω → √(50×8) = 20.0 Vrms → 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' equals the power-amp section sensitivity (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; the sibling 6000A Play measured 300 mV (Hi-Fi World, see audiolab-6000a-play.json)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: preamp 'Input impedance 10K (Line)' (RCA line 3); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated stage gains +8 dB (preamp, line) + 29 dB (power amp) = 37 dB (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); rated 50 W/8 Ω → √(50×8) = 20.0 Vrms → 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' equals the power-amp section sensitivity (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; the sibling 6000A Play measured 300 mV (Hi-Fi World, see audiolab-6000a-play.json)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: power amplifier section 'Input sensitivity 720mV', gain +29 dB – applied to the RCA power-amp input (50 W/8 Ω = 20 V → 20·log10(20/0.72) = 28.9 dB, consistent); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: '1 x Phono (MM)'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Input impedance … 47k/100pF (Phono MM)'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: '47k/100pF (Phono MM)'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "derived: rated preamp gain +54 dB (Phono MM) minus +8 dB (Line) = 46 dB phono-stage gain (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); cross-check rated sensitivities 3.1 mV vs 720 mV → 47.3 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Optical, Coaxial: 44.1kHz-192kHz' (PCM; no DSD listed) – coax 1",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: max sampling frequency 'Optical, Coaxial: 192kHz' (coax 1); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth (https://www.audiolab.co.uk/products/6000a-mkii)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Optical, Coaxial: 44.1kHz-192kHz' (PCM; no DSD listed) – coax 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: max sampling frequency 'Optical, Coaxial: 192kHz' (coax 2); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth (https://www.audiolab.co.uk/products/6000a-mkii)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Optical, Coaxial: 44.1kHz-192kHz' (PCM; no DSD listed) – optical 1",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: max sampling frequency 'Optical, Coaxial: 192kHz' (optical 1); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth (https://www.audiolab.co.uk/products/6000a-mkii)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Optical, Coaxial: 44.1kHz-192kHz' (PCM; no DSD listed) – optical 2",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: max sampling frequency 'Optical, Coaxial: 192kHz' (optical 2); https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit samples; Audiolab gives only the 192 kHz rate for coax/optical, no bit depth (https://www.audiolab.co.uk/products/6000a-mkii)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: '2 x 50W (8 ohms, THD<1%); 2 x 75W (4 ohms, THD<1%)'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same; hifi.de same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated stage gains +8 dB (preamp, line) + 29 dB (power amp) = 37 dB (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); rated 50 W/8 Ω → √(50×8) = 20.0 Vrms (line input to speaker). Audiolab's rated '720mV (Line, Volume = 0dB)' equals the power-amp section sensitivity (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; the sibling 6000A Play measured 300 mV (Hi-Fi World, see audiolab-6000a-play.json)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated stage gains +8 dB (preamp, line) + 29 dB (power amp) = 37 dB (https://www.audiolab.co.uk/products/6000a-mkii; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx); rated 50 W/8 Ω → √(50×8) = 20.0 Vrms → 20.0/10^(37/20) = 0.283 Vrms. Audiolab's rated '720mV (Line, Volume = 0dB)' equals the power-amp section sensitivity (20 V/10^(29/20) = 0.71 V) and conflicts with the stage gains; the sibling 6000A Play measured 300 mV (Hi-Fi World, see audiolab-6000a-play.json)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: pre-out 'Output impedance 120 ohms'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'Output voltage 2.3V max. (Volume = 0dB)'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: headphone amp 'Output impedance 2.35 ohms', load 20–600 Ω; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: DAC 'S/N >116dB (A-weighted)' – rated A-wtd S/N used as DR proxy; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: DAC 'THD <0.001% (1KHz @ 0dBFS)' – rated ceiling; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.audiolab.co.uk/products/6000a-mkii: 'ES9038Q2M'; https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.audiolab.co.uk/products/6000a-mkii",
+    "https://www.sevenoakssoundandvision.co.uk/p-69008-audiolab-6000a-mkii-integrated-amplifier.aspx",
+    "https://hifi.de/test/audiolab-6000a-mkii-test-233423"
+  ],
+  "notes": "Class-AB integrated (2025), successor to 6000A: ES9038Q2M DAC, MM phono, HDMI ARC (no connector type – not modelled), Bluetooth aptX/aptX HD (not modelled). Ports (audiolab.co.uk): inputs.0–2 RCA line, inputs.3 RCA power-amp in, inputs.4 MM phono, inputs.5–6 coax, inputs.7–8 Toslink; no USB DAC input, no XLR. Outputs: speaker (one pair), outputs.1 RCA pre-out, outputs.2 6.3 mm headphone; 12 V trigger in/out not modelled. RATED ONLY (no bench test found; audio.com.pl lab PDF blocked by robots, hifi.de/areadvd no measurements): 50/75 W 8/4 Ω THD<1%, max current 11 A, power-amp gain +29 dB / 720 mV, THD <0.003% @50 W, S/N >109 dB; preamp +8 dB line / +54 dB MM, line Zin 10 kΩ, MM 47 k/100 pF, 3.1 mV, S/N >110 dB line / >79 dB MM, pre-out 2.3 V max / 120 Ω; DAC S/N >116 dB A-wtd, THD <0.001%, 2.05 Vrms, coax/optical 44.1–192 kHz; HP Zout 2.35 Ω, 20–600 Ω, THD <0.01% @50 mW. NOT FOUND: damping factor/speaker Zout (HFN 6000A data not transferred: different model), power-in impedance, headphone max V/current/power. FOR THE CHECKER: line sensitivity/gain stored DERIVED 0.283 V / 37 dB from stage gains (verify) instead of the rated 720 mV (= power-amp section figure; same conflict as 6000A Play, where 300 mV was measured); phono gain 46 dB derived (54 − 8); DAC DR = rated A-wtd S/N; S/PDIF 24-bit derived from the interface standard."
+}

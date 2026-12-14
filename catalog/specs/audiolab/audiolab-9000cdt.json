@@ -1,0 +1,79 @@
+{
+  "id": "audiolab-9000cdt",
+  "name": "9000CDT",
+  "category": "source",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD/CD-R/CD-RW transport plus USB-A file playback (MP3/WMA/AAC/WAV) – all PCM; no DSD/SACD; coax output per https://audiolab.co.uk/9000cdt",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://audiolab.co.uk/9000cdt: 'Sampling rate 44.1kHz' – 48 kHz files are resampled to 44.1 kHz; https://www.digitalcinema.com.au/media/digitalcinema/product-spec/Audiolab-9000CDT-CD-USB-HDD-player/Audiolab-9000CDT-CD-USB-HDD-player-Spec_1.pdf 44.1 kHz; https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000cdt-cd-transport same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: CD-DA is 16-bit PCM; HFN notes the CD '16-bit data pattern' (https://audiolab.co.uk/cdn/shop/files/HFN-Aug-Audiolab-9000CDT_9000A_Reprint.pdf); Audiolab publishes no bit depth. USB WAV could be 24-bit – not stated, hence verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD/CD-R/CD-RW transport plus USB-A file playback (MP3/WMA/AAC/WAV) – all PCM; no DSD/SACD; optical output per https://audiolab.co.uk/9000cdt",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://audiolab.co.uk/9000cdt: 'Sampling rate 44.1kHz' – 48 kHz files are resampled to 44.1 kHz; https://www.digitalcinema.com.au/media/digitalcinema/product-spec/Audiolab-9000CDT-CD-USB-HDD-player/Audiolab-9000CDT-CD-USB-HDD-player-Spec_1.pdf 44.1 kHz; https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000cdt-cd-transport same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD-DA is 16-bit PCM; HFN notes the CD '16-bit data pattern' (https://audiolab.co.uk/cdn/shop/files/HFN-Aug-Audiolab-9000CDT_9000A_Reprint.pdf); Audiolab publishes no bit depth. USB WAV could be 24-bit – not stated, hence verify",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audiolab.co.uk/9000cdt",
+    "https://www.digitalcinema.com.au/media/digitalcinema/product-spec/Audiolab-9000CDT-CD-USB-HDD-player/Audiolab-9000CDT-CD-USB-HDD-player-Spec_1.pdf",
+    "https://www.audioadvisor.com/collections/audiolab/products/audiolab-9000cdt-cd-transport",
+    "https://audiolab.co.uk/cdn/shop/files/HFN-Aug-Audiolab-9000CDT_9000A_Reprint.pdf"
+  ],
+  "notes": "Flagship CD transport (2023/24; no DAC, no analogue out). Ports: outputs.0 S/PDIF coax (differential line driver), outputs.1 Toslink; USB-A input plays WAV/WMA/AAC/MP3 (FAT12/16/32; 44.1/48 kHz media per HFN) – not a port type; 12 V trigger not modelled. RATED (audiolab.co.uk, Digital Cinema spec sheet, Audio Advisor agree): digital out 500 ±50 mVpp, 75 Ω, 44.1 kHz (48 kHz files resampled); THD <0.002%, standby <0.5 W. MEASURED (Hi-Fi News Aug 2024, via the 9000A's DAC, https://audiolab.co.uk/cdn/shop/files/HFN-Aug-Audiolab-9000CDT_9000A_Reprint.pdf): jitter 118 ps with CD (HFN: limited by the 16-bit data pattern) vs 8 ps with 48 kHz 24-bit LPCM, A-wtd S/N 109.1 dB, distortion 0.0003% (1 kHz 0 dBFS) – these describe the transport+9000A chain, so not stored as transport port values (118 ps is in the 9000A record's notes). FOR THE CHECKER: bit depth derived 16-bit (verify; USB WAV could be 24-bit). devices.csv product_type should read CD transport (no SACD)."
+}

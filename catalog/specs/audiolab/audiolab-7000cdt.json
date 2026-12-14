@@ -1,0 +1,78 @@
+{
+  "id": "audiolab-7000cdt",
+  "name": "7000CDT",
+  "category": "source",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD/CD-R/CD-RW transport plus USB-A file playback (MP3/WMA/AAC/WAV) – all PCM; no DSD/SACD; coax output per https://www.audiolab.co.uk/7000cdt/",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000cdt/: 'Sampling rate 44.1kHz' (only rate stated, applies to both S/PDIF outputs); https://www.stassen.nl/images/Audiolab 7000CDT specs.pdf same; https://www.audioadvisor.com/products/audiolab-7000cdt-cd-transport same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "derived: CD-DA is 16-bit PCM; Audiolab publishes no bit depth (https://www.audiolab.co.uk/7000cdt/). USB-A WAV playback could carry 24-bit material – not stated, hence verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD/CD-R/CD-RW transport plus USB-A file playback (MP3/WMA/AAC/WAV) – all PCM; no DSD/SACD; optical output per https://www.audiolab.co.uk/7000cdt/",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.audiolab.co.uk/7000cdt/: 'Sampling rate 44.1kHz' (only rate stated, applies to both S/PDIF outputs); https://www.stassen.nl/images/Audiolab 7000CDT specs.pdf same; https://www.audioadvisor.com/products/audiolab-7000cdt-cd-transport same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: CD-DA is 16-bit PCM; Audiolab publishes no bit depth (https://www.audiolab.co.uk/7000cdt/). USB-A WAV playback could carry 24-bit material – not stated, hence verify",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audiolab.co.uk/7000cdt/",
+    "https://www.stassen.nl/images/Audiolab 7000CDT specs.pdf",
+    "https://www.audioadvisor.com/products/audiolab-7000cdt-cd-transport"
+  ],
+  "notes": "Dedicated CD transport (2023; no DAC, no analogue out). Ports: outputs.0 S/PDIF coax, outputs.1 Toslink; USB-A input plays MP3/WMA/AAC/WAV from FAT12/16/32 storage (not a port type); 12 V trigger not modelled. All RATED (audiolab.co.uk, Stassen Benelux sheet, Audio Advisor agree): digital out 500 ±50 mVpp, 75 Ω, 44.1 kHz; '−0.01 dB 20 Hz–20 kHz', THD <0.002% (digital-domain figures, not stored); standby <0.5 W. No jitter figure ('vanishingly low', crystal master clock); no bench measurement found (HifiPig/What Hi-Fi listening only). FOR THE CHECKER: bit depth not published – 16-bit derived from CD-DA; USB WAV files could be 24-bit, so status verify. devices.csv product_type should read CD transport (no SACD)."
+}

@@ -1,0 +1,111 @@
+{
+  "id": "audiolab-8300xp",
+  "name": "8300XP",
+  "category": "power_amp",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1.1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 140
+            },
+            {
+              "ohm": 4,
+              "watts": 230
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.05,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/8300xp/: 'Input impedance 15k (balanced) 10k (unbalanced)' → RCA 10 kΩ. CONFLICT: retailer copy https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier lists '15K (Unbalanced), 10K (Balanced)' (swapped) – maker kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/8300xp/: 'Input sensitivity 1100mV' (single figure, applied to RCA); https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier '1100mV RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/8300xp/: '15k (balanced)'. CONFLICT: https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier says 10K balanced (swapped) – maker kept",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.audiolab.co.uk/8300xp/: '140W RMS (8Ω <1% THD, 1kHz stereo)', '230W RMS (4Ω …)'; https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier '2 x 140 W (8 Ω), 2 x 230 W (4 Ω)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.audiolab.co.uk/8300xp/: power rated into 8 and 4 Ω only (stereo mode)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: 8 Ω / damping factor 160 (https://www.audiolab.co.uk/8300xp/) = 0.05 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.audiolab.co.uk/8300xp/: 'Gain 29dB @ 1kHz (stereo)'; cross-check derived √(140×8)=33.5 V / 1.1 V → 29.7 dB (consistent)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.audiolab.co.uk/8300xp/: 'Input sensitivity 1100mV'; https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.audiolab.co.uk/8300xp/",
+    "https://www.theaudiotailor.com.au/products/audiolab-8300xp-power-amplifier"
+  ],
+  "notes": "Class-AB stereo power amp (8300 series, ~2014), bridgeable. All values RATED – no bench measurement found (hifireport/What Hi-Fi/Hi-Fi Choice listening only). Ports: inputs.0 RCA, inputs.1 XLR (front selector), outputs.0 speaker (bi-wire terminals = one output per channel); 12 V trigger not modelled. Rated: 140 W/8 Ω, 230 W/4 Ω stereo; BRIDGED mono 480 W/8 Ω with 36 dB gain (not modelled); gain 29 dB; sensitivity 1.1 V; DF 160; THD 0.004% @20 W (maker) vs '<0.04%' (Audio Tailor – likely typo); S/N 113 dB. FOR THE CHECKER: Zin balanced/unbalanced swapped between maker (15k bal/10k unbal, stored) and retailer copy; XLR sensitivity not stated separately (null). Heimkino/Shopify German datasheet PDF was not fetchable."
+}

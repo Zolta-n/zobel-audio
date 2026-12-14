@@ -1,0 +1,125 @@
+{
+  "id": "audiolab-7000n-play",
+  "name": "7000N Play",
+  "category": "source",
+  "manufacturer": "Audiolab",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 100,
+          "maxOutputVrms": 2.1
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.0005,
+      "chipset": "ESS ES9038Q2M"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: D/A output impedance 100 Ω; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx 'output impedance 100 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: variable output 0–2.1 V (top of range = max); https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx: coax digital out; no DSD listed for digital outputs; https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: digital out max sampling 192 kHz/24-bit; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: digital out 192 kHz/24-bit; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx: Toslink digital out; no DSD listed; https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: digital out max sampling 192 kHz/24-bit (stated for digital outputs, not split coax/optical); https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: digital out 192 kHz/24-bit; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: S/N >115 dB A-weighted; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same – rated S/N used as DR proxy (lower bound; no DR figure published), per family convention",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: 'THD <0.0005% (1 kHz @ 2.1 Vrms)' – published as THD, not THD+N (upper bound); https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf: 'ESS Sabre ES9038Q2M'; https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stassen.nl/images/Audiolab_7000Nplay_specs.pdf",
+    "https://audiot.co.uk/p-31338-audiolab-7000n-play-wireless-music-streamer-audio-t.aspx",
+    "https://www.whathifi.com/reviews/audiolab-7000n-play"
+  ],
+  "notes": "DTS Play-Fi network streamer (2023) with ES9038Q2M DAC. No audio inputs (Wi-Fi/Ethernet streaming; rear USB = firmware only per Stassen sheet; no USB audio, coax/optical in, HDMI or Bluetooth per Audio T). Ports: outputs.0 RCA analogue (fixed or variable 0–2.1 V), outputs.1 coax (500 ±50 mVpp, 75 Ω), outputs.2 Toslink. All RATED (Stassen Benelux sheet and Audio T copy agree): Zout 100 Ω, S/N >115 dB A, THD <0.0005% @2.1 V, response ±0.5 dB, DAC path max 192 kHz/24-bit, no DSD mentioned. No bench measurement found (What Hi-Fi, Future Audiophile listening only). audiolab.co.uk 7000N Play page not fetched this run. FOR THE CHECKER: rated S/N stored as DR; like the 6000N Play, Play-Fi may resample to 16/48 outside Critical Listening mode (not verified for 7000N)."
+}
