@@ -2,6 +2,7 @@ import { unstable_rethrow } from "next/navigation";
 import { createServerSupabaseClient } from "@/lib/supabase-server";
 import { SEED_CATALOG } from "@/lib/seedCatalog";
 import { isSupabaseConfigured } from "@/lib/env";
+import { fetchAllRows } from "@/lib/fetchAllRows";
 import { getViewer, canViewComponent, type Viewer } from "@/lib/entitlements";
 import type { UIComponent } from "@/types";
 
@@ -88,18 +89,19 @@ export async function getComponents(): Promise<UIComponent[]> {
   try {
     const viewer = await getViewer();
     const supabase = await createServerSupabaseClient();
-    let query = supabase
-      .from("components")
-      .select(COLUMNS)
-      // Hide admin-deactivated (soft-deleted) components from the public catalog.
-      .neq("active", false);
-
     const filter = visibilityFilter(viewer);
-    if (filter) query = query.or(filter);
 
-    const { data, error } = await query.order("category").order("name");
-    if (error) throw error;
-    return (data ?? []).map(rowToComponent);
+    // Paged: the catalogue is past PostgREST's 1000-row response cap.
+    const data = await fetchAllRows<ComponentRow>((from, to) => {
+      let query = supabase
+        .from("components")
+        .select(COLUMNS)
+        // Hide admin-deactivated (soft-deleted) components from the public catalog.
+        .neq("active", false);
+      if (filter) query = query.or(filter);
+      return query.order("category").order("name").order("id").range(from, to);
+    });
+    return data.map(rowToComponent);
   } catch (err) {
     unstable_rethrow(err);
     // Never fail silently here: a swallowed error looks identical to a working

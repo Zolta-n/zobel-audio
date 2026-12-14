@@ -23,12 +23,17 @@ export default function ComponentSearch({
   const [selectedBrands, setSelectedBrands] = useState<Set<string>>(new Set());
   const [expandedBrands, setExpandedBrands] = useState<Set<string>>(new Set());
 
-  const q = query.toLowerCase();
+  // Every word must appear in "brand name", so "rega planar 3" matches
+  // manufacturer "Rega" + name "Planar 3 + Nd3".
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
 
-  // Step 1: category + text filter (existing logic)
+  // Step 1: category + text filter
   const filtered = catalog.filter(c => {
     if (category !== "all" && c.category !== category) return false;
-    if (q && !c.name.toLowerCase().includes(q) && !(c.manufacturer ?? "").toLowerCase().includes(q)) return false;
+    if (terms.length) {
+      const haystack = `${c.manufacturer ?? ""} ${c.name}`.toLowerCase();
+      if (!terms.every(t => haystack.includes(t))) return false;
+    }
     return true;
   });
 
