@@ -61,12 +61,13 @@ export default function TermsPage() {
         the service.
       </p>
 
-      <h2>Paid features</h2>
+      <h2>Free use and restricted features</h2>
       <p>
-        Certain features — currently the ability to add and re-collect catalogue components, which
-        consume paid third-party services on our side — are limited to paid accounts. Where a
-        feature is paid, that will be evident before you use it. Terms specific to billing, renewal
-        and refunds will be published here alongside the payment process when it launches.
+        The service is currently free. Adding and re-collecting catalogue components consume paid
+        third-party services on our side, so for now they are limited to the site&rsquo;s
+        administrators. A paid plan with additional features may be offered later; if it is, that
+        will be evident before you use it, and terms covering billing, renewal and refunds will be
+        published here first. See <Link href="/about">how {SITE_NAME} is funded</Link>.
       </p>
 
       <h2>Contributions</h2>
@@ -92,14 +93,6 @@ export default function TermsPage() {
         <li>Do not submit false, misleading or infringing information.</li>
         <li>Do not use the service unlawfully or to harm others.</li>
       </ul>
-
-      <h2>Affiliate links</h2>
-      <p>
-        Some links to retailers are affiliate links, and we may earn a commission from qualifying
-        purchases made through them. This never changes the price you pay, and it does not influence
-        the engine&rsquo;s verdicts, which are calculated from specifications alone. See the{" "}
-        <Link href="/disclosure">affiliate disclosure</Link> for detail.
-      </p>
 
       <h2>Availability</h2>
       <p>

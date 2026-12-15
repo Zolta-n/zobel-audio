@@ -39,15 +39,27 @@ export function CatalogManager({ rows }: { rows: CatalogRow[] }) {
     }
   }
 
+  const patch = (id: string, body: Record<string, unknown>) =>
+    fetch(`/api/components/${id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+
   const setActive = (id: string, active: boolean) =>
     act(
       id,
-      () => fetch(`/api/components/${id}`, {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ active }),
-      }),
+      () => patch(id, { active }),
       active ? "Reactivated." : "Deactivated (hidden from the public catalog).",
+    );
+
+  const setVerified = (id: string, verified: boolean) =>
+    act(
+      id,
+      () => patch(id, { verified }),
+      verified
+        ? "Marked verified — the public page now shows the \"Specs checked\" badge."
+        : "Verified flag removed.",
     );
 
   const remove = (id: string, name: string) => {
@@ -96,6 +108,9 @@ export function CatalogManager({ rows }: { rows: CatalogRow[] }) {
                 </td>
                 <td>
                   <div className="flex gap-2 justify-end">
+                    <button className="adm-btn" disabled={busy === r.id} onClick={() => setVerified(r.id, !r.verified)}>
+                      {r.verified ? "Unverify" : "Verify"}
+                    </button>
                     <button className="adm-btn" disabled={busy === r.id} onClick={() => setActive(r.id, !r.active)}>
                       {r.active ? "Deactivate" : "Reactivate"}
                     </button>

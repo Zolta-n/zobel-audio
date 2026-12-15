@@ -22,7 +22,7 @@ export async function POST(
   if (!viewer.user) return Response.json({ error: "Unauthorized" }, { status: 401 });
   if (!viewer.canSubmit) {
     return Response.json(
-      { error: "Re-collecting specs requires a paid plan", code: "upgrade_required" },
+      { error: "Re-collecting specs isn’t open to the public yet", code: "upgrade_required" },
       { status: 403 },
     );
   }

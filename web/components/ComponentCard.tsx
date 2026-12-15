@@ -2,6 +2,7 @@
 import Link from "next/link";
 import type { UIComponent } from "@/types";
 import { CATEGORY_BADGE } from "@/types";
+import { SPECS_CHECKED_TITLE } from "@/lib/trust";
 
 const CAT_COLOR: Record<string, string> = {
   source: "#7a5c3a", turntable: "#7a5c3a", dac: "#9b4f0a", preamp: "#7a3d10",
@@ -63,6 +64,20 @@ export default function ComponentCard({ component, isFavorite, onToggleFavorite,
               fontFamily: "var(--pa-font-ui)",
             }}>
               {component.manufacturer}
+            </span>
+          )}
+          {component.specsVerified && (
+            <span
+              title={SPECS_CHECKED_TITLE}
+              aria-label="Specs checked"
+              style={{
+                fontSize: "0.68rem",
+                color: "var(--pa-accent2)",
+                fontFamily: "var(--pa-font-ui)",
+                letterSpacing: "0.08em",
+              }}
+            >
+              &#10003;
             </span>
           )}
         </div>

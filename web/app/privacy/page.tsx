@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import LegalPage from "@/components/LegalPage";
 import {
   SITE_OPERATOR,
@@ -122,11 +121,6 @@ export default function PrivacyPage() {
         Where a provider processes data outside the European Economic Area, that transfer relies on
         the safeguards offered by the provider, such as the European Commission&rsquo;s standard
         contractual clauses.
-      </p>
-      <p>
-        If you follow an affiliate link from this site to a retailer, that retailer&rsquo;s own
-        privacy policy governs what happens next. See our{" "}
-        <Link href="/disclosure">affiliate disclosure</Link>.
       </p>
 
       <h2>How long we keep it</h2>

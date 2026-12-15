@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   // billed to us — entitlement gates the spend, the rate limit bounds it.
   if (!viewer.canSubmit) {
     return Response.json(
-      { error: "Collecting component specs requires a paid plan", code: "upgrade_required" },
+      { error: "Collecting component specs isn’t open to the public yet", code: "upgrade_required" },
       { status: 403 },
     );
   }

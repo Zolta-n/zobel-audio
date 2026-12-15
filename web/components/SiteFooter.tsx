@@ -1,18 +1,17 @@
 import Link from "next/link";
-import { AMAZON_DISCLOSURE, SITE_NAME } from "@/lib/legal";
+import { INDEPENDENCE_STATEMENT, SITE_NAME } from "@/lib/legal";
 
 const LINKS = [
   { href: "/components", label: "Components" },
   { href: "/learn", label: "Learn" },
+  { href: "/about", label: "About" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
-  { href: "/disclosure", label: "Disclosure" },
 ];
 
 /**
- * Site-wide footer. Carries the Amazon Associates disclosure, which the
- * Operating Agreement requires to appear clearly and conspicuously on the site
- * itself rather than only inside a linked legal page.
+ * Site-wide footer: navigation, the one-line independence statement (linking
+ * to /about for the detail) and the copyright line.
  */
 export default function SiteFooter() {
   return (
@@ -61,8 +60,8 @@ export default function SiteFooter() {
             margin: "0 auto 18px",
           }}
         >
-          {AMAZON_DISCLOSURE}{" "}
-          <Link href="/disclosure" style={{ color: "rgba(217,119,6,0.9)" }}>
+          {INDEPENDENCE_STATEMENT}{" "}
+          <Link href="/about" style={{ color: "rgba(217,119,6,0.9)" }}>
             How this works
           </Link>
         </p>

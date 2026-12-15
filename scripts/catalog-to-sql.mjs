@@ -23,7 +23,7 @@
  *   - keeps user submissions (created_by IS NOT NULL) untouched, and aborts if
  *     one of them shares an id with a catalog record;
  *   - upserts the catalog rows. Rows whose id already existed keep their
- *     affiliate_url and image_url.
+ *     image_url.
  *
  * Specs are copied unchanged: `null` means "not published", which is what the
  * engine and findMissingSpecs already expect. Provenance (field_meta, sources,
