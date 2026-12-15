@@ -22,19 +22,19 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf (Feb 2025, D-Line table, 2.5-way floorstander column: 2 x LF 18cm, HF 22mm, 980 x 192 x 333 mm, 21.2 kg): '8 ohms (min 5.0)'; retailer copy of maker specs https://www.audiolounge.co.uk/spendor-d72/: '8 ohms (min 5.0)'; Lite Magazin spec box https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf: 'Impedanz: 8 Ohm'",
+      "source": "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf (Feb 2025, D-Line table, 2.5-way floorstander column: 2 x LF 18cm, HF 22mm, 980 x 192 x 333 mm, 21.2 kg): '8 ohms (min 5.0)'; retailer copy of maker specs https://www.audiolounge.co.uk/spendor-d72/: '8 ohms (min 5.0)'; Lite Magazin spec box https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf: 'Impedanz: 8 Ohm'; Spendor D-Line data sheet March 2023 https://hifilounge.co.uk/wp-content/uploads/2023/04/Spendor-D-Line-Data-Sheet_March_2023.pdf: '8 ohms (min 5.0)' for D7.2",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.minImpedanceOhm": {
-      "source": "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf: '8 ohms (min 5.0)' in the D7.2 column; retailer copy https://www.audiolounge.co.uk/spendor-d72/ identical",
+      "source": "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf: '8 ohms (min 5.0)' in the D7.2 column; retailer copy https://www.audiolounge.co.uk/spendor-d72/ identical; Spendor D-Line data sheet March 2023 https://hifilounge.co.uk/wp-content/uploads/2023/04/Spendor-D-Line-Data-Sheet_March_2023.pdf: '8 ohms (min 5.0)' for D7.2",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Rated '90dB for 1 watt at 1 metre' (https://www.audiolounge.co.uk/spendor-d72/; Lite Magazin '90 dB / 1W / 1m' https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf; https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf '90dB'). Converted per src/units.ts at nominal 8 ohm: 2.83 V into 8 ohm = 1.001 W, 90 + 10*log10(2.83^2/8) = 90 + 0.005 = 90.0 dB/2.83 V/1 m",
+      "source": "Rated '90dB for 1 watt at 1 metre' (https://www.audiolounge.co.uk/spendor-d72/; Lite Magazin '90 dB / 1W / 1m' https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf; https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf '90dB'). Converted per src/units.ts at nominal 8 ohm: 2.83 V into 8 ohm = 1.001 W, 90 + 10*log10(2.83^2/8) = 90 + 0.005 = 90.0 dB/2.83 V/1 m. D-Line data sheet March 2023 (https://hifilounge.co.uk/wp-content/uploads/2023/04/Spendor-D-Line-Data-Sheet_March_2023.pdf) also lists '90dB'",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
@@ -50,7 +50,8 @@
   "sources": [
     "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf",
     "https://www.audiolounge.co.uk/spendor-d72/",
-    "https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf"
+    "https://www.spendoraudio.com/wp-content/uploads/Spendor_D72-Lite_Magazin.pdf",
+    "https://hifilounge.co.uk/wp-content/uploads/2023/04/Spendor-D-Line-Data-Sheet_March_2023.pdf"
   ],
-  "notes": "2.5-way reflex floorstander: 2 x 18 cm mid/bass + 22 mm tweeter, crossover 900 Hz / 3.2 kHz, 29 Hz–25 kHz typical in-room, 980 x 192 x 333 mm, 21.2 kg (Spendor overview Feb 2025). Rated: 8 Ω (min 5.0), 90 dB for 1 W/1 m, amp 25–200 W, 200 W unclipped programme. No bench measurement found (no Stereophile/HFN/Erin/ASR; Lite Magazin has no lab data). The 2025 overview's D-Line table has 4 spec columns but 3 model labels – D7.2 values taken from the 2.5-way 2 x 18 cm column, which matches the D7.2 retailer specs (Audio Lounge). Spendor D-Line data sheet PDF (spendoraudio.com/wp-content/uploads/Spendor-D-Line-Data-Sheet_Web_Download.pdf) could not be fetched."
+  "notes": "2.5-way reflex floorstander: 2 x 18 cm mid/bass + 22 mm tweeter, crossover 900 Hz / 3.2 kHz, 29 Hz–25 kHz typical in-room, 980 x 192 x 333 mm, 21.2 kg (Spendor overview Feb 2025). Rated: 8 Ω (min 5.0), 90 dB for 1 W/1 m, amp 25–200 W, 200 W unclipped programme. No bench measurement found (no Stereophile/HFN/Erin/ASR; Lite Magazin has no lab data). The 2025 overview's D-Line table has 4 spec columns but 3 model labels – D7.2 values taken from the 2.5-way 2 x 18 cm column, which matches the D7.2 retailer specs (Audio Lounge). Spendor D-Line data sheet PDF (spendoraudio.com/wp-content/uploads/Spendor-D-Line-Data-Sheet_Web_Download.pdf) could not be fetched. Check 2026-12-15: Spendor D-Line data sheet March 2023 (dealer copy https://hifilounge.co.uk/wp-content/uploads/2023/04/Spendor-D-Line-Data-Sheet_March_2023.pdf) lists D7.2 as 2 x LF 18 cm, 980 x 192 x 333 mm, 21.2 kg, 8 ohms (min 5.0), 90 dB, 25-200 W – confirms the column used from the 2025 overview (whose D-Line header row is shifted). Audio Lounge, Lite Magazin and hifitest.de (maker specs) agree; no bench measurement found."
 }

@@ -12,7 +12,7 @@
         "specs": {
           "kind": "speaker_load",
           "nominalImpedanceOhm": 8,
-          "minImpedanceOhm": 6.6,
+          "minImpedanceOhm": 6.0,
           "sensitivityDb_2_83V_1m": 84.0,
           "powerHandlingW": 100
         }
@@ -28,10 +28,9 @@
       "corroborated": true
     },
     "inputs.0.minImpedanceOhm": {
-      "source": "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_4-5_2023.pdf ('8 ohms (min 6.6)'); https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf ('min 6.6'); https://audiot.co.uk/p-28611-classic-45.aspx (min 6.6 Ω)",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-45-HifiMusik.pdf (Hifi & Musik 9/2023, 'Mätning H&M', impedance graph caption: 'Lägst 6 ohm vid 200 Hz'); rated 'min 6.6' in https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_4-5_2023.pdf and https://audiot.co.uk/p-28611-classic-45.aspx",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
       "source": "Derived from rated 84 dB/1 W/1 m (https://spendoraudio.com/wp-content/uploads/Spendor-Classic-Product-Data-Sheets_4-5_2023.pdf: '84dB for 1 watt at 1 metre'; same figure in https://audiot.co.uk/p-28611-classic-45.aspx) at nominal 8 Ω: 84 + 10·log10(2.83²/8) = 84 + 0.005 = 84.00 → 84.0 dB/2.83 V/1 m (src/units.ts sensitivityDbPer1W inverted)",
@@ -52,7 +51,9 @@
     "https://www.spendoraudio.com/wp-content/uploads/Spendor-Product-Overview-2025.pdf",
     "https://spendoraudio.com/classic-loudspeakers",
     "https://audiot.co.uk/p-28611-classic-45.aspx",
-    "https://www.stereonet.com/reviews/spendor-classic-4-5-mini-monitor-review"
+    "https://www.stereonet.com/reviews/spendor-classic-4-5-mini-monitor-review",
+    "https://spendoraudio.com/wp-content/uploads/Spendor-Classic-45-HifiMusik.pdf",
+    "https://www.spendoraudio.com/wp-content/uploads/Spendor_Classic_45_LP.pdf"
   ],
-  "notes": "2-way sealed compact standmount/shelf: 22 mm polyamide dome tweeter, 15 cm EP77 polymer bass/mid, crossover 4.2 kHz; typical in-room 55 Hz–25 kHz; 308×188×165 mm, 5 kg. Rated (Classic 4/5 datasheet 2023): 8 Ω (min 6.6 Ω), 84 dB for 1 W/1 m, 100 W unclipped programme, amp 25–100 W. At 8 Ω, 84 dB/1 W/1 m = 84.0 dB/2.83 V/1 m (derived, +0.005 dB). StereoNET review repeats 84 dB/1 W/1 m; no lab data found. Low sensitivity – reviewers note it wants a reasonably powerful amp."
+  "notes": "2-way sealed compact standmount/shelf: 22 mm polyamide dome tweeter, 15 cm EP77 polymer bass/mid, crossover 4.2 kHz; typical in-room 55 Hz–25 kHz; 308×188×165 mm, 5 kg. Rated (Classic 4/5 datasheet 2023): 8 Ω (min 6.6 Ω), 84 dB for 1 W/1 m, 100 W unclipped programme, amp 25–100 W. At 8 Ω, 84 dB/1 W/1 m = 84.0 dB/2.83 V/1 m (derived, +0.005 dB). StereoNET review repeats 84 dB/1 W/1 m. Low sensitivity – reviewers note it wants a reasonably powerful amp. Check 2026-12-15: min impedance 6.6 rated → 6.0 Ω measured (Hifi & Musik 9/2023 H&M measurement, 'lowest 6 ohm at 200 Hz'; the article text quotes rated 6.6). H&M gives no measured sensitivity (stated 84 dB); LP 4/2020 lab comment is qualitative only. Other values re-confirmed against datasheet 2023, overview 2025 and Audio T."
 }
