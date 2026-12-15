@@ -10,12 +10,19 @@ import { getViewer, canEditComponent } from "@/lib/entitlements";
 import { createServiceClient } from "@/lib/supabase-admin";
 import { SPECS_CHECKED_TITLE } from "@/lib/trust";
 import GatedNotice from "@/components/GatedNotice";
+import { TrackOnMount } from "@/components/Tracking";
+import { buildDescription, plainLanguageLines, productJsonLd, jsonLdString } from "@/lib/componentSeo";
+import { brandSlug } from "@/lib/brands";
+import { getRelatedComponents } from "@/lib/relatedComponents";
+import { SITE_URL } from "@/lib/legal";
+import { isSupabaseConfigured } from "@/lib/env";
 
 // generateMetadata and the page body both need the component. Cache per request
 // so it costs one query, not two.
 const loadComponent = cache(getComponentById);
 
 const loadOwnership = cache(async (id: string) => {
+  if (!isSupabaseConfigured()) return null;
   const { data } = await createServiceClient()
     .from("components")
     .select("created_by, verified")
@@ -36,9 +43,7 @@ export async function generateMetadata({
   const label = CATEGORY_LABELS_SINGULAR[component.category] ?? "Component";
   const fullName = fullComponentName(component.manufacturer, component.name);
   const title = `${fullName} — ${label} Specifications`;
-  const description =
-    `Full specifications and compatibility data for the ${fullName} ${label.toLowerCase()}. ` +
-    `Check impedance matching, gain staging and power headroom against the rest of your signal chain.`;
+  const description = buildDescription(component);
 
   return {
     title,
@@ -176,11 +181,19 @@ export default async function ComponentPage({
 
   // loadComponent already refused rows this viewer may not see, so reaching
   // here with pendingReview means it is their own submission (or they are admin).
-  const row = await loadOwnership(id);
+  const [row, related] = await Promise.all([loadOwnership(id), getRelatedComponents(component)]);
   const canEdit = !!row && canEditComponent(viewer, row);
+  const summary = plainLanguageLines(component);
+  const jsonLd = component.pendingReview
+    ? null
+    : productJsonLd(component, `${SITE_URL}/components/${component.id}`, buildDescription(component));
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-10">
+      <TrackOnMount event="component_viewed" props={{ category: component.category }} />
+      {jsonLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
+      )}
       {query.upgrade && (
         <div className="mb-6">
           <GatedNotice
@@ -210,6 +223,18 @@ export default async function ComponentPage({
       <nav className="text-sm text-pa-muted mb-6">
         <Link href="/components" className="hover:text-pa-accent-deep underline-offset-2 hover:underline">Components</Link>
         <span className="mx-2">&rsaquo;</span>
+        {component.manufacturer && (
+          <>
+            <span className="mx-2">&rsaquo;</span>
+            <Link
+              href={`/components/brand/${brandSlug(component.manufacturer)}`}
+              className="hover:text-pa-accent-deep underline-offset-2 hover:underline"
+            >
+              {component.manufacturer}
+            </Link>
+          </>
+        )}
+        <span className="mx-2">&rsaquo;</span>
         <span>{CATEGORY_LABELS[component.category]}</span>
         <span className="mx-2">&rsaquo;</span>
         <span className="text-pa-text">{component.name}</span>
@@ -236,6 +261,13 @@ export default async function ComponentPage({
               >
                 <span aria-hidden="true">&#10003;</span> Specs checked
               </p>
+            )}
+            {summary.length > 0 && (
+              <ul className="text-sm text-pa-text mb-2 space-y-0.5">
+                {summary.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
             )}
             {component.note && (
               <p className="text-sm text-amber-700 bg-amber-50 rounded px-3 py-1.5 border border-amber-200">
@@ -315,6 +347,34 @@ export default async function ComponentPage({
           Back to catalog
         </Link>
       </div>
+
+      {/* Related models: plain links, server-rendered, for readers and crawlers */}
+      {(related.length > 0 || component.manufacturer) && (
+        <nav aria-labelledby="related-heading" className="mt-10 pt-6 border-t border-pa-border">
+          <h2 id="related-heading" className="text-xs font-bold uppercase tracking-wider text-pa-muted mb-3">
+            Related {CATEGORY_LABELS[component.category].toLowerCase()}
+          </h2>
+          {related.length > 0 && (
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm mb-4">
+              {related.map((r) => (
+                <li key={r.id}>
+                  <Link href={`/components/${r.id}`} className="text-pa-accent-deep hover:underline underline-offset-2">
+                    {fullComponentName(r.manufacturer, r.name)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+          {component.manufacturer && (
+            <Link
+              href={`/components/brand/${brandSlug(component.manufacturer)}`}
+              className="text-sm text-pa-accent-deep hover:underline underline-offset-2"
+            >
+              All {component.manufacturer} models &rarr;
+            </Link>
+          )}
+        </nav>
+      )}
     </div>
   );
 }

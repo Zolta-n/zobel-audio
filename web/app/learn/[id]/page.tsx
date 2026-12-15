@@ -9,6 +9,7 @@ import {
 } from "@/lib/explainers";
 import { FIGURES } from "@/components/figures";
 import Equation from "@/components/Equation";
+import { LearnReadSentinel } from "@/components/Tracking";
 
 const TIER_ORDER: ExplainerTier[] = ["simple", "theory", "expert"];
 
@@ -156,6 +157,9 @@ export default async function LearnParameterPage({
             ))}
         </section>
       ))}
+
+      {/* Fires learn_read once the reader reaches the end of the article */}
+      <LearnReadSentinel slug={entry.slug} />
 
       {/* CTA back to the tool */}
       <div

@@ -40,8 +40,9 @@ export default function PrivacyPage() {
 
       <h2>What we collect</h2>
       <p>
-        We deliberately collect as little as possible. There is no advertising network, no tracking
-        pixel, and no analytics product on this site.
+        We deliberately collect as little as possible. There is no advertising network and no
+        tracking pixel. We count visits with Plausible, a privacy-friendly analytics tool described
+        below.
       </p>
 
       <h3>If you do not sign in</h3>
@@ -71,6 +72,22 @@ export default function PrivacyPage() {
         </li>
       </ul>
 
+      <h3>If you join the Pro waitlist</h3>
+      <p>
+        Your email address, your answer to &ldquo;What would you pay per month?&rdquo;, which link
+        brought you to the form, and your account id if you are signed in. We use this only to tell
+        you when Pro launches and to decide what to build. No newsletter.
+      </p>
+
+      <h3>Analytics</h3>
+      <p>
+        We use <strong>Plausible Analytics</strong> to see how the site is used: which pages are
+        visited, where visitors come from, and a few anonymous events such as a chain being checked
+        or a Learn page read to the end. Plausible sets no cookies and stores no personal data. It
+        does not keep IP addresses; it counts unique visitors with a daily-rotating hash that
+        cannot identify you or follow you across sites or days. Data is processed in the EU.
+      </p>
+
       <h3>Server logs</h3>
       <p>
         Our hosting provider records standard technical request data, including IP address, for
@@ -85,7 +102,10 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Legitimate interests</strong> — keeping the service secure, available and free
-          from abuse.
+          from abuse, and understanding in aggregate how it is used (Plausible).
+        </li>
+        <li>
+          <strong>Consent</strong> — the Pro waitlist. You can ask us to remove your entry at any time.
         </li>
       </ul>
 
@@ -93,7 +113,8 @@ export default function PrivacyPage() {
       <p>
         {SITE_NAME} sets cookies only where they are strictly necessary to deliver a function you
         have requested. In practice this means session cookies that keep you signed in after you
-        authenticate. There are no advertising, profiling or analytics cookies, which is why you are
+        authenticate. There are no advertising, profiling or analytics cookies (Plausible uses
+        none), which is why you are
         not shown a consent banner — under the ePrivacy rules, strictly necessary cookies do not
         require consent.
       </p>
@@ -116,6 +137,10 @@ export default function PrivacyPage() {
         <li>
           <strong>Zoho</strong> — delivery of authentication emails.
         </li>
+        <li>
+          <strong>Plausible Analytics</strong> (Estonia, EU) — cookie-free, anonymous usage
+          statistics.
+        </li>
       </ul>
       <p>
         Where a provider processes data outside the European Economic Area, that transfer relies on
@@ -129,6 +154,10 @@ export default function PrivacyPage() {
         associated email address, saved chains and favourites are removed. Components you have
         contributed to the public catalogue may remain, since other people&rsquo;s saved chains may
         depend on them, but they are no longer linked to you.
+      </p>
+      <p>
+        Pro waitlist entries are kept until we have announced Pro, or until you ask us to remove
+        yours.
       </p>
 
       <h2>Your rights</h2>

@@ -17,6 +17,7 @@ const NAV = [
   { href: "/submissions", label: "Submissions" },
   { href: "/components", label: "Catalog" },
   { href: "/runs", label: "Runs" },
+  { href: "/waitlist", label: "Waitlist" },
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -15,11 +15,12 @@ export default function LegalPage({
   kicker: string;
   title: string;
   lede: string;
-  /** ISO date (YYYY-MM-DD) this document was last revised. */
-  updated: string;
+  /** ISO date (YYYY-MM-DD) this document was last revised. Omit on pages
+   *  that aren't legal documents (e.g. /pro) to hide the line. */
+  updated?: string;
   children: ReactNode;
 }) {
-  const updatedLabel = new Date(`${updated}T00:00:00Z`).toLocaleDateString("en-GB", {
+  const updatedLabel = updated && new Date(`${updated}T00:00:00Z`).toLocaleDateString("en-GB", {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -51,18 +52,20 @@ export default function LegalPage({
       </div>
 
       <div style={{ maxWidth: "760px", margin: "0 auto", padding: "40px 56px 96px", boxSizing: "border-box" }}>
-        <p
-          style={{
-            fontFamily: "var(--pa-font-ui)",
-            fontSize: "0.66rem",
-            letterSpacing: "0.18em",
-            textTransform: "uppercase",
-            color: "var(--pa-muted)",
-            margin: "0 0 28px",
-          }}
-        >
-          Last updated <time dateTime={updated}>{updatedLabel}</time>
-        </p>
+        {updated && (
+          <p
+            style={{
+              fontFamily: "var(--pa-font-ui)",
+              fontSize: "0.66rem",
+              letterSpacing: "0.18em",
+              textTransform: "uppercase",
+              color: "var(--pa-muted)",
+              margin: "0 0 28px",
+            }}
+          >
+            Last updated <time dateTime={updated}>{updatedLabel}</time>
+          </p>
+        )}
         <div className="pa-prose">{children}</div>
       </div>
     </div>

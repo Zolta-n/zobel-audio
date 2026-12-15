@@ -5,6 +5,7 @@ import type { UIComponent, ComponentCategory } from "@/types";
 import { CATEGORY_LABELS, CATEGORY_ORDER } from "@/types";
 import { useFavorites } from "@/hooks/useFavorites";
 import ComponentCard from "./ComponentCard";
+import { brandSlug } from "@/lib/brands";
 
 const BRAND_LIMIT = 5;
 
@@ -196,9 +197,18 @@ export default function ComponentSearch({
               borderBottom: "1px solid var(--pa-border)",
               paddingBottom: "12px",
             }}>
-              <span style={{ fontFamily: "var(--pa-font-display)", fontSize: "1.5rem", color: "var(--pa-text)" }}>
-                {mfr}
-              </span>
+              {mfr !== "Other" ? (
+                <Link
+                  href={`/components/brand/${brandSlug(mfr)}`}
+                  style={{ fontFamily: "var(--pa-font-display)", fontSize: "1.5rem", color: "var(--pa-text)", textDecoration: "none" }}
+                >
+                  {mfr}
+                </Link>
+              ) : (
+                <span style={{ fontFamily: "var(--pa-font-display)", fontSize: "1.5rem", color: "var(--pa-text)" }}>
+                  {mfr}
+                </span>
+              )}
               <span style={{
                 fontSize: "0.62rem",
                 letterSpacing: "0.2em",

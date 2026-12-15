@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track, isFirstSignIn } from "@/lib/track";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase";
@@ -44,7 +45,7 @@ export default function LoginPage() {
     setError(null);
 
     const supabase = createClient();
-    const { error: authError } = await supabase.auth.verifyOtp({
+    const { data, error: authError } = await supabase.auth.verifyOtp({
       email,
       token: code,
       type: "email",
@@ -56,6 +57,9 @@ export default function LoginPage() {
       return;
     }
 
+    // Code sign-in doesn't pass through /auth/callback, so count a new
+    // account's first sign-in here.
+    if (isFirstSignIn(data.user)) track("signup");
     router.push("/builder");
   }
 
