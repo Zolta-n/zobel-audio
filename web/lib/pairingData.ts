@@ -54,16 +54,32 @@ export function pairingsForBrand(slug: string): PairingEntry[] {
   );
 }
 
+function fromSnapshot(ids: string[]): Map<string, PairComponent> {
+  return new Map(ids.flatMap((id) => (PAIRINGS.components[id] ? [[id, PAIRINGS.components[id]!]] : [])));
+}
+
 /**
  * Live public components by id. Without Supabase (local dev, tests) the
  * reviewed snapshot stands in. A component missing from the result was
  * deleted, deactivated or is not public.
+ *
+ * If the lookup itself fails (network error, database hiccup during a
+ * build), the reviewed snapshot stands in too, loudly logged: one failed
+ * query must not fail the whole deploy or 404 a page. The page revalidates
+ * daily, so live data replaces the snapshot on the next successful run.
  */
 export async function loadPublicComponents(ids: string[]): Promise<Map<string, PairComponent>> {
   const unique = [...new Set(ids)];
-  if (!isSupabaseConfigured()) {
-    return new Map(unique.flatMap((id) => (PAIRINGS.components[id] ? [[id, PAIRINGS.components[id]!]] : [])));
+  if (!isSupabaseConfigured()) return fromSnapshot(unique);
+  try {
+    return await queryPublicComponents(unique);
+  } catch (err) {
+    console.error("[pairings] live component lookup failed, using the reviewed snapshot:", err);
+    return fromSnapshot(unique);
   }
+}
+
+async function queryPublicComponents(unique: string[]): Promise<Map<string, PairComponent>> {
   const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!);
   const out = new Map<string, PairComponent>();
   // Chunked: keeps the `in (...)` filter well inside URL length limits.
