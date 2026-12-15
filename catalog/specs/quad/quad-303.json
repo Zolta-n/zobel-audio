@@ -1,0 +1,116 @@
+{
+  "id": "quad-303",
+  "name": "QUAD 303",
+  "category": "power_amp",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5800,
+          "inputSensitivityVrms": 0.7
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 1.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 52
+            },
+            {
+              "ohm": 4,
+              "watts": 77
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.05,
+          "gainDb": 29.2,
+          "inputSensitivityVrms": 0.7
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements: single-ended input impedance 5.8 kΩ at 20 Hz and 1 kHz (5.65 kΩ at 20 kHz). Rated 15 kΩ (line) (https://quad-hifi.co.uk/products/quad-303; https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/quad-303: 'Input sensitivity 700 mVrms (line)'; https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-specifications '700mV (single-ended)' at full output. Consistent with measured 29.2 dB gain: √(50·8)=20 V / 10^(29.2/20) = 0.69 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements: balanced input impedance 18 kΩ 20 Hz–20 kHz. Rated 22 kΩ (XLR) (https://quad-hifi.co.uk/products/quad-303; https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/quad-303: '1.5 Vrms (XLR)'; https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-specifications '1.5V (balanced)'. Consistent with measured 22.6 dB balanced gain: 20 V / 10^(22.6/20) = 1.48 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements: clipping at 1 % THD+N, 1 kHz: 52 W into 8 Ω, 77 W into 4 Ω (stereo mode). HFN lab: 56 W / 83 W (<1 % THD), dynamic 72/125/145 W into 8/4/2 Ω (https://hifinews.com/node/134263). Rated 50 W/8 Ω, 70 W/4 Ω (<1 % THD) (https://quad-hifi.co.uk/products/quad-303)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/quad-303: power rated into 8 Ω and 4 Ω only (lowest rated load 4 Ω); HFN measured dynamic power into 2 Ω and current limiting at 1 Ω (https://hifinews.com/node/134263)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements: output impedance 0.05 Ω at 20 Hz and 1 kHz, 0.12 Ω at 20 kHz; HFN 0.053–0.11 Ω 20 Hz–20 kHz (https://hifinews.com/node/134263). Maker publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements: voltage gain 29.2 dB single-ended (22.6 dB balanced) at 1 kHz into 8 Ω, stereo mode; rated '+29 dB' (https://quad-hifi.co.uk/products/quad-303). Stored the RCA figure",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/quad-303: '700 mVrms (line)' (RCA; XLR 1.5 Vrms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-quad-303-measurements",
+    "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier-specifications",
+    "https://stereophile.com/content/quad-33-preamplifier-quad-303-power-amplifier",
+    "https://quad-hifi.co.uk/products/quad-303",
+    "https://hifinews.com/node/134263"
+  ],
+  "notes": "2024-edition QUAD 303: solid-state class-AB stereo power amp ('Triples' output stage, 200 VA toroid), bridgeable, 1 RCA + 1 XLR input pair, one pair of speaker terminals, 12 V trigger in/link. New circuit styled after the 1967 original – 1970s 303 specs NOT used. Ports: inputs.0 RCA, inputs.1 XLR; outputs.0 speakers (stereo mode). MEASURED (Stereophile, JA, July 2025): 52 W/8 Ω, 77 W/4 Ω (1 % THD+N, 1 kHz), 50 W/8 Ω at 20 kHz; gain 29.2 dB RCA / 22.6 dB XLR; Zin 5.8 kΩ RCA / 18 kΩ XLR; Zout 0.05–0.12 Ω; S/N 96.5 dB A re 1 W; bridged mono 152 W/8 Ω, 180 W/4 Ω, gain 34/29.6 dB, Zout 0.065–0.165 Ω. HFN lab (PM): 56/83 W, dynamic 72/125/145/85 W into 8/4/2/1 Ω, Zout 0.053–0.11 Ω. Rated (quad-hifi.co.uk/products/quad-303): 50 W/8 Ω, 70 W/4 Ω, bridged 140/170 W, gain +29 dB, 700 mV RCA / 1.5 V XLR, Zin 15 kΩ RCA / 22 kΩ XLR, THD <0.002 %, S/N >108 dB A, max current 10 A. Bridged-mono mode not modelled as a separate record (same unit, switch setting) – coordinator may want a variant row 'quad-303-bridged'. FOR THE CHECKER: (1) RCA input impedance measured 5.8 kΩ vs rated 15 kΩ – large gap, measured stored (low load for tube/passive preamps); (2) Stereophile vs HFN power differ (52/77 vs 56/83 W) – Stereophile stored; (3) HFN table '211mV / 1523mV (balanced in)' looks column-swapped (211 mV fits the 303's 22.6 dB balanced gain)."
+}

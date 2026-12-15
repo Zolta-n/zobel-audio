@@ -1,0 +1,78 @@
+{
+  "id": "quad-3cdt",
+  "name": "QUAD 3CDT",
+  "category": "source",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD-DA and listed file formats (FLAC, WAV, WMA, MP3, APE – https://quad-hifi.co.uk/products/quad-3cdt; https://www.sevenoakssoundandvision.co.uk/p-89879-quad-3cdt-cd-transport.aspx) are PCM; no DSD/SACD listed; coaxial output per '1 x Coaxial, 1 x Optical'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/quad-3cdt: 'Sampling rate 44.1kHz'; https://www.sevenoakssoundandvision.co.uk/p-89879-quad-3cdt-cd-transport.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD-DA and listed file formats (FLAC, WAV, WMA, MP3, APE – https://quad-hifi.co.uk/products/quad-3cdt; https://www.sevenoakssoundandvision.co.uk/p-89879-quad-3cdt-cd-transport.aspx) are PCM; no DSD/SACD listed; optical output per '1 x Coaxial, 1 x Optical'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/quad-3cdt: 'Sampling rate 44.1kHz'; https://www.sevenoakssoundandvision.co.uk/p-89879-quad-3cdt-cd-transport.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/products/quad-3cdt",
+    "https://www.sevenoakssoundandvision.co.uk/p-89879-quad-3cdt-cd-transport.aspx"
+  ],
+  "notes": "Compact CD transport matching the QUAD 3 (300×101×300 mm, 5.37 kg; no DAC, no analogue out). Plays CD/CD-R/CD-RW and data CDs (FLAC, WAV, WMA, MP3, APE). Ports: outputs.0 S/PDIF coax, outputs.1 Toslink ('1 x Coaxial, 1 x Optical'). RATED (quad-hifi.co.uk; Sevenoaks same table): digital out 500 ±50 mVpp, 75 Ω, response −0.01 dB 20 Hz–20 kHz, sampling rate 44.1 kHz, standby <0.5 W. No USB playback listed, no jitter/clock figure, no bench measurement found. NOT FOUND: output bit depth. FOR THE CHECKER: bit depth left null – CD audio is 16-bit, but data-CD files (WAV/FLAC) could be 24-bit at 44.1 kHz and the maker states no bit depth; the user manual PDF (quad-hifi.co.uk/cdn/…/QUAD_3CDT_User_Manual_241122_R14.pdf) was not fetched."
+}

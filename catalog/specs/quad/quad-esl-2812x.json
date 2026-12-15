@@ -1,0 +1,54 @@
+{
+  "id": "quad-esl-2812x",
+  "name": "ESL 2812X",
+  "category": "speaker",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": null
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/esl-2812x: 'Nominal impedance: 8 Ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/esl-2812x: 'Impedance variation: 4 - 15 Ohms' (lower bound of the stated variation; no bench measurement of the X version found)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://quad-hifi.co.uk/products/esl-2812x: '1.5 mbar per volt referred to 1m (86dB/2.83V rms equivalent)'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "powerHandlingW"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/products/esl-2812x",
+    "https://quad-hifi.co.uk/esl-2912",
+    "https://hifinews.com/node/134938",
+    "https://quad-hifi.co.uk/cdn/shop/files/HFN_Feb_Quad_ESL_2912X_Reprint.pdf"
+  ],
+  "notes": "Full-range electrostatic dipole, 4 panel elements, 3° fixed tilt, 37 Hz–21 kHz (−6 dB), 33 Hz–23 kHz useable, 1070×690×380 mm, 35 kg, 8 W mains (quad-hifi.co.uk). Rated: 8 Ω nominal, variation 4–15 Ω, 86 dB/2.83 V, max input 10 V rms continuous / 40 V programme peak / 55 V permitted peak, max output 2 N/m² at 2 m. Power handling: Quad publishes neither a wattage nor a recommended amplifier range, so the runbook fallback is unavailable → null. (For reference only, not stored: 10 V rms continuous into the 8 Ω nominal = 12.5 W; 40 V peak ≈ 200 W peak.) Earlier ESL-2812 benches NOT transferred: Quad does not state the electrical specs are unchanged and the X update includes new UK-wound audio transformers and new PCBs (HFN review of the sister 2912X, https://hifinews.com/node/134938); the 2912X bench (HFN) found sensitivity ~2.3 dB below the same 86 dB rating and min 3.15 Ω vs rated 4 Ω, so the 2812X rated values likely flatter it. FOR THE CHECKER: rated-only record; power handling unresolved (owner rule needed for ESLs specified by input voltage)."
+}

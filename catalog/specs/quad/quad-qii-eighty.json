@@ -1,0 +1,90 @@
+{
+  "id": "quad-qii-eighty",
+  "name": "QII-Eighty",
+  "category": "power_amp",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.5,
+          "gainDb": 28.06,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/qii-eighty: 'Input Sensitivity: 1V RMS for full output'; Quad II-Eighty owner's manual https://manualmachine.com/quad/iieighty/14843865-owners-manual 'Input sensitivity (nom) 1V RMS for full output'; https://www.stoneaudio.co.uk/products/quad-ii-eighty-valve-mono-power-amplifiers same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://quad-hifi.co.uk/products/qii-eighty: 'Power Output: 80W RMS' (no load stated; selectable 4/8 Ω taps, stored at the 8 Ω tap); owner's manual https://manualmachine.com/quad/iieighty/14843865-owners-manual '80W RMS'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/qii-eighty: 'Output Impedance: 4 Ohms or 8 Ohms, selectable' (lowest tap = 4 Ω); manual https://manualmachine.com/quad/iieighty/14843865-owners-manual same (terminals Common / 4 Ohms / 8 Ohms)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '16 @ 1kHz (referred to 8 Ohms)' (https://quad-hifi.co.uk/products/qii-eighty; manual https://manualmachine.com/quad/iieighty/14843865-owners-manual '16 at 1 kHz'; https://www.stoneaudio.co.uk/products/quad-ii-eighty-valve-mono-power-amplifiers) → 8 / 16 = 0.50 Ω (8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 80 W into 8 Ω → √(80·8) = 25.30 Vrms; rated input sensitivity 1 V RMS for full output (https://quad-hifi.co.uk/products/qii-eighty) → 20·log10(25.30/1.0) = 28.06 dB (8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/qii-eighty: 'Input Sensitivity: 1V RMS for full output'; manual https://manualmachine.com/quad/iieighty/14843865-owners-manual same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/products/qii-eighty",
+    "https://manualmachine.com/quad/iieighty/14843865-owners-manual",
+    "https://www.stoneaudio.co.uk/products/quad-ii-eighty-valve-mono-power-amplifiers",
+    "https://www.whathifi.com/quad/ii-eighty/specs"
+  ],
+  "notes": "Valve mono power amplifier (one unit per channel; price row is per pair). Maker valve complement '2 x 6SL7, 1 x 6SN7, 4 x KT88' (product page, owner's manual, Stone Audio) – the devices.csv/brief description 'KT150' is NOT supported by any source found; single RCA input ('via an RCA phono connector', manual); selectable 4/8 Ω output. Rated: 80 W RMS (load not stated, stored 8 Ω), THD at 80 W 0.2% @ 1 kHz (manual) / 0.5% 30 Hz–15 kHz / 1.0% 20 Hz–20 kHz, hum and noise better than −94 dB, 10 Hz–30 kHz +0/−0.5 dB, 3 Hz–50 kHz −3 dB, DF 16 @ 1 kHz re 8 Ω, 240 VA. No bench measurement found. Product page THD row contains a stray '2 x EF86' copy error. FOR THE CHECKER: (1) KT88 vs KT150 – confirm no KT150 revision exists; (2) input impedance unpublished; (3) power_amp vs tube_amp_pp category same open question as quad-qii-forty."
+}

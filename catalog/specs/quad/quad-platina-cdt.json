@@ -1,0 +1,79 @@
+{
+  "id": "quad-platina-cdt",
+  "name": "Platina CDT",
+  "category": "source",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "derived: CD-DA and the listed file formats (WAV, MP3, WMA, AAC, FLAC, APE – https://quad-hifi.co.uk/cdn/shop/files/PLATINA_CDT_User_Manual_Online_260318_R7.pdf; https://www.sevenoakssoundandvision.co.uk/p-127328-quad-platina-cdt-cd-transport.aspx) are PCM; no DSD/SACD support listed; coaxial output per manual rear panel",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/PLATINA_CDT_User_Manual_Online_260318_R7.pdf: sampling rate '44.1kHz (CD/CD-R/CD-RW), 44.1kHz–96kHz (Data CD, USB HDD)'; https://www.sevenoakssoundandvision.co.uk/p-127328-quad-platina-cdt-cd-transport.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD-DA and the listed file formats (WAV, MP3, WMA, AAC, FLAC, APE – https://quad-hifi.co.uk/cdn/shop/files/PLATINA_CDT_User_Manual_Online_260318_R7.pdf; https://www.sevenoakssoundandvision.co.uk/p-127328-quad-platina-cdt-cd-transport.aspx) are PCM; no DSD/SACD support listed; optical output per manual rear panel",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/PLATINA_CDT_User_Manual_Online_260318_R7.pdf: sampling rate '44.1kHz (CD/CD-R/CD-RW), 44.1kHz–96kHz (Data CD, USB HDD)'; https://www.sevenoakssoundandvision.co.uk/p-127328-quad-platina-cdt-cd-transport.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/cdn/shop/files/PLATINA_CDT_User_Manual_Online_260318_R7.pdf",
+    "https://www.sevenoakssoundandvision.co.uk/p-127328-quad-platina-cdt-cd-transport.aspx",
+    "https://quad-hifi.co.uk/products/platina-cdt"
+  ],
+  "notes": "Dedicated CD transport (no DAC, no analogue out). Plays CD/CD-R/CD-RW and data CDs, plus files from USB HDD (USB-A, also firmware). Ports (manual rear panel): outputs.0 S/PDIF coax, outputs.1 Toslink; 12 V trigger in/link not modelled. RATED (user manual R7; Sevenoaks same table): digital out 500 ±50 mVpp, 75 Ω, response −0.01 dB 20 Hz–20 kHz, sample rate 44.1 kHz for CD/CD-R/CD-RW and 44.1–96 kHz for data CD and USB HDD (WAV, MP3, WMA, AAC, FLAC, APE; FAT16/32/exFAT), standby <0.5 W, 10.9 kg. No SACD, no upsampling, no jitter/clock figure; no bench measurement found. NOT FOUND: output bit depth (CD is 16-bit; data-CD/USB files up to 96 kHz may be 24-bit; S/PDIF ceiling is 24-bit – not stored). FOR THE CHECKER: (1) 96 kHz applies to data CD/USB playback, CD audio is 44.1 kHz; (2) manual USB format table is garbled in extraction (WAV listed up to 32-bit) – bit depth left null; (3) quad-hifi.co.uk product page not fetched directly (manual from the same domain used)."
+}

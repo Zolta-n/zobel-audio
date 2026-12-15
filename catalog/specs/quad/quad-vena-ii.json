@@ -1,0 +1,400 @@
+{
+  "id": "quad-vena-ii",
+  "name": "Vena II",
+  "category": "integrated",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.5
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40.9
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 52
+            },
+            {
+              "ohm": 4,
+              "watts": 77
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.125,
+          "gainDb": 32.5,
+          "inputSensitivityVrms": 0.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 96,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109.0,
+      "intrinsicJitterPs": 20,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Input impedance 10kΩ (line-level)' (AUX 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1: Hi-Fi World 'Gain from the analogue line inputs (Aux1,2) is low at 500mV (0.5V) for full output'; rated 450 mV (https://quad-hifi.co.uk/products/vena-ii)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Input impedance 10kΩ (line-level)' (AUX 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1: Hi-Fi World 'Gain from the analogue line inputs (Aux1,2) is low at 500mV (0.5V) for full output'; rated 450 mV (https://quad-hifi.co.uk/products/vena-ii)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '1x MM phono'; https://www.richersounds.com/quad-vena-ii-lancaster-grey 'Phono Input Type: Moving Magnet'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '47kΩ / 100pF (MM phono)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '47kΩ / 100pF (MM phono)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: Hi-Fi World measured line 500 mV vs MM 4.5 mV for full output (https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1) → phono stage gain = 20·log10(500/4.5) = 40.9 dB (rated 450 mV / 4.1 mV → 40.8 dB, https://quad-hifi.co.uk/products/vena-ii)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '1x coaxial'; DSD listed for USB only; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Max sampling rate, optical/coaxial: 192kHz PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '2x optical'; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13 two Toslink inputs; DSD listed for USB only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Max sampling rate, optical/coaxial: 192kHz PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: '2x optical'; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13 two Toslink inputs; DSD listed for USB only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Max sampling rate, optical/coaxial: 192kHz PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: USB '384kHz PCM, DSD256'; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13 USB-B '44.1kHz to 384kHz PCM and DSD64/128/256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'Max sampling rate, USB: 384kHz PCM'; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: USB DSD256 → 11.3 MHz per src/types.ts; https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13 DSD64/128/256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/node/130453: HFN 'Continuous power (<1% THD, 8/4ohm) 52W / 77W', dynamic 71/125/124/40 W 8/4/2/1 Ω; Hi-Fi World 55/72 W (https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1). Rated 2×45 W/8 Ω, 2×65 W/4 Ω (https://quad-hifi.co.uk/products/vena-ii)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: power rated into 8 and 4 Ω only ('2x 45W RMS (8Ω), 2x 65W RMS (4Ω)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/130453: HFN 'Output imp. (20Hz–20kHz, DAC/Amp) 96ohm / 0.089–0.125ohm' – amp upper value stored; no maker damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 45 W/8 Ω → √(45×8) = 18.97 Vrms; rated line sensitivity 450 mV (https://quad-hifi.co.uk/products/vena-ii) → 20·log10(18.97/0.45) = 32.5 dB; Hi-Fi World measured 55 W (20.98 V) for 500 mV (https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1) → 32.5 dB, consistent",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1: Hi-Fi World line '500mV (0.5V) for full output'; rated 450 mV (https://quad-hifi.co.uk/products/vena-ii)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/130453: HFN 'Output imp. (20Hz–20kHz, DAC/Amp) 96ohm' – the DAC figure, assumed at the only analogue line output (RCA pre-out); HFN does not name the socket",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13: manual spec pre-out '2.3V (Max)'; pre-out RCA per https://quad-hifi.co.uk/products/vena-ii '1x RCA (pre-out)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/130453: HFN 'A-wtd S/N ratio (DAC/Amp) 109.0dB (0dBFs)' – DAC S/N used as DR proxy (as quad-vena-ii-play). Hi-Fi World digital dynamic range 118 dB EIAJ (https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1) not stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/130453: HFN 'Digital jitter (USB / S/PDIF) 20psec / 20psec'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/products/vena-ii: 'ESS Sabre32 ES9018K2M'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/130453",
+    "https://www.hi-fiworld.co.uk/index.php/amplifiers/47/910.html?showall=1",
+    "https://quad-hifi.co.uk/products/vena-ii",
+    "https://www.manualslib.com/manual/1789114/Quad-Vena-Ii.html?page=13",
+    "https://www.richersounds.com/quad-vena-ii-lancaster-grey",
+    "https://www.hifinews.com/content/quad-vena-ii-integrated-amp-lab-report"
+  ],
+  "notes": "Vena II amp/DAC without Play-Fi: ES9018K2M, 2×45 W/8 Ω, 2×65 W/4 Ω, MM phono, aptX Bluetooth, digital outs. Ports: inputs.0–1 RCA AUX1/2, inputs.2 MM phono, inputs.3 coax, inputs.4–5 two Toslink, inputs.6 USB-B (quad-hifi.co.uk says 'USB Type A' – manual and Richer Sounds say USB-B input); outputs.0 speakers, outputs.1 RCA pre-out, outputs.2 3.5 mm headphone (Richer Sounds '3.5mm x 1'), outputs.3 coax out, outputs.4 Toslink out. Bluetooth not modelled. MEASURED – Hi-Fi News lab: 52/77 W 8/4 Ω continuous, dynamic 71/125/124/40 W 8/4/2/1 Ω, Zout DAC 96 Ω / amp 0.089–0.125 Ω, DAC A-wtd S/N 109.0 dB re 0 dBFS, amp 91.5 dB re 0 dBW, jitter 20 ps USB and S/PDIF, DAC distortion 0.0025–0.009 % (not stored as THD+N), response −0.2 to −0.65 dB 20 Hz–20 kHz; Hi-Fi World (Noel Keywood): 55/72 W 8/4 Ω, line 500 mV and MM 4.5 mV for full output, phono overload 53 mV, digital dynamic range 118 dB EIAJ (117 dB at speaker outs), phono noise −79 dB. RATED (quad-hifi.co.uk): line 450 mV/10 kΩ, MM 4.1 mV/47 kΩ//100 pF, pre-out 2.3 V max (manual), USB 384 kHz/DSD256, opt/coax 192 kHz, pre THD <0.002 %, amp THD <0.005 % 30 W. Line sensitivity stored as HFW measured 500 mV (rated 450 mV). Gain 32.5 dB and phono gain 40.9 dB derived. NOT FOUND: USB bit depth, digital-output rates, headphone specs, DAC THD+N. FOR THE CHECKER: (1) 96 Ω is HFN's 'DAC' output impedance assumed at the RCA pre-out (verify, same as Vena II Play record); (2) dynamic range stored as HFN A-wtd S/N 109.0 dB; HFW gives 118 dB EIAJ DR; (3) review issue dates not shown on either page; (4) maker manual PDF on quad-hifi.co.uk not fetchable – manual read via manualslib."
+}

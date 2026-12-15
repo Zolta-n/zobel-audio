@@ -1,0 +1,187 @@
+{
+  "id": "quad-platina-stream",
+  "name": "Platina Stream",
+  "category": "source",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": 2.05
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 116,
+      "thdPlusNPct": 0.001,
+      "chipset": "ESS ES9038PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: 'PC USB (USB-B)'; supported PCM 44.1–768 kHz and native DSD64–DSD512 (device-wide); https://quad-hifi.co.uk/products/platina-stream same; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx '1 x PC USB (USB B)'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: PCM 44.1–768 kHz ('705.6/768kHz … via streaming only') – device-wide, not stated per input; https://quad-hifi.co.uk/products/platina-stream; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: DAC 'Max sampling 768kHz / 32bit' (device-wide); https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: 'DSD64, DSD128, DSD256, DSD512 (Native)' → DSD512 = 22.6 MHz (device-wide); https://quad-hifi.co.uk/products/platina-stream; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-stream: D/A output impedance 120 Ω (one figure for RCA and XLR); https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf same; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx '120 ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: 'Variable Output Voltage 0 – 2.05Vrms' (top of range; not split RCA/XLR – assigned to RCA); https://quad-hifi.co.uk/products/platina-stream; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-stream: single D/A output impedance 120 Ω, not split RCA/XLR; https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "derived: maker digital output spec '192kHz/24bit' (https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx) is a PCM rate/word length; DSD is listed for inputs only and outputs are disabled above 192 kHz",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: digital output 'Max sampling 192kHz/24bit'; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same (not split coax/optical)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: digital output '192kHz/24bit'; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "derived: maker digital output spec '192kHz/24bit' (https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx) is a PCM rate/word length; DSD is listed for inputs only and outputs are disabled above 192 kHz",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: digital output 'Max sampling 192kHz/24bit'; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same (not split coax/optical)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: digital output '192kHz/24bit'; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://quad-hifi.co.uk/products/platina-stream: 'S/N >116dB (RCA) >120dB (XLR)' A-weighted – rated RCA lower bound used as DR proxy; https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf: 'THD <0.001% (1kHz@2.05Vrms)' – rated ceiling published as THD; https://quad-hifi.co.uk/products/platina-stream; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/products/platina-stream: ES9038Pro (ESS Sabre); https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf 'ES9038Pro, 32-bit'; https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/products/platina-stream",
+    "https://quad-hifi.co.uk/cdn/shop/files/Platina_Stream_User_Manual_250807_R5.pdf",
+    "https://www.sevenoakssoundandvision.co.uk/p-79499-quad-platina-stream-music-streamer.aspx"
+  ],
+  "notes": "Platina Stream network streamer/DAC, ES9038PRO, variable or fixed analogue out (menu FIXED/ADJUSTABLE), UPnP/streaming over Ethernet/Wi-Fi. Ports (manual): inputs.0 USB-B (PC); outputs.0 RCA, outputs.1 XLR, outputs.2 coax (75 Ω, 500 ±50 mVpp), outputs.3 Toslink; USB-A host (storage), network, 12 V trigger in/link not modelled; no coax/optical/HDMI inputs, no headphone out. Manual: digital outputs disabled when upsampling is on or the signal exceeds 192 kHz. RATED (quad-hifi.co.uk page and user manual R5; Sevenoaks same table): variable 0–2.05 Vrms, Zout 120 Ω (single figure), THD <0.001 % (1 kHz @ 2.05 V), S/N >116 dB RCA / >120 dB XLR, response ±0.5 dB, DAC max 768 kHz/32-bit, PCM 44.1–768 kHz (705.6/768 kHz via streaming only), native DSD64–512, digital out 192 kHz/24-bit. No bench measurement found (HFN/Stereophile measured the Platina Integrated only; Future Audiophile review has no lab data). NOT FOUND: XLR max level, USB transfer mode, jitter. FOR THE CHECKER: (1) single rated 120 Ω / 2.05 V assigned to RCA; XLR Zout given the same 120 Ω (verify), XLR level left null (likely ~2× but unpublished); (2) USB rates are device-wide (verify); (3) DR stored as rated RCA S/N lower bound 116 dB; (4) spec table is identical to the Audiolab 9000N (same IAG group) – 9000N HFN bench NOT applied (different model)."
+}
