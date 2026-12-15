@@ -1,0 +1,358 @@
+{
+  "id": "quad-artera-play-plus",
+  "name": "Artera Play+",
+  "category": "source",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9018",
+      "dynamicRangeDb": 118
+    }
+  },
+  "field_meta": {
+    "inputs.2.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: USB 'DSD64, DSD128, DSD256' plus PCM sample rates",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: USB '44.1kHz, 48kHz, 88.2kHz, 96kHz, 176.4kHz, 192kHz, 384kHz'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'PCM sampling rates: 44.1, 48, 88.2, 96, 176.4, 192 and 384kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx: 'Maximum PCM resolution: Up to 32-bit / 384kHz' (USB); https://hifipig.com/quad-updates-artera-play/ 'PCM data up to 32-bit/384kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: USB 'DSD64, DSD128, DSD256' → DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: '2 _ Optical TOSlink' digital inputs; S/PDIF carries PCM only (DSD only listed for USB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Optical / coaxial sampling rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: '2 _ Optical TOSlink' digital inputs; S/PDIF carries PCM only (DSD only listed for USB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Optical / coaxial sampling rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: '2 _ RCA (DIG1, DIG2)' digital inputs; S/PDIF carries PCM only (DSD only listed for USB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Optical / coaxial sampling rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: '2 _ RCA (DIG1, DIG2)' digital inputs; S/PDIF carries PCM only (DSD only listed for USB)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Optical / coaxial sampling rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Output level: 0 - 5 Vrms (Balanced Outputs)'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Maximum balanced output at 1kHz: 5Vrms'. CONFLICT: https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf and https://cdn.shopify.com/s/files/1/0671/8305/0927/files/Quad_ARTERA_playplus_-_specifcaties.pdf '0 – 8 Vrms (Balanced Outputs)'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Output level: 0 - 2.5 Vrms (PRE Outputs)'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Maximum RCA pre-output at 1kHz: 2.5Vrms'. CONFLICT: https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf and https://cdn.shopify.com/s/files/1/0671/8305/0927/files/Quad_ARTERA_playplus_-_specifcaties.pdf '0 - 4 Vrms (Pre Outputs)'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: digital outputs '1 _ Optical TOSlink' and '1 _RCA (DIG)'; S/PDIF PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: digital outputs '1 _ Optical TOSlink' and '1 _RCA (DIG)'; S/PDIF PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'Digital I/O sample rates: 44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Sample Rate (Digital Inputs / Outputs) 44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: 'ESS ES9018 32bit DAC'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'DAC: ESS ES9018 Sabre32 Reference'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://quad-hifi.co.uk/products/artera-play-plus: S/N '>118dB (Weighted, 1kHz)'; https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx 'Weighted signal-to-noise ratio: Greater than 118dB at 1kHz'. CONFLICT: https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf '>110dB (A Weighted, 1kHz)'. Weighted S/N stored as dynamic range",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/products/artera-play-plus",
+    "https://audiot.co.uk/p-26702-quad-artera-play-cd-player-dac-and-preamp-audio-t.aspx",
+    "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf",
+    "https://cdn.shopify.com/s/files/1/0671/8305/0927/files/Quad_ARTERA_playplus_-_specifcaties.pdf",
+    "https://hifipig.com/quad-updates-artera-play/",
+    "https://stereonet.com/news/quad-artera-play-upgrades-play-time",
+    "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf"
+  ],
+  "notes": "CD player / DAC / preamp (slot-loading CD, ESS ES9018 'Sabre32 Reference'), aptX Bluetooth (not modelled: no connector type), 12 V trigger out not modelled. Ports: inputs.0–1 RCA AUX1–2 (line), inputs.2 USB-B, inputs.3–4 Toslink, inputs.5–6 coax (DIG1/DIG2); outputs.0 XLR, outputs.1 RCA PRE (both variable; output mode adjustable/fixed, gain offset −8…+8 dB), outputs.2 Toslink, outputs.3 coax, outputs.4 6.3 mm headphone. Rated (quad-hifi.co.uk product page, Audio T copy): output 0–2.5 Vrms RCA / 0–5 Vrms XLR, THD <0.001 % 20 Hz–20 kHz, S/N >110 dB and >118 dB weighted, −0.2 dB 20 Hz–20 kHz, separation >100 dB; USB PCM 44.1–384 kHz (up to 32-bit), DSD64/128/256; S/PDIF in/out 44.1–192 kHz. CONFLICT: the Artera brochure (Play+ page) and the Dutch distributor sheet say output 0–4 Vrms pre / 0–8 Vrms balanced, S/N >103 dB / >110 dB A-wtd, THD <0.002 %; current product page values stored, all status verify. Not published anywhere found: analogue input impedance/sensitivity, output impedance, headphone output data, S/PDIF bit depth. Hi-Fi World 01/2016 measured the ORIGINAL Artera Play (2.5/5 V out, 118 dB EIAJ dynamic range, −117 dB noise) – NOT applied, because the Play+ changed the post-DAC filter/op-amps, power supply and volume control (hifipig, StereoNET). No bench test of the Play+ found. FOR THE CHECKER: (1) 2.5/5 V vs 4/8 V output conflict between Quad's own product page and brochure; (2) dac.dynamicRangeDb = rated weighted S/N, not a measured AES17 DR; (3) a thin record overall – most analogue interface data missing."
+}

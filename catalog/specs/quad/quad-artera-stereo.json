@@ -1,0 +1,115 @@
+{
+  "id": "quad-artera-stereo",
+  "name": "Artera Stereo",
+  "category": "power_amp",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 15000,
+          "inputSensitivityVrms": 1
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 225
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.091,
+          "gainDb": 30.67,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/artera-stereo: 'Input Impedance 10kΩ (balanced); 15kΩ (unbalanced)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf '15kohm (Unbalanced)'; https://www.poulissen.nl/cdn/shop/files/QUAD-Artera-Stereo-Specificaties.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf: Hi-Fi World 01/2016 (Artera Play + Artera Stereo review, p90, measured by NK) power amp inputs 'both of 1V input sensitivity' (phono and XLR); rated 'Input Sensitivity 980mV(RCA line in)' (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://quad-hifi.co.uk/artera-stereo '980mV (RCA line in)'; https://www.poulissen.nl/cdn/shop/files/QUAD-Artera-Stereo-Specificaties.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/artera-stereo: 'Input Impedance 10kΩ (balanced)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf '10kohm (Balanced)'; https://www.poulissen.nl/cdn/shop/files/QUAD-Artera-Stereo-Specificaties.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf: Hi-Fi World 01/2016 measured 'both of 1V input sensitivity' (phono and XLR inputs); no balanced sensitivity is rated by Quad",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf: Hi-Fi World 01/2016 measured 'Power was high at 150 Watts into 8 Ohms and 225 Watts into 4 Ohms'; rated 'Rated Output Power 140W 8 ohm (<1% THD,1kHz)' (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://quad-hifi.co.uk/artera-stereo), '250W into four ohms' (brochure intro / product page prose)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf: lowest load Quad rates is 4 Ω ('250W into four ohms'); https://quad-hifi.co.uk/artera-stereo same prose; no 2 Ω rating published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: Hi-Fi World 01/2016 measured 'an unusually high damping factor value of 88' (https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf) → 8 / 88 = 0.091 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 140 W/8 Ω → √(140·8) = 33.47 Vrms; rated sensitivity 980 mV RCA (https://quad-hifi.co.uk/artera-stereo; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf) → 20·log10(33.47/0.98) = 30.67 dB. Cross-check with HFW measured 150 W / 1 V: 20·log10(34.64/1.0) = 30.79 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf: Hi-Fi World 01/2016 (Artera Play + Artera Stereo review, p90, measured by NK) power amp inputs 'both of 1V input sensitivity' (phono and XLR); rated 'Input Sensitivity 980mV(RCA line in)' (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://quad-hifi.co.uk/artera-stereo '980mV (RCA line in)'; https://www.poulissen.nl/cdn/shop/files/QUAD-Artera-Stereo-Specificaties.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://worldradiohistory.com/UK/Hi-Fi-World/2016/Hi-Fi-World-2016-01-S-OCR.pdf",
+    "https://quad-hifi.co.uk/artera-stereo",
+    "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf",
+    "https://www.poulissen.nl/cdn/shop/files/QUAD-Artera-Stereo-Specificaties.pdf",
+    "https://www.areadvd.de/tests/test-quad-artera-pre-und-stereo-analoge-vorstufe-und-perfekt-passende-endstufe-im-minimalistischen-design/"
+  ],
+  "notes": "Stereo current-dumping power amp. Ports: inputs.0 RCA, inputs.1 XLR (input select), outputs.0 speaker (A+B terminal pairs in parallel, modelled as one port); 12 V trigger not modelled. Rated (quad-hifi.co.uk product page, Artera brochure, Dutch distributor sheet): 140 W/8 Ω (<1 % THD, 1 kHz), 250 W/4 Ω (brochure/product-page prose only, not in the spec table), THD <0.003 % (100 W, 1 kHz) / <0.03 % (100 W, 20 Hz–20 kHz), −0.5 dB 20 Hz–20 kHz, −3 dB 70 kHz, sensitivity 980 mV (RCA), Zin 10 kΩ balanced / 15 kΩ unbalanced, S/N 115 dB A-wtd ref. 140 W; no damping factor published. MEASURED (Hi-Fi World 01/2016, Artera Play + Stereo review): 'Power was high at 150 Watts into 8 Ohms and 225 Watts into 4 Ohms', distortion '0.04% maximum', 'an unusually high damping factor value of 88', 1 V input sensitivity for both RCA and XLR. FOR THE CHECKER: (1) powerW holds HFW measured 150/225 W; 4 Ω measured is below the 250 W claim; (2) gainDb derived from rated 140 W / 0.98 V (30.67 dB) – measured 150 W / 1.0 V gives 30.79 dB, consistent; the XLR input has the same measured 1 V sensitivity so the same gain; (3) review is from 2016 – the Artera Stereo is still the current model, no revision documented."
+}

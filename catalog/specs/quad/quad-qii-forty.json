@@ -1,0 +1,91 @@
+{
+  "id": "quad-qii-forty",
+  "name": "QII-Forty",
+  "category": "power_amp",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 40
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.4,
+          "gainDb": 25.05,
+          "inputSensitivityVrms": 1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.quad-hifi.co.uk/qii-forty/: 'Input Sensitivity: 1V RMS'; https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15 (Quad QII-series manual, II-forty column) 'Sensitivity 1V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.quad-hifi.co.uk/qii-forty/: 'Power Output: 40W RMS' (no load stated; amp has 4 and 8 Ω transformer taps, stored at the 8 Ω tap); https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15 II-forty 'Power output 40W RMS'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.quad-hifi.co.uk/qii-forty/: 'Loudspeaker Taps: 4 and 8 Ohms' (lowest tap = 4 Ω); https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15 '4 ohm and 8 ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '20 @ 700Hz (referred to 8 Ohms)' (https://www.quad-hifi.co.uk/qii-forty/; https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15 '20 @ 700Hz') → 8 / 20 = 0.40 Ω (8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 40 W into 8 Ω → √(40·8) = 17.89 Vrms; rated input sensitivity 1 V RMS (https://www.quad-hifi.co.uk/qii-forty/) → 20·log10(17.89/1.0) = 25.05 dB (8 Ω tap)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.quad-hifi.co.uk/qii-forty/: 'Input Sensitivity: 1V RMS'; https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15 'Sensitivity 1V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.quad-hifi.co.uk/qii-forty/",
+    "https://cellphone.manualsonline.com/manuals/mfg/quad/vaccume_tube_amplifier_systems.html?p=15",
+    "https://hifinews.com/node/133334",
+    "https://hifinews.com/node/133335",
+    "https://quad-hifi.co.uk/collections/qii"
+  ],
+  "notes": "Valve mono power amplifier (one unit per channel; price row is per pair): 2 x 6SH7 input, 2 x KT88 push-pull output, 5U4G rectifier, output transformer with 4 Ω and 8 Ω speaker taps, single gold-plated RCA ('phono') input (Hi-Fi News review: 'a gold-plated phono input', 'gilded terminals for 4 or 8ohm speakers'). Rated (quad-hifi.co.uk product page; Quad QII-series manual on manualsonline): '40W RMS', THD '0.3% @ 40W' / '0.03% at 1W' (700 Hz), residual hum and noise 'Better than -80dB', 10 Hz–30 kHz (+0/−0.5 dB), damping factor '20 @ 700Hz (referred to 8 Ohms)', input sensitivity '1V RMS'. 40 W is published without a load; stored at 8 Ω (tap-matched rating; the 4 Ω tap is rated for the same load-matched operation but Quad does not state a 4 Ω wattage, so no 4 Ω entry). No bench measurement found (Hi-Fi News 'Quad Valves Reinvented' is a listening review only). FOR THE CHECKER: (1) devices.csv engine_category is power_amp, record follows it, but other KT88/EL34 push-pull amps in the catalog (McIntosh MC275, PrimaLuna EVO) use tube_amp_pp – consider switching; (2) input impedance not published anywhere found; (3) the archive.org copies of the Quad QII manual redirect to hosts WebFetch could not open."
+}

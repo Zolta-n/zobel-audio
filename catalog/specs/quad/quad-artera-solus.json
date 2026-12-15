@@ -1,0 +1,442 @@
+{
+  "id": "quad-artera-solus",
+  "name": "Artera Solus",
+  "category": "integrated",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 21000,
+          "inputSensitivityVrms": 1.49
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 21000,
+          "inputSensitivityVrms": 1.49
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 80
+            },
+            {
+              "ohm": 4,
+              "watts": 128
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.16,
+          "gainDb": 24.3,
+          "inputSensitivityVrms": 1.49
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 119,
+          "maxOutputVrms": 4,
+          "gainDb": -5.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 234,
+          "maxOutputVrms": 8,
+          "gainDb": 1.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5.5,
+          "maxVrms": null,
+          "maxCurrentMa": null,
+          "gainDb": 1.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109.5,
+      "chipset": "ESS ES9018"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: 'The single-ended input impedance was close to 21k ohms across the audioband' (RCA AUX 1 of 2; Quad publishes no input impedance)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus '2 x 75W (8Ω)') → √(75×8) = 24.49 Vrms; Stereophile measured 'maximum voltage gain into 8 ohms was 24.3dB' (https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements) → 24.49 / 10^(24.3/20) = 1.49 V. HFN instead says 'Quad has designed the Solus for +30dB of overall gain' (https://test11.avcomfort.ru/uploads/instructions/audio/101352/HFN_June_Quad_Artera_Solus_Reprint-LOW.pdf), which would give 0.77 V – conflict, measured gain used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: 'The single-ended input impedance was close to 21k ohms across the audioband' (RCA AUX 2 of 2; Quad publishes no input impedance)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus '2 x 75W (8Ω)') → √(75×8) = 24.49 Vrms; Stereophile measured 'maximum voltage gain into 8 ohms was 24.3dB' (https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements) → 24.49 / 10^(24.3/20) = 1.49 V. HFN instead says 'Quad has designed the Solus for +30dB of overall gain' (https://test11.avcomfort.ru/uploads/instructions/audio/101352/HFN_June_Quad_Artera_Solus_Reprint-LOW.pdf), which would give 0.77 V – conflict, measured gain used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital inputs '2 x RCA (DIG1, DIG2)', '44.1 - 192kHz'; DSD listed only for USB (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '44.1 - 192kHz' digital inputs; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications S/PDIF to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital inputs '2 x RCA (DIG1, DIG2)', '44.1 - 192kHz'; DSD listed only for USB (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '44.1 - 192kHz' digital inputs; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications S/PDIF to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '2 x Optical TOSlink', '44.1 - 192kHz' (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications S/PDIF to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '2 x Optical TOSlink', '44.1 - 192kHz' (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications S/PDIF to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf: USB-B 'PCM up to 32-bit/384 kHz, plus DSD64/128/256'; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus formats incl. DSD64/128/256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: USB B '44.1kHz … 192kHz, 384kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 384 kHz; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications 384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf: USB-B 'up to 32-bit/384 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf: 'DSD64/128/256' → DSD256 = 11.3 MHz per src/types.ts; https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications 'DSD256-capable'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: 'the amplifier clipped at 80W into 8 ohms … 128W into 4 ohms' (1% THD). HFN (https://hifinews.com/node/129898) measured <1% THD continuous 84 W / 140 W (8/4 Ω), dynamic 105/197/303/170 W (8/4/2/1 Ω). Rated 2×75 W/8 Ω only (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus). Lower (Stereophile) figures stored",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: 'a very low 0.098 ohms at 20Hz and 1kHz, increasing slightly to 0.16 ohms at 20kHz' – highest value stored; HFN (https://hifinews.com/node/129898) 0.04–0.095 Ω 20 Hz–20 kHz. Quad publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: 'the maximum voltage gain into 8 ohms was 24.3dB'. Conflict: HFN (https://test11.avcomfort.ru/uploads/instructions/audio/101352/HFN_June_Quad_Artera_Solus_Reprint-LOW.pdf) 'Quad has designed the Solus for +30dB of overall gain'",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 75 W/8 Ω (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus '2 x 75W (8Ω)') → √(75×8) = 24.49 Vrms; Stereophile measured 'maximum voltage gain into 8 ohms was 24.3dB' (https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements) → 24.49 / 10^(24.3/20) = 1.49 V. HFN instead says 'Quad has designed the Solus for +30dB of overall gain' (https://test11.avcomfort.ru/uploads/instructions/audio/101352/HFN_June_Quad_Artera_Solus_Reprint-LOW.pdf), which would give 0.77 V – conflict, measured gain used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements / https://www.everand.com/article/449859345/Measurements (Stereophile measurements reprint): preamp output impedance '119 ohms, unbalanced'; HFN (https://hifinews.com/node/129898) '116ohm, pre'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '0 - 4 Vrms (Pre Outputs)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Pre-out: 0 to 4 Vrms on RCA'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.everand.com/article/449859345/Measurements (Stereophile measurements reprint): preamp output gain about –5.6 dB unbalanced",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: preamp output impedance '119 ohms, unbalanced, and 234 ohms, balanced'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: '0 - 8 Vrms (Balanced Outputs)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf 'Pre-out … 0 to 8 Vrms on balanced'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://www.everand.com/article/449859345/Measurements (Stereophile measurements reprint): preamp output gain about 1.02 dB balanced",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements: headphone output impedance '5.5 ohms at low and middle frequencies, dropping to 2.75 ohms at 20kHz' – higher value stored; 6.3 mm jack under the front panel (https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements / https://www.everand.com/article/449859345/Measurements: maximum voltage gain at the headphone jack 'a modest 1.6dB'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital outputs '1 x Optical TOSlink, 1 x RCA', '44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital inputs/outputs '44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.5.formats": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital outputs '1 x Optical TOSlink, 1 x RCA', '44.1 - 192kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus: digital inputs/outputs '44.1 - 192kHz'; https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/129898: HFN measured 'A-wtd S/N ratio (re. 0dBFs/0dBW) 109.5dB (Dig)'. Rated preamp S/N >110 dB A-wtd (https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf: 'ESS ES9018, 32-bit' (Sabre32 9018); https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player ES9018; https://www.notice-facile.com/en/manual/1340504/quad+artera-solus 'ESS ES9018 32bit DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-measurements",
+    "https://www.stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player-specifications",
+    "https://stereophile.com/content/quad-artera-solus-integrated-amplifiercd-player",
+    "https://hifinews.com/node/129898",
+    "https://test11.avcomfort.ru/uploads/instructions/audio/101352/HFN_June_Quad_Artera_Solus_Reprint-LOW.pdf",
+    "https://www.everand.com/article/449859345/Measurements",
+    "https://quad-hifi.co.uk/cdn/shop/files/Artera-Brochure-2-A4-80404.pdf",
+    "https://www.notice-facile.com/en/manual/1340504/quad+artera-solus"
+  ],
+  "notes": "Artera Solus (2017): CD transport + ES9018 DAC + preamp + class-AB 2×75 W/8 Ω integrated; no streaming (the Artera Solus Play is a separate record). Ports (Stereophile spec sidebar/review, manual): inputs.0–1 RCA AUX1/2, inputs.2–3 coax, inputs.4–5 Toslink, inputs.6 USB-B; outputs.0 speakers, outputs.1 RCA pre-out (variable), outputs.2 XLR pre-out (variable), outputs.3 6.3 mm headphone, outputs.4 coax out, outputs.5 optical out. No phono, no analogue XLR input. Bluetooth aptX, USB-A (44.1/48 kHz), 12 V trigger and CD transport not modelled. MEASURED: Stereophile (JA, Mar 2020) 80/128 W 8/4 Ω at 1%, gain 24.3 dB, Zin 21 kΩ, Zout 0.098–0.16 Ω, pre Zout 119/234 Ω, HP Zout 5.5 Ω, HP gain 1.6 dB, S/N 87.1 dB A; HFN (PM) 84/140 W, dynamic 105/197/303/170 W 8/4/2/1 Ω, Zout 0.04–0.095 Ω, DAC A-wtd S/N 109.5 dB, digital THD 0.0012–0.0015 % (THD only – not stored as THD+N), jitter 10–130 ps. Rated: 2×75 W/8 Ω only, power-amp THD <0.009 % 10 W, S/N >100 dB, pre 0–4 V RCA / 0–8 V XLR. FOR THE CHECKER: (1) gain conflict – Stereophile measured max 24.3 dB vs HFN text 'designed for +30dB of overall gain'; line sensitivity 1.49 V derived from the measured gain (0.77 V if 30 dB); (2) pre-out gain −5.6/+1.0 dB from the Everand reprint of the Stereophile sidebar; (3) ratedMinImpedanceOhm left null: Quad rates 8 Ω only (both labs drove 4 Ω and HFN 2/1 Ω dynamic without issue); (4) headphone max level/current unpublished (Stereophile: −20 dBFS gave 266 mV at full volume, not extrapolated)."
+}

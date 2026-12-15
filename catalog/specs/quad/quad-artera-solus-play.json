@@ -1,0 +1,428 @@
+{
+  "id": "quad-artera-solus-play",
+  "name": "Artera Solus Play",
+  "category": "integrated",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 75
+            },
+            {
+              "ohm": 4,
+              "watts": 110
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.6
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.8,
+          "maxVrms": 4.42,
+          "maxCurrentMa": 71.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 165
+            },
+            {
+              "ohm": 300,
+              "mw": 65
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9018"
+    }
+  },
+  "field_meta": {
+    "inputs.2.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: digital inputs '2 x RCA (DIG1, DIG2)', '44.1 - 192 kHz'; DSD listed for USB only (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: digital inputs '2 x RCA (DIG1, DIG2)', '44.1 - 192 kHz'; DSD listed for USB only (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '2 x optical TOS link', '44.1 - 192 kHz' (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '2 x optical TOS link', '44.1 - 192 kHz' (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: USB B rates up to 384 kHz, 'DSD (up to DSD256 compatible)'; https://www.stereonet.com/uk/news/quad-artera-solus-play-launched 'USB Type B (up to PCM 32-bit/384kHz and DSD256)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: USB B '44.1, 48, 88.2, 96, 176.4, 192 and 384 kHz'; https://quad-hifi.co.uk/artera-solus-play and https://www.hifireport.com/quad-artera-solus-play-all-in-one-system-review/ 384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.stereonet.com/uk/news/quad-artera-solus-play-launched: USB Type B 'up to PCM 32-bit/384kHz'; https://quad-hifi.co.uk/artera-solus-play overview 'PCM up to 32-bit/384 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: 'up to DSD256' → 11.3 MHz per src/types.ts; https://www.stereonet.com/uk/news/quad-artera-solus-play-launched DSD256",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: rated '2 x 75W (8Ω)' (https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black; https://petertyson.co.uk/quad-artera-solus-play-wireless-cd-dac-preamp; https://quad-hifi.co.uk/artera-solus-play) – no bench figure into 8 Ω found for this model. 4 Ω: AUDIO 08/2021 lab measured 'Sinus- bzw. Musikleistung von 110 respektive 140 Watt an 4 Ohm' (https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf); Quad publishes no 4 Ω rating. Mixed rated/measured entry",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: 'Variable output: RCA 0-2.3 Vrms / XLR 0-4.6 Vrms'; https://petertyson.co.uk/quad-artera-solus-play-wireless-cd-dac-preamp same; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: 'XLR 0-4.6 Vrms'; https://petertyson.co.uk/quad-artera-solus-play-wireless-cd-dac-preamp same; https://quad-hifi.co.uk/artera-solus-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf: AUDIO 08/2021 lab 'niedrige 0,8 Ohm Ausgangsimpedanz' (headphone output, 6.3 mm jack per https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived from AUDIO 08/2021 measured '65/165 mW an 300/32 Ohm' (https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf): V = √(0.065 W × 300 Ω) = 4.42 Vrms (300 Ω load)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived from AUDIO 08/2021 measured 165 mW into 32 Ω (https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf): I = √(0.165/32) = 0.0718 A = 71.8 mA (2.30 Vrms) – lower bound",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf: AUDIO 08/2021 lab '65/165 mW an 300/32 Ohm'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: digital output '1 x optical TOS link, 1 x RCA (DIG)', '44.1 - 192 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.5.formats": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: digital output '1 x optical TOS link, 1 x RCA (DIG)', '44.1 - 192 kHz'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxSampleRateKhz": {
+      "source": "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black: '44.1 - 192 kHz (digital inputs/outputs)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://petertyson.co.uk/quad-artera-solus-play-wireless-cd-dac-preamp: 'ESS ES9018 32bit DAC'; https://quad-hifi.co.uk/artera-solus-play ES9018; https://www.stereonet.com/uk/news/quad-artera-solus-play-launched 'ES9018 Sabre32 Reference'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://quad-hifi.co.uk/artera-solus-play",
+    "https://en.homecinesolutions.fr/p/24021-quad-artera-solus-play-black",
+    "https://petertyson.co.uk/quad-artera-solus-play-wireless-cd-dac-preamp",
+    "https://www.wharfedale.audio/fileadmin/wharfedale/pdf/testberichte/Quad-Atera-Solus-Play-Wharfedale-Denton-85th-Audio-2021-08.pdf",
+    "https://www.stereonet.com/uk/news/quad-artera-solus-play-launched",
+    "https://www.hifireport.com/quad-artera-solus-play-all-in-one-system-review/",
+    "https://hifi-regler.de/tests/quad_artera_solus_play.php"
+  ],
+  "notes": "Artera Solus Play (2020): Artera Solus platform + DTS Play-Fi streaming (Wi-Fi/Ethernet), Bluetooth aptX, CD, ES9018 DAC, 2×75 W/8 Ω (300 VA toroid, 4×15,000 µF per StereoNET). Discontinued per homecinesolutions; still on quad-hifi.co.uk. Ports (maker spec copies on homecinesolutions/Peter Tyson/quad-hifi.co.uk; AUDIO Steckbrief '2 Cinch in, 2 Cinch out, 1 XLR', digital in 2 coax/2 opt, out 1/1): inputs.0–1 RCA AUX1/2, inputs.2–3 coax, inputs.4–5 Toslink, inputs.6 USB-B; outputs.0 speakers, outputs.1 RCA pre-out (variable), outputs.2 XLR pre-out (variable), outputs.3 6.3 mm headphone, outputs.4 coax, outputs.5 optical. Network/Bluetooth/trigger not modelled. No phono. MEASURED (AUDIO 08/2021 via Wharfedale reprint): 110 W sine / 140 W music into 4 Ω, HP Zout 0.8 Ω, 65 mW/300 Ω, 165 mW/32 Ω. Rated: 2×75 W/8 Ω, THD <0.003 % (50 W/8 Ω), S/N >108 dB A, separation >82 dB, 'dynamic range >98dB' (power amp, not DAC), pre 0–2.3 V RCA/0–4.6 V XLR, pre THD <0.002 %, S/N >110 dB. NOT PUBLISHED: line input impedance/sensitivity, amp gain, damping factor/Zout, pre-out Zout, any 4 Ω/min-load rating, DAC DR/THD+N. The Stereophile/HFN bench of the original Artera Solus was NOT applied: Quad never documents the amp electronics as identical and the published specs differ (Solus: THD <0.009 % 10 W, S/N >100 dB, pre-out 4/8 V; Solus Play: THD <0.003 % 50 W, S/N >108 dB, pre-out 2.3/4.6 V). For reference the Solus measured 24.3 dB gain, 21 kΩ Zin, 0.16 Ω Zout (Stereophile). FOR THE CHECKER: powerW mixes rated 8 Ω and AUDIO-measured 4 Ω (status verify); the official manual (quad-hifi.co.uk/cdn/shop/files/Artera-Solus-Play-User-Manual-print-200610.pdf) could not be fetched – may hold input sensitivity/impedance."
+}

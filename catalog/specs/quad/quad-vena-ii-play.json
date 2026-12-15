@@ -1,0 +1,313 @@
+{
+  "id": "quad-vena-ii-play",
+  "name": "Vena II Play",
+  "category": "integrated",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.525
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.525
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 46.4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 53
+            },
+            {
+              "ohm": 4,
+              "watts": 75
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.045,
+          "gainDb": 31.2,
+          "inputSensitivityVrms": 0.525
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 96,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 4.5,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 109.0,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: AUX 'input impedance: 10 kohm'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf '10Kohm (AUX)' (AUX 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: 'AUX input sensitivity: 525 mV; input impedance: 10 kohm'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf spec 'Input sensitivity (AUX) 525mV', '10Kohm (AUX)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: AUX 'input impedance: 10 kohm'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf '10Kohm (AUX)' (AUX 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: 'AUX input sensitivity: 525 mV; input impedance: 10 kohm'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf spec 'Input sensitivity (AUX) 525mV', '10Kohm (AUX)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: '1 x Phono (MM)'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf spec '1 x Phono (MM)' (manual text also allows 'high output MC' cartridges)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: 'Phono (MM) … input impedance: 47 kohm // 100 pF'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf '47Kohm // 100pF (Phono)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: '47 kohm // 100 pF'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "derived: rated phono MM sensitivity 2.5 mV vs AUX 525 mV for the same output (https://quad-hifi.co.uk/vena-ii-play; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf) → phono stage gain = 20·log10(525/2.5) = 46.4 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'Coaxial (1 x RCA)', 'Optical, coaxial: 44.1kHz ---192kHz'; DSD only for USB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'Optical, coaxial: 44.1kHz ---192kHz'; https://quad-hifi.co.uk/vena-ii-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'optical (1 x TOSLink)', 44.1–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'Optical, coaxial: 44.1kHz ---192kHz'; https://quad-hifi.co.uk/vena-ii-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'USB:44.1kHz---384kHz(PCM)/DSD64, DSD128, DSD256'; https://quad-hifi.co.uk/vena-ii-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: USB '44.1kHz---384kHz(PCM)'; https://quad-hifi.co.uk/vena-ii-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'DSD64, DSD128, DSD256' → DSD256 = 11.3 MHz per src/types.ts; https://quad-hifi.co.uk/vena-ii-play same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac-lab-report: HFN 'Continuous power (<1% THD) 53W / 75W' (8/4 Ω), dynamic 68/120/115/53 W (8/4/2/1 Ω). Rated '2 x 45W (8ohm) / 2 x 65W (4ohm)' (https://quad-hifi.co.uk/vena-ii-play; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: power rated into 8 and 4 Ω only ('2 x 45W (8ohm) / 2 x 65W (4ohm)')",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac-lab-report: HFN 'Output imp. (20Hz–20kHz, DAC/Amp) 96ohm / 0.013–0.045ohm' – amp upper value stored; Quad publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 45 W/8 Ω → √(45×8) = 18.97 Vrms; rated AUX sensitivity 525 mV (https://quad-hifi.co.uk/vena-ii-play; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf) → 20·log10(18.97/0.525) = 31.2 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: 'AUX input sensitivity: 525 mV; input impedance: 10 kohm'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf spec 'Input sensitivity (AUX) 525mV', '10Kohm (AUX)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac-lab-report: HFN 'Output imp. (20Hz–20kHz, DAC/Amp) 96ohm' – the DAC figure, measured at the only line-level output (RCA pre-out); HFN does not name the socket",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf: 'Vena II Play headphone output can be set up to 4.5V' (front 6.3 mm jack)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac-lab-report: HFN 'A-wtd S/N ratio (DAC/Amp) 109.0dB (0dBFs)' – DAC S/N re 0 dBFS",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/vena-ii-play: 'ESS Sabre32 ES9018K2M'; https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf 'ESS Sabre32 ES9018K2M chip'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac-lab-report",
+    "https://quad-hifi.co.uk/vena-ii-play",
+    "https://www.richersounds.com/content/product_files/VENA2PLAYMANUAL.pdf",
+    "https://www.hifinews.com/content/quad-vena-ii-play-integrated-ampdac"
+  ],
+  "notes": "Vena II Play (2018): Vena II amp/DAC + DTS Play-Fi streaming (Wi-Fi/Ethernet), Bluetooth aptX/aptX LL, ES9018K2M, 2×45 W/8 Ω, 2×65 W/4 Ω. Dealers report it winding down. Ports (manual rear/front panel): inputs.0–1 RCA AUX1/2, inputs.2 MM phono (manual text: MM or high-output MC), inputs.3 coax, inputs.4 Toslink, inputs.5 USB-B; outputs.0 speakers, outputs.1 RCA pre-out, outputs.2 front 6.3 mm headphone. USB-A = firmware only; network/Bluetooth not modelled. No sub-out. MEASURED (HFN lab report): 53/75 W 8/4 Ω continuous, dynamic 68/120/115/53 W 8/4/2/1 Ω, amp Zout 0.013–0.045 Ω, DAC Zout 96 Ω, DAC S/N 109.0 dB A re 0 dBFS, amp S/N 89.6 dB re 0 dBW, DAC distortion 0.0006–0.0014 % (not stored as THD+N), jitter 12–13 ps. Rated: AUX 525 mV/10 kΩ, MM 2.5 mV/47 kΩ//100 pF, pre THD <0.002 %, S/N >110 dB, amp THD <0.005 % 30 W, S/N >108 dB. Gain (31.2 dB) and phono gain (46.4 dB) derived. Hi-Fi World's bench of the non-Play Vena II (55/72 W, line 500 mV, phono 4.5 mV, overload 53 mV) NOT applied: different model. NOT FOUND: USB bit depth, pre-out max level, headphone Zout/current. FOR THE CHECKER: 96 Ω is HFN's 'DAC' output impedance assumed to be at the RCA pre-out (status verify); headphone 4.5 V is from manual prose, not the spec table."
+}

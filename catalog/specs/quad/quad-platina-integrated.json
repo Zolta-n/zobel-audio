@@ -1,0 +1,508 @@
+{
+  "id": "quad-platina-integrated",
+  "name": "Platina Integrated",
+  "category": "integrated",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 50000,
+          "inputCapacitancePf": 100,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 360,
+          "inputCapacitancePf": 200,
+          "gainDb": 60
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 222
+            },
+            {
+              "ohm": 4,
+              "watts": 340
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 30,
+          "inputSensitivityVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 120,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 54,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.35,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114,
+      "chipset": "ESS ES9038PRO"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: analogue RCA inputs '50 kΩ'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Preamp input impedance: 50k ohms (RCA)' (RCA 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1.2 Vrms (line, volume 0 dB)'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications '1.2 V RMS (RCA) … for 200 W into 8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: analogue RCA inputs '50 kΩ'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Preamp input impedance: 50k ohms (RCA)' (RCA 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1.2 Vrms (line, volume 0 dB)'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications '1.2 V RMS (RCA) … for 200 W into 8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: XLR '2.4 Vrms (volume 0 dB)'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications '2.4 V RMS (XLR) for 200 W into 8 ohms'. PM measured 'a 2.5V balanced input for the rated 200Wpc output at 24dB gain' (https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1 x Phono MM/MC' – MM mode of the single phono RCA input (separate port per cartridge type, runbook convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: MM 'input impedance 50 kΩ // 100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: MM '50 kΩ // 100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.gainDb": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: MM gain '46 dB, 52 dB or 60 dB selectable', sensitivity '5 mV (MM, 46 dB gain, volume 0 dB)' – 46 dB (lowest, reference setting) stored; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Gain selectable at 46, 52, or 60 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1 x Phono MM/MC' – MC mode of the same physical input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: MC 'input impedance 360 Ω // 200 pF'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'MC loading fixed at 360 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: MC '360 Ω // 200 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.gainDb": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: 'Sensitivity 1 mV (MC, 60 dB gain, volume 0 dB)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '2 x S/PDIF coaxial', 'Optical and coaxial: 44.1–192 kHz'; DSD only via USB (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: optical/coaxial 44.1–192 kHz; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Optical/coaxial up to 192 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '2 x S/PDIF coaxial', 'Optical and coaxial: 44.1–192 kHz'; DSD only via USB (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: optical/coaxial 44.1–192 kHz; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Optical/coaxial up to 192 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '2 x optical', 44.1–192 kHz (optical 1 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: optical/coaxial 44.1–192 kHz; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '2 x optical', 44.1–192 kHz (optical 2 of 2)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: optical/coaxial 44.1–192 kHz; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "derived: S/PDIF (IEC 60958) carries at most 24-bit audio words; maker states sample rate only",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.8.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: USB Type-C (PC) 'PCM 44.1–768 kHz', 'DSD64, DSD128, DSD256, DSD512'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'PC USB up to PCM 768 kHz and DSD512'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: USB PCM 44.1–768 kHz; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.dsdMaxRateMhz": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: 'DSD512' → 22.6 MHz per src/types.ts; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications DSD512",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements: Paul Miller lab (Stereophile measurements page) '222Wpc into 8 ohms and 340Wpc into 4 ohms' at 1 % THD, 1 kHz; dynamic 661 W/2 Ω, 405 W/1 Ω (10 ms). Rated 2×200 W/8 Ω, 2×310 W/4 Ω <1 % THD (https://quad-hifi.co.uk/products/platina-integrated; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications; Quad overview text says 300 W/4 Ω)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: power rated into 8 and 4 Ω only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements: 'output impedance of 0.015 ohms (20Hz–10kHz)', 0.04 Ω at 20 kHz (0.55 Ω at 100 kHz) – 20 kHz value stored; Quad publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: 'Power-amp gain: +30 dB'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Gain: 30 dB'; consistent with RCA sensitivity: √(200×8) = 40 Vrms / 1.2 V → 30.5 dB. PM measured 'nominal gain is 24.1dB, with ±6dB of input trim taking this to a maximum of 30dB' (https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements) – matches the XLR path (40/2.4 V → 24.4 dB); whether RCA reaches 30 dB at 0 dB trim is not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: 'Input sensitivity: 1.2 Vrms' (RCA line, volume 0 dB, 200 W/8 Ω); https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: preamp 'Output impedance: 120 Ω'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'Preamp output impedance: 120 ohms (RCA)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements: PM 'maximum 3.92V output via the balanced XLR outputs' from a '54 ohm' source impedance (DAC-fed). Quad publishes no XLR output impedance",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: headphone 'Output impedance: 2.35 Ω', 'Load range: 20–600 Ω', THD <0.01 % (1 kHz, 50 mW); ¼\" jack per https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1 x optical and 1 x coaxial digital output' (no rates published); https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same outputs",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.5.formats": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: '1 x optical and 1 x coaxial digital output' (no rates published); https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications same outputs",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements: PM measured DAC 'A-weighted S/N of 114dB'; rated S/N >116 dB A-wtd (https://quad-hifi.co.uk/products/platina-integrated)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://quad-hifi.co.uk/products/platina-integrated: 'ES9038Pro (32-bit)'; https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications 'ES9038PRO'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 9,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.stereophile.com/content/quad-platina-integrated-amplifier-measurements",
+    "https://www.stereophile.com/content/quad-platina-integrated-amplifier-specifications",
+    "https://www.stereophile.com/content/quad-platina-integrated-amplifier",
+    "https://quad-hifi.co.uk/products/platina-integrated",
+    "https://www.hifinews.com/content/quad-platina-integrated-amplifier-lab-report"
+  ],
+  "notes": "Platina Integrated (2025/26): class-AB 2×200 W/8 Ω, 2×310 W/4 Ω integrated with ES9038PRO DAC, MM/MC phono, current-feedback headphone amp, HDMI ARC. Ports (quad-hifi.co.uk + Stereophile spec sidebar '11 jacks'): inputs.0–1 RCA line, inputs.2 XLR, inputs.3/4 the single phono RCA input as MM and MC (separate ports per convention), inputs.5–6 coax, inputs.7–8 Toslink, inputs.9 USB-C (PC); outputs.0 speakers, outputs.1 RCA out, outputs.2 XLR out (both variable, for sub/power amp), outputs.3 ¼\" headphone, outputs.4 coax, outputs.5 optical. HDMI ARC input (no connector enum), network streaming, 12 V triggers not modelled. MEASURED (Paul Miller lab, on Stereophile measurements page; HFN lab-report URL failed): 222/340 W 8/4 Ω at 1 %, dynamic 661/405 W 2/1 Ω, Zout 0.015 Ω (20 Hz–10 kHz) / 0.04 Ω 20 kHz, nominal gain 24.1 dB (±6 dB trim, max 30 dB), 2.5 V balanced for 200 W, amp S/N 93 dB A re 0 dBW, DAC 3.92 V max via XLR / 54 Ω, DAC S/N 114 dB A, DAC THD 0.00007–0.0004 % (THD only, not stored as THD+N). Rated: line 1.2 V/50 kΩ RCA, XLR 2.4 V, power-amp gain +30 dB, max current 20 A, amp THD <0.0008 %, pre Zout 120 Ω, phono MM 46/52/60 dB 50 kΩ//100 pF (5 mV), MC 360 Ω//200 pF (1 mV at 60 dB), HP Zout 2.35 Ω 20–600 Ω, DAC 2.0 V/0 dBFS, S/N >116 dB, THD <0.001 %. NOT PUBLISHED: XLR input impedance, pre-out max level, USB bit depth, digital-out rates, headphone level/current. FOR THE CHECKER: (1) gain – rated 30 dB vs PM nominal 24.1 dB with ±6 dB trim; RCA/XLR sensitivities (1.2/2.4 V) suggest the 6 dB is the RCA–XLR difference, PM attributes it to trim (status verify); (2) XLR Zout 54 Ω is PM's DAC-board source impedance (verify); (3) 4 Ω rating 310 W (spec table) vs 300 W (overview); (4) official manual PDF (Platina_Integrated_User_Manual_251010_R9.pdf) and the HFN lab report were unreachable."
+}

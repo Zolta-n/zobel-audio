@@ -1,0 +1,110 @@
+{
+  "id": "quad-artera-mono",
+  "name": "Artera Mono",
+  "category": "power_amp",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.98
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.1
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 300
+            },
+            {
+              "ohm": 4,
+              "watts": 400
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 33.98,
+          "inputSensitivityVrms": 0.98
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Input Impedance: 10K ohms (Balanced/Unbalanced)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Input Sensitivity: 0.98Vrms (Unbalanced), 2.1Vrms (Balanced)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Input Impedance: 10K ohms (Balanced/Unbalanced)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Input Sensitivity: 0.98Vrms (Unbalanced), 2.1Vrms (Balanced)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Rated Output Power: 300W @8ohms (THD=1%, 1kHz)', '400W @4ohms (THD=1%, 1kHz)'; https://geizhals.at/quad-artera-mono-v127615.html '300W (8Ω)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: lowest rated load is 4 Ω ('400W @4ohms'); no 2 Ω rating published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 300 W/8 Ω → √(300·8) = 48.99 Vrms; rated sensitivity 0.98 Vrms unbalanced (https://www.quad-hifi.co.uk/artera-mono/) → 20·log10(48.99/0.98) = 33.98 dB (RCA input). Balanced 2.1 Vrms → 27.36 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.quad-hifi.co.uk/artera-mono/: 'Input Sensitivity: 0.98Vrms (Unbalanced)' (for rated output)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.quad-hifi.co.uk/artera-mono/",
+    "https://geizhals.at/quad-artera-mono-v127615.html",
+    "https://hifi-regler.de/tests/quad_artera_mono.php"
+  ],
+  "notes": "Mono current-dumping power amp (one unit per channel). Ports: inputs.0 RCA, inputs.1 XLR, outputs.0 speaker. Rated (quad-hifi.co.uk product page): 300 W/8 Ω and 400 W/4 Ω (THD 1 %, 1 kHz), THD <0.006 % (100 W, 1 kHz) / <0.03 % (100 W, 10 kHz), ±0.3 dB 20 Hz–20 kHz, sensitivity 0.98 Vrms unbalanced / 2.1 Vrms balanced, Zin 10 kΩ balanced and unbalanced, S/N 112 dB A-wtd ref. 300 W. No damping factor or output impedance published, so outputImpedanceOhm is missing. Input connectors (XLR + RCA) from geizhals.at listing ('Line In (XLR), Line In (RCA)'), consistent with Quad quoting separate balanced/unbalanced sensitivities. No bench measurement found: stereoplay 4/2023 and i-fidelity 6/2023 reviewed it (hifi-regler.de test list) but neither lab sheet was reachable. FOR THE CHECKER: (1) gainDb stored for the RCA input (34.0 dB); XLR derives to 27.4 dB; (2) stereoplay 4/2023 lab data (power, damping factor) would fill outputImpedanceOhm if anyone can get the issue."
+}
