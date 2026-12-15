@@ -1,0 +1,210 @@
+{
+  "id": "bryston-bha-1",
+  "name": "BHA-1",
+  "category": "headphone_amp",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5000,
+          "inputSensitivityVrms": 0.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": null,
+          "maxCurrentMa": null,
+          "gainDb": 20
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 8,
+          "maxCurrentMa": 250,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2000
+            }
+          ],
+          "gainDb": 20
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2,
+          "maxVrms": 8,
+          "maxCurrentMa": 250,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2000
+            }
+          ],
+          "gainDb": 20
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: '10K ohms single ended (unbalanced)'; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/: 'Input Impedance: 10 k ohms'; https://support.bryston.com/downloads/Brochures/BHA1_brochure.pdf: '10k input impedance'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: '+15K/-5K ohms double ended (balanced)' – lower (negative-leg) 5 kΩ stored as conservative value",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: max output 2 W/32 Ω (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2×32) = 8.0 Vrms; rated HIGH gain 20 dB ('gain = 10', https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf) → 8.0 / 10 = 0.8 Vrms for full output (LOW 14 dB/×5: 1.6 Vrms). Manual's own sensitivity line '70mVin = 100 mWout into 50 ohms' implies ~30 dB and conflicts with its '500mVin = 5Vout' (20 dB) – 20 dB used. Gain switch is global, same gain assumed for all inputs",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: max output 2 W/32 Ω (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2×32) = 8.0 Vrms; rated HIGH gain 20 dB ('gain = 10', https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf) → 8.0 / 10 = 0.8 Vrms for full output (LOW 14 dB/×5: 1.6 Vrms). Manual's own sensitivity line '70mVin = 100 mWout into 50 ohms' implies ~30 dB and conflicts with its '500mVin = 5Vout' (20 dB) – 20 dB used. Gain switch is global, same gain assumed for all inputs",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: max output 2 W/32 Ω (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2×32) = 8.0 Vrms; rated HIGH gain 20 dB ('gain = 10', https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf) → 8.0 / 10 = 0.8 Vrms for full output (LOW 14 dB/×5: 1.6 Vrms). Manual's own sensitivity line '70mVin = 100 mWout into 50 ohms' implies ~30 dB and conflicts with its '500mVin = 5Vout' (20 dB) – 20 dB used. Gain switch is global, same gain assumed for all inputs",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ spec box: 'Output Impedance: 2 ohms'; https://www.overtureav.com/wp-content/uploads/2024/08/BHA-1-REVIEW.pdf: 'Each Op-amp has a 2 Ohm output impedance' – SE jack uses one output stage, so 2 Ω applies directly",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: 'LOW (14dB ... gain = 5) or HIGH (20 decibels, gain = 10)' – HIGH stored; manual does not say which output the gain refers to and the SE jack uses only one of the two bridged stages, so SE gain may be ~6 dB lower",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ spec box: 'Output Impedance: 2 ohms'; https://www.overtureav.com/wp-content/uploads/2024/08/BHA-1-REVIEW.pdf: 'Each Op-amp has a 2 Ohm output impedance' – stored for the balanced outputs too; balanced (bridged, two stages in series) may be ~4 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: rated maximum '2 Watts per channel into 32 Ohms at 1% THD (continuous)' (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2×32) = 8.0 Vrms; assumed to be the balanced-output rating (manual says SE 'delivers only half the available power')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: 2 W into 32 Ω (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2/32) = 0.25 A = 250 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: 'Maximum: 2 Watts per channel into 32 Ohms at 1% THD'; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ same; rated (0.005 % THD) 500 mW/32 Ω noted, not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: HIGH 20 dB (gain = 10), LOW 14 dB (gain = 5) – HIGH stored; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ 'Low – 14 dB, Hi – 20 dB'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ spec box: 'Output Impedance: 2 ohms'; https://www.overtureav.com/wp-content/uploads/2024/08/BHA-1-REVIEW.pdf: 'Each Op-amp has a 2 Ohm output impedance' – stored for the balanced outputs too; balanced (bridged, two stages in series) may be ~4 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: rated maximum '2 Watts per channel into 32 Ohms at 1% THD (continuous)' (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2×32) = 8.0 Vrms; assumed to be the balanced-output rating (manual says SE 'delivers only half the available power')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: 2 W into 32 Ω (https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/) → sqrt(2/32) = 0.25 A = 250 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: 'Maximum: 2 Watts per channel into 32 Ohms at 1% THD'; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ same; rated (0.005 % THD) 500 mW/32 Ω noted, not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf: HIGH 20 dB (gain = 10), LOW 14 dB (gain = 5) – HIGH stored; https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/ 'Low – 14 dB, Hi – 20 dB'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://moon-audio.com/cdn/shop/files/bryston-bha1-manual_3.pdf",
+    "https://hometheaterhifi.com/reviews/headphone-amplifier/bryston-bha-1-balanced-headphone-amplifier-review/",
+    "https://support.bryston.com/downloads/Brochures/BHA1_brochure.pdf",
+    "https://www.overtureav.com/wp-content/uploads/2024/08/BHA-1-REVIEW.pdf",
+    "https://bryston.com/amplifiers/bha1/"
+  ],
+  "notes": "Balanced dual-mono discrete/op-amp headphone amplifier (no DAC). Ports: inputs.0 RCA, inputs.1 XLR, inputs.2 3.5 mm stereo mini-jack (rear, modelled as trs); outputs.0 front 1/4\" SE TRS, outputs.1 4-pin XLR balanced, outputs.2 dual 3-pin XLR balanced (wired in parallel with the 4-pin – use one at a time). Rear 3-pin XLR outputs 'for feeding other equipment' (no level stated; likely loop-through) not modelled. Rated (Bryston manual via Moon Audio, HomeTheaterHifi spec box, brochure): max 2 W/ch into 32 Ω at 1 % THD, rated 500 mW/ch into 32 Ω at 0.005 % THD; gain 14/20 dB switchable; Zin 10 kΩ SE, +15 k/−5 kΩ balanced; Zout 2 Ω (per op-amp); THD+N <0.005 % 20 Hz–20 kHz; IMD <0.001 %; noise >103 dB (input shorted); FR 20 Hz–20 kHz ±0.1 dB; SE jack uses one output stage and 'delivers only half the available power'. No bench measurement found (Stereoplay 2013 review gives only a score). FOR THE CHECKER: (1) manual sensitivity '70mVin = 100 mWout into 50 Ω' implies ~30 dB, contradicting 20 dB / '500mVin = 5Vout' – 20 dB used; (2) SE maxVrms/maxCurrent left null (\"half the power\" is ambiguous vs bridged topology, which would give half voltage); (3) balanced Zout may be 4 Ω (two 2 Ω stages bridged); (4) 2 W assumed balanced; (5) XLR Zin stored as 5 kΩ leg value; (6) CSV status: still on bryston.com, Audio Advisor shows sold out."
+}

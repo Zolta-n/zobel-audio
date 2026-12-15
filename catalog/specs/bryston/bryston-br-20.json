@@ -1,0 +1,427 @@
+{
+  "id": "bryston-br-20",
+  "name": "BR-20",
+  "category": "preamp",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.39
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.39
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 77,
+          "maxOutputVrms": 13.5,
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 77,
+          "maxOutputVrms": 13.5,
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118.4,
+      "thdPlusNPct": 0.0011,
+      "intrinsicJitterPs": 5,
+      "chipset": "AKM AK4490 (×2)"
+    }
+  },
+  "field_meta": {
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: HFN measured max balanced output 13.5 V (https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report) / measured gain 12 dB at max volume ('+12.0dB represents a gain of 12dB', https://hifinews.com/node/132050; 'total gain is 12 dB', https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/) → 13.5 / 10^(12/20) = 13.5 / 3.981 = 3.39 Vrms, XLR in → XLR out. Consistent with HFN input sensitivity 250 mV (balanced) for 0 dBV out (= 12 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: HFN measured max balanced output 13.5 V (https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report) / measured gain 12 dB at max volume ('+12.0dB represents a gain of 12dB', https://hifinews.com/node/132050; 'total gain is 12 dB', https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/) → 13.5 / 10^(12/20) = 13.5 / 3.981 = 3.39 Vrms, XLR in → XLR out. Consistent with HFN input sensitivity 250 mV (balanced) for 0 dBV out (= 12 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Coaxial, AES, and HDMI reach 24/192' (two AES/EBU XLR inputs); https://bryston.com/preamps/br-20/: '2 ea. AES/EBU, TOSLINK, S/PDIF (RCA) and 1 ea. USB'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: coaxial S/PDIF (RCA) to 24/192 (two inputs); https://bryston.com/preamps/br-20/: '2 ea. ... S/PDIF (RCA)'. DSD only via USB/HDMI/streamer per https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.9.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'Maximum resolution of the BR-20's internal DAC is 24-bit/96kHz via TosLink' (two TOSLINK inputs, https://bryston.com/preamps/br-20/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: DSD native and DoP, DSD256 via USB; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf: 'Supports up to PCM 384 kHz / 32 bit and DSD 256 (x4)'; https://bryston.com/preamps/br-20/: 'PCM 384 kHz / 32 bit and DSD x 4'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxSampleRateKhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'USB and the streamer reach 32/384'; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf: 'PCM 384 kHz / 32 bit'; https://moon-audio.com/cdn/shop/files/bryston-br20-manual.pdf: 'PCM 384 kHz / 32 bit and DSD 256 (x4)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxBitDepth": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: USB 32/384; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf features list 'PCM 384 kHz / 32 bit' (the brochure's DAC section says 384kHz/24 bit – conflict noted)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.10.dsdMaxRateMhz": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'DSD256 via USB'; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf: 'DSD 256 (x4)' → 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.usbMode": {
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: 'one asynchronous USB Type B'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://hifinews.com/node/132050: volume display '+12.0dB represents a gain of 12dB' (max volume); https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/: 'The total gain is 12 dB'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://hifinews.com/node/132050: volume display '+12.0dB represents a gain of 12dB' (max volume); https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/: 'The total gain is 12 dB'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/132050: digital 'A-wtd S/N is fabulously wide at 118.4dB' (HFN table: 118.5 dB Dig) – A-wtd S/N used as DR proxy, as for other HFN/rated S/N figures in the catalog",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/: measured DAC THD+N 0.00114 % (1 kHz, 24/192, 0 dBFS; 0.00240 % at 16/44.1); https://hifinews.com/node/132050: 'Distortion is ~0.0011% at this full scale' (0 dBFS, HFN distortion)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/node/132050: 'Jitter rejection is also nearly absolute at <5psec' (USB, 48/96 kHz) – upper bound stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://hifinews.com/node/132050: 'the AK4490 DACs'; https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/: 'two 32-bit AKM 4490EQ chips are utilized'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report",
+    "https://hifinews.com/node/132050",
+    "https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac",
+    "https://bryston.com/preamps/br-20/",
+    "https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf",
+    "https://moon-audio.com/cdn/shop/files/bryston-br20-manual.pdf"
+  ],
+  "notes": "Cubed-series streaming preamp/DAC (fully balanced analogue, built-in streamer, AK4490 ×2 DAC derived from the BDA-3). Ports: inputs.0–1 RCA line, inputs.2–3 XLR line, inputs.4–5 AES/EBU, 6–7 coax S/PDIF, 8–9 Toslink, 10 USB-B (async); outputs.0–1 XLR balanced (two parallel pairs; no RCA outputs), outputs.2 front 1/4\" headphone jack (dedicated op-amp stage, no figures published – all fields null). Not modelled: optional HDMI module (up to 4 HDMI in + HDMI out; PCM 24/192, DSD64), optional MM phono card (replaces one RCA input; no specs published), streamer/Ethernet/USB-A drives (PCM 384, DSD128), triggers, RS232. MEASURED: HFN – max balanced out 13.5 V, Zout 70–77 Ω, gain 12 dB at max volume, sensitivity 250 mV (bal) re 0 dBV, analogue A-wtd S/N 99.6–100 dB re 0 dBV, digital A-wtd S/N 118.4 dB, distortion 0.00009–0.0002 % analogue / ~0.0011 % DAC at 0 dBFS, jitter <5 ps, DAC FR −0.2 dB/20 kHz; HomeTheaterHifi – gain 12 dB, clipping 6.5 V/100 kΩ and 5.2 V/600 Ω (XLR), DAC output 4 V at 0 dBFS, THD+N 0.00167 % (1 V), 0.00114 % (DAC 24/192). Rated (bryston.com, manual, brochure): THD+N ≤0.0006 % 20 Hz–20 kHz, IMD ≤0.0003 %, S/N −110 dBr, FR 20 Hz–20 kHz ±0.05 dB; PCM 384/32, DSD256. FOR THE CHECKER: (1) max output conflict HFN 13.5 V vs HTHiFi 6.5 V clipping – HFN stored, status verify; (2) RCA-input gain/sensitivity and all input impedances unpublished (Bryston manual https://support.bryston.com/downloads/BR-20/Manual/BR-20_Owners_Manual.pdf could not be opened here; Moon Audio copy has no impedance data); (3) USB bit depth 32 (features list) vs 24 (brochure DAC section); (4) DR is an A-wtd S/N proxy; (5) headphone output has no published data."
+}

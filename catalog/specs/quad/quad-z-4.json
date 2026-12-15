@@ -1,0 +1,55 @@
+{
+  "id": "quad-z-4",
+  "name": "Z-4",
+  "category": "speaker",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.6,
+          "sensitivityDb_2_83V_1m": 93.0,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Quad Z Series user manual https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf and brochure https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf 'Nominal impedance 4Ω'; product page https://www.quad-hifi.co.uk/z-4/; hifireport review spec list '90 dB (1W @ 1m)', '4 ohms', '3.6 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Quad Z Series user manual https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf and brochure https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf 'Minimum impedance 3.6Ω'; product page https://www.quad-hifi.co.uk/z-4/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated 'Sensitivity (1W @ 1m): 90dB' (https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf; https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf; https://www.quad-hifi.co.uk/z-4/); hifireport review spec list '90 dB (1W @ 1m)', '4 ohms', '3.6 ohms'. Converted to 2.83 V/1 m with src/units.ts maths (inverse of sensitivityDbPer1W): 90 + 10·log10(2.83²/4 W = 2.002 W) = 93.02 → 93.0 dB (4 Ω nominal)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Quad publishes no continuous power handling; top of recommended amplifier power '60-250w' (https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf; https://www.quad-hifi.co.uk/z-4/). NB the manual also lists 'Peak power handling 180w' (below this value) – see notes",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf",
+    "https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf",
+    "https://www.quad-hifi.co.uk/z-4/",
+    "https://www.hifireport.com/quad-z-4-floorstanding-hifi-stereo-speaker-review/"
+  ],
+  "notes": "3-way bass-reflex floorstander: 90×12 mm true ribbon, 150 mm glass-fibre mid, 3 bass drivers (product page/brochure 165 mm; manual text extraction 175 mm), crossover 300 Hz / 3.5 kHz, 47 Hz–20 kHz ±3 dB (40 Hz −6 dB), peak/max SPL 115 dB. Rated only – no bench found. Sensitivity derived from '90 dB (1W @ 1m)' at 4 Ω nominal = +3.0 dB; if Quad's '1W' is loosely 2.83 V the stored 93.0 dB is 3 dB high – biggest caveat of this record. Manual 'Peak power handling 180w' is below the stored 250 W (top of 60–250 W amp range, estimated_typical/verify). Official page shows all variants sold out."
+}

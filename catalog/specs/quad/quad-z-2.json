@@ -1,0 +1,55 @@
+{
+  "id": "quad-z-2",
+  "name": "Z-2",
+  "category": "speaker",
+  "manufacturer": "Quad",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.6,
+          "sensitivityDb_2_83V_1m": 84.0,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Quad Z Series user manual https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf and brochure https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf 'Nominal impedance 8Ω'; product page https://www.stoneaudio.co.uk/products/quad-z-2-z2-bookshelf-speakers; Stone Audio and hifigear.co.uk copy same figures",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Quad Z Series user manual https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf and brochure https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf 'Minimum impedance 4.6Ω'; product page https://www.stoneaudio.co.uk/products/quad-z-2-z2-bookshelf-speakers",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated 'Sensitivity (1W @ 1m): 84dB' (https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf; https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf; https://www.stoneaudio.co.uk/products/quad-z-2-z2-bookshelf-speakers); Stone Audio and hifigear.co.uk copy same figures. Converted to 2.83 V/1 m with src/units.ts maths (inverse of sensitivityDbPer1W): 84 + 10·log10(2.83²/8 W = 1.001 W) = 84.0 dB (8 Ω nominal, so 1 W ≈ 2.83 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Quad publishes no continuous power handling; top of recommended amplifier power '40-200w' (https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf; https://www.stoneaudio.co.uk/products/quad-z-2-z2-bookshelf-speakers). NB the manual also lists 'Peak power handling 120w' (below this value) – see notes",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_User_Manual_90808.pdf",
+    "https://quad-hifi.co.uk/cdn/shop/files/QUAD_Z_Series_Brochure.pdf",
+    "https://www.stoneaudio.co.uk/products/quad-z-2-z2-bookshelf-speakers",
+    "https://www.hifigear.co.uk/quad-z2.html"
+  ],
+  "notes": "2-way bass-reflex standmount: 90×12 mm true ribbon, 175 mm bass/mid (woven Kevlar per Stone Audio/hifigear; brochure text extraction reads glass fibre), crossover 3.4 kHz, 15 L, 50 Hz–20 kHz ±3 dB (45 Hz −6 dB), peak SPL 102 dB, 9 kg. Rated only – no bench measurement found (HFN, Stereophile, Hi-Fi World, German labs searched). Rated: 8 Ω (min 4.6), 84 dB/1 W/1 m (= 84.0 dB/2.83 V at 8 Ω), amp 40–200 W. Manual lists 'Peak power handling 120w' – lower than the 200 W stored per convention (top of amp range, estimated_typical/verify); owner should decide whether the peak figure should cap powerHandlingW. hifigear.co.uk marks the Z-2 discontinued."
+}

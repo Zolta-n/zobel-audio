@@ -1,0 +1,113 @@
+{
+  "id": "bryston-3b3-2-0",
+  "name": "3B³ 2.0",
+  "category": "power_amp",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7500,
+          "inputSensitivityVrms": 1.42
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 6000,
+          "inputSensitivityVrms": 1.42
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 29,
+          "inputSensitivityVrms": 1.42
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/3b-cubed-2: input impedance 'Unbalanced 7.5kΩ'; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier: 'RCA 7.5k ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.00 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/3b-cubed-2; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier) → 10^(29/20) = 28.18; 40.00 / 28.18 = 1.42 Vrms for full rated power (23 dB setting: 2.83 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/3b-cubed-2: 'Balanced 30kΩ+ / 6kΩ-'; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier: 'balanced 30k ohms positive leg, 6k ohms negative leg' – the lower (negative-leg) 6 kΩ value stored as the conservative figure; differential input impedance not published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.00 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/3b-cubed-2; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier) → 10^(29/20) = 28.18; 40.00 / 28.18 = 1.42 Vrms for full rated power (23 dB setting: 2.83 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://bryston.com/amplifiers/3b-cubed-2: '200W @ 8Ω | 300W @ 4Ω' per channel; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier: '200W per channel into 8 ohms', '300W per channel into 4 ohms'. No 2 Ω rating published; no bench measurement of the 2.0 series found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/3b-cubed-2 and https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier: power rated into 8 and 4 Ω only (no 2 Ω figure, no minimum-load statement) – 4 Ω stored as the lowest rated load",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://bryston.com/amplifiers/3b-cubed-2: 'Switchable gain (23dB or 29dB)'; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier: 'Switchable 23 dB / 29 dB' – high (29 dB) setting stored, as for other switchable-gain amps in the catalog; factory default not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.00 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/3b-cubed-2; https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier) → 10^(29/20) = 28.18; 40.00 / 28.18 = 1.42 Vrms for full rated power (23 dB setting: 2.83 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://bryston.com/amplifiers/3b-cubed-2",
+    "https://www.audioadvisor.com/products/bryston-3b-cubed-2-0-stereo-power-amplifier"
+  ],
+  "notes": "Cubed 2.0 series (2026) class-AB dual-mono stereo power amplifier, modelled per stereo pair: inputs.0 RCA, inputs.1 XLR (switch-selected), outputs.0 speaker binding posts. Bridged mono mode (rear stereo/bridge switch) not modelled – no bridged rating published. Rated (bryston.com product page, Audio Advisor spec copy): 200 W/8 Ω, 300 W/4 Ω per channel; gain switchable 23/29 dB; input Z RCA 7.5 kΩ, XLR 30 kΩ (+) / 6 kΩ (−); THD+N <0.005 % 20 Hz–20 kHz at rated power/8 Ω; noise <−106 dB RCA, <−111 dB XLR; FR <1 Hz–100 kHz −3 dB; standby <0.5 W; 12 V trigger. No damping factor or output impedance is published for the 2.0 series (classic 3B³/4B³ manuals quote DF >500 @20 Hz, but the 2.0 is a different circuit – input impedances differ, ≈60 kΩ classic vs 7.5 kΩ – so classic figures not carried over); outputImpedanceOhm left null. No bench measurements of any Cubed 2.0 amp found (Stereophile/SoundStage!/HFN measured only earlier SST/Cubed models). FOR THE CHECKER/OWNER: (1) gainDb/inputSensitivity stored for the 29 dB setting (23 dB: 2.83 V); (2) XLR input impedance stored as the 6 kΩ negative-leg value; (3) outputImpedanceOhm missing – the 2.0 owner's manual (https://bryston.com/wp-content/uploads/2026/12/Bryston_3B-4B_2.0_Owners_Manual_V3.pdf, linked from the product page) could not be opened from this environment and may contain DF/sensitivity; (4) no 2 Ω rating."
+}
