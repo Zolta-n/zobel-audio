@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import type { SystemReport, LinkReport, CheckResult, Verdict, Recommendation } from "@/types";
 import ParameterExplainer from "@/components/ParameterExplainer";
 
@@ -181,6 +182,16 @@ export default function ResultsPanel({ report }: { report: SystemReport }) {
 
       {/* System checks */}
       <SystemBlock checks={report.system} />
+
+      {/* Quiet Pro waitlist line, only when something needs fixing */}
+      {(report.overall === "warn" || report.overall === "fail") && (
+        <p className="text-sm text-pa-muted mt-4">
+          Pro will suggest which component fixes this.{" "}
+          <Link href="/pro?source=verdict" className="underline underline-offset-2 hover:text-pa-accent-deep">
+            Join the waitlist &rarr;
+          </Link>
+        </p>
+      )}
     </div>
   );
 }

@@ -13,6 +13,7 @@ import SaveModal from "@/components/builder/SaveModal";
 import { toEvaluateNodes, toSaveNodes } from "@/components/builder/chainSerialize";
 import { computeScore, scoreLabel } from "@/components/builder/chainScore";
 import { createClient } from "@/lib/supabase";
+import { track, worstLinkVerdict } from "@/lib/track";
 
 // ---- Seed demo chains (use engine seed IDs for fallback mode) ---------------
 
@@ -212,7 +213,12 @@ export default function ChainBuilder({
 
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Evaluation failed");
-      setReport(data as SystemReport);
+      const result = data as SystemReport;
+      setReport(result);
+      track("chain_checked", {
+        verdict: worstLinkVerdict(result.links ?? []),
+        components: chain.length,
+      });
 
       // Scroll to results
       setTimeout(() => {
@@ -255,6 +261,7 @@ export default function ChainBuilder({
 
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Save failed");
+      track("chain_saved");
       setSaveMsg("Chain saved!");
       setShowSaveModal(false);
       setTimeout(() => setSaveMsg(null), 3000);

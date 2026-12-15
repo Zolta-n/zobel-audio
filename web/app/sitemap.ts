@@ -2,13 +2,15 @@ import type { MetadataRoute } from "next";
 import { EXPLAINER_SLUGS } from "@/lib/explainers";
 import { getPublicCatalogEntries } from "@/lib/publicCatalog";
 import { SITE_URL } from "@/lib/legal";
+import { summarizeBrands } from "@/lib/brands";
 
 // Revalidate daily: the catalogue changes when components are added or
 // approved, which is far more often than a deploy.
 export const revalidate = 86400;
 
 /**
- * Static pages, every /learn explainer, and every publicly visible component.
+ * Static pages, every /learn explainer, every brand page and every publicly
+ * visible component.
  *
  * Only pages worth indexing appear here — account and workflow routes
  * (/login, /saved, /components/add, …) are excluded, and also disallowed in
@@ -25,6 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/privacy`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE_URL}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${SITE_URL}/pro`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
   ];
 
   const learnRoutes: MetadataRoute.Sitemap = EXPLAINER_SLUGS.map((slug) => ({
@@ -42,5 +45,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...learnRoutes, ...componentRoutes];
+  const brandRoutes: MetadataRoute.Sitemap = summarizeBrands(components).map((b) => ({
+    url: `${SITE_URL}/components/brand/${b.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...learnRoutes, ...brandRoutes, ...componentRoutes];
 }

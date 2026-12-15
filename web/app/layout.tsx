@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Playfair_Display, Lora, EB_Garamond, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import SiteFooter from "@/components/SiteFooter";
+import { SignupTracker } from "@/components/Tracking";
 import { SITE_NAME, SITE_URL } from "@/lib/legal";
 
 const playfair = Playfair_Display({
@@ -72,6 +74,11 @@ export const metadata: Metadata = {
   },
 };
 
+// Plausible (cookie-free analytics). Set only in Vercel Production, so local
+// and preview builds load nothing. The outbound-links variant tracks clicks to
+// other sites as the built-in "Outbound Link: Click" goal.
+const PLAUSIBLE_DOMAIN = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
@@ -82,6 +89,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <SignupTracker />
+        {PLAUSIBLE_DOMAIN && (
+          <>
+            {/* Queue stub: events fired before the script loads are kept and sent once it does. */}
+            <Script id="plausible-queue" strategy="afterInteractive">
+              {"window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}"}
+            </Script>
+            <Script
+              src="https://plausible.io/js/script.outbound-links.js"
+              data-domain={PLAUSIBLE_DOMAIN}
+              strategy="afterInteractive"
+            />
+          </>
+        )}
       </body>
     </html>
   );

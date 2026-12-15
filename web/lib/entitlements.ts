@@ -1,6 +1,7 @@
 import "server-only";
 import type { User } from "@supabase/supabase-js";
 import { createServerSupabaseClient } from "@/lib/supabase-server";
+import { isSupabaseConfigured } from "@/lib/env";
 import { isAdmin, sessionUser } from "@/lib/adminAuth";
 import { canSubmit, type Tier, type Viewer as BaseViewer } from "@/lib/permissions";
 
@@ -33,6 +34,8 @@ export const ANONYMOUS: Viewer = {
  * webhook becomes the writer and nothing here needs to change.
  */
 export async function getViewer(): Promise<Viewer> {
+  // No Supabase (local dev on the seed catalog): nobody can be signed in.
+  if (!isSupabaseConfigured()) return ANONYMOUS;
   const user = await sessionUser();
   if (!user) return ANONYMOUS;
 

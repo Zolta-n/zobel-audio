@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createServerSupabaseClient } from "@/lib/supabase-server";
+import { isFirstSignIn } from "@/lib/track";
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
@@ -8,9 +9,13 @@ export async function GET(request: NextRequest) {
 
   if (code) {
     const supabase = await createServerSupabaseClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    const { data, error } = await supabase.auth.exchangeCodeForSession(code);
     if (!error) {
-      return NextResponse.redirect(new URL(next, request.url));
+      const target = new URL(next, request.url);
+      // First sign-in of a new account: SignupTracker (root layout) fires the
+      // `signup` event on the next page and removes the flag.
+      if (isFirstSignIn(data.user)) target.searchParams.set("signup", "1");
+      return NextResponse.redirect(target);
     }
   }
 
