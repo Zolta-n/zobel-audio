@@ -44,11 +44,15 @@ type SavedChainData = {
 export default function ChainBuilder({
   catalog,
   initialDemo,
+  initialIds,
   savedChain,
   loadFailed,
 }: {
   catalog: UIComponent[];
   initialDemo?: string;
+  /** Pre-fill these components in order (?pair= / ?add=), with the cable the
+   *  builder would suggest between each pair. Not saved. */
+  initialIds?: string[];
   savedChain?: SavedChainData;
   loadFailed?: boolean;
 }) {
@@ -72,6 +76,20 @@ export default function ChainBuilder({
         entries.push({ component: uiComp, cableId });
       }
       if (entries.length > 0) return entries;
+    }
+    if (initialIds?.length && catalog.length > 0) {
+      const components = initialIds.map((id) => byId[id]).filter((c): c is UIComponent => Boolean(c));
+      if (components.length > 0) {
+        // Same rule as suggestCable below, so a pre-filled pair evaluates with
+        // exactly the cable the pairing page assumed.
+        return components.map((c, i) => {
+          const next = components[i + 1];
+          return {
+            component: c,
+            cableId: next ? (CABLE_SUGGESTION[`${c.category}->${next.category}`] ?? "xlr-1m") : "none",
+          };
+        });
+      }
     }
     if (initialDemo && catalog.length > 0) {
       const demo = DEMO_CHAINS[initialDemo];

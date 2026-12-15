@@ -9,7 +9,9 @@ export type TrackEvent =
   | "signup"
   | "chain_saved"
   | "pro_waitlist"
-  | "learn_read";
+  | "learn_read"
+  | "pairing_viewed"
+  | "pairing_to_builder";
 
 export type TrackProps = Record<string, string | number | boolean>;
 

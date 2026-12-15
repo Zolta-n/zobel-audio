@@ -4,6 +4,7 @@ import { INDEPENDENCE_STATEMENT, SITE_NAME } from "@/lib/legal";
 const LINKS = [
   { href: "/components", label: "Components" },
   { href: "/learn", label: "Learn" },
+  { href: "/pairings", label: "Pairings" },
   { href: "/about", label: "About" },
   { href: "/pro?source=nav", label: "Pro" },
   { href: "/privacy", label: "Privacy" },

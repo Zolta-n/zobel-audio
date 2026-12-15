@@ -14,6 +14,7 @@ import { TrackOnMount } from "@/components/Tracking";
 import { buildDescription, plainLanguageLines, productJsonLd, jsonLdString } from "@/lib/componentSeo";
 import { brandSlug } from "@/lib/brands";
 import { getRelatedComponents } from "@/lib/relatedComponents";
+import { pairingsForComponent, snapshotName } from "@/lib/pairingData";
 import { SITE_URL } from "@/lib/legal";
 import { isSupabaseConfigured } from "@/lib/env";
 
@@ -184,6 +185,7 @@ export default async function ComponentPage({
   const [row, related] = await Promise.all([loadOwnership(id), getRelatedComponents(component)]);
   const canEdit = !!row && canEditComponent(viewer, row);
   const summary = plainLanguageLines(component);
+  const tested = pairingsForComponent(component.id);
   const jsonLd = component.pendingReview
     ? null
     : productJsonLd(component, `${SITE_URL}/components/${component.id}`, buildDescription(component));
@@ -347,6 +349,24 @@ export default async function ComponentPage({
           Back to catalog
         </Link>
       </div>
+
+      {/* Pairing pages this component appears in */}
+      {tested.length > 0 && (
+        <nav aria-labelledby="pairings-heading" className="mt-10 pt-6 border-t border-pa-border">
+          <h2 id="pairings-heading" className="text-xs font-bold uppercase tracking-wider text-pa-muted mb-3">
+            Tested pairings
+          </h2>
+          <ul className="space-y-1.5 text-sm">
+            {tested.map((p) => (
+              <li key={p.slug}>
+                <Link href={`/pairings/${p.slug}`} className="text-pa-accent-deep hover:underline underline-offset-2">
+                  {snapshotName(p.sourceId)} with {snapshotName(p.loadId)}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       {/* Related models: plain links, server-rendered, for readers and crawlers */}
       {(related.length > 0 || component.manufacturer) && (

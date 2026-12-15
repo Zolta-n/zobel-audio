@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { cache } from "react";
 import { getPublicCatalogEntries, type PublicCatalogEntry } from "@/lib/publicCatalog";
 import { brandSlug } from "@/lib/brands";
+import { pairingsForBrand, snapshotName } from "@/lib/pairingData";
 import { fullComponentName } from "@/lib/componentTitle";
 import { CATEGORY_LABELS, CATEGORY_ORDER, type ComponentCategory } from "@/types";
 
@@ -62,6 +63,7 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
   const brand = await loadBrand(slug);
   if (!brand) notFound();
   const groups = groupByCategory(brand.models);
+  const pairings = pairingsForBrand(slug);
 
   return (
     <div style={{ minHeight: "calc(100vh - var(--pa-nav-h))" }}>
@@ -118,6 +120,30 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
             </ul>
           </section>
         ))}
+
+        {pairings.length > 0 && (
+          <section style={{ marginBottom: "36px" }}>
+            <h2 style={{
+              fontFamily: "var(--pa-font-display)",
+              fontSize: "1.4rem",
+              color: "var(--pa-text)",
+              borderBottom: "1px solid var(--pa-border)",
+              paddingBottom: "10px",
+              margin: "0 0 14px",
+            }}>
+              Tested pairings
+            </h2>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "6px" }}>
+              {pairings.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/pairings/${p.slug}`} style={{ color: "var(--pa-accent2)" }}>
+                    {snapshotName(p.sourceId)} with {snapshotName(p.loadId)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <p style={{ marginTop: "40px" }}>
           <Link href="/components" style={{ color: "var(--pa-accent2)" }}>&larr; All brands</Link>
