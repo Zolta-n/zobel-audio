@@ -74,10 +74,17 @@ export const metadata: Metadata = {
   },
 };
 
-// Plausible (cookie-free analytics). Set only in Vercel Production, so local
-// and preview builds load nothing. The outbound-links variant tracks clicks to
-// other sites as the built-in "Outbound Link: Click" goal.
-const PLAUSIBLE_DOMAIN = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN;
+// Plausible (cookie-free analytics), per-site script. Set only in Vercel
+// Production, so local and preview builds load nothing (track() logs to the
+// console there instead). Outbound-link tracking is switched on in the
+// Plausible site settings, not here.
+const PLAUSIBLE_SCRIPT_URL = process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL;
+
+// Plausible's documented queue stub: calls made before the script loads are
+// queued (plausible.q) and init options kept (plausible.o) until it does.
+const PLAUSIBLE_STUB =
+  "window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)}," +
+  "plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -90,17 +97,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <SignupTracker />
-        {PLAUSIBLE_DOMAIN && (
+        {PLAUSIBLE_SCRIPT_URL && (
           <>
-            {/* Queue stub: events fired before the script loads are kept and sent once it does. */}
-            <Script id="plausible-queue" strategy="afterInteractive">
-              {"window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}"}
+            <Script id="plausible-init" strategy="afterInteractive">
+              {PLAUSIBLE_STUB}
             </Script>
-            <Script
-              src="https://plausible.io/js/script.outbound-links.js"
-              data-domain={PLAUSIBLE_DOMAIN}
-              strategy="afterInteractive"
-            />
+            <Script id="plausible-script" src={PLAUSIBLE_SCRIPT_URL} strategy="afterInteractive" />
           </>
         )}
       </body>

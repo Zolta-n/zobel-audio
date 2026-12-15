@@ -47,3 +47,26 @@ test("isFirstSignIn: only when the email was confirmed just now", () => {
   assert.equal(isFirstSignIn({ email_confirmed_at: null }, now), false);
   assert.equal(isFirstSignIn(null, now), false);
 });
+
+test("debug log: every call is logged when the script URL is unset, none when set", (t) => {
+  const logged: unknown[][] = [];
+  t.mock.method(console, "info", (...a: unknown[]) => { logged.push(a); });
+  const saved = process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL;
+  try {
+    g.window = {};
+    delete process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL;
+    track("component_viewed", { category: "dac" });
+    assert.deepEqual(logged, [["[track]", "component_viewed", { category: "dac" }]]);
+
+    process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL = "https://plausible.io/js/pa-test.js";
+    track("signup");
+    assert.equal(logged.length, 1);
+
+    g.window = { localStorage: { getItem: (k: string) => (k === "track_debug" ? "1" : null) } };
+    track("signup");
+    assert.equal(logged.length, 2);
+  } finally {
+    if (saved === undefined) delete process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL;
+    else process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL = saved;
+  }
+});

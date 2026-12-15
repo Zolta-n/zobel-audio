@@ -17,12 +17,12 @@ type PlausibleFn = (event: string, options?: { props?: TrackProps }) => void;
 
 /**
  * Send a custom event to Plausible. A no-op when the script isn't loaded
- * (NEXT_PUBLIC_PLAUSIBLE_DOMAIN unset, ad blocker, server render), and it
+ * (NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL unset, ad blocker, server render), and it
  * never throws: analytics must not break the page.
  *
- * Debugging without Plausible (local, preview): run
- *   localStorage.setItem("track_debug", "1")
- * in the browser console and events are logged there instead.
+ * Debug log: when the script URL is unset (local, preview) every call is
+ * logged to the browser console as "[track] event {props}". On production,
+ * run localStorage.setItem("track_debug", "1") to get the same log.
  */
 export function track(event: TrackEvent, props?: TrackProps): void {
   try {
@@ -30,7 +30,7 @@ export function track(event: TrackEvent, props?: TrackProps): void {
     // (the repo-root tsconfig) and is simply absent during server render.
     const w = (globalThis as { window?: { plausible?: PlausibleFn; localStorage?: StorageLike } }).window;
     if (!w) return;
-    if (debugEnabled(w.localStorage)) console.info("[track]", event, props ?? {});
+    if (!scriptConfigured() || debugEnabled(w.localStorage)) console.info("[track]", event, props ?? {});
     if (typeof w.plausible !== "function") return;
     w.plausible(event, props ? { props } : undefined);
   } catch {
@@ -39,6 +39,15 @@ export function track(event: TrackEvent, props?: TrackProps): void {
 }
 
 type StorageLike = { getItem(key: string): string | null };
+
+/** Written out in full so Next inlines the value into the client bundle. */
+function scriptConfigured(): boolean {
+  try {
+    return !!process.env.NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL;
+  } catch {
+    return false;
+  }
+}
 
 function debugEnabled(storage: StorageLike | undefined): boolean {
   try {
