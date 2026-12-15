@@ -54,7 +54,7 @@
           "cartridgeType": "mm",
           "inputImpedanceOhm": 47000,
           "inputCapacitancePf": 100,
-          "gainDb": 53.5
+          "gainDb": 45.5
         }
       },
       {
@@ -65,7 +65,7 @@
           "kind": "phono_in",
           "cartridgeType": "mc",
           "inputImpedanceOhm": 100,
-          "gainDb": 73.5
+          "gainDb": 65.5
         }
       }
     ],
@@ -177,10 +177,9 @@
       "corroborated": true
     },
     "inputs.4.gainDb": {
-      "source": "https://www.quad-hifi.co.uk/artera-pre/: 'Gain (max.), Volume = 100: +53.5dB (Phono MM)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-PRE-User-Manual-220323_online.pdf same. NOTE: this is total phono-in → pre-out gain at full volume (includes the +8 dB line stage); the phono stage alone is not specified",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: phono-stage gain at unity line gain from rated 'Input Sensitivity (Vol = 84, Vout = 0dBu)' (https://quad-hifi.co.uk/artera-pre; https://quad-hifi.co.uk/cdn/shop/files/Artera-PRE-User-Manual-220323_online.pdf): line 775 mV → 0 dBu (0.775 V) = unity at volume 84, MM 4.1 mV → 20·log10(0.775/0.0041) = 45.5 dB. Published 'Gain (max.), Volume = 100: +53.5dB (Phono MM)' = this + the +8 dB line stage at full volume (45.5 + 8 = 53.5, consistent)",
+      "confidence": "derived",
+      "status": "filled"
     },
     "inputs.5.cartridgeType": {
       "source": "https://www.quad-hifi.co.uk/artera-pre/: 'Phono MM/MC' (same RCA socket, MC mode)",
@@ -194,10 +193,9 @@
       "corroborated": true
     },
     "inputs.5.gainDb": {
-      "source": "https://www.quad-hifi.co.uk/artera-pre/: 'Gain (max.), Volume = 100: +73.5dB (Phono MC)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-PRE-User-Manual-220323_online.pdf same. NOTE: total phono-in → pre-out gain at full volume, includes the +8 dB line stage",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "derived: phono-stage gain at unity line gain from rated 'Input Sensitivity (Vol = 84, Vout = 0dBu)' (https://quad-hifi.co.uk/artera-pre; https://quad-hifi.co.uk/cdn/shop/files/Artera-PRE-User-Manual-220323_online.pdf): MC 410 µV → 20·log10(0.775/0.00041) = 65.5 dB. Published '+73.5dB (Phono MC)' at volume 100 = this + the +8 dB line stage (65.5 + 8 = 73.5, consistent)",
+      "confidence": "derived",
+      "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "https://www.quad-hifi.co.uk/artera-pre/: 'Output Impedance: 120 Ohms (RCA) 100 Ohms (XLR)'; https://quad-hifi.co.uk/cdn/shop/files/Artera-PRE-User-Manual-220323_online.pdf same",
@@ -269,5 +267,5 @@
     "https://www.areadvd.de/tests/test-quad-artera-pre-und-stereo-analoge-vorstufe-und-perfekt-passende-endstufe-im-minimalistischen-design/",
     "https://www.stereonet.com/uk/news/quad-artera-pre-amplifier-revives-tilt-control"
   ],
-  "notes": "Analogue preamp with MM/MC phono and Tilt tone control, no DAC. Ports: inputs.0–2 RCA AUX1–3, inputs.3 XLR, inputs.4 phono MM, inputs.5 phono MC (same RCA socket, switchable); outputs.0 RCA PRE OUT (variable), outputs.1 XLR (variable), outputs.2 RCA AUX (fixed level, manual: for units that 'require no preprocessing or volume control'), outputs.3 6.35 mm headphone jack. Rated (quad-hifi.co.uk product page; Quad user manual 220323): Zin 10 kΩ line/XLR, 47 kΩ//100 pF MM, 100 Ω//1.7 nF MC (MC capacitance 1700 pF not stored: above the schema's 1000 pF range); max gain at volume 100 +8 dB line/XLR, +53.5 dB MM, +73.5 dB MC; sensitivity for 0 dBu out at volume 84: 775 mV line, 4.1 mV MM, 410 µV MC; per-input gain trim ±8 dB; max output (THD <0.1 %) 2.3 V RCA / 4.6 V XLR; Zout 120 Ω RCA / 100 Ω XLR; THD <0.002 %; S/N >110 dB(A) line, >80 dB(A) MM, >76 dB(A) MC; 20 Hz–20 kHz ±0.2 dB. No bench measurement found (stereoplay 4/2023 and i-fidelity 6/2023 reviews not reachable; areadvd.de review has no data). FOR THE CHECKER: (1) the manual's spec table carries a second, unlabelled max-output pair '4.1V (RCA)' / '8.2V (XLR)' – the product page shows only 2.3/4.6, which is stored; (2) line sensitivity derived as 2.3 V / +8 dB = 0.916 V; (3) phono gainDb is phono-in → pre-out at full volume (includes line stage), not the phono stage alone; (4) XLR-out gain not stated (XLR max is 2x RCA, so it may be +14 dB from RCA in) – left missing; (5) headphone output has no published data at all; AUX fixed-out level not published."
+  "notes": "Analogue preamp with MM/MC phono and Tilt tone control, no DAC. Ports: inputs.0–2 RCA AUX1–3, inputs.3 XLR, inputs.4 phono MM, inputs.5 phono MC (same RCA socket, switchable); outputs.0 RCA PRE OUT (variable), outputs.1 XLR (variable), outputs.2 RCA AUX (fixed level, manual: for units that 'require no preprocessing or volume control'), outputs.3 6.35 mm headphone jack. Rated (quad-hifi.co.uk product page; Quad user manual 220323): Zin 10 kΩ line/XLR, 47 kΩ//100 pF MM, 100 Ω//1.7 nF MC (MC capacitance 1700 pF not stored: above the schema's 1000 pF range); max gain at volume 100 +8 dB line/XLR, +53.5 dB MM, +73.5 dB MC; sensitivity for 0 dBu out at volume 84: 775 mV line, 4.1 mV MM, 410 µV MC; per-input gain trim ±8 dB; max output (THD <0.1 %) 2.3 V RCA / 4.6 V XLR; Zout 120 Ω RCA / 100 Ω XLR; THD <0.002 %; S/N >110 dB(A) line, >80 dB(A) MM, >76 dB(A) MC; 20 Hz–20 kHz ±0.2 dB. No bench measurement found (stereoplay 4/2023 and i-fidelity 6/2023 reviews not reachable; areadvd.de review has no data). FOR THE CHECKER: (1) the manual's spec table carries a second, unlabelled max-output pair '4.1V (RCA)' / '8.2V (XLR)' – the product page shows only 2.3/4.6, which is stored; (2) line sensitivity derived as 2.3 V / +8 dB = 0.916 V; (3) phono gainDb is phono-in → pre-out at full volume (includes line stage), not the phono stage alone; (4) XLR-out gain not stated (XLR max is 2x RCA, so it may be +14 dB from RCA in) – left missing; (5) headphone output has no published data at all; AUX fixed-out level not published. CHECK (2026-12-15): product page + user manual 220323 + audiomania copy re-read, all values/units confirmed. FIXED: phono gainDb 53.5/73.5 (phono-in → pre-out at volume 100, includes the +8 dB line stage) → 45.5/65.5 dB phono-stage gain at unity line gain, derived from the rated 0 dBu sensitivities (4.1 mV / 410 µV vs 775 mV line), same basis as other integrated phono stages (e.g. Platina 46 dB at volume 0 dB). Unlabelled manual pair 4.1 V/8.2 V sits next to 'Input Headroom (Vol = 50)' in the manual layout; product page labels only 2.3/4.6 V as max output – kept, verify."
 }

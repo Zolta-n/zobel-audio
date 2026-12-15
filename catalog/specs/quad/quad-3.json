@@ -76,7 +76,8 @@
           ],
           "maxSampleRateKhz": 768,
           "maxBitDepth": 32,
-          "dsdMaxRateMhz": 22.6
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
         }
       }
     ],
@@ -231,9 +232,14 @@
       "corroborated": true
     },
     "inputs.5.maxBitDepth": {
-      "source": "https://hifinews.com/node/134710: HFN review 'LPCM up to 768kHz/32-bit … DSD512 via USB'; maker gives rates only ('ES9038Q2M 32-bit DAC')",
+      "source": "https://hifinews.com/node/134710: HFN review 'LPCM up to 768kHz/32-bit … DSD512 via USB'; maker gives rates only ('ES9038Q2M 32-bit DAC'); same sentence in the HFN Sept 2025 reprint (https://signals.uk.com/wp-content/uploads/2025/06/HFN_Sept_Quad_3_Reprint-LOW.pdf). Check 2026-12-15: explicit review statement, verify lifted",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
+    },
+    "inputs.5.usbMode": {
+      "source": "https://signals.uk.com/wp-content/uploads/2025/06/HFN_Sept_Quad_3_Reprint-LOW.pdf: HFN photo caption '… digital ins across S/PDIF (one optical, one coax), asynchronous USB-B and HDMI ARC' (added at check 2026-12-15; maker page/manual silent)",
+      "confidence": "rated",
+      "status": "filled"
     },
     "inputs.5.dsdMaxRateMhz": {
       "source": "https://quad-hifi.co.uk/products/quad-3: USB DSD512 → 22.6 MHz per src/types.ts; https://upscaleaudio.com/products/quad-3-integrated-amplifier DSD64–DSD512; https://hifinews.com/node/134710 'DSD512 via USB'",
@@ -326,7 +332,8 @@
     "https://upscaleaudio.com/products/quad-3-integrated-amplifier",
     "https://www.sevenoakssoundandvision.co.uk/p-69319-quad-3-integrated-amplifier.aspx",
     "https://hifinews.com/node/134710",
-    "https://www.hifinews.com/content/quad-3-amplifier-lab-report"
+    "https://www.hifinews.com/content/quad-3-amplifier-lab-report",
+    "https://resources.sevenoakssoundandvision.co.uk/images/manuals/QUAD_3_User_Manual_250314_R25.pdf"
   ],
-  "notes": "QUAD 3 (retro-styled integrated, Class-AB, 235 VA toroid, ES9038Q2M DAC, MM phono, HDMI ARC, Bluetooth 5.1 aptX HD, MQA). Ports (maker I/O list): inputs.0–1 RCA line 1/2, inputs.2 MM phono, inputs.3 coax, inputs.4 Toslink, inputs.5 USB-B; outputs.0 speakers, outputs.1 pre-out, outputs.2 headphone. HDMI ARC (no connector type in engine enum), Bluetooth and 12 V trigger not modelled. MEASURED (Hi-Fi News Sept 2025 lab report, reprint hosted by UK distributor Signals): 74/120 W 8/4 Ω continuous <1 % THD, dynamic 91/170/145/80 W 8/4/2/1 Ω, Zout pre 116 Ω / amp 0.025–0.065 Ω, overall gain +29.3 dB (pre 0 dB), DAC A-wtd S/N 109.3 dB, amp S/N 92.4 dB re 0 dBW, DAC distortion 0.0004–0.0011 % 0 dBFS (distortion only – not stored as THD+N), amp 0.00075–0.017 % 10 W, jitter <5 ps (48/96 kHz), response +0/−0.15 dB 20 Hz–20 kHz, idle/rated consumption 21/209 W. RATED (quad-hifi.co.uk, Upscale, Sevenoaks agree): 65 W/8 Ω, 100 W/4 Ω, gain 29 dB, line 800 mV/10 kΩ, MM 3.6 mV/47 kΩ//100 pF, phono gain +47 dB max, pre-out 2.3 V max/120 Ω, headphone Zout 2.35 Ω (20–600 Ω loads), DAC 2.05 Vrms at 0 dBFS, THD <0.001 %, S/N >116 dB, USB 768 kHz/DSD512, coax/opt 192 kHz, 10 A max current. NOT FOUND: headphone max voltage/current, phono overload. FOR THE CHECKER: (1) pre-out connector stored as RCA – maker lists '1 x preamp out' without the socket type (only unbalanced I/O listed; manual PDF not fetchable); (2) USB 32-bit is from HFN review prose ('LPCM up to 768kHz/32-bit'), maker states rates only; (3) jitter 5 ps stored from HFN '<5psec' (upper bound); (4) the hifinews.com /content/ lab-report page failed – figures read from the HFN reprint PDF; (5) devices.csv calls it a '2024 reissue' – the HFN lab report is Sept 2025."
+  "notes": "QUAD 3 (retro-styled integrated, Class-AB, 235 VA toroid, ES9038Q2M DAC, MM phono, HDMI ARC, Bluetooth 5.1 aptX HD, MQA). Ports (maker I/O list): inputs.0–1 RCA line 1/2, inputs.2 MM phono, inputs.3 coax, inputs.4 Toslink, inputs.5 USB-B; outputs.0 speakers, outputs.1 pre-out, outputs.2 headphone. HDMI ARC (no connector type in engine enum), Bluetooth and 12 V trigger not modelled. MEASURED (Hi-Fi News Sept 2025 lab report, reprint hosted by UK distributor Signals): 74/120 W 8/4 Ω continuous <1 % THD, dynamic 91/170/145/80 W 8/4/2/1 Ω, Zout pre 116 Ω / amp 0.025–0.065 Ω, overall gain +29.3 dB (pre 0 dB), DAC A-wtd S/N 109.3 dB, amp S/N 92.4 dB re 0 dBW, DAC distortion 0.0004–0.0011 % 0 dBFS (distortion only – not stored as THD+N), amp 0.00075–0.017 % 10 W, jitter <5 ps (48/96 kHz), response +0/−0.15 dB 20 Hz–20 kHz, idle/rated consumption 21/209 W. RATED (quad-hifi.co.uk, Upscale, Sevenoaks agree): 65 W/8 Ω, 100 W/4 Ω, gain 29 dB, line 800 mV/10 kΩ, MM 3.6 mV/47 kΩ//100 pF, phono gain +47 dB max, pre-out 2.3 V max/120 Ω, headphone Zout 2.35 Ω (20–600 Ω loads), DAC 2.05 Vrms at 0 dBFS, THD <0.001 %, S/N >116 dB, USB 768 kHz/DSD512, coax/opt 192 kHz, 10 A max current. NOT FOUND: headphone max voltage/current, phono overload. FOR THE CHECKER: (1) pre-out connector stored as RCA – maker lists '1 x preamp out' without the socket type (only unbalanced I/O listed; manual PDF not fetchable); (2) USB 32-bit is from HFN review prose ('LPCM up to 768kHz/32-bit'), maker states rates only; (3) jitter 5 ps stored from HFN '<5psec' (upper bound); (4) the hifinews.com /content/ lab-report page failed – figures read from the HFN reprint PDF; (5) devices.csv calls it a '2024 reissue' – the HFN lab report is Sept 2025. CHECK 2026-12-15 (phase 3): all values re-confirmed against quad-hifi.co.uk page, HFN reprint and user manual R25 (Sevenoaks-hosted); no unit errors (power per channel, Vrms, Ω/kΩ correct). (1) pre-out RCA CONFIRMED – manual: 'The QUAD 3 has one pair of unbalanced RCA outputs'; (2) USB 32-bit kept, status verify → filled (HFN states 768kHz/32-bit); (3) ADDED inputs.5.usbMode=async (HFN caption 'asynchronous USB-B'); jitter 5 ps upper bound and HDMI ARC not modelled unchanged."
 }
