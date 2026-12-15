@@ -9,7 +9,6 @@ create table if not exists public.components (
   name        text not null,
   category    text not null,              -- matches ComponentCategory from engine types
   specs       jsonb not null,             -- full Component object from engine schema (minus id/name/category)
-  affiliate_url text,                     -- Amazon/Crutchfield affiliate link
   image_url   text,
   manufacturer text,
   notes       text,
@@ -22,6 +21,12 @@ create table if not exists public.components (
 -- Idempotent: add the `active` column for existing databases (the inline column
 -- above only applies on a fresh create). Powers admin deactivate/soft-delete.
 alter table public.components add column if not exists active boolean not null default true;
+
+-- Free launch (2026-12): the site carries no affiliate links. Drop the old
+-- column on existing databases. See db/migrations/2026-12-15-drop-affiliate-url.sql
+-- for the guarded one-off version (run after the code that stops selecting it
+-- is deployed).
+alter table public.components drop column if exists affiliate_url;
 
 -- Chains saved by users
 create table if not exists public.chains (

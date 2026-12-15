@@ -38,11 +38,14 @@ export interface UIComponent {
   dac?: DacSection;
   note?: string;
   manufacturer?: string;
-  affiliateUrl?: string | null;
   imageUrl?: string | null;
   /** Submitted by a user and still awaiting admin review — visible only to
    *  its submitter (and admins) until approved. */
   pendingReview?: boolean;
+  /** `verified` is set: a catalog row whose every value was re-checked against
+   *  its cited source in a separate pass (spec_status `checked`), or a user
+   *  submission an admin approved. Shown to users as a trust mark. */
+  specsVerified?: boolean;
 }
 
 /** A single node in the user's chain */

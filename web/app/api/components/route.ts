@@ -14,7 +14,7 @@ export async function POST(req: Request) {
   if (!viewer.user) return Response.json({ error: "Unauthorized" }, { status: 401 });
   if (!viewer.canSubmit) {
     return Response.json(
-      { error: "Adding components requires a paid plan", code: "upgrade_required" },
+      { error: "Adding components isn’t open to the public yet", code: "upgrade_required" },
       { status: 403 },
     );
   }

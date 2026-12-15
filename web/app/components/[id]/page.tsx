@@ -8,6 +8,8 @@ import { getComponentById } from "@/lib/getComponents";
 import { fullComponentName } from "@/lib/componentTitle";
 import { getViewer, canEditComponent } from "@/lib/entitlements";
 import { createServiceClient } from "@/lib/supabase-admin";
+import { SPECS_CHECKED_TITLE } from "@/lib/trust";
+import GatedNotice from "@/components/GatedNotice";
 
 // generateMetadata and the page body both need the component. Cache per request
 // so it costs one query, not two.
@@ -159,11 +161,17 @@ function PortSpecs({ port }: { port: Port }) {
 
 export default async function ComponentPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ upgrade?: string | string[] }>;
 }) {
   const { id } = await params;
-  const [component, viewer] = await Promise.all([loadComponent(id), getViewer()]);
+  const [component, viewer, query] = await Promise.all([
+    loadComponent(id),
+    getViewer(),
+    searchParams,
+  ]);
   if (!component) notFound();
 
   // loadComponent already refused rows this viewer may not see, so reaching
@@ -173,6 +181,15 @@ export default async function ComponentPage({
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-10">
+      {query.upgrade && (
+        <div className="mb-6">
+          <GatedNotice
+            param={query.upgrade}
+            componentName={fullComponentName(component.manufacturer, component.name)}
+          />
+        </div>
+      )}
+
       {component.pendingReview && (
         <div
           className="mb-6 rounded-lg border px-4 py-3 text-sm"
@@ -207,22 +224,25 @@ export default async function ComponentPage({
               {component.manufacturer ? ` \u00B7 ${component.manufacturer}` : ""}
             </p>
             <h1 className="text-2xl font-bold text-pa-text mb-2" style={{ fontFamily: "var(--pa-font-display)" }}>{component.name}</h1>
+            {component.specsVerified && (
+              <p
+                className="inline-flex items-center gap-1.5 text-xs font-semibold mb-2 rounded px-2 py-1 border"
+                style={{
+                  borderColor: "var(--pa-status-ok-border, #4f7942)",
+                  background: "var(--pa-status-ok-bg, #eef4ea)",
+                  color: "var(--pa-status-ok-text, #2f4a28)",
+                }}
+                title={SPECS_CHECKED_TITLE}
+              >
+                <span aria-hidden="true">&#10003;</span> Specs checked
+              </p>
+            )}
             {component.note && (
               <p className="text-sm text-amber-700 bg-amber-50 rounded px-3 py-1.5 border border-amber-200">
                 {component.note}
               </p>
             )}
           </div>
-          {component.affiliateUrl && (
-            <a
-              href={component.affiliateUrl}
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-              className="shrink-0 bg-amber-400 hover:bg-amber-300 text-amber-900 font-semibold text-sm px-4 py-2 rounded-lg transition-colors"
-            >
-              Buy &rarr;
-            </a>
-          )}
         </div>
       </div>
 

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /**
- * Shared shell for the long-form legal pages (privacy, terms, disclosure).
+ * Shared shell for the long-form legal pages (privacy, terms, about).
  * Keeps the header band, measure and "last updated" line identical across
  * them so the three read as one document set.
  */

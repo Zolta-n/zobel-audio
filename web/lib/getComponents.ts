@@ -7,14 +7,13 @@ import { getViewer, canViewComponent, type Viewer } from "@/lib/entitlements";
 import type { UIComponent } from "@/types";
 
 const COLUMNS =
-  "id, name, category, specs, affiliate_url, image_url, manufacturer, notes, created_by, verified";
+  "id, name, category, specs, image_url, manufacturer, notes, created_by, verified";
 
 export interface ComponentRow {
   id: string;
   name: string;
   category: string;
   specs: unknown;
-  affiliate_url: string | null;
   image_url: string | null;
   manufacturer: string | null;
   notes: string | null;
@@ -33,9 +32,9 @@ export function rowToComponent(row: ComponentRow): UIComponent {
     dac: (specs.dac ?? undefined) as UIComponent["dac"],
     note: row.notes ?? undefined,
     manufacturer: row.manufacturer ?? undefined,
-    affiliateUrl: row.affiliate_url ?? null,
     imageUrl: row.image_url ?? null,
     pendingReview: row.created_by != null && row.verified !== true,
+    specsVerified: row.verified === true,
   };
 }
 

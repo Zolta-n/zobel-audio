@@ -59,7 +59,7 @@ These bypass `legal.ts` and must be changed by hand. Prefer importing `SITE_NAME
 | `web/app/layout.tsx` | `TITLE` constant and the `"%s \| Phon.Audio"` title template |
 | `web/app/opengraph-image.tsx` | `alt` export and the wordmark rendered in the card |
 | `web/app/login/page.tsx` | "Sign in to Phon.Audio" heading |
-| `web/app/{privacy,terms,disclosure}/page.tsx` | brand inside the `description` metadata strings |
+| `web/app/{privacy,terms,about}/page.tsx` | brand inside the `description` metadata strings |
 | `web/app/learn/[id]/page.tsx` | see below — also a live bug |
 | `admin/app/layout.tsx` | page title and the `Ω phon.audio admin` wordmark |
 
@@ -126,7 +126,7 @@ These bypass `legal.ts` and must be changed by hand. Prefer importing `SITE_NAME
    - Rename the project (changes the `*.vercel.app` URL).
 6. **GitHub** — rename the repo, then `git remote set-url origin <new>` locally. GitHub redirects the old URL, but the local remote should not rely on that.
 7. **Google Search Console** — never set up, so there is nothing to migrate and no Change-of-Address needed. Add the new domain as a fresh property once live. A genuine silver lining of the timing.
-8. **Amazon Associates** — not yet applied. Submit the new domain when you get to it.
+8. ~~Affiliate programme~~ — dropped (2026-12 free launch): the site carries no affiliate links.
 
 ## Phase 3 — Cutover
 
@@ -157,7 +157,7 @@ cd ../admin && npx tsc --noEmit && npm run build
 
 Then against the live new domain:
 
-- `/`, `/builder`, `/components`, `/learn`, `/privacy`, `/terms`, `/disclosure` all return 200
+- `/`, `/builder`, `/components`, `/learn`, `/privacy`, `/terms`, `/about` all return 200 (`/disclosure` → 308 to `/about`)
 - `/sitemap.xml` — 192 URLs, all on the new domain
 - `/robots.txt` — `Sitemap:` and `Host:` lines show the new domain
 - `<title>`, canonical and `og:url` on a component page use the new domain, with no doubled brand
@@ -171,4 +171,4 @@ Then against the live new domain:
 
 - **Does legal allow any overlap window?** The plan assumes the new domain runs in parallel briefly before the old is dropped. If not, Phases 2 and 3 must be compressed into one rehearsed session.
 - **New contact address**: `contact@` or `hello@` rather than a personal name, so a future change of person does not require another legal-page edit.
-- **Database check**: `affiliate_url` and `image_url` are currently all NULL, so no stored absolute URLs reference the old domain. Re-verify with a query at execution time before assuming.
+- **Database check**: `image_url` is currently all NULL (the old link column was dropped in 2026-12), so no stored absolute URLs reference the old domain. Re-verify with a query at execution time before assuming.

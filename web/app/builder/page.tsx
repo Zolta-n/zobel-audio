@@ -12,7 +12,7 @@ async function loadSavedChain(chainId: string) {
     // RLS enforces this too, but keep the owner/public rule explicit in-query.
     let query = supabase
       .from("chains")
-      .select("name, context, chain_nodes(position, cable, component:components(id, name, category, specs, manufacturer, affiliate_url, image_url, notes))")
+      .select("name, context, chain_nodes(position, cable, component:components(id, name, category, specs, manufacturer, image_url, notes))")
       .eq("id", chainId);
     query = user
       ? query.or(`user_id.eq.${user.id},is_public.eq.true`)
