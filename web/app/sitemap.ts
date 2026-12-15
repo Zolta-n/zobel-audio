@@ -3,6 +3,7 @@ import { EXPLAINER_SLUGS } from "@/lib/explainers";
 import { getPublicCatalogEntries } from "@/lib/publicCatalog";
 import { SITE_URL } from "@/lib/legal";
 import { summarizeBrands } from "@/lib/brands";
+import { indexablePairingSlugs } from "@/lib/pairingData";
 
 // Revalidate daily: the catalogue changes when components are added or
 // approved, which is far more often than a deploy.
@@ -28,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: "yearly", priority: 0.4 },
     { url: `${SITE_URL}/pro`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
+    { url: `${SITE_URL}/pairings`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
   ];
 
   const learnRoutes: MetadataRoute.Sitemap = EXPLAINER_SLUGS.map((slug) => ({
@@ -52,5 +54,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...learnRoutes, ...brandRoutes, ...componentRoutes];
+  // Only pairings that still evaluate completely on live data; a pair whose
+  // specs became incomplete is served with noindex and left out here.
+  let pairingRoutes: MetadataRoute.Sitemap = [];
+  try {
+    pairingRoutes = (await indexablePairingSlugs()).map((slug) => ({
+      url: `${SITE_URL}/pairings/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }));
+  } catch (err) {
+    console.error("[sitemap] pairing pages omitted:", err);
+  }
+
+  return [...staticRoutes, ...learnRoutes, ...brandRoutes, ...pairingRoutes, ...componentRoutes];
 }

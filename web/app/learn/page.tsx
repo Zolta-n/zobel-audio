@@ -133,6 +133,11 @@ export default function LearnIndexPage() {
           </div>
         </section>
       ))}
+
+      <p style={{ marginTop: "8px", color: "var(--pa-muted)" }}>
+        See these checks applied to real equipment in the{" "}
+        <Link href="/pairings" style={{ color: "var(--pa-accent2)" }}>tested pairings</Link>.
+      </p>
     </div>
   );
 }

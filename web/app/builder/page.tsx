@@ -1,5 +1,6 @@
 import ChainBuilder from "@/components/ChainBuilder";
 import { getComponents } from "@/lib/getComponents";
+import { parsePairingSlug } from "@/lib/pairings";
 import { createServerSupabaseClient } from "@/lib/supabase-server";
 
 async function loadSavedChain(chainId: string) {
@@ -41,9 +42,17 @@ async function loadSavedChain(chainId: string) {
 export default async function BuilderPage({
   searchParams,
 }: {
-  searchParams: Promise<{ demo?: string; load?: string }>;
+  searchParams: Promise<{ demo?: string; load?: string; pair?: string; add?: string }>;
 }) {
-  const { demo, load } = await searchParams;
+  const { demo, load, pair, add } = await searchParams;
+  // ?pair=<source-id>--<load-id> (pairing pages) or ?add=<id> (component
+  // pages): pre-fill the chain without saving anything.
+  const pairIds = typeof pair === "string" ? parsePairingSlug(pair) : null;
+  const initialIds = pairIds
+    ? [pairIds.sourceId, pairIds.loadId]
+    : typeof add === "string" && add
+      ? [add]
+      : undefined;
   const catalog = await getComponents();
 
   let savedChain = null;
@@ -55,7 +64,13 @@ export default async function BuilderPage({
   return (
     <div style={{ display: "flex", flexDirection: "column", minHeight: "calc(100vh - var(--pa-nav-h))" }}>
       {/* Header band (with the live score chip) is rendered inside ChainBuilder. */}
-      <ChainBuilder catalog={catalog} initialDemo={demo} savedChain={savedChain} loadFailed={loadFailed} />
+      <ChainBuilder
+        catalog={catalog}
+        initialDemo={demo}
+        initialIds={initialIds}
+        savedChain={savedChain}
+        loadFailed={loadFailed}
+      />
     </div>
   );
 }
