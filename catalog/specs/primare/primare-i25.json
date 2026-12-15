@@ -155,9 +155,9 @@
       "status": "filled"
     },
     "outputs.0.powerW": {
-      "source": "https://in-akustik.de/downloads/testbericht_primare_i25-dac_audio-11-2023.pdf: AUDIO 11/2023 lab 'Sinusleistung' 113 W/8 Ω, 225 W/4 Ω (<1 % THD), music power 130/275/390 W 8/4/2 Ω – measured on the I25 DAC DM36 (same I25 amplifier with DM36 module fitted). Rated 2×100 W/8 Ω, 2×200 W/4 Ω (https://primare.net/user-guides/i25-integrated-amplifier-user-guide/technical-specification/, https://primare.net/product/i25-modular-integrated-amplifier/)",
+      "source": "https://in-akustik.de/downloads/testbericht_primare_i25-dac_audio-11-2023.pdf: AUDIO 11/2023 lab 'Sinusleistung' 113 W/8 Ω, 225 W/4 Ω (<1 % THD), music power 130/275/390 W 8/4/2 Ω – measured on the I25 DAC DM36 (same I25 amplifier with DM36 module fitted). Rated 2×100 W/8 Ω, 2×200 W/4 Ω (https://primare.net/user-guides/i25-integrated-amplifier-user-guide/technical-specification/, https://primare.net/product/i25-modular-integrated-amplifier/). Check 2026-12-15: AUDIO 113/225 W (THD <1 %), DF 500 (1 kHz/8 Ω) re-confirmed; primare.net I25 product page (https://primare.net/product/i25-modular-integrated-amplifier/) documents DM36 and SM35 as modules 'added to the amplifier at any time' – same I25 amplifier, so the I25 DAC DM36 bench counts as documented-identical electronics → verify cleared",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.ratedMinImpedanceOhm": {
       "source": "https://primare.net/user-guides/i25-integrated-amplifier-user-guide/technical-specification/: power rated into 8 and 4 Ω only (AUDIO reports stable into 2 Ω, not a rating)",
@@ -165,9 +165,9 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "derived: 8 Ω / measured damping factor 500 (1 kHz, 8 Ω; AUDIO 11/2023 https://in-akustik.de/downloads/testbericht_primare_i25-dac_audio-11-2023.pdf, I25 DAC DM36) = 0.016 Ω; Primare publishes no damping factor",
+      "source": "derived: 8 Ω / measured damping factor 500 (1 kHz, 8 Ω; AUDIO 11/2023 https://in-akustik.de/downloads/testbericht_primare_i25-dac_audio-11-2023.pdf, I25 DAC DM36) = 0.016 Ω; Primare publishes no damping factor. Check 2026-12-15: AUDIO 113/225 W (THD <1 %), DF 500 (1 kHz/8 Ω) re-confirmed; primare.net I25 product page (https://primare.net/product/i25-modular-integrated-amplifier/) documents DM36 and SM35 as modules 'added to the amplifier at any time' – same I25 amplifier, so the I25 DAC DM36 bench counts as documented-identical electronics → verify cleared",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.gainDb": {
       "source": "https://primare.net/user-guides/i25-integrated-amplifier-user-guide/technical-specification/: 'speaker output 42.5 dB' gain; AUDIO-tested I25 DAC and homecinesolutions I25 DAC DM36 (https://en.homecinesolutions.fr/p/26255-primare-i25-dac-dm36-silver) same 42.5 dB RCA",
@@ -220,5 +220,5 @@
     "https://en.homecinesolutions.fr/p/26255-primare-i25-dac-dm36-silver",
     "https://primare.net/products/i25/"
   ],
-  "notes": "Analogue-only I25 (UFPD 2 class-D, APFC PSU), no DAC or network module (DM36 / SM35 optional). Ports (primare.net product page + I25 user guide): inputs.0–4 RCA (no XLR); outputs.0 speakers, outputs.1 RCA PRE out (variable), outputs.2 RCA LINE out (fixed). No headphone output, no phono stage. IR/trigger/RS232 not modelled. MEASURED (AUDIO 11/2023 on the I25 DAC DM36 = same amp + DAC module): 113/225 W 8/4 Ω, music power 130/275/390 W 8/4/2 Ω, damping factor 500 (1 kHz/8 Ω) → Zout 0.016 Ω derived, S/N 104 dBA re 10 V, THD+N 0.07 % @1 W, stable to 2 Ω. Rated (user guide): 2×100/200 W 8/4 Ω, Zin 15 kΩ, gain pre 16.5 dB, line 0 dB, speaker 42.5 dB, pre/line Zout 100 Ω, THD+N <0.05 % 20 Hz–20 kHz 10 W/8 Ω, S/N >100 dB (AES17). Line sensitivity derived from rated power + gain (0.21 V). FOR THE CHECKER: (1) no bench of the analogue-only I25 found – AUDIO I25 DAC figures applied (power/Zout marked verify); (2) pre/line-out max level unpublished; (3) speaker gain 42.5 dB slightly above validator typical range – maker figure."
+  "notes": "Analogue-only I25 (UFPD 2 class-D, APFC PSU), no DAC or network module (DM36 / SM35 optional). Ports (primare.net product page + I25 user guide): inputs.0–4 RCA (no XLR); outputs.0 speakers, outputs.1 RCA PRE out (variable), outputs.2 RCA LINE out (fixed). No headphone output, no phono stage. IR/trigger/RS232 not modelled. MEASURED (AUDIO 11/2023 on the I25 DAC DM36 = same amp + DAC module): 113/225 W 8/4 Ω, music power 130/275/390 W 8/4/2 Ω, damping factor 500 (1 kHz/8 Ω) → Zout 0.016 Ω derived, S/N 104 dBA re 10 V, THD+N 0.07 % @1 W, stable to 2 Ω. Rated (user guide): 2×100/200 W 8/4 Ω, Zin 15 kΩ, gain pre 16.5 dB, line 0 dB, speaker 42.5 dB, pre/line Zout 100 Ω, THD+N <0.05 % 20 Hz–20 kHz 10 W/8 Ω, S/N >100 dB (AES17). Line sensitivity derived from rated power + gain (0.21 V). FOR THE CHECKER: (1) no bench of the analogue-only I25 found – AUDIO I25 DAC figures applied (power/Zout marked verify); (2) pre/line-out max level unpublished; (3) speaker gain 42.5 dB slightly above validator typical range – maker figure. CHECK 2026-12-15: user guide (2×100/200 W, 5 RCA 15 kΩ, pre/line 100 Ω, gains 16.5/0/42.5 dB, THD+N <0.05 %, S/N >100 dB) and AUDIO 11/2023 (I25 DAC DM36: 113/225 W, music 130/275/390 W, DF 500, SNR 104 dBA/10 V) re-confirmed. Power/Zout verify → filled: Primare documents DM36/SM35 as add-on modules to the same I25 amplifier (same basis as checked primare-i25-prisma). No values changed."
 }

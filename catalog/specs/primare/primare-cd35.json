@@ -13,7 +13,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 100,
-          "maxOutputVrms": 4.4
+          "maxOutputVrms": 4.3
         }
       },
       {
@@ -68,10 +68,9 @@
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification: balanced output '4.4 VRMS' (0 dBFS, fixed mode); https://en.homecinesolutions.fr/p/20119-primare-cd35-black same; HFN measured 4.3 V at 0 dBFS (https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report), i.e. the balanced output",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report: Hi-Fi News measured 4.3 V at 0 dBFS (output not named, but only the balanced output is rated ~4.4 V; HFN text \"4.3V peak (0dBFs) output\" = maximum level, not Vpp, given the 4.4 Vrms rating) on the CD35 Prisma review sample – the CD35 is the same player sold without the optional Prisma module (https://www.whathifi.com/news/primare-launches-networked-prisma-i35-amplifier-and-cd35-player: \"can be purchased with or without the Prisma module\"); rated balanced 4.4 Vrms (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification, https://en.homecinesolutions.fr/p/20119-primare-cd35-black) – measured kept, as in primare-cd35-prisma",
+      "confidence": "measured",
+      "status": "verify"
     },
     "outputs.1.outputImpedanceOhm": {
       "source": "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf: stereoplay 08/2018 measured 'Ausgangswiderstand RCA 370 Ω' on the CD35 Prisma; rated unbalanced '370Ω' (https://primare.net/user-guides/cd35-compact-disc-player-user-guide/technical-specification, https://en.homecinesolutions.fr/p/20119-primare-cd35-black)",
@@ -141,7 +140,8 @@
     "https://www.hifinews.com/content/primare-cd35i35-prisma-networkcd-player-amp-lab-report",
     "https://in-akustik.de/downloads/testbericht_primare-i35_cd35_prisma_stereoplay-08-2018.pdf",
     "https://en.homecinesolutions.fr/p/20119-primare-cd35-black",
-    "https://primare.net/products/cd35/"
+    "https://primare.net/products/cd35/",
+    "https://www.whathifi.com/news/primare-launches-networked-prisma-i35-amplifier-and-cd35-player"
   ],
-  "notes": "CD-only player (TEAC CD-5020-AAT drive, ESS ES9028PRO DAC), no digital inputs, no SACD; network version is the separate CD35 Prisma row. Ports: outputs.0 XLR, outputs.1 RCA, outputs.2 coax digital out, outputs.3 Toslink digital out (44.1 kHz PCM). Output fixed or variable (C25 system remote). Rated (primare.net user guide): balanced 4.4 Vrms / 100 Ω, unbalanced 2.2 Vrms / 370 Ω, THD+N <0.01 %, S/N >110 dB AES17, 20 Hz–20 kHz −0.3 dB. MEASURED: Hi-Fi News (CD35/I35 Prisma lab report, 2018/19) 4.3 V at 0 dBFS, Zout 46 Ω (output not named), A-wtd S/N 112.7 dB, distortion ~0.025 % at 0 dBFS bass/mid, 0.0004 % at −10 dBFS, table 0.0055–0.05 %, jitter 117 ps (CD), −0.15 dB @20 kHz; stereoplay 08/2018 (CD35 Prisma) S/N 117 dB A-wtd, RCA Zout 370 Ω. FOR THE CHECKER: (1) HFN title names 'Prisma' and stereoplay tested the CD35 Prisma – same CD transport/DAC as CD35, applied here; (2) HFN Zout 46 Ω is unlabelled (balanced rated 100 Ω, RCA 370 Ω) – rated 100 Ω stored for XLR; (3) HFN 0 dBFS distortion (~0.025 %) is above the rated <0.01 % – measured stored; (4) digital-out bit depth 16 derived from Red Book; (5) dac.dynamicRangeDb holds A-wtd S/N."
+  "notes": "CD-only player (TEAC CD-5020-AAT drive, ESS ES9028PRO DAC), no digital inputs, no SACD; network version is the separate CD35 Prisma row. Ports: outputs.0 XLR, outputs.1 RCA, outputs.2 coax digital out, outputs.3 Toslink digital out (44.1 kHz PCM). Output fixed or variable (C25 system remote). Rated (primare.net user guide): balanced 4.4 Vrms / 100 Ω, unbalanced 2.2 Vrms / 370 Ω, THD+N <0.01 %, S/N >110 dB AES17, 20 Hz–20 kHz −0.3 dB. MEASURED: Hi-Fi News (CD35/I35 Prisma lab report, 2018/19) 4.3 V at 0 dBFS, Zout 46 Ω (output not named), A-wtd S/N 112.7 dB, distortion ~0.025 % at 0 dBFS bass/mid, 0.0004 % at −10 dBFS, table 0.0055–0.05 %, jitter 117 ps (CD), −0.15 dB @20 kHz; stereoplay 08/2018 (CD35 Prisma) S/N 117 dB A-wtd, RCA Zout 370 Ω. FOR THE CHECKER: (1) HFN title names 'Prisma' and stereoplay tested the CD35 Prisma – same CD transport/DAC as CD35, applied here; (2) HFN Zout 46 Ω is unlabelled (balanced rated 100 Ω, RCA 370 Ω) – rated 100 Ω stored for XLR; (3) HFN 0 dBFS distortion (~0.025 %) is above the rated <0.01 % – measured stored; (4) digital-out bit depth 16 derived from Red Book; (5) dac.dynamicRangeDb holds A-wtd S/N. CHECK 2026-12-15: user guide (4.4 Vrms/100 Ω bal, 2.2 Vrms/370 Ω RCA, ES9028PRO, <0.01 %, >110 dB, coax/Toslink 44.1 kHz, TEAC CD-5020-AAT), HFN lab (4.3 V, 46 Ω, 112.7 dB, ~0.025 % at 0 dBFS, 117 ps CD) and stereoplay (117 dB, RCA 370 Ω) re-confirmed. Sibling bench accepted: What Hi-Fi (June 2018) states the CD35 is sold with or without the Prisma module (same player). Change: XLR max out 4.4 V rated → 4.3 V measured (keep-measured rule, harmonised with primare-cd35-prisma). HFN 0.025 % at 0 dBFS is well above the 112.7 dB noise floor, so usable as THD+N."
 }

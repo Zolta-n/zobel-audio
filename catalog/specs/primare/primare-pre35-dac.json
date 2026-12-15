@@ -11,8 +11,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 15000,
-          "inputSensitivityVrms": 0.85
+          "inputImpedanceOhm": 14800,
+          "inputSensitivityVrms": 1.02
         }
       },
       {
@@ -21,8 +21,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 15000,
-          "inputSensitivityVrms": 0.85
+          "inputImpedanceOhm": 14800,
+          "inputSensitivityVrms": 1.02
         }
       },
       {
@@ -31,8 +31,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": 15000,
-          "inputSensitivityVrms": 0.85
+          "inputImpedanceOhm": 14800,
+          "inputSensitivityVrms": 1.02
         }
       },
       {
@@ -42,7 +42,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 29600,
-          "inputSensitivityVrms": 1.71
+          "inputSensitivityVrms": 2.19
         }
       },
       {
@@ -52,7 +52,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 29600,
-          "inputSensitivityVrms": 1.71
+          "inputSensitivityVrms": 2.19
         }
       },
       {
@@ -156,8 +156,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 400,
-          "maxOutputVrms": 11.7,
+          "outputImpedanceOhm": 376,
+          "maxOutputVrms": 15,
           "gainDb": 16.7
         }
       },
@@ -167,8 +167,8 @@
         "balanced": true,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 400,
-          "maxOutputVrms": 11.7,
+          "outputImpedanceOhm": 376,
+          "maxOutputVrms": 15,
           "gainDb": 16.7
         }
       },
@@ -178,9 +178,9 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 100,
-          "maxOutputVrms": 5.86,
-          "gainDb": 16.5
+          "outputImpedanceOhm": 94,
+          "maxOutputVrms": 7,
+          "gainDb": 16.7
         }
       },
       {
@@ -191,7 +191,7 @@
           "kind": "line_out",
           "outputImpedanceOhm": 100,
           "maxOutputVrms": null,
-          "gainDb": 0
+          "gainDb": -0.1
         }
       },
       {
@@ -214,35 +214,35 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Input impedance RCA 15kΩ; XLR 30kΩ' (RCA input 1 of 3, A3–A5); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black same; Stereophile measured 14.8 kΩ at 20 Hz/1 kHz, 13 kΩ at 20 kHz on the PRE35 Prisma (https://www.everand.com/article/630454703/Measurements)",
-      "confidence": "rated",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured single-ended input impedance 14.8 kΩ at 20 Hz and 1 kHz (13 kΩ at 20 kHz) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 'RCA 15kΩ' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification) – RCA input 1 of 3",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "derived: HFN measured max balanced output 11.7 V (clips above volume '83', https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report) / Stereophile measured single-ended-in → balanced-out max gain 22.75 dB (https://www.everand.com/article/630454703/Measurements) → 11.7 / 10^(22.75/20) = 0.85 V for full output at max volume (rated RCA→XLR gain 22.5 dB → 0.88 V)",
+      "source": "derived: Stereophile measured single-ended clipping 7 V / measured max gain RCA in→RCA Pre1 out 16.7 dB (10^(16.7/20) = 6.839) = 1.02 Vrms at volume max (https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements, PRE35 Prisma sibling, same analogue preamp; same calculation as primare-pre35-prisma)",
       "confidence": "derived",
       "status": "verify"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Input impedance RCA 15kΩ; XLR 30kΩ' (RCA input 2 of 3, A3–A5); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black same; Stereophile measured 14.8 kΩ at 20 Hz/1 kHz, 13 kΩ at 20 kHz on the PRE35 Prisma (https://www.everand.com/article/630454703/Measurements)",
-      "confidence": "rated",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured single-ended input impedance 14.8 kΩ at 20 Hz and 1 kHz (13 kΩ at 20 kHz) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 'RCA 15kΩ' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification) – RCA input 2 of 3",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: HFN measured max balanced output 11.7 V (clips above volume '83', https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report) / Stereophile measured single-ended-in → balanced-out max gain 22.75 dB (https://www.everand.com/article/630454703/Measurements) → 11.7 / 10^(22.75/20) = 0.85 V for full output at max volume (rated RCA→XLR gain 22.5 dB → 0.88 V)",
+      "source": "derived: Stereophile measured single-ended clipping 7 V / measured max gain RCA in→RCA Pre1 out 16.7 dB (10^(16.7/20) = 6.839) = 1.02 Vrms at volume max (https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements, PRE35 Prisma sibling, same analogue preamp; same calculation as primare-pre35-prisma)",
       "confidence": "derived",
       "status": "verify"
     },
     "inputs.2.inputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Input impedance RCA 15kΩ; XLR 30kΩ' (RCA input 3 of 3, A3–A5); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black same; Stereophile measured 14.8 kΩ at 20 Hz/1 kHz, 13 kΩ at 20 kHz on the PRE35 Prisma (https://www.everand.com/article/630454703/Measurements)",
-      "confidence": "rated",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured single-ended input impedance 14.8 kΩ at 20 Hz and 1 kHz (13 kΩ at 20 kHz) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 'RCA 15kΩ' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification) – RCA input 3 of 3",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "inputs.2.inputSensitivityVrms": {
-      "source": "derived: HFN measured max balanced output 11.7 V (clips above volume '83', https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report) / Stereophile measured single-ended-in → balanced-out max gain 22.75 dB (https://www.everand.com/article/630454703/Measurements) → 11.7 / 10^(22.75/20) = 0.85 V for full output at max volume (rated RCA→XLR gain 22.5 dB → 0.88 V)",
+      "source": "derived: Stereophile measured single-ended clipping 7 V / measured max gain RCA in→RCA Pre1 out 16.7 dB (10^(16.7/20) = 6.839) = 1.02 Vrms at volume max (https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements, PRE35 Prisma sibling, same analogue preamp; same calculation as primare-pre35-prisma)",
       "confidence": "derived",
       "status": "verify"
     },
@@ -253,7 +253,7 @@
       "corroborated": true
     },
     "inputs.3.inputSensitivityVrms": {
-      "source": "derived: HFN measured max balanced output 11.7 V (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report) / Stereophile measured balanced-in → balanced-out max gain 16.7 dB (https://www.everand.com/article/630454703/Measurements) → 11.7 / 10^(16.7/20) = 1.71 V for full output at max volume (rated 16.5 dB → 1.75 V)",
+      "source": "derived: Stereophile measured balanced clipping 15 V into 100 kΩ / measured max gain XLR in→XLR out 16.7 dB (10^(16.7/20) = 6.839) = 2.19 Vrms at volume max (https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements, PRE35 Prisma sibling, same analogue preamp; same calculation as primare-pre35-prisma)",
       "confidence": "derived",
       "status": "verify"
     },
@@ -264,20 +264,20 @@
       "corroborated": true
     },
     "inputs.4.inputSensitivityVrms": {
-      "source": "derived: HFN measured max balanced output 11.7 V (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report) / Stereophile measured balanced-in → balanced-out max gain 16.7 dB (https://www.everand.com/article/630454703/Measurements) → 11.7 / 10^(16.7/20) = 1.71 V for full output at max volume (rated 16.5 dB → 1.75 V)",
+      "source": "derived: Stereophile measured balanced clipping 15 V into 100 kΩ / measured max gain XLR in→XLR out 16.7 dB (10^(16.7/20) = 6.839) = 2.19 Vrms at volume max (https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements, PRE35 Prisma sibling, same analogue preamp; same calculation as primare-pre35-prisma)",
       "confidence": "derived",
       "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Pre: RCA 100Ω; XLR 400Ω' (XLR PRE output 2, PRE2); https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_PRE35_ENG.pdf same. Conflicts: https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification says XLR 380 Ω; HFN table lists '180ohm, PRE35' without naming the output (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report)",
-      "confidence": "rated",
-      "status": "verify",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured balanced output impedance 376 Ω – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 400 Ω (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf) / 380 Ω (https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification); HFN lab table '180ohm, PRE35' unlabelled (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report (/node/130850)) – XLR pre out 1 of 2",
+      "confidence": "measured",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report: Hi-Fi News measured '11.7V (balanced)' at 0 dBFS with volume '83', preamp clips at '84' and above – measured on the 2019 PRE35 (Prisma) via its DAC path; no maximum output level is published by Primare",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured balanced output clipping at 15 V into 100 kΩ (just above 6 V into 600 Ω) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma. HFN 11.7 V (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report (/node/130850)) is the 0 dBFS level via the DAC path at volume '83', not analogue clipping – not used. No rated max output",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.gainDb": {
       "source": "https://www.everand.com/article/630454703/Measurements: Stereophile measured max gain at the balanced outputs 16.7 dB from the balanced inputs (22.75 dB from single-ended inputs); rated 'XLR in / XLR out 16.5dB', 'RCA in / XLR out 22.5dB' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification 'Pre-out 16.5 dB'",
@@ -286,15 +286,15 @@
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Pre: RCA 100Ω; XLR 400Ω' (XLR PRE output 3, PRE3); https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_PRE35_ENG.pdf same. Conflicts: https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification says XLR 380 Ω; HFN table lists '180ohm, PRE35' without naming the output (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report)",
-      "confidence": "rated",
-      "status": "verify",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured balanced output impedance 376 Ω – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 400 Ω (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf) / 380 Ω (https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification); HFN lab table '180ohm, PRE35' unlabelled (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report (/node/130850)) – XLR pre out 2 of 2",
+      "confidence": "measured",
+      "status": "filled",
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report: Hi-Fi News measured '11.7V (balanced)' at 0 dBFS with volume '83', preamp clips at '84' and above – measured on the 2019 PRE35 (Prisma) via its DAC path; no maximum output level is published by Primare",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured balanced output clipping at 15 V into 100 kΩ (just above 6 V into 600 Ω) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma. HFN 11.7 V (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report (/node/130850)) is the 0 dBFS level via the DAC path at volume '83', not analogue clipping – not used. No rated max output",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.1.gainDb": {
       "source": "https://www.everand.com/article/630454703/Measurements: Stereophile measured max gain at the balanced outputs 16.7 dB from the balanced inputs (22.75 dB from single-ended inputs); rated 'XLR in / XLR out 16.5dB', 'RCA in / XLR out 22.5dB' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification 'Pre-out 16.5 dB'",
@@ -303,19 +303,19 @@
       "corroborated": true
     },
     "outputs.2.outputImpedanceOhm": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'Pre: RCA 100Ω' (RCA PRE output, PRE1); https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification, https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black, https://www.in-akustik.de/downloads/Primare_Produktbeschreibung_PRE35_ENG.pdf same",
-      "confidence": "rated",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured unbalanced output impedance 94 Ω – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 'Pre: RCA 100Ω' (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.2.maxOutputVrms": {
-      "source": "derived: HFN measured 11.7 V balanced max (https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report); rated gain RCA→RCA 16.5 dB vs RCA→XLR 22.5 dB (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf) means the RCA pre output is 6 dB below the XLR output → 11.7 / 10^(6/20) = 5.86 V",
-      "confidence": "derived",
-      "status": "verify"
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile 'The single-ended outputs clipped at 7V' – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma. No rated max output",
+      "confidence": "measured",
+      "status": "filled"
     },
     "outputs.2.gainDb": {
-      "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: 'RCA in / RCA out: 16.5dB' (XLR in / RCA out 10.5 dB); https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification same",
-      "confidence": "rated",
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured max gain RCA in→Pre1 RCA out 16.7 dB (XLR in→RCA out 10.7 dB) – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 16.5 dB RCA in/RCA out, 10.5 dB XLR in/RCA out (https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf, https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification)",
+      "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
@@ -326,9 +326,10 @@
       "corroborated": true
     },
     "outputs.3.gainDb": {
-      "source": "https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification: gain 'Line out 0 dB' (fixed-level output)",
-      "confidence": "rated",
-      "status": "filled"
+      "source": "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements: Stereophile measured fixed-level Line output gain –0.1 dB – measured on the PRE35 Prisma (DM35 module); PRE35, PRE35 DAC and PRE35 Prisma share one analogue preamp, DAC/Prisma are slot-in modules (design brief, primare.net product page) – harmonised with primare-pre35-prisma; rated 'Line out 0 dB' (https://primare.net/user-guides/pre35-preamplifier-user-guide/technical-specification)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.5.formats": {
       "source": "https://primare.net/wp-content/uploads/2022/01/Primare-PRE35-DM36-Modular-Preamplifier-Platform-Design-Brief.pdf: DM36 digital inputs '2 x RCA up to 192kHz/24 bit' (coax input 1 of 2, D10–D11 per https://primare.net/user-guides/pre35-dac-preamplifier-user-guide/getting-started); DSD stated for USB-B only; https://en.homecinesolutions.fr/p/26264-primare-pr35-dac-dm36-black same",
@@ -488,7 +489,8 @@
     "https://www.hifinews.com/content/primare-pre35a352-networked-prepower-amp-lab-report",
     "https://www.everand.com/article/630454703/Measurements",
     "https://www.richersounds.com/primare-pre35-dac",
-    "https://primare.net/products/pre35-dac/"
+    "https://primare.net/products/pre35-dac/",
+    "https://www.stereophile.com/content/primare-pre35-prisma-streaming-preamplifier-measurements"
   ],
-  "notes": "PRE35 balanced preamp + DM36 DAC module (ESS ES9068A, MQA, XMOS USB), no network module. Ports: inputs.0–2 RCA (A3–A5), inputs.3–4 XLR (A1–A2), inputs.5–6 coax (D10–D11), inputs.7–10 Toslink (D6–D9), inputs.11 USB-B; outputs.0–1 XLR PRE2/PRE3, outputs.2 RCA PRE1, outputs.3 RCA LINE (fixed), outputs.4 coax digital out. DM36 rated: Toslink/coax 192/24, USB-B 384/32 + DSD256, digital out = 96 kHz for analogue inputs, DAC response 44.1 kHz +0.1/−0.4 dB, 48–192 kHz +0.1/−0.2 dB (20 Hz–20 kHz). Rated (PRE35 DM36 platform design brief / primare.net user guide): Zin 15 kΩ RCA / 30 kΩ XLR; gain 16.5 dB RCA→RCA and XLR→XLR, 22.5 dB RCA→XLR, 10.5 dB XLR→RCA, line out 0 dB; Zout pre RCA 100 Ω / XLR 400 Ω (user guide 380 Ω), line 100 Ω; THD+N <0.01 % (user guide <0.002 %), S/N >105 dB (user guide >100 dB AES17), 20 Hz–20 kHz ±0.1 dB; no max output published. MEASURED on the PRE35 Prisma (2019/20 version, AK4497 DM35 DAC module): Stereophile (J. Atkinson) Zin 29.6 kΩ XLR, 14.8 kΩ RCA (13 kΩ @20 kHz), max gain to XLR out 16.7 dB (XLR in) / 22.75 dB (RCA in); Hi-Fi News max 11.7 V balanced (clips above volume 83), analogue THD 0.00015–0.0016 %, A-wtd S/N 96 dB analogue, response ±0.1 dB 10 Hz–100 kHz, '180 Ω' Zout (output unlabelled). HFN digital-path figures (THD 0.0016–0.0068 %, A-wtd S/N 115.4 dB, jitter 440 ps) are for the older AK4497 module – not stored in dac. FOR THE CHECKER: (1) all measurements are of the PRE35 Prisma sibling – accept?; (2) XLR max output 11.7 V from HFN, RCA pre max and line-in sensitivities derived from it – verify; (3) XLR pre Zout 400 vs 380 Ω (user guide) vs HFN 180 Ω unlabelled; (4) USB-B 384 kHz (design brief, homecinesolutions) vs 768 kHz (Richer Sounds) – same conflict as I35 Prisma; (5) DAC dynamic range/THD+N, coax-out max rate and line-out max level not published; the PRE35 DAC user-guide technical-specification page was not reachable (only the getting-started page)."
+  "notes": "PRE35 balanced preamp + DM36 DAC module (ESS ES9068A, MQA, XMOS USB), no network module. Ports: inputs.0–2 RCA (A3–A5), inputs.3–4 XLR (A1–A2), inputs.5–6 coax (D10–D11), inputs.7–10 Toslink (D6–D9), inputs.11 USB-B; outputs.0–1 XLR PRE2/PRE3, outputs.2 RCA PRE1, outputs.3 RCA LINE (fixed), outputs.4 coax digital out. DM36 rated: Toslink/coax 192/24, USB-B 384/32 + DSD256, digital out = 96 kHz for analogue inputs, DAC response 44.1 kHz +0.1/−0.4 dB, 48–192 kHz +0.1/−0.2 dB (20 Hz–20 kHz). Rated (PRE35 DM36 platform design brief / primare.net user guide): Zin 15 kΩ RCA / 30 kΩ XLR; gain 16.5 dB RCA→RCA and XLR→XLR, 22.5 dB RCA→XLR, 10.5 dB XLR→RCA, line out 0 dB; Zout pre RCA 100 Ω / XLR 400 Ω (user guide 380 Ω), line 100 Ω; THD+N <0.01 % (user guide <0.002 %), S/N >105 dB (user guide >100 dB AES17), 20 Hz–20 kHz ±0.1 dB; no max output published. MEASURED on the PRE35 Prisma (2019/20 version, AK4497 DM35 DAC module): Stereophile (J. Atkinson) Zin 29.6 kΩ XLR, 14.8 kΩ RCA (13 kΩ @20 kHz), max gain to XLR out 16.7 dB (XLR in) / 22.75 dB (RCA in); Hi-Fi News max 11.7 V balanced (clips above volume 83), analogue THD 0.00015–0.0016 %, A-wtd S/N 96 dB analogue, response ±0.1 dB 10 Hz–100 kHz, '180 Ω' Zout (output unlabelled). HFN digital-path figures (THD 0.0016–0.0068 %, A-wtd S/N 115.4 dB, jitter 440 ps) are for the older AK4497 module – not stored in dac. FOR THE CHECKER: (1) all measurements are of the PRE35 Prisma sibling – accept?; (2) XLR max output 11.7 V from HFN, RCA pre max and line-in sensitivities derived from it – verify; (3) XLR pre Zout 400 vs 380 Ω (user guide) vs HFN 180 Ω unlabelled; (4) USB-B 384 kHz (design brief, homecinesolutions) vs 768 kHz (Richer Sounds) – same conflict as I35 Prisma; (5) DAC dynamic range/THD+N, coax-out max rate and line-out max level not published; the PRE35 DAC user-guide technical-specification page was not reachable (only the getting-started page). CHECK 2026-12-15: harmonised with primare-pre35-prisma (Stereophile measurements re-opened: Zin 29.6k/14.8k, gain 16.7/22.75/10.7/−0.1 dB, Zout 376/94 Ω, clipping 15 V bal into 100 kΩ / 7 V SE). Primare documents one PRE35 platform with slot-in DM36/SM35 modules (design brief, primare.net product page, What Hi-Fi/Richer Sounds), so the Prisma bench applies to the analogue section. Changes: XLR max out 11.7 → 15 V (HFN 11.7 V re-read at /node/130850: 0 dBFS DAC-path level at volume 83, not analogue clipping); RCA pre max 5.86 V derived → 7 V measured; XLR Zout 400 rated → 376 Ω measured; RCA pre Zout 100 rated → 94 Ω measured; RCA pre gain 16.5 rated → 16.7 dB measured; line-out gain 0 rated → −0.1 dB measured; RCA Zin 15 k rated → 14.8 kΩ measured; line-in sensitivity RCA 0.85 → 1.02 V, XLR 1.71 → 2.19 V (re-derived from measured clipping/gain, same basis as the Prisma record). Design brief (15k/30k, 16.5/22.5/10.5 dB, 100/400 Ω) and user guide (380 Ω, 0.002 %, >100 dB) re-confirmed."
 }
