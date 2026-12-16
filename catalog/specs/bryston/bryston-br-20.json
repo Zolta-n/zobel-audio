@@ -169,7 +169,7 @@
         "balanced": false,
         "specs": {
           "kind": "headphone_out",
-          "outputImpedanceOhm": null,
+          "outputImpedanceOhm": 5,
           "maxVrms": null,
           "maxCurrentMa": null
         }
@@ -296,9 +296,9 @@
       "corroborated": true
     },
     "inputs.10.maxBitDepth": {
-      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: USB 32/384; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf features list 'PCM 384 kHz / 32 bit' (the brochure's DAC section says 384kHz/24 bit – conflict noted)",
+      "source": "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1770-bryston-br-20-preamplifier-streaming-dac: '32/384 via USB and the streamer module'; https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf features list 'PCM 384 kHz / 32 bit'; https://moon-audio.com/cdn/shop/files/bryston-br20-manual.pdf: features 'PCM 384 kHz / 32 bit' and per-input format table with a 'PCM 384/32' column (USB row). Brochure DAC section '384kHz/24 bit' treated as a copy slip (outvoted 3:1)",
       "confidence": "rated",
-      "status": "verify",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.10.dsdMaxRateMhz": {
@@ -313,12 +313,12 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
+      "source": "https://hifinews.com/node/132050 (= HFN lab report; /content/ URL unreachable): 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
       "confidence": "measured",
       "status": "filled"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
+      "source": "https://hifinews.com/node/132050 (= HFN lab report; /content/ URL unreachable): 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
       "confidence": "measured",
       "status": "verify"
     },
@@ -329,12 +329,12 @@
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
+      "source": "https://hifinews.com/node/132050 (= HFN lab report; /content/ URL unreachable): 'Maximum (balanced) output is 13.5V from a 70ohm source impedance'; table '13.5V / 70-77ohm (balanced)' – upper value stored. Not rated by Bryston",
       "confidence": "measured",
       "status": "filled"
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://www.hifinews.com/content/bryston-br-20-networkdac-preamp-lab-report: 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
+      "source": "https://hifinews.com/node/132050 (= HFN lab report; /content/ URL unreachable): 'Maximum (balanced) output is 13.5V'. CONFLICT: https://hometheaterhifi.com/reviews/amplifier/preamplifier/bryston-br-20-stereo-preamplifier-review/ measured clipping (1 % THD+N) at 6.5 V into 100 kΩ (5.2 V into 600 Ω), via XLR in/out – HFN value stored; no rated max output",
       "confidence": "measured",
       "status": "verify"
     },
@@ -365,6 +365,11 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://moon-audio.com/cdn/shop/files/bryston-br20-manual.pdf: front-panel headphone section 'Output impedance is <5Ω.' – upper bound stored (rated)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -401,11 +406,6 @@
     {
       "portType": "outputs",
       "index": 2,
-      "field": "outputImpedanceOhm"
-    },
-    {
-      "portType": "outputs",
-      "index": 2,
       "field": "maxVrms"
     },
     {
@@ -423,5 +423,5 @@
     "https://www.stassen.nl/images/Bryston_BR-20_Brochure.pdf",
     "https://moon-audio.com/cdn/shop/files/bryston-br20-manual.pdf"
   ],
-  "notes": "Cubed-series streaming preamp/DAC (fully balanced analogue, built-in streamer, AK4490 ×2 DAC derived from the BDA-3). Ports: inputs.0–1 RCA line, inputs.2–3 XLR line, inputs.4–5 AES/EBU, 6–7 coax S/PDIF, 8–9 Toslink, 10 USB-B (async); outputs.0–1 XLR balanced (two parallel pairs; no RCA outputs), outputs.2 front 1/4\" headphone jack (dedicated op-amp stage, no figures published – all fields null). Not modelled: optional HDMI module (up to 4 HDMI in + HDMI out; PCM 24/192, DSD64), optional MM phono card (replaces one RCA input; no specs published), streamer/Ethernet/USB-A drives (PCM 384, DSD128), triggers, RS232. MEASURED: HFN – max balanced out 13.5 V, Zout 70–77 Ω, gain 12 dB at max volume, sensitivity 250 mV (bal) re 0 dBV, analogue A-wtd S/N 99.6–100 dB re 0 dBV, digital A-wtd S/N 118.4 dB, distortion 0.00009–0.0002 % analogue / ~0.0011 % DAC at 0 dBFS, jitter <5 ps, DAC FR −0.2 dB/20 kHz; HomeTheaterHifi – gain 12 dB, clipping 6.5 V/100 kΩ and 5.2 V/600 Ω (XLR), DAC output 4 V at 0 dBFS, THD+N 0.00167 % (1 V), 0.00114 % (DAC 24/192). Rated (bryston.com, manual, brochure): THD+N ≤0.0006 % 20 Hz–20 kHz, IMD ≤0.0003 %, S/N −110 dBr, FR 20 Hz–20 kHz ±0.05 dB; PCM 384/32, DSD256. FOR THE CHECKER: (1) max output conflict HFN 13.5 V vs HTHiFi 6.5 V clipping – HFN stored, status verify; (2) RCA-input gain/sensitivity and all input impedances unpublished (Bryston manual https://support.bryston.com/downloads/BR-20/Manual/BR-20_Owners_Manual.pdf could not be opened here; Moon Audio copy has no impedance data); (3) USB bit depth 32 (features list) vs 24 (brochure DAC section); (4) DR is an A-wtd S/N proxy; (5) headphone output has no published data."
+  "notes": "Cubed-series streaming preamp/DAC (fully balanced analogue, built-in streamer, AK4490 ×2 DAC derived from the BDA-3). Ports: inputs.0–1 RCA line, inputs.2–3 XLR line, inputs.4–5 AES/EBU, 6–7 coax S/PDIF, 8–9 Toslink, 10 USB-B (async); outputs.0–1 XLR balanced (two parallel pairs; no RCA outputs), outputs.2 front 1/4\" headphone jack (dedicated op-amp stage, no figures published – all fields null). Not modelled: optional HDMI module (up to 4 HDMI in + HDMI out; PCM 24/192, DSD64), optional MM phono card (replaces one RCA input; no specs published), streamer/Ethernet/USB-A drives (PCM 384, DSD128), triggers, RS232. MEASURED: HFN – max balanced out 13.5 V, Zout 70–77 Ω, gain 12 dB at max volume, sensitivity 250 mV (bal) re 0 dBV, analogue A-wtd S/N 99.6–100 dB re 0 dBV, digital A-wtd S/N 118.4 dB, distortion 0.00009–0.0002 % analogue / ~0.0011 % DAC at 0 dBFS, jitter <5 ps, DAC FR −0.2 dB/20 kHz; HomeTheaterHifi – gain 12 dB, clipping 6.5 V/100 kΩ and 5.2 V/600 Ω (XLR), DAC output 4 V at 0 dBFS, THD+N 0.00167 % (1 V), 0.00114 % (DAC 24/192). Rated (bryston.com, manual, brochure): THD+N ≤0.0006 % 20 Hz–20 kHz, IMD ≤0.0003 %, S/N −110 dBr, FR 20 Hz–20 kHz ±0.05 dB; PCM 384/32, DSD256. FOR THE CHECKER: (1) max output conflict HFN 13.5 V vs HTHiFi 6.5 V clipping – HFN stored, status verify; (2) RCA-input gain/sensitivity and all input impedances unpublished (Bryston manual https://support.bryston.com/downloads/BR-20/Manual/BR-20_Owners_Manual.pdf could not be opened here; Moon Audio copy has no impedance data); (3) USB bit depth 32 (features list) vs 24 (brochure DAC section); (4) DR is an A-wtd S/N proxy; (5) headphone output has no published data. CHECK 2026-12-16: HFN lab (/node/132050) re-confirmed 13.5 V / 70–77 Ω balanced, gain +12 dB, 250 mV bal sensitivity, 118.4 dB digital S/N, ~0.0011 % at 0 dBFS, <5 ps; HTHiFi re-confirmed 12 dB gain, 6.5 V/100 kΩ and 5.2 V/600 Ω clipping (volume setting and input not stated), DAC 4 V at 0 dBFS, THD+N 0.00114 % (24/192), AK4490 ×2; SoundStage! digital input counts/rates confirmed. Max-output conflict (13.5 vs 6.5 V, 6 dB) NOT settled – no rated figure in bryston.com page, brochure or manual → needs_review. Changes: headphone Zout 5 Ω (manual '<5Ω', upper bound) added; USB bit depth 32 verify → filled (manual table + features + SoundStage). Price: HTHiFi $5,995 is launch MSRP; Audio Advisor regular $6,995 (Dec 2026), SoundStage $6,795."
 }
