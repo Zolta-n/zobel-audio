@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-17 12:38 (Asia/Shanghai) – batch 90, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 8 (unison-research-unico-150, unico-primo, s6-black-edition, triode-25-black-edition, unico-nuovo, unico-due, unico-pre-v2, unico-dm-v2); needs_review: 7 (simply-italy, simply-italy-black-edition, preludio, sinfonia-anniversary, performance-anniversary, simply-845, absolute-845-se – maker publishes only power/Zin/feedback, no gain, sensitivity or Zout, no bench). Measured: Stereophile Unico Primo + S6 BE, HFN Triode 25 BE, Unico Due, Unico Pre v2, Unico DM v2; rest rated. Unison continues at unison-research-reference-pre (362 todo rows left).
+- For the checker / owner: Preludio, Sinfonia Anniversary, Performance Anniversary re-categorised tube_amp_pp → tube_amp_se (maker: parallel single-ended UL). S6 BE powerW stored as Stereophile 1 % figure 4.7 W (26 W @3 %, rated 40 W @5 %) – owner rule for SE tube power?; Unico Primo/Nuovo optional phono board not modelled, Unico Due phono modelled as standard (HFN) though manual calls it a card; Unico Pre v2 XLR Zout measured 261 Ω vs rated 1500 Ω, phono gain/load unpublished; Triode 25 BE Italian vs English manual 40/50 W.
+- Checked: 15 (batch 88 Revel F328Be, F36, Performa4 F346/F345/M146/M145; batch 89 Tannoy Legacy Arden/Cheviot/Eaton, Westminster Royal/Canterbury/Kensington/Turnberry/Stirling/Autograph Mini GR): 14 checked, 1 needs_review (M146: 85.5 vs 86 dB, revelspeakers.com unreachable). No values changed; Tannoy GR min 5 Ω confirmed (brochure row uniform), Turnberry GR 100 W settled by QSG. Still unchecked: Tannoy Stirling III LZ SE, SGM ×3, Platinum ×2 (batch 89) and batch 90.
+- Owner decisions still open: Stereophile B-weighted sensitivity as measured (Stirling GR 93.8 vs 91 dB); SE tube power at 1 % vs rated; plus earlier ones (Bryston "1W/1m", power handling when peak < amp-range top, ESL power, TF-3, Bryston 2.0).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). hifinews.com refused by proxy (node/ pages and distributor reprints worked); unisonresearch.com direct downloads refused, Unico Pre v2 manual spec pages unreadable; revelspeakers.com still unreachable.
+- Validator: 0 errors, 394 warnings (1315 files; new 3: Unico Pre v2 XLR max out 17 V, Unico DM v2 input sensitivity ~4 V – both measured).
+
 ## 2026-12-17 00:38 (Asia/Shanghai) – batch 89, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (tannoy-legacy-arden, legacy-cheviot, legacy-eaton, westminster-royal-gr, canterbury-gr, kensington-gr, turnberry-gr, stirling-gr, autograph-mini-gr, stirling-iii-lz-special-edition, sgm-10, sgm-12, sgm-15, platinum-f6, platinum-b6); needs_review: 0. Measured: Stereophile Stirling GR (93.8 dB B-weighted, min 3.8 Ω), Hi-Fi World Kensington GR (91 dB vs rated 93); rest rated. Tannoy queue done; Unison Research continues at unison-research-simply-italy (377 todo rows left).
