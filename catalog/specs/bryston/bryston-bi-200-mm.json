@@ -1,0 +1,311 @@
+{
+  "id": "bryston-bi-200-mm",
+  "name": "Bi-200P (MM phono)",
+  "category": "integrated",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 41
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 3900,
+          "inputSensitivityVrms": 0.39
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 3900,
+          "inputSensitivityVrms": 0.39
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 3900,
+          "inputSensitivityVrms": 0.39
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12100,
+          "inputSensitivityVrms": 0.77
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12100,
+          "inputSensitivityVrms": 0.77
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0135,
+          "gainDb": 34.3,
+          "inputSensitivityVrms": 0.77
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 144,
+          "maxOutputVrms": null,
+          "gainDb": 11.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 73,
+          "maxOutputVrms": null,
+          "gainDb": 11.8
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.8,
+          "maxVrms": 12.5,
+          "maxCurrentMa": 177,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 495
+            },
+            {
+              "ohm": 600,
+              "mw": 253
+            }
+          ],
+          "gainDb": 11.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: measured input impedance 'RCA (unbalanced line) 3.9kΩ' (L and R). CONFLICT: rated '50K balanced, 20K unbalanced' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf) – measured value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; SoundStage measured max-volume gain RCA in → speaker out 40.3 dB (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) → 10^(40.3/20) = 103.5; 40.0 / 103.5 = 0.39 Vrms. SoundStage measured sensitivity (0.77 V) was taken via XLR; RCA input has 6 dB more gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: measured input impedance 'RCA (unbalanced line) 3.9kΩ' (L and R). CONFLICT: rated '50K balanced, 20K unbalanced' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf) – measured value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; SoundStage measured max-volume gain RCA in → speaker out 40.3 dB (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) → 10^(40.3/20) = 103.5; 40.0 / 103.5 = 0.39 Vrms. SoundStage measured sensitivity (0.77 V) was taken via XLR; RCA input has 6 dB more gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: measured input impedance 'RCA (unbalanced line) 3.9kΩ' (L and R). CONFLICT: rated '50K balanced, 20K unbalanced' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf) – measured value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; SoundStage measured max-volume gain RCA in → speaker out 40.3 dB (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) → 10^(40.3/20) = 103.5; 40.0 / 103.5 = 0.39 Vrms. SoundStage measured sensitivity (0.77 V) was taken via XLR; RCA input has 6 dB more gain",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: measured input impedance 'XLR (balanced line) 12.1kΩ' (L and R). CONFLICT: rated '50K balanced' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf) – measured value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Input sensitivity (200W into 8Ω, max volume) 0.77Vrms' (test input balanced XLR; consistent with 34.3 dB max gain: 40 V / 51.9 = 0.77 V). Rated '2.00V/100W' (https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf) refers to a different (unstated) volume setting",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: measured input impedance 'XLR (balanced line) 12.1kΩ' (L and R). CONFLICT: rated '50K balanced' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf) – measured value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Input sensitivity (200W into 8Ω, max volume) 0.77Vrms' (test input balanced XLR; consistent with 34.3 dB max gain: 40 V / 51.9 = 0.77 V). Rated '2.00V/100W' (https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf) refers to a different (unstated) volume setting",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "rated 200 W/8 Ω, 300 W/4 Ω per channel (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf; https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1945-bryston-bi-200-integrated-amplifier; https://www.audioadvisor.com/products/bryston-bi200-integrated-amplifier-with-mm-mc-20db-phono-19-inch-silver); SoundStage measured 1 % THD+N both channels driven 217 W/8 Ω, 342 W/4 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) – exceeds rating, rated values stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "power rated into 8 and 4 Ω only (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf; https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf); no minimum-load statement. SoundStage ran a 2 Ω THD-vs-frequency sweep (~80 W) without issue (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) but no 2 Ω rating – 4 Ω stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: SoundStage measured damping factor 614 (L) / 594 (R), re 8 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) → 8 / 594 = 0.0135 Ω (worst channel; DF falls to just under 200 at 20 kHz → ~0.04 Ω). Rated DF '>500' at 20 Hz/8 Ω (https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf) consistent",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Max volume gain, XLR in' 34.3 dB (RCA in: 40.3 dB) – XLR value stored (matches the measured 0.77 V sensitivity); volume range −80 to +34.3 dB",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Input sensitivity (200W into 8Ω, max volume) 0.77Vrms' (test input balanced XLR; consistent with 34.3 dB max gain: 40 V / 51.9 = 0.77 V). Rated '2.00V/100W' (https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf) refers to a different (unstated) volume setting",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Output impedance, pre-out XLR 144Ω'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Pre-out gain, XLR in/out 11.8dB' (max volume)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Output impedance, pre-out RCA 73Ω'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: 'Pre-out gain, RCA in/out 11.8dB' (max volume)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: headphone output impedance 1.8 Ω; rated only as 'Low Z' (https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: headphone 'Max output voltage 12.5Vrms into 100kΩ' (1 % THD)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: SoundStage measured max headphone power 1 W into 32 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article) → sqrt(1/32) = 0.177 A = 177 mA (lower bound of current capability)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: headphone max power 1 W/32 Ω, 495 mW/300 Ω, 253 mW/600 Ω (1 % THD)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article: headphone 'Max gain' 11.8 dB XLR in (17.8 dB RCA in) – XLR value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "No Bi-200-specific figure published (Bi-200 brochure https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Bi-200_Brochure.pdf, Audio Advisor pages and SoundStage give none). Value from the BP-19 documentation of the same Bryston MM phono board (Bi-200 preamp section is the BP-19; identical '41dB @1kHz' MM stage text): BP-19 manual https://moon-audio.com/cdn/shop/files/Bryston_Owners_Manual_BP19.pdf and brochure https://moon-audio.com/cdn/shop/files/Bryston_BP-19_Brochure_w_Phono.pdf: 'Input impedance is 47K ohms and sensitivity is 5mV'. Cross-model transfer – confirm with Bi-200 owner's manual",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.gainDb": {
+      "source": "rated: '41dB at 1kHz' MM stage (https://www.audioadvisor.com/products/bryston-bi200-integrated-amplifier-with-mm-phono-19-inch-silver; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Bi-200_Brochure.pdf: '41dB @1kHz gain preamp with RIAA playback equalization'; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1945-bryston-bi-200-integrated-amplifier: MM module 41 dB at 1 kHz). Not measured – SoundStage review unit had no phono module",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.cartridgeType": {
+      "source": "https://www.audioadvisor.com/products/bryston-bi200-integrated-amplifier-with-mm-phono-19-inch-silver: 'adds Bryston's moving magnet phono board'; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Bi-200_Brochure.pdf: Bi-200P MM phono module on Input 1; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1945-bryston-bi-200-integrated-amplifier: MM module (Bi-200P)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=3016%3Abryston-bi-200-integrated-amplifier-measurements&option=com_content&view=article",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1945-bryston-bi-200-integrated-amplifier",
+    "https://sepeaaudio.com/content/Bryston%20Bi-200%20Brochure.pdf",
+    "https://support.bryston.com/downloads/Brochures/Bryston_Bi-200_Brochure.pdf",
+    "https://www.audioadvisor.com/products/bryston-bi200-integrated-amplifier-with-mm-mc-20db-phono-19-inch-silver",
+    "https://www.audioadvisor.com/products/bryston-bi200-integrated-amplifier-with-mm-phono-19-inch-silver",
+    "https://www.audioadvisor.com/bybi200mm-17-sil",
+    "https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Bi-200_Brochure.pdf",
+    "https://moon-audio.com/cdn/shop/files/Bryston_Owners_Manual_BP19.pdf",
+    "https://moon-audio.com/cdn/shop/files/Bryston_BP-19_Brochure_w_Phono.pdf",
+    "https://the-ear.net/review-hardware/bryston-bi-200-understated-amplifier/"
+  ],
+  "notes": "Variant of bryston-bi-200 with the optional MM phono module (Bi-200P; SoundStage: US$9495). The phono board takes the place of analog RCA input 1 (Audio Advisor, Bi-200 brochure: 'uses Input 1') – inputs.0 is now RCA phono MM; inputs.1–3 RCA line 2–4, inputs.4–5 XLR line; outputs unchanged (speaker, XLR pre-out, RCA pre-out, 1/4\" headphone). PHONO (rated only, no bench test – SoundStage review unit had no phono module): MM gain 41 dB @1 kHz with Bryston RIAA EQ, design input 3–6 mV. Input impedance 47 kΩ and MM capacitance loading (100–400 pF in 100 pF steps via internal jumpers, 100 pF with no jumpers) are documented only for the BP-19 phono board; 47 kΩ transferred (verify), capacitance not stored. All other ports/values copied unchanged from bryston-bi-200 (SoundStage! measurements May 2025 + Bryston brochure). BASE RECORD NOTES: MEASURED (SoundStage!/APx555): 217 W/8 Ω, 342 W/4 Ω at 1 % THD+N; DF ~600; gain 34.3 dB XLR / 40.3 dB RCA at max volume; pre-out gain 11.8 dB, Zout 144 Ω XLR / 73 Ω RCA; line Zin 12.1 kΩ XLR / 3.9 kΩ RCA; headphone 12.5 V max, 1.8 Ω, 1 W/32 Ω. RATED: 200/300 W, DF >500, line Zin 50 kΩ bal / 20 kΩ unbal, 2.00 V/100 W. FOR THE CHECKER: (1) phono Zin 47 kΩ is a BP-19 figure – confirm from the Bi-200 owner's manual (bryston.com PDF redirect-looped in earlier run); (2) base-record items still open: line Zin measured vs rated conflict, speaker/headphone gain stored for XLR input, pre-out max output null."
+}

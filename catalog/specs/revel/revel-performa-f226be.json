@@ -1,0 +1,54 @@
+{
+  "id": "revel-performa-f226be",
+  "name": "Performa F226Be",
+  "category": "speaker",
+  "manufacturer": "Revel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.7,
+          "sensitivityDb_2_83V_1m": 89.7,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Revel F226Be spec sheet https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cf4c896/pdfs/SC02951_Revel F226Be Spec Sheet_EN.pdf 'Nominal impedance 8 ohms'; Erin's Audio Corner https://erinsaudiocorner.com/loudspeakers/revel_f226be/ and Audioholics https://www.audioholics.com/tower-speaker-reviews/revel-performa-f226be-c426be/conclusion cite the same 8 Ω spec",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Erin's Audio Corner https://erinsaudiocorner.com/loudspeakers/revel_f226be/: 'minimum impedance dips to about 3.7 Ohms around 200Hz and again at approximately 50Hz'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner https://erinsaudiocorner.com/loudspeakers/revel_f226be/: mean SPL 'approximately 89.7dB at 2.83v/1m' (300 Hz–3 kHz). Rated 90dB (2.83V/1m) per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cf4c896/pdfs/SC02951_Revel F226Be Spec Sheet_EN.pdf – agrees. Audioholics https://www.audioholics.com/tower-speaker-reviews/revel-performa-f226be-c426be/conclusion measured 88.0 dB/2.83 V/1 m",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Revel publishes no power handling; top of recommended amplifier power 50-200 watts (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cf4c896/pdfs/SC02951_Revel F226Be Spec Sheet_EN.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/revel_f226be/",
+    "https://www.audioholics.com/tower-speaker-reviews/revel-performa-f226be-c426be/conclusion",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0cf4c896/pdfs/SC02951_Revel F226Be Spec Sheet_EN.pdf"
+  ],
+  "notes": "3-way floorstander with beryllium tweeter (Erin cites crossovers ~260 Hz / 2.1 kHz). Rated: 8 Ω nominal, 90 dB/2.83 V/1 m, amp 50–200 W, 44 Hz–40 kHz (−6 dB). Measured (Erin's Audio Corner): 89.7 dB/2.83 V/1 m (stored; corroborated by rated 90 dB), min ~3.7 Ω around 200 Hz and ~50 Hz – behaves like a 4 Ω load despite the 8 Ω rating. Audioholics measured 88.0 dB and impedance 'hovering around 5 ohms' in mid/upper bass (no explicit min). FOR THE CHECKER: Erin's min is 'about 3.7 Ohms' (read from text, approximate); sensitivity sources span 88.0–90 dB; power 200 W = top of amp range (estimated_typical/verify)."
+}

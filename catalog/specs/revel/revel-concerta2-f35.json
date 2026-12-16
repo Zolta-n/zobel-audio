@@ -1,0 +1,55 @@
+{
+  "id": "revel-concerta2-f35",
+  "name": "Concerta2 F35",
+  "category": "speaker",
+  "manufacturer": "Revel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89.4,
+          "powerHandlingW": 180
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Revel/Harman F35 product page https://support.harmanaudio.com/revel/revel-speakers/revel-floorstanding/F35-.html 'Nominal impedance 6 Ohms'; same in Concerta2 brochure https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Erin's Audio Corner https://erinsaudiocorner.com/loudspeakers/revel_f35/: 'Sensitivity is quite high at 89.4dB' (2.83 V/1 m). Rated 90 dB (2.83V @ 1M) per https://support.harmanaudio.com/revel/revel-speakers/revel-floorstanding/F35-.html and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf – agrees within 0.6 dB",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Revel publishes no power handling; top of recommended amplifier power 30-180W (https://support.harmanaudio.com/revel/revel-speakers/revel-floorstanding/F35-.html; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://erinsaudiocorner.com/loudspeakers/revel_f35/",
+    "https://support.harmanaudio.com/revel/revel-speakers/revel-floorstanding/F35-.html",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf"
+  ],
+  "notes": "2.5-way 4-driver floorstander (per Erin's Audio). Rated: 6 Ω nominal, 90 dB/2.83 V/1 m, amp 30–180 W, LF ext 55/46/35 Hz (−3/−6/−10 dB). Erin's Audio Corner measured 89.4 dB (stored, corroborated by rated). minImpedanceOhm missing: Revel publishes no minimum and no bench gives a numeric value (Erin's impedance plot is an image only; mentions a resonance ~275 Hz). Sibling F36 dips to 3.8–4.6 Ω and M16 to ~5 Ω, so expect a dip below 6 Ω – NOT used as a value. FOR THE CHECKER: read the min from Erin's impedance graph if possible; power 180 W = top of amp range (estimated_typical/verify)."
+}

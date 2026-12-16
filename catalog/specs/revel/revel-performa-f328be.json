@@ -1,0 +1,58 @@
+{
+  "id": "revel-performa-f328be",
+  "name": "Performa F328Be",
+  "category": "speaker",
+  "manufacturer": "Revel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://hometheaterhifi.com/reviews/speaker/floor-standing/revel-performabe-f328be-floor-standing-loudspeaker-and-c426be-center-channel-speaker-review/ (Secrets of Home Theater and High Fidelity, C. Lo Raso, Mar 2021, DATS v3 impedance sweep): 'our bench test results show a nominal impedance closer to 4 ohms'; 'much of the speaker's operating range takes place between 4 to 6 ohms'. Revel rates 8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe3559ab1/pdfs/SC03428_Revel_F328Be_Spec_Sheet_EN_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0053172d/pdfs/SC03578 Revel F328Be Quick Specs_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1d2d7281/pdfs/Revel F328 Be Owner's Manual_EN.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe3559ab1/pdfs/SC03428_Revel_F328Be_Spec_Sheet_EN_LR.pdf 'Sensitivity (2.83V/1m) 91dB' (same in https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0053172d/pdfs/SC03578 Revel F328Be Quick Specs_LR.pdf, https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1d2d7281/pdfs/Revel F328 Be Owner's Manual_EN.pdf); corroborated by ASR Klippel NFS data as processed by https://spinorama.org/speakers/Revel%20F328be/ASR/index_asr-v2-20210415.html (91.3 dB, 2.83 V/1 m, 300 Hz–3 kHz average; original review https://www.audiosciencereview.com/forum/index.php?threads/revel-f328be-speaker-review.17443/)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Revel publishes no power handling; top of recommended amplifier power range. Revel documents disagree: '50 – 300 watts' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe3559ab1/pdfs/SC03428_Revel_F328Be_Spec_Sheet_EN_LR.pdf; https://support.harmanaudio.com/au/en/revel/revel-speakers/revel-floorstanding/F328+BE.html) vs '50 - 400 watts' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0053172d/pdfs/SC03578 Revel F328Be Quick Specs_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1d2d7281/pdfs/Revel F328 Be Owner's Manual_EN.pdf). Lower top (300 W) used",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwe3559ab1/pdfs/SC03428_Revel_F328Be_Spec_Sheet_EN_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0053172d/pdfs/SC03578 Revel F328Be Quick Specs_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw1d2d7281/pdfs/Revel F328 Be Owner's Manual_EN.pdf",
+    "https://support.harmanaudio.com/au/en/revel/revel-speakers/revel-floorstanding/F328+BE.html",
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/revel-performabe-f328be-floor-standing-loudspeaker-and-c426be-center-channel-speaker-review/",
+    "https://spinorama.org/speakers/Revel%20F328be/ASR/index_asr-v2-20210415.html",
+    "https://www.audiosciencereview.com/forum/index.php?threads/revel-f328be-speaker-review.17443/"
+  ],
+  "notes": "PerformaBe flagship 3-way: 3× 8\" DCC woofers, 5.25\" DCC midrange, 1\" beryllium dome in acoustic-lens waveguide; 26 Hz–40 kHz (−6 dB). Rated: 8 Ω nominal (no minimum published), 91 dB/2.83 V/1 m, amp 50–300 W (spec sheet/support page) or 50–400 W (quick specs/owner's manual). MEASURED vs RATED: Secrets (Mar 2021, DATS v3) found nominal impedance 'closer to 4 ohms', most of the range 4–6 Ω and the 70–400 Hz region 'dipping below 3 ohms' – no numeric minimum given, so minImpedanceOhm is null (true min < 3 Ω; for comparison Stereophile measured the sister F228Be at 3.42 Ω/98 Hz per Audioholics). Nominal stored as measured 4 Ω (verify) per runbook rule; rated 8 Ω kept here. Sensitivity rated 91 dB agrees with ASR/spinorama 91.3 dB → corroborated. FOR THE CHECKER: (1) ASR review thread could not be fetched (provenance-blocked) – it may contain an impedance/phase plot with a numeric minimum; (2) decide whether 'closer to 4 ohms' justifies 4 Ω vs rated 8 Ω; (3) 300 vs 400 W amp range conflict between Revel documents."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "revel-concerta2-f36",
+  "name": "Concerta2 F36",
+  "category": "speaker",
+  "manufacturer": "Revel",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": 3.8,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Revel Concerta2 brochure https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf 'Nominal impedance 6 Ohms'; same in Audioholics spec box https://www.audioholics.com/tower-speaker-reviews/revel-concerta2-f36-tower-speaker-review",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Harman International impedance curve published in Audioholics review https://www.audioholics.com/tower-speaker-reviews/revel-concerta2-f36-tower-speaker-review: 'At 150Hz, the speaker's impedance drops to 3.8 ohms' (caption: 'Measurements courtesy of Harman International'). Sound & Vision's own bench https://www.soundandvision.com/content/revel-concerta2-f36-loudspeaker-review-test-bench found 4.64 ohms @ 162 Hz – lower value kept (conservative for amp load)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Revel Concerta2 brochure https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf: 91dB (2.83V @ 1M); same in Audioholics spec box https://www.audioholics.com/tower-speaker-reviews/revel-concerta2-f36-tower-speaker-review. No independent measured figure found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Revel publishes no power handling; top of recommended amplifier power 30-200W (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf; https://www.audioholics.com/tower-speaker-reviews/revel-concerta2-f36-tower-speaker-review)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audioholics.com/tower-speaker-reviews/revel-concerta2-f36-tower-speaker-review",
+    "https://www.soundandvision.com/content/revel-concerta2-f36-loudspeaker-review-test-bench",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8aff5874/pdfs/TR01041_Revel_Concerta2_Speaker_Series_Brochure_LR.pdf"
+  ],
+  "notes": "2.5-way floorstander (1 in aluminium dome tweeter, 3×6.5 in aluminium-cone woofers per S&V specs). Rated: 6 Ω nominal, 91 dB/2.83 V/1 m, amp 30–200 W, LF ext 51/45/33 Hz (−3/−6/−10 dB). Min impedance: two measurements disagree – Harman's own curve (via Audioholics) 3.8 Ω @ 150 Hz vs S&V bench 4.64 Ω @ 162 Hz (phase −34.9° @ 82 Hz); 3.8 Ω stored as the conservative value; Audioholics calls it 'more like a 4 ohm speaker'. Sensitivity is rated only (no bench sensitivity found; S&V text gives none). FOR THE CHECKER: decide 3.8 (Harman) vs 4.64 (S&V); look for a measured sensitivity; power 200 W = top of amp range (estimated_typical/verify)."
+}
