@@ -1,0 +1,55 @@
+{
+  "id": "bryston-middle-t10",
+  "name": "Middle T10",
+  "category": "speaker",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 1000
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Bryston Technical Speaker Brochure https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf (copy https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf): Impedance 4 ohms; Audio Excellence (single speaker, $8,295): 'Impedance (Ohms) 4', 'SPL in Room 1w/1m 92 dB', 'SPL Anechoic 1w/1m 88 dB', 'Max Amp RMS Wattage 1000 Watts', 'Min Amp Power 50 Watts' (https://www.audioexcellence.ca/products/bryston-middle-t10-floorstanding-speaker)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from Bryston brochure 'SPL Anechoic 1W/1m' 88 dB (https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf) at 4 Ω nominal: 2.83 V into 4 Ω = 2.0 W → 88 + 10·log10(2.83²/4) = 91 dB/2.83 V (inverse of sensitivityDbPer1W in src/units.ts). Same rated figure on https://www.audioexcellence.ca/products/bryston-middle-t10-floorstanding-speaker. CAUTION: it is unclear whether Bryston's '1W/1m' means a true 1 W (2 V) or 2.83 V; if 2.83 V, the value is 88 dB. In-room figure 92 dB not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "No continuous power handling published; top of Bryston's amplifier range used. Brochure 'Max Amp RMS power' 1000 W, min 50 W; Audio Excellence copy agrees (https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf",
+    "https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf",
+    "https://www.audioexcellence.ca/products/bryston-middle-t10-floorstanding-speaker",
+    "https://stereophile.com/content/bryston-middle-t-loudspeaker-measurements"
+  ],
+  "notes": "T10 generation (current). 3-way passive: dual 1\" titanium tweeters, dual 5.25\" mids, quad 6.5\" HP woofers; 3-way reflex/'Vortex', crossover 250 Hz & 2 kHz; 67×10×17 in, 102 lb; 28 Hz–20 kHz ±3 dB (brochure). Rated: 4 Ω nominal, 88 dB anechoic / 92 dB in-room '1W/1m', amp 50–1000 W. No bench measurement of the T10 found (Stereophile, SoundStage!/NRC, HFN, Audioholics, Erin's). Minimum impedance not published → null. Earlier-generation note (NOT transferred): Stereophile measured the original Middle T (2015) at 85 dB(B)/2.83 V/m vs specified 88 dB/W/m, with magnitude above 4 Ω in band and ~2 Ω ultrasonically (https://stereophile.com/content/bryston-middle-t-loudspeaker-measurements) – suggests Bryston's 1W/1m figures may be optimistic, so the +3 dB 4 Ω conversion (91 dB) needs checking."
+}

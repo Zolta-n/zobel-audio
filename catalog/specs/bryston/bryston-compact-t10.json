@@ -1,0 +1,55 @@
+{
+  "id": "bryston-compact-t10",
+  "name": "Compact T10",
+  "category": "speaker",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Bryston Technical Speaker Brochure https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf (copy https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf): Impedance 8 ohms; bryston.com Compact T-10 page: 'Impedance 8 ohms', 'SPL in Room 1w/1m(db) 91 dB', 'Recommended Power: 10-250 Watts per speaker', 'Max Amp RMS Wattage 300 Watts', 'Max Dynamic Wattage 1200 Watts' (https://bryston.com/?p=5938); Economik (CAD $1,995): same figures as bryston.com page (10-250 W recommended, 300 W max amp RMS) (https://www.economik.com/products/compact-t10)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Derived from Bryston brochure 'SPL Anechoic 1W/1m' 87 dB (https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf) at 8 Ω nominal: 1 W into 8 Ω = 2.83 V → 87 + 10·log10(2.83²/8) = 87 dB/2.83 V (src/units.ts). Retail/bryston.com pages only give the in-room figure 91 dB (not used)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "No continuous power handling published; top of Bryston's amplifier range used. Stored 250 W = top of 'Recommended Power: 10-250 Watts per speaker' (https://bryston.com/?p=5938, https://www.economik.com/products/compact-t10). CONFLICT: same pages list 'Max Amp RMS Wattage 300 Watts' and the brochure lists Max Amp RMS power 500 W – lowest figure kept (https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf; https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://bryston.com/wp-content/uploads/2023/11/Bryston-Speakers-Brochure.pdf",
+    "https://gibbyselectronicsupermarket.ca/cdn/shop/files/Bryston_Speakers_Brochure.pdf",
+    "https://bryston.com/?p=5938",
+    "https://www.economik.com/products/compact-t10"
+  ],
+  "notes": "T10 generation (current). 3-way passive: 1\" titanium tweeter, 5.25\" mid, 6.5\" HP woofer; 3-way reflex/'Vortex', crossover 250 Hz & 2 kHz; 19×9.3×10.5 in, 26 lb; 45 Hz–20 kHz ±3 dB (brochure). Rated: 8 Ω nominal, 87 dB anechoic / 91 dB in-room '1W/1m', amp 10–250 W. No bench measurement of the T10 found (Stereophile, SoundStage!/NRC, HFN, Audioholics, Erin's). Minimum impedance not published → null. Power figures conflict across Bryston sources (250 recommended / 300 / 500 W max amp); the bryston.com page may be copy-pasted from the Tiny T10 (the Mini T-10 page at https://bryston.com/?p=5931 shows obvious errors such as 112 dB SPL and 45 Hz), so the brochure might be the better figure."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "bryston-28b3-2-0",
+  "name": "28B³ 2.0",
+  "category": "power_amp",
+  "manufacturer": "Bryston",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7500,
+          "inputSensitivityVrms": 3.17
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 6000,
+          "inputSensitivityVrms": 3.17
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 1000
+            },
+            {
+              "ohm": 4,
+              "watts": 1800
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 29,
+          "inputSensitivityVrms": 3.17
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/28b-cubed-2: input impedance 'Unbalanced 7.5kΩ'; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black: 'RCA 7.5 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 1000 W/8 Ω → sqrt(1000×8) = 89.44 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/28b-cubed-2; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black) → 10^(29/20) = 28.18; 89.44 / 28.18 = 3.17 Vrms for full rated power (23 dB setting: 6.33 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/28b-cubed-2: 'Balanced 30kΩ+ / 6kΩ-'; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black: 'XLR 30 kΩ (+) / 6 kΩ (−)' – the lower (negative-leg) 6 kΩ value stored as the conservative figure; differential input impedance not published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 1000 W/8 Ω → sqrt(1000×8) = 89.44 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/28b-cubed-2; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black) → 10^(29/20) = 28.18; 89.44 / 28.18 = 3.17 Vrms for full rated power (23 dB setting: 6.33 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://bryston.com/amplifiers/28b-cubed-2: '1000W @ 8Ω | 1800W @ 4Ω' per unit (mono); https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black: 1000 W into 8 Ω, 1800 W into 4 Ω (1 channel). No 2 Ω rating published; no bench measurement of the 2.0 series found",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://bryston.com/amplifiers/28b-cubed-2 and https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black: power rated into 8 and 4 Ω only (no 2 Ω figure, no minimum-load statement) – 4 Ω stored as the lowest rated load",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://bryston.com/amplifiers/28b-cubed-2: 'Switchable gain (23dB or 29dB)'; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black: 'switchable, 23 dB or 29 dB' – high (29 dB) setting stored, as for other switchable-gain amps in the catalog; factory default not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 1000 W/8 Ω → sqrt(1000×8) = 89.44 Vrms; rated gain 29 dB (high setting, https://bryston.com/amplifiers/28b-cubed-2; https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black) → 10^(29/20) = 28.18; 89.44 / 28.18 = 3.17 Vrms for full rated power (23 dB setting: 6.33 Vrms). Bryston publishes no input sensitivity for the 2.0 series; same gain assumed for RCA and XLR (one gain switch, no per-input gain stated)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://bryston.com/amplifiers/28b-cubed-2",
+    "https://en.homecinesolutions.fr/p/33439-bryston-28b-2-0-black",
+    "https://www.overtureav.com/?p=37915"
+  ],
+  "notes": "Cubed 2.0 series (2026) class-AB mono power amplifier; record is PER UNIT (sold each, a stereo pair needs two). Ports: inputs.0 RCA, inputs.1 XLR, outputs.0 speaker terminals. Rated (bryston.com product page; Home Cine Solutions FR spec copy): 1000 W/8 Ω, 1800 W/4 Ω; gain switchable 23/29 dB; input Z RCA 7.5 kΩ, XLR 30 kΩ (+) / 6 kΩ (−); THD+N <0.005 % 20 Hz–20 kHz at rated power/8 Ω; noise <−106 dB RCA, <−111 dB XLR; FR <1 Hz–100 kHz −3 dB; standby <0.5 W; DC trigger; 42 kg (HCS also says 50 kg). No damping factor or output impedance published for the 2.0 series (classic 28B³/SST figures not carried over); outputImpedanceOhm left null. No bench measurements of the 2.0 found (Stereophile measured only the 28B SST). Overture AV page (https://www.overtureav.com/?p=37915) lists only '1000W Monoblock', $13,995 each. FOR THE CHECKER: (1) gainDb/inputSensitivity stored for the 29 dB setting (23 dB: 6.33 V); (2) XLR input impedance stored as the 6 kΩ negative-leg value; (3) outputImpedanceOhm missing; (4) no 2 Ω rating; (5) derived 29 dB sensitivity 3.17 V is above the validator's soft range – expected for a 1 kW amp at 29 dB."
+}
