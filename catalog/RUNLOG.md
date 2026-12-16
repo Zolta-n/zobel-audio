@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-16 20:38 (Asia/Shanghai) – batch 88, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (bryston-bi-200-mm, bi-200-mc, bp-19-mm, bp-19-mc; revel-concerta2-f35, concerta2-m16, concerta2-f36, m126be, performa-f226be, performa-f228be, performa-f328be, performa4-f346, performa4-f345, performa4-m146, performa4-m145); needs_review: 0. Measured: Erin F35/M126Be/F226Be, Sound & Vision + Audioholics + ASR M16, NRC M126Be, Stereophile + HFN F228Be, ASR spinorama F328Be sensitivity; Performa4 (new Apr 2026) rated only. Bryston queue done; Revel done; Tannoy continues at tannoy-legacy-arden (392 todo rows left).
+- For the checker / owner: Bryston MM/MC variants modelled as two phono_in ports on the substituted RCA 1 socket, MC gain = step-up + 41 dB (derived); Bi-200 phono 47 kΩ/180 Ω borrowed from BP-19 docs (verify); BP-19 brochure says 20/30 dB step-up vs 20/26 elsewhere. F328Be nominal stored 4 Ω (Secrets DATS) vs rated 8 Ω, power 300 vs 400 W conflict; F36 min Z 3.8 Ω (Harman curve) chosen over S&V 4.64 Ω; M146 85.5 vs 86 dB; Revel publishes no power handling – all use amp-range tops (estimated/verify).
+- Checked: 15 (batch 86 Quad Z-3, Z-4, ERA-1, Bryston BDA-3.14, BHA-1, BR-20, 3B³/4B³/7B³ 2.0; batch 87 14B³/28B³ 2.0, Bi-200, BP-19, BDA-3, BCD-3): 11 checked, 4 needs_review – Z-3/Z-4 (manual peak power 150/180 W below stored 250 W; older manual 120 W), BR-20 (max out 13.5 V HFN vs 6.5 V HTHF), Bi-200 (SoundStage! May 2025 bench likely predates Bi-200³ 2.0 revision). No wrong values; BR-20 HP Zout 5 Ω added, BR-20 USB 32-bit and 14B sensitivity verify → filled; BHA-1 manual "100 mW" is a typo for 10 mW. Batch 86 fully checked; still unchecked: Bryston T10 ×6 (batch 87) and batch 88.
+- Owner decisions still open: power-handling rule when manual peak < amp-range top (Quad Z ×4 now waiting); Bryston/Quad "1W/1m" meaning; ESL power rule; step-up transformers (TF-3); BP-19 and Bi-200 current pages are the "2.0" revision under the same name – new rows?
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Blocked: CE Pro Performa4 article, ASR Revel threads, revelspeakers.com, Bryston 2.0 manuals; WebFetch still needs a prior search hit.
+- Validator: 0 errors, 391 warnings (1292 files; new 6: Bi-200 MM/MC inherited RCA Zin 3.9 kΩ – measured).
+
 ## 2026-12-16 16:38 (Asia/Shanghai) – batch 87, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 12 (bryston-14b3-2-0, 28b3-2-0, bi-200, bp-19, bda-3, bcd-3, mini-t10, tiny-t10, compact-t10, trim-t10, middle-t10, model-t10); needs_review: 3 (bi-101: not on bryston.com, only conflicting power figures; bp-3: only MM gain published, MC step-up 20/26 vs 30 dB; tf-3: passive MC step-up has no schema fit, gain 20/26/30/31 dB). Measured: SoundStage! Bi-200 (Zin, gain, DF), Stereophile BDA-3 and BCD-3 (+Australian Hi-Fi BCD-3); rest rated. Added 4 variant rows (todo): bi-200-mm, bi-200-mc, bp-19-mm, bp-19-mc. Bryston continues at bryston-bi-200-mm, then Revel (407 todo rows left).
