@@ -1,0 +1,269 @@
+{
+  "id": "unison-research-s6-black-edition",
+  "name": "S6 Black Edition",
+  "category": "tube_amp_se",
+  "manufacturer": "Unison Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39000,
+          "inputSensitivityVrms": 0.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.28
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 4.7
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.8,
+          "gainDb": 35,
+          "inputSensitivityVrms": 0.28
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 95,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: unbalanced line input impedance '39k ohms at 20Hz and 1kHz', 36k ohms at 20kHz. Rated 47 kΩ (https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf) / 50 kΩ (Stereophile spec sidebar https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: measured gain 35 dB (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements; rated '35dB total gain' https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) and rated 40 W/6 Ω → √(40·6) = 15.49 Vrms; 15.49/10^(35/20) = 0.275 → 0.28 V for rated output (applies to every RCA input – same line stage after the relay selector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Input Impedance 47kΩ Unbalanced' (RCA 2 of 4); Stereophile sidebar says 50 kΩ (https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications); Stereophile measured 39 kΩ on the line input it tested (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements) – likely the same for all inputs, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: measured gain 35 dB (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements; rated '35dB total gain' https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) and rated 40 W/6 Ω → √(40·6) = 15.49 Vrms; 15.49/10^(35/20) = 0.275 → 0.28 V for rated output (applies to every RCA input – same line stage after the relay selector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Input Impedance 47kΩ Unbalanced' (RCA 3 of 4); Stereophile sidebar says 50 kΩ (https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications); Stereophile measured 39 kΩ on the line input it tested (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements) – likely the same for all inputs, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: measured gain 35 dB (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements; rated '35dB total gain' https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) and rated 40 W/6 Ω → √(40·6) = 15.49 Vrms; 15.49/10^(35/20) = 0.275 → 0.28 V for rated output (applies to every RCA input – same line stage after the relay selector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Input Impedance 47kΩ Unbalanced' (RCA 4 of 4); Stereophile sidebar says 50 kΩ (https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications); Stereophile measured 39 kΩ on the line input it tested (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements) – likely the same for all inputs, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "derived: measured gain 35 dB (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements; rated '35dB total gain' https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) and rated 40 W/6 Ω → √(40·6) = 15.49 Vrms; 15.49/10^(35/20) = 0.275 → 0.28 V for rated output (applies to every RCA input – same line stage after the relay selector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: USB 'PCM up to 384kHz', 'DSD native up to 256x', 'DoP up to 128x'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf same; https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier 'USB (supporting PCM up to 384kHz and DSD to DSD256)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: USB PCM up to 384 kHz; https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier; https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-more-measurements: USB accepted data 'at all rates from 44.1kHz to 384kHz'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-more-measurements: USB input accepted '16-bit and 32-bit integer data' at 44.1–384 kHz (maker states no bit depth)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'DSD native up to 256x' → DSD256 = 11.3 MHz; https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier 'DSD to DSD256'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'S/PDIF Up to 192kHz' (PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'S/PDIF Up to 192kHz'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Tos-link Up to 192kHz' (PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Tos-link Up to 192kHz'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: clipping into 8 Ω, both channels driven: 1% THD+N 4.7 W (6.72 dBW); 3% 26 W; 10% 38 W. Into 4 Ω only a 10% figure (41 W) – distortion 'rises above 1%' above 3 W, no 1% clipping figure, so 4 Ω not stored. Rated '40W on 6Ω' at 5% THD (https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf; https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) – different THD criterion; measured 1% kept per RUNBOOK",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: loudspeaker output impedance '0.8 ohm at 20Hz and 1kHz', 0.6 ohm at 20 kHz (single output transformer optimised for 6 Ω, https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: 'voltage gain at 1kHz from the loudspeaker outputs into 8 ohms was 35dB'; rated '35dB total gain' (https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: measured gain 35 dB (https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements; rated '35dB total gain' https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) and rated 40 W/6 Ω → √(40·6) = 15.49 Vrms; 15.49/10^(35/20) = 0.275 → 0.28 V for rated output (applies to every RCA input – same line stage after the relay selector)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: subwoofer output impedance '95 ohms at all audio frequencies'",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements",
+    "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-more-measurements",
+    "https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications",
+    "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier",
+    "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf",
+    "https://www.auditorium.de/en/hi-fi/components/amplifiers/integrated-amplifiers/unison-research-s6-black-edition-tube-integrated-amplifier"
+  ],
+  "notes": "Parallel single-ended class A, ultralinear (20% tap): 6× KT77 (3 per channel) + 2× ECC83, single output transformer optimised for 6 Ω (Stereophile); built-in 'DAC3' module (ES9018K2M, Stereophile review). Ports: inputs.0–3 four RCA line inputs, inputs.4 USB (PCM 384 kHz, DSD256 native, DoP128), inputs.5 S/PDIF coax 192 kHz, inputs.6 Toslink 192 kHz; outputs.0 speaker (two pairs of binding posts per Stereophile sidebar – not documented as separate taps, modelled as one 6 Ω output), outputs.1 unfiltered RCA sub out. No XLR, no headphone jack, no phono. MEASURED (Stereophile, AP SYS2722): gain 35 dB/8 Ω, line Zin 39 kΩ (36 kΩ @20 kHz), Zout 0.8 Ω (0.6 @20 kHz), sub-out Zout 95 Ω, clipping 8 Ω 4.7 W @1% / 26 W @3% / 38 W @10%, 4 Ω 41 W @10%, A-wtd S/N 68.5/63.2 dB re 2.83 V, polarity inverting. RATED: 40 W/6 Ω @5% THD, 0.5% THD+N @1 W, 15 Hz–30 kHz −1 dB, Zin 47 kΩ (manual) vs 50 kΩ (Stereophile sidebar). CONFLICTS/FOR CHECKER: powerW holds only the measured 1% figure (4.7 W/8 Ω) – a typical soft-clipping SE amp; rated 40 W/6 Ω is at 5% THD and the 3%/10% figures are 26/38 W, so the engine will be conservative. Input sensitivity derived from measured 35 dB gain and rated 40 W/6 Ω (0.28 V). Coax/optical bit depth and sub-out max level not published; ratedMinImpedanceOhm null (maker rates 6 Ω only, no load range given). Stereophile specs sidebar was fetchable only via the www. URL."
+}

@@ -1,0 +1,333 @@
+{
+  "id": "unison-research-unico-due",
+  "name": "Unico Due",
+  "category": "integrated",
+  "manufacturer": "Unison Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 10.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 10.6
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 440,
+          "gainDb": 50
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 3.54
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 125
+            },
+            {
+              "ohm": 4,
+              "watts": 205
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.06,
+          "gainDb": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 447,
+          "maxOutputVrms": 1.47
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 104.3,
+      "chipset": "ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf (Unico Due owner's manual) 'Input impedance: 47kΩ' (single figure for the line inputs, applied to line RCA 1); https://www.hifireport.com/unison-unico-due-integrated-amplifier/ line inputs '47kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf (Unico Due owner's manual) 'Input impedance: 47kΩ' (single figure for the line inputs, applied to line RCA 2); https://www.hifireport.com/unison-unico-due-integrated-amplifier/ line inputs '47kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf (Unico Due owner's manual) 'Input impedance: 47kΩ' (single figure for the line inputs, applied to monitor (tape) input); https://www.hifireport.com/unison-unico-due-integrated-amplifier/ line inputs '47kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "derived: manual max input 'Line inputs: 15Vpk' (https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf) → 15/√2 = 10.6 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "derived: manual max input 'Line inputs: 15Vpk' (https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf) → 15/√2 = 10.6 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.maxInputVrms": {
+      "source": "derived: manual max input 'Monitor input: 5Vpk' (https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf) → 5/√2 = 3.54 Vrms",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac: MM phono stage standard, reconfigurable for MC; https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf phono block MM/MC (jumpers); https://www.hifireport.com/unison-unico-due-integrated-amplifier/ integrated phono, MM/MC by jumper. MM mode of the single phono input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: '47kΩ / 220 pF (MM)'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: '47kΩ / 220 pF (MM)'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: 'Gain: MM 40 dB' (+10 dB selectable by jumper); https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf; https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac: same phono socket reconfigured for MC",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: '100Ω / 440pF (MC)'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: '100Ω / 440pF (MC)'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: 'MC 50 dB', 'Gain Selection: +0 dB / +10 dB' (60 dB with links); https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf. Default 50 dB stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac: ES9018K2M, 'files up to 384kHz/32-bit and DSD256'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/ 'PCM up to 32bit/384kHz and DSD256'; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf: PCM up to 384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf: up to 32-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac and https://www.hifireport.com/unison-unico-due-integrated-amplifier/: DSD256 (11.3 MHz). https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf says 'DSD up to 128×, DSD256 prepared' – conflict",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.usbMode": {
+      "source": "https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf: asynchronous USB (USB 2.0 Audio)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report: 'Continuous power (<1% THD, 8/4ohm) 125W / 205W'; dynamic 153/280/331/200 W into 8/4/2/1 Ω (14 A limit). Rated 100 W/8 Ω, 180 W/4 Ω, 290 W/2 Ω RMS (https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf) – measured kept, 2 Ω continuous not measured so not entered",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf: '290+290 W RMS at 2Ω'; https://www.hifireport.com/unison-unico-due-integrated-amplifier/; https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf 2×290 W/2 Ω; HFN drove 2 Ω and 1 Ω dynamically (https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report: 'Output impedance (20Hz–20kHz) 0.038–0.060ohm' – upper bound stored. Unison publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report: DAC 'maximum output here is 1.47V from a moderately high 447ohm source impedance' (table '447ohm, pre') – the dedicated RCA DAC/'USB out' line output",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report: DAC max output 1.47 V (0 dBFS). Rated output level 2.5 V (https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report: 'A-wtd S/N ratio (re. 0dBW/0dBFs) … 104.3dB (Dig)'. Rated SNR 120 dB A-wtd (https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://hifinews.com/content/unison-research-unico-due-integrated-ampdac-lab-report",
+    "https://www.hifinews.com/content/unison-research-unico-due-integrated-ampdac",
+    "https://www.richersounds.com/content/product_files/UnisonResearchUnicoDue.pdf",
+    "https://www.auditorium.de/media/27/fa/7b/1757515121/auditorium-unison-research-unico-due-vollverstaerker-286540-attachment.pdf",
+    "https://www.hifireport.com/unison-unico-due-integrated-amplifier/",
+    "https://www.stoneaudio.co.uk/products/unison-research-unico-due-high-performance-integrated-amplifier"
+  ],
+  "notes": "Hybrid integrated: 2× ECC83 (12AX7) valve preamp stage (volume active section 0 dB gain), BJT dynamic Class A output (double complementary pair), ES9018K2M USB DAC (HFN lab text says 'mobile version of the ES9010K2M' – review text, auditorium and hifireport all say ES9018K2M; stored ES9018K2M). Volume range 120 dB in 0.5 dB steps. Ports: inputs.0–1 RCA line, inputs.2/3 one RCA phono input modelled as MM + MC (jumper-selected; the phono card sits in one of the three high-level input positions – HFN: 'two analogue line inputs' + MM phono as standard; manual/auditorium list '3 line RCA' with phono as a plug-in card, so units without the card have a 3rd line input instead), inputs.4 RCA monitor/tape in, inputs.5 USB-B (async). Outputs: speaker (4+4 bi-wire), outputs.1 RCA DAC line out (always active, OSB standby mode), outputs.2 RCA tape out, outputs.3 RCA sub out (volume controlled). No XLR, no headphone jack (HFN suggests feeding a headphone amp from the DAC out). One line input can be set to fixed gain (AV bypass) – not modelled. MEASURED (HFN lab report, £2,500 current model): 125/205 W <1% THD 8/4 Ω, dynamic 153/280/331/200 W 8/4/2/1 Ω, Zout 0.038–0.060 Ω, S/N 81.7 dB analogue re 0 dBW, THD 0.06% 1 W / 0.18% 10 W / 0.59% 100 W 8 Ω, FR −0.1 dB 20 kHz / −1.4 dB 100 kHz; DAC 1.47 V/447 Ω, 104.3 dB S/N, distortion 0.065–0.075% at 0 dBFS (0.0056–0.0079% at −20 dBFS), jitter <10 ps. RATED: 100/180/290 W at 8/4/2 Ω, Zin 47 kΩ, line max input 15 Vpk (monitor 5 Vpk), THD <0.25% @1 kHz 10 W, phono MM 47 kΩ/220 pF 40 dB, MC 100 Ω/440 pF 50 dB (+10 dB), MM max 120 mV; DAC 2.5 V out, SNR 120 dB, 0.003%. CONFLICTS: DAC output 1.47 V measured vs 2.5 V rated; DSD256 (HFN, hifireport) vs DSD128 with DSD256 'prepared' (auditorium); phono standard (HFN, hifireport) vs plug-in card (auditorium). NOT FOUND: line input sensitivity / voltage gain (neither Unison nor HFN publishes it) → speaker_out.gainDb null; tape/sub-out levels and impedances. audio.com.pl review PDF blocked (robots).",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "gainDb"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "unison-research-unico-dm-v2",
+  "name": "Unico DM v2",
+  "category": "power_amp",
+  "manufacturer": "Unison Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 3.983
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 4.15
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 240
+            },
+            {
+              "ohm": 4,
+              "watts": 405
+            },
+            {
+              "ohm": 2,
+              "watts": 370
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.003,
+          "gainDb": 20.45,
+          "inputSensitivityVrms": 3.983
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf (Unico DM V2 user manual R2) Technical specifications: 'Input impedance 47kΩ' – single figure, not split RCA/XLR, applied to XLR; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/unico-dm-v2 'input impedance is 47 kohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report: 'Input sensitivity (for 0dBW/220W) 269mV / 3983mV' (HFN lab report on the v2; gain stated '(XLR in)') – 3.983 V for rated 220 W/8 Ω. Rated: manual 'Max input voltage 4.15VRMS' (https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf) ≈ the input for full rated output (41.95 V ÷ 10^(20/20) = 4.19 V)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf: 'Input impedance 47kΩ' – single figure, not split RCA/XLR, assumed to apply to RCA; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/unico-dm-v2 same",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf: 'Max input voltage 4.15VRMS' with 'Gain 20dB' – single figures, not split RCA/XLR; 4.15 V × 10 = 41.5 V ≈ √(220·8) = 41.95 V, i.e. the input for full rated output. RCA gain not measured by HFN (XLR only) – verify; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/unico-dm-v2 'maximum input voltage is 4.15 V RMS'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report: continuous power <1% THD '240W / 405W' into 8/4 Ω (measured, v2) – stored for 8 and 4 Ω; 2 Ω entry is RATED 370 W continuous 'limited by protections' (https://unisonresearch.com/en/prodotti/unico-dm-v2/; https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf '370W + 370W on 2Ω') because HFN gives only dynamic power at 2 Ω (782 W, protection-limited). Rated 220 W/8 Ω, 340 W/4 Ω (https://unisonresearch.com/en/prodotti/unico-dm-v2/; https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf; https://tmraudio.com/products/unison-research-unico-dm-v2-power-amplifier; https://soundapproach.com/unison-research-dm-v2-dual-mono-power-amplifier.html)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://unisonresearch.com/en/prodotti/unico-dm-v2/: '370 W continuous @ 2 Ω (stereo, limited by protections)'; https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf 370W on 2Ω; https://stereonet.com/news/unison-research-refines-its-unico-series-with-pre-v2-and-dm-v2 'stable down to 2 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report: 'Output impedance (20Hz–20kHz/100kHz) 0.002–0.003ohm / 0.10ohm' – upper 20 Hz–20 kHz value stored. Maker publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report: 'Overall gain is just +20.45dB (XLR in)'; rated 'Gain 20dB' (https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/unico-dm-v2)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report: 3983 mV for 220 W/8 Ω (XLR) – measured; rated max input 4.15 Vrms (https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.hifinews.com/content/unison-research-predm-v2-prepower-amplifiers-dm-v2-lab-report",
+    "https://unisonresearch.com/wp-content/uploads/2026/02/Unico-DM-V2-user-manual-R2.pdf",
+    "https://unisonresearch.com/en/prodotti/unico-dm-v2/",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/unico-dm-v2",
+    "https://tmraudio.com/products/unison-research-unico-dm-v2-power-amplifier",
+    "https://soundapproach.com/unison-research-dm-v2-dual-mono-power-amplifier.html",
+    "https://www.auditorium.de/en/hi-fi/components/amplifiers/power-amplifiers/unison-research-unico-dm-v2-power-amplifier-gold",
+    "https://stereonet.com/news/unison-research-refines-its-unico-series-with-pre-v2-and-dm-v2"
+  ],
+  "notes": "Unico DM v2 (launched Feb 2026): dual-mono hybrid stereo power amp – Class A ECC82/12AU7 (Gold Lion) input stage, A.S.H.A. Class A-AB output with 3 complementary MOSFET pairs/ch, 2× 750 VA toroids. Ports: inputs.0 XLR, inputs.1 RCA (one of each, input selector), remote power-on in/out (not modelled); outputs.0 speaker terminals 4+4 binding posts (bi-wire, one logical stereo output). Record models STEREO mode. Bridged mono (not modelled): 650 W continuous into 8 Ω or 4 Ω (unisonresearch.com, manual R2). MEASURED (Hi-Fi News lab report on this v2): 240 W/8 Ω, 405 W/4 Ω continuous <1% THD; dynamic 270/505/782/175 W into 8/4/2/1 Ω (2 Ω and 1 Ω protection-limited, max current 19.8 A); Zout 0.002–0.003 Ω (20 Hz–20 kHz), 0.10 Ω at 100 kHz; gain +20.45 dB (XLR); sensitivity 269 mV for 0 dBW, 3983 mV for 220 W; A-wtd S/N 88.4 dB re 0 dBW (111.8 dB re 220 W); THD 0.025%/1 W → 0.074%/10 W → 0.33% at 220 W (1 kHz, 8 Ω), 0.063–0.52% 20 Hz–20 kHz at 10 W; FR −0.09 dB at 20 kHz, −1.4 dB at 100 kHz; separation >100 dB; 85 W idle. RATED (unisonresearch.com + manual R2): 220/340/370 W into 8/4/2 Ω stereo (2 Ω limited by protections), 670 W peak 2 Ω, gain 20 dB, input impedance 47 kΩ (one figure for RCA and XLR), max input 4.15 Vrms, max output 65 Vp, 900 W max consumption. powerW mixes measured 8/4 Ω with the rated 2 Ω continuous figure (no measured 2 Ω continuous). FOR THE CHECKER: (1) RCA input Zin/sensitivity are the unsplit maker figures – RCA gain not measured (verify); (2) manual max input 4.15 V is interpreted as the full-power input (matches 20 dB gain), so it is not stored as maxInputVrms; (3) input sensitivity ~4 V is high for a power amp – expected WARN, as measured. Manual PDF read via WebFetch only (direct download blocked by proxy)."
+}
