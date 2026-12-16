@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-17 00:38 (Asia/Shanghai) – batch 89, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (tannoy-legacy-arden, legacy-cheviot, legacy-eaton, westminster-royal-gr, canterbury-gr, kensington-gr, turnberry-gr, stirling-gr, autograph-mini-gr, stirling-iii-lz-special-edition, sgm-10, sgm-12, sgm-15, platinum-f6, platinum-b6); needs_review: 0. Measured: Stereophile Stirling GR (93.8 dB B-weighted, min 3.8 Ω), Hi-Fi World Kensington GR (91 dB vs rated 93); rest rated. Tannoy queue done; Unison Research continues at unison-research-simply-italy (377 todo rows left).
+- For the checker / owner: Tannoy publishes continuous + peak (×4) power – continuous stored as rated, peak in notes; Tannoy "1 W/1 m" on 8 Ω models = 2.83 V (derived, no change). GR min 5 Ω only from the 2013 Prestige GR brochure (columns matched by order); no min Z for Legacy, SGM, Platinum, Autograph Mini, Stirling III LZ; Turnberry GR 100 W (brochure) vs 110 W (Audio Lounge); SGM 12 125 vs 120 W (Peter Tyson); Stirling GR measured B-weighted figure inflated by peaks per Stereophile (rated 91 dB).
+- Checked: 15 (batch 87 Bryston Mini/Tiny/Compact/Trim/Middle/Model T10; batch 88 Bi-200 MM/MC, BP-19 MM/MC, Revel F35, M16, M126Be, F226Be, F228Be): 7 checked, 8 needs_review – Bi-200 MM/MC (line Zin: Audio Advisor 50k/15k vs brochure 20k/50k vs measured 3.9k/12.1k; MM/MC loads only from BP-19 docs), Mini/Trim/Middle/Model T10 (stored +3 dB depends on Bryston "1W/1m"; Stereophile 2015 Middle T sidebar lists Bryston's 88 dB as "/2.83V/m", so 4 Ω values are likely 3 dB high), Compact T10 (250/300 W site vs 500 W brochure), M126Be (stored NRC 85.25 dB source unreachable, status → verify). No values changed; ASR F35 and S&V M16 sources added. Still unchecked: batch 88 rest (Revel F328Be, Performa4 ×4) and batch 89.
+- Owner decisions still open: Bryston "1W/1m" meaning (new evidence above – if 2.83 V, subtract 3 dB from the 4 Ω T10s and settle 4 rows); power-handling rule when peak < amp-range top; ESL power rule; step-up transformers (TF-3); Bryston 2.0 revisions.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). tannoy.com product pages and SGM quick-start PDF (cdn-media.empowertribe.com) refused by fetch; NRC/SoundStage! M126Be page refused; S&V /content/ robots-blocked, /node/ works.
+- Validator: 0 errors, 391 warnings (1307 files; no new warnings).
+
 ## 2026-12-16 20:38 (Asia/Shanghai) – batch 88, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (bryston-bi-200-mm, bi-200-mc, bp-19-mm, bp-19-mc; revel-concerta2-f35, concerta2-m16, concerta2-f36, m126be, performa-f226be, performa-f228be, performa-f328be, performa4-f346, performa4-f345, performa4-m146, performa4-m145); needs_review: 0. Measured: Erin F35/M126Be/F226Be, Sound & Vision + Audioholics + ASR M16, NRC M126Be, Stereophile + HFN F228Be, ASR spinorama F328Be sensitivity; Performa4 (new Apr 2026) rated only. Bryston queue done; Revel done; Tannoy continues at tannoy-legacy-arden (392 todo rows left).
