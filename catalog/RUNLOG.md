@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-18 00:38 (Asia/Shanghai) – batch 92, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (dan-clark-audio-aeon-2-open, aeon-2-closed, aeon-rt-open, aeon-rt-closed; lumin-d3, u2, u2-mini, t3x, s2, x2, p2, p1-mini, u2x, amp); needs_review: 1 (dan-clark-audio-msm-pro – sensitivity unpublished, no bench). Measured: HFN AEON 2 Open (dB/V), SoundStage! AEON RT Closed, HFN Lumin D3 + X2 (Lumin-hosted reprints); rest rated. DCA queue done; Lumin done; Exposure continues at exposure-2510-integrated (332 todo rows left).
+- For the checker / owner: DCA "~90 dB/mW" confirmed as a template on ≥6 model pages (benches 83–87.5) – AEON 2 Closed and RT Open store it as verify; AEON RT price $499.99 (RT page) vs $599.00 (lineup page); AEON 2 Closed vs ÆON 2 Noire possible duplicate. Lumin AMP gain 26 dB rated vs 29.8 dB implied by 1.16 V sens; X2 HFN S/N 94 dB looks low; P2/P1 Mini USB DoP128 vs "native DSD512" text; P1 Mini 6/3 V from Lumin's shared block; S2 BNC out in manual only. HDMI and network/clock ports not modelled (no schema type).
+- Checked: 13 (batch 91 Unison Reference Pre/mono, CD Uno, Phono One, Simply Phono, Max 1; DCA AEON 2 Noire, E3, EXPANSE, NOIRE X, STEALTH, NOIRE XO, AEON CORE): 10 checked, 3 needs_review (Unico CD Uno: measured values only in HFN lab report, not re-openable; E3: RAA 23.4 vs headphonecheck 27.75 Ω; NOIRE XO: 13 Ω/~90 vs 16 Ω/~94 dB/mW, no bench). Fixed: STEALTH sensitivity 90 → 87 dB/mW (model's own maker figure, DCA ~90 template). Batch 91 fully checked; batch 92 unchecked.
+- Owner decisions still open: rule for DCA "~90 dB/mW" template (checker suggests: prefer model-specific figure / lower value); E3 default bench; Phono One 40 V max out over validator limit; earlier ones (electrostatics/CORINA, SE tube power at 1 %, Stereophile B-weighted sensitivity, Bryston "1W/1m", power handling when peak < amp-range top, ESL power, TF-3, Bryston 2.0).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: danclarkaudio.com product pages (fetch provenance rule; Worldwide Stereo copies used), headamp.com, headphone.guru, hifinews.com lab pages, karma-av HFN reprint, soundapproach.com PDFs, luminmusic.com/lumin-x2.html (e1. mirror used).
+- Validator: 0 errors, 396 warnings (1343 files; no new warnings).
+
 ## 2026-12-17 16:38 (Asia/Shanghai) – batch 91, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 13 (unison-research-reference-pre, reference-mono, unico-cd-uno, phono-one, simply-phono, max-1; dan-clark-audio-aeon-2-noire, e3, expanse, noire-x, stealth, noire-xo, aeon-core); needs_review: 2 (unico-cd-due – no analogue output level/Zout, no bench; corina – electrostatic, no schema fit). Measured: Stereophile Reference mono, HFN CD Uno (reprint), RAA E3/EXPANSE/NOIRE X; rest rated. Unison queue done; Dan Clark Audio continues at dan-clark-audio-msm-pro (347 todo rows left).
