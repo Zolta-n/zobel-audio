@@ -22,19 +22,19 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "'8 Ω' per Tannoy product page https://www.tannoy.com/en/products/0303-AFA (PLATINUM B6-WH), Tannoy Platinum F6/B6 spec sheet https://r2.gear4music.com/media/87/876476/download_876476.pdf, and retailer https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp",
+      "source": "'8 Ω' per Tannoy product page https://www.tannoy.com/en/products/0303-AFA (PLATINUM B6-WH), Tannoy Platinum F6/B6 spec sheet https://r2.gear4music.com/media/87/876476/download_876476.pdf, and retailer https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp; QSG copy https://manualmachine.com/tannoy/b6bu/26978306-quick-start-guide: 'Impedance 8 Ω'.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Tannoy rates 86 dB (1 W @ 1 m) at 8 Ω nominal (https://www.tannoy.com/en/products/0303-AFA; https://r2.gear4music.com/media/87/876476/download_876476.pdf; retailer https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp (86 dB, no conditions stated)). Conversion per src/units.ts: at 8 Ω, 2.83 V = 1 W, so dB/2.83V = 86 + 10*log10(8/8) = 86 dB.",
+      "source": "Tannoy rates 86 dB (1 W @ 1 m) at 8 Ω nominal (https://www.tannoy.com/en/products/0303-AFA; https://r2.gear4music.com/media/87/876476/download_876476.pdf; retailer https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp (86 dB, no conditions stated)). Conversion per src/units.ts: at 8 Ω, 2.83 V = 1 W, so dB/2.83V = 86 + 10*log10(8/8) = 86 dB. Checked 2026-12-17: Tannoy F6/B6 QSG copy https://manualmachine.com/tannoy/b6bu/26978306-quick-start-guide: '86 dB (1 W @ 1 m)'.",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "Power handling (IEC) '40 W continuous, 160 W peak' per https://www.tannoy.com/en/products/0303-AFA and https://r2.gear4music.com/media/87/876476/download_876476.pdf; 40 W continuous also at https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp; recommended amplifier 20-80 W",
+      "source": "Power handling (IEC) '40 W continuous, 160 W peak' per https://www.tannoy.com/en/products/0303-AFA and https://r2.gear4music.com/media/87/876476/download_876476.pdf; 40 W continuous also at https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp; recommended amplifier 20-80 W Checked 2026-12-17: Tannoy F6/B6 QSG copy https://manualmachine.com/tannoy/b6bu/26978306-quick-start-guide: Power handling (IEC) '40 W continuous, 160 W peak', recommended amp '20 – 80 W'.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -50,7 +50,8 @@
   "sources": [
     "https://www.tannoy.com/en/products/0303-AFA",
     "https://r2.gear4music.com/media/87/876476/download_876476.pdf",
-    "https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp"
+    "https://www.audioemotion.co.uk/tannoy-platinum-b6-bookshelf-speakers-18473-p.asp",
+    "https://manualmachine.com/tannoy/b6bu/26978306-quick-start-guide"
   ],
-  "notes": "Platinum series (2019), 2-way standmount, 6.5\" woofer, passive crossover 2.5 kHz. Rated: 8 Ω nominal, 86 dB/1 W/1 m (= 86 dB/2.83 V at 8 Ω, derived), 40 W continuous / 160 W peak (IEC; peak not stored), recommended amp 20-80 W, FR 50 Hz-20 kHz (-6 dB) per spec sheet (Audio Emotion lists 100 Hz-20 kHz / range 60 Hz-20 kHz – inconsistent retailer copy). Same values for -BU/-BL/-WH finishes. minImpedanceOhm missing: no published minimum and no bench measurement found."
+  "notes": "Platinum series (2019), 2-way standmount, 6.5\" woofer, passive crossover 2.5 kHz. Rated: 8 Ω nominal, 86 dB/1 W/1 m (= 86 dB/2.83 V at 8 Ω, derived), 40 W continuous / 160 W peak (IEC; peak not stored), recommended amp 20-80 W, FR 50 Hz-20 kHz (-6 dB) per spec sheet (Audio Emotion lists 100 Hz-20 kHz / range 60 Hz-20 kHz – inconsistent retailer copy). Same values for -BU/-BL/-WH finishes. minImpedanceOhm missing: no published minimum and no bench measurement found. CHECKED 2026-12-17 (batch 91): all values re-confirmed against Tannoy spec sheet (gear4music), Tannoy QSG (manualmachine copy) and Audio Emotion (tannoy.com 0303-AFA not fetchable this run); no min impedance published, no bench found."
 }

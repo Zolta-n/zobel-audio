@@ -82,7 +82,7 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": 192,
+          "maxSampleRateKhz": 96,
           "maxBitDepth": null
         }
       }
@@ -202,10 +202,9 @@
       "status": "filled"
     },
     "inputs.6.maxSampleRateKhz": {
-      "source": "https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf: 'Tos-link Up to 192kHz'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf same",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-more-measurements: 'the optical input only accepted data sampled at rates up to 96kHz' – measured kept per RUNBOOK. Rated 'Tos-link Up to 192kHz' (https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "outputs.0.powerW": {
       "source": "https://stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-measurements: clipping into 8 Ω, both channels driven: 1% THD+N 4.7 W (6.72 dBW); 3% 26 W; 10% 38 W. Into 4 Ω only a 10% figure (41 W) – distortion 'rises above 1%' above 3 W, no 1% clipping figure, so 4 Ω not stored. Rated '40W on 6Ω' at 5% THD (https://www.hifidiprinzio.it/files/2025/05/202505061120111.pdf; https://www.stereophile.com/content/unison-research-s6-black-edition-integrated-amplifier-specifications) – different THD criterion; measured 1% kept per RUNBOOK",
@@ -265,5 +264,5 @@
     "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Unison%20Research/Produktinformationen/S6-Black-Edition-presentazione1.5_engMH.pdf",
     "https://www.auditorium.de/en/hi-fi/components/amplifiers/integrated-amplifiers/unison-research-s6-black-edition-tube-integrated-amplifier"
   ],
-  "notes": "Parallel single-ended class A, ultralinear (20% tap): 6× KT77 (3 per channel) + 2× ECC83, single output transformer optimised for 6 Ω (Stereophile); built-in 'DAC3' module (ES9018K2M, Stereophile review). Ports: inputs.0–3 four RCA line inputs, inputs.4 USB (PCM 384 kHz, DSD256 native, DoP128), inputs.5 S/PDIF coax 192 kHz, inputs.6 Toslink 192 kHz; outputs.0 speaker (two pairs of binding posts per Stereophile sidebar – not documented as separate taps, modelled as one 6 Ω output), outputs.1 unfiltered RCA sub out. No XLR, no headphone jack, no phono. MEASURED (Stereophile, AP SYS2722): gain 35 dB/8 Ω, line Zin 39 kΩ (36 kΩ @20 kHz), Zout 0.8 Ω (0.6 @20 kHz), sub-out Zout 95 Ω, clipping 8 Ω 4.7 W @1% / 26 W @3% / 38 W @10%, 4 Ω 41 W @10%, A-wtd S/N 68.5/63.2 dB re 2.83 V, polarity inverting. RATED: 40 W/6 Ω @5% THD, 0.5% THD+N @1 W, 15 Hz–30 kHz −1 dB, Zin 47 kΩ (manual) vs 50 kΩ (Stereophile sidebar). CONFLICTS/FOR CHECKER: powerW holds only the measured 1% figure (4.7 W/8 Ω) – a typical soft-clipping SE amp; rated 40 W/6 Ω is at 5% THD and the 3%/10% figures are 26/38 W, so the engine will be conservative. Input sensitivity derived from measured 35 dB gain and rated 40 W/6 Ω (0.28 V). Coax/optical bit depth and sub-out max level not published; ratedMinImpedanceOhm null (maker rates 6 Ω only, no load range given). Stereophile specs sidebar was fetchable only via the www. URL."
+  "notes": "Parallel single-ended class A, ultralinear (20% tap): 6× KT77 (3 per channel) + 2× ECC83, single output transformer optimised for 6 Ω (Stereophile); built-in 'DAC3' module (ES9018K2M, Stereophile review). Ports: inputs.0–3 four RCA line inputs, inputs.4 USB (PCM 384 kHz, DSD256 native, DoP128), inputs.5 S/PDIF coax 192 kHz, inputs.6 Toslink (rated 192 kHz, Stereophile measured max 96 kHz – 96 stored); outputs.0 speaker (two pairs of binding posts per Stereophile sidebar – not documented as separate taps, modelled as one 6 Ω output), outputs.1 unfiltered RCA sub out. No XLR, no headphone jack, no phono. MEASURED (Stereophile, AP SYS2722): gain 35 dB/8 Ω, line Zin 39 kΩ (36 kΩ @20 kHz), Zout 0.8 Ω (0.6 @20 kHz), sub-out Zout 95 Ω, clipping 8 Ω 4.7 W @1% / 26 W @3% / 38 W @10%, 4 Ω 41 W @10%, A-wtd S/N 68.5/63.2 dB re 2.83 V, polarity inverting. RATED: 40 W/6 Ω @5% THD, 0.5% THD+N @1 W, 15 Hz–30 kHz −1 dB, Zin 47 kΩ (manual) vs 50 kΩ (Stereophile sidebar). CONFLICTS/FOR CHECKER: powerW holds only the measured 1% figure (4.7 W/8 Ω) – a typical soft-clipping SE amp; rated 40 W/6 Ω is at 5% THD and the 3%/10% figures are 26/38 W, so the engine will be conservative. Input sensitivity derived from measured 35 dB gain and rated 40 W/6 Ω (0.28 V). Coax/optical bit depth and sub-out max level not published; ratedMinImpedanceOhm null (maker rates 6 Ω only, no load range given). Stereophile specs sidebar was fetchable only via the www. URL. CHECK (batch 91): optical maxSampleRateKhz corrected 192 → 96 (Stereophile 'More Measurements': optical only accepted up to 96 kHz; maker says 192 kHz). Coax kept at rated 192 kHz (Stereophile Fig. 12 shows 192 kHz digital-input response, not attributed to an input). All other values re-confirmed against Stereophile measurements/specs and the hifidiprinzio manual."
 }

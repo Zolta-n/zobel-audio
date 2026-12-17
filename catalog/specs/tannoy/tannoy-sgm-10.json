@@ -22,19 +22,19 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "'8 Ω' per Tannoy spec table copied at https://www.ecoustics.com/products/tannoy-sgm/ and dealer https://www.therevolverclub.com/products/tannoy-sgm-10; also https://www.audioholics.com/tower-speaker-reviews/tannoy-super-gold and https://hifiplus.com/articles/tannoy-super-gold-monitor-sgm10/ ('8 ohms')",
+      "source": "'8 Ω' per Tannoy spec table copied at https://www.ecoustics.com/products/tannoy-sgm/ and dealer https://www.therevolverclub.com/products/tannoy-sgm-10; also https://www.audioholics.com/tower-speaker-reviews/tannoy-super-gold and https://hifiplus.com/articles/tannoy-super-gold-monitor-sgm10/ ('8 ohms') QSG https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Tannoy/Anleitung/Tannoy-SGM-Serie-Anleitung-Alle-Sprachen.pdf impedance row reads '8 Ω' (merged cells across models).",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "Tannoy rates 89 dB (1 W @ 1 m) at 8 Ω nominal (https://www.ecoustics.com/products/tannoy-sgm/; https://www.therevolverclub.com/products/tannoy-sgm-10; https://www.audioholics.com/tower-speaker-reviews/tannoy-super-gold; Hi-Fi+ spec box '89dB/W/m' https://hifiplus.com/articles/tannoy-super-gold-monitor-sgm10/). Conversion per src/units.ts: at 8 Ω, 2.83 V = 1 W, so dB/2.83V = 89 + 10*log10(8/8) = 89 dB.",
+      "source": "Tannoy rates 89 dB (1 W @ 1 m) at 8 Ω nominal (https://www.ecoustics.com/products/tannoy-sgm/; https://www.therevolverclub.com/products/tannoy-sgm-10; https://www.audioholics.com/tower-speaker-reviews/tannoy-super-gold; Hi-Fi+ spec box '89dB/W/m' https://hifiplus.com/articles/tannoy-super-gold-monitor-sgm10/). Conversion per src/units.ts: at 8 Ω, 2.83 V = 1 W, so dB/2.83V = 89 + 10*log10(8/8) = 89 dB. Checked 2026-12-17 against official Tannoy SGM Series QSG (spec table p.91) https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Tannoy/Anleitung/Tannoy-SGM-Serie-Anleitung-Alle-Sprachen.pdf: '89 dB (1 W @ 1 m)'.",
       "confidence": "derived",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "Power handling (IEC) '100 W continuous, 400 W peak' per https://www.ecoustics.com/products/tannoy-sgm/ and https://www.therevolverclub.com/products/tannoy-sgm-10; recommended amplifier 20-200 W",
+      "source": "Power handling (IEC) '100 W continuous, 400 W peak' per https://www.ecoustics.com/products/tannoy-sgm/ and https://www.therevolverclub.com/products/tannoy-sgm-10; recommended amplifier 20-200 W Checked 2026-12-17 against official Tannoy SGM Series QSG https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Tannoy/Anleitung/Tannoy-SGM-Serie-Anleitung-Alle-Sprachen.pdf: Power handling (IEC) '100 W continuous, 400 W peak', recommended amp '20 - 200 W'.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -48,11 +48,12 @@
     }
   ],
   "sources": [
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Tannoy/Anleitung/Tannoy-SGM-Serie-Anleitung-Alle-Sprachen.pdf",
     "https://www.ecoustics.com/products/tannoy-sgm/",
     "https://www.therevolverclub.com/products/tannoy-sgm-10",
     "https://www.audioholics.com/tower-speaker-reviews/tannoy-super-gold",
     "https://hifiplus.com/articles/tannoy-super-gold-monitor-sgm10/",
     "https://www.tannoy.com/en/products/0303-aet"
   ],
-  "notes": "Super Gold Monitor (2023), 2-way standmount, 10\" Dual Concentric, bi-wired passive crossover 1.2 kHz. Rated: 8 Ω nominal, 89 dB/1 W/1 m (= 89 dB/2.83 V at 8 Ω, derived), 100 W continuous / 400 W peak (IEC; peak not stored), recommended amp 20-200 W, FR 40 Hz-30 kHz ±6 dB. tannoy.com product page (0303-AET) has no electrical spec table, only the QSG download. minImpedanceOhm missing: Tannoy publishes no minimum and no bench measurement (Stereophile/HFN/SoundStage/ASR/Erin/Audioholics – Audioholics is a preview only) was found. FOR THE CHECKER: Official Tannoy SGM Series quick start guide (linked from https://www.tannoy.com/en/products/0303-aet, hosted on cdn-media.empowertribe.com) could not be opened (host blocked) – checker should confirm against it. Sensitivity is a 1 W rating at nominal 8 Ω, so if real impedance is lower the 2.83 V figure could be slightly higher."
+  "notes": "Super Gold Monitor (2023), 2-way standmount, 10\" Dual Concentric, bi-wired passive crossover 1.2 kHz. Rated: 8 Ω nominal, 89 dB/1 W/1 m (= 89 dB/2.83 V at 8 Ω, derived), 100 W continuous / 400 W peak (IEC; peak not stored), recommended amp 20-200 W, FR 40 Hz-30 kHz ±6 dB. tannoy.com product page (0303-AET) has no electrical spec table, only the QSG download. minImpedanceOhm missing: Tannoy publishes no minimum and no bench measurement (Stereophile/HFN/SoundStage/ASR/Erin/Audioholics – Audioholics is a preview only) was found. FOR THE CHECKER: Official Tannoy SGM Series quick start guide (linked from https://www.tannoy.com/en/products/0303-aet, hosted on cdn-media.empowertribe.com) could not be opened (host blocked) – checker should confirm against it. Sensitivity is a 1 W rating at nominal 8 Ω, so if real impedance is lower the 2.83 V figure could be slightly higher. CHECKED 2026-12-17 (batch 91): all values confirmed against official Tannoy SGM QSG (copy at projekt-akustik.de; cdn-media.empowertribe.com still blocked); QSG has no min impedance."
 }
