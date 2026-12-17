@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-17 16:38 (Asia/Shanghai) – batch 91, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 13 (unison-research-reference-pre, reference-mono, unico-cd-uno, phono-one, simply-phono, max-1; dan-clark-audio-aeon-2-noire, e3, expanse, noire-x, stealth, noire-xo, aeon-core); needs_review: 2 (unico-cd-due – no analogue output level/Zout, no bench; corina – electrostatic, no schema fit). Measured: Stereophile Reference mono, HFN CD Uno (reprint), RAA E3/EXPANSE/NOIRE X; rest rated. Unison queue done; Dan Clark Audio continues at dan-clark-audio-msm-pro (347 todo rows left).
+- For the checker / owner: DCA's current pages show "~90 dB/mW" for NOIRE X, NOIRE XO and STEALTH (RAA measured NOIRE X 87.5) – likely a shared placeholder, STEALTH launch copy 86–87, NOIRE XO retailers 16 Ω/94 dB (verify); E3 benches disagree (RAA 23.4 Ω vs headphonecheck 27.75 Ω). Reference mono gain only 16.2 dB (3.2 V sens WARN genuine), rated 70/75/80 W; Phono One max out 40 V left null (over validator limit); Phono One V2 on sale – lineup name check; Reference Pre phono R/C and max out unpublished.
+- Checked: 14 (batch 89 Tannoy Stirling III LZ SE, SGM 10/12/15, Platinum F6/B6; batch 90 Unico 150, Primo, S6 BE, Triode 25 BE, Nuovo, Due, Pre v2, DM v2): 13 checked, 1 needs_review (Triode 25 BE: 38 W/4 Ω and 235 mV only in blocked HFN reprint). Fixed: S6 BE optical max rate 192→96 kHz (Stereophile measured); Unico Pre v2 17 V field_meta corrected (analogue stage, not DAC). SGM 12 125 W confirmed by official QSG. Batches 89 and 90 fully checked; batch 91 unchecked.
+- Owner decisions still open: electrostatic headphones + energizers (CORINA); SE tube power at 1 % vs rated (S6 BE); Stereophile B-weighted sensitivity; Bryston "1W/1m", power handling when peak < amp-range top, ESL power, TF-3, Bryston 2.0.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Blocked: soundapproach.com PDFs (403), unisonresearch.com downloads, hifinews.com lab pages (node/ pages partly worked), cdn-media.empowertribe.com Tannoy PDFs, danclarkaudio.com/corina.html.
+- Validator: 0 errors, 396 warnings (1328 files; new 2: Reference mono gain 16.2 dB / sens 3.18 V – measured).
+
 ## 2026-12-17 12:38 (Asia/Shanghai) – batch 90, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 8 (unison-research-unico-150, unico-primo, s6-black-edition, triode-25-black-edition, unico-nuovo, unico-due, unico-pre-v2, unico-dm-v2); needs_review: 7 (simply-italy, simply-italy-black-edition, preludio, sinfonia-anniversary, performance-anniversary, simply-845, absolute-845-se – maker publishes only power/Zin/feedback, no gain, sensitivity or Zout, no bench). Measured: Stereophile Unico Primo + S6 BE, HFN Triode 25 BE, Unico Due, Unico Pre v2, Unico DM v2; rest rated. Unison continues at unison-research-reference-pre (362 todo rows left).
