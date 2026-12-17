@@ -85,7 +85,7 @@
       "status": "filled"
     },
     "inputs.0.dsdMaxRateMhz": {
-      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'DSD to DSD128' → 5.6 MHz stored. CONFLICT: https://www.hifipig.com/?p=46716 '11,2896MHz DSD' (DSD256) and https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk same; manual https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni 'DSD256 Ready' – lower value kept, verify",
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'DSD to DSD128' → 5.6 MHz stored. CONFLICT: https://www.hifipig.com/?p=46716 '11,2896MHz DSD' (DSD256) and https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk same; manual https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni 'DSD256 Ready' – lower value kept, verify; hifi-regler.de German data sheet https://hifi-regler.de/fm/products/unison_research/downloads/unico_cd_uno_datenblatt.pdf lists 'DSD64, DSD128, DSD256' (no 'Ready'); 2015 brochure https://www.avcomfort.ru/uploads/instructions/audio/109933/Uni.pdf 'DSD256 Ready'",
       "confidence": "rated",
       "status": "verify"
     },
@@ -132,7 +132,7 @@
       "status": "verify"
     },
     "dac.dynamicRangeDb": {
-      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'A-wtd S/N ratio (op-amp/tube) 110.8dB / 100.4dB' (CD; USB op-amp 108.5 dB) – op-amp value stored. Rated DAC SNR 125 dB (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni; https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno)",
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'A-wtd S/N ratio (op-amp/tube) 110.8dB / 100.4dB' (CD; USB op-amp 108.5 dB) – op-amp value stored. Rated DAC SNR 125 dB (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni; https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno); German data sheet https://hifi-regler.de/fm/products/unison_research/downloads/unico_cd_uno_datenblatt.pdf rates 128 dB A-wtd (rated figures only, not used)",
       "confidence": "measured",
       "status": "filled"
     },
@@ -160,7 +160,9 @@
     "https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni",
     "https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk",
     "https://www.hifipig.com/?p=46716",
-    "https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno"
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno",
+    "https://hifi-regler.de/fm/products/unison_research/downloads/unico_cd_uno_datenblatt.pdf",
+    "https://www.avcomfort.ru/uploads/instructions/audio/109933/Uni.pdf"
   ],
-  "notes": "CD player/USB DAC: ES9018K2M + NE5532AD I/V, XMOS USB; output switchable by remote between a 12AU7/ECC82 Class A tube stage and an op-amp path, both into a discrete Class A buffer; 3 digital filters. Ports (HFN, stereonet, hifipig, manual spec page): inputs.0 USB-B, inputs.1 Toslink; Bluetooth receiver (44.1/48 kHz, 16 bit) not modelled; outputs.0 RCA (no XLR), outputs.1 S/PDIF coax out. Manual p.3 text mentions coax and AES/EBU INPUTS (apparently copied from the CD Due manual) – contradicted by its own spec page, HFN and hifipig; not modelled. MEASURED (Hi-Fi News lab, Oct 2025 reprint): 2.6 V op-amp / 2.7 V tube, Zout <1 Ω, A-wtd S/N 110.8 dB op-amp / 100.4 dB tube (USB 108.5), THD 0.0009%/0.0038% at 0/−30 dBFS (op-amp), tube mode ~0.32–0.36% at 0 dBFS, FR 0 to −0.85 dB 20 Hz–20 kHz, −8.2 dB at 90 kHz (USB, filter 1), jitter 116 ps CD / 145 ps USB, 13 W. RATED (manual): DAC SNR 125 dB, THD+N 0.0003%, USB 384 kHz, DSD256 'Ready' (HFN says DSD128 – 5.6 MHz kept, verify). Digital-out rate not published."
+  "notes": "CD player/USB DAC: ES9018K2M + NE5532AD I/V, XMOS USB; output switchable by remote between a 12AU7/ECC82 Class A tube stage and an op-amp path, both into a discrete Class A buffer; 3 digital filters. Ports (HFN, stereonet, hifipig, manual spec page): inputs.0 USB-B, inputs.1 Toslink; Bluetooth receiver (44.1/48 kHz, 16 bit) not modelled; outputs.0 RCA (no XLR), outputs.1 S/PDIF coax out. Manual p.3 text mentions coax and AES/EBU INPUTS (apparently copied from the CD Due manual) – contradicted by its own spec page, HFN and hifipig; not modelled. MEASURED (Hi-Fi News lab, Oct 2025 reprint): 2.6 V op-amp / 2.7 V tube, Zout <1 Ω, A-wtd S/N 110.8 dB op-amp / 100.4 dB tube (USB 108.5), THD 0.0009%/0.0038% at 0/−30 dBFS (op-amp), tube mode ~0.32–0.36% at 0 dBFS, FR 0 to −0.85 dB 20 Hz–20 kHz, −8.2 dB at 90 kHz (USB, filter 1), jitter 116 ps CD / 145 ps USB, 13 W. RATED (manual): DAC SNR 125 dB, THD+N 0.0003%, USB 384 kHz, DSD256 'Ready' (HFN says DSD128 – 5.6 MHz kept, verify). Digital-out rate not published. CHECK 2026-12-18 (batch 92): rated data re-confirmed from Unison data sheet/brochure copies (hifi-regler.de, avcomfort.ru) and hifipig – USB 384 kHz/32-bit, Toslink 96 kHz/24-bit, S/PDIF out 0.5 Vpp/75 Ω, ES9018K2M, THD+N 0.0003%, SNR 125 dB (brochure) / 128 dB (German sheet); single RCA analogue out confirmed. NOT RE-VERIFIED: all measured values (2.6 V, <1 Ω, 110.8 dB, 0.0009%, 145 ps) rest on the HFN Oct 2025 lab report – karma-av.co.uk reprint and hifinews.com pages both unreachable this run. DSD rate still conflicting (HFN DSD128 vs maker DSD64/128/256). No values changed."
 }

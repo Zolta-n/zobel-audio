@@ -13,7 +13,7 @@
           "kind": "headphone_load",
           "nominalImpedanceOhm": 23,
           "sensitivity": {
-            "value": 90,
+            "value": 87,
             "unit": "dB/mW"
           }
         }
@@ -29,9 +29,10 @@
       "corroborated": true
     },
     "inputs.0.sensitivity": {
-      "source": "https://danclarkaudio.com/dcastealth-2.html (current DCA page: '~90 dB/mW'). Launch-era copies of the maker spec say lower: https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/ ('87 dB/mW'), https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review ('Approximately 86 - 87 dB/mW'), https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones ('86–87dB/mW'), https://techpowerup.com/review/dan-clark-audio-stealth-headphones ('~86-87 dB/mW') – see notes",
+      "source": "CHANGED 90 → 87 in check batch 92. https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/ (maker spec list: '87 dB/mW'); https://www.moon-audio.com/products/dan-clark-stealth-headphones ('Sensitivity: 87dB/mw at 1kHz'); https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review ('Approximately 86 - 87 dB/mW'); https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones ('86–87dB/mW'); https://techpowerup.com/review/dan-clark-audio-stealth-headphones ('~86-87 dB/mW'). Current DCA page / Worldwide Stereo copy 'Approximately 90 dB/mW' (https://www.worldwidestereo.com/products/dan-clark-stealth-closed-back-headphones-with-1-4-vivo-cable-2m) is DCA's line-wide template figure – not used",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [],
@@ -41,7 +42,9 @@
     "https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/",
     "https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review",
     "https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones",
-    "https://techpowerup.com/review/dan-clark-audio-stealth-headphones"
+    "https://techpowerup.com/review/dan-clark-audio-stealth-headphones",
+    "https://www.moon-audio.com/products/dan-clark-stealth-headphones",
+    "https://www.worldwidestereo.com/products/dan-clark-stealth-closed-back-headphones-with-1-4-vivo-cable-2m"
   ],
-  "notes": "Closed-back planar flagship (2021) with AMTS acoustic metamaterial. Rated 23 Ω, 415 g (DCA, both product pages). Sensitivity conflict among rated sources: current DCA page '~90 dB/mW' (stored, manufacturer first per runbook) vs '86-87 dB/mW' / '87 dB/mW' in launch-era maker copy (Home Theater HiFi spec list, headphones.com, Stereophile, TechPowerUp); the older DCA page (dcastealth.html) lists no sensitivity. DCA's current pages show the same '~90 dB/mW' on NOIRE X, NOIRE XO and STEALTH; on NOIRE X RAA measured 87.5 dB/mW, so the current figure may be a rounded/template value – status 'verify'. If the checker prefers the conservative launch figure, use 87 dB/mW (HTHiFi). No bench impedance/sensitivity found: RAA lists no Stealth report (checked index Dec 2026), not on ASR/Rtings; Head-Fi measurement thread blocked by bot check. Stock DCA cable (cup plugs, DUMMER 1/4\" to 3.5 mm or other termination) modelled as unbalanced TRS like other headphone records."
+  "notes": "Closed-back planar flagship (2021) with AMTS acoustic metamaterial. Rated 23 Ω, 415 g (DCA, both product pages). Sensitivity conflict among rated sources: current DCA page '~90 dB/mW' (stored, manufacturer first per runbook) vs '86-87 dB/mW' / '87 dB/mW' in launch-era maker copy (Home Theater HiFi spec list, headphones.com, Stereophile, TechPowerUp); the older DCA page (dcastealth.html) lists no sensitivity. DCA's current pages show the same '~90 dB/mW' on NOIRE X, NOIRE XO and STEALTH; on NOIRE X RAA measured 87.5 dB/mW, so the current figure may be a rounded/template value – status 'verify'. If the checker prefers the conservative launch figure, use 87 dB/mW (HTHiFi). No bench impedance/sensitivity found: RAA lists no Stealth report (checked index Dec 2026), not on ASR/Rtings; Head-Fi measurement thread blocked by bot check. Stock DCA cable (cup plugs, DUMMER 1/4\" to 3.5 mm or other termination) modelled as unbalanced TRS like other headphone records. CHECK (batch 92, 2026-12-18): sensitivity FIXED 90 → 87 dB/mW (rated, model-specific maker figure: HTHiFi '87 dB/mW', Moon Audio '87dB/mw at 1kHz', headphones.com/Stereophile/TechPowerUp '86–87'); all quotes re-opened, unit dB/mW confirmed. 23 Ω re-confirmed (HTHiFi, headphones.com, Stereophile, Worldwide Stereo; TechPowerUp ~22 Ω). The '~90' on the current DCA page was dropped because it is shared across six models and overstates every RAA-measured one by 2.5–7 dB. Still no bench. DCA pages refused by fetch. DCA's '~90 dB/mW' appears on AEON 2 Noire, E3, EXPANSE, NOIRE X, NOIRE XO and STEALTH (DCA pages / Worldwide Stereo dealer copy) while RAA measured 83.0 (EXPANSE), 85.0 (E3), 87.5 (NOIRE X) dB/mW – treated as a line-wide template figure, not a per-model rating."
 }
