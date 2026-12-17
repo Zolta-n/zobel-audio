@@ -1,0 +1,349 @@
+{
+  "id": "exposure-xm5",
+  "name": "XM5",
+  "category": "integrated",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 42.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14700,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": 0.45
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 70
+            },
+            {
+              "ohm": 4,
+              "watts": 106
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.09,
+          "gainDb": 36,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 430,
+          "maxOutputVrms": null,
+          "gainDb": 12.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '1 MM phono (RCA)'; https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'AUX/PH input MM'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: phono input impedance '47k ohms at low and middle frequencies, dropping slightly to 39k ohms at 20kHz'; rated '2.5mV @1KHz, 47Kohms' (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf; https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Брошюра.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived from measured: https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements phono gain '54.9dB from the preamplifier outputs' minus line gain '12.06dB from the preamplifier outputs' = 42.8 dB phono-stage gain relative to line. Rated cross-check: MM 2.5 mV vs AUX2 line 350 mV for same output (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf) → 20·log10(350/2.5) = 42.9 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: line inputs '14.7k ohms at low and middle frequencies, dropping slightly to 12.4k ohms at 20kHz'; rated AUX2 '>14Kohms' (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications '14k ohms (line-level, adjustable)')",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'AUX2 input line 350mV @1KHz >14Kohms'; https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Брошюра.pdf same. Consistent with measured 36 dB gain (https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements): rated 60 W/8 Ω = 21.9 V / 63.1 = 0.347 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'AV input fixed level 450mV @1KHz >12Kohms'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '12k ohms (line-level, fixed)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'AV input fixed level 450mV @1KHz' (fixed gain, volume control bypassed); https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Брошюра.pdf same. Reference output not stated explicitly – assumed rated output by analogy with the AUX2 line (350 mV = rated output)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'USB input: Linear PCM 44.1-192KHz @16-24 bits; DSD x64 (DoP); Asynchronous transfer from host'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '16–24 bits, 44.1–192kHz plus DSD64 (DoP) (USB)'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: USB 16/24-bit up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'USB input: Linear PCM 44.1-192KHz @16-24 bits; DSD x64 (DoP); Asynchronous transfer from host'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '16–24 bits, 44.1–192kHz plus DSD64 (DoP) (USB)'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: USB 16/24-bit up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'USB input: Linear PCM 44.1-192KHz @16-24 bits; DSD x64 (DoP); Asynchronous transfer from host'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '16–24 bits, 44.1–192kHz plus DSD64 (DoP) (USB)'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: USB 16/24-bit up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'USB input: Linear PCM 44.1-192KHz @16-24 bits; DSD x64 (DoP); Asynchronous transfer from host'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '16–24 bits, 44.1–192kHz plus DSD64 (DoP) (USB)'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: USB 16/24-bit up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.usbMode": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'USB input: Linear PCM 44.1-192KHz @16-24 bits; DSD x64 (DoP); Asynchronous transfer from host'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '16–24 bits, 44.1–192kHz plus DSD64 (DoP) (USB)'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: USB 16/24-bit up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: 'SPDIF inputs, BNC coax and optical: 32-192KHz @16-24 bits' (D1, D3 BNC coax); https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications: '4 S/PDIF (2 BNC, 2 TosLink)', '16–24 bits, 32–192kHz'; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: coaxial S/PDIF locked up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: SPDIF inputs (D2, D4 optical) linear PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: optical S/PDIF 'locks up to 96kHz' (measured); rated '32-192KHz @16-24 bits' for BNC coax and optical (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf) – measured 96 kHz kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: '32-192KHz @16-24 bits'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "TosLink optical input (D2/D4, per manual https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: SPDIF inputs (D2, D4 optical) linear PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: optical S/PDIF 'locks up to 96kHz' (measured); rated '32-192KHz @16-24 bits' for BNC coax and optical (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf) – measured 96 kHz kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: '32-192KHz @16-24 bits'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "TosLink optical input (D2/D4, per manual https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: clipping (1% THD+N) both channels driven '70Wpc into 8 ohms', '106W' into 4 ohms; https://hifinews.com/content/exposure-xm-cdxm5-cd-playeramplifier-lab-report: continuous '75W / 115W' (8/4 Ω, <1% THD), dynamic 98/174/160/86 W into 8/4/2/1 Ω. Rated '60 Watts per channel into 8 ohms' (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications) – lower measured (Stereophile) values kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Maker gives no minimum load (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: best results 'with speakers rated at 8 ohms'). Measured continuous into 4 Ω by https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements (106 W) and https://hifinews.com/content/exposure-xm-cdxm5-cd-playeramplifier-lab-report (115 W); HFN dynamic 160 W/2 Ω, 86 W/1 Ω, but Stereophile skipped 2 Ω because it 'was concerned the amplifier would overheat' – 4 Ω stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: speaker output impedance '0.09 ohm at 20Hz and 1kHz, rising to 0.55 ohm at 20kHz'. https://hifinews.com/content/exposure-xm-cdxm5-cd-playeramplifier-lab-report measured '0.011–0.021ohm' (20Hz–20kHz) – conflict; higher Stereophile 1 kHz value kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: line input, volume max, 'measured 36dB from the speaker terminals'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf: AUX2 line '350mV @1KHz' for rated output; consistent with 36 dB measured gain (https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements): sqrt(60×8) = 21.9 V / 63.1 = 0.347 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: preamp outputs '68 ohms at 1kHz and 20kHz, but this rose to 430 ohms at the bottom of the audioband' – worst-case (20 Hz) value stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements: '12.06dB from the preamplifier outputs'; rated 'Pre-amp output: Gain +12dB' (https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf; https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-measurements",
+    "https://stereophile.com/content/exposure-electronics-xm5-integrated-amplifier-specifications",
+    "https://hifinews.com/content/exposure-xm-cdxm5-cd-playeramplifier-lab-report",
+    "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Руководство пользователя (En).pdf",
+    "https://avcomfort.ru/uploads/instructions/audio/112414/Exposure XM5 Integrated Amplifier – Брошюра.pdf"
+  ],
+  "notes": "Compact XM-series class-AB integrated with built-in DAC and MM phono. Ports: inputs.0 RCA MM phono (AUX/PH), inputs.1 RCA line AUX2 (volume-controlled), inputs.2 RCA AV fixed-gain input (volume bypassed), inputs.3 USB (async, PCM 192/24 + DSD64 DoP), inputs.4–5 BNC coax S/PDIF (D1/D3), inputs.6–7 TosLink (D2/D4); outputs.0 speaker terminals, outputs.1 RCA pre-out. No headphone output, no XLR, no MC. MEASURED (Stereophile; Hi-Fi News lab report with XM CD): Stereophile 70 W/8 Ω, 106 W/4 Ω (1% THD+N, 2 Ω not tested – overheating concern), gain 36 dB speaker / 12.06 dB pre-out, phono 54.9 dB at pre-out (≈42.8 dB stage), line Zin 14.7 kΩ (12.4 kΩ @20 kHz), phono 47 kΩ (39 kΩ @20 kHz), Zout 0.09 Ω (0.55 Ω @20 kHz), pre-out Zout 68 Ω (430 Ω at 20 Hz), phono overload margin 12 dB @1 kHz (9.7 dB @20 kHz), optical locks only to 96 kHz; HFN 75 W/115 W (8/4 Ω), dynamic 98/174/160/86 W (8/4/2/1 Ω), Zout 0.011–0.021 Ω, S/N 86.9 dB (0 dBW). RATED (manual/brochure via avcomfort.ru, Stereophile spec sidebar): 60 W/8 Ω, THD <0.01%, pre gain +12 dB, AUX2 350 mV/>14 kΩ, AV 450 mV/>12 kΩ, MM 2.5 mV/47 kΩ, S/PDIF 32–192 kHz/24-bit, USB 44.1–192 kHz + DSD64. CONFLICTS: speaker Zout Stereophile 0.09 Ω vs HFN 0.011–0.021 Ω (Stereophile kept); power Stereophile 70/106 W vs HFN 75/115 W (lower kept); optical 96 kHz measured vs 192 kHz rated (measured kept). NOT PUBLISHED: pre-out max output, phono input capacitance, DAC chipset/dac section, 4/2 Ω rating."
+}

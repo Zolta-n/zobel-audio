@@ -1,0 +1,260 @@
+{
+  "id": "exposure-2510-integrated",
+  "name": "2510 Integrated",
+  "category": "integrated",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": null,
+          "gainDb": 42.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 0.85
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 75
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": null,
+          "gainDb": 36.9,
+          "inputSensitivityVrms": 0.35
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'AUX 1 Phono Input MM' '2.5mV @ 1KHz, 47K Ohms, S/N >72dB'; https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same (Exposure datasheet); https://www.hifiverse.io/components/amplifiers/integrated/2510-int 'MM ... 47 kohms'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '2.5 mV @ 1 kHz, 47 kΩ, S/N >72 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: phono sensitivity 2.5 mV and line sensitivity 350 mV for full output (both rated, https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359) → MM stage gain to line level = 20·log10(0.350/0.0025) = 42.9 dB",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz, >14K Ohms, S/N >100dB' (lower bound stored; TUNER input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz, >14 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz' (TUNER input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; https://www.hifiverse.io/components/amplifiers/integrated/2510-int '350 mV at 1 kHz'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz, >14K Ohms, S/N >100dB' (lower bound stored; CD input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz, >14 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz' (CD input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; https://www.hifiverse.io/components/amplifiers/integrated/2510-int '350 mV at 1 kHz'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz, >14K Ohms, S/N >100dB' (lower bound stored; AUX 2 input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz, >14 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz' (AUX 2 input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; https://www.hifiverse.io/components/amplifiers/integrated/2510-int '350 mV at 1 kHz'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz, >14K Ohms, S/N >100dB' (lower bound stored; TAPE PLAY input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz, >14 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Line inputs (except AV)' '350mV @ 1KHz' (TAPE PLAY input); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; https://www.hifiverse.io/components/amplifiers/integrated/2510-int '350 mV at 1 kHz'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE inputs '350 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'AV input' '850mV @ 1KHz, 10K Ohms, S/N >100dB'; https://www.hifiverse.io/components/amplifiers/integrated/2510-int 'AV input: fixed-level, 850 mV into 10 kohms'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: AV input '850 mV @ 1 kHz, 10 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'AV input' '850mV @ 1KHz' – fixed-gain AV bypass input (volume control inactive per https://hifi-regler.de/fm/products/exposure/downloads/2510_integrierter_verstaerker_bedienungsanleitung.pdf); https://www.hifiverse.io/components/amplifiers/integrated/2510-int same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: AV input '850 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: '75 Watts per channel into 8 Ohms'; https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf '75W per channel into 8 Ohms'; https://www.hifiverse.io/components/amplifiers/integrated/2510-int 75 W/8 Ω, 4 Ω 'N/A'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '75 W per channel into 8 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 75 W/8 Ω → √(75·8) = 24.49 Vrms; rated line sensitivity 350 mV (https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359) → 20·log10(24.49/0.35) = 36.9 dB",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: line inputs '350mV @ 1KHz' (for rated output); https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: LINE '350 mV @ 1 kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'Pre-amp output' '+12dB ref LINE input'; https://www.hifiverse.io/components/amplifiers/integrated/2510-int 'gain is +12 dB referred to the line input'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '+12 dB (ref. LINE input)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.cartridgeType": {
+      "source": "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359: 'AUX 1 Phono Input MM', 'MM phono stage fitted as standard'; https://hifi-regler.de/fm/products/exposure/downloads/2510_integrierter_verstaerker_bedienungsanleitung.pdf 'standardmäßig mit einer MM-Phonostufe'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: 'built-in MM phono stage'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf",
+    "https://www.hifitest.de/test/ausstattungsliste/vollverstaerker/exposure-2510-66359",
+    "https://hifi-regler.de/fm/products/exposure/downloads/exposure_2510-integrated.pdf",
+    "https://www.hifiverse.io/components/amplifiers/integrated/2510-int",
+    "https://hifi-regler.de/fm/products/exposure/downloads/2510_integrierter_verstaerker_bedienungsanleitung.pdf"
+  ],
+  "notes": "Class-AB integrated (successor to 2010S2). Ports (2510 manual, hifi-regler copy): inputs.0 PHONO/AUX 1 RCA – MM phono stage fitted as standard ('standardmäßig mit einer MM-Phonostufe'); inputs.1–4 RCA line TUNER, CD, AUX 2, TAPE PLAY; inputs.5 RCA AV (fixed gain, volume inactive); outputs.0 speaker terminals, outputs.1 RCA PRE OUT (variable, +12 dB re line input), outputs.2 RCA TAPE REC (fixed). No headphone socket, no DAC, no balanced I/O. All values RATED from the Exposure datasheet (hifitest.de spec table, hifi-regler.de datasheet PDF, hifiverse copy – all identical): 75 W/8 Ω only (no 4 Ω rating), line 350 mV/>14 kΩ, AV 850 mV/10 kΩ, MM 2.5 mV/47 kΩ, THD <0.015 % 1 kHz rated power, S/N >100 dB A. Speaker gain 36.9 dB and MM gain 42.9 dB derived. No bench measurements found (Stereophile/HFN measured only the older 2010S/3010S2; audio.com.pl review PDF robots-blocked). CONFLICT: artetson.ca retailer page lists 125 W/4 Ω, line 300 mV/47 kΩ, phono 47 kΩ/220 pF, damping factor >150 – these contradict the maker datasheet on the line figures and have no traceable source, so NOT used (4 Ω power, Zout left null). Missing: ratedMinImpedanceOhm (no 4 Ω rating), speaker Zout/DF, pre-out/tape-out max level and impedance, phono capacitance. Maker brochure (exposurehifi.com 2026 PDF, fetched OK) confirms all datasheet figures; it gives no 4 Ω rating, DF or Zout."
+}

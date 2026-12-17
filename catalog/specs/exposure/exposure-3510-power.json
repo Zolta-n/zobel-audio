@@ -1,0 +1,94 @@
+{
+  "id": "exposure-3510-power",
+  "name": "3510 Stereo Power",
+  "category": "power_amp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 18000,
+          "inputSensitivityVrms": 1.88
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 135
+            },
+            {
+              "ohm": 4,
+              "watts": 225
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.033,
+          "gainDb": 24.0,
+          "inputSensitivityVrms": 1.88
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf (Exposure 3510 Stereo datasheet): input impedance 18K Ohms; https://www.hifipig.com/?p=152033 'Input impedance 18k Ohms'; https://en.audiomarket.ee/product/exposure-stereo-power-amplifier-3510-black/ 'Input Impedance : 18K Ohms'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '18 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: HFN (https://hifinews.com/node/132981) 'Input sensitivity (for 0dBV/0dBW)' power amp 179 mV for 1 W → ×√110 = 1.877 Vrms for rated 110 W. Rated '1.85V @ 1kHz' (https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf; https://www.hifipig.com/?p=152033; https://en.audiomarket.ee/product/exposure-stereo-power-amplifier-3510-black/) agrees within 1.5 %; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '1.85 V @ 1 kHz'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/node/132981: continuous (<1% THD) 135 W / 225 W into 8/4 Ω ('both deliver 2x135W/8ohm'); dynamic 170/322/552/795 W into 8/4/2/1 Ω. Rated '110W per channel at 1kHz into 8 Ohms' (https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf; https://www.hifipig.com/?p=152033), no 4 Ω rating; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '110 W per channel @ 1 kHz into 8 Ω'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Maker rates 8 Ω only (https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf); https://hifinews.com/node/132981 measured 225 W continuous into 4 Ω and dynamic power to 1 Ω – 4 Ω stored from bench data",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/132981: 'Output imp. (20Hz–20kHz, pre/power) 266-55ohm / 0.018–0.033ohm' – power-amp upper value stored. No damping factor published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: HFN (https://hifinews.com/node/132981) 179 mV for 0 dBW (2.828 V/8 Ω) → 20·log10(2.828/0.179) = 24.0 dB. Cross-check with rated 1.85 V/110 W: 20·log10(29.66/1.85) = 24.1 dB; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '1.85 V @ 1 kHz'",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: HFN (https://hifinews.com/node/132981) 'Input sensitivity (for 0dBV/0dBW)' power amp 179 mV for 1 W → ×√110 = 1.877 Vrms for rated 110 W. Rated '1.85V @ 1kHz' (https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf; https://www.hifipig.com/?p=152033; https://en.audiomarket.ee/product/exposure-stereo-power-amplifier-3510-black/) agrees within 1.5 %; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '1.85 V @ 1 kHz'",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf",
+    "https://hifinews.com/node/132981",
+    "https://avcomfort.ru/uploads/instructions/audio/140710/Exposure-Datasheet-3510-Stereo.pdf",
+    "https://www.hifipig.com/?p=152033",
+    "https://en.audiomarket.ee/product/exposure-stereo-power-amplifier-3510-black/",
+    "https://hifinews.com/node/132978",
+    "https://www.whathifi.com/news/exposure-adds-preamplifier-and-stereo-power-amp-to-its-3510-series-of-hi-fi-separates"
+  ],
+  "notes": "Class-AB stereo power amp, 110 W/8 Ω rated; modelled per stereo pair: inputs.0 RCA line, outputs.0 speaker (two sets of 4 mm sockets for bi-wire/bi-amp per HFN). Input connector type is not named by any source found (datasheet/reviews silent); RCA assumed from the RCA-only 3510 range (3510 Pre has RCA outs only) – CHECKER verify; no balanced input or bridging mentioned. MEASURED (HFN lab, node/132981): 135 W/8 Ω, 225 W/4 Ω continuous; dynamic 170/322/552/795 W 8/4/2/1 Ω; 179 mV for 0 dBW (→ gain 24.0 dB, 1.88 V for 110 W); Zout 0.018–0.033 Ω; S/N 89.0 dB A re 0 dBW. RATED (Exposure datasheet via avcomfort.ru PDF; HiFi Pig; audiomarket.ee): 110 W/8 Ω (no 4 Ω rating), 1.85 V, 18 kΩ, THD <0.015 %, S/N >100 dB. Measured power kept over rated. FOR THE CHECKER: ratedMinImpedanceOhm 4 from bench data. Maker brochure (exposurehifi.com 2026 PDF) confirms 110 W/8 Ω, 18 kΩ, 1.85 V; it names no connectors."
+}

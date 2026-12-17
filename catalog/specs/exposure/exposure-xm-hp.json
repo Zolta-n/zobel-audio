@@ -1,0 +1,523 @@
+{
+  "id": "exposure-xm-hp",
+  "name": "XM HP",
+  "category": "headphone_amp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 42.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 7.5,
+          "maxCurrentMa": 212,
+          "powerMw": [
+            {
+              "ohm": 33,
+              "mw": 1500
+            },
+            {
+              "ohm": 330,
+              "mw": 170
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 7.5,
+          "maxCurrentMa": 212,
+          "powerMw": [
+            {
+              "ohm": 33,
+              "mw": 1500
+            },
+            {
+              "ohm": 330,
+              "mw": 170
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 7.5,
+          "maxCurrentMa": 212,
+          "powerMw": [
+            {
+              "ohm": 33,
+              "mw": 1500
+            },
+            {
+              "ohm": 330,
+              "mw": 170
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 5,
+          "maxVrms": 7.5,
+          "maxCurrentMa": 212,
+          "powerMw": [
+            {
+              "ohm": 33,
+              "mw": 1500
+            },
+            {
+              "ohm": 330,
+              "mw": 170
+            }
+          ],
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'AUX/PH input MM 2.5mV @ 1KHz, 47K ohms > 73dB'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Moving magnet phono and two line level inputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'AUX/PH input MM 2.5mV @ 1KHz, 47K ohms'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/ '2.5mV @ 1kHz / 47kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: MM 2.5 mV vs AUX 2/3 line 350 mV for the same output (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) → 20·log10(350/2.5) = 42.9 dB phono-stage gain relative to line (same derivation matched Stereophile's measured 42.8 dB on the XM5)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'AUX 2 & AUX 3 input 350mV @ 1KHz > 14K ohms', 'line output gain x3.75, +11.5dB'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/ '350mV @ 1kHz / >14kΩ' – '>14K' lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated max headphone level 7.5 V RMS (330 Ω) (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) / rated line gain x3.75 (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3) = 2.0 V RMS. The published '350mV' is for the 1.3 V reference output (350 mV × 3.75 = 1.31 V; S/N quoted 'ref 1.3V RMS Output'), not full output. Assumes the headphone outputs have the same x3.75 gain as the line/pre-out path (not stated explicitly); into 33 Ω (7 V max) full output needs 1.87 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'AUX 2 & AUX 3 input 350mV @ 1KHz > 14K ohms', 'line output gain x3.75, +11.5dB'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/ '350mV @ 1kHz / >14kΩ' – '>14K' lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated max headphone level 7.5 V RMS (330 Ω) (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) / rated line gain x3.75 (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3) = 2.0 V RMS. The published '350mV' is for the 1.3 V reference output (350 mV × 3.75 = 1.31 V; S/N quoted 'ref 1.3V RMS Output'), not full output. Assumes the headphone outputs have the same x3.75 gain as the line/pre-out path (not stated explicitly); into 33 Ω (7 V max) full output needs 1.87 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: USB 'linear PCM 44.1 to 192KHz at 16 to 24 bits, and DSD x64 (DoP)'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Linear PCM 44K1 - 192kHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: USB 'linear PCM 44.1 to 192KHz at 16 to 24 bits, and DSD x64 (DoP)'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Linear PCM 44K1 - 192kHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: USB 'linear PCM 44.1 to 192KHz at 16 to 24 bits, and DSD x64 (DoP)'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Linear PCM 44K1 - 192kHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: USB 'linear PCM 44.1 to 192KHz at 16 to 24 bits, and DSD x64 (DoP)'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Linear PCM 44K1 - 192kHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.usbMode": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: USB 'linear PCM 44.1 to 192KHz at 16 to 24 bits, and DSD x64 (DoP)'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'Linear PCM 44K1 - 192kHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4) – NB the XM5 (same spec) measured optical lock only to 96 kHz (Stereophile)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "TosLink optical input (https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4) – NB the XM5 (same spec) measured optical lock only to 96 kHz (Stereophile)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf: 'S/PDIF (BNC coax and optical): 32 - 192kHz @ 16-24 bits', 'Two coax (bnc) and two optical inputs'; https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: BNC coax (D1, D3), optical (D2, D4)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "TosLink optical input (https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – '<5' upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – 7.5 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: rated 7 V RMS into 33 Ω (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) → 7/33 = 0.212 A = 212 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'line output gain x3.75, +11.5dB' (listed with the AUX 2/3 inputs) – assumed to apply to the headphone outputs (not stated explicitly)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – '<5' upper bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – 7.5 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: rated 7 V RMS into 33 Ω (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) → 7/33 = 0.212 A = 212 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'line output gain x3.75, +11.5dB' (listed with the AUX 2/3 inputs) – assumed to apply to the headphone outputs (not stated explicitly)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – '<5' upper bound stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – 7.5 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: rated 7 V RMS into 33 Ω (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) → 7/33 = 0.212 A = 212 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.gainDb": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'line output gain x3.75, +11.5dB' (listed with the AUX 2/3 inputs) – assumed to apply to the headphone outputs (not stated explicitly)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – '<5' upper bound stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html – 7.5 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: rated 7 V RMS into 33 Ω (https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf) → 7/33 = 0.212 A = 212 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'Output Impedance < 5 ohms', '33 ohms load @ 1KHz & 0.01% THD: 7V RMS (1.5W)', '330 ohms load @ 1KHz & 0.01% THD: 7.5V RMS (170mW)', 'total all outputs 16 ohms minimum'; https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf same; https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/; https://www.analogueseduction.net/exposure/EXPXMHP.html",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'line output gain x3.75, +11.5dB' (listed with the AUX 2/3 inputs) – assumed to apply to the headphone outputs (not stated explicitly)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.gainDb": {
+      "source": "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3: 'line output gain x3.75, +11.5dB'; PRE OUT 'Connect to an external Power Amplifier'",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://manuals.online/exposure/amplifier/xm-hp/instruction-manual/1sjk3",
+    "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Брошюра.pdf",
+    "https://avcomfort.ru/uploads/instructions/audio/112421/Exposure XM Headphone Amplifier – Руководство пользователя (En).pdf",
+    "https://hifipig.com/exposure-add-hp-headphone-amplifier-to-xm-series/",
+    "https://www.analogueseduction.net/exposure/EXPXMHP.html",
+    "https://www.whathifi.com/news/exposure-expands-xm-series-xm-hp-headphone-amp"
+  ],
+  "notes": "Compact XM-series headphone amp/preamp with built-in DAC and MM phono (2018; derived from XM7). Ports: inputs.0 RCA MM phono (AUX/PH), inputs.1–2 RCA line AUX 2/AUX 3, inputs.3 USB async (PCM 192/24 + DSD64 DoP), inputs.4–5 BNC coax (D1/D3), inputs.6–7 TosLink (D2/D4); outputs.0–1 two 6.35 mm jacks, outputs.2–3 two XLR headphone sockets (two headphones usable at once; 16 Ω minimum total load across all outputs), outputs.4 RCA PRE OUT (manual: disconnect headphones when using it), outputs.5 RCA MON OUT (tape, level unpublished). RATED (manual via manuals.online and avcomfort.ru, brochure, Hi-Fi Pig, Analogue Seduction): Zout <5 Ω; 7 V RMS/1.5 W into 33 Ω, 7.5 V RMS/170 mW into 330 Ω (0.01% THD); THD <0.003% @2 V; line 350 mV/>14 kΩ, gain x3.75 (+11.5 dB); MM 2.5 mV/47 kΩ, S/N >73 dB; S/N >92 dB analogue / >98 dB digital ref 1.3 V; S/PDIF 32–192 kHz/24, USB 44.1–192 kHz + DSD64. No bench measurements found. FOR THE CHECKER: (1) XLR headphone socket type is NOT published (4-pin vs dual 3-pin, balanced drive or not) – modelled as connector 'xlr', balanced=false with identical specs to the jacks; (2) headphone gain assumed = the stated x3.75 line gain; line sensitivity derived 2.0 V from that; (3) power figures are per output at 0.01% THD; (4) pre-out/monitor max level and Zout unpublished. Price at launch £1,299 (Hi-Fi Pig), current £2,250."
+}

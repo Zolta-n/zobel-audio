@@ -1,0 +1,115 @@
+{
+  "id": "exposure-3510-mono-power",
+  "name": "3510 Mono Power",
+  "category": "power_amp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.78
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 135
+            },
+            {
+              "ohm": 4,
+              "watts": 225
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 24.1,
+          "inputSensitivityVrms": 1.78
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.hifipig.com/?p=153222: 'Input impedance: 50k Ohms @ 1kHz (unbalanced input)'; https://www.monoandstereo.com/?p=2146 same; https://dougbradyhifi.com/products/exposure-3510-mono-power-amplifiers '50k Ohms at 1kHz, unbalanced input'; https://hifi-regler.de/fm/products/exposure/downloads/bedienungsanleitung3510_mono_endstufe.pdf '>50k Ω, Line in'; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '50 kΩ @ 1 kHz (unbalanced input)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifipig.com/?p=153222: 'Input sensitivity: 1.75V @ 1kHz (unbalanced input)'; https://www.monoandstereo.com/?p=2146 same; https://dougbradyhifi.com/products/exposure-3510-mono-power-amplifiers same; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '1.75 V @ 1 kHz' (unbalanced)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report: 'Input sensitivity (for 0dBW/100W) 177mV / 1777mV (balanced)' – 100 W figure stored (the 10× step equals 0 dBW→100 W, so both values are one input's sensitivity; labelled balanced). Rated '875mV @ 1kHz (balanced input)' (https://www.hifipig.com/?p=153222; https://www.monoandstereo.com/?p=2146), '875mV per input' (https://dougbradyhifi.com/products/exposure-3510-mono-power-amplifiers) – i.e. per leg, 1.75 V differential, consistent; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: balanced '875 mV per input @ 1 kHz'",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report: power output (<1% THD) 135 W / 225 W into 8/4 Ω; dynamic 160/305/530/310 W into 8/4/2/1 Ω (1 Ω limited by protection, 17.6 A). Rated '100W per channel, 8 Ohms' (https://www.hifipig.com/?p=153222; https://www.monoandstereo.com/?p=2146; https://dougbradyhifi.com/products/exposure-3510-mono-power-amplifiers; https://hifi-regler.de/fm/products/exposure/downloads/bedienungsanleitung3510_mono_endstufe.pdf '100 W an 8 Ω'), no 4 Ω rating; maker brochure https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: '100 W per channel into 8 Ω'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Maker rates 8 Ω only (https://www.hifipig.com/?p=153222); https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report measured 225 W continuous into 4 Ω, dynamic 530 W/2 Ω but only 310 W/1 Ω (electronic protection) – 4 Ω stored from bench data",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report: output impedance 0.013–0.020 ohm (20Hz–20kHz), 0.126 ohm at 100 kHz – upper in-band value stored. No damping factor in maker copies (hifiverse aggregator lists DF 400 – unsourced, not used)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: HFN (https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report) 177 mV for 0 dBW (2.828 V/8 Ω) → 20·log10(2.828/0.177) = 24.1 dB. Cross-check rated 1.75 V/100 W: 20·log10(28.28/1.75) = 24.2 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report: '177mV / 1777mV (balanced)' for 0dBW/100W – 100 W figure stored; rated 1.75 V unbalanced / 875 mV per leg balanced (https://www.hifipig.com/?p=153222)",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf",
+    "https://hifinews.com/content/exposure-3510-mono-power-amplifier-lab-report",
+    "https://www.hifipig.com/?p=153222",
+    "https://www.monoandstereo.com/?p=2146",
+    "https://dougbradyhifi.com/products/exposure-3510-mono-power-amplifiers",
+    "https://hifi-regler.de/fm/products/exposure/downloads/bedienungsanleitung3510_mono_endstufe.pdf"
+  ],
+  "notes": "Fully balanced, DC-coupled class-AB mono block (sold as a pair, £4,100/pair); record is ONE monoblock: inputs.0 RCA unbalanced, inputs.1 XLR balanced ('balanced and unbalanced inputs' – HiFi Pig/Mono&Stereo/Doug Brady; German manual mentions XLR cables; its spec table lists only '1 x Cinch'), outputs.0 speaker (bi-wire bananas). MEASURED (HFN lab): 135 W/8 Ω, 225 W/4 Ω; dynamic 160/305/530/310 W 8/4/2/1 Ω (1 Ω curtailed by thermal/over-current protection, 17.6 A max); 177 mV for 0 dBW / 1777 mV for 100 W (balanced); gain 24.1 dB derived; Zout 0.013–0.020 Ω; S/N 100.0 dB A re 0 dBW; THD 0.0006–0.0055 %. RATED (Exposure copy via HiFi Pig, Mono&Stereo, Doug Brady; hifi-regler German manual): 100 W/8 Ω (no 4 Ω), 1.75 V unbalanced, 875 mV per leg balanced, 50 kΩ unbalanced, THD <0.01 %, S/N >110 dB A, −3 dB @ 60 kHz. FOR THE CHECKER: (1) XLR input impedance not published (null); (2) HFN's '(balanced)' label on 1777 mV interpreted as balanced-input sensitivity at 100 W – verify; (3) ratedMinImpedanceOhm 4 from bench; low-impedance (≤1 Ω) dynamic drive limited by protection; (4) hifiverse DF 400 / XLR 875 mV listed but DF has no maker source – not used. Maker brochure (exposurehifi.com 2026 PDF) confirms 100 W/8 Ω, 50 kΩ unbalanced, 1.75 V unbalanced, 875 mV per input balanced; lists balanced inputs only for this model in the 3510 range."
+}

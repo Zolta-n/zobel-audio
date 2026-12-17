@@ -1,0 +1,380 @@
+{
+  "id": "exposure-xm7",
+  "name": "XM7",
+  "category": "preamp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 42.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null,
+          "gainDb": 11.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": 8,
+          "maxCurrentMa": 152
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": 8,
+          "maxCurrentMa": 152
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'AUX/PH input MM : 2.5mV @ 1KHz, 47K ohms S/N > 73dB'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: one phono (MM) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'AUX/PH input MM : 2.5mV @ 1KHz, 47K ohms'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "derived: MM 2.5 mV vs AUX 2 line 350 mV for the same output (https://kantata-audio.squarespace.com/exposure-xm7-preamplifier) → 20·log10(350/2.5) = 42.9 dB phono-stage gain relative to line (same derivation matched Stereophile's measured 42.8 dB on the XM5, which shares this input spec)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'AUX 2 input line : 350mV @ 1KHz > 14K ohms S/N output gain x3.75, +11.5dB'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same spec copy – '>14K' lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'AV input fixed level : 450mV @ 1KHz > 12K ohms S/N > 95dB'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same – '>12K' lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'USB input : Linear PCM 44K1 - 192KHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'USB input : Linear PCM 44K1 - 192KHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'USB input : Linear PCM 44K1 - 192KHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'USB input : Linear PCM 44K1 - 192KHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.usbMode": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'USB input : Linear PCM 44K1 - 192KHz @ 16-24 bits DSD x64 (DoP) Asynchronous transfer from host'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB – NB the XM5 (same spec) measured optical lock only to 96 kHz (Stereophile)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "TosLink optical input (https://kantata-audio.squarespace.com/exposure-xm7-preamplifier) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB – NB the XM5 (same spec) measured optical lock only to 96 kHz (Stereophile)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'SPDIF inputs BNC Coax & Optical : 32 - 192KHz @ 16-24 bits'; https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf: two optical, two coaxial (BNC) and USB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.galvanicIsolation": {
+      "source": "TosLink optical input (https://kantata-audio.squarespace.com/exposure-xm7-preamplifier) – optical is inherently galvanically isolated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'output gain x3.75, +11.5dB' (line input); https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 2 pre-out pairs per https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398: '2 pairs of pre-amp outputs for bi-amping or sub woofer'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'output gain x3.75, +11.5dB' (line input); https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 2 pre-out pairs per https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398: '2 pairs of pre-amp outputs for bi-amping or sub woofer'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'Maximum Level into 33 ohms : @ 1KHz & 0.1% THD : 5V RMS', 'Output Impedance : 10 ohms', 'Maximum Level into 330 ohms : @ 1KHz & 0.1% THD : 8V RMS'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 3.5 mm & 6.35 mm sockets: https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 '3.5mm & 1/4\" headphone outputs selectable by a switch at the back'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'Maximum Level into 33 ohms : @ 1KHz & 0.1% THD : 5V RMS', 'Output Impedance : 10 ohms', 'Maximum Level into 330 ohms : @ 1KHz & 0.1% THD : 8V RMS'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 3.5 mm & 6.35 mm sockets: https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 '3.5mm & 1/4\" headphone outputs selectable by a switch at the back' – 8 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: rated 5 V RMS into 33 Ω (https://kantata-audio.squarespace.com/exposure-xm7-preamplifier) → 5/33 = 0.152 A = 152 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'Maximum Level into 33 ohms : @ 1KHz & 0.1% THD : 5V RMS', 'Output Impedance : 10 ohms', 'Maximum Level into 330 ohms : @ 1KHz & 0.1% THD : 8V RMS'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 3.5 mm & 6.35 mm sockets: https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 '3.5mm & 1/4\" headphone outputs selectable by a switch at the back'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier: 'Maximum Level into 33 ohms : @ 1KHz & 0.1% THD : 5V RMS', 'Output Impedance : 10 ohms', 'Maximum Level into 330 ohms : @ 1KHz & 0.1% THD : 8V RMS'; https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 same; 3.5 mm & 6.35 mm sockets: https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398 '3.5mm & 1/4\" headphone outputs selectable by a switch at the back' – 8 V (330 Ω) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: rated 5 V RMS into 33 Ω (https://kantata-audio.squarespace.com/exposure-xm7-preamplifier) → 5/33 = 0.152 A = 152 mA",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://kantata-audio.squarespace.com/exposure-xm7-preamplifier",
+    "https://www.hifitest.de/test/ausstattungsliste/verstaerker-vorverstaerker/exposure-xm7-66398",
+    "https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf",
+    "https://theaudiophileman.com/xm7-xm9/"
+  ],
+  "notes": "Compact XM-series preamp with built-in DAC, MM phono and headphone amp (2017; partner of XM9 monos). Ports: inputs.0 RCA MM phono (AUX/PH), inputs.1 RCA line AUX 2, inputs.2 RCA AV fixed-level (volume bypassed), inputs.3 USB async (PCM 192/24 + DSD64 DoP), inputs.4–5 BNC coax, inputs.6–7 TosLink; outputs.0–1 two RCA pre-out pairs (bi-amp/sub), outputs.2 6.35 mm and outputs.3 3.5 mm headphone jacks on the rear (Audio.com.pl: rear switch routes output to headphones or to the pre-outs – modelled as separate ports). No XLR. RATED (Kantata Audio and hifitest.de spec copies): line 350 mV/>14 kΩ, gain x3.75 (+11.5 dB), AV 450 mV/>12 kΩ, MM 2.5 mV/47 kΩ, THD <0.005% @1.3 V out, S/N >92 dB (analogue) / >98 dB (digital) ref 1.3 V; headphones 5 V/33 Ω, 8 V/330 Ω (0.1% THD), Zout 10 Ω; S/PDIF 32–192 kHz/24, USB 44.1–192 kHz + DSD64. Line input sensitivity left null: 350 mV is the level for the 1.3 V reference output (350 mV × 3.75 = 1.31 V), not for full output, and the pre-out maximum output and output impedance are unpublished. Phono gain derived (42.9 dB). Audio.com.pl (Polish Audio) measured only the XM7+XM9 combination (see exposure-xm9); no standalone XM7 bench data. Maker brochure/manual on avcomfort.ru rate-limited/not read."
+}

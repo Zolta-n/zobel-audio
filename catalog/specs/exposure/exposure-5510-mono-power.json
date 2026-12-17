@@ -1,0 +1,112 @@
+{
+  "id": "exposure-5510-mono-power",
+  "name": "5510 Mono Power Amplifier",
+  "category": "power_amp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 75000,
+          "inputSensitivityVrms": 2.53
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.53
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 223
+            },
+            {
+              "ohm": 4,
+              "watts": 408
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.022,
+          "gainDb": 24.0,
+          "inputSensitivityVrms": 2.53
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: 'Input Impedance 75 kΩ @ 1 kHz (unbalanced input)'; https://www.stereonet.com/news/exposure-goes-mono-with-flagship-5510-power-amps: 'The input impedance is quoted at 75kΩ at 1kHz via the unbalanced input'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; measured gain 24.0 dB (×15.80, from HFN 179 mV for 0 dBW, https://hifinews.com/node/135234) → 40.0/15.80 = 2.53 Vrms for full rated power. Exposure publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; measured gain 24.0 dB (×15.80, from HFN 179 mV for 0 dBW, https://hifinews.com/node/135234) → 40.0/15.80 = 2.53 Vrms for full rated power. Exposure publishes no input sensitivity; XLR assumed same gain as RCA (not published)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/node/135234 (Hi-Fi News lab report): 'Power output (<1% THD, 8/4ohm) 223W / 408W'; dynamic '225W / 435W / 816W / 817W' into 8/4/2/1 Ω. Rated 200 W/8 Ω, 370 W/4 Ω (https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: 'Power Output 200 W into 8 Ω, 370 W into 4 Ω'; https://www.stereonet.com/news/exposure-goes-mono-with-flagship-5510-power-amps; https://hifinews.com/node/135233)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf: power rated into 8 and 4 Ω only (no lower-load rating); HFN dynamic power measured down to 1 Ω (https://hifinews.com/node/135234) – 4 Ω stored as lowest rated load",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/135234: table 'Output impedance (20Hz–20kHz, pre/power) 46ohm / 0.016-0.022ohm' – upper power-amp value stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: Hi-Fi News measured input sensitivity 179 mV for 0 dBW (https://hifinews.com/node/135234: table 'Input sensitivity (for 0dBV/0dBW) 106mV (XLR out) / 179mV'); 0 dBW into 8 Ω = 2.828 Vrms; 20·log10(2.828/0.179) = 24.0 dB. Input used by HFN (RCA or XLR) not stated – same gain assumed for both",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 200 W/8 Ω → sqrt(200×8) = 40.0 Vrms; measured gain 24.0 dB (×15.80, from HFN 179 mV for 0 dBW, https://hifinews.com/node/135234) → 40.0/15.80 = 2.53 Vrms for full rated power. Exposure publishes no input sensitivity",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/node/135234",
+    "https://hifinews.com/node/135233",
+    "https://exposurehifi.com/wp-content/uploads/2026/07/Exposure-Electronics-Brochure-2026-v1-web.pdf",
+    "https://www.stereonet.com/news/exposure-goes-mono-with-flagship-5510-power-amps"
+  ],
+  "notes": "Mono class-AB power amplifier (sold as a pair, £7,300/pair), modelled per unit. Ports: inputs.0 RCA, inputs.1 XLR (rear switch selects, HFN review hifinews.com/node/135233), outputs.0 speaker (two pairs of 4 mm-banana-only sockets for bi-wiring). MEASURED (Hi-Fi News lab report, hifinews.com/node/135234): 223 W/8 Ω, 408 W/4 Ω (<1 % THD); dynamic 225/435/816/817 W into 8/4/2/1 Ω (current limit 28.6 A); Zout 0.016–0.022 Ω; sensitivity 179 mV for 0 dBW; S/N 99.1 dB re 0 dBW; distortion 0.0009–0.006 % 20 Hz–20 kHz; FR 0/−0.35 dB; 34 W idle / 322 W rated (figures for the pre+mono system where noted). RATED (brochure 2026, StereoNET): 200 W/8 Ω, 370 W/4 Ω; Zin 75 kΩ (RCA); FR −3 dB at 52 kHz; THD <0.015 % at 200 W/8 Ω; S/N >120 dB re 200 W; <800 VA. FOR THE CHECKER: (1) powerW is HFN measured (rated 200/370 W); (2) gain 24.0 dB derived from HFN 0 dBW sensitivity – full-power sensitivity 2.53 V is derived and above the validator's typical range (low-gain amp); (3) XLR input impedance and XLR gain not published; HFN does not say which input it measured."
+}

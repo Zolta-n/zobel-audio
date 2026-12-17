@@ -1,0 +1,114 @@
+{
+  "id": "exposure-xm9",
+  "name": "XM9",
+  "category": "power_amp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 77000,
+          "inputSensitivityVrms": 1.6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 85
+            },
+            {
+              "ohm": 4,
+              "watts": 149
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.048,
+          "gainDb": 24,
+          "inputSensitivityVrms": 1.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf: 'Input impedance, unbalanced: >77K ohms'; https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier same – lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf: 'Input Sensitivity, Unbalanced ref 1KHz & rated output: 1.6V RMS'; https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier same. Consistent with rated 24 dB: sqrt(80×8) = 25.3 V / 15.85 = 1.60 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf (Polish 'Audio' magazine lab, XM7 + 2×XM9): 'Moc znamionowa (1% THD+N, 1 kHz)' 85 W/8 Ω, 149 W/4 Ω per monoblock. Rated '80 watts per channel into 8 ohms' (https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf; https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier; https://theaudiophileman.com/xm7-xm9/); no 4 Ω rating published",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Maker gives no minimum load (https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf: 'able to drive almost any speaker system', best at 8 Ω, ventilation advice for speakers below 4 Ω). https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf measured 149 W into 4 Ω – 4 Ω stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived from measured: https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf 'Współczynnik tłumienia (w odniesieniu do 4 Ω)' = 84 → Zout = 4 Ω / 84 = 0.048 Ω (DF referenced to 4 Ω, so 4/DF, not 8/DF)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf: 'Gain: Unbalanced input x16, 24dB @ 1KHz'; https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf: unbalanced '1.6V RMS' ref 1 kHz & rated output; https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://audio.com.pl/files/mqw/2372-exposure_xm7_2xxm9.pdf",
+    "https://avcomfort.ru/uploads/instructions/audio/112418/Exposure XM9 Mono Amplifier – Руководство пользователя (En).pdf",
+    "https://kantata-audio.squarespace.com/exposure-xm9-mono-power-amplifier",
+    "https://theaudiophileman.com/xm7-xm9/"
+  ],
+  "notes": "Compact XM-series class-AB mono power amplifier (record is per monoblock; sold as a pair, £3,100/pair). Ports: inputs.0 RCA unbalanced (default), inputs.1 XLR balanced – enabled only by removing internal jumper link J1 (manual), so the two inputs are not active at once; outputs.0 bi-wire shrouded speaker sockets (4 mm banana only). MEASURED (Audio.com.pl / Polish 'Audio' magazine lab, tested as XM7 + 2×XM9): 85 W/8 Ω, 149 W/4 Ω (1% THD+N, 1 kHz), damping factor 84 re 4 Ω (→ 0.048 Ω), S/N 86 dB A-wtd re 1 W, dynamic range 105 dB; system sensitivity 0.42 V is for XM7+XM9 and NOT stored. RATED (manual via avcomfort.ru, Kantata Audio copy): 80 W/8 Ω, unbalanced 1.6 V for rated output, gain x16 (24 dB), Zin >77 kΩ. NOT PUBLISHED: XLR input impedance and sensitivity (balanced gain unknown), 4/2 Ω rating, damping factor rating. Measured power through the XM7 preamp – assumed the XM9 clipped first (verify)."
+}
