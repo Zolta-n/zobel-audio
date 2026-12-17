@@ -1,0 +1,271 @@
+{
+  "id": "lumin-p1-mini",
+  "name": "P1 Mini",
+  "category": "preamp",
+  "manufacturer": "Lumin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9028PRO (x2, dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.1.formats": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'DoP128 support' → DSD128 = 5.6 MHz via DoP; features text says 'Native DSD512 and PCM384 compatible' – conflict, spec-table value stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the Toslink optical input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the Toslink optical input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the Toslink optical input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the Toslink optical input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the RCA coax input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the RCA coax input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the RCA coax input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'Optical/SPDIF' input (TOSLINK and RCA) 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the RCA coax input",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'XLR balanced, 6Vrms, pin 2 Hot' – listed under the page's 'Specification for all current-gen LUMIN streamers' block, not P1 Mini-specific",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: 'RCA unbalanced, 3Vrms' – listed under the page's shared 'all current-gen LUMIN streamers' block, not P1 Mini-specific",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital output 'Native DSD512', 'PCM 44.1–384kHz, 16–32-bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital output 'Native DSD512', 'PCM 44.1–384kHz, 16–32-bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital output 'Native DSD512', 'PCM 44.1–384kHz, 16–32-bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: USB digital output 'Native DSD512', 'PCM 44.1–384kHz, 16–32-bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://luminmusic.com/lumin-p1-mini.html: dual ESS SABRE32 ES9028PRO; https://www.stereonet.com/reviews/lumin-p1-mini-streaming-dac-review 'two ESS Sabre ES9028 Pro chips run in mono mode'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://luminmusic.com/lumin-p1-mini.html",
+    "https://www.stereonet.com/reviews/lumin-p1-mini-streaming-dac-review"
+  ],
+  "notes": "Streamer/DAC/preamp, dual ES9028PRO, LeedH digital volume. Ports: inputs.0 RCA analogue (digitised at 192 kHz per StereoNET – preamp works in the digital domain), inputs.1 USB (384/32, DoP128), inputs.2 Toslink, inputs.3 RCA coax (192/24, DoP64); HDMI in (PCM 2.0, 4K passthrough) not modelled; no XLR input. Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 USB (DSD512/384), outputs.3 BNC S/PDIF (coax); HDMI out with ARC/CEC not modelled. Network RJ45 + SFP. Unlike P1 it has no Lundahl output transformers and a single toroid (StereoNET), so HFN P1 lab data (5.8 V/18 Ω, S/N 118 dB) NOT applied. Output levels 6/3 Vrms come from Lumin's shared 'all current-gen streamers' block (verify). NOT FOUND: output impedance, analogue input impedance/sensitivity, S/N, THD; no bench measurement located."
+}

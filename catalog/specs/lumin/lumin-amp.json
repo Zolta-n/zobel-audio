@@ -1,0 +1,116 @@
+{
+  "id": "lumin-amp",
+  "name": "AMP",
+  "category": "power_amp",
+  "manufacturer": "Lumin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.16
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.16
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 160
+            },
+            {
+              "ohm": 4,
+              "watts": 320
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 26,
+          "inputSensitivityVrms": 1.16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Input impedance 200kΩ Balanced (XLR)'; https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.hifireport.com/lumin-amp-power-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Input sensitivity 1.16Vrms' (single figure, input not specified; inconsistent with rated +26 dB gain (160 W/8 Ω = 35.8 V; 35.8/1.16 V → 29.8 dB; 26 dB → 1.79 V for full power)); https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.pressreader.com/australia/australian-hifi/20190701/281586652191200 'Input sensitivity is 1.16V'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Input impedance 100kΩ Unbalanced (RCA)'; https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.hifireport.com/lumin-amp-power-amplifier-review/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Input sensitivity 1.16Vrms' (single figure, input not specified; inconsistent with rated +26 dB gain (160 W/8 Ω = 35.8 V; 35.8/1.16 V → 29.8 dB; 26 dB → 1.79 V for full power)); https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://luminmusic.com/lumin-amp.html: '160W per channel into 8Ω', '320W per channel into 4Ω' (640 W/8 Ω bridged not stored); https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.pressreader.com/australia/australian-hifi/20190701/281586652191200 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker rates power into: https://luminmusic.com/lumin-amp.html '320W per channel into 4Ω'. No 2 Ω rating or explicit minimum load published",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Output impedance 0.1Ω'; https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.pressreader.com/australia/australian-hifi/20190701/281586652191200 'damping factor of 80 referred to 8Ω' (8/80 = 0.1 Ω, consistent)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Gain +26dB (Stereo, Dual Mono)', '+32dB (Bridged)'; https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf same; https://www.hifireport.com/lumin-amp-power-amplifier-review/ same. Derived check from 1.16 Vrms sensitivity + 160 W/8 Ω gives 20·log10(35.78/1.16) = 29.8 dB – the two maker figures disagree by ~4 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://luminmusic.com/lumin-amp.html: 'Input sensitivity 1.16Vrms' (single figure, input not specified; inconsistent with rated +26 dB gain (160 W/8 Ω = 35.8 V; 35.8/1.16 V → 29.8 dB; 26 dB → 1.79 V for full power))",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://luminmusic.com/lumin-amp.html",
+    "https://luminmusic.com/downloads/LUMIN-Amp-leaflet.pdf",
+    "https://www.pressreader.com/australia/australian-hifi/20190701/281586652191200",
+    "https://www.hifireport.com/lumin-amp-power-amplifier-review/"
+  ],
+  "notes": "Class-AB stereo power amp, switchable Stereo / Dual Mono / Bridged. Ports: inputs.0 XLR (pin 2 hot, 200 kΩ), inputs.1 RCA (100 kΩ); outputs.0 speaker. Rated: 160 W/ch 8 Ω, 320 W/ch 4 Ω, 640 W/8 Ω bridged (gain +32 dB bridged), gain +26 dB stereo, sensitivity 1.16 Vrms, Zout 0.1 Ω (DF 80 per Australian HiFi 2019), S/N 103 dB unweighted, 20 Hz–40 kHz ±0.1 dB, idle 40 W, max 700 W. FOR THE CHECKER: rated gain 26 dB and sensitivity 1.16 V are inconsistent (1.16 V implies 29.8 dB) – both kept as rated, status verify; ratedMinImpedanceOhm=4 is the lowest rated load, no official minimum. No THD spec. No bench measurement found (no Stereophile/SoundStage!/HFN/ASR review of the Lumin AMP located; Australian HiFi 2019 text repeats maker specs only). Bridged mono is a mode of the same unit, not a separate row."
+}

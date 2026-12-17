@@ -1,0 +1,128 @@
+{
+  "id": "lumin-d3",
+  "name": "D3",
+  "category": "source",
+  "manufacturer": "Lumin",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 10,
+          "maxOutputVrms": 5.03
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 116.5,
+      "thdPlusNPct": 5e-05,
+      "intrinsicJitterPs": 10,
+      "chipset": "ESS ES9028PRO (single)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf: 'Maximum output level / Impedance 5.03Vrms / 10ohm (XLR out)'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf: 'Maximum output level / Impedance 5.03Vrms / 10ohm (XLR out)'. Rated 'XLR balanced, 6Vrms, pin 2 Hot' (https://luminmusic.com/lumin-d3.html) – measured kept per RUNBOOK",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'RCA unbalanced, 3Vrms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'Digital Output: BNC S/PDIF – PCM 44.1–192kHz 16–24-bit; DSD (DoP) 2.8MHz 1-bit'; HFN review (https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf) 'coaxial S/PDIF on BNC (up to 192kHz/24-bit)'; https://luminmusic.com/manual/model-differences.html S/PDIF out 'BNC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'Digital Output: BNC S/PDIF – PCM 44.1–192kHz 16–24-bit; DSD (DoP) 2.8MHz 1-bit'; HFN review (https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf) 'coaxial S/PDIF on BNC (up to 192kHz/24-bit)'; https://luminmusic.com/manual/model-differences.html S/PDIF out 'BNC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'Digital Output: BNC S/PDIF – PCM 44.1–192kHz 16–24-bit; DSD (DoP) 2.8MHz 1-bit'; HFN review (https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf) 'coaxial S/PDIF on BNC (up to 192kHz/24-bit)'; https://luminmusic.com/manual/model-differences.html S/PDIF out 'BNC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'Digital Output: BNC S/PDIF – PCM 44.1–192kHz 16–24-bit; DSD (DoP) 2.8MHz 1-bit'; HFN review (https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf) 'coaxial S/PDIF on BNC (up to 192kHz/24-bit)'; https://luminmusic.com/manual/model-differences.html S/PDIF out 'BNC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf (Hi-Fi News lab report, Apr 2024): 'A-wtd S/N ratio (Resampling Off/On) 116.5dB / 118.5dB' – resampling-off value stored as DR proxy (HFN A-wtd S/N re 0 dBFS, precedent musical-fidelity records). No maker S/N or DR published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf: 'Distortion (1kHz, 0dBFs/–30dBFs) 0.00005% / 0.0008%' (HFN THD; 'Distortion & Noise (20kHz, 0dBFs) 0.00035%'). No maker THD+N published",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf: 'Digital jitter (48kHz / 96kHz / 192kHz) 10psec / 9psec / 10psec' – worst (10 ps) stored; HFN text: resampling off gives 65 ps correlated sidebands, DSD64 conversion 165 ps",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://luminmusic.com/lumin-d3.html: 'ESS SABRE32 ES9028Pro'; https://luminmusic.com/manual/model-differences.html '1x ES9028PRO'; HFN review (https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf) ES9028PRO",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://luminmusic.com/lumin-d3.html",
+    "https://luminmusic.com/downloads/LUMIN-D3-HFN-Review-April-2024.pdf",
+    "https://luminmusic.com/manual/model-differences.html",
+    "https://luminmusic.com/reviews-d3.html"
+  ],
+  "notes": "Lumin D3 network player/DAC with Leedh digital volume (analogue outs variable or fixed). Inputs: Ethernet RJ45 and USB-A (storage only) – no audio digital input, none modelled. Outputs: XLR (6 Vrms rated), RCA (3 Vrms rated), BNC S/PDIF. HFN lab (Apr 2024, maker-hosted PDF) measured XLR max output 5.03 Vrms / 10 Ω – measured value stored, rated 6 Vrms noted. RCA output impedance unpublished/unmeasured. HFN resampling-on S/N 118.5 dB. Network playback PCM 384 kHz/32-bit, DSD256 (not modelled as a port). hifinews.com node/133900 (review p2) has no lab data; lab page itself not reached."
+}

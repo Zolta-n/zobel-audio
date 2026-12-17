@@ -1,0 +1,354 @@
+{
+  "id": "lumin-p2",
+  "name": "P2",
+  "category": "preamp",
+  "manufacturer": "Lumin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 6
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "ESS ES9038PRO (x2, dual mono)"
+    }
+  },
+  "field_meta": {
+    "inputs.2.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital input 'PCM 44.1–384kHz, 16/32-bit, Stereo', 'DoP128 support'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'DoP128 support' → DSD128 = 5.6 MHz via DoP. The product page https://luminmusic.com/lumin-p2.html elsewhere claims the USB input supports 'up to Native DSD512' – conflict, spec-table value stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the AES/EBU (XLR) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the AES/EBU (XLR) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the AES/EBU (XLR) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the AES/EBU (XLR) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the optical (Toslink) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the optical (Toslink) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the optical (Toslink) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the optical (Toslink) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the coax S/PDIF (RCA) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the coax S/PDIF (RCA) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the coax S/PDIF (RCA) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'AES/Optical/SPDIF' digital input 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)' – shared figure applied to the coax S/PDIF (RCA) input; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same; connector list (AES XLR, S/PDIF RCA) per https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'XLR balanced, 6Vrms, pin 2 Hot' (P2 leaflet spec); https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'RCA unbalanced, 3Vrms'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital output 'Native DSD512 support', 'PCM 44.1–384kHz, 16–32-bit, Stereo'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital output 'Native DSD512 support', 'PCM 44.1–384kHz, 16–32-bit, Stereo'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital output 'Native DSD512 support', 'PCM 44.1–384kHz, 16–32-bit, Stereo'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: USB digital output 'Native DSD512 support', 'PCM 44.1–384kHz, 16–32-bit, Stereo'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', 'DSD64 (DoP64)'; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf: 'Dual ESS SABRE32 ES9038Pro DAC chips' in mono mode; https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://luminmusic.com/lumin-p2.html",
+    "https://luminmusic.com/downloads/LUMIN-P2-leaflet.pdf",
+    "https://hometheaterhifi.com/news/product-previews/lumin-p2-music-hub-preview/",
+    "https://fromvinyltoplastic.com/lumin-p2-network-music-hub-first-look/"
+  ],
+  "notes": "Streamer/DAC/preamp 'network music hub'. Dual ES9038PRO dual mono, dual Lundahl LL7401 output transformers, LeedH lossless digital volume (drives a power amp directly), Femto clock, internal dual-toroid PSU. Ports: inputs.0 RCA, inputs.1 XLR analogue; inputs.2 USB (384/32, DoP128), inputs.3 AES, inputs.4 optical, inputs.5 coax RCA (all 192/24, DoP64); 3x HDMI 2.0 in (PCM 2.0, 4K passthrough) not modelled (no hdmi connector). Outputs: outputs.0 XLR 6 Vrms, outputs.1 RCA 3 Vrms, outputs.2 USB (DSD512/384), outputs.3 BNC S/PDIF (coax); HDMI ARC/CEC out not modelled. Network RJ45 + SFP. All rated; no bench data found (new 2026 model). NOT FOUND: output impedance, analogue input impedance/sensitivity (and whether analogue ins are digitised – P1 Mini digitises at 192 kHz per StereoNET), S/N, THD. USB-in DSD: spec says DoP128, page text says native DSD512 (verify). HFN P1 lab data (ES9028PRO) not applied."
+}

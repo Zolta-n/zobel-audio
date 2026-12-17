@@ -1,0 +1,161 @@
+{
+  "id": "lumin-x2",
+  "name": "X2",
+  "category": "source",
+  "manufacturer": "Lumin",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 18,
+          "maxOutputVrms": 5.9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 94.0,
+      "thdPlusNPct": 0.0006,
+      "intrinsicJitterPs": 17,
+      "chipset": "LUMIN Discrete DAC (proprietary discrete, dual-mono, dual FPGA)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf: HFN lab report (May 2026) 'Maximum output level / Impedance 5.9Vrms / 18ohm' (balanced XLR, Lundahl LL7401 transformer-coupled)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf: 5.9 Vrms max output (XLR, 0 dBFS); rated 'XLR balanced, 6Vrms, pin 2 Hot' (https://e1.luminmusic.com/lumin-x2.html)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: 'RCA unbalanced, 3Vrms' (HFN did not measure RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: USB digital output 'PCM 44.1kHz–768kHz, 16–32-bit, Stereo', 'Native DSD512 support' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: USB digital output 'PCM 44.1kHz–768kHz, 16–32-bit, Stereo', 'Native DSD512 support' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: USB digital output 'PCM 44.1kHz–768kHz, 16–32-bit, Stereo', 'Native DSD512 support' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.dsdMaxRateMhz": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: USB digital output 'PCM 44.1kHz–768kHz, 16–32-bit, Stereo', 'Native DSD512 support' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', DSD via DoP at 2.8 MHz 1-bit (DSD64); HFN https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf 'S/PDIF digital output on BNC (192kHz/24-bit)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', DSD via DoP at 2.8 MHz 1-bit (DSD64); HFN https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf 'S/PDIF digital output on BNC (192kHz/24-bit)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', DSD via DoP at 2.8 MHz 1-bit (DSD64); HFN https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf 'S/PDIF digital output on BNC (192kHz/24-bit)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.dsdMaxRateMhz": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: BNC S/PDIF output 'PCM 44.1kHz–192kHz, 16–24-bit', DSD via DoP at 2.8 MHz 1-bit (DSD64); HFN https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf 'S/PDIF digital output on BNC (192kHz/24-bit)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf: A-wtd S/N ratio 94.0 dB (Qrono off; 92.8 dB with Qrono upsampling on) – used as DR/SNR proxy (same convention as musical-fidelity HFN records); maker publishes no S/N",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf: distortion 0.0006% at 1 kHz/0 dBFS (0.004% at −30 dBFS; 20 kHz 0.004% / 0.22%) – HFN 1 kHz figure is THD, stored as THD+N proxy",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf: digital jitter <10 / <10 / 17 ps at 48 / 96 / 192 kHz (measured at analogue output) – worst (192 kHz) value stored; body text ~10 ps Qrono off, ~50 ps Qrono on",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://e1.luminmusic.com/lumin-x2.html: 'LUMIN Discrete DAC', 'Full Discrete Architecture', dual mono, dual FPGA control (no off-the-shelf DAC chip)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://e1.luminmusic.com/lumin-x2.html",
+    "https://www.luminmusic.com/downloads/HFN-May-2026-LUMIN-X2.pdf"
+  ],
+  "notes": "Flagship network player with in-house discrete DAC (dual mono, dual FPGA), dual Lundahl LL7401 output transformers, off-board PSU. Ports: no digital audio inputs (network only: RJ45 1000Base-T + SFP fibre, both usable at once; USB-A storage). Outputs: outputs.0 XLR (6 Vrms rated, pin 2 hot), outputs.1 RCA (3 Vrms rated), outputs.2 USB-A audio out (PCM 768 kHz/32-bit, native DSD512), outputs.3 BNC S/PDIF (192/24, DoP64; connector stored as coax). Analogue outs fixed or variable via LeedH digital volume. HFN lab (May 2026, Lumin-hosted PDF): 5.9 Vrms/18 Ω XLR, A-wtd S/N 94.0 dB (92.8 Qrono on), THD 0.0006% 1 kHz 0 dBFS, jitter <10–17 ps, FR −0.1 dB 20 kHz/−0.8 dB 45 kHz, 14 W. NOT FOUND: RCA output impedance. luminmusic.com/lumin-x2.html could not be fetched (provenance block) – identical e1.luminmusic.com mirror used. Previous X1 Stereophile measurements do NOT apply (X1 used ES9038PRO chips; X2 discrete DAC). Low S/N (94 dB) vs typical chip DACs is the HFN bench result – checker please confirm against hifinews.com/node/135046 lab page."
+}
