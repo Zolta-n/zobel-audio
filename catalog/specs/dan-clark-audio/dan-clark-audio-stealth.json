@@ -1,0 +1,47 @@
+{
+  "id": "dan-clark-audio-stealth",
+  "name": "STEALTH",
+  "category": "headphone",
+  "manufacturer": "Dan Clark Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 23,
+          "sensitivity": {
+            "value": 90,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://danclarkaudio.com/dcastealth-2.html ('23ohms'); https://danclarkaudio.com/dcastealth.html ('23ohms', older page); https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/ ('23 Ohms'); https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review ('23 ohm'); https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones ('23 ohm'). TechPowerUp lists '~22 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://danclarkaudio.com/dcastealth-2.html (current DCA page: '~90 dB/mW'). Launch-era copies of the maker spec say lower: https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/ ('87 dB/mW'), https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review ('Approximately 86 - 87 dB/mW'), https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones ('86–87dB/mW'), https://techpowerup.com/review/dan-clark-audio-stealth-headphones ('~86-87 dB/mW') – see notes",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://danclarkaudio.com/dcastealth-2.html",
+    "https://danclarkaudio.com/dcastealth.html",
+    "https://hometheaterhifi.com/reviews/headphone-earphone/dan-clark-audio-stealth-headphones/",
+    "https://www.headphones.com/blogs/reviews/dan-clark-audio-stealth-review",
+    "https://stereophile.com/content/gramophone-dreams-62-dan-clark-audio-stealth-warwick-acoustics-bravura-headphones",
+    "https://techpowerup.com/review/dan-clark-audio-stealth-headphones"
+  ],
+  "notes": "Closed-back planar flagship (2021) with AMTS acoustic metamaterial. Rated 23 Ω, 415 g (DCA, both product pages). Sensitivity conflict among rated sources: current DCA page '~90 dB/mW' (stored, manufacturer first per runbook) vs '86-87 dB/mW' / '87 dB/mW' in launch-era maker copy (Home Theater HiFi spec list, headphones.com, Stereophile, TechPowerUp); the older DCA page (dcastealth.html) lists no sensitivity. DCA's current pages show the same '~90 dB/mW' on NOIRE X, NOIRE XO and STEALTH; on NOIRE X RAA measured 87.5 dB/mW, so the current figure may be a rounded/template value – status 'verify'. If the checker prefers the conservative launch figure, use 87 dB/mW (HTHiFi). No bench impedance/sensitivity found: RAA lists no Stealth report (checked index Dec 2026), not on ASR/Rtings; Head-Fi measurement thread blocked by bot check. Stock DCA cable (cup plugs, DUMMER 1/4\" to 3.5 mm or other termination) modelled as unbalanced TRS like other headphone records."
+}

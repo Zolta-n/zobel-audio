@@ -1,0 +1,45 @@
+{
+  "id": "dan-clark-audio-expanse",
+  "name": "EXPANSE",
+  "category": "headphone",
+  "manufacturer": "Dan Clark Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 26.1,
+          "sensitivity": {
+            "value": 83.0,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-expanse.php (RAA measured: average 40 Hz-15 kHz 27.0 / 25.2 Ω L/R → mean 26.1 Ω; 24.5/22.7 Ω at 1 kHz); rated 26 Ω (https://danclarkaudio.com/expanse-2.html). Older review data table lists 23 Ω (https://www.thomann.de/de/prod_pdfreview_80326-pa80326_20-25_pa-22-12-13_dan_clark-expanse_wittig.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-expanse.php (RAA measured: 82.3 / 83.6 dB/mW SPL L/R average 100 Hz-10 kHz → mean 82.95 ≈ 83.0 dB/mW; 98.0/99.6 dB/V avg, 97.7/98.4 dB/V at 1 kHz); same figures on https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=4264. Maker publishes no sensitivity; professional audio review table '94dB/mW' (https://www.thomann.de/de/prod_pdfreview_80326-pa80326_20-25_pa-22-12-13_dan_clark-expanse_wittig.pdf) not used (likely DCA's THD reference level 'ref. 1KHz at 94dB')",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-expanse.php",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=4264",
+    "https://danclarkaudio.com/expanse-2.html",
+    "https://www.thomann.de/de/prod_pdfreview_80326-pa80326_20-25_pa-22-12-13_dan_clark-expanse_wittig.pdf"
+  ],
+  "notes": "Open-back planar flagship, 76×51 mm 4th-gen V-Planar driver, AMTS, 418 g (danclarkaudio.com Dec 2026). RATED: 26 Ω; no sensitivity published (FR 'coming soon'). MEASURED kept: RAA impedance mean 26.1 Ω (agrees with rated 26 Ω → corroborated), sensitivity 83.0 dB/mW (mean of L/R; channels differ 1.3 dB). professional audio review (via Thomann PDF) lists 23 Ω / 94 dB/mW – 23 Ω looks like an earlier spec, 94 dB likely the THD reference SPL, neither stored. Single measurement source for sensitivity. VIVO cable, 1/4\"/XLR/2.5/3.5/4.4 mm terminations; modelled as unbalanced TRS."
+}

@@ -1,0 +1,166 @@
+{
+  "id": "unison-research-unico-cd-uno",
+  "name": "Unico CD Uno",
+  "category": "source",
+  "manufacturer": "Unison Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1,
+          "maxOutputVrms": 2.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 110.8,
+      "thdPlusNPct": 0.0009,
+      "intrinsicJitterPs": 145,
+      "chipset": "ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'the USB connection supporting PCM to 384kHz/32-bit, and DSD to DSD128'; https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni USB 2.0 Audio Class, 'DSD64, DSD128, DSD256 Ready'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: USB PCM to 384 kHz; https://www.hifipig.com/?p=46716 'up to 384kHz PCM'; https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'PCM to 384kHz/32-bit'; https://hifinews.com/content/unison-research-cd-uno-cd-player same",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'DSD to DSD128' → 5.6 MHz stored. CONFLICT: https://www.hifipig.com/?p=46716 '11,2896MHz DSD' (DSD256) and https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk same; manual https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni 'DSD256 Ready' – lower value kept, verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.formats": {
+      "source": "https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni: Toslink PCM 44.1–96 kHz (DSD64 DoP only 'with high efficiency transmitters' – not counted); https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf optical 'DSD64 via DoP'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni: Toslink '44.1, 48, 88.2, 96 (176.4 … with high efficiency transmitters)'; https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk optical 'up to 24-bit/96kHz'; https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf optical to 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk: optical 'up to 24-bit/96kHz'; https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni 24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: table 'Maximum output level / Impedance 2.6Vrms / <1ohm'; text '~1ohm source impedance' – 1 Ω stored as upper bound (solid-state class A buffer follows both the tube and op-amp paths)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: '2.6V (op-amp)/2.7V (tube) output' at 0 dBFS – op-amp value stored. Maker publishes no output level",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "derived: CD player S/PDIF coax output ('1x S/PDIF: Output voltage: 0.5Vpp on 75 Ohms', https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni) → PCM",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "derived: Red Book CD = 44.1 kHz; no output rate published (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni; https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf only says 'a coaxial digital output') – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "derived: Red Book CD = 16 bit; no output bit depth published (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni) – lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'A-wtd S/N ratio (op-amp/tube) 110.8dB / 100.4dB' (CD; USB op-amp 108.5 dB) – op-amp value stored. Rated DAC SNR 125 dB (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni; https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: 'Distortion (1kHz, 0dBFs/–30dBFs) 0.0009% / 0.0038% (op-amp)' – 0 dBFS op-amp value stored; tube mode ~0.32–0.36% at full level. Rated THD+N 0.0003% (https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf: digital jitter 116 ps (CD) / 145 ps (USB, 48 kHz/24-bit) – worst stored",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://hifinews.com/content/unison-research-cd-uno-cd-player: ESS Sabre ES9018K2M; https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni, https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://karma-av.co.uk/wp-content/uploads/2025/01/HFN-Oct-Unison-Research-CD-Uno_Reprint-LOW.pdf",
+    "https://hifinews.com/content/unison-research-cd-uno-cd-player",
+    "https://manualmachine.com/unisonresearch/unicocdunoblack/27786288-uni",
+    "https://www.stereonet.com/news/unison-research-cd-uno-and-due-amplifier-now-in-uk",
+    "https://www.hifipig.com/?p=46716",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/unico-cd-uno"
+  ],
+  "notes": "CD player/USB DAC: ES9018K2M + NE5532AD I/V, XMOS USB; output switchable by remote between a 12AU7/ECC82 Class A tube stage and an op-amp path, both into a discrete Class A buffer; 3 digital filters. Ports (HFN, stereonet, hifipig, manual spec page): inputs.0 USB-B, inputs.1 Toslink; Bluetooth receiver (44.1/48 kHz, 16 bit) not modelled; outputs.0 RCA (no XLR), outputs.1 S/PDIF coax out. Manual p.3 text mentions coax and AES/EBU INPUTS (apparently copied from the CD Due manual) – contradicted by its own spec page, HFN and hifipig; not modelled. MEASURED (Hi-Fi News lab, Oct 2025 reprint): 2.6 V op-amp / 2.7 V tube, Zout <1 Ω, A-wtd S/N 110.8 dB op-amp / 100.4 dB tube (USB 108.5), THD 0.0009%/0.0038% at 0/−30 dBFS (op-amp), tube mode ~0.32–0.36% at 0 dBFS, FR 0 to −0.85 dB 20 Hz–20 kHz, −8.2 dB at 90 kHz (USB, filter 1), jitter 116 ps CD / 145 ps USB, 13 W. RATED (manual): DAC SNR 125 dB, THD+N 0.0003%, USB 384 kHz, DSD256 'Ready' (HFN says DSD128 – 5.6 MHz kept, verify). Digital-out rate not published."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dan-clark-audio-e3",
+  "name": "E3",
+  "category": "headphone",
+  "manufacturer": "Dan Clark Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 23.4,
+          "sensitivity": {
+            "value": 85.0,
+            "unit": "dB/mW"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-e3.php (RAA measured: average 40 Hz-15 kHz 23.5 / 23.2 Ω L/R, same at 1 kHz → mean 23.35 ≈ 23.4 Ω). CONFLICT: https://www.headphonecheck.com/test/dan-clark-audio-e3/ measured average 27.75 Ω; rated 27 Ω (https://danclarkaudio.com/e3-2.html, https://techpowerup.com/review/dan-clark-audio-e3-closed-back-headphones/4.html)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-e3.php (RAA measured: 85.1 / 84.8 dB/mW SPL L/R average 100 Hz-10 kHz → mean 84.95 ≈ 85.0 dB/mW; 101.4/101.2 dB/V avg, 99.3/99.9 dB/V at 1 kHz). Rated '~90 dB/mW' (https://danclarkaudio.com/e3-2.html, https://techpowerup.com/review/dan-clark-audio-e3-closed-back-headphones/4.html) – ~5 dB higher than measured",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/dan-clark-audio-e3.php",
+    "https://www.headphonecheck.com/test/dan-clark-audio-e3/",
+    "https://danclarkaudio.com/e3-2.html",
+    "https://techpowerup.com/review/dan-clark-audio-e3-closed-back-headphones/4.html"
+  ],
+  "notes": "Closed-back planar, 5th-gen DCA driver, AMTS, 455 g (SKU E300; single current version). RATED: 27 Ω, ~90 dB/mW (danclarkaudio.com; TechPowerUp quotes the same). MEASURED kept: RAA 23.4 Ω (flat 40 Hz–15 kHz) and 85.0 dB/mW (avg 100 Hz–10 kHz, RAA's dB/mW computed at its own measured Z). Headphonecheck.com measured 27.75 Ω average (agrees with rated; its 91.15 dB sensitivity has no stated reference – not used). Impedance status verify because the two benches differ by ~4 Ω; sensitivity rated ~90 dB/mW looks optimistic vs RAA 85.0. VIVO cable, 1/4\"/XLR/2.5/3.5/4.4 mm terminations; modelled as unbalanced TRS. danclarkaudio.com page read from a stored copy (Oct 2026)."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "unison-research-reference-mono",
+  "name": "Reference (mono)",
+  "category": "tube_amp_se",
+  "manufacturer": "Unison Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40500,
+          "inputSensitivityVrms": 3.18
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7800,
+          "inputSensitivityVrms": 3.18
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 4,
+              "watts": 59
+            },
+            {
+              "ohm": 8,
+              "watts": 52.7
+            },
+            {
+              "ohm": 16,
+              "watts": 31
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.3,
+          "gainDb": 16.2,
+          "inputSensitivityVrms": 3.18
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements: single-ended input impedance 'at 40.5k ohms at 20Hz and 1kHz' (39k at 20 kHz). Rated 47 kΩ RCA (https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications; https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: measured 1% THD+N clipping 52.7 W/8 Ω → √(52.7·8) = 20.53 Vrms; measured gain 16.2 dB (identical for both input types, https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements) → 20.53 / 10^(16.2/20) = 20.53 / 6.457 = 3.18 Vrms for 1%-THD output. With rated 70 W/8 Ω (https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html) it would be √560/6.457 = 3.66 V (RCA input)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements: 'The balanced input impedance was slightly lower than the specified value, at 7.8k ohms across the audioband'. Rated 10 kΩ XLR (https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications; https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: measured 1% THD+N clipping 52.7 W/8 Ω → √(52.7·8) = 20.53 Vrms; measured gain 16.2 dB (identical for both input types, https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements) → 20.53 / 10^(16.2/20) = 20.53 / 6.457 = 3.18 Vrms for 1%-THD output. With rated 70 W/8 Ω (https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html) it would be √560/6.457 = 3.66 V (XLR input – same gain as RCA)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements: clipping at 1% THD+N (1 kHz): 31 W/16 Ω ('both output taps'), 52.7 W/8 Ω, 59 W/4 Ω (8 Ω and 4 Ω figures from the 8 Ω tap per figure labels – which tap was used for 4 Ω is not clear); 3% THD+N: 42.5/62/65 W; 'reached its specified maximum power of 75W at almost 10% THD+N'. Rated 70 W (https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html; https://www.auditorium.de/en/hi-fi/components/amplifiers/power-amplifiers/mono/unison-research-reference-mono-tube-power-amplifier-mahogany) / 80 W into 8 Ω (https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications) – measured 1% figures kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "4 Ω output tap (rated taps 4 and 8 Ω: https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications; outputs '4 Ohms / 8 Ohms - Bi-wiring' https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements: output impedance 'at 0.3 ohms at 20Hz and 1kHz and 0.2 ohms at 20kHz', same from both taps. Maker publishes no damping factor",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements: 'The gain was identical, at a low 16.2dB, with both types of inputs' (both taps). Rated feedback 14 dB (https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications), no rated gain",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: measured 1% THD+N clipping 52.7 W/8 Ω → √(52.7·8) = 20.53 Vrms; measured gain 16.2 dB (identical for both input types, https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements) → 20.53 / 10^(16.2/20) = 20.53 / 6.457 = 3.18 Vrms for 1%-THD output. With rated 70 W/8 Ω (https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html) it would be √560/6.457 = 3.66 V",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-measurements",
+    "https://www.stereophile.com/content/unison-research-reference-monoblock-power-amplifier-specifications",
+    "https://stereophile.com/content/unison-research-reference-monoblock-power-amplifier",
+    "https://soundapproach.com/unison-research-reference-mono-tube-amplifier.html",
+    "https://www.auditorium.de/en/hi-fi/components/amplifiers/power-amplifiers/mono/unison-research-reference-mono-tube-power-amplifier-mahogany"
+  ],
+  "notes": "Mono 'double parallel single-ended' Class A: 4× 845 + ECC82 + ECC83 (Stereophile sidebar; soundapproach lists 2× ECC82), 14 dB feedback, ~400 VA. Ports: inputs.0 RCA, inputs.1 XLR (rear switch selects), outputs.0 speaker – separate 4 Ω and 8 Ω taps (Stereophile: 'the two sets of binding posts are connected in parallel'; gain and Zout identical from both taps) modelled as one speaker_out. MEASURED (Stereophile, J. Atkinson, Sep 2025): gain 16.2 dB, Zin 40.5 kΩ RCA / 7.8 kΩ XLR, Zout 0.3 Ω (0.2 Ω @20 kHz), 1% clipping 31/52.7/59 W into 16/8/4 Ω, 3% 42.5/62/65 W, 75 W at ~10%; S/N 93.8 dB A-wtd re 1 W/8 Ω; FR ±0.2 dB into sim. speaker, +3 dB peak 50–60 kHz into resistive loads; polarity non-inverting. RATED: 70 W (soundapproach, auditorium) vs 80 W/8 Ω (Stereophile sidebar) vs 75 W 'specified maximum' (Stereophile text) – conflicting, measured kept; Zin 47 kΩ RCA / 10 kΩ XLR; 20 Hz–30 kHz. Very low gain (16.2 dB, ~3.2 V for full power) – most passive/low-output preamps will not drive it to full power. Price: Stereophile sidebar $49,998 per pair."
+}
