@@ -22,7 +22,9 @@
         "balanced": false,
         "specs": {
           "kind": "digital_out",
-          "formats": ["pcm"],
+          "formats": [
+            "pcm"
+          ],
           "maxSampleRateKhz": 44.1,
           "maxBitDepth": 16
         }
@@ -33,7 +35,9 @@
         "balanced": false,
         "specs": {
           "kind": "digital_out",
-          "formats": ["pcm"],
+          "formats": [
+            "pcm"
+          ],
           "maxSampleRateKhz": 44.1,
           "maxBitDepth": 16,
           "galvanicIsolation": true
@@ -53,25 +57,25 @@
       "status": "verify"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://hifinews.com/node/130799: 'maximum 2.2V output'; rated 'Output Level 2V RMS' (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf; https://analogueseduction.net/exposure/xmcdplayer.html) – measured kept",
+      "source": "https://hifinews.com/node/130799: 'maximum 2.2V output'; rated 'Output Level 2V RMS' (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf; https://analogueseduction.net/exposure/xmcdplayer.html) – measured kept; analogue out 'stereo RCAs' (https://www.hifichoice.com/content/exposure-xm-cd)",
       "confidence": "measured",
       "status": "filled",
       "corroborated": true
     },
     "outputs.1.formats": {
-      "source": "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf and https://analogueseduction.net/exposure/xmcdplayer.html: digital outputs 'SP/DIF, Coaxial and \"Toslink\" Optical'; https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader: 'digital coaxial and optical outputs'. CD-only player, no upsampling stated → Red Book PCM",
+      "source": "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf and https://analogueseduction.net/exposure/xmcdplayer.html: digital outputs 'SP/DIF, Coaxial and \"Toslink\" Optical'; https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader: 'digital coaxial and optical outputs'. CD-only player, no upsampling stated → Red Book PCM; https://www.hifichoice.com/content/exposure-xm-cd: 'Digital outputs: 1x optical; 1x coaxial' (coax is a BNC socket)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "outputs.1.maxSampleRateKhz": {
-      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 44.1 kHz assumed from disc format",
-      "confidence": "rated",
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 44.1 kHz assumed from disc format; https://www.hifichoice.com/content/exposure-xm-cd: no upsampler/output-format line either (only the PCM1716's internal 8x oversampling filter) – value inferred from the Red Book medium, not published",
+      "confidence": "inferred",
       "status": "verify"
     },
     "outputs.1.maxBitDepth": {
-      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 16-bit assumed from disc format",
-      "confidence": "rated",
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 16-bit assumed from disc format; https://www.hifichoice.com/content/exposure-xm-cd: no upsampler/output-format line either (only the PCM1716's internal 8x oversampling filter) – value inferred from the Red Book medium, not published",
+      "confidence": "inferred",
       "status": "verify"
     },
     "outputs.2.formats": {
@@ -81,13 +85,13 @@
       "corroborated": true
     },
     "outputs.2.maxSampleRateKhz": {
-      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 44.1 kHz assumed from disc format",
-      "confidence": "rated",
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 44.1 kHz assumed from disc format; https://www.hifichoice.com/content/exposure-xm-cd: no upsampler/output-format line either (only the PCM1716's internal 8x oversampling filter) – value inferred from the Red Book medium, not published",
+      "confidence": "inferred",
       "status": "verify"
     },
     "outputs.2.maxBitDepth": {
-      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 16-bit assumed from disc format",
-      "confidence": "rated",
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 16-bit assumed from disc format; https://www.hifichoice.com/content/exposure-xm-cd: no upsampler/output-format line either (only the PCM1716's internal 8x oversampling filter) – value inferred from the Red Book medium, not published",
+      "confidence": "inferred",
       "status": "verify"
     },
     "outputs.2.galvanicIsolation": {
@@ -117,7 +121,8 @@
     "https://hifinews.com/node/130799",
     "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf",
     "https://analogueseduction.net/exposure/xmcdplayer.html",
-    "https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader"
+    "https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader",
+    "https://www.hifichoice.com/content/exposure-xm-cd"
   ],
-  "notes": "Compact top-loading XM-series CD player, no digital inputs. Ports: outputs.0 RCA analogue (maker lists one 2 V analogue output, no XLR mentioned in any source), outputs.1 S/PDIF coax, outputs.2 Toslink. MEASURED (Hi-Fi News lab report, XM CD/XM5 twin review, hifinews.com/node/130799): 2.2 V max output, Zout 98 Ω midband rising to 295 Ω at 20 Hz, A-wtd S/N 99.3 dB, distortion 0.0010–0.018 % (0 dBFS, 20 Hz–20 kHz), ~−0.2 dB at 20 kHz, jitter 160 ps, 9 W. RATED (Exposure data sheet via hifi-regler.de; Analogue Seduction): 2 V RMS, FR 20 Hz–20 kHz ±0.25 dB, THD <0.008 %, S/N >100 dB A-wtd, PCM1716 24-bit DAC, <15 W. FOR THE CHECKER: (1) Zout stored at midband 98 Ω – ~295 Ω at 20 Hz; (2) dynamicRangeDb = HFN A-wtd S/N; (3) thdPlusNPct = HFN 1 kHz 0 dBFS 'distortion'; (4) digital-out 44.1/16 inferred from CD-only design; (5) the 2026 Exposure brochure (exposurehifi.com) could not be fetched to confirm the current spec – data sheet is the launch-era one."
+  "notes": "Compact top-loading XM-series CD player, no digital inputs. Ports: outputs.0 RCA analogue (maker lists one 2 V analogue output, no XLR mentioned in any source), outputs.1 S/PDIF coax, outputs.2 Toslink. MEASURED (Hi-Fi News lab report, XM CD/XM5 twin review, hifinews.com/node/130799): 2.2 V max output, Zout 98 Ω midband rising to 295 Ω at 20 Hz, A-wtd S/N 99.3 dB, distortion 0.0010–0.018 % (0 dBFS, 20 Hz–20 kHz), ~−0.2 dB at 20 kHz, jitter 160 ps, 9 W. RATED (Exposure data sheet via hifi-regler.de; Analogue Seduction): 2 V RMS, FR 20 Hz–20 kHz ±0.25 dB, THD <0.008 %, S/N >100 dB A-wtd, PCM1716 24-bit DAC, <15 W. FOR THE CHECKER: (1) Zout stored at midband 98 Ω – ~295 Ω at 20 Hz; (2) dynamicRangeDb = HFN A-wtd S/N; (3) thdPlusNPct = HFN 1 kHz 0 dBFS 'distortion'; (4) digital-out 44.1/16 inferred from CD-only design; (5) the 2026 Exposure brochure (exposurehifi.com) could not be fetched to confirm the current spec – data sheet is the launch-era one. CHECK 2026-12-18: all values re-confirmed against HFN node/130799 (text gives 97 Ω midband, table 98–295 Ω), hifi-regler data sheet and HiFi Choice. Digital-out 16/44.1 fields relabelled confidence rated→inferred (maker publishes no output format; Red Book medium, no upsampler mentioned) – still status verify. HiFi Choice confirms RCA analogue out and a BNC (not RCA) coax digital out – modelled as connector 'coax'."
 }
