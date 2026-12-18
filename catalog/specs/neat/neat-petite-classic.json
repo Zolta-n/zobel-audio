@@ -22,7 +22,7 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx ('Nominal impedance: 6 ohms'); https://the-ear.net/review-hardware/neat-petite-classic/ ('6 Ohms/4 Ohms'); https://www.whathifi.com/reviews/neat-petite-classic ('6 ohms'); https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/ ('4–6 Ohms'). Neat leaflet https://www.richersounds.com/content/product_files/NEAT_PET_CLA.pdf says '8 ohms nominal. 6 Ohms minimum' – see notes.",
+      "source": "https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx ('Nominal impedance: 6 ohms'); https://the-ear.net/review-hardware/neat-petite-classic/ ('6 Ohms/4 Ohms'); https://www.whathifi.com/reviews/neat-petite-classic ('6 ohms'); https://www.richersounds.com/neat-acoustics-petite-classic-black/ ('Impedance (ohms): 6'); https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/ ('4–6 Ohms')",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -34,13 +34,13 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://the-ear.net/review-hardware/neat-petite-classic/ ('87dB @ 2.83v/1m'); Neat leaflet https://www.richersounds.com/content/product_files/NEAT_PET_CLA.pdf ('(2.83v/1m) 87 dB/1 watt'); https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx ('87dB / 1 watt'); https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/ ('87dB ... one watt at one metre'). Stored as the 2.83 V figure because Neat's leaflet heads it '2.83v/1m'; not converted – see notes.",
+      "source": "https://the-ear.net/review-hardware/neat-petite-classic/ ('87dB @ 2.83v/1m'); https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx ('87dB / 1 watt'); https://www.richersounds.com/neat-acoustics-petite-classic-black/ ('87 dB'); https://www.whathifi.com/reviews/neat-petite-classic ('87dB'); https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/ ('87dB linear for one watt at one metre'). Stored as the 2.83 V figure (The Ear; Neat's leaflets head the figure '(2.83v/1m) … dB/1 watt'); not converted – see notes.",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "Neat publishes no power handling; upper end of recommended amplifier power 25–150 W (https://www.richersounds.com/content/product_files/NEAT_PET_CLA.pdf; https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx; https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/)",
+      "source": "Neat publishes no power handling; upper end of recommended amplifier power 25–150 W (https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx '25–150 watts per channel'; https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/ '25–150 watts'); https://www.richersounds.com/neat-acoustics-petite-classic-black/ 'Power Rating (Watts): 150' agrees",
       "confidence": "estimated_typical",
       "status": "verify",
       "corroborated": true
@@ -49,10 +49,10 @@
   "missing_fields": [],
   "sources": [
     "https://audiot.co.uk/p-31025-neat-petite-classic-standmount-speakers-audio-t.aspx",
-    "https://www.richersounds.com/content/product_files/NEAT_PET_CLA.pdf",
     "https://the-ear.net/review-hardware/neat-petite-classic/",
     "https://www.whathifi.com/reviews/neat-petite-classic",
-    "https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/"
+    "https://hifiplus.com/articles/neat-acoustics-petite-classic-stand‑mount-loudspeaker/",
+    "https://www.richersounds.com/neat-acoustics-petite-classic-black/"
   ],
-  "notes": "Standmount; rated 35 Hz–22 kHz (Audio T) / 30 Hz–22 kHz (hi-fi+). Impedance conflict: Neat leaflet NEAT_PET_CLA says 8 Ω nominal / 6 Ω minimum, while Audio T, The Ear, What Hi-Fi and hi-fi+ all give 6 Ω / 4 Ω; the majority (and the more conservative load) is stored – the leaflet may be an older Petite revision. Sensitivity unit: Neat writes '(2.83v/1m) 87 dB/1 watt'. If it were truly 1 W into 6 Ω, the 2.83 V figure would be 87 + 10·log10(8.0089/6) = 88.3 dB (inverse of sensitivityDbPer1W in src/units.ts); kept at 87 dB (the lower, safer value) because the leaflet and The Ear state 2.83 V. No bench measurement found. neatacoustics.com product page could not be fetched (tool provenance block), so manufacturer figures come from Neat's instruction leaflet hosted by Richer Sounds and from dealer/review copy of Neat's specs."
+  "notes": "Standmount; rated 35 Hz–22 kHz (Audio T) / 30 Hz–22 kHz (hi-fi+, Richer Sounds). Sensitivity unit: Audio T/hi-fi+ write '87 dB/1 watt', The Ear '87dB @ 2.83v/1m'. If it were truly 1 W into 6 Ω, the 2.83 V figure would be 87 + 10·log10(8.0089/6) = 88.3 dB (inverse of sensitivityDbPer1W in src/units.ts); kept at 87 dB (the lower, safer value). No bench measurement found. neatacoustics.com product page could not be fetched (tool provenance block). Check 2026-12-18: the Richer Sounds leaflet NEAT_PET_CLA.pdf previously cited is for the Neat PETITE SX (text: 'Neat PETITE SX loudspeakers'; 8 Ω nominal / 6 Ω min, 87 dB, 25–150 W), not the Petite Classic – removed as a source; the 8/6 Ω 'impedance conflict' is therefore an older-model figure, not a Classic conflict. Values unchanged; all re-confirmed against Audio T, The Ear, What Hi-Fi, hi-fi+ and the Richer Sounds product page (added)."
 }
