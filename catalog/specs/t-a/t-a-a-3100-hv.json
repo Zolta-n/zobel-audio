@@ -1,0 +1,112 @@
+{
+  "id": "t-a-a-3100-hv",
+  "name": "A 3100 HV",
+  "category": "power_amp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 23100,
+          "inputSensitivityVrms": 1.18
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": 2.32
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 324
+            },
+            {
+              "ohm": 4,
+              "watts": 536
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.125,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 2.32
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements: unbalanced input impedance 23.1 kΩ at 20 Hz and 1 kHz, 19.9 kΩ at 20 kHz (1 kHz value stored). Rated 25 kΩ (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf; https://www.ta-hifi.de/wp-content/uploads/A_3100_HV_D_GB.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω High Power mode (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf) → √(300×8) = 48.99 V; Stereophile measured unbalanced gain 32.4 dB (https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements; T+A rated RCA gain 32.4 dB, same) → 48.99 / 10^(32.4/20) = 48.99 / 41.69 = 1.175 ≈ 1.18 V. T+A's 'RCA 600 mV' is for 25 V out, not full power",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements: balanced input impedance 35 kΩ at 20/100 Hz, 32 kΩ at 1 kHz, 24 kΩ at 20 kHz (1 kHz value stored). Rated 50 kΩ (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: √(300×8) = 48.99 V (rated, https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf) / 10^(26.5/20) = 48.99 / 21.13 = 2.32 V; gain 26.5 dB balanced measured by Stereophile (https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements) and rated XLR 26.5 dB by T+A. T+A's 'XLR 1200 mV' is for 25 V out (manual: 'UA = UO = 25 Veff')",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements: High Power stereo, 1% THD+N: 324 W/8 Ω, 536 W/4 Ω (2 Ω not tested in stereo; parallel-mono 376/701/1107 W at 8/4/2 Ω; High Current stereo 87/156/283 W). Rated 300 W/8 Ω, 500 W/4 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf; https://www.ta-hifi.de/wp-content/uploads/A_3100_HV_D_GB.pdf; https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf: 'The speaker impedance must be at least 4 Ohm (DIN)'; same manual: High Current mode recommended for loads below 2.5 Ω, output stages rated down to 2 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements: 0.04 Ω at low/mid frequencies in High Power stereo, rising to 0.125 Ω at 20 kHz (upper value stored, as for A 3000 HV); High Current mode 0.073 Ω at 20 kHz. Rated DF >65 at 4 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf) → 4/65 ≤ 0.062 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements: 26.5 dB balanced, 32.4 dB unbalanced (1 kHz, 8 Ω; same in parallel-mono). Rated XLR 26.5 dB / RCA 32.4 dB (https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf). Balanced value stored (as A 3000 HV)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: same as inputs.1 (XLR): 48.99 V / 21.13 = 2.32 V (rated 300 W/8 Ω, gain 26.5 dB balanced)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-measurements",
+    "https://www.stereophile.com/content/ta-3100-hv-reference-power-amplifier-specifications",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_A3100_HV_DE_EN.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/A_3100_HV_D_GB.pdf",
+    "https://darko.audio/2026/07/tas-new-flagship-power-amplifier-does-true-class-a/",
+    "https://www.stereonet.com/hi/news/ta-doubles-down-on-hv-power-with-flagship-amp-streaming-dac-pre"
+  ],
+  "notes": "2026 HV flagship stereo power amp, successor to A 3000 HV (US$29,900). Fully balanced dual-mono; switchable High Power (class AB) / High Current (class A up to ~75 W mono, AB up to 140 W mono) modes; parallel (not bridged) mono mode; optional PS 3100 HV supply. Ports: inputs.0 RCA, inputs.1 XLR (one pair each; mono uses left socket); outputs.0 speakers A+B (one port). Values model High Power stereo mode. Rated: 300/500 W 8/4 Ω (peak 380/700), mono 380/650 W; Stereophile spec sidebar High Current stereo 22/11 W class A, 70/135 W class AB at 8/4 Ω; DF >65 @4 Ω; S/N >115 dB; THD <0.03%; Zin RCA 25 kΩ / XLR 50 kΩ (measured 23.1 / 32 kΩ at 1 kHz, stored); gain RCA 32.4 / XLR 26.5 dB (measured identical). T+A's input sensitivity 600 mV RCA / 1200 mV XLR is for 25 Vrms output (≈78 W/8 Ω), so full-power sensitivities are derived (1.18 / 2.32 V). Power stored = Stereophile measured 324/536 W (RUNBOOK: measured over rated) – note A 3000 HV precedent stored rated when measured exceeded it; owner may want one rule. Stereophile measurements dated 30 Oct 2026 online (no print issue shown); S/N 87.4 dB A-wtd re 1 W."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "t-a-m-40-hv",
+  "name": "M 40 HV",
+  "category": "power_amp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 3.29
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 540
+            },
+            {
+              "ohm": 4,
+              "watts": 940
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.067,
+          "gainDb": 26.1,
+          "inputSensitivityVrms": 3.29
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 550 W/8 Ω High Power mode (https://ta-hifi.de/en/support/hv-serie/support-m-40-hv; https://www.ta-hifi.de/wp-content/uploads/M40_8_Seiter_GB.pdf) → √(550×8) = 66.33 V; HFN measured gain +26.1 dB (https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report; spec-box sensitivity labelled balanced) → 66.33 / 10^(26.1/20) = 66.33 / 20.18 = 3.29 V. HFN also measured 3315 mV for 500 W (balanced)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report: 'Power output (<1% THD, 8/4ohm): 540W / 940W (130W/250W, HC)'; dynamic 600 W / 1.16 kW / 2.05 kW / 3.47 kW into 8/4/2/1 Ω. Rated 550 W/8 Ω, 1000 W/4 Ω (https://ta-hifi.de/en/support/hv-serie/support-m-40-hv). stereoplay 7/2018 measured 502/899 W at 3% THD (https://www.ta-hifi.de/wp-content/uploads/stereoplay_7_2018_M-40-HV_web.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-m-40-hv: power rated into 8 and 4 Ω only; no explicit minimum load published (user manual blocked). HFN dynamic power to 1 Ω (https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report: 'Output imp. (20Hz–20kHz/100kHz): 0.060–0.067ohm / 0.125ohm' (upper audio-band value stored). Rated DF >115 at 4 Ω (https://www.ta-hifi.de/wp-content/uploads/M40_8_Seiter_GB.pdf) → 4/115 ≤ 0.035 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report: 'Overall gain remains unchanged at +26.1dB' (both modes); spec box 142 mV for 0 dBW (2.83/0.142 = 26.0 dB), labelled balanced. T+A publishes no gain",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: same as inputs.1 (XLR): 66.33 V / 20.18 = 3.29 V (rated 550 W/8 Ω, HFN gain 26.1 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 0, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 1, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 2, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 2, "field": "inputSensitivityVrms" }
+  ],
+  "sources": [
+    "https://hifinews.com/content/ta-m-40-hv-power-amplifier-lab-report",
+    "https://hifinews.com/content/ta-m-40-hv-power-amplifier",
+    "https://ta-hifi.de/en/support/hv-serie/support-m-40-hv",
+    "https://www.ta-hifi.de/wp-content/uploads/M40_8_Seiter_GB.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/stereoplay_7_2018_M-40-HV_web.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/audio_6_2019_M40.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-mono/m-40-hv",
+    "https://www.auditorium.de/en/hi-fi/components/amplifiers/power-amplifiers/mono/t-a-m-40-hv-v-1.0-mono-power-amplifier-black-silver"
+  ],
+  "notes": "Solid-state HV mono power amp (price per unit). Switchable High Power (class AB) / High Current mode (up to 60 W pure class A, 250 W class AB). Ports: inputs.0 RCA, inputs.1 XLR 3-pin, inputs.2 XLR 4-pin (T+A system input: balanced line audio plus trigger voltage, per HFN review); outputs.0 two output stages / speaker terminal pairs modelled as one port. Values model High Power mode. Rated: 550/1000 W 8/4 Ω (peak 570/1070 W; 'well over 1500 W into 2 Ω' brochure text), DF >115 @4 Ω, S/N >114 dB, THD <0.009% (5 W/4 Ω). T+A publishes NO input sensitivity, input impedance or gain (support page, brochure, hifiverse, auditorium, hifireport all silent) → Zin null on all inputs; RCA and XLR4 sensitivity null (unbalanced gain unknown). Bench HFN (no issue date on page): gain +26.1 dB, 142 mV for 0 dBW / 3315 mV for 500 W (balanced), Zout 0.060–0.067 Ω, 540/940 W <1% (stored, below rated 550/1000 W per RUNBOOK measured-first rule), A-wtd S/N 86.1 dB re 0 dBW. stereoplay 7/2018: 502/899 W (3%), ~1400 W into 2 Ω (text). Brochure: High Power mode suits speakers 'higher than 6 Ohms' – min load 4 Ω stored = lowest rated load (verify). BLOCKED: user manual https://www.ta-hifi.de/wp-content/uploads/um_m40hv_de_en.pdf (fetch tool provenance refusal) – FOR THE CHECKER: take input impedance/sensitivity and DIN minimum load from it."
+}

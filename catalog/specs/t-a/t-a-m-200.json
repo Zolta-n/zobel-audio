@@ -1,0 +1,113 @@
+{
+  "id": "t-a-m-200",
+  "name": "M 200",
+  "category": "power_amp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5800,
+          "inputSensitivityVrms": 1.13
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.26
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 210
+            },
+            {
+              "ohm": 4,
+              "watts": 403
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.04,
+          "gainDb": 25.4,
+          "inputSensitivityVrms": 2.26
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: 'High level (RCA) 1,13 Veff / 5,8 kOhms'; https://www.ta-hifi.de/en/audiosystems/series-200/m-200-mono-power-amplifier/ and https://www.ta-hifi.de/wp-content/uploads/M_200_2_Seiter_GB_web.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: RCA 1.13 Veff (nominal); product page and leaflet same. Check: √(210×8) = 40.99 V / 1.13 V = 36.3× ≈ 31.2 dB vs rated 31.4 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: 'Balanced (XLR) 2,26 Veff / 20 kOhms'; product page and leaflet same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: XLR 2.26 Veff (nominal); https://www.ta-hifi.de/en/audiosystems/series-200/m-200-mono-power-amplifier/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/Stereo_10_2022_M_200_Testbericht.pdf: Dauerleistung 210 W/8 Ω, 403 W/4 Ω; Impulsleistung 603 W/4 Ω. Rated 210 W/8 Ω, 420 W/4 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: 'When connecting only one loudspeaker, the speaker impedance must be at least 4 ohms (DIN rating)'; two speakers at least 8 Ω each",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: STEREO 10/2022 measured damping factor at 4 Ω 100/101/107 at 63 Hz/1 kHz/14 kHz (https://www.ta-hifi.de/wp-content/uploads/Stereo_10_2022_M_200_Testbericht.pdf; DF switch setting not stated) → 4 / 100 = 0.04 Ω (worst case). Rated DF HI 800 (https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf) → 8/800 = 0.01 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated gain 31.4 dB (×37, RCA) (https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf) − 20·log10(2.26 / 1.13) = 31.4 − 6.02 = 25.4 dB for the XLR input (balanced value stored, as A 3100 HV / A 200; sister A 200 measured 31/25 dB RCA/XLR by audio 6/2022)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf: XLR 2.26 Veff (balanced, matches stored gain)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.ta-hifi.de/wp-content/uploads/Stereo_10_2022_M_200_Testbericht.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_M200_100_DE_EN.pdf",
+    "https://www.ta-hifi.de/en/audiosystems/series-200/m-200-mono-power-amplifier/",
+    "https://www.ta-hifi.de/wp-content/uploads/M_200_2_Seiter_GB_web.pdf"
+  ],
+  "notes": "Series 200 mono power amp (price per unit), class D (Purifi-based like A 200 – not stated in sources read). Ports: inputs.0 RCA, inputs.1 XLR; outputs.0 speakers A+B (one port). STEREO lists 'je 1 x Cinch und XLR als Eingang und Ausgang' – loop-through outputs not in T+A docs, not modelled. Rated: 210/420 W 8/4 Ω, Zin RCA 5.8 kΩ / XLR 20 kΩ, sensitivity RCA 1.13 V / XLR 2.26 V, gain 31.4 dB (×37, RCA), DF 800 / LO >70, S/N 113 dB, THD/IMD <0.002%. Bench STEREO 10/2022 (T+A reprint): 210/403 W (stored; 4 Ω below rated 420 W, measured-first rule), 603 W impulse 4 Ω, DF @4 Ω 100–107 (far below rated 800 – setting unknown, Zout 0.04 Ω stored derived/verify), S/N 70/90 dB at 50 mW/5 W, -3 dB 72 kHz. XLR gain derived 25.4 dB (no measured XLR gain for M 200)."
+}

@@ -1,0 +1,441 @@
+{
+  "id": "t-a-r-2500-r",
+  "name": "R 2500 R",
+  "category": "integrated",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 5200,
+          "inputSensitivityVrms": 0.737,
+          "maxInputVrms": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 41000,
+          "inputSensitivityVrms": 0.382,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 41000,
+          "inputSensitivityVrms": 0.382,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 140
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.02,
+          "gainDb": 38.85,
+          "inputSensitivityVrms": 0.382
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 48,
+          "maxOutputVrms": 9.5,
+          "gainDb": 7.35
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6.6,
+          "maxVrms": 7,
+          "maxCurrentMa": 37.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 45
+            },
+            {
+              "ohm": 300,
+              "mw": 163
+            }
+          ],
+          "gainDb": 11.04
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "T+A Quadruple converter (4× 32-bit sigma-delta per channel, 705.6/768 kSps) + T+A True-1-Bit DSD (to DSD512)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: balanced input impedance 5.2 kΩ across the audioband; rated 5 kΩ (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten 'XLR IN 1: 500 mVeff … 8 Veff / 5 kOhm'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "√(140 W × 8 Ω) = 33.47 V ÷ 10^(33.14/20) = 45.4 → 0.737 V. Gain 33.14 dB balanced→speaker 8 Ω measured (https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements); rated 140 W/8 Ω (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/). T+A states '500 mVeff … 8 Veff' (range, not full-output sensitivity)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: XLR IN 1 '500 mVeff … 8 Veff / 5 kOhm' – top of range read as max input (T+A range convention, verify); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: unbalanced input impedance 41 kΩ at 20 Hz and 1 kHz, 32 kΩ at 20 kHz; rated 20 kΩ (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf 'Cinch IN 2, IN 3: 250 mVeff … 4 Veff / 20 kOhm'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "√(140 W × 8 Ω) = 33.47 V ÷ 10^(38.85/20) = 87.6 → 0.382 V. Gain 38.85 dB unbalanced→speaker 8 Ω measured (https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements); rated 140 W/8 Ω (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/). T+A states '250 mVeff … 4 Veff' (range; 250 mV would imply 42.5 dB gain, not seen on the bench)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: Cinch IN 2, IN 3 '250 mVeff … 4 Veff / 20 kOhm' – top of range read as max input (T+A range convention, verify); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: unbalanced input impedance 41 kΩ at 20 Hz and 1 kHz, 32 kΩ at 20 kHz; rated 20 kΩ (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf 'Cinch IN 2, IN 3: 250 mVeff … 4 Veff / 20 kOhm'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "√(140 W × 8 Ω) = 33.47 V ÷ 10^(38.85/20) = 87.6 → 0.382 V. Gain 38.85 dB unbalanced→speaker 8 Ω measured (https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements); rated 140 W/8 Ω (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/). T+A states '250 mVeff … 4 Veff' (range; 250 mV would imply 42.5 dB gain, not seen on the bench)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.maxInputVrms": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: Cinch IN 2, IN 3 '250 mVeff … 4 Veff / 20 kOhm' – top of range read as max input (T+A range convention, verify); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: S/P-DIF 1× coax, 2× optical '32…192 kHz / 16-24 Bit', DSD64 (DoP); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 32…192 kHz; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same; https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements-page-2: S/PDIF data accepted up to 192 kHz (input type not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 16-24 bit; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: DSD64 via DoP on S/P-DIF → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: S/P-DIF 1× coax, 2× optical '32…192 kHz / 16-24 Bit', DSD64 (DoP); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 32…192 kHz; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same; https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements-page-2: S/PDIF data accepted up to 192 kHz (input type not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 16-24 bit; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: DSD64 via DoP on S/P-DIF → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: S/P-DIF 1× coax, 2× optical '32…192 kHz / 16-24 Bit', DSD64 (DoP); https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 32…192 kHz; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same; https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements-page-2: S/PDIF data accepted up to 192 kHz (input type not stated)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: S/P-DIF 16-24 bit; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: DSD64 via DoP on S/P-DIF → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf: USB DAC up to 768 kSps (PCM), DoP256 and DSD512; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements-page-2: USB accepted 24-bit data at 44.1–768 kHz; rated 768 kSps (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: DSD512 via USB (Windows driver / Linux kernel ≥4.4) → 22.6 MHz; https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.usbMode": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: USB device mode 'asynchronous transfer'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: '250 Watt @ 4 Ohm', '140 Watt @ 8 Ohm'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same. Measured https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: 151 W/8 Ω, 280 W/4 Ω at 1% THD+N; https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf: 147 W/8 Ω, 234 W/4 Ω, 112 W/2 Ω (Musikleistung). No 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf/https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: power rated into 4 Ω (lowest rated load); manual: with speakers A+B both in use each pair must be ≥8 Ω (DIN). https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf measured 112 W into 2 Ω",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: loudspeaker output impedance 0.02 Ω, 20 Hz–20 kHz. Rated damping factor >65 (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/) → 8/65 = 0.123 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: voltage gain to speaker outputs into 8 Ω 38.85 dB from unbalanced inputs (33.14 dB balanced), volume at maximum '85'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "RCA: 33.47 V (140 W/8 Ω rated) ÷ 10^(38.85/20) → 0.382 V (gain measured, https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements); XLR 0.737 V. Rated range starts at 250 mV (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: preamp output impedance 48 Ω at 1 kHz and 20 kHz, 147 Ω at 20 Hz; rated 47 Ω (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Technische Daten: PRE OUT Cinch 'nom 1 Veff, max 9,5 Veff / 47 Ohm'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: gain to preamp outputs 7.35 dB unbalanced input (1.46 dB balanced), volume max",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: headphone output impedance 6.6 Ω at 20 Hz and 1 kHz, 13.4 Ω at 20 kHz; rated 6 Ω (https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf 'Kopfhörerausgang 4,4 mm Pentaconn (6 Ohm)'; https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf (AUDIO/stereoplay 10/2024 lab): headphone output 7 V into 300 Ω, 1.2 V into 32 Ω",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "1.2 V ÷ 32 Ω = 37.5 mA from the measured 1.2 V/32 Ω (https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf); 7 V/300 Ω = 23 mA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "P = V²/R from https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf: 1.2²/32 = 45 mW; 7²/300 = 163 mW",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements: gain to headphone output 11.04 dB, volume max",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf Anschlüsse: 'DIG OUT' coaxial digital output for a recorder (format/rates not in Technische Daten; PCM assumed – verify)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/: PCM quadruple converter with four 32-bit sigma-delta DACs per channel at 705.6/768 kHz; DSD via T+A True-1Bit converter up to DSD512; https://www.ta-hifi.de/wp-content/uploads/R_2500_R_Handout_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements",
+    "https://stereophile.com/content/ta-r-2500-r-multisource-receiver-measurements-page-2",
+    "https://www.ta-hifi.de/en/audiosystems/r-series/r-2500-r-multi-source-receiver/",
+    "https://ta-hifi.de/wp-content/uploads/UM_R2500R_DE.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/R_2500_R_Handout_EN.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/audio_stereoplay_10_-2024_R-2500-R.pdf",
+    "https://stereophile.com/content/ta-r-2500-r-multisource-receiver",
+    "https://hifinews.com/content/ta-r-2500-r-all-one-receiver-lab-report"
+  ],
+  "notes": "Current (2024) R 2500 R multi-source receiver: stereo integrated amp + CD drive (no SACD) + streamer + FM/DAB tuner + DAC (€14,500 list 01/2026). Ports per manual (Anschlüsse): inputs.0 ANALOG IN 1 XLR, inputs.1–2 ANALOG IN 2/3 RCA (IN 2 upgradable with optional PHE MM/MC phono module – NOT modelled, base config line), inputs.3 coax S/PDIF, inputs.4–5 Toslink, inputs.6 USB-B DAC. NOT modelled: HDMI IN 1/2 + OUT/ARC, USB host, LAN/WLAN, FM/DAB antenna, Bluetooth, R2LINK, trigger. Outputs: speakers A+B (one port), outputs.1 RCA pre-out, outputs.2 front 4.4 mm Pentaconn balanced headphone (connector enum has no 4.4 mm → trs + balanced, as DAC 200), outputs.3 coax DIG OUT (rates not published → null). Rated: 140 W/8 Ω, 250 W/4 Ω, DF >65; RCA '250 mV…4 V / 20 kΩ', XLR '500 mV…8 V / 5 kΩ'; pre-out 1 V nom / 9.5 V max / 47 Ω; S/N 105/109 dB and THD <0.001% are PREAMP figures (manual 'Vorverstärker'); CD 100 dB; no DAC S/N or THD published → dac has chipset only. Bench: Stereophile (JA): gain 38.85 dB RCA / 33.14 dB XLR to speakers, pre 7.35/1.46 dB, HP 11.04 dB; Zin 41 kΩ RCA (32 kΩ @20 kHz) / 5.2 kΩ XLR; Zout 0.02 Ω speaker, 48 Ω pre, 6.6 Ω HP; 151 W/8 Ω, 280 W/4 Ω at 1%; A-wtd S/N 86.5 dB re 1 W; ~19-bit resolution; USB to 768 kHz; coax-out jitter 389 ps. AUDIO/stereoplay 10/2024: 147/234/112 W (8/4/2 Ω), S/N 112 dB re 10 V, HP 1.2 V/32 Ω and 7 V/300 Ω. CONFLICTS / ASSUMPTIONS: RCA Zin measured 41 kΩ vs rated 20 kΩ (measured kept). Line inputSensitivityVrms DERIVED from measured gain + rated power (0.382 V RCA / 0.737 V XLR); T+A's 250/500 mV range starts do not match the bench (would imply 42.5 dB) – PA 2000 R bench (Hi-Fi World 370 mV RCA) shows the same pattern. Manual inconsistent on headphones (Zout 6 Ω vs 'headphones ≥16 Ω'). Headphone maxCurrent derived from 1.2 V/32 Ω (looks current-limited; verify). USB bit depth not published (Stereophile only tried 24-bit) → null. Optical rate 192 kHz is rated; Stereophile's 192 kHz lock does not say which S/PDIF input. FOR THE CHECKER: speaker gainDb is the RCA figure (PA 3100 HV precedent). Blocked: hifinews.com lab report (client error)."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "t-a-g-2000-r-cmc",
+  "name": "G 2000 R-CMC",
+  "category": "turntable",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.75,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 100,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.ta-hifi.de/en/support/r-serie/support-g-2000-r/: 'Moving Coil Cartridge MC 2'; https://www.ta-hifi.de/wp-content/uploads/um_g2000r_de_en.pdf: 'MC System MC 2'; https://www.ta-hifi.de/wp-content/uploads/hifi_news_g_2000_r_1.pdf: Clearaudio-based MC-2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.ta-hifi.de/en/support/r-serie/support-g-2000-r/: 'Output voltage 0,75 mV'; https://www.ta-hifi.de/wp-content/uploads/um_g2000r_de_en.pdf: MC 0.75 mV; https://www.auditorium.de/en/vinyl/components/turntables/t-a-g-2000-r-cmc-turntable-with-moving-coil-cartridge-mc-2-black: 0.75 mV; HFN review text 'output of 0.75mV' (https://www.ta-hifi.de/wp-content/uploads/hifi_news_g_2000_r_1.pdf). Reference velocity not stated (5 cm/s assumed). T+A shop page says 0.4 mV at 5 cm/s (https://shop.ta-hifi.de/en/categories_name-c-0/t-a-mc-22000-r-p-28130) – outvoted, see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_g2000r_de_en.pdf: load impedance MC 100 Ω; https://www.ta-hifi.de/en/support/r-serie/support-g-2000-r/: 'Terminal impedance 100 Ohm'; https://www.auditorium.de/en/vinyl/components/turntables/t-a-g-2000-r-cmc-turntable-with-moving-coil-cartridge-mc-2-black: terminating impedance 100 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "internalImpedanceOhm" },
+    { "portType": "outputs", "index": 0, "field": "recommendedLoadCapacitancePf" }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/en/support/r-serie/support-g-2000-r/",
+    "https://www.ta-hifi.de/wp-content/uploads/um_g2000r_de_en.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/hifi_news_g_2000_r_1.pdf",
+    "https://www.auditorium.de/en/vinyl/components/turntables/t-a-g-2000-r-cmc-turntable-with-moving-coil-cartridge-mc-2-black",
+    "https://shop.ta-hifi.de/en/categories_name-c-0/t-a-mc-22000-r-p-28130"
+  ],
+  "notes": "Belt-drive turntable with DSP speed control; -CMC variant = modified Clearaudio (Carbon 2, 9 g effective mass per HFN) tonearm + T+A MC 2 moving-coil cartridge (made by Clearaudio; micro-line stylus, 2.0 g VTF, 8 g, compliance 9 µm/mN). Phono preamp NOT included: PH-G R MC / MM module is an optional factory-fit extra (manual, support page, HFN tested without it) → phono_out only, no line_out. Output sockets RCA (RCA cord supplied; manual does not name the connector explicitly). MC 2: 0.75 mV, recommended load 100 Ω (T+A support page, manual, auditorium, HFN text agree). CONFLICT: T+A shop MC-2 page gives 0.4 mV @5 cm/s and 'cartridge impedance 11 Ohms' – 0.4 mV matches the Clearaudio Essence that HFN contrasts with the MC-2, so shop copy looks wrong; internal impedance therefore left null (11 Ω single, conflicting source). No load capacitance published (MC; auditorium lists '-'). HFN bench (turntable only): 33.35 rpm (+0.04%), W&F 0.04/0.02%, rumble −70.2 dB, hum & noise −61 dB."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "t-a-solitaire-s-430",
+  "name": "Solitaire S 430",
+  "category": "speaker",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": 3.3,
+          "sensitivityDb_2_83V_1m": 84.0,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/loudspeakers/solitaire-s/solitaire-s-430-floorstanding-speaker/: 'Impedance 4 Ohm'; https://www.ta-hifi.de/wp-content/uploads/solitaire_s_lautsprecher_web_GB-1.pdf same; https://hifi.de/test/ta-solitaire-s-430-test-219278 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/stereoplay_3_2023_solitaire_s_430_lowres-1.pdf (stereoplay 3/2023 lab box): 'Impedanz-∆ 3,3 - 9,0 Ω' → minimum 3.3 Ω (frequency not given). T+A publishes no minimum",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/audio_6_2023_solitaire_S430.pdf (AUDIO 6/2023 lab): 'durchschnittlichen Wirkungsgrads (81 dB/2 V)' at 1 m; converted to 2.83 V: 81 + 20·log10(2.83/2) = 81 + 3.0 = 84.0 dB. Rated 86 dB '1 W / 1 m' (https://www.ta-hifi.de/en/loudspeakers/solitaire-s/solitaire-s-430-floorstanding-speaker/; https://hifi.de/test/ta-solitaire-s-430-test-219278) not used (see notes)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.ta-hifi.de/en/loudspeakers/solitaire-s/solitaire-s-430-floorstanding-speaker/: nominal power rating 200 W (music 250 W); https://www.ta-hifi.de/wp-content/uploads/solitaire_s_lautsprecher_web_GB-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.ta-hifi.de/en/loudspeakers/solitaire-s/solitaire-s-430-floorstanding-speaker/",
+    "https://www.ta-hifi.de/wp-content/uploads/solitaire_s_lautsprecher_web_GB-1.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/audio_6_2023_solitaire_S430.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/stereoplay_3_2023_solitaire_s_430_lowres-1.pdf",
+    "https://hifi.de/test/ta-solitaire-s-430-test-219278",
+    "https://www.hifipig.com/?p=174558"
+  ],
+  "notes": "3-way bass-reflex floorstander: 2×220 mm aluminium long-throw bass, 2×150 mm mid, 50 mm magnetostatic tweeter (Mag50); crossover 200/2200 Hz; 29 Hz–45 kHz rated; 55 kg. Rated: 4 Ω nominal (no min published), 86 dB '1 W/1 m' (T+A page/hifi.de), 200 W nominal / 250 W music. Bench (WEKA labs, both T+A-hosted reprints): AUDIO 6/2023 81 dB @ 2 V/1 m (stored converted +3.0 dB to 84.0 dB/2.83 V – voltage-reference conversion, not a power conversion), 'gutmütiger Impedanzcharakter', recommends ≥80 W/4 Ω, 400 W for the 107 dB max SPL; stereoplay 3/2023 impedance 3.3–9.0 Ω, 18 V / 5.5 A for max level, LF −3/−6 dB 24/21 Hz. FOR THE CHECKER/OWNER: T+A's '86 dB 1 W/1 m' on a 4 Ω speaker would be 89 dB/2.83 V if taken literally (src/units.ts), but every bench of the Solitaire S family (S 430 84.0, S 530 HFN 84.7 mean / Stereophile 84.6 dB(B), S 540 83.0 dB/2.83 V) lands at or below the published number, and Stereophile's S 530 spec sheet prints the same figure as '86dB/2.83V/m' – so T+A's '1 W' is most likely a 2.83 V figure; measured value kept. The 2.83 V conversion of the AUDIO 2 V figure assumes the AUDIO value is a broadband mean, like their other reports (status verify)."
+}

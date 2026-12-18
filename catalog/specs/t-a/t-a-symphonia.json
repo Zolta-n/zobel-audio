@@ -1,0 +1,360 @@
+{
+  "id": "t-a-symphonia",
+  "name": "Symphonia",
+  "category": "integrated",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.759,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 47000,
+          "inputSensitivityVrms": 0.759,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 45000,
+          "gainDb": 44
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 125
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.012,
+          "gainDb": 32.4,
+          "inputSensitivityVrms": 0.759
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 47.5,
+          "maxOutputVrms": 9.5,
+          "gainDb": 0.95
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 46,
+          "maxOutputVrms": 9.5
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 7,
+          "maxVrms": 2.02,
+          "maxCurrentMa": null,
+          "gainDb": -1.3
+        }
+      }
+    ],
+    "dac": {
+      "chipset": "T+A Double-Differential (2× 32-bit sigma-delta per channel, 705.6/768 kSps) + T+A True-1-Bit DSD (to DSD512)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: line input impedance 24 kΩ at 20 Hz and 1 kHz, ~15 kΩ at 20 kHz; rated 24 kΩ (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf 'IN 1: 250 mVrms … 4 Vrms / 24 kOhm')",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "√(125 W × 8 Ω) = 31.62 V ÷ 10^(32.4/20) = 41.7 → 0.759 V. Gain 32.4 dB line→speaker 8 Ω measured (https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements); rated 125 W/8 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf). T+A range starts at 250 mV",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: IN 1 '250 mVrms … 4 Vrms' – top of range read as max input (T+A range convention, verify)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: IN 2 (PH) line mode '250 mVrms … 4 Vrms / 47 kOhm'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "same line path as IN 1: 31.62 V (125 W/8 Ω rated, https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf) ÷ 10^(32.4/20) (gain measured, https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements) → 0.759 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: IN 2 '250 mVrms … 4 Vrms' – top of range read as max input (verify)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: IN 2 (PH) phono stage for MM or high-output MC cartridges, nominal sensitivity 5 mV; https://stereophile.com/content/ta-symphonia-streaming-receiver-phono-stage-measurements: MM-compatible internal phono module",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-phono-stage-measurements: phono input impedance 45 kΩ at 20 Hz and 1 kHz, 39 kΩ at 20 kHz; rated 47 kΩ (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-phono-stage-measurements: phono gain 44 dB to the preamp output at max volume (71.2 dB to speakers, 56.25 dB to headphones); line→pre-out gain is 0.95 dB (https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements), so the phono stage alone is ≈43 dB",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: S/P-DIF 32–192 kHz, 16–24 bit, DSD64 via DoP",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements: optical and coaxial inputs accepted data only up to 96 kHz; rated 192 kHz (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: S/P-DIF 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: DSD64 via DoP on S/P-DIF → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: S/P-DIF 32–192 kHz, 16–24 bit, DSD64 via DoP",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements: optical and coaxial inputs accepted data only up to 96 kHz; rated 192 kHz (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: S/P-DIF 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: DSD64 via DoP on S/P-DIF → 2.8 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: USB DAC PCM and DSD64–DSD512, DoP256",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements: USB accepted 32-bit integer data at 44.1–768 kHz; rated 768 kHz (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf, printed '768 Hz')",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements: USB accepted 32-bit integer data; https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf USB section 32 bit",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: DSD512 via USB (DSD256/512 on Windows with driver) → 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.usbMode": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: asynchronous transfer",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: 125 W/8 Ω, 250 W/4 Ω RMS per channel (FTC). Measured https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: 135 W/8 Ω, 265 W/4 Ω at 1% THD+N; https://www.ta-hifi.de/wp-content/uploads/stereo_7_2025_testbericht_symphonia.pdf (STEREO 7/2025): 255 W/4 Ω at 1%, text 131 W/8 Ω. No 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: power rated into 4 Ω (lowest rated load); no minimum impedance stated",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: loudspeaker output impedance 0.012 Ω. Rated DF >800 (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf) → 8/800 = 0.01 Ω; https://www.ta-hifi.de/wp-content/uploads/stereo_7_2025_testbericht_symphonia.pdf DF at 4 Ω 53/56/48 (≈0.075 Ω, likely incl. cabling)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: line input → speaker outputs 32.4 dB into 8 Ω, volume at max '70'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "31.62 V (125 W/8 Ω rated, https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf) ÷ 10^(32.4/20) (measured, https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements) → 0.759 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: preamp output impedance 47.5 Ω at 1 kHz and 20 kHz, 54.5 Ω at 20 Hz; rated 47 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: PRE OUT 'nominal 1 Vrms, max 9.5 Vrms, 47 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: line input → preamp output 0.95 dB at max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: subwoofer output impedance 46 Ω at 50 Hz; rated 47 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf 'SUB 1.6 Vrms nominal, max 9.5 Vrms, 47 Ω, TP 240 Hz')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: SUB output max 9.5 Vrms",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: headphone output impedance 7 Ω across the audioband; rated 6 Ω (https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf '4.4 mm Pentaconn, 6 Ω')",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.3.maxVrms": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements: 2.02 V at the headphone output with a full-scale 1 kHz digital signal at max headphone volume '60' – the most the DAC path delivers; true clipping voltage not reported (lower bound)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.gainDb": {
+      "source": "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements: line input → headphone output −1.3 dB at max volume '60'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf: PCM double-differential converter with two 32-bit sigma-delta DACs per channel at 705.6/768 kHz; DSD via T+A true-1-bit DAC up to DSD512",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/ta-symphonia-streaming-receiver-measurements",
+    "https://stereophile.com/content/ta-symphonia-streaming-receiver-more-measurements",
+    "https://stereophile.com/content/ta-symphonia-streaming-receiver-phono-stage-measurements",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_Symphonia_EN.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/stereo_7_2025_testbericht_symphonia.pdf",
+    "https://stereophile.com/content/ta-symphonia-streaming-receiver",
+    "https://ta-hifi.de/wp-content/uploads/Symphonia_WEB_GB.pdf",
+    "https://www.ta-hifi.de/en/support/support-symphonia/"
+  ],
+  "notes": "Streaming integrated amplifier (2025; €8,490 list 01/2026): amp + streamer + DAC + MM phono, no disc drive. Ports per manual: inputs.0 IN 1 RCA line; IN 2 (PH) is ONE RCA pair switchable line/phono → modelled twice as inputs.1 (line, 47 kΩ) and inputs.2 (phono MM/high-output MC) – same socket, only one mode active; inputs.3 coax S/PDIF, inputs.4 Toslink, inputs.5 USB-B DAC. No XLR inputs. NOT modelled: HDMI ARC, LAN/WLAN, USB host, Bluetooth, trigger/R2-Link. Outputs: speakers (one port), outputs.1 RCA pre-out, outputs.2 RCA SUB out (low-passed, 240 Hz), outputs.3 front 4.4 mm Pentaconn balanced headphone (trs + balanced, DAC 200 precedent). Rated: 125/250 W (8/4 Ω, FTC), DF >800; line 250 mV…4 V, 24 kΩ (IN 1) / 47 kΩ (IN 2); phono nominal 5 mV; pre-out 1 V/9.5 V/47 Ω; S/N 105/109 dB and THD <0.002% are PREAMP figures; no DAC S/N/DR/THD published → dac has chipset only. Bench: Stereophile (JA, Oct 2025): gain 32.4 dB speaker / 0.95 dB pre / −1.3 dB HP; Zin 24 kΩ (15 kΩ @20 kHz); Zout 0.012 Ω speaker, 47.5 Ω pre, 7 Ω HP, 46 Ω sub; 135 W/8 Ω, 265 W/4 Ω at 1%; A-wtd S/N 88.4 dB re 1 W; >18-bit resolution; USB 32-bit to 768 kHz; coax/optical locked ONLY to 96 kHz; phono gain 44 dB to pre-out, 71.2 dB to speakers, Zin 45 kΩ, overload margin 22.5 dB, A-wtd S/N 84.9 dB. STEREO 7/2025: 255 W/4 Ω, DF(4 Ω) 53/56/48, S/N 84 dB @5 W, THD 0.004% @5 W. CONFLICTS / FOR THE CHECKER: S/PDIF rate stored 96 kHz measured vs 192 kHz rated (firmware?); manual spec lists 1 coax + 1 optical but connection text calls DIGITAL IN 1 and 2 both coax – Stereophile tested both coax and optical, spec list kept. Phono gainDb 44 dB is phono→pre-out at max volume; phono→speaker (71.2) minus line→speaker (32.4) gives 38.8 dB instead – volume scaling differs, verify. Headphone maxVrms 2.02 V is a DAC-path lower bound, not clipping; max current not published. Line sensitivity derived from measured gain + rated power. Blocked: hifinews.com lab report (client error), Stereophile specifications sidebar (client error)."
+}
