@@ -1,0 +1,528 @@
+{
+  "id": "t-a-sdx-3100-hv",
+  "name": "SDX 3100 HV",
+  "category": "dac",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 9
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 18
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 19.6
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6,
+          "maxVrms": null,
+          "maxCurrentMa": 200
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6,
+          "maxVrms": null,
+          "maxCurrentMa": 200
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "thdPlusNPct": 0.001,
+      "chipset": "double-differential quadruple converter, four 32-bit sigma-delta D/A per channel (chip not named) + T+A True-1-Bit DSD converter"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (1x AES-EBU); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'AES-EBU ... 192 kHz / 24-bit'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: AES-EBU 24-bit; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (coax RCA 1 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (coax RCA 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (coax RCA 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (coax RCA 2 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (coax RCA 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (coax RCA 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (BNC 1 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (BNC 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (BNC 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (BNC 2 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (BNC 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (BNC 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (TOS-Link 1 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (TOS-Link 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (TOS-Link 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: S/P-DIF norm inputs 32–192 kHz PCM (TOS-Link 2 of 2); manual mentions DSD only for HDMI (DSD64) and USB DAC, no DoP",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '32–192 kHz, 16–24 bit' (TOS-Link 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '16–24 bit' (TOS-Link 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '2x USB device mode, up to 768 kSps PCM and DSD1024' (USB DAC 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs USB device mode up to 768 kSps (USB DAC 1 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same (manual D/A section says '44.1 to 384 kHz (32-bit)' – spec table figure kept)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: D/A section 'digital PCM-encoded stereo signals with sampling rates of 44.1 to 384 kHz (32-bit)' (USB DAC)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: USB up to DSD1024 (USB DAC 1 of 2; DSD512/1024 need Windows driver or Linux kernel ≥4.4); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 44.8/49 MHz); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.usbMode": {
+      "source": "https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier: '2 USB DAC inputs (asynchronous ...)'; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv: '2 asynchronous ports'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs '2x USB device mode, up to 768 kSps PCM and DSD1024' (USB DAC 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: specs USB device mode up to 768 kSps (USB DAC 2 of 2); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same (manual D/A section says '44.1 to 384 kHz (32-bit)' – spec table figure kept)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: D/A section 'digital PCM-encoded stereo signals with sampling rates of 44.1 to 384 kHz (32-bit)' (USB DAC)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.8.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: USB up to DSD1024 (USB DAC 2 of 2; DSD512/1024 need Windows driver or Linux kernel ≥4.4); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 44.8/49 MHz); https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.usbMode": {
+      "source": "https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier: '2 USB DAC inputs (asynchronous ...)'; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv: '2 asynchronous ports'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'asymmetric co-axial (RCA) 250 mVeff ... 9 Veff / 10 kOhm'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: RCA range '250 mVeff ... 9 Veff' – upper end read as max input level (T+A does not define the range); https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.10.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'symmetric (XLR) 500 mVeff ...18 Veff / 20 kOhm'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.10.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: XLR range '500 mVeff ... 18 Veff' – upper end read as max input level; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'symmetric (XLR) nom 1.45 Veff, max 19.6 Veff / 50 Ohm'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: XLR 'max 19.6 Veff' (variable-level output; nominal 1.45 Veff); https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same – max of the variable preamp output stored, no fixed 0 dBFS level published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: headphones '6.3 mm jack, 4.4 mm Pentaconn (6 ohms)'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same (6.3 mm SE)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/: 'Class A up to 200 mA'; https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same (single amp figure, not split per jack)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: headphones '6.3 mm jack, 4.4 mm Pentaconn (6 ohms)'; https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same (4.4 mm Pentaconn balanced)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/: 'Class A up to 200 mA'; https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf same; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same (single amp figure, not split per jack)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'Output digital 1x co-ax, IEC 60958 (LPCM)'; https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier same; https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf: 'Signal : noise ratio, A-weighted: 117 dB' (DAC); https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2//https://www.ta-hifi.de/wp-content/uploads/SDX_3100_HV_D_GB.pdf '108 / 117 dB' (unweighted/weighted) – rated S/N, no DR published",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/SDX_3100_HV_D_GB.pdf: 'Klirrfaktor: < 0,001 %' – rated THD upper bound (not THD+N); https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/ THD/IMD <0.001%; https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/SDX_3100_HV_D_GB.pdf: 'Doppel-Differential-Quadruple-Converter with four 32-Bit Sigma-Delta D/A-Converters per Channel', native DSD to DSD1024; https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 9,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 10,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/en/support/hv-serie/support-sdx-3100-hv-2/",
+    "https://www.ta-hifi.de/wp-content/uploads/SDX_3100_HV_D_GB.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_SDX_3100HV_EN.pdf",
+    "https://upscaleaudio.com/products/t-a-elektroakustik-sdx-3100-hv-reference-streaming-dac-preamplifier",
+    "https://en.homecinesolutions.fr/p/33306-t-a-sdx-3100-hv"
+  ],
+  "notes": "HV-series reference streaming DAC / preamp with headphone amp (G3 streaming, successor of SDV 3100 HV; €32,500 list 01/2026). Ports: inputs.0 AES/EBU, inputs.1–2 coax RCA, inputs.3–4 BNC (stored as coax), inputs.5–6 Toslink, inputs.7–8 USB DAC (async, 768 kSps, DSD1024), inputs.9 RCA line, inputs.10 XLR line; outputs.0 XLR variable (no RCA output), outputs.1 6.3 mm SE headphone, outputs.2 4.4 mm Pentaconn balanced (trs + balanced), outputs.3 coax digital out (LPCM). Not modelled: 2x HDMI in + HDMI out/ARC (HDMI accepts DSD64), LAN/Wi-Fi 6, Bluetooth 5.4, FM/DAB+, 2x USB host, IPA-Link (from PDT 3100 HV, carries SACD DSD), H-Link/Power Link/trigger, optional PH HV MM/MC phono module, VTC tone module. Rated: XLR out nom 1.45 V / max 19.6 V / 50 Ω; S/N 108/117 dB; THD/IMD <0.001%; ch. sep. 110 dB; 0.5 Hz–300 kHz −3 dB; headphone 6 Ω, Class A to 200 mA; analogue in RCA 250 mV…9 V / 10 kΩ, XLR 500 mV…18 V / 20 kΩ. All RATED – no bench test of the SDX found (HFN measured predecessor SDV 3100 HV with PDT: 17.85 V / 44 Ω XLR, S/N 114.9–115.7 dB, jitter 10 ps S/PDIF – different model, not stored). NOT FOUND: headphone max voltage/power, analogue input sensitivity, digital-out rates, DR. FOR THE CHECKER: port counts conflict – Upscale Audio lists 2x XLR in and 2 pairs XLR out; T+A manual (rear-panel text: one balanced + one unbalanced line input, 'the balanced XLR output') and homecinesolutions list 1 XLR in / 1 XLR out → 1/1 modelled; maxOutputVrms 19.6 V is the variable-output maximum (WARN), not a 0 dBFS level; dac.dynamicRangeDb is rated A-wtd S/N; USB rate 768 (spec table) vs 384 kHz/32-bit (manual D/A text)."
+}

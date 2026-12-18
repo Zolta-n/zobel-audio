@@ -1,0 +1,486 @@
+{
+  "id": "t-a-dac-200",
+  "name": "DAC 200",
+  "category": "dac",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 4.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 39,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 57,
+          "maxOutputVrms": 5.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6,
+          "maxVrms": 8.6,
+          "maxCurrentMa": 194,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1201
+            },
+            {
+              "ohm": 300,
+              "mw": 247
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115.2,
+      "thdPlusNPct": 0.001,
+      "chipset": "2x Burr-Brown PCM1795 per channel (PCM quad converter) + T+A True-1-Bit discrete DSD converter"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: Connections text 'DoP DSD64 ... at all inputs listed above' (AES/EBU); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ spec table lists DoP only under S/PDIF",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (1x AES/EBU); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (AES/EBU); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (AES/EBU); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: manual Connections text 'DoP DSD64 (0x05/0xFA Marker) at all inputs listed above'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ lists DoP DSD64 under S/PDIF (coax 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (coax 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (coax 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (coax 1 of 2); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: manual Connections text 'DoP DSD64 (0x05/0xFA Marker) at all inputs listed above'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ lists DoP DSD64 under S/PDIF (coax 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (coax 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (coax 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (coax 2 of 2); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: manual Connections text 'DoP DSD64 (0x05/0xFA Marker) at all inputs listed above'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ lists DoP DSD64 under S/PDIF (TOS-Link 1 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (TOS-Link 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (TOS-Link 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (TOS-Link 1 of 2); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: manual Connections text 'DoP DSD64 (0x05/0xFA Marker) at all inputs listed above'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ lists DoP DSD64 under S/PDIF (TOS-Link 2 of 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (TOS-Link 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (TOS-Link 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (TOS-Link 2 of 2); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: Connections text 'DoP DSD64 ... at all inputs listed above' (BNC); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ spec table lists DoP only under S/PDIF",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '32...192 kHz / 16-24 Bit' (1x BNC); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf spec table same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '16-24 Bit' (BNC); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf: DoP DSD64 at all digital inputs (BNC); https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ DoP DSD64 under S/PDIF",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '2 x USB DAC: Device-Mode 44,1 ... 768 kSps (PCM) and up to DSD1024' (USB DAC 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: USB PCM up to 768 kSps (USB DAC 1 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same; https://stereonet.com/reviews/ta-dac-200-dac-preamplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: USB up to DSD1024 (USB DAC 1 of 2; DSD512/1024 only with Windows driver or Linux kernel ≥4.4, Mac ≤DSD256); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 49.2 MHz for the 48 kHz family); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.usbMode": {
+      "source": "https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier: 'supports asynchronous data transfer'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ 'asynchronous'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '2 x USB DAC: Device-Mode 44,1 ... 768 kSps (PCM) and up to DSD1024' (USB DAC 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: USB PCM up to 768 kSps (USB DAC 2 of 2); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same; https://stereonet.com/reviews/ta-dac-200-dac-preamplifier-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: USB up to DSD1024 (USB DAC 2 of 2; DSD512/1024 only with Windows driver or Linux kernel ≥4.4, Mac ≤DSD256); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 49.2 MHz for the 48 kHz family); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.usbMode": {
+      "source": "https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier: 'supports asynchronous data transfer'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ 'asynchronous'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: analogue input RCA '250 mVeff ... 4,5 Veff / 10 kOhm'; https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: RCA input range '250 mVeff ... 4,5 Veff' – upper end read as max input level (T+A does not define the range)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/stereo_a_dac_200_12_2021.pdf: STEREO 12/2021 lab 'Ausgangswiderstand RCA/XLR 39 Ohm/57 Ohm' – measured; rated 22 Ω (https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/, https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf); stereoplay 12/2021 (https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf) measured 27 Ω RCA",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: RCA '2,5 Veff / 22 Ohm fixed' (variable 0...2,5 Veff) – rated fixed level stored as 0 dBFS level; https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same. STEREO measured 8.5 V max (1% THD) at max volume – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/stereo_a_dac_200_12_2021.pdf: STEREO 12/2021 lab 'Ausgangswiderstand RCA/XLR 39 Ohm/57 Ohm' – measured; rated 22 Ω (https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/, https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: XLR '5,0 Veff / 22 Ohm fixed' (variable 0...5,0 Veff); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same. STEREO measured 19.9 V max (1% THD) at max volume – see notes",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: '4.4 mm Pentaconn ... 6 Ohms output impedance'; https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf: stereoplay 12/2021 lab 'Ausgangsspannung 32/300 Ω 6,2/8,6 V' – 8.6 V into 300 Ω (headphone output)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from measured https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf: 6.2 V into 32 Ω → I = V/R = 6.2/32 = 0.194 A; consistent with rated 'Class A operation up to 200 mA' (https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/, https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "derived from measured https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf voltages: P = V²/R → 6.2²/32 = 1.201 W, 8.6²/300 = 0.247 W (no power rating published)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://goldensound.audio/2023/11/22/ta-dac200-measurements/: GoldenSound measured dynamic range (AES17) 115.2 dB, SNR 116.1 dB; rated S/N 110/114 dB (https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/); STEREO measured S/N re 24 bit 110 dB (https://www.ta-hifi.de/wp-content/uploads/stereo_a_dac_200_12_2021.pdf); stereoplay A-wtd S/N 110 dB (https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/: 'THD / Intermodulation < 0,001 % / < 0,001 %' – rated THD upper bound (not THD+N); https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf same; STEREO measured THD 0.002% at −9 dBFS (https://www.ta-hifi.de/wp-content/uploads/stereo_a_dac_200_12_2021.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://stereonet.com/reviews/ta-dac-200-dac-preamplifier-review: T+A developer J. Küpper 'two pieces of the 1795 for one channel'; https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/ 'four 32-bit sigma-delta D/A converters per channel' + 'T+A True 1-bit converter'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/en/audiosystems/series-200/dac-200-d-a-converter/",
+    "https://www.ta-hifi.de/wp-content/uploads/um_dac200_de_en.pdf",
+    "https://www.heynowhifi.com.au/products/t-a-dac-200-pcm-dsd-dac-preamplifier",
+    "https://www.ta-hifi.de/wp-content/uploads/stereo_a_dac_200_12_2021.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/stereoplay_12_-2021_dac_a_mp_200.pdf",
+    "https://goldensound.audio/2023/11/22/ta-dac200-measurements/",
+    "https://stereonet.com/reviews/ta-dac-200-dac-preamplifier-review"
+  ],
+  "notes": "Series 200 DAC / preamp with headphone amp (2021; €6,590 list 01/2026). Ports: inputs.0 AES/EBU, inputs.1–2 coax RCA, inputs.3–4 Toslink, inputs.5 BNC (S/PDIF, stored as coax), inputs.6–7 USB-B DAC (async, PCM 768 kSps, DSD1024), inputs.8 RCA analogue line in; outputs.0 RCA, outputs.1 XLR (fixed or variable, relay volume −90…0 dB), outputs.2 4.4 mm Pentaconn balanced headphone (connector enum has no 4.4 mm → trs + balanced). Not modelled: SYS IN (T+A SYS link from MP 200), optional HDMI module (2 in / 1 out ARC, €450), 5 V/1 A USB power socket, no network. Rated: RCA 2.5 V / XLR 5.0 V fixed (variable 0…same), Zout 22 Ω; S/N 110/114 dB; THD/IMD <0.001%; ch. sep. >108 dB; 0.1 Hz–200 kHz −3 dB; headphone 6 Ω, Class A to 200 mA, ≥16 Ω recommended; analogue in 250 mV…4.5 V / 10 kΩ. Measured: STEREO 12/2021 Zout 39/57 Ω RCA/XLR (stored), max output 8.5/19.9 V at 1% THD (variable mode, max volume – NOT stored; stored maxOutputVrms is rated fixed level), S/N 110 dB (24 bit), THD 0.002% @−9 dBFS; stereoplay 12/2021 Zout 27 Ω RCA, headphone 6.2 V/32 Ω and 8.6 V/300 Ω, A-wtd S/N 110 dB; GoldenSound DR 115.2 dB (AES17), SNR 116.1 dB. HFN lab report (hifinews.com/content/ta-dac-200a-200-dacpreamp-power-amp-lab-report) could not be fetched (site error). NOT FOUND: USB bit depth, analogue input sensitivity (range 250 mV–4.5 V not defined). FOR THE CHECKER: RCA Zout conflict 39 Ω (STEREO) vs 27 Ω (stereoplay) vs 22 Ω rated – STEREO kept for RCA/XLR consistency; DoP on AES/BNC only in manual text (verify); maxInputVrms 4.5 V reads the top of T+A's input range; headphone maxCurrent derived from measured 6.2 V/32 Ω."
+}

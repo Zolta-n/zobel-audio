@@ -1,0 +1,471 @@
+{
+  "id": "t-a-ha-200",
+  "name": "HA 200",
+  "category": "headphone_amp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 45.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 45.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 4.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": null,
+          "maxInputVrms": 9
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 8,
+          "maxVrms": null,
+          "maxCurrentMa": 700
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 8,
+          "maxVrms": null,
+          "maxCurrentMa": 700
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 8.5,
+          "maxVrms": 8.261,
+          "maxCurrentMa": 381,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1650
+            },
+            {
+              "ohm": 8,
+              "mw": 1160
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 113.3,
+      "thdPlusNPct": 0.003,
+      "chipset": "four 32-bit sigma-delta D/A converters per channel (chip not named; DAC 200 sibling uses 2x PCM1795/ch) + T+A True-1-Bit DSD converter"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (1x AES-EBU); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (AES-EBU); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (AES-EBU); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (coax 1 of 2); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (coax 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (coax 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (coax 2 of 2); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (coax 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (coax 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (TOS-Link 1 of 2); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (TOS-Link 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (TOS-Link 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (TOS-Link 2 of 2); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (TOS-Link 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (TOS-Link 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: S/PDIF-type inputs listed as '32...192 kHz / 16-24 Bit' PCM (1x BNC); no DoP/DSD mentioned for HA 200 (DAC 200 sibling accepts DoP64 – not assumed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '32...192 kHz / 16-24 Bit' (BNC); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '16-24 Bit' (BNC); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '2 x USB DAC ... 44,1 ... 768 kSps (PCM) and up to DSD1024' (USB DAC 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB PCM up to 768 kSps (USB DAC 1 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB up to DSD1024 (USB DAC 1 of 2; DSD512/1024 only with Windows driver or Linux kernel ≥4.4; DoP to DSD256); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 49.2 MHz); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.formats": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: '2 x USB DAC ... 44,1 ... 768 kSps (PCM) and up to DSD1024' (USB DAC 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB PCM up to 768 kSps (USB DAC 2 of 2); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB up to DSD1024 (USB DAC 2 of 2; DSD512/1024 only with Windows driver or Linux kernel ≥4.4; DoP to DSD256); stored as 45.2 MHz = DSD1024 at 44.1 kHz family per types.ts scale (T+A quotes 49.2 MHz); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: 'High level (RCA) / balanced (XLR) 250 mVeff ... 4,5 Veff / 10 kOhms | 500 mVeff ... 9 Veff / 20 kOhms' (RCA = first figure; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf manual IN 1 RCA); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.8.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: RCA range '250 mVeff ... 4,5 Veff' – upper end read as max input level (T+A does not define the range); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.9.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: balanced (XLR) '500 mVeff ... 9 Veff / 20 kOhms' (https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf manual IN 2 XLR); https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.9.maxInputVrms": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: XLR range '500 mVeff ... 9 Veff' – upper end read as max input level; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: output impedance selectable 'Impedances: 8, 12, 18, 25, 40, 80 Ohms' – lowest setting stored; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same (4.4 mm Pentaconn, balanced per manual OUT 1)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: 'Class A operation up to 700 mA' listed under headphone outputs; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same (single figure for the amp, not split per jack; HFN measured ~381 mA into 8 Ω on the SE jack)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: output impedance selectable 'Impedances: 8, 12, 18, 25, 40, 80 Ohms' – lowest setting stored; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf same (XLR-4, balanced per manual OUT 2)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: 'Class A operation up to 700 mA' listed under headphone outputs; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same (single figure for the amp, not split per jack; HFN measured ~381 mA into 8 Ω on the SE jack)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: HFN lab 'Output impedance (20Hz–20kHz) 8.5–77ohm (8R–80R settings)' – lowest setting; rated 8–80 Ω selectable (https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/); HFN does not name the jack, measurements are single-ended → applied to the 6.35 mm SE jack (manual OUT 3)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: HFN lab 'Maximum output (47kohm, 1% THD) 8.261V' single-ended, max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from measured https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: 1160 mW into 8 Ω (8R setting) → I = √(P/R) = √(1.16/8) = 0.381 A",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: HFN lab 'Max power (1% THD) 1650mW (32ohm) / 1160mW (8ohm, 8R setting)', single-ended",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: HFN lab 'A-wtd S/N ratio 113.3dB (DAC/headphone)' – S/N, not a separate DR figure; rated S/N 110/114 dB (https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report: HFN lab 'Distortion (20Hz–20kHz, 0dBFs) 0.003–0.009% (DAC)' – lower end of the 20 Hz–20 kHz range stored (no separate 1 kHz figure); rated THD <0.001% (https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: 'Double-Differential-Quadruple-Converter with four 32-Bit Sigma-Delta D/A converter per channel' + 'T+A-True-1Bit DSD D/A converter'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 9,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/",
+    "https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf",
+    "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report",
+    "https://www.manualslib.com/manual/1931957/TPlusa-Ha-200.html?page=54"
+  ],
+  "notes": "Headphone amp with built-in PCM/DSD DAC (2021; €7,400 list 01/2026; £6,600 HFN). Ports: inputs.0 AES/EBU, inputs.1–2 coax RCA, inputs.3–4 Toslink, inputs.5 BNC (stored as coax), inputs.6–7 USB DAC (PCM 768 kSps, DSD1024), inputs.8 RCA line, inputs.9 XLR line; outputs.0 4.4 mm Pentaconn balanced (trs + balanced, enum has no 4.4 mm), outputs.1 XLR-4 balanced, outputs.2 6.35 mm SE (manual OUT 1/2/3). No line/pre outputs (XLR-4 can feed speakers via adapter – not modelled). Not modelled: Bluetooth aptX, SYS IN/USB SYS (T+A link from MP 200), E2 Link, optional HDMI module (2 in / 1 out ARC, €450). Rated: Zout selectable 8/12/18/25/40/80 Ω, Class A up to 700 mA, S/N 110/114 dB, THD/IMD <0.001%, ch. sep. >108 dB; analogue in RCA 250 mV…4.5 V / 10 kΩ, XLR 500 mV…9 V / 20 kΩ. No headphone power or voltage rating published. Measured (HFN lab report): 8.261 V max (47 kΩ, SE), 1650 mW/32 Ω SE, 1160 mW/8 Ω (8R), Zout 8.5–77 Ω, A-wtd S/N 113.3 dB DAC / 102.3 dB headphone, distortion 0.003–0.009% DAC / 0.0009–0.0015% headphone (20 Hz–20 kHz), jitter 20 ps (48 kHz) / <10 ps (96 kHz), residual noise −101 dBV. NOT FOUND: balanced-jack max voltage (HFN measured SE only), USB bit depth, analogue input sensitivity, async USB flag (stated for DAC 200 only). FOR THE CHECKER: measured values applied to the 6.35 mm SE jack only; balanced jacks keep rated Zout 8 Ω and rated 700 mA (verify – single amp figure, measured SE current ~381 mA); dac.thdPlusNPct 0.003% = low end of HFN 20 Hz–20 kHz range vs rated <0.001%; maxInputVrms reads the top of T+A's input range."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "t-a-a-3000-hv",
+  "name": "A 3000 HV",
+  "category": "power_amp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.32
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 300
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.061,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 2.32
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω (https://ta-hifi.de/en/support/hv-serie/a-3000-hv) → √(300×8) = 48.99 V; HFN measured gain +26.5 dB (https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf; input type not stated, presumed balanced as on sister A 3100 HV) → 48.99 / 10^(26.5/20) = 48.99 / 21.13 = 2.32 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/a-3000-hv: RMS stereo 300 W / 8 Ω, 500 W / 4 Ω (peak 380/700 W; mono 380/650 W); https://www.ta-hifi.de/wp-content/uploads/HV_Serie_02_2019_GB.pdf same; https://futureaudiophile.com/ta-elektroakustik-a-3000-hv-power-amplifier-reviewed/ same; https://hifi.de/test/ta-a-3000-hv-test-224466 same. HFN measured (2014): 350 W / 620 W at <1% THD without PS 3000 HV (385/700 W with it), dynamic 445/845/1590/890 W into 8/4/2/1 Ω (https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/a-3000-hv (maker copy): 'two pairs of loudspeakers of at least 4 ohms (DIN)'; power rated into 8/4 Ω only (https://ta-hifi.de/en/support/hv-serie/a-3000-hv)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf: output impedance (power) 0.051–0.061 Ω, 20 Hz–20 kHz – upper value stored. Rated DF >65 (https://ta-hifi.de/en/support/hv-serie/a-3000-hv) → 8/65 ≤ 0.123 Ω",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf: A 3000 HV '+26.5dB gain' (input type not stated); consistent with spec-box input sensitivity 133 mV for 0 dBW (2.83 V / 0.133 V = 26.6 dB)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: 48.99 V (300 W/8 Ω rated, https://ta-hifi.de/en/support/hv-serie/a-3000-hv) / 10^(26.5/20) (HFN gain, https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf) = 2.32 V (presumed balanced input)",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf",
+    "https://ta-hifi.de/en/support/hv-serie/a-3000-hv",
+    "https://www.ta-hifi.de/wp-content/uploads/HV_Serie_02_2019_GB.pdf",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/a-3000-hv",
+    "https://hifi.de/test/ta-a-3000-hv-test-224466",
+    "https://futureaudiophile.com/ta-elektroakustik-a-3000-hv-power-amplifier-reviewed/"
+  ],
+  "notes": "Class-AB HV-series stereo power amp (switchable high-current mono mode; optional PS 3000 HV supply). Ports: inputs.0 RCA, inputs.1 XLR (switchable 'XLR, Cinch (umschaltbar)', hifi.de; counts not stated by T+A – one each assumed); outputs.0 speakers A+B (one port). Rated: 300 W/8 Ω, 500 W/4 Ω stereo (380/650 W mono), DF >65, S/N >115 dB, THD <0.03%, min. load 4 Ω (DIN). T+A publishes NO input sensitivity or input impedance for the A 3000 HV (support page, 02/2019 catalogue, reviews) → line Zin null both, RCA sensitivity null. Bench: HFN Sept 2014 (P/A/PS 3000 HV): gain +26.5 dB, 133 mV for 0 dBW, Zout 0.051–0.061 Ω, 350/620 W (<1%) without PSU, dynamic 445/845/1590/890 W 8/4/2/1 Ω, S/N 88.8 dB A. Stored gain 26.5 dB = HFN (input not stated; T+A's sister A 3100 HV measures 26.5 dB balanced / 32.4 dB unbalanced at Stereophile, so likely balanced → verify). XLR/speaker sensitivity derived 2.32 V. NOT USED: hifiverse 'input sensitivity 600 mV RCA (25 kΩ) / 1200 mV XLR (50 kΩ), gain 32.4/26.5 dB' – these match the A 3100 HV spec/Stereophile data, likely mixed up; a_3000_en.pdf on ta-hifi.de is the older non-HV A 3000 (190 W) – not this model. A 3000 HV user manual URL (um_a3000hv_de_en.pdf) blocked by fetch tool. FOR THE CHECKER: confirm gain input type and line Zin from the manual's technical data."
+}

@@ -1,0 +1,133 @@
+{
+  "id": "t-a-pdt-3100-hv",
+  "name": "PDT 3100 HV",
+  "category": "source",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_pdt3100hv_de_en.pdf: 'Output digital ... 1x coax, IEC 60958 (LPCM), 1x optical (TOS-Link), 1x BNC, 1x AES/EBU'; rear panel DIGITAL OUT 'exclusively provide PCM coded signals' (DSD only via IPA-LINK) (AES/EBU)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/hv-series/pdt-3100-hv-reference-cd-sacd-transport/: '1 x AES-EBU 32...192 kHz / 16-24 Bit' (only rated output on the product page)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/en/audiosystems/hv-series/pdt-3100-hv-reference-cd-sacd-transport/: AES-EBU '16-24 Bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_pdt3100hv_de_en.pdf: 'Output digital ... 1x coax, IEC 60958 (LPCM), 1x optical (TOS-Link), 1x BNC, 1x AES/EBU'; rear panel DIGITAL OUT 'exclusively provide PCM coded signals' (DSD only via IPA-LINK) (coax RCA)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_pdt3100hv_de_en.pdf: 'Output digital ... 1x coax, IEC 60958 (LPCM), 1x optical (TOS-Link), 1x BNC, 1x AES/EBU'; rear panel DIGITAL OUT 'exclusively provide PCM coded signals' (DSD only via IPA-LINK) (TOS-Link)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_pdt3100hv_de_en.pdf: 'Output digital ... 1x coax, IEC 60958 (LPCM), 1x optical (TOS-Link), 1x BNC, 1x AES/EBU'; rear panel DIGITAL OUT 'exclusively provide PCM coded signals' (DSD only via IPA-LINK) (BNC)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.ta-hifi.de/en/audiosystems/hv-series/pdt-3100-hv-reference-cd-sacd-transport/",
+    "https://www.ta-hifi.de/wp-content/uploads/um_pdt3100hv_de_en.pdf",
+    "https://www.hifinews.com/content/ta-pdtsdv-3100-hv-sacd-transportdac-lab-report"
+  ],
+  "notes": "HV-series reference CD/SACD transport (€18,200 list 01/2026), no DAC, no analogue outputs, no inputs. Ports: outputs.0 AES/EBU (192/24 rated on product page), outputs.1 coax RCA (IEC 60958 LPCM), outputs.2 Toslink, outputs.3 BNC (stored as coax) – all PCM only. Not modelled: IPA-Link (proprietary T+A link to SDX/SDV/PSD 3100 HV; the only path carrying native DSD from SACD), control/trigger links. Formats: CD, CD-R/RW, SACD stereo; CD 2 Hz–20 kHz / 100 dB, SACD 2 Hz–44 kHz / 110 dB (rated). No standalone bench data: HFN lab report measured the PDT with the SDV 3100 HV as a pair (CD jitter 119 ps, SACD 28 ps via the DAC) – DAC-side, not stored. NOT FOUND: sample rate/bit depth of coax, optical and BNC outputs (manual and product page give none; AES 192/24 on product page only), whether CD is output at 44.1 kHz or upsampled, whether SACD is converted to PCM at the S/PDIF outputs. FOR THE CHECKER: digital-only transport – thin by nature; consider needs_review if a digital-only source without output rates is not useful to the engine."
+}

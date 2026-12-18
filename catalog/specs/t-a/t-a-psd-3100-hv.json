@@ -1,0 +1,386 @@
+{
+  "id": "t-a-psd-3100-hv",
+  "name": "PSD 3100 HV",
+  "category": "preamp",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 24000,
+          "inputSensitivityVrms": 0.25
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": null,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 20,
+          "maxOutputVrms": 9.5,
+          "gainDb": 12.04
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 23,
+          "maxOutputVrms": 19.6,
+          "gainDb": 15.27
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 6,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114.8,
+      "thdPlusNPct": 0.0014,
+      "intrinsicJitterPs": 10,
+      "chipset": "TI PCM1795 ×4 (double-differential quadruple) + T+A True-1-Bit DSD converter"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: high level input (RCA) '250 mVeff ... 6 Veff / 24 kOhm'; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf same. (https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac web page shows '250 mVeff ... 9 Veff / 20 kOhm | 500 mVeff ... 18 Veff / 40 kOhm' – apparently P 3100-style copy; PDF + manual followed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: RCA '250 mVeff ... 6 Veff' (nominal sensitivity, referenced to nominal output 1 Veff); https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf same",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '1 x AES-EBU 32...192 kHz / 16-24 Bit' (PCM; DSD listed only for USB); https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: AES-EBU 32...192 kHz; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: AES-EBU 16-24 Bit; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '4 x S/P-DIF: 1 x Standard Coax, 1 x high quality BNC 32...192 kHz / 16-24 Bit, 2 x optical TOS-Link'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf spec table same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '4 x S/P-DIF: 1 x Standard Coax, 1 x high quality BNC 32...192 kHz / 16-24 Bit, 2 x optical TOS-Link'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf spec table same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '4 x S/P-DIF: 1 x Standard Coax, 1 x high quality BNC 32...192 kHz / 16-24 Bit, 2 x optical TOS-Link'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf spec table same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: BNC S/P-DIF input (stored as coax – no BNC connector type) 32...192 kHz / 16-24 Bit; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '4 x S/P-DIF: 1 x Standard Coax, 1 x high quality BNC 32...192 kHz / 16-24 Bit, 2 x optical TOS-Link'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf spec table same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '4 x S/P-DIF: 1 x Standard Coax, 1 x high quality BNC 32...192 kHz / 16-24 Bit, 2 x optical TOS-Link'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf spec table same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 2 x optical TOS-Link listed under S/P-DIF (PCM); rate printed only after the BNC entry – not assigned to optical",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 2 x optical TOS-Link listed under S/P-DIF (PCM); rate printed only after the BNC entry – not assigned to optical",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) is inherently galvanically isolated (src/types.ts DigitalIn doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: '1 x USB DAC: Device-Mode up to 768 kSps (PCM) and DSD 512'; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: USB device mode up to 768 kSps PCM; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: DSD 512 (T+A prints 22.4 / 24.5 MHz for the 44.1/48 k families) → stored as standard DSD512 = 22.6 MHz; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: analogue output RCA 'nom 1 Veff, max 9,5 Veff / 20 Ohm'; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf same; https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: RCA max 9.5 Veff (variable, volume-controlled output per https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf); https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived from rated values (https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf): RCA nominal out 1 Veff / RCA in nominal sensitivity 0.25 Veff → 20·log10(4) = 12.04 dB (analogue input → RCA out)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report: output impedance 23 Ω (XLR). Rated 40 Ω (https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: XLR 'nom 1,45 Veff, max 19,6 Veff / 40 Ohm'; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf same. HFN (https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report): 18.9 V balanced at full volume from 0 dBFS (0.8% THD), spec box quotes 5.98 Vrms as its reference level",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "derived from rated values (https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf): XLR nominal out 1.45 Veff / RCA in nominal 0.25 Veff → 20·log10(5.8) = 15.27 dB (analogue input → XLR out)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 'Headphone output 4,4 mm Pentaconn (6 Ohm)'; https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf same (min. 16 Ω headphones); https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.formats": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf: 'DIG OUT' coaxial digital output for recorders (HIGHRESAUDIO/UPnP/USB media; never USB-DAC data); https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp: coaxial digital output; rates not published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report: A-wtd S/N 114.8 dB (network) / 114.9 dB (USB) – HFN gives no DR figure; S/N stored per DacSection doc ('dynamic range / SNR'). Rated DAC S/N >117 dB (https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report: distortion & noise 0.0014% at 0 dBFS, 1 kHz (0.0017% at 20 kHz). Rated THD <0.001% (https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.intrinsicJitterPs": {
+      "source": "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report: jitter 9 ps (48 kHz), 10 ps (96 kHz), 10 ps (192 kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp: four TI PCM1795 DACs double-differential; DSD via T+A discrete 1-bit converter (DSD512); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 'Double-Differential-Quadruple-Converter with four 32-Bit Sigma-Delta D/A-Converters per channel' + True-1Bit DSD",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp-lab-report",
+    "https://hifinews.com/content/ta-psd-3100-hv-streaming-dacpreamp",
+    "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/UM_PSD_3100_HV_DE.pdf",
+    "https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac",
+    "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv"
+  ],
+  "notes": "Streaming DAC / preamp with Gen 3 streaming board (StreamUnlimited Stream1955, MusicNavigator G3 app – the 'G3' in devices.csv; T+A names the unit just 'PSD 3100 HV'), FM/DAB+ tuner, Bluetooth. Ports per manual + datasheet: inputs.0 one RCA analogue line input (no XLR input – HFN confirms; web page shows a second XLR-like sensitivity line, ignored), inputs.1 AES/EBU, inputs.2 coax, inputs.3 BNC (stored as coax), inputs.4–5 Toslink (rate/bit depth not stated for optical → null), inputs.6 USB-B device (PCM ≤768 kHz, DSD512; bit depth and async mode not stated → bit depth null, usbMode omitted). NOT modelled: 2× HDMI in + HDMI out (ARC), IPA LINK (LVDS, for PDT 3100 HV transport), 2× USB-A host, LAN/Wi-Fi, H LINK. Outputs: outputs.0 RCA and outputs.1 XLR (both variable), outputs.2 4.4 mm Pentaconn balanced headphone (trs + balanced; Zout 6 Ω; no power/voltage published), outputs.3 coax DIG OUT (rates not published). Rated DAC: S/N >117 dB, THD <0.001%, ch. sep. >110 dB, preamp S/N 108/112 dB. Bench: HFN lab report (£14,900): XLR Zout 23 Ω (rated 40 Ω), 18.9 V max at full volume (0.8% THD), S/N 114.8/114.9 dB A, THD+N 0.0014% @0 dBFS, jitter ~10 ps. FOR THE CHECKER: dac.dynamicRangeDb holds measured A-wtd S/N (verify, family rule); line_out gains derived from T+A nominal levels; RCA analogue input data (24 kΩ, 250 mV–6 V) differs from the web page (20 kΩ, 250 mV–9 V)."
+}
