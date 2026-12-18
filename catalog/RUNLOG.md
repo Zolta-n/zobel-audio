@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-18 16:38 (Asia/Shanghai) – batch 94, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (exposure-xm-cd, vxn-phono; innuos-stream1, stream3, zen-next-gen, zenith-next-gen, nazare; magnepan-0-7, 1-7i, 3-7i, lrs, 2-7i, 20-7, 30-7, 0-7x); needs_review: 0. Measured: HFN XM CD, VXN Phono, Magnepan 2.7i + 20.7; spinorama/Erin LRS+ sensitivity; rest rated. Exposure and Innuos done; Magnepan continues at magnepan-1-7x (302 todo rows left).
+- For the checker / owner: **Magnepan publishes no amplifier range** (pages say "see FAQ"; manuals give only minimums, e.g. 1.7i ≥120 W, 2.7i ≥160 W into 4 Ω) – powerHandlingW null on all 8, minImpedance null on 6 → engine can't do headroom checks; brand rule needed (store maker minimum as estimated_typical? conservative min Z from measured 2.5–3.05 Ω?). Rated "86 dB/500 Hz/2.83 V" runs 2–6 dB above broadband benches (80.4–85.1 dB). LRS+ 85.1 (spinorama) vs old LRS 80.1 dB(B) Stereophile; 30.7 87 dB single source, modelled as one load per channel. VXN MC gain stored at 60 dB setting (+60.75) vs max +66.2 – convention vs XM3?; VXN RCA assumed; XM CD digital out 16/44.1 assumed. Innuos: one USB port stands for identical multi-USB ports; DSD512 native vs DSD256 DoP only in notes; option boards not modelled; ZEN/ZENith NG single-source.
+- Checked: 15 (all batch 93 Exposure): 13 checked, 2 needs_review (5510 Mono: RCA gain/sensitivity unpublished, HFN measured via XLR; XM-HP: XLR headphone socket pin count/balanced unsourced). No values changed; XM3 manual added as source. 3510 Power RCA input and DAC's 7 S/PDIF as 3 ports kept (unsettleable). Batch 93 fully checked; batch 94 unchecked.
+- Owner decisions still open: Magnepan power handling/min Z rule (new); phono MC gain setting convention (new); DCA "~90 dB/mW" template rule; AES ports stored balanced:false in older records; earlier ones (E3 bench, Phono One 40 V, electrostatics/CORINA, SE tube power at 1 %, Stereophile B-weighted sensitivity, Bryston "1W/1m", power handling when peak < amp-range top, ESL power, TF-3, Bryston 2.0).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 4 sub-agents (2 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: exposurehifi.com brochure + Innuos QSG PDFs (fetch provenance rule), erinsaudiocorner.com, magnepan.com `?v=` manual PDFs, magneplanar.com (redirect loop), studio-hifi.com, hifinews.com /content/ review pages (node/ worked).
+- Validator: 0 errors, 398 warnings (1373 files; no new warnings).
+
 ## 2026-12-18 04:38 (Asia/Shanghai) – batch 93, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (exposure-2510-integrated, 3510-integrated, 3510-power, 3510-pre, 3510-mono-power, 3510-cd, dac, 5510-integrated, 5510-pre-amplifier, 5510-mono-power, xm3, xm5, xm7, xm9, xm-hp); needs_review: 0. Measured: HFN lab 3510 Integrated/Pre/Power/Mono, 3510 CD, DAC, 5510 Integrated (richcoln.com reprint), 5510 Pre/Mono, XM3 (studio-hifi.com reprint), XM5 (+ Stereophile); Audio (PL) XM9; 2510, XM7, XM-HP rated only. Exposure continues at exposure-xm-cd (317 todo rows left).
