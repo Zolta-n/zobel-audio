@@ -97,7 +97,8 @@
           ],
           "maxSampleRateKhz": 768,
           "maxBitDepth": null,
-          "dsdMaxRateMhz": 45.2
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
         }
       },
       {
@@ -112,7 +113,8 @@
           ],
           "maxSampleRateKhz": 768,
           "maxBitDepth": null,
-          "dsdMaxRateMhz": 45.2
+          "dsdMaxRateMhz": 45.2,
+          "usbMode": "async"
         }
       },
       {
@@ -426,6 +428,16 @@
       "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: 'Double-Differential-Quadruple-Converter with four 32-Bit Sigma-Delta D/A converter per channel' + 'T+A-True-1Bit DSD D/A converter'",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.6.usbMode": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB DAC 'supports asynchronous data transfer'; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf technical data same (added by checker)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.usbMode": {
+      "source": "https://www.ta-hifi.de/en/headphones/headphone-amplifier/ha-200/: USB DAC 'supports asynchronous data transfer'; https://www.ta-hifi.de/wp-content/uploads/HA_200_8_Seiter_GB.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_HA200_100_DE_EN-1.pdf technical data same (added by checker)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
   "missing_fields": [
@@ -467,5 +479,5 @@
     "https://www.hifinews.com/content/ta-ha-200-usbdac-headphone-amp-lab-report",
     "https://www.manualslib.com/manual/1931957/TPlusa-Ha-200.html?page=54"
   ],
-  "notes": "Headphone amp with built-in PCM/DSD DAC (2021; €7,400 list 01/2026; £6,600 HFN). Ports: inputs.0 AES/EBU, inputs.1–2 coax RCA, inputs.3–4 Toslink, inputs.5 BNC (stored as coax), inputs.6–7 USB DAC (PCM 768 kSps, DSD1024), inputs.8 RCA line, inputs.9 XLR line; outputs.0 4.4 mm Pentaconn balanced (trs + balanced, enum has no 4.4 mm), outputs.1 XLR-4 balanced, outputs.2 6.35 mm SE (manual OUT 1/2/3). No line/pre outputs (XLR-4 can feed speakers via adapter – not modelled). Not modelled: Bluetooth aptX, SYS IN/USB SYS (T+A link from MP 200), E2 Link, optional HDMI module (2 in / 1 out ARC, €450). Rated: Zout selectable 8/12/18/25/40/80 Ω, Class A up to 700 mA, S/N 110/114 dB, THD/IMD <0.001%, ch. sep. >108 dB; analogue in RCA 250 mV…4.5 V / 10 kΩ, XLR 500 mV…9 V / 20 kΩ. No headphone power or voltage rating published. Measured (HFN lab report): 8.261 V max (47 kΩ, SE), 1650 mW/32 Ω SE, 1160 mW/8 Ω (8R), Zout 8.5–77 Ω, A-wtd S/N 113.3 dB DAC / 102.3 dB headphone, distortion 0.003–0.009% DAC / 0.0009–0.0015% headphone (20 Hz–20 kHz), jitter 20 ps (48 kHz) / <10 ps (96 kHz), residual noise −101 dBV. NOT FOUND: balanced-jack max voltage (HFN measured SE only), USB bit depth, analogue input sensitivity, async USB flag (stated for DAC 200 only). FOR THE CHECKER: measured values applied to the 6.35 mm SE jack only; balanced jacks keep rated Zout 8 Ω and rated 700 mA (verify – single amp figure, measured SE current ~381 mA); dac.thdPlusNPct 0.003% = low end of HFN 20 Hz–20 kHz range vs rated <0.001%; maxInputVrms reads the top of T+A's input range."
+  "notes": "Headphone amp with built-in PCM/DSD DAC (2021; €7,400 list 01/2026; £6,600 HFN). Ports: inputs.0 AES/EBU, inputs.1–2 coax RCA, inputs.3–4 Toslink, inputs.5 BNC (stored as coax), inputs.6–7 USB DAC (PCM 768 kSps, DSD1024), inputs.8 RCA line, inputs.9 XLR line; outputs.0 4.4 mm Pentaconn balanced (trs + balanced, enum has no 4.4 mm), outputs.1 XLR-4 balanced, outputs.2 6.35 mm SE (manual OUT 1/2/3). No line/pre outputs (XLR-4 can feed speakers via adapter – not modelled). Not modelled: Bluetooth aptX, SYS IN/USB SYS (T+A link from MP 200), E2 Link, optional HDMI module (2 in / 1 out ARC, €450). Rated: Zout selectable 8/12/18/25/40/80 Ω, Class A up to 700 mA, S/N 110/114 dB, THD/IMD <0.001%, ch. sep. >108 dB; analogue in RCA 250 mV…4.5 V / 10 kΩ, XLR 500 mV…9 V / 20 kΩ. No headphone power or voltage rating published. Measured (HFN lab report): 8.261 V max (47 kΩ, SE), 1650 mW/32 Ω SE, 1160 mW/8 Ω (8R), Zout 8.5–77 Ω, A-wtd S/N 113.3 dB DAC / 102.3 dB headphone, distortion 0.003–0.009% DAC / 0.0009–0.0015% headphone (20 Hz–20 kHz), jitter 20 ps (48 kHz) / <10 ps (96 kHz), residual noise −101 dBV. NOT FOUND: balanced-jack max voltage (HFN measured SE only), USB bit depth, analogue input sensitivity. FOR THE CHECKER: measured values applied to the 6.35 mm SE jack only; balanced jacks keep rated Zout 8 Ω and rated 700 mA (verify – single amp figure, measured SE current ~381 mA); dac.thdPlusNPct 0.003% = low end of HFN 20 Hz–20 kHz range vs rated <0.001%; maxInputVrms reads the top of T+A's input range. CHECKER (2026-12-18): all values re-confirmed against the T+A page, 8-page leaflet, manual (OUT 1 4.4 mm bal / OUT 2 XLR-4 bal / OUT 3 6.35 mm SE; IN 1 RCA / IN 2 XLR) and HFN lab report. Fixed: inputs.6/7 usbMode added = async (T+A page, leaflet and manual all say 'supports asynchronous data transfer' – collector had it as not found). HFN does not say which Zout setting the 1650 mW/32 Ω figure used (powerMw informational only). maxInputVrms remains the top of T+A's undefined input range (verify; cf. DAC 200, where STEREO measured 1.8 V overload)."
 }

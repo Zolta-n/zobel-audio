@@ -63,8 +63,8 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null,
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
           "galvanicIsolation": true
         }
       },
@@ -77,8 +77,8 @@
           "formats": [
             "pcm"
           ],
-          "maxSampleRateKhz": null,
-          "maxBitDepth": null,
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
           "galvanicIsolation": true
         }
       },
@@ -94,7 +94,8 @@
           ],
           "maxSampleRateKhz": 768,
           "maxBitDepth": null,
-          "dsdMaxRateMhz": 22.6
+          "dsdMaxRateMhz": 22.6,
+          "usbMode": "async"
         }
       }
     ],
@@ -221,7 +222,7 @@
       "corroborated": true
     },
     "inputs.4.formats": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 2 x optical TOS-Link listed under S/P-DIF (PCM); rate printed only after the BNC entry – not assigned to optical",
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (PCM); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -232,7 +233,7 @@
       "status": "filled"
     },
     "inputs.5.formats": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: 2 x optical TOS-Link listed under S/P-DIF (PCM); rate printed only after the BNC entry – not assigned to optical",
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (PCM); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -325,29 +326,39 @@
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (Toslink 1 of 2); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (Toslink 1 of 2); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (Toslink 2 of 2); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: '2 x optical TOS-Link 32...192 kHz / 16-24 Bit' (Toslink 2 of 2); https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.usbMode": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/PSD_3100_HV_EN.pdf: USB DAC 'Device-Mode up to 768 kSps (PCM) and DSD 512*, supports asynchronous data transfer'; https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv: 'supports asynchronous data transfer'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 4,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 4,
-      "field": "maxBitDepth"
-    },
-    {
-      "portType": "inputs",
-      "index": 5,
-      "field": "maxSampleRateKhz"
-    },
-    {
-      "portType": "inputs",
-      "index": 5,
-      "field": "maxBitDepth"
-    },
     {
       "portType": "inputs",
       "index": 6,
@@ -382,5 +393,5 @@
     "https://ta-hifi.de/en/audiosystems/hv-series/psd-3100-preamplifier-streaming-dac",
     "https://ta-hifi.de/en/support/hv-serie/support-psd-3100-hv"
   ],
-  "notes": "Streaming DAC / preamp with Gen 3 streaming board (StreamUnlimited Stream1955, MusicNavigator G3 app – the 'G3' in devices.csv; T+A names the unit just 'PSD 3100 HV'), FM/DAB+ tuner, Bluetooth. Ports per manual + datasheet: inputs.0 one RCA analogue line input (no XLR input – HFN confirms; web page shows a second XLR-like sensitivity line, ignored), inputs.1 AES/EBU, inputs.2 coax, inputs.3 BNC (stored as coax), inputs.4–5 Toslink (rate/bit depth not stated for optical → null), inputs.6 USB-B device (PCM ≤768 kHz, DSD512; bit depth and async mode not stated → bit depth null, usbMode omitted). NOT modelled: 2× HDMI in + HDMI out (ARC), IPA LINK (LVDS, for PDT 3100 HV transport), 2× USB-A host, LAN/Wi-Fi, H LINK. Outputs: outputs.0 RCA and outputs.1 XLR (both variable), outputs.2 4.4 mm Pentaconn balanced headphone (trs + balanced; Zout 6 Ω; no power/voltage published), outputs.3 coax DIG OUT (rates not published). Rated DAC: S/N >117 dB, THD <0.001%, ch. sep. >110 dB, preamp S/N 108/112 dB. Bench: HFN lab report (£14,900): XLR Zout 23 Ω (rated 40 Ω), 18.9 V max at full volume (0.8% THD), S/N 114.8/114.9 dB A, THD+N 0.0014% @0 dBFS, jitter ~10 ps. FOR THE CHECKER: dac.dynamicRangeDb holds measured A-wtd S/N (verify, family rule); line_out gains derived from T+A nominal levels; RCA analogue input data (24 kΩ, 250 mV–6 V) differs from the web page (20 kΩ, 250 mV–9 V)."
+  "notes": "Streaming DAC / preamp with Gen 3 streaming board (StreamUnlimited Stream1955, MusicNavigator G3 app – the 'G3' in devices.csv; T+A names the unit just 'PSD 3100 HV'), FM/DAB+ tuner, Bluetooth. Ports per manual + datasheet: inputs.0 one RCA analogue line input (no XLR input – HFN confirms; web page shows a second XLR-like sensitivity line, ignored), inputs.1 AES/EBU, inputs.2 coax, inputs.3 BNC (stored as coax), inputs.4–5 Toslink (32–192 kHz / 16–24 bit), inputs.6 USB-B device (PCM ≤768 kHz, DSD512, asynchronous; bit depth not stated → null). NOT modelled: 2× HDMI in + HDMI out (ARC), IPA LINK (LVDS, for PDT 3100 HV transport), 2× USB-A host, LAN/Wi-Fi, H LINK. Outputs: outputs.0 RCA and outputs.1 XLR (both variable), outputs.2 4.4 mm Pentaconn balanced headphone (trs + balanced; Zout 6 Ω; no power/voltage published), outputs.3 coax DIG OUT (rates not published). Rated DAC: S/N >117 dB, THD <0.001%, ch. sep. >110 dB, preamp S/N 108/112 dB. Bench: HFN lab report (£14,900): XLR Zout 23 Ω (rated 40 Ω), 18.9 V max at full volume (0.8% THD), S/N 114.8/114.9 dB A, THD+N 0.0014% @0 dBFS, jitter ~10 ps. FOR THE CHECKER: dac.dynamicRangeDb holds measured A-wtd S/N (verify, family rule); line_out gains derived from T+A nominal levels; RCA analogue input data (24 kΩ, 250 mV–6 V) differs from the web page (20 kΩ, 250 mV–9 V). CHECKER (2026-12-18): Fixed: Toslink inputs.4–5 maxSampleRateKhz/maxBitDepth null→192/24 – T+A support page and datasheet print '2 x optical TOS-Link 32...192 kHz / 16-24 Bit'; USB usbMode added 'async' (datasheet + support page: 'supports asynchronous data transfer'). All other values re-confirmed (HFN lab: 23 Ω, 18.9 V, 114.8/114.9 dB, 0.0014%, 9–10 ps; datasheet: RCA in 250 mV–6 V/24 kΩ, RCA out 1/9.5 V/20 Ω, XLR out 1.45/19.6 V/40 Ω, 6 Ω headphone). The support page shows the P-3100-style input line (250 mV–9 V/20 kΩ | 500 mV–18 V/40 kΩ) but no XLR input is listed – datasheet values kept. XLR maxOutputVrms 19.6 V WARN = rated variable-output max (HFN 18.9 V at full volume) – genuine."
 }

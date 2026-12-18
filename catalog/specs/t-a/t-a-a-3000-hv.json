@@ -11,8 +11,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
-          "inputSensitivityVrms": null
+          "inputImpedanceOhm": 25000,
+          "inputSensitivityVrms": 1.18
         }
       },
       {
@@ -21,7 +21,7 @@
         "balanced": true,
         "specs": {
           "kind": "line_in",
-          "inputImpedanceOhm": null,
+          "inputImpedanceOhm": 50000,
           "inputSensitivityVrms": 2.32
         }
       }
@@ -53,7 +53,7 @@
   },
   "field_meta": {
     "inputs.1.inputSensitivityVrms": {
-      "source": "derived: rated 300 W/8 Ω (https://ta-hifi.de/en/support/hv-serie/a-3000-hv) → √(300×8) = 48.99 V; HFN measured gain +26.5 dB (https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf; input type not stated, presumed balanced as on sister A 3100 HV) → 48.99 / 10^(26.5/20) = 48.99 / 21.13 = 2.32 V",
+      "source": "derived: rated 300 W/8 Ω (https://ta-hifi.de/en/support/hv-serie/a-3000-hv) → √(300×8) = 48.99 V; rated XLR gain 26.5 dB (https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf: 'Gain RCA 32,4 dB, XLR 26,5 dB'; = HFN measured +26.5 dB, https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf) → 48.99 / 21.13 = 2.32 V. Manual spec table: XLR 1200 mV for UO = 25 Veff (→ 2.35 V at 48.99 V); manual connection text says 'XLR … 3,0 Veff' (not reconciled)",
       "confidence": "derived",
       "status": "verify"
     },
@@ -74,40 +74,42 @@
       "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf: A 3000 HV '+26.5dB gain' (input type not stated); consistent with spec-box input sensitivity 133 mV for 0 dBW (2.83 V / 0.133 V = 26.6 dB)",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf: technical data gain XLR 26,5 dB (RCA 32,4 dB) – stored value is the XLR input; https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf: measured '+26.5dB gain' (input not stated; matches rated XLR) and 133 mV for 0 dBW (2.83/0.133 = 26.6 dB)",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "derived: 48.99 V (300 W/8 Ω rated, https://ta-hifi.de/en/support/hv-serie/a-3000-hv) / 10^(26.5/20) (HFN gain, https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf) = 2.32 V (presumed balanced input)",
+      "source": "derived: 48.99 V (300 W/8 Ω rated, https://ta-hifi.de/en/support/hv-serie/a-3000-hv) / 10^(26.5/20) (XLR gain, rated in https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf and measured by HFN https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf) = 2.32 V – XLR input; RCA would be 1.18 V (32.4 dB)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf: technical data 'Input impedance' RCA 25 kOhm (XLR 50 kOhm)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf: technical data 'Input impedance' XLR 50 kOhm (RCA 25 kOhm); https://www.hifiverse.io/components/amplifiers/power-amps-stereo/a-3000-hv same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 300 W/8 Ω (https://ta-hifi.de/en/support/hv-serie/a-3000-hv) → 48.99 V; rated RCA gain 32.4 dB (https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf: 'Gain RCA 32,4 dB, XLR 26,5 dB') → 48.99 / 10^(32.4/20) = 48.99 / 41.69 = 1.18 V. Manual spec table also gives RCA 600 mV for UO = 25 Veff (→ 1.18 V scaled to 48.99 V); manual connection text says 'Cinch … 1,5 Veff' (not reconciled)",
       "confidence": "derived",
       "status": "verify"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 1,
-      "field": "inputImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://www.ta-hifi.de/wp-content/uploads/hifi_news_review__p_a_ps3000hv_complete_web.pdf",
     "https://ta-hifi.de/en/support/hv-serie/a-3000-hv",
     "https://www.ta-hifi.de/wp-content/uploads/HV_Serie_02_2019_GB.pdf",
     "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/a-3000-hv",
     "https://hifi.de/test/ta-a-3000-hv-test-224466",
-    "https://futureaudiophile.com/ta-elektroakustik-a-3000-hv-power-amplifier-reviewed/"
+    "https://futureaudiophile.com/ta-elektroakustik-a-3000-hv-power-amplifier-reviewed/",
+    "https://www.ta-hifi.de/wp-content/uploads/um_a3000hv_de_en.pdf"
   ],
-  "notes": "Class-AB HV-series stereo power amp (switchable high-current mono mode; optional PS 3000 HV supply). Ports: inputs.0 RCA, inputs.1 XLR (switchable 'XLR, Cinch (umschaltbar)', hifi.de; counts not stated by T+A – one each assumed); outputs.0 speakers A+B (one port). Rated: 300 W/8 Ω, 500 W/4 Ω stereo (380/650 W mono), DF >65, S/N >115 dB, THD <0.03%, min. load 4 Ω (DIN). T+A publishes NO input sensitivity or input impedance for the A 3000 HV (support page, 02/2019 catalogue, reviews) → line Zin null both, RCA sensitivity null. Bench: HFN Sept 2014 (P/A/PS 3000 HV): gain +26.5 dB, 133 mV for 0 dBW, Zout 0.051–0.061 Ω, 350/620 W (<1%) without PSU, dynamic 445/845/1590/890 W 8/4/2/1 Ω, S/N 88.8 dB A. Stored gain 26.5 dB = HFN (input not stated; T+A's sister A 3100 HV measures 26.5 dB balanced / 32.4 dB unbalanced at Stereophile, so likely balanced → verify). XLR/speaker sensitivity derived 2.32 V. NOT USED: hifiverse 'input sensitivity 600 mV RCA (25 kΩ) / 1200 mV XLR (50 kΩ), gain 32.4/26.5 dB' – these match the A 3100 HV spec/Stereophile data, likely mixed up; a_3000_en.pdf on ta-hifi.de is the older non-HV A 3000 (190 W) – not this model. A 3000 HV user manual URL (um_a3000hv_de_en.pdf) blocked by fetch tool. FOR THE CHECKER: confirm gain input type and line Zin from the manual's technical data."
+  "notes": "Class-AB HV-series stereo power amp (switchable high-current mono mode; optional PS 3000 HV supply). Ports: inputs.0 RCA, inputs.1 XLR (switchable 'XLR, Cinch (umschaltbar)', hifi.de; counts not stated by T+A – one each assumed); outputs.0 speakers A+B (one port). Rated: 300 W/8 Ω, 500 W/4 Ω stereo (380/650 W mono), DF >65, S/N >115 dB, THD <0.03%, min. load 4 Ω (DIN).  Bench: HFN Sept 2014 (P/A/PS 3000 HV): gain +26.5 dB, 133 mV for 0 dBW, Zout 0.051–0.061 Ω, 350/620 W (<1%) without PSU, dynamic 445/845/1590/890 W 8/4/2/1 Ω, S/N 88.8 dB A. Stored gain 26.5 dB = HFN (input not stated; T+A's sister A 3100 HV measures 26.5 dB balanced / 32.4 dB unbalanced at Stereophile, so likely balanced → verify). XLR/speaker sensitivity derived 2.32 V. NOT USED: hifiverse 'input sensitivity 600 mV RCA (25 kΩ) / 1200 mV XLR (50 kΩ), gain 32.4/26.5 dB' – these match the A 3100 HV spec/Stereophile data, likely mixed up; a_3000_en.pdf on ta-hifi.de is the older non-HV A 3000 (190 W) – not this model. A 3000 HV user manual URL (um_a3000hv_de_en.pdf) blocked by fetch tool. FOR THE CHECKER: confirm gain input type and line Zin from the manual's technical data. CHECKER (2026-12-18): A 3000 HV user manual (um_a3000hv_de_en.pdf) now opened – technical data: input sensitivity for UO = 25 Veff RCA 600 mV / XLR 1200 mV, input impedance RCA 25 kΩ / XLR 50 kΩ, gain RCA 32.4 dB / XLR 26.5 dB, DF >65 (4 Ω), amp designed for 2 Ω minimum but speakers ≥4 Ω (DIN). Fixed: inputs.0 Zin null→25000, inputs.1 Zin null→50000, inputs.0 sensitivity null→1.18 V (derived from rated 32.4 dB RCA gain at 300 W/8 Ω); gain 26.5 dB confirmed as the XLR figure (verify→filled). The hifiverse figures marked 'NOT USED' above match this manual (they were correct, not A 3100 HV data). Manual connection text gives 1.5 V Cinch / 3.0 V XLR sensitivity, unexplained – derived values kept as verify. Manual counts: one input pair of each type (XLR or Cinch, chosen with INPUT SELECT) plus a high-current-mono input – 1+1 confirmed."
 }
