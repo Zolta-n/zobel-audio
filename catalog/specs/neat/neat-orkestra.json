@@ -1,0 +1,59 @@
+{
+  "id": "neat-orkestra",
+  "name": "Orkestra",
+  "category": "speaker",
+  "manufacturer": "Neat Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-30502-neat-orkestra-floorstanding-speakers-audio-t.aspx ('8 ohms'); https://the-ear.net/review-hardware/neat-acoustics-orkestra-loudspeakers/ ('Nominal impedance: 8 Ohms'); https://hifiplus.com/articles/neat-acoustics-orkestra-floorstanding-speaker/3/ ('Impedance: 8 Ohms'); https://analogueseduction.net/all-speakers/NAORKESTRA.html ('8 Ohms'); https://www.richersounds.com/neat-acoustics-strata-orkestra-oak ('8')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://audiot.co.uk/p-30502-neat-orkestra-floorstanding-speakers-audio-t.aspx ('88dB at 2.83V'); https://the-ear.net/review-hardware/neat-acoustics-orkestra-loudspeakers/ spec list ('88dB/2.83v'); https://www.stereonet.com/news/neat-acoustics-orkestra-floorstanding-loudspeaker-launched ('88dB/ 2.83v'); https://analogueseduction.net/all-speakers/NAORKESTRA.html ('88dB/2.83v'); hi-fi+ https://hifiplus.com/articles/neat-acoustics-orkestra-floorstanding-speaker/3/ '88dB/W/m' (same at 8 Ω). Already at 2.83 V – no conversion.",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Neat publishes no power handling; upper end of recommended amplifier power 25–150 W (https://audiot.co.uk/p-30502-neat-orkestra-floorstanding-speakers-audio-t.aspx); https://www.richersounds.com/neat-acoustics-strata-orkestra-oak 'Power Rating (Watts): 150' agrees",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audiot.co.uk/p-30502-neat-orkestra-floorstanding-speakers-audio-t.aspx",
+    "https://the-ear.net/review-hardware/neat-acoustics-orkestra-loudspeakers/",
+    "https://hifiplus.com/articles/neat-acoustics-orkestra-floorstanding-speaker/3/",
+    "https://www.stereonet.com/news/neat-acoustics-orkestra-floorstanding-loudspeaker-launched",
+    "https://analogueseduction.net/all-speakers/NAORKESTRA.html",
+    "https://www.richersounds.com/neat-acoustics-strata-orkestra-oak"
+  ],
+  "notes": "2.5-way floorstander, ribbon tweeter, isobaric bass; rated 20 Hz–40 kHz. No minimum impedance published and no lab report found → minImpedanceOhm null. The Ear's body text says '88dB/2.38V' (typo; its spec list says 2.83 V). neatacoustics.com product page could not be fetched (tool provenance block), so manufacturer figures come from Neat's instruction leaflet hosted by Richer Sounds and from dealer/review copy of Neat's specs."
+}

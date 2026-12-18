@@ -1,0 +1,56 @@
+{
+  "id": "magnepan-mini-maggie-system",
+  "name": "Mini Maggie System",
+  "category": "speaker",
+  "manufacturer": "Magnepan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": null
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://magnepan.com/pages/manual-mini-maggie 'Impedance: Nominal 4 Ohms'; https://cdn.shopify.com/s/files/1/0610/4236/0556/files/Mini_Maggie_System.pdf same; dealer copy https://tmraudio.com/products/magnepan-mini-maggie-planar-magnetic-speaker-system same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://magnepan.com/pages/manual-mini-maggie 'Sensitivity: 86 dB, 500Hz, 1 meter, 2.83V'; https://cdn.shopify.com/s/files/1/0610/4236/0556/files/Mini_Maggie_System.pdf same; Sound & Vision review 'Magnepan rates the Mini Maggies as 4 Ohms with 86 dB efficiency at 500 Hz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "powerHandlingW"
+    }
+  ],
+  "sources": [
+    "https://magnepan.com/pages/manual-mini-maggie",
+    "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/Mini_Maggie_System.pdf",
+    "https://tmraudio.com/products/magnepan-mini-maggie-planar-magnetic-speaker-system",
+    "https://www.soundandvision.com/content/review-magnepan-mini-maggie"
+  ],
+  "notes": "System of two Mini Maggie satellites + one DWM bass panel, 3-way true ribbon/planar, 40 Hz–40 kHz (maker). Modelled as ONE speaker_load per channel (like the other Magnepan records): per the manual 'Connect the output of the amplifier to the amplifier input on the DWM Woofer' and connect each Mini Maggie to the DWM's 'high' output, so each amp channel drives one DWM input (the DWM has one input per channel, 'no left or right') with its satellite behind the DWM's built-in high-pass; Magnepan gives one system figure only (nominal 4 Ω, 86 dB/500 Hz/2.83 V), no separate satellite specs. Manual: needs 'a high-current amplifier that can safely drive a 4 ohm speaker', Class AB recommended (Class D was disappointing), desktop use needs less power. All values rated; no bench measurement found (Sound & Vision review restates maker ratings). Magnepan's sensitivity is a single-frequency figure at 500 Hz, not a broadband average; independent broadband measurements of Magnepan panels (Stereophile, Hi-Fi News) typically come in 3–6 dB lower. Power handling: Magnepan publishes no power handling or amplifier range for the system; left null."
+}

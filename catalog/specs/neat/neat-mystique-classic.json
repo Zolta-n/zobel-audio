@@ -1,0 +1,56 @@
+{
+  "id": "neat-mystique-classic",
+  "name": "Mystique Classic",
+  "category": "speaker",
+  "manufacturer": "Neat Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 5,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Neat instruction leaflet https://www.richersounds.com/content/product_files/NEAT_MYS_CLA.pdf ('IMPEDANCE 8 ohms'); https://audiot.co.uk/p-31836-neat-mystique-classic-floorstanding-speakers-audio-t.aspx ('8 ohms'); https://the-ear.net/review-hardware/neat-nails-mystique-classic/ ('8 Ohms/5 Ohms'); https://www.whathifi.com/speakers/hi-fi-speakers/neat-mystique-classic ('8 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-31836-neat-mystique-classic-floorstanding-speakers-audio-t.aspx ('Minimum impedance: 5 ohms'); https://the-ear.net/review-hardware/neat-nails-mystique-classic/ spec list ('Nominal/minimum impedance: 8 Ohms/5 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Neat instruction leaflet https://www.richersounds.com/content/product_files/NEAT_MYS_CLA.pdf ('SENSITIVITY (2.83v/1m) 86 dB/1 watt' – 2.83 V = 1 W into the 8 Ω nominal, so no conversion); https://audiot.co.uk/p-31836-neat-mystique-classic-floorstanding-speakers-audio-t.aspx ('86dB at 2.83V/1m'); https://the-ear.net/review-hardware/neat-nails-mystique-classic/ ('86dB @ 2.83v/1m'). No bench measurement found.",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Neat publishes no power handling; upper end of recommended amplifier power 25–150 W in Neat instruction leaflet https://www.richersounds.com/content/product_files/NEAT_MYS_CLA.pdf. Audio T https://audiot.co.uk/p-31836-neat-mystique-classic-floorstanding-speakers-audio-t.aspx gives 25–100 W instead.",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.richersounds.com/content/product_files/NEAT_MYS_CLA.pdf",
+    "https://audiot.co.uk/p-31836-neat-mystique-classic-floorstanding-speakers-audio-t.aspx",
+    "https://the-ear.net/review-hardware/neat-nails-mystique-classic/",
+    "https://www.whathifi.com/speakers/hi-fi-speakers/neat-mystique-classic"
+  ],
+  "notes": "Floorstander; rated 30 Hz–22 kHz (room-averaged). Recommended amp power conflicts: Neat leaflet 25–150 W vs Audio T 25–100 W; leaflet (manufacturer) used, so powerHandlingW could be 100 – verify. The leaflet is filed as NEAT_MYS_CLA but its model generation was not confirmed from the text. No Stereophile/HFN/SoundStage lab report for the Classic found; old (non-Classic) Mystique data not used. neatacoustics.com product page could not be fetched (tool provenance block), so manufacturer figures come from Neat's instruction leaflet hosted by Richer Sounds and from dealer/review copy of Neat's specs."
+}

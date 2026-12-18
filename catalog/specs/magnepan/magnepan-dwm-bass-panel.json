@@ -1,0 +1,54 @@
+{
+  "id": "magnepan-dwm-bass-panel",
+  "name": "DWM Bass Panel",
+  "category": "speaker",
+  "manufacturer": "Magnepan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 86,
+          "powerHandlingW": null
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/DWM.pdf (DWM manual) 'Impedance: 4 Ohms'; dealer copy https://tmraudio.com/products/magnepan-dwm-planar-magnetic-bass-panel-speaker same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/DWM.pdf 'Sensitivity: 86 dB @2.83V/1 Meter/50 Hz' (note: rated at 50 Hz, not 500 Hz); dealer copy https://tmraudio.com/products/magnepan-dwm-planar-magnetic-bass-panel-speaker same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "powerHandlingW"
+    }
+  ],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/DWM.pdf",
+    "https://tmraudio.com/products/magnepan-dwm-planar-magnetic-bass-panel-speaker"
+  ],
+  "notes": "Passive planar bass panel, 40–200 Hz (maker; placement-dependent). Per the DWM manual it is a single diaphragm driven by two amplifier channels (typically front L and R) – two input pairs on one panel, each with a built-in crossover high-pass output for a 'small' Magneplanar (MC1, Mini Maggie). Modelled as ONE speaker_load per channel, consistent with the other Magnepan records; the 4 Ω rating is assumed to be per channel input (manual gives a single 'Impedance: 4 Ohms'). With a satellite connected to the high output the load an amp channel sees is DWM + high-passed satellite, not characterised by Magnepan. Sensitivity is Magnepan's 86 dB at 2.83 V/1 m measured at 50 Hz (single frequency). Manual: a high-current amp (power roughly doubling 8→4 Ω) can drive the DWM in parallel with the main speakers, optionally with a 1–4 Ω, 25 W attenuation resistor; recommended power 'See F.A.Q.' – no figures. All values rated; no bench measurement found. Power handling: Magnepan publishes no power handling or amplifier range; left null."
+}

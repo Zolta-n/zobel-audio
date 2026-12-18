@@ -1,0 +1,56 @@
+{
+  "id": "magnepan-mc1",
+  "name": "MC1",
+  "category": "speaker",
+  "manufacturer": "Magnepan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1_v2.pdf (MC1 owner's manual, SN 63750 and later) 'Impedance: 4 Ohms'; same in https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1.pdf and https://houseofstereo.com/products/magnepan-mc-1-speakers",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1_v2.pdf 'Sensitivity: 88dB/500Hz/2.83V'; same in MC1.pdf and https://houseofstereo.com/products/magnepan-mc-1-speakers",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Top of maker's recommended amplifier range: https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1_v2.pdf 'Recommended Power: 40 to 200W @8 Ohms' (same in MC1.pdf and House of Stereo copy); runbook convention, not a power-handling rating",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1_v2.pdf",
+    "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MC1.pdf",
+    "https://houseofstereo.com/products/magnepan-mc-1-speakers",
+    "https://www.soundandvision.com/node/80211"
+  ],
+  "notes": "On-wall 2-way quasi-ribbon/planar-magnetic panel, 80 Hz–24 kHz ±3 dB (maker); bass-limited, meant to be used with a subwoofer or DWM. Rated values from the MC1 manual. Unlike the floorstanders, the MC1 manual does publish a recommended amplifier range ('40 to 200W @8 Ohms' – note the range is quoted at 8 Ω although the speaker is rated 4 Ω), so powerHandlingW = 200 W estimated_typical/verify per the runbook convention. Bench data exists only for the earlier MGMC1 (Sound & Vision HT Labs, https://www.soundandvision.com/node/80211; review priced $750/pair): 'Sensitivity averages 84 dB from 500 Hz to 2 kHz', 'Impedance reaches a minimum of 4.23 ohms at 98 Hz'. Not stored because it is not certain the measured MGMC1 is electrically identical to the current MC1 (current manual covers SN 63750 and later; older MC1.pdf, which also calls it MGMC1, has identical rated specs), and a 4.23 Ω minimum above the 4 Ω nominal fails the engine's min ≤ nominal check. Checker: if MGMC1 = MC1 is confirmed, use 84 dB measured and consider nominal vs min. Min impedance otherwise unpublished: null. Magnepan's sensitivity is a single-frequency figure at 500 Hz, not a broadband average; independent broadband measurements of Magnepan panels (Stereophile, Hi-Fi News) typically come in 3–6 dB lower."
+}
