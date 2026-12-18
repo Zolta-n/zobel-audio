@@ -1,0 +1,59 @@
+{
+  "id": "innuos-stream3",
+  "name": "STREAM3",
+  "category": "source",
+  "manufacturer": "Innuos",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://innuos.com/stream3/: Connectivity '3 × USB 3.2 (DACs, imports, backups, USB drive playback), 1 × USB-C'; 'PCM: up to 32-bit/768 kHz; DSD: up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; S/PDIF 24/192 limit applies to option boards only). Same text on dealer copy https://tmraudio.com/products/innuos-stream3-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://innuos.com/stream3/: Connectivity '3 × USB 3.2 (DACs, imports, backups, USB drive playback), 1 × USB-C'; 'PCM: up to 32-bit/768 kHz; DSD: up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; S/PDIF 24/192 limit applies to option boards only). Same text on dealer copy https://tmraudio.com/products/innuos-stream3-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://innuos.com/stream3/: Connectivity '3 × USB 3.2 (DACs, imports, backups, USB drive playback), 1 × USB-C'; 'PCM: up to 32-bit/768 kHz; DSD: up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; S/PDIF 24/192 limit applies to option boards only). Same text on dealer copy https://tmraudio.com/products/innuos-stream3-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://innuos.com/stream3/: Connectivity '3 × USB 3.2 (DACs, imports, backups, USB drive playback), 1 × USB-C'; 'PCM: up to 32-bit/768 kHz; DSD: up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; S/PDIF 24/192 limit applies to option boards only). Same text on dealer copy https://tmraudio.com/products/innuos-stream3-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://innuos.com/stream3/",
+    "https://tmraudio.com/products/innuos-stream3-music-streamer-server",
+    "https://innuos.com/stream-series/"
+  ],
+  "notes": "Full-width STREAM-series flagship music streamer/server (13th-gen Intel quad-core, 8 GB DDR5, ARC6-CX PSU: 300 VA toroid, 132,000 µF, active rectification), no DAC and no analogue output in the base unit (dac section omitted). Modelled: base unit's USB audio output (outputs.0) – the 3 x USB 3.2 ports (+1 x USB-C) are general-purpose (DAC output, import, backup, drive playback); one USB digital_out stands for them. Not modelled (no schema type): 2 x 2.5 GbE RJ45 (bridged), HDMI (service only), 4 mm chassis ground, storage bay (M.2 NVMe), AC inlet 230/115 V. OPTION BOARDS (one Digital Output Module Bay, not modelled, priced extra): PhoenixUSB (reclocked USB, 3 ppb 24 MHz OCXO), PhoenixI2S (HDMI-type I2S, 8 pin configs, up to DSD1024), SPDIF board (coax/optical/AES, PCM ≤24/192), PerformanceDAC (AKM, RCA, ≤32/768 + native DSD), PhoenixDAC (dual-mono AKM, OCXO + FemtoClocks, RCA + XLR, ≤32/768 + native DSD) – no DAC-board chip model, output level, Zout, THD+N or DR published. Maker page also lists a 'Standard DAC Board' for STREAM3 while the STREAM-series overview lists only PhoenixUSB/PhoenixI2S/SPDIF/PhoenixDAC (and CSV notes PerformanceDAC) – board availability to be confirmed. DSD512 native only (DSD256 via DoP). No bench measurements found. Output jitter, clock accuracy and USB isolation unpublished. Quick Start Guide PDF (cloudfront) could not be fetched (URL provenance)."
+}

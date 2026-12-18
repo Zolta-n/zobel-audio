@@ -1,0 +1,108 @@
+{
+  "id": "exposure-vxn-phono",
+  "name": "VXN Phono",
+  "category": "preamp",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 40.2
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 32,
+          "gainDb": 60.75
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 10.1
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf: 'Separate MM and MC inputs, selectable on the front panel'; https://hifinews.com/node/132673: separate sockets for MM and MC",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf: 'Separate MM and MC inputs, selectable on the front panel'; https://hifinews.com/node/132673: separate sockets for MM and MC",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://hifinews.com/node/132676 (Hi-Fi News lab report): table 'Input loading (MM/MC) 47kohm / 32-1000ohm'; https://hifiplus.com/articles/exposure-vxn-phono-stage/: MM 'fixes impedance at 47kOhms'",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://hifinews.com/node/132673 (Hi-Fi News review text): MM loading fixed at 47 kΩ in parallel with 220 pF – stated in review body, not in the lab table",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://hifinews.com/node/132676: MM gain settings measured +40.2 / +46.0 / +54.9 / +55.5 dB (nominal 40/46/54/55) – 40 dB setting stored, the setting the maker's sensitivity spec refers to ('5mV input for 500mV output, 40dB gain setting', https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf)",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://hifinews.com/node/132676: 'Input loading (MM/MC) 47kohm / 32-1000ohm'; https://hifinews.com/node/132673 and https://www.tnt-audio.com/ampli/exposure_vxn_e.html: 12 MC load steps 32–1000 Ω – lowest (32 Ω) setting stored; user-adjustable to 1 kΩ",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://hifinews.com/node/132676: MC gain settings measured +54.5 / +60.75 / +63.4 / +66.2 dB (nominal 54/60/63/66) – 60 dB setting stored, the maker's reference setting ('500uV input for 500mV output, 60dB gain setting', https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf); max available +66.2 dB",
+      "confidence": "measured",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/132676: table 'Output impedance 48–53ohm', text 'flat' 50 Ω; rated 'Output Impedance 50 Ohms' (https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf; https://hifiplus.com/articles/exposure-vxn-phono-stage/)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/node/132676: 'Max. output (re. 1% THD) 10.1V'. Rated 'Max output 7.8V @ 1kHz' (https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf) – measured kept",
+      "confidence": "measured",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/132676",
+    "https://hifinews.com/node/132673",
+    "https://hifi-regler.de/fm/products/exposure/downloads/exposure_vxn-phono_data.pdf",
+    "https://hifiplus.com/articles/exposure-vxn-phono-stage/",
+    "https://www.tnt-audio.com/ampli/exposure_vxn_e.html"
+  ],
+  "notes": "Flagship all-discrete (no ICs) MM/MC phono stage; REQUIRES the separate VXN Power Supply (two umbilicals, sold separately – not modelled). Ports: inputs.0 MM, inputs.1 MC (separate sockets, front-panel MM/MC switch, gain/load by unlabelled rear DIP switches); outputs.0 line out. MEASURED (Hi-Fi News lab report, hifinews.com/node/132676): MM 47 kΩ, gain +40.2/+46.0/+54.9/+55.5 dB; MC 32–1000 Ω (12 steps), gain +54.5/+60.75/+63.4/+66.2 dB; sensitivity (0 dBV out) 9.83/5.0/2.0/1.68 mV MM, 1.89 mV/916/676/492 µV MC; overload 108–17.5 mV MM, 20.0–5.1 mV MC; max out 10.1 V; Zout 48–53 Ω; S/N 82.5–87.8 dB MM / 71.2–72.8 dB MC (A-wtd re 0 dBV); RIAA ±0.15 dB to 100 kHz, −1.5 dB at 20 Hz (subsonic); THD 0.0015–0.0046 %; 8 W. RATED (Exposure data sheet via hifi-regler.de; Hi-Fi+): MM 5 mV/500 mV at 40 dB, MC 500 µV/500 mV at 60 dB, max out 7.8 V, Zout 50 Ω, S/N >82 dB MM / >72 dB MC, THD <0.005 %, RIAA 30 Hz–20 kHz ±0.25 dB, <10 W. CONFLICT: max output rated 7.8 V vs measured 10.1 V – measured kept. Stored defaults: MM 40 dB; MC 60 dB maker-reference setting (60.75 dB) at lowest load 32 Ω – note 66.2 dB available for very low-output MCs. FOR THE CHECKER: (1) connectors set to RCA/unbalanced – no source explicitly names the sockets and none mentions XLR (Exposure phono stages are RCA-only, as XM3); confirm from a rear-panel photo/manual; (2) MM 220 pF comes from the HFN review text, not the lab table; MC input capacitance unpublished. Exposure 2026 brochure (exposurehifi.com) could not be fetched (URL provenance)."
+}

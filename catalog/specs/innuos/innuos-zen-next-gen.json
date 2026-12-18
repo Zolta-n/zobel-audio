@@ -1,0 +1,53 @@
+{
+  "id": "innuos-zen-next-gen",
+  "name": "ZEN Next-Gen",
+  "category": "source",
+  "manufacturer": "Innuos",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://innuos.com/zen-ng/: USB '3 x USB 3.2 Gen2' (DACs, backup/import, auxiliary, USB drive playback); 'PCM: Up to 32bit/768KHz'; 'DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD (on selected DACs)' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://innuos.com/zen-ng/: USB '3 x USB 3.2 Gen2' (DACs, backup/import, auxiliary, USB drive playback); 'PCM: Up to 32bit/768KHz'; 'DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD (on selected DACs)' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://innuos.com/zen-ng/: USB '3 x USB 3.2 Gen2' (DACs, backup/import, auxiliary, USB drive playback); 'PCM: Up to 32bit/768KHz'; 'DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD (on selected DACs)' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://innuos.com/zen-ng/: USB '3 x USB 3.2 Gen2' (DACs, backup/import, auxiliary, USB drive playback); 'PCM: Up to 32bit/768KHz'; 'DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD (on selected DACs)' (DSD512 = 22.6 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://innuos.com/zen-ng/"
+  ],
+  "notes": "ZEN Next-Gen series music server/streamer (Intel Core i3, 16 GB DDR4; 420 x 365 x 105 mm, 12.7 kg), no DAC – no analogue output and no DAC board offered (dac section omitted). Upgradeable to ZENith Next-Gen. Modelled: base unit's USB audio output (outputs.0) – the 3 x USB 3.2 Gen2 ports are general-purpose (DAC, backup/import, aux, drive playback); one USB digital_out stands for them. Not modelled (no schema type): 2 x bridged gigabit RJ45 (LAN + Aux), HDMI (service only), 4 mm chassis ground, M.2 NVMe storage bay (storage optional, up to 16 TB), AC inlet 230/115 V switchable. OPTION BOARDS (one Digital Output Module Bay, not modelled, priced extra): SPDIF board (1 x AES, 1 x coax, 1 x optical, PCM ≤24/192), PhoenixUSB Lite (reclocked USB 2.0, 3 ppb 24 MHz OCXO, ≤32/768, DSD256 DoP / DSD512 native), PhoenixI2S Lite (≤32/768, native DSD1024, HDMI connector, 8 pin configs). DSD512 native 'on selected DACs' only (DSD256 via DoP). Single source (maker page) – no dealer copy fetched and no bench measurements found. Output jitter, clock accuracy and USB isolation unpublished. Quick Start Guide PDF could not be fetched (URL provenance)."
+}

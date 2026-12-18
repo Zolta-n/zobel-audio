@@ -1,0 +1,55 @@
+{
+  "id": "magnepan-lrs",
+  "name": "LRS+",
+  "category": "speaker",
+  "manufacturer": "Magnepan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 85.1,
+          "powerHandlingW": null
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://magnepan.com/collections/floor-standing/products/magnepan-lrs-1 'Impedance: 4 Ohm'; https://magnepan.com/pages/manual-lrs-1 'Impedance: 4 Ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://spinorama.org/speakers/Magnepan%20LRS+/ErinsAudioCorner/index_eac.html – '85.1 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)', computed by spinorama from Erin's Audio Corner Klippel NFS data of the LRS+ (https://www.erinsaudiocorner.com/loudspeakers/magnepan_lrs_plus). Rated: 86 dB/500 Hz/2.83 V (https://magnepan.com/collections/floor-standing/products/magnepan-lrs-1)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "powerHandlingW"
+    }
+  ],
+  "sources": [
+    "https://magnepan.com/collections/floor-standing/products/magnepan-lrs-1",
+    "https://magnepan.com/pages/manual-lrs-1",
+    "https://spinorama.org/speakers/Magnepan%20LRS+/ErinsAudioCorner/index_eac.html",
+    "https://www.erinsaudiocorner.com/loudspeakers/magnepan_lrs_plus",
+    "https://stereophile.com/content/magnepan-lrs-loudspeaker-measurements"
+  ],
+  "notes": "2-way quasi-ribbon planar dipole, 50 Hz–20 kHz (product page; manual says 50 Hz–22 kHz). Sensitivity kept as measured 85.1 dB (spinorama from EAC Klippel data, 300 Hz–3 kHz average) vs rated 86 dB/500 Hz; status verify because Stereophile measured the predecessor LRS (not LRS+) at only 80.1 dB(B)/2.83V/m (https://stereophile.com/content/magnepan-lrs-loudspeaker-measurements) – methods differ (B-weighted estimate at 50 in vs Klippel near-field derived 1 m), checker should decide which convention the engine wants. Min impedance: EAC measured impedance but publishes it only as a graph (site blocked from this environment, value not readable); Stereophile measured the original LRS at 2.8 Ω between 400–600 Hz ('behaves more like a 3.33-ohm load', near-resistive) and Stereophile's LRS spec sidebar quotes Magnepan '4 ohms, dipping to 3 ohms' – both are for the predecessor, so not copied to the LRS+ field: null. Power handling: Magnepan publishes no power handling and no recommended amplifier range (product pages say 'Rec Power: Read Frequently Asked Questions', and https://magnepan.com/pages/faqs has no power figures), so the top-of-range estimated_typical convention cannot be applied; left null."
+}

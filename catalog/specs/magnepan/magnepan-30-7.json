@@ -1,0 +1,54 @@
+{
+  "id": "magnepan-30-7",
+  "name": "30.7",
+  "category": "speaker",
+  "manufacturer": "Magnepan",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": null
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MG_30.7.pdf (MG 30.7 manual) 'Nominal 4 Ohms' (single system figure); hi-fi+ / TAS review spec box 'Impedance: 4 Ohms' (https://www.theabsolutesound.com/articles/magnepan-307-four-panel-dipolar-planar-loudspeaker-system-revisited/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MG_30.7.pdf 'Sensitivity: 87 dB, 500Hz, 1 meter, 2.83V'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "powerHandlingW"
+    }
+  ],
+  "sources": [
+    "https://magnepan.com/collections/floor-standing/products/magnepan-30-7",
+    "https://cdn.shopify.com/s/files/1/0610/4236/0556/files/MG_30.7.pdf",
+    "https://www.theabsolutesound.com/articles/magnepan-307-four-panel-dipolar-planar-loudspeaker-system-revisited/",
+    "https://hifiplus.com/articles/magnepan-30-7-four-panel-dipolar-planar-loudspeaker-system-revisited/"
+  ],
+  "notes": "Four-panel system (two panels per side: a wide bass panel and a narrow True Ribbon tweeter/quasi-ribbon midrange panel), four-way, 25 Hz–40 kHz. Modelled as ONE speaker_load per channel: per the manual the amplifier connects to the bass panel and 'a short length of speaker cable is required to connect the high output of the bass panel to the tweeter/midrange panel' (crossover split between the two frames, first-order), and Magnepan specifies only one system impedance (nominal 4 Ω) and sensitivity (87 dB/500 Hz/2.83 V) – no per-panel figures. Both rated; no bench measurement found (Stereophile/HFN/SoundStage! searched; TAS and hi-fi+ spec boxes list 4 Ω and 'Sensitivity: Not specified'). The product page specification table is blank, so the manual is the only maker source for sensitivity. Min impedance not published: null (the HFN-measured 20.7, same family, dips to 2.5 Ω – a checker may want to treat the 30.7 as a sub-3 Ω load). Magnepan's sensitivity is a single-frequency figure at 500 Hz, not a broadband average; independent broadband measurements of Magnepan panels (Stereophile, Hi-Fi News) typically come in 3–6 dB lower. Power handling: Magnepan publishes no power handling and no recommended amplifier range (product pages say 'Rec Power: Read Frequently Asked Questions', and https://magnepan.com/pages/faqs has no power figures), so the top-of-range estimated_typical convention cannot be applied; left null."
+}

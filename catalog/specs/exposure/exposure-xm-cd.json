@@ -1,0 +1,123 @@
+{
+  "id": "exposure-xm-cd",
+  "name": "XM CD Player",
+  "category": "source",
+  "manufacturer": "Exposure",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 98,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 99.3,
+      "thdPlusNPct": 0.001,
+      "chipset": "Burr-Brown PCM1716 (24-bit)"
+    }
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://hifinews.com/node/130799 (Hi-Fi News lab report, XM CD/XM5): XM CD output impedance ~97 ohm midband rising to ~295 ohm at 20 Hz; table 'Output impedance 98–295 ohm (CD)' – midband 98 Ω (table value) stored. Not published by maker (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://hifinews.com/node/130799: 'maximum 2.2V output'; rated 'Output Level 2V RMS' (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf; https://analogueseduction.net/exposure/xmcdplayer.html) – measured kept",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf and https://analogueseduction.net/exposure/xmcdplayer.html: digital outputs 'SP/DIF, Coaxial and \"Toslink\" Optical'; https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader: 'digital coaxial and optical outputs'. CD-only player, no upsampling stated → Red Book PCM",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 44.1 kHz assumed from disc format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: S/PDIF coax output); no output-format line published – Red Book 16-bit assumed from disc format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf and https://analogueseduction.net/exposure/xmcdplayer.html: digital outputs 'SP/DIF, Coaxial and \"Toslink\" Optical'; https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader: 'digital coaxial and optical outputs'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 44.1 kHz assumed from disc format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "CD-only player (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf: Toslink output); Red Book 16-bit assumed from disc format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) output is inherently galvanically isolated (src/types.ts DigitalOut doc)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://hifinews.com/node/130799: '99dB A-weighted S/N' (table 99.3 dB, re 0 dBFS) – A-wtd S/N used per DacSection definition; rated '>100dB, A weighted' (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://hifinews.com/node/130799: distortion ~0.001% bass/midrange at 0 dBFS, ~0.02% at 20 kHz (table 0.0010–0.018%) – HFN 'distortion' row, 1 kHz/0 dBFS value stored; rated THD '<0.008%, 20Hz - 20kHz, 0dBFs' (https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf and https://analogueseduction.net/exposure/xmcdplayer.html: 'PCM 1716 24 bit DAC'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://hifinews.com/node/130799",
+    "https://www.hifi-regler.de/fm/products/exposure/downloads/exposure_xm-cd_data.pdf",
+    "https://analogueseduction.net/exposure/xmcdplayer.html",
+    "https://www.whathifi.com/news/exposure-introduces-cd-player-with-dac-and-unique-loader"
+  ],
+  "notes": "Compact top-loading XM-series CD player, no digital inputs. Ports: outputs.0 RCA analogue (maker lists one 2 V analogue output, no XLR mentioned in any source), outputs.1 S/PDIF coax, outputs.2 Toslink. MEASURED (Hi-Fi News lab report, XM CD/XM5 twin review, hifinews.com/node/130799): 2.2 V max output, Zout 98 Ω midband rising to 295 Ω at 20 Hz, A-wtd S/N 99.3 dB, distortion 0.0010–0.018 % (0 dBFS, 20 Hz–20 kHz), ~−0.2 dB at 20 kHz, jitter 160 ps, 9 W. RATED (Exposure data sheet via hifi-regler.de; Analogue Seduction): 2 V RMS, FR 20 Hz–20 kHz ±0.25 dB, THD <0.008 %, S/N >100 dB A-wtd, PCM1716 24-bit DAC, <15 W. FOR THE CHECKER: (1) Zout stored at midband 98 Ω – ~295 Ω at 20 Hz; (2) dynamicRangeDb = HFN A-wtd S/N; (3) thdPlusNPct = HFN 1 kHz 0 dBFS 'distortion'; (4) digital-out 44.1/16 inferred from CD-only design; (5) the 2026 Exposure brochure (exposurehifi.com) could not be fetched to confirm the current spec – data sheet is the launch-era one."
+}

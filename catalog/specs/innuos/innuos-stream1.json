@@ -1,0 +1,59 @@
+{
+  "id": "innuos-stream1",
+  "name": "STREAM1",
+  "category": "source",
+  "manufacturer": "Innuos",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "https://innuos.com/stream1/: Connectivity 'USB (DACs, imports, backups, USB drive playback) 3 x USB 3.2, 1 x USB-C'; 'PCM: Up to 32bit/768KHz; DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; '24bit/192KHz maximum output on SPDIF & StandardDAC modules' applies to option boards only). Same text on dealer copy https://trutone.ca/products/innuos-stream1-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "https://innuos.com/stream1/: Connectivity 'USB (DACs, imports, backups, USB drive playback) 3 x USB 3.2, 1 x USB-C'; 'PCM: Up to 32bit/768KHz; DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; '24bit/192KHz maximum output on SPDIF & StandardDAC modules' applies to option boards only). Same text on dealer copy https://trutone.ca/products/innuos-stream1-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "https://innuos.com/stream1/: Connectivity 'USB (DACs, imports, backups, USB drive playback) 3 x USB 3.2, 1 x USB-C'; 'PCM: Up to 32bit/768KHz; DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; '24bit/192KHz maximum output on SPDIF & StandardDAC modules' applies to option boards only). Same text on dealer copy https://trutone.ca/products/innuos-stream1-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "https://innuos.com/stream1/: Connectivity 'USB (DACs, imports, backups, USB drive playback) 3 x USB 3.2, 1 x USB-C'; 'PCM: Up to 32bit/768KHz; DSD: Up to DSD256 via DoP, up to DSD512 via Native DSD' (DSD512 = 22.6 MHz; '24bit/192KHz maximum output on SPDIF & StandardDAC modules' applies to option boards only). Same text on dealer copy https://trutone.ca/products/innuos-stream1-music-streamer-server",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://innuos.com/stream1/",
+    "https://trutone.ca/products/innuos-stream1-music-streamer-server",
+    "https://innuos.com/stream-series/"
+  ],
+  "notes": "Half-width STREAM-series music streamer/server (13th-gen Intel quad-core, 8 GB DDR5), no DAC and no analogue output in the base unit (dac section omitted). Modelled: base unit's USB audio output (outputs.0) – the 3 x USB 3.2 ports (+1 x USB-C) are general-purpose (DAC output, import, backup, drive playback); one USB digital_out stands for them. Not modelled (no schema type): 2 x 2.5 GbE RJ45 (bridged), HDMI (service only), 1 x storage bay (M.2 NVMe), 19 V DC inlet (external SMPS; optional LPS1 linear PSU). OPTION BOARDS (one Digital Output Module Bay, not modelled, priced extra): StandardDAC (RCA analogue + optical + coax, PCM ≤24/192), PerformanceDAC ('latest AKM DAC chip', TCXO clocks, RCA, PCM ≤32/768, native DSD512 – chip model, output level, Zout, THD+N, DR all unpublished), SPDIF board (coax/optical/AES, PCM ≤24/192), PhoenixUSB (reclocked USB, 3 ppb 24 MHz OCXO, LT3045 regs). DSD: DSD256 via DoP, DSD512 native only – a DAC needing DoP is limited to DSD256 (11.3 MHz). No bench measurements found (HFN/Stereophile/SoundStage/ASR). Output jitter, clock accuracy and USB galvanic isolation unpublished. Quick Start Guide PDF (cloudfront) could not be fetched (URL provenance)."
+}
