@@ -1,0 +1,56 @@
+{
+  "id": "triangle-comete-ez",
+  "name": "Comète Ez",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.2,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 80
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-esprit-ez-comete: 'Nominal impedance : 8Ω' (https://trianglehifi.com/en/produit/hifi-bookshelf-speaker-comete-ez same); https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf (Triangle Esprit Ez FR brochure, 2015): 'Impédance nominale (Ohms) 8'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-esprit-ez-comete: 'Minimum impedance : 4,2Ω' (https://trianglehifi.com/en/produit/hifi-bookshelf-speaker-comete-ez same); https://decibel.ch/upfiles/documents/cometeezdatasheeten-43152.pdf (Triangle EN datasheet): 'Minimum Impedance (ohms) 4,2'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf: 'Impédance minimale (Ohms) 4,2'. Note: the same product page's marketing copy also says the speaker 'never fall[s] below 3 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 89dB' (current Triangle product pages https://trianglehifi.com/products/enceinte-bibliotheque-esprit-ez-comete and https://trianglehifi.com/en/produit/hifi-bookshelf-speaker-comete-ez) at 8 Ω nominal: 89 + 10·log10(2.83²/8) = 89 + 0.005 = 89 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts). CONFLICT: older Triangle docs https://decibel.ch/upfiles/documents/cometeezdatasheeten-43152.pdf 'Sensitivity (dB/W/m) 90' and https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf 'Sensibilité (dB/W/m) 90' – current, lower 89 dB stored",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-esprit-ez-comete: 'Power Handling : 80W' (recommended amplifier 25–130 W into 8 Ω); https://decibel.ch/upfiles/documents/cometeezdatasheeten-43152.pdf: 'Power Handling (W Rms) 80'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf: 'Puissance admissible (W) 80'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/enceinte-bibliotheque-esprit-ez-comete",
+    "https://trianglehifi.com/en/produit/hifi-bookshelf-speaker-comete-ez",
+    "https://decibel.ch/upfiles/documents/cometeezdatasheeten-43152.pdf",
+    "https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf"
+  ],
+  "notes": "Esprit Ez Comète Ez (2015, Esprit 20th-anniversary series); not the Comète 40th or older Comète EX. 2-way bass-reflex standmount: 25 mm horn-loaded titanium-dome tweeter (TZ2510/TZ2550 naming inconsistent on page), 16.5 cm natural-cellulose mid/bass; crossover 3.5 kHz; 49 Hz–22 kHz ±3 dB; 9.3 kg. Rated: 8 Ω (min 4.2 Ω), 89 dB/W/m (current page; 2015 brochure/datasheet 90 dB), 80 W, recommended amp 25–130 W (8 Ω). Conflicts: sensitivity 89 vs 90 dB (89 stored); product-page copy also claims impedance 'never below 3 Ω' vs 4.2 Ω spec – checker may want to confirm. No bench measurements found (Stereophile measured the predecessor Comète EX, not applicable)."
+}

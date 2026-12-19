@@ -1,0 +1,53 @@
+{
+  "id": "triangle-australe-ez",
+  "name": "Australe Ez",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 2.4,
+          "sensitivityDb_2_83V_1m": 91.5,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-australe: 'Nominal impedance : 8Ω' (rated). i-fidelity.net lab page https://www.i-fidelity.net/testberichte/high-end/triangle-australe-ez/seite-5.html gives 'Nennimpedanz (± 20% Toleranz): 3 Ohm' – a DIN-style figure derived from its measured 2.4 Ω minimum, not a disagreement about the 8 Ω rating; manufacturer 8 Ω kept – checker please confirm this choice",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "i-fidelity.net Laborbericht https://www.i-fidelity.net/testberichte/high-end/triangle-australe-ez/seite-5.html: 'Impedanzminimum: 2,4 Ohm @ 10 kHz'. Rated: https://trianglehifi.com/products/enceinte-colonne-esprit-ez-australe 'Minimum impedance : 3Ω'; https://decibel.ch/upfiles/documents/australeezdatasheeten-25333.pdf (Triangle EN datasheet) 'Minimum Impedance (ohms) 3.3'",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "i-fidelity.net Laborbericht https://www.i-fidelity.net/testberichte/high-end/triangle-australe-ez/seite-5.html: 'Empfindlichkeit: 91,5 dB (2,83 V / 1m; 500-5.000 Hz)'. Rated 'Sensitivity (dB/W/m) : 92,5dB' (https://trianglehifi.com/products/enceinte-colonne-esprit-ez-australe; https://decibel.ch/upfiles/documents/australeezdatasheeten-25333.pdf '92,5') = 92.5 dB/2.83 V at 8 Ω – measured is 1 dB lower",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-australe: 'Power Handling : 150W'; https://decibel.ch/upfiles/documents/australeezdatasheeten-25333.pdf: 'Power Handling (W Rms) 150'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.i-fidelity.net/testberichte/high-end/triangle-australe-ez/seite-5.html",
+    "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-australe",
+    "https://decibel.ch/upfiles/documents/australeezdatasheeten-25333.pdf"
+  ],
+  "notes": "Esprit Ez flagship Australe Ez. 3-way bass-reflex floorstander: 2×25 mm horn-loaded titanium-dome tweeters (one rear-firing), 16.5 cm natural-cellulose midrange, 3×16.5 cm fibreglass woofers; crossover 215 Hz / 3.5 kHz on Triangle's page (i-fidelity lists 310 / 3,900 Hz); rated 35 Hz–22 kHz ±3 dB; 38.8 kg. Rated: 8 Ω (min 3 Ω; datasheet 3.3 Ω), 92.5 dB/W/m, 150 W; recommended amp inconsistent on Triangle's page (spec 100–200 W, highlights 80–500 W into 8 Ω). Bench (i-fidelity.net lab page, author Olaf Sturm, date not shown): min Z 2.4 Ω @ 10 kHz, 91.5 dB/2.83 V (500–5,000 Hz) – stored over the rated 3 Ω / 92.5 dB; i-fidelity rates it a 3 Ω nominal load (DIN ±20%). Impedance curve only as image (not read). Low minimum is in the treble (twin tweeters) so less demanding than a bass-region dip, but the amp must be stable into ~2–3 Ω."
+}

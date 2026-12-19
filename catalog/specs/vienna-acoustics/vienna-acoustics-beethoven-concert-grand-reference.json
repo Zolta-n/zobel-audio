@@ -1,0 +1,55 @@
+{
+  "id": "vienna-acoustics-beethoven-concert-grand-reference",
+  "name": "Beethoven Concert Grand Reference",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 400
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Vienna Acoustics Beethoven Reference datasheet (EN) https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf: 'Impedance 4 Ohms'; Japanese distributor launch spec https://www.phileweb.com/news/audio/202002/13/21472.html ('4Ω'); https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/vienna-acoustics-beethoven-concerto-grand-reference ('Nominal Impedance: 4 ohms'); https://theaudiosolutions.com/products/vienna-acoustics-beethoven-concert-grand-reference-pair ('Impedance: 4 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.phileweb.com/news/audio/202002/13/21472.html (Japanese distributor launch spec): '90.0dB（2.83V@1M）'; https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/vienna-acoustics-beethoven-concerto-grand-reference: 'Sensitivity: 90 dB (2.83V / 1m)'; VA datasheet https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf 'Sensitivity 90 dB' (no reference); https://theaudiobeat.com/equipment/vienna_acoustics_beethoven_concert_grand_reference.htm ('90dB sensitivity'). Rated 2.83 V figure, stored without conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range 'Recommended Amplifiers 50 - 400 Watts' (VA datasheet https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf; https://www.phileweb.com/news/audio/202002/13/21472.html '50 - 400W'; https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/vienna-acoustics-beethoven-concerto-grand-reference '50 – 400 W'; https://theaudiosolutions.com/products/vienna-acoustics-beethoven-concert-grand-reference-pair) – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf",
+    "https://www.phileweb.com/news/audio/202002/13/21472.html",
+    "https://www.audiohum.com/gb/loudspeakers/floorstanding-speakers/vienna-acoustics-beethoven-concerto-grand-reference",
+    "https://theaudiosolutions.com/products/vienna-acoustics-beethoven-concert-grand-reference-pair",
+    "https://theaudiobeat.com/equipment/vienna_acoustics_beethoven_concert_grand_reference.htm",
+    "https://stereophile.com/content/vienna-acoustics-beethoven-concert-grand-loudspeaker-measurements"
+  ],
+  "notes": "Current Reference version (launched Feb 2020; replaces Concert Grand SE / Symphony Edition). 3-way QB3 bass-reflex floorstander: 28 mm hand-coated silk-dome tweeter, 6\" (152 mm) X4P Composite Cone midrange, 3× 7\" (178 mm) X4P Composite Cone woofers; 6/12 dB Bessel crossover; 28 Hz–23 kHz; 75 kg/pair. Rated: 4 Ω, 90 dB at 2.83 V/1 m, recommended amp 50–400 W; no minimum impedance or power handling published. No bench measurement of the Reference version found (Audio Beat, hifireport reviews are listening-only; The Audio Beat suggests ≥100 W in practice). Stereophile measured the ORIGINAL Beethoven Concert Grand (2006): min 2.83 Ω at 90 Hz, 87.3 dB(B)/2.83 V vs 91 dB rated – different drivers/crossover, not applied here; but VA's earlier ratings ran 4–7 dB above Stereophile's measured 2.83 V sensitivity (also BBG Symphony Edition 86.5 vs 91, Mozart 83 vs 90), so treat 90 dB as optimistic and expect a sub-3 Ω dip in the bass. Official vienna-acoustics.com product page blocked (WebFetch provenance); EN datasheet read from a Russian retailer mirror."
+}

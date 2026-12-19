@@ -1,0 +1,58 @@
+{
+  "id": "triangle-signature-alpha",
+  "name": "Signature Alpha",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.3,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 140
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-signature-alpha (Triangle official, Swedish storefront): nominal impedance 8 Ω (measured at 1 kHz); https://en.homecinesolutions.fr/p/14880-triangle-signature-alpha-black-lacquered: 'Nominal 8 Ω'; https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf (2023 catalogue): 8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-signature-alpha: minimum impedance 3.3 Ω (measured at low frequencies); https://www.stassen.nl/images/triangle-datasheet-signature-alpha-en.pdf (Triangle datasheet): 'Minimal impedance (Ohms) 3,3'; https://en.homecinesolutions.fr/p/14880-triangle-signature-alpha-black-lacquered: 'drops to 3.3 ohms in the bass'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 92dB' (https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-signature-alpha; https://www.stassen.nl/images/triangle-datasheet-signature-alpha-en.pdf 'Sensitivity dB/W/m 92'; https://en.homecinesolutions.fr/p/14880-triangle-signature-alpha-black-lacquered '92 dB'; https://on-mag.fr/index.php/topaudio/actualites-news/12127-triangle-signature-des-enceintes-hi-fi-de-luxe-abordable-fabriquees-en-france '92 dB') at 8 Ω nominal: 92 + 10·log10(2.83²/8) = 92 + 0.005 = 92 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-signature-alpha: power handling 140 W (recommended amplifier 60–500 W into 8 Ω); https://www.stassen.nl/images/triangle-datasheet-signature-alpha-en.pdf 'Power handling (W RMS) 140'; https://en.homecinesolutions.fr/p/14880-triangle-signature-alpha-black-lacquered 'Rated power handling: 140 W RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-signature-alpha",
+    "https://www.stassen.nl/images/triangle-datasheet-signature-alpha-en.pdf",
+    "https://en.homecinesolutions.fr/p/14880-triangle-signature-alpha-black-lacquered",
+    "https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf",
+    "https://on-mag.fr/index.php/topaudio/actualites-news/12127-triangle-signature-des-enceintes-hi-fi-de-luxe-abordable-fabriquees-en-france"
+  ],
+  "notes": "3-way front-ported floorstander, Signature flagship (launched 2013; current model – only finishes added since, e.g. Golden Oak Nov 2023): 25 mm titanium-dome horn tweeter, 16.5 cm midrange, 3×16.5 cm double-ferrite fibreglass woofers; crossover 290 Hz / 2.6 kHz; 32 Hz–22 kHz ±3 dB (older datasheet 32 Hz–20 kHz); 34.5 kg. Rated: 8 Ω (min 3.3 Ω), 92 dB/W/m → 92 derived, 140 W, recommended amp 60–500 W (8 Ω). Hi-Fi News reviewed it with a lab report (HFN May 2015, cited in HFN's Cello 40th lab report), but the figures were not accessible online (issuu.com/audioemotion/docs/hfn_triangle_signature_alpha shows no lab data) – checker may add measured values if the HFN lab report is found. Note the sibling Delta measured 2.87 Ω min vs 3.2 Ω rated (Stereophile), so treat the 3.3 Ω rating as optimistic. trianglehifi.com product page itself not fetched; Swedish Triangle storefront (same Shopify store) used."
+}

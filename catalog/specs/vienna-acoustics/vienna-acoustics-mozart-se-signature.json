@@ -1,0 +1,52 @@
+{
+  "id": "vienna-acoustics-mozart-se-signature",
+  "name": "Mozart SE Signature",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Japanese distributor (Naspec) launch specs via https://av.watch.impress.co.jp/docs/news/2013642.html ('インピーダンスは4Ω') and https://www.phileweb.com/sp/news/audio/202505/12/26416.html ('インピーダンスは4Ω'); https://hifihub.ai/products/vienna-acoustics-mozart-se-signature ('4 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://av.watch.impress.co.jp/docs/news/2013642.html (Japanese distributor launch spec): '能率(2.83v@1m)は90dB'; https://hifihub.ai/products/vienna-acoustics-mozart-se-signature ('90 dB', no reference). Rated 2.83 V figure, stored without conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range 'Recommended Amplifier: 30 – 200 Watts' (https://hifihub.ai/products/vienna-acoustics-mozart-se-signature – single aggregator source; Japanese launch articles give no amp range) – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://av.watch.impress.co.jp/docs/news/2013642.html",
+    "https://www.phileweb.com/sp/news/audio/202505/12/26416.html",
+    "https://hifihub.ai/products/vienna-acoustics-mozart-se-signature",
+    "https://stereophile.com/content/vienna-acoustics-mozart-loudspeaker-measurements"
+  ],
+  "notes": "Current SE Signature version (Japan release 26 May 2025; replaces Mozart Grand SE / Symphony Edition). 2.5-way bass-reflex floorstander: 28 mm hand-coated silk-dome tweeter, 152 mm X3P midrange/woofer + 152 mm X3P spidercone woofer; 30 Hz–22 kHz. Rated: 4 Ω, 90 dB at 2.83 V/1 m; recommended amp 30–200 W from one aggregator only (official vienna-acoustics.com page blocked; audio.com.pl Polish datasheet PDF blocked by robots) – checker should confirm the amp range on the official page. No minimum impedance or power handling published; no bench measurement of this version found. Stereophile measured the ORIGINAL Mozart (1990s): just over 83 dB/2.83 V vs 90 dB/W/m rated, impedance below 4 Ω between 100–400 Hz – different generation, not applied, but suggests the rated sensitivity is optimistic."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "triangle-signature-theta",
+  "name": "Signature Theta",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.4,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 90
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-hi-fi-signature-theta: 'Nominal impedance : 8Ω' (measured at 1 kHz); https://www.hifigear.co.uk/triangle-signature-theta-bookshelf-speaker.html: 'Nominal impedance 8 ohms'; https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf (Triangle 2023 catalogue, Signature table): 8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-hi-fi-signature-theta: 'Minimum impedance : 3,4Ω' (measured at low frequencies) – current Triangle page, stored. Older Triangle datasheet https://www.hifidiprinzio.it/files/2020/06/202006041219391.pdf ('Minimal impedance (Ohms) 4,4'), https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf (2023 catalogue: 4.4 Ω) and https://www.hifigear.co.uk/triangle-signature-theta-bookshelf-speaker.html (4.4 ohms) give 4.4 Ω – the lower, current manufacturer figure stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": false
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 90dB' (https://trianglehifi.com/products/enceinte-bibliotheque-hi-fi-signature-theta; https://www.hifidiprinzio.it/files/2020/06/202006041219391.pdf 'Sensitivity dB/W/m 90'; https://www.hifigear.co.uk/triangle-signature-theta-bookshelf-speaker.html '90 dB/W/m'; https://on-mag.fr/index.php/topaudio/actualites-news/12127-triangle-signature-des-enceintes-hi-fi-de-luxe-abordable-fabriquees-en-france (2013 launch) 'sensibilité 90 dB') at 8 Ω nominal: 90 + 10·log10(2.83²/8) = 90 + 0.005 = 90 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/enceinte-bibliotheque-hi-fi-signature-theta: 'Power Handling : 90W' (recommended amplifier 25–130 W into 8 Ω); https://www.hifidiprinzio.it/files/2020/06/202006041219391.pdf 'Power handling (W RMS) 90'; https://www.hifigear.co.uk/triangle-signature-theta-bookshelf-speaker.html '90 W (repetitive peak power 120 W)'; https://on-mag.fr/index.php/topaudio/actualites-news/12127-triangle-signature-des-enceintes-hi-fi-de-luxe-abordable-fabriquees-en-france '90 W RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/enceinte-bibliotheque-hi-fi-signature-theta",
+    "https://www.hifidiprinzio.it/files/2020/06/202006041219391.pdf",
+    "https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf",
+    "https://www.hifigear.co.uk/triangle-signature-theta-bookshelf-speaker.html",
+    "https://on-mag.fr/index.php/topaudio/actualites-news/12127-triangle-signature-des-enceintes-hi-fi-de-luxe-abordable-fabriquees-en-france"
+  ],
+  "notes": "2-way front-ported standmount (Signature range, launched Munich High End 2013, on sale Sept 2013; current model – the range has only gained new finishes since, e.g. Golden Oak Nov 2023 per avcesar.com; no electrical revision found): 25 mm titanium-dome horn tweeter, 16.5 cm midwoofer; crossover 2.7 kHz; 45 Hz–20 kHz ±3 dB (2013 datasheet: 45 Hz–20 kHz; 2023 catalogue 45 Hz–22 kHz); 11.5 kg. Rated: 8 Ω (min 3.4 Ω), 90 dB/W/m, 90 W, recommended amp 25–130 W (8 Ω). Conflict: current Triangle page min 3.4 Ω vs older datasheet/2023 catalogue/hifigear 4.4 Ω – 3.4 Ω stored. No bench measurements found (Stereophile measured only the Delta)."
+}

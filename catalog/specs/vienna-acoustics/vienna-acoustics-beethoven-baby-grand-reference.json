@@ -1,0 +1,54 @@
+{
+  "id": "vienna-acoustics-beethoven-baby-grand-reference",
+  "name": "Beethoven Baby Grand Reference",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Vienna Acoustics Beethoven Reference datasheet (EN) https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf: 'Impedance 4 Ohms'; https://www.phileweb.com/news/audio/202002/13/21472.html ('4Ω'); Secrets spec table https://hometheaterhifi.com/reviews/speaker/floor-standing/vienna-acoustics-beethoven-baby-grand-reference-speakers-review/ ('4 Ohms'); hi-fi+ spec box https://hifiplus.com/articles/vienna-acoustics-beethoven-baby-grand-reference-loudspeakers/ ('Impedance: 4 Ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.phileweb.com/news/audio/202002/13/21472.html (Japanese distributor launch spec): '89.0dB（2.83V@1M）'; VA datasheet https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf 'Sensitivity 89 dB' (no reference); Secrets '89 dB'; hi-fi+ 'Sensitivity: 89dB'. Rated 2.83 V figure, stored without conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range – VA datasheet https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf 'Recommended Amplifiers 40 – 300 Watts', Secrets https://hometheaterhifi.com/reviews/speaker/floor-standing/vienna-acoustics-beethoven-baby-grand-reference-speakers-review/ '40 – 300 Watts', https://www.phileweb.com/news/audio/202002/13/21472.html '50 - 300W' (lower bound differs, top agrees) – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://test11.avcomfort.ru/uploads/instructions/accoustics/57072/beethoven_reference_EN.pdf",
+    "https://www.phileweb.com/news/audio/202002/13/21472.html",
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/vienna-acoustics-beethoven-baby-grand-reference-speakers-review/",
+    "https://hifiplus.com/articles/vienna-acoustics-beethoven-baby-grand-reference-loudspeakers/",
+    "https://stereophile.com/content/vienna-acoustics-beethoven-baby-grand-symphony-edition-loudspeaker-measurements"
+  ],
+  "notes": "Current Reference version (launched Feb 2020; replaces Baby Grand SE / Symphony Edition). 3-way QB3 bass-reflex floorstander: 28 mm hand-coated silk-dome tweeter, 6\" X4P Composite Cone midrange, 2× 6\" X4P Composite Cone woofers; 6/12 dB Bessel crossover; 33 Hz–23 kHz; 26 kg each. Rated: 4 Ω, 89 dB at 2.83 V/1 m, recommended amp 40–300 W (VA datasheet, Secrets; Japanese distributor 50–300 W); no minimum impedance or power handling published. No bench impedance/sensitivity measurement of the Reference found (Secrets shows only close-mic/in-room FR plots; hi-fi+ reviewer suggests ~100 W rather than VA's 40 W minimum). Stereophile measured the predecessor Baby Grand Symphony Edition: min 2.3 Ω at 90 Hz, 86.5 dB(B)/2.83 V vs 91 dB rated – different drivers (X3P spidercone vs X4P Composite Cone) and crossover, so not applied; but it suggests a ~2–3 Ω bass dip and a sensitivity a few dB under the rating are likely – checker should keep min Z open. Official vienna-acoustics.com page blocked (WebFetch provenance)."
+}

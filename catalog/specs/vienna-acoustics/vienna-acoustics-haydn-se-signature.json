@@ -1,0 +1,58 @@
+{
+  "id": "vienna-acoustics-haydn-se-signature",
+  "name": "Haydn SE Signature",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.5,
+          "powerHandlingW": 180
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.phileweb.com/sp/news/audio/202211/11/23859.html (Japanese distributor launch spec: 'インピーダンスは4Ω'); https://hometheaterhifi.com/news/product-previews/vienna-acoustics-hayden-se-signature-stand-mount-speakers-preview/ ('4 Ohms'); https://www.audiohum.com/gb/loudspeakers/bookshelf-speakers/vienna-acoustics-haydn-se-signature ('Impendence 4 Ohms'); https://www.alpha-audio.net/review/review-vienna-acoustics-haydn-se-signature/ ('4 Ohm')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated '88.5 dB' with no reference condition: https://www.phileweb.com/sp/news/audio/202211/11/23859.html ('能率は88.5dB'); https://hometheaterhifi.com/news/product-previews/vienna-acoustics-hayden-se-signature-stand-mount-speakers-preview/ ('88.5dB'); https://www.audiohum.com/gb/loudspeakers/bookshelf-speakers/vienna-acoustics-haydn-se-signature ('Sensitivity 88.5dB'); https://www.alpha-audio.net/review/review-vienna-acoustics-haydn-se-signature/ ('88.5 dB'). https://www.hifiverse.io/components/loudspeakers/bookshelf/haydn-se-signature files it under a generic 'dB at 1 W/1m' field (aggregator label, not a manufacturer statement). Stored as a 2.83 V figure: VA's Japanese distributor states sibling models at 2.83 V (Mozart SE Signature '能率(2.83v@1m)は90dB' https://av.watch.impress.co.jp/docs/news/2013642.html; Beethoven Reference '(2.83V@1M)' https://www.phileweb.com/news/audio/202002/13/21472.html), and Stereophile found VA's unqualified ratings at or above measured 2.83 V values (BBG Symphony Edition 91 rated vs 86.5 dB(B)/2.83 V, https://stereophile.com/content/vienna-acoustics-beethoven-baby-grand-symphony-edition-loudspeaker-measurements), so a '1 W into 4 Ω' reading (+3 dB → 91.5) is ruled out; likely optimistic",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range '50 – 180 Watts' (https://hometheaterhifi.com/news/product-previews/vienna-acoustics-hayden-se-signature-stand-mount-speakers-preview/; https://www.audiohum.com/gb/loudspeakers/bookshelf-speakers/vienna-acoustics-haydn-se-signature 'Recommended Amplifier Size 50 – 180 Watts'; https://www.phileweb.com/sp/news/audio/202211/11/23859.html '推奨アンプ出力は50-180W'; https://www.hifireport.com/vienna-acoustics-haydn-se-signature-review/) – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://www.phileweb.com/sp/news/audio/202211/11/23859.html",
+    "https://hometheaterhifi.com/news/product-previews/vienna-acoustics-hayden-se-signature-stand-mount-speakers-preview/",
+    "https://hometheaterhifi.com/reviews/speaker/bookshelf/vienna-acoustics-haydn-se-signature-bookshelf-speakers-review/",
+    "https://www.audiohum.com/gb/loudspeakers/bookshelf-speakers/vienna-acoustics-haydn-se-signature",
+    "https://www.alpha-audio.net/review/review-vienna-acoustics-haydn-se-signature/",
+    "https://www.hifireport.com/vienna-acoustics-haydn-se-signature-review/",
+    "https://www.hifiverse.io/components/loudspeakers/bookshelf/haydn-se-signature",
+    "https://av.watch.impress.co.jp/docs/news/2013642.html",
+    "https://stereophile.com/content/vienna-acoustics-beethoven-baby-grand-symphony-edition-loudspeaker-measurements"
+  ],
+  "notes": "Current SE Signature version (launched late 2022; replaces Haydn Grand SE / Symphony Edition). 2-way QB3 bass-reflex standmount: 28 mm hand-coated silk-dome tweeter, 6\" (152 mm) X3P spidercone mid/bass; 6/12 dB Bessel crossover; 40 Hz–20 kHz; US $3,495/pr at launch. Rated: 4 Ω, 88.5 dB (reference not stated by VA – stored as 2.83 V, status verify, reasoning in field_meta), recommended amp 50–180 W; no minimum impedance or power handling published. No bench measurement found (Secrets, Alpha Audio, hifireport reviews are listening-only; Alpha Audio lists 'can be hard to drive' as a con). Official page https://www.vienna-acoustics.com/speakers/concert-grand-series/haydn-se-signature/ blocked (WebFetch provenance) – checker should confirm whether VA states a reference for the 88.5 dB."
+}

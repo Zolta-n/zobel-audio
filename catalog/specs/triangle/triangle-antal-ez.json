@@ -1,0 +1,56 @@
+{
+  "id": "triangle-antal-ez",
+  "name": "Antal Ez",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-antal: 'Nominal impedance : 8Ω'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf (Triangle Esprit Ez FR brochure, 2015): 'Impédance nominale (Ohms) 8'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-antal: 'Minimum impedance : 3Ω'; https://decibel.ch/upfiles/documents/antalezdatasheeten-39003.pdf (Triangle EN datasheet): 'Minimum Impedance (ohms) 3'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf: 'Impédance minimale (Ohms) 3'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 92dB' (https://trianglehifi.com/products/enceinte-colonne-esprit-ez-antal; https://decibel.ch/upfiles/documents/antalezdatasheeten-39003.pdf 'Sensitivity (dB/W/m) 92'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf 'Sensibilité (dB/W/m) 92') at 8 Ω nominal: 92 + 10·log10(2.83²/8) = 92 + 0.005 = 92 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-antal: 'Power Handling : 120W'; https://decibel.ch/upfiles/documents/antalezdatasheeten-39003.pdf: 'Power Handling (W Rms) 120'; https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf: 'Puissance admissible (W) 120'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/enceinte-colonne-esprit-ez-antal",
+    "https://decibel.ch/upfiles/documents/antalezdatasheeten-39003.pdf",
+    "https://easylounge.com/pdf/Produits/3219a840-5b57-44d7-a5fe-6599d65af9e9/EspritEz-FR-LD.pdf"
+  ],
+  "notes": "Esprit Ez Antal Ez (2015); not the Antal 40th or older Antal EX. 3-way bass-reflex floorstander: 25 mm horn-loaded titanium-dome tweeter, 16.5 cm natural-cellulose midrange, 2×16.5 cm fibreglass woofers; crossover 215 Hz / 2.5 kHz; 40 Hz–22 kHz ±3 dB; 27.1 kg. Rated: 8 Ω (min 3 Ω), 92 dB/W/m, 120 W. Recommended amp inconsistent on Triangle's page: spec table 60–200 W (8 Ω), image caption 50–250 W. No bench measurements found (Trusted Reviews, TONE reviews are listening-only). Sibling Antal 40th measured ~2 dB below rating with min Z 2.5 Ω – treat 92 dB / 3 Ω with caution; amp must handle 4 Ω-class (or lower) loads."
+}

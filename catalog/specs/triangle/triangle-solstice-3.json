@@ -1,0 +1,57 @@
+{
+  "id": "triangle-solstice-3",
+  "name": "Solstice 3",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 5.3,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 90
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.trianglehifi.com/products/solstice-3: 'Nominal impedance: 8 Ω'; https://en.homecinesolutions.fr/p/32275-triangle-solstice-3-ash-black 'Nominal impedance: 8 Ω'; https://www.ecoustics.com/loudspeaker/floorstanding-speaker/triangle-solstice-loudspeakers/ '5.3 / 8 Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://www.trianglehifi.com/products/solstice-3: 'Minimum impedance: 5.3 Ω'; https://en.homecinesolutions.fr/p/32275-triangle-solstice-3-ash-black 'Minimum impedance: 5.3 Ω'; https://www.ecoustics.com/loudspeaker/floorstanding-speaker/triangle-solstice-loudspeakers/ '5.3 / 8 Ohm'; https://www.on-mag.fr/index.php/topaudio/tests-auditions/28991-test-triangle-solstice-3-la-meilleure-enceinte-hifi-compacte-de-la-saison '5,3/8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity: 90 dB' (https://www.trianglehifi.com/products/solstice-3, unit not stated there); unit confirmed as per watt by https://www.on-mag.fr/index.php/topaudio/tests-auditions/28991-test-triangle-solstice-3-la-meilleure-enceinte-hifi-compacte-de-la-saison '90 dB pour 1 W à 1 m' and https://www.ecoustics.com/loudspeaker/floorstanding-speaker/triangle-solstice-loudspeakers/ table header 'Sensitivity (dB/W/m)' '90 dB'; https://en.homecinesolutions.fr/p/32275-triangle-solstice-3-ash-black '90 dB' – at 8 Ω nominal: 90 + 10·log10(2.83²/8) = 90 + 0.005 = 90 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.trianglehifi.com/products/solstice-3: 'Speaker power handling: 90 watts' (recommended amplifier 25–130 W per channel into 8 Ω); https://en.homecinesolutions.fr/p/32275-triangle-solstice-3-ash-black '90 W RMS'; https://www.ecoustics.com/loudspeaker/floorstanding-speaker/triangle-solstice-loudspeakers/ '90W'; https://www.on-mag.fr/index.php/topaudio/tests-auditions/28991-test-triangle-solstice-3-la-meilleure-enceinte-hifi-compacte-de-la-saison '90 watts RMS'. Note: an icon on https://www.trianglehifi.com/products/solstice-3 says 'Power Handling 80 W' – 90 W (spec table + 3 others) stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.trianglehifi.com/products/solstice-3",
+    "https://en.homecinesolutions.fr/p/32275-triangle-solstice-3-ash-black",
+    "https://www.ecoustics.com/loudspeaker/floorstanding-speaker/triangle-solstice-loudspeakers/",
+    "https://www.on-mag.fr/index.php/topaudio/tests-auditions/28991-test-triangle-solstice-3-la-meilleure-enceinte-hifi-compacte-de-la-saison"
+  ],
+  "notes": "Solstice range (launched mid-2026, EISA 2026-2027 standmount award). 2-way bass-reflex standmount: 25 mm magnesium-alloy barrel-type tweeter, 16 cm natural-cellulose mid/woofer; crossover 2.8 kHz; 48 Hz–22 kHz ±3 dB. Rated: 8 Ω (min 5.3 Ω), 90 dB/W/m, 90 W, recommended amp 25–130 W (8 Ω). Conflict: trianglehifi.com icon says 80 W vs 90 W in its spec table and all other sources – 90 W stored. Triangle's page lists unit weight 12.9 kg (implausible for a 418 mm standmount; may include stand – not used). No bench data: ON mag review says 'près de 90 dB' measured but full measurements are on an external forum (not used); StereoNET review is listening-only. Easy 5.3 Ω load."
+}

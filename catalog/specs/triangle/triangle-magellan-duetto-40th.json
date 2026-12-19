@@ -1,0 +1,60 @@
+{
+  "id": "triangle-magellan-duetto-40th",
+  "name": "Magellan Duetto 40th",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4,
+          "sensitivityDb_2_83V_1m": 88,
+          "powerHandlingW": 80
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/magellan-duetto-40th: 'Nominal impedance : 8Ω' (measured at 1 kHz); https://www.trianglehifi.fr/en/products/magellan-duetto-40th: 'Nominal impedance : 8Ω'; https://www.whathifi.com/reviews/triangle-magellan-duetto-40th: '8 ohms (4.6 ohm minimum)'; https://parttimeaudiophile.com/2024/03/24/triangle-magellan-duetto-40th-anniversary-loudspeakers-review/: 'a nominal 8 ohm impedance'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/magellan-duetto-40th and https://www.trianglehifi.fr/en/products/magellan-duetto-40th: 'Minimum impedance : 4Ω' (measured at low frequencies); https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf (2023 catalogue Magellan 40th table): min 4 Ω. Other figures: https://www.whathifi.com/reviews/triangle-magellan-duetto-40th '4.6 ohm minimum'; https://audiot.co.uk/p-31983-triangle-magellan-duetto-40th-standmount-speakers-audio-t.aspx 'approximately 3.4 ohms'; https://www.trianglehifi.fr/en/products/magellan-duetto-40th also says 'TRIANGLE loudspeakers never fall below 3 Ohms' – Triangle's own 4 Ω stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 88dB' (https://trianglehifi.com/products/magellan-duetto-40th; https://www.trianglehifi.fr/en/products/magellan-duetto-40th; https://www.whathifi.com/reviews/triangle-magellan-duetto-40th '88dB/W/m'; https://audiot.co.uk/p-31983-triangle-magellan-duetto-40th-standmount-speakers-audio-t.aspx '88dB/W/m'; https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf 88 dB) at 8 Ω nominal: 88 + 10·log10(2.83²/8) = 88 + 0.005 = 88 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/magellan-duetto-40th and https://www.trianglehifi.fr/en/products/magellan-duetto-40th technical table: 'Power Handling : 80W' (recommended amplifier 30–200 W into 8 Ω). CONFLICT: the icon row of the same pages says 'Power Handling 120 W', and the 2023 catalogue https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf lists '30–150 W RMS' in the power row; https://audiot.co.uk/p-31983-triangle-magellan-duetto-40th-standmount-speakers-audio-t.aspx notes 'Manufacturer documentation currently conflicts' (120 W headline vs 80 W detailed table). Lower detailed-table figure stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": false
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/magellan-duetto-40th",
+    "https://www.trianglehifi.fr/en/products/magellan-duetto-40th",
+    "https://cdn.shopify.com/s/files/1/2638/7508/files/TRIANGLE_CATALOGUE_2023_WEB_HD1.pdf",
+    "https://www.whathifi.com/reviews/triangle-magellan-duetto-40th",
+    "https://audiot.co.uk/p-31983-triangle-magellan-duetto-40th-standmount-speakers-audio-t.aspx",
+    "https://parttimeaudiophile.com/2024/03/24/triangle-magellan-duetto-40th-anniversary-loudspeakers-review/",
+    "https://stereonet.com/news/triangle-magellan-40th-anniversary-speakers-announced"
+  ],
+  "notes": "Magellan 40th anniversary edition (announced Sept 2022, €5,500/pair; limited Magellan 40th range – HFN quotes 500 pairs for the Cello 40th; distinct from the earlier Magellan Duetto): 2-way front-ported standmount, 25 mm TZ2900 magnesium-dome horn tweeter, 6.5\" (16.5 cm) paper-cone midwoofer; crossover 3.1 kHz; 38 Hz–30 kHz ±3 dB (catalogue 40 Hz–30 kHz); 16.8 kg. Rated: 8 Ω (min 4 Ω), 88 dB/W/m → 88 derived, 80 W, recommended amp 30–200 W (8 Ω). Conflicts: power handling 80 W (spec table) vs 120 W (page icon) vs 30–150 W (2023 catalogue) – 80 W stored, status verify; min impedance 4 Ω (Triangle) vs 4.6 Ω (What Hi-Fi) vs ~3.4 Ω (Audio T copy). No bench measurements found (What Hi-Fi, Hi-Fi+, Part-Time Audiophile reviews are listening-only)."
+}
