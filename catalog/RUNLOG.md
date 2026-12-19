@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-20 08:38 (Asia/Shanghai; 00:38 UTC) – batch 99, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (triangle-comete-ez, antal-ez, australe-ez, solstice-3, solstice-8, signature-theta, signature-delta, signature-alpha, magellan-duetto-40th, magellan-cello-40th, magellan-quatuor-40th; vienna-acoustics-beethoven-concert-grand-reference, beethoven-baby-grand-reference, mozart-se-signature, haydn-se-signature); needs_review: 0. Measured: i-fidelity Australe Ez (min 2.4 Ω, 91.5 dB); Stereophile 2014 Signature Delta (2.87 Ω, 91.8 dB(B)); HFN Magellan Cello 40th (3.3 Ω, 90.3 dB). All others rated only. Triangle done; Vienna Acoustics continues at vienna-acoustics-liszt-reference (227 todo rows left).
+- For the checker / owner: Vienna Acoustics min impedance unpublished for all 4 (older generations measured 2.3–2.83 Ω @ ~90 Hz – kept in notes only, not stored); power handling for all 4 is amp-range top as estimated_typical/verify (Mozart SE Sig range from one aggregator only); Haydn SE Sig 88.5 dB has no reference – stored as 2.83 V/verify; Beethoven Reference datasheet via a Russian retailer mirror (official site refused). Australe Ez: i-fidelity DIN nominal 3 Ω not adopted (8 Ω kept). Signature range is the 2013 design (still current); Theta min Z 3.4 (current page) vs 4.4 Ω (older sheets). Duetto 40th power 80 vs 120 W on same page (verify). Solstice sensitivity unit not on Triangle's page (W/m per press).
+- Checked: 15 (all of batch 98): 15 checked, 0 needs_review, no values changed (sources added to BR02, BR04, BR10). Batch 98 fully checked; batch 99 unchecked.
+- Owner decisions still open: as batch 98 (loop-through outputs, MP 2500 R G3 web-vs-manual, measured vs rated power, T+A input-range reading, 2 V→2.83 V conversion, sparse-rate transports, amp gain RCA vs XLR, and earlier items) + DIN-derived nominal impedance from German labs (new).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (3 collect, 3 check), CSV updates applied centrally (CRLF kept). Blocked: soundstagenetwork.com NRC pages (Criterion S 230, Comète 40th), vienna-acoustics.com pages (provenance), cdn.shopify.com Triangle catalogue/Magellan manual, audio.com.pl Mozart PDF (robots).
+- Validator: 0 errors, 411 warnings (1448 files; no new warnings).
+
 ## 2026-12-19 20:38 (Asia/Shanghai; 12:38 UTC) – batch 98, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (t-a-talis-r-330, criterion-s-230, criterion-s-240, pulsar-s-130, solitaire-p, solitaire-p-se; triangle-antal-40th-anniversary, comete-40th-anniversary, borea-br02, br03, br04, br05, br08, br09, br10); needs_review: 0. Measured: SECRETS Talis R 330 (min Z from plot); AUDIO/stereoplay Pulsar S 130 (2 V→2.83 V); RAA Solitaire P; stereoplay Solitaire P-SE; Stereophile + HFN Antal 40th; Erin/NRC/Newport BR03. Criterion S 230/S 240, Comète 40th, BR02/04/05/08/09/10 rated only. T+A done; Triangle continues at triangle-comete-ez (242 todo rows left).
