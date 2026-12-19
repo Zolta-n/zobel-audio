@@ -84,7 +84,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 50,
-          "maxOutputVrms": 2.5
+          "maxOutputVrms": 2.2
         }
       },
       {
@@ -94,7 +94,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 50,
-          "maxOutputVrms": 5.0
+          "maxOutputVrms": 4.4
         }
       },
       {
@@ -112,7 +112,7 @@
       }
     ],
     "dac": {
-      "dynamicRangeDb": 116,
+      "dynamicRangeDb": 110,
       "thdPlusNPct": 0.001,
       "chipset": "T+A Double-Differential-Quadruple (4× 32-bit sigma-delta per channel, 352.8/384 kSps) + T+A True-1-Bit DSD (to DSD512)"
     }
@@ -125,10 +125,9 @@
       "corroborated": true
     },
     "inputs.0.maxSampleRateKhz": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B + rear-panel text: coaxial 32–192 kHz; https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: S/P-DIF to 192 kHz",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B + back-panel text: coaxial 32–192 kHz / 24 bit (the G3 web page gives no S/PDIF rates)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "inputs.0.maxBitDepth": {
       "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: 24 bit",
@@ -142,10 +141,9 @@
       "corroborated": true
     },
     "inputs.1.maxSampleRateKhz": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B + rear-panel text: coaxial 32–192 kHz; https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: S/P-DIF to 192 kHz",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B + back-panel text: coaxial 32–192 kHz / 24 bit (the G3 web page gives no S/PDIF rates)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "inputs.1.maxBitDepth": {
       "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: 24 bit",
@@ -201,10 +199,9 @@
       "corroborated": true
     },
     "inputs.4.maxSampleRateKhz": {
-      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: USB device up to 384 kHz (Windows/Mac/Linux); https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player PCM to 384 kHz",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B + back-panel text: USB device PCM 44.1–384 kHz / 32 bit (the web page's 'PCM 32 … 384 kHz' is the streaming-client spec, not USB)",
       "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "status": "filled"
     },
     "inputs.4.maxBitDepth": {
       "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: USB device '384 kHz/32-bit LPCM'",
@@ -224,28 +221,26 @@
       "corroborated": true
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: RCA '2.5 Veff / 50 Ω'; https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B '2.2 Veff / 50 Ω' – 50 Ω read as output impedance (MP 3100 HV precedent)",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B '2.2 Veff / 50 Ω'; https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player and https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf '2.5 Veff / 50 Ω' – 50 Ω read as output impedance (MP 3100 HV precedent)",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: RCA 2.5 Veff (fixed level); https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf same. CONFLICT: https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B 2.2 Veff",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: RCA '2.2 Veff / 50 Ω' (fixed level) – G3 manual. Superseded: 2.5 Veff on https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player and https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf – the G3 web spec block is identical to the earlier-generation (G2) page https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-multi-source-player (incl. its 1× coax + 2× BNC port list that the G3 manual's rear panel contradicts); brochure is pre-G3 (refers to MP 2000 R MK II). Sibling MP 2000 R G3 manual also 2.2 V",
       "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "status": "verify"
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: XLR '5.0 Veff / 50 Ω'; https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf same; https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B '4.4 Veff / 50 Ω'",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B '4.4 Veff / 50 Ω'; https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player and https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf '5.0 Veff / 50 Ω' – 50 Ω read as output impedance (MP 3100 HV precedent)",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: XLR 5.0 Veff (fixed level); https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf same. CONFLICT: https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B 4.4 Veff",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: XLR '4.4 Veff / 50 Ω' (fixed level) – G3 manual. Superseded: 5.0 Veff on https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player / https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf (G2-era spec block, see outputs.0)",
       "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "status": "verify"
     },
     "outputs.2.formats": {
       "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: 1× coaxial IEC 60958, LPCM; https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player; https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf",
@@ -254,10 +249,9 @@
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: DAC S/N 116 dB; https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf: S/N 116 dBA (no DR published; S/N stored per D7/MP 3100 HV precedent, verify). CONFLICT: https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B A-wtd S/N 110 dB",
+      "source": "https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf Appendix B: signal-to-noise ratio 110 dB A-weighted (no DR published; S/N stored per D7/MP 3100 HV/MP 2000 R precedent). Superseded: 116 dB on https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player / 116 dBA https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf (G2-era spec block)",
       "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "status": "verify"
     },
     "dac.thdPlusNPct": {
       "source": "https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-g3-multi-source-player: THD <0.001%; https://www.ta-hifi.de/wp-content/uploads/mp_2500_gb.pdf 0.001%; https://www.ta-hifi.de/wp-content/uploads/UM_MP2500R_G3_EN-2.pdf <0.001% (rated THD upper bound, not THD+N)",
@@ -291,5 +285,5 @@
     "https://upscaleaudio.com/products/t-a-elektroakustik-mp-2500-r-g3-multi-source-streamer-sacd-player",
     "https://www.ta-hifi.de/en/support/r-serie/support-mp-2500-r-g3/"
   ],
-  "notes": "R-series multi-source SACD/CD player + streamer + FM/DAB+ tuner + DAC, G3 (€12,300 list 01/2026); fixed-level outputs, no volume control, no analogue inputs. Ports per manual G3 (rear panel + Appendix B): inputs.0–1 coax S/PDIF (192/24), inputs.2–3 Toslink (96/24), inputs.4 USB-B device (384 kHz/32 bit, DSD512, async). NOT modelled: 2× USB host, LAN/WLAN, Bluetooth aptX HD, FM/DAB antenna, R2LINK. Outputs: outputs.0 RCA, outputs.1 XLR, outputs.2 coax S/PDIF out (LPCM; rates not published → null). Rated only – no bench measurements of the MP 2500 R G3 found (HFN/Stereophile/SoundStage tested R 2500 R / MP 2000 R, not this model). CONFLICTS (FOR THE CHECKER/OWNER): T+A web page (and Upscale, copying it) lists 1× coax + 2× BNC + 2× TOS-Link, 2.5/5.0 V outputs and S/N 116 dB – identical to the MP 3100 HV G3 page, so possibly copied; the G3 manual (rear panel + Appendix B) lists 2× coax + 2× optical, 2.2/4.4 V and A-wtd S/N 110 dB; the brochure (mp_2500_gb.pdf, generation not stated) has 2× coax + 2× optical but 2.5/5.0 V and 116 dBA. Stored: port layout from manual + brochure (2 coax, 2 optical); output levels 2.5/5.0 V and S/N 116 dB from web + brochure (manual values in field_meta), all marked verify. Streaming spec lists DSD64–256 vs converter/USB DSD512 (USB DSD512 kept). dac.dynamicRangeDb holds rated S/N (precedent). Output 'V / 50 Ω' read as output impedance per MP 3100 HV precedent. CD 100 dB / SACD 110 dB drive dynamic range not stored."
+  "notes": "R-series multi-source SACD/CD player + streamer + FM/DAB+ tuner + DAC, G3 (€12,300 list 01/2026); fixed-level outputs, no volume control, no analogue inputs. Ports per manual G3 (rear panel + Appendix B): inputs.0–1 coax S/PDIF (192/24), inputs.2–3 Toslink (96/24), inputs.4 USB-B device (384 kHz/32 bit, DSD512, async). NOT modelled: 2× USB host, LAN/WLAN, Bluetooth aptX HD, FM/DAB antenna, R2LINK. Outputs: outputs.0 RCA, outputs.1 XLR, outputs.2 coax S/PDIF out (LPCM; rates not published → null). Rated only – no bench measurements of the MP 2500 R G3 found (HFN/Stereophile/SoundStage tested R 2500 R / MP 2000 R, not this model). CONFLICTS (FOR THE CHECKER/OWNER): T+A web page (and Upscale, copying it) lists 1× coax + 2× BNC + 2× TOS-Link, 2.5/5.0 V outputs and S/N 116 dB – identical to the MP 3100 HV G3 page, so possibly copied; the G3 manual (rear panel + Appendix B) lists 2× coax + 2× optical, 2.2/4.4 V and A-wtd S/N 110 dB; the brochure (mp_2500_gb.pdf, generation not stated) has 2× coax + 2× optical but 2.5/5.0 V and 116 dBA. Stored (after check 2026-12-19): port layout AND output levels/S/N from the G3 manual (2 coax, 2 optical; 2.2/4.4 V; 110 dBA), all marked verify. Streaming spec lists DSD64–256 vs converter/USB DSD512 (USB DSD512 kept). dac.dynamicRangeDb holds rated S/N (precedent). Output 'V / 50 Ω' read as output impedance per MP 3100 HV precedent. CD 100 dB / SACD 110 dB drive dynamic range not stored. CHECKED 2026-12-19: FIXED outputs.0 maxOutputVrms 2.5→2.2 V, outputs.1 5.0→4.4 V, dac.dynamicRangeDb 116→110 (A-wtd S/N). Reason: the current G3 web page spec block (1× coax, 2× BNC, 2× TOS, 2.5/5.0 V, 116 dB) is identical to the older G2-era MP 2500 R page (https://ta-hifi.de/en/audiosystems/r-series/mp-2500-r-multi-source-player; retailers auditorium.de/hifi-regler.de copy it, hifi-regler even adds AES-EBU), and mp_2500_gb.pdf is pre-G3 (refers to MP 2000 R MK II); the G3 manual is the only G3-specific spec and matches the sibling MP 2000 R G3 (2.2/4.4 V, 110 dB). Also corrected field_meta citations: G3 web page gives no S/PDIF or USB rates (its 384 kHz is the streaming client), corroborated flags removed there. Other values re-confirmed against the manual (Appendix B + back panel): coax 192/24, optical 96/24, USB 384 kHz/32 bit, DSD512 (Windows driver/Linux; Mac DSD128), async, coax out IEC 60958 LPCM, THD <0.001%."
 }
