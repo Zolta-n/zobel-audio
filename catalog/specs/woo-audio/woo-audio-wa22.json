@@ -1,0 +1,187 @@
+{
+  "id": "woo-audio-wa22",
+  "name": "WA22 (2nd gen)",
+  "category": "headphone_amp",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 6.93,
+          "maxCurrentMa": 216.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 6.93,
+          "maxCurrentMa": 216.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 1500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver (Gen 2 spec list: 'Input impedance: 100 kilohms') – not split per input, applied to XLR and RCA; 1st-gen manual https://audioadvisor.com/content/pdf/WooAudio_WA22_Owners_Manual.pdf also '100 Kilo-Ohms' (different generation, not counted as corroboration)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver (Gen 2 spec list: 'Input impedance: 100 kilohms') – not split per input, applied to XLR and RCA; 1st-gen manual https://audioadvisor.com/content/pdf/WooAudio_WA22_Owners_Manual.pdf also '100 Kilo-Ohms' (different generation, not counted as corroboration)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://wooaudio.com/amplifiers/wa22 ('XLR balanced PREAMP output (<50 ohms)'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver ('Less than 50 ohms') – stored as the 50 Ω upper bound",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1.5 W × 32 Ω) = 6.93 Vrms from rated 1.5 W @ 32 Ω (only load rated – true voltage swing into high impedance may be higher); https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(1.5 W / 32 Ω) = 216.5 mA from rated 1.5 W @ 32 Ω; https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1.5 W × 32 Ω) = 6.93 Vrms from rated 1.5 W @ 32 Ω (only load rated – true voltage swing into high impedance may be higher); https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(1.5 W / 32 Ω) = 216.5 mA from rated 1.5 W @ 32 Ω; https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa22 ('up to 1.5 watts per channel @32 Ohms'); same in https://www.headphones.com/products/woo-audio-wa22-2nd-gen, https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier and https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver – single 'up to' figure, not split per jack; applied to the balanced headphone outputs only (SE 6.3 mm left unrated)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa22",
+    "https://www.headphones.com/products/woo-audio-wa22-2nd-gen",
+    "https://abyss-headphones.com/products/wa22-2nd-gen-fully-balanced-headphone-amplifier",
+    "https://www.audioadvisor.com/products/woo-audio-wa22-balanced-transformer-headphone-amplifier-generation-2-silver",
+    "https://audioadvisor.com/content/pdf/WooAudio_WA22_Owners_Manual.pdf"
+  ],
+  "notes": "Fully balanced Class-A transformer-coupled tube amp/preamp (6SN7 ×2, 6080 ×2, 5U4G), 2nd gen, $2,699. Ports per wooaudio.com and Audio Advisor Gen 2: rear 1× XLR + 1× RCA in (phase splitter for SE sources), 1× XLR balanced preamp out (<50 Ω); front dual 3-pin XLR L/R (outputs.1), 4-pin XLR (outputs.2), 6.3 mm SE (outputs.3). HI/LO impedance switch; headphones 8–600 Ω. Only power figure published for Gen 2 is 'up to 1.5 W/ch @ 32 Ω' – applied to the balanced jacks only; 6.3 mm SE power not published. maxVrms is a lower bound from the 32 Ω rating. Audio Advisor Gen 2: FR 8 Hz–50 kHz −3 dB. NOT published for Gen 2: headphone output impedance (per HI/LO), gain, input sensitivity, preamp max output, THD, SNR. The 2011 Rev 1.0 manual (1st gen, no preamp out) rates 1500 mW @32/60 Ω, 1600 @120, 1100 @300, 700 mW @600 Ω (7236 tube), S/N 92 dB, THD ≤0.3% – NOT used (different generation; would give ~20.5 V @600 Ω if Gen 2 matched – verify). No bench measurements found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ]
+}

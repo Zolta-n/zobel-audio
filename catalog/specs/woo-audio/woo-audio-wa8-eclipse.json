@@ -1,0 +1,206 @@
+{
+  "id": "woo-audio-wa8-eclipse",
+  "name": "WA8 Eclipse",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 6.93,
+          "maxCurrentMa": 88.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 250
+            },
+            {
+              "ohm": 50,
+              "mw": 350
+            },
+            {
+              "ohm": 120,
+              "mw": 180
+            },
+            {
+              "ohm": 300,
+              "mw": 120
+            },
+            {
+              "ohm": 600,
+              "mw": 80
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 6.93,
+          "maxCurrentMa": 88.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 250
+            },
+            {
+              "ohm": 50,
+              "mw": 350
+            },
+            {
+              "ohm": 120,
+              "mw": 180
+            },
+            {
+              "ohm": 300,
+              "mw": 120
+            },
+            {
+              "ohm": 600,
+              "mw": 80
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS SABRE ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'up to 24-bit/384kHz PCM'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier 'Maximum PCM resolution: 24-bit/384kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'up to 24-bit/384kHz PCM'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier '24-bit/384kHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://wooaudio.com/amplifiers/wa8 spec list 'up to DSD256 (11.2MHz)'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier 'Up to DSD256'. CONFLICT: the Overview on https://wooaudio.com/amplifiers/wa8 and https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ say DSD128 (5.6 MHz) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.usbMode": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'XMOS xCORE-AUDIO asynchronous clocking USB Type-B Input x 1'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier 'XMOS xCORE asynchronous USB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier 'analog input impedance is 100k ohms' (3.5 mm line in; not on https://wooaudio.com/amplifiers/wa8)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.080 W × 600 Ω) = 6.93 V from rated '80mW @600Ω' (3-tube mode) (https://wooaudio.com/amplifiers/wa8; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier, https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same) – rated per amp, not per jack; applied to the 6.3 mm jack",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.250 W / 32 Ω) = 88.4 mA from rated '250mW @32Ω' (3-tube mode; lowest rated load) (https://wooaudio.com/amplifiers/wa8; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier, https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same) – rated per amp, not per jack; applied to the 6.3 mm jack",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'Power output (3-tube): 250mW @32Ω, 350mW @50Ω, 180mW @120Ω, 120mW@300, 80mW @600Ω'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier and https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same – per amp, applied to the 6.3 mm jack",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.080 W × 600 Ω) = 6.93 V from rated '80mW @600Ω' (3-tube mode) (https://wooaudio.com/amplifiers/wa8; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier, https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same) – rated per amp, not per jack; applied to the 3.5 mm jack",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.250 W / 32 Ω) = 88.4 mA from rated '250mW @32Ω' (3-tube mode; lowest rated load) (https://wooaudio.com/amplifiers/wa8; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier, https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same) – rated per amp, not per jack; applied to the 3.5 mm jack",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa8 'Power output (3-tube): 250mW @32Ω, 350mW @50Ω, 180mW @120Ω, 120mW@300, 80mW @600Ω'; https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier and https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ same – per amp, applied to the 3.5 mm jack",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier 'Signal-to-noise ratio: 100 dB'; https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/ '100dB' signal-to-noise – device SNR, weighting/reference not stated; stored as analog-output SNR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa8",
+    "https://www.audioadvisor.com/products/woo-audio-wa8-eclipse-battery-operated-vacuum-tube-headphone-amplifier",
+    "https://the-ear.net/review-hardware/woo-audio-wa8-eclipse-portable-headphone-ampdac/",
+    "https://majorhifi.com/woo-wa8-eclipse-review/"
+  ],
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "notes": "Battery-portable all-tube (2× 6S31B power, 1× 6021 driver; 2- or 3-tube mode) single-ended Class-A DAC/headphone amp. Ports: USB Type-B async in (inputs.0), 3.5 mm analog line in (inputs.1), 6.3 mm SE (outputs.0) and 3.5 mm SE (outputs.1) headphone jacks; no line out, no optical. All values rated (wooaudio.com spec list + Audio Advisor + the-ear.net); no bench measurement found. Power figures are 3-tube mode (2-tube mode ~6 dB less gain per the-ear, no power figures). maxVrms from 80 mW @600 Ω (6.93 V); maxCurrentMa from 250 mW @32 Ω (88.4 mA). DSD conflict: wooaudio spec list/Audio Advisor DSD256, wooaudio overview/the-ear DSD128 – stored 11.3 MHz, verify. Chipset ES9018K2M per Audio Advisor/the-ear (Woo: 'ESS SABRE'). FR 20 Hz–30 kHz ±0.5 dB (AA). NOT published: headphone output impedance, gain, THD, line-in sensitivity."
+}

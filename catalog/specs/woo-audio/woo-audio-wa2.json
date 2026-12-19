@@ -1,0 +1,113 @@
+{
+  "id": "woo-audio-wa2",
+  "name": "WA2",
+  "category": "headphone_amp",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 100000, "inputSensitivityVrms": null }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 100000, "inputSensitivityVrms": null }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 100000, "inputSensitivityVrms": null }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": 100000, "inputSensitivityVrms": null }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 16.97,
+          "maxCurrentMa": 98.4,
+          "powerMw": [
+            { "ohm": 32, "mw": 310 },
+            { "ohm": 60, "mw": 400 },
+            { "ohm": 120, "mw": 550 },
+            { "ohm": 300, "mw": 640 },
+            { "ohm": 600, "mw": 480 }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "WA2 owner's manual https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf ('Input Impedance: 100 Kilo-Ohms'); https://audio46.com/products/woo-audio-wa2-headphone-amplifier ('Input Impedance: 100 kΩ'); https://www.audioadvisor.com/collections/woo-audio/products/woo-audio-wa2-single-ended-otl-headphone-amplifier ('Input Impedance: 100 kilohms'). Applies to all four RCA inputs (inputs.1–3 same source)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "Same as inputs.0: https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf ('Input Impedance: 100 Kilo-Ohms'), one figure for the selectable inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "Same as inputs.0: https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf ('Input Impedance: 100 Kilo-Ohms'), one figure for the selectable inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "Same as inputs.0: https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf ('Input Impedance: 100 Kilo-Ohms'), one figure for the selectable inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.48 W × 600 Ω) = 16.97 V from rated '480mW @600Ω (with 6080 tube)' – the highest voltage among the published points (640 mW @ 300 Ω → 13.86 V). WA2 owner's manual https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf; https://audio46.com/products/woo-audio-wa2-headphone-amplifier. THD at which power is rated is not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.31 W / 32 Ω) = 98.4 mA from rated '310mW @32Ω' (highest current among published points; 400 mW @ 60 Ω → 81.6 mA). WA2 owner's manual https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf; https://audio46.com/products/woo-audio-wa2-headphone-amplifier",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "WA2 owner's manual https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf: 'Power Output: 310mW @32Ω / 400mW @60Ω / 550mW @120Ω / 640mW @300Ω / 480mW @600Ω (with 6080 tube)'; identical on https://audio46.com/products/woo-audio-wa2-headphone-amplifier and https://www.audioadvisor.com/collections/woo-audio/products/woo-audio-wa2-single-ended-otl-headphone-amplifier. Current production ships with 6080 power tubes (https://wooaudio.com/amplifiers/wa2 'Tubes: 6080 power x 2')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 1, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 2, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 3, "field": "inputSensitivityVrms" },
+    { "portType": "outputs", "index": 0, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 0, "field": "gainDb" }
+  ],
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa2",
+    "https://audioadvisor.com/content/pdf/WooAudio_WA2_Owners_Manual.pdf",
+    "https://audio46.com/products/woo-audio-wa2-headphone-amplifier",
+    "https://www.audioadvisor.com/collections/woo-audio/products/woo-audio-wa2-single-ended-otl-headphone-amplifier",
+    "https://thesourceav.com/products/woo-audio-wa2-headphone-amplifier-otl-design",
+    "https://www.enjoythemusic.com/magazine/equipment/0709/woo_audio_2.htm"
+  ],
+  "notes": "Single-ended triode Class-A OTL tube headphone amp, point-to-point wired; tubes 2× 6080 power, 2× 6922 driver, 2× 6CA4/EZ80 rectifier; $1,499. Ports: 4 selectable RCA inputs, one 6.3 mm headphone jack (wooaudio.com lists only these). Owner's manual (older revision) also shows an RCA pre-amp output, but Audio Advisor states 'Preamplifier Output: None on the current-production version' – not modelled; checker confirm from current rear panel. Rated: Zin 100 kΩ; power 310/400/550/640/480 mW at 32/60/120/300/600 Ω (THD condition unstated); 8 Hz–100 kHz −3 dB; S/N 95 dB; headphones 26–600 Ω, Woo recommends >100 Ω or >100 dB sensitivity. THD conflict: manual and Audio Advisor '<= 0.8%', Audio46 and 2007 Enjoy the Music spec '<= 0.08%'. Output impedance and gain NOT published – OTL design, expect high Zout (sibling WA6 rated 30–60 Ω); input sensitivity unknown. 2007 Enjoy the Music review (6AS7 version) lists 'Preamplifier Gain: 10 dB' – old revision, not used. No bench measurement found (no ASR/Stereophile coverage)."
+}

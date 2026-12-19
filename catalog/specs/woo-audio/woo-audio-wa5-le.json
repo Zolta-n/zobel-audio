@@ -1,0 +1,191 @@
+{
+  "id": "woo-audio-wa5-le",
+  "name": "WA5-LE (2nd gen)",
+  "category": "headphone_amp",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 18.65,
+          "maxCurrentMa": 141.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 640
+            },
+            {
+              "ohm": 60,
+              "mw": 630
+            },
+            {
+              "ohm": 120,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 850
+            },
+            {
+              "ohm": 600,
+              "mw": 580
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 18.65,
+          "maxCurrentMa": 141.4,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 640
+            },
+            {
+              "ohm": 60,
+              "mw": 630
+            },
+            {
+              "ohm": 120,
+              "mw": 1000
+            },
+            {
+              "ohm": 300,
+              "mw": 850
+            },
+            {
+              "ohm": 600,
+              "mw": 580
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf (WA5 / WA5-LE Owner's Manual Rev 1.0, 2015-07-27; linked for WA5-LE from https://wooaudio.com/about-us-history-manuals) 'Input Impedance: 100 Kilo-Ohms' – one figure for all inputs, applied to this input",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf (WA5 / WA5-LE Owner's Manual Rev 1.0, 2015-07-27; linked for WA5-LE from https://wooaudio.com/about-us-history-manuals) 'Input Impedance: 100 Kilo-Ohms' – one figure for all inputs, applied to this input",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf (WA5 / WA5-LE Owner's Manual Rev 1.0, 2015-07-27; linked for WA5-LE from https://wooaudio.com/about-us-history-manuals) 'Input Impedance: 100 Kilo-Ohms' – one figure for all inputs, applied to this input",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.580 W × 600 Ω) = 18.65 V from rated '580mW @600Ω' (normal mode) (https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf) – per amp, applied to the 4-pin XLR jack; high-power mode '8W @120Ω HP ... via 4-pin XLR and ¼” TRS output' (= 31.0 V / 258 mA) not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.640 W / 32 Ω) = 141.4 mA from rated '640mW @32Ω' (normal mode, lowest rated load) (https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf) – per amp, applied to the 4-pin XLR jack; HP-mode 8 W @120 Ω (258 mA) not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf 'Output power: 640mW @32Ω, 630mW @60Ω, 1000mW @120Ω, 850mW @300Ω, 580mW @600Ω' (normal mode; plus '8W @120Ω HP (high power)'); https://www.audioadvisor.com/products/woo-audio-wa5-le-headphone-amplifier only 'Up to 8 watts in high-power mode' – per amp, applied to the 4-pin XLR jack",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.580 W × 600 Ω) = 18.65 V from rated '580mW @600Ω' (normal mode) (https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf) – per amp, applied to the 6.3 mm jack; high-power mode '8W @120Ω HP ... via 4-pin XLR and ¼” TRS output' (= 31.0 V / 258 mA) not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.640 W / 32 Ω) = 141.4 mA from rated '640mW @32Ω' (normal mode, lowest rated load) (https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf) – per amp, applied to the 6.3 mm jack; HP-mode 8 W @120 Ω (258 mA) not used",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf 'Output power: 640mW @32Ω, 630mW @60Ω, 1000mW @120Ω, 850mW @300Ω, 580mW @600Ω' (normal mode; plus '8W @120Ω HP (high power)'); https://www.audioadvisor.com/products/woo-audio-wa5-le-headphone-amplifier only 'Up to 8 watts in high-power mode' – per amp, applied to the 6.3 mm jack",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://audioadvisor.com/content/pdf/WooAudio_WA5_Owners_Manual.pdf",
+    "https://wooaudio.com/about-us-history-manuals",
+    "https://wooaudio.com/amplifiers/wa5le",
+    "https://www.audioadvisor.com/products/woo-audio-wa5-le-headphone-amplifier",
+    "https://audio46.com/products/woo-audio-wa5-le-2nd-gen",
+    "https://stereophile.com/content/woo-audio-wa5-integrated-amplifierheadphone-amplifier-measurements"
+  ],
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "notes": "300B SET Class-A, transformer-coupled headphone amp, separate PSU (2× 6SN7, 2× 300B, 2× 5U4G); no speaker taps/pre-out (wooaudio: 'cannot be used to drive loudspeakers'). Ports: 1× XLR + 2× RCA in, 4-pin XLR (outputs.0) + 6.3 mm (outputs.1) HP out. Values rated from WA5/WA5-LE Owner's Manual (2015), which wooaudio.com still links for the WA5-LE; Audio Advisor '2nd gen' copy matches its FR 10 Hz–60 kHz −2 dB, THD ≤0.08%, S/N 95 dB, 8 W HP mode. maxVrms/maxCurrentMa from normal-mode table (18.65 V @600 Ω, 141.4 mA @32 Ω); HP mode 8 W @120 Ω (31.0 V/258 mA) not stored – checker choose. Zout/gain unpublished; Stereophile (2017) measured the WA5 integrated sibling: HP Zout 38 Ω Hi-Z / 16 Ω Lo-Z, input 83 kΩ – different model, not used."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vienna-acoustics-the-music",
+  "name": "The Music",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 500
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "Sound & Vision manufacturer spec box https://www.soundandvision.com/node/84593 (The Music, Impedance '4'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-the-music ('Nominal impedance of 4 ohms'); https://www.audiosoundmusic.com/products/loud-speakers-vienna-acoustic-klimt-series-the-music ('Impedance: 4 ohms'). Outlier: https://hifi-wiki.com/index.php/Vienna_Acoustics_The_Music lists 'Impedance: 6 Ohm' – not used; measured minimum 4.57 Ω is consistent with 4 Ω nominal",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Sound & Vision HT Labs bench measurement https://www.soundandvision.com/content/vienna-acoustics-klimt-speaker-system-ht-labs-measures: Music (L/R) sensitivity '89 dB from 500 Hz to 2 kHz' with 2.83 V input at 1 m (HT Labs standard method). Rated '91 dB/W/m' (https://www.soundandvision.com/content/art-music; https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-the-music) – measured value kept per runbook",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range: https://www.soundandvision.com/node/84593 (Recommended amp power '50–500' watts); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-the-music ('Recommended power rating: 50 - 500 W RMS'); https://hifi-wiki.com/index.php/Vienna_Acoustics_The_Music ('50 - 500 watts (RMS)') – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.soundandvision.com/content/vienna-acoustics-klimt-speaker-system-ht-labs-measures",
+    "https://www.soundandvision.com/node/84593",
+    "https://www.soundandvision.com/content/art-music",
+    "https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-the-music",
+    "https://www.audiosoundmusic.com/products/loud-speakers-vienna-acoustic-klimt-series-the-music",
+    "https://hifi-wiki.com/index.php/Vienna_Acoustics_The_Music"
+  ],
+  "notes": "Klimt Series flagship (introduced 2009, still in the official lineup). 3-way ported floorstander: 7\" flat spider-cone coaxial mid/tweeter with 1\" silk dome in a rotatable top module, 0.5\" supertweeter, 3× 9–10\" spider-cone woofers; rated 22 Hz–100 kHz. Rated: 4 Ω (hifi-wiki says 6 Ω – outlier), 91 dB/W/m (hifi-wiki 90 dB), recommended amp 50–500 W; no power handling published. Measured (Sound & Vision HT Labs, Klimt system review): 89 dB at 2.83 V/1 m (500 Hz–2 kHz average), minimum 4.57 Ω at 81 Hz, max phase −34.76° at 4.2 kHz, −3 dB at 48 Hz. MIN IMPEDANCE LEFT NULL (validator rejects min > 1.05 × nominal): measured 4.57 Ω @ 81 Hz exceeds the 4 Ω rating – engine falls back on nominal 4 Ω, which is conservative. Benign load relative to VA's Concert Grand towers. Measurement is of the original 2009 production; no indication of a later revision."
+}

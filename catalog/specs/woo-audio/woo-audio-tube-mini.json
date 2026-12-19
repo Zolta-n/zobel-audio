@@ -1,0 +1,141 @@
+{
+  "id": "woo-audio-tube-mini",
+  "name": "TUBE mini",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 2.83,
+          "maxCurrentMa": 353.6,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 1000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS SABRE (model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black and https://www.headfonia.com/woo-audio-tube-mini-review/2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black and https://www.headfonia.com/woo-audio-tube-mini-review/2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black and https://www.headfonia.com/woo-audio-tube-mini-review/2 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black and https://www.headfonia.com/woo-audio-tube-mini-review/2 same – DSD256 stored as 11.3 MHz (engine convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1 W × 8 Ω) = 2.83 Vrms from rated 1 W @ 8 Ω (only load rated – true voltage swing into high impedance may be higher); https://wooaudio.com/amplifiers/tube-mini ('Maximum power output: 1W @ 8 Ohms'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black ('1W into 8 ohms') and https://www.headfonia.com/woo-audio-tube-mini-review/2 same – single device maximum, jack not stated; applied to the 4.4 mm balanced jack only (3.5 mm SE left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(1 W / 8 Ω) = 353.6 mA from rated 1 W @ 8 Ω; https://wooaudio.com/amplifiers/tube-mini ('Maximum power output: 1W @ 8 Ohms'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black ('1W into 8 ohms') and https://www.headfonia.com/woo-audio-tube-mini-review/2 same – single device maximum, jack not stated; applied to the 4.4 mm balanced jack only (3.5 mm SE left unrated)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('Maximum power output: 1W @ 8 Ohms'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black ('1W into 8 ohms') and https://www.headfonia.com/woo-audio-tube-mini-review/2 same – single device maximum, jack not stated; applied to the 4.4 mm balanced jack only (3.5 mm SE left unrated)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('Frequency response (amp): 20 Hz - 46 kHz (-3dB), signal to noise ratio: 100dB'); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black and https://www.headfonia.com/woo-audio-tube-mini-review/2 same – device-level SNR, weighting/reference not stated; used as the analog-output SNR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://wooaudio.com/amplifiers/tube-mini ('ESS SABRE Audiophile DAC', no part number); https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/tube-mini",
+    "https://www.audioadvisor.com/products/woo-audio-tube-mini-balanced-headphone-amplifier-and-dac-black",
+    "https://www.headfonia.com/woo-audio-tube-mini-review/2"
+  ],
+  "notes": "USB bus-powered dongle-size tube DAC/amp (2× sub-miniature tubes, one per channel; Headfonia: Raytheon JAN 6418), from $499. Ports: USB-C in; 4.4 mm Pentaconn balanced (outputs.0, trs + balanced – no 4.4 mm enum) and 3.5 mm SE (outputs.1). Only power figure: 'Maximum power output 1W @ 8 Ohms' (unusually high for USB bus power – verify), applied to the balanced jack only; SE power not published. maxVrms is a lower bound from the 8 Ω rating. FR 20 Hz–46 kHz, SNR 100 dB. NOT published: output impedance, gain, THD, DAC chip model, USB mode. No bench measurements found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ]
+}

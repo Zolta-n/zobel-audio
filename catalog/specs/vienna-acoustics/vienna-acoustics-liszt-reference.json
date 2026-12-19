@@ -1,0 +1,55 @@
+{
+  "id": "vienna-acoustics-liszt-reference",
+  "name": "Liszt Reference",
+  "category": "speaker",
+  "manufacturer": "Vienna Acoustics",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 91,
+          "powerHandlingW": 400
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.phileweb.com/sp/news/audio/202301/27/24033.html (Japanese distributor launch spec: 'インピーダンスは4Ω'); https://positive-feedback.com/industry-news/bluebird-music-announces-the-new-liszt-reference-from-vienna-acoustics/ ('Impedance is 4 ohms with 91 dB sensitivity'); https://theaudiobeat.com/news/vienna_acoustics_liszt_reference.htm ('The speaker's impedance is 4 ohms'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference ('Nominal impedance of 4 ohms')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.phileweb.com/sp/news/audio/202301/27/24033.html (Japanese distributor launch spec): '能率は91.0dB（2.83V@1M）'; https://positive-feedback.com/industry-news/bluebird-music-announces-the-new-liszt-reference-from-vienna-acoustics/ ('91 dB sensitivity', Canadian distributor, no reference); https://theaudiobeat.com/news/vienna_acoustics_liszt_reference.htm ('its sensitivity is 91dB'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference ('Sensitivity of 91 dB / W / m' – retailer label). Rated 2.83 V figure, stored without conversion",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "estimated_typical: no power handling published; top of the recommended amplifier range: https://www.phileweb.com/sp/news/audio/202301/27/24033.html ('推奨アンプ出力は50-400W'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference ('Amplification power between 50 and 400 W RMS'); https://www.hifiverse.io/components/loudspeakers/floorstanding/liszt-reference ('50 - 400 W') – runbook rule",
+      "confidence": "estimated_typical",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+  ],
+  "sources": [
+    "https://www.phileweb.com/sp/news/audio/202301/27/24033.html",
+    "https://positive-feedback.com/industry-news/bluebird-music-announces-the-new-liszt-reference-from-vienna-acoustics/",
+    "https://theaudiobeat.com/news/vienna_acoustics_liszt_reference.htm",
+    "https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference",
+    "https://www.hifiverse.io/components/loudspeakers/floorstanding/liszt-reference",
+    "https://av.watch.impress.co.jp/docs/news/1473895.html"
+  ],
+  "notes": "Current Reference version (launched Jan 2023; replaces original Liszt). 3-way, 5-driver bass-reflex floorstander: coaxial upper module (19 mm ScanSpeak ring-radiator tweeter with phase plug in a 6\" (152 mm) X4P composite-cone midrange, rotatable top cabinet) over 3× 7\" (178 mm) flat spider-cone woofers; 28 Hz–35 kHz; 49 kg/unit. US $19,995/pr (Piano Black/White, Cherry), $22,995/pr Rosewood. Rated: 4 Ω, 91 dB at 2.83 V/1 m (JP distributor), recommended amp 50–400 W; no minimum impedance or power handling published. Audiohum lists frequency response as 28–25,000 Hz (others 28–35 kHz) – not stored. No bench measurement of the Liszt or Liszt Reference found. Stereophile found VA's earlier ratings 4–7 dB above measured 2.83 V sensitivity (Mozart, Beethoven Concert Grand, BBG Symphony Edition) and sub-3 Ω bass dips on 3-way VA floorstanders – treat 91 dB as optimistic and expect a low impedance minimum. Official vienna-acoustics.com page not fetched (refused in earlier runs)."
+}

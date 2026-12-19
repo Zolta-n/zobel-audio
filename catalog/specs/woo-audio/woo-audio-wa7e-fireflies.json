@@ -1,0 +1,144 @@
+{
+  "id": "woo-audio-wa7e-fireflies",
+  "name": "WA7e Fireflies",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 1.7
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS SABRE (model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM, and up to DSD256 (11.2MHz)'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same – DSD256 stored as 11.3 MHz (engine convention)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('XMOS xCORE-Audio asynchronous'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('4.4mm 5-pole balanced pre-out' about 3.4 V) – level not given by Audio46/headphone.guru",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('3.5mm unbalanced stereo pre-out' about 1.7 V) – level not given by Audio46/headphone.guru",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('Signal to noise ratio: 100 dB'); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac and https://headphone.guru/?p=25724 same – device-level SNR, weighting/reference not stated; used as the analog-output SNR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic ('ESS SABRE Audiophile DAC', no part number); https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa7e-fireflies-electrostatic",
+    "https://audio46.com/products/woo-audio-wa7e-fireflies-electrostatic-headphone-amp-dac",
+    "https://headphone.guru/?p=25724"
+  ],
+  "notes": "Tube (12AU7/5963) electrostatic headphone amp + ESS DAC, $1,399. MAIN OUTPUT NOT MODELLED: electrostatic Pro-bias (580 V) headphone socket – engine has no electrostatic connector/kind (same as iCAN Phantom precedent); record carries only USB-B (XMOS async) + RCA in and the two pre-outs (4.4 mm bal ≈3.4 V → trs + balanced; 3.5 mm SE ≈1.7 V). wooaudio.com also lists '800V RMS' output voltage without context (electrostatic drive, not stored). headphone.guru spec list mentions an 'Unbalanced 6.3mm headphone output' – absent from wooaudio.com and Audio46, likely copied from WA7; not modelled, verify. FR '15–40kHz' (sic) −3 dB, SNR 100 dB. NOT published: pre-out impedance (WA7 3rd gen's 16 Ω not copied), RCA input impedance, THD, DAC chip model. Quick start guide PDF blocked (not read). No bench measurements found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

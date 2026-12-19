@@ -1,0 +1,224 @@
+{
+  "id": "woo-audio-wa7-fireflies",
+  "name": "WA7 Fireflies (3rd gen)",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 2.45,
+          "maxCurrentMa": 612.4,
+          "powerMw": [
+            {
+              "ohm": 4,
+              "mw": 1500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 1.26,
+          "maxCurrentMa": 316.2,
+          "powerMw": [
+            {
+              "ohm": 4,
+              "mw": 400
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 16,
+          "maxOutputVrms": 3.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 16,
+          "maxOutputVrms": 1.7
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 100,
+      "chipset": "ESS SABRE (model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM'); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf, https://audioadvisor.com/wawa73-blk and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier same; DSD supported per all four",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM'); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf, https://audioadvisor.com/wawa73-blk and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('ESS SABRE Audiophile DAC up to 24-bit/384kHz PCM'); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf, https://audioadvisor.com/wawa73-blk and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'DSD128/5.6 MHz') and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier ('128DSD/5.6MHz'); CONFLICT: https://www.wooaudio.com/amplifiers/wa7-3rd-generation and https://audioadvisor.com/wawa73-blk say 'DSD256 (11.2MHz)' – lower figure stored (conservative)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.usbMode": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('XMOS xCORE-Audio asynchronous USB'); https://audioadvisor.com/wawa73-blk and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(1.5 W × 4 Ω) = 2.45 Vrms from rated balanced 1.5 W @ 4 Ω (only load rated – true voltage swing into high impedance may be higher); https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('Up to 1.5 W per channel @ 4 Ohms', 4.4 mm balanced); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Balanced (recommended) 1.5W @ 4Ω'); https://audioadvisor.com/wawa73-blk same",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(1.5 W / 4 Ω) = 612.4 mA from rated balanced 1.5 W @ 4 Ω; https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('Up to 1.5 W per channel @ 4 Ohms', 4.4 mm balanced); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Balanced (recommended) 1.5W @ 4Ω'); https://audioadvisor.com/wawa73-blk same",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('Up to 1.5 W per channel @ 4 Ohms', 4.4 mm balanced); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Balanced (recommended) 1.5W @ 4Ω'); https://audioadvisor.com/wawa73-blk same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vrms = sqrt(P×R) = sqrt(0.4 W × 4 Ω) = 1.26 Vrms from rated unbalanced 400 mW @ 4 Ω (only load rated – true voltage swing into high impedance may be higher); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Unbalanced 400mW @ 4Ω'); https://audioadvisor.com/wawa73-blk ('up to 400 mW per channel into 4 ohms', 6.3 mm)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.4 W / 4 Ω) = 316.2 mA from rated unbalanced 400 mW @ 4 Ω; https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Unbalanced 400mW @ 4Ω'); https://audioadvisor.com/wawa73-blk ('up to 400 mW per channel into 4 ohms', 6.3 mm)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Unbalanced 400mW @ 4Ω'); https://audioadvisor.com/wawa73-blk ('up to 400 mW per channel into 4 ohms', 6.3 mm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Preamplifier output impedance: 16 Ω'); https://audioadvisor.com/wawa73-blk ('Preamp output impedance: 16 ohms') – not split per jack, applied to both pre-outs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf (quick start guide: 'Preamplifier output impedance: 16 Ω'); https://audioadvisor.com/wawa73-blk ('Preamp output impedance: 16 ohms') – not split per jack, applied to both pre-outs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation (pre-out '4.4mm balanced' 3.4 V); https://audioadvisor.com/wawa73-blk ('Preamp output, balanced: 4.4mm Pentaconn, 3.4 V')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation (pre-out '3.5mm unbalanced' 1.7 V); https://audioadvisor.com/wawa73-blk ('Preamp output, unbalanced: 3.5mm stereo jack, 1.7 V')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('Signal to noise ratio: 100 dB'); https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf, https://audioadvisor.com/wawa73-blk and https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier same – device-level SNR (tube output stage included), weighting/reference not stated; used as the analog-output SNR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.wooaudio.com/amplifiers/wa7-3rd-generation ('ESS SABRE Audiophile DAC', no part number); https://audioadvisor.com/wawa73-blk same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.wooaudio.com/amplifiers/wa7-3rd-generation",
+    "https://static1.squarespace.com/static/56a27b6e2399a3d8d9bfa52a/t/659c2f20c2f583350a601466/1704734497075/WA7_3rd_manual.pdf",
+    "https://audioadvisor.com/wawa73-blk",
+    "https://addictedtoaudio.com.au/products/woo-audio-wa7-fireflies-3rd-generation-dac-headphone-amplifier"
+  ],
+  "notes": "Single-ended Class-A transformer-coupled tube (12AU7/5963 ×2) headphone amp/preamp with ESS DAC, 3rd gen, $1,399. Ports per quick start guide: rear USB-B (XMOS async) + RCA in; 4.4 mm balanced headphone (outputs.0), 6.3 mm SE headphone (outputs.1), 4.4 mm balanced pre-out (outputs.2), 3.5 mm SE pre-out (outputs.3); pre-out on/off switch mutes headphone jacks. 4.4 mm has no connector enum → trs + balanced. Rated: 1.5 W @4 Ω bal, 400 mW @4 Ω SE, headphones 4–600 Ω (A2A says 8–600 Ω), FR 10 Hz–46 kHz −3 dB, SNR 100 dB. Power rated only at 4 Ω, so maxVrms is a lower bound (verify). DSD conflict: guide/A2A DSD128 vs wooaudio.com/Audio Advisor DSD256 – DSD128 stored. NOT published: headphone output impedance, gain, RCA input impedance/sensitivity, THD, DAC chip model. No bench measurements found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

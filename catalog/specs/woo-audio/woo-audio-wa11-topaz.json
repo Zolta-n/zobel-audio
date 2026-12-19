@@ -1,0 +1,185 @@
+{
+  "id": "woo-audio-wa11-topaz",
+  "name": "WA11 Topaz",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 6.0,
+          "maxCurrentMa": 200.0,
+          "powerMw": [
+            {
+              "ohm": 30,
+              "mw": 1200
+            },
+            {
+              "ohm": 100,
+              "mw": 350
+            },
+            {
+              "ohm": 300,
+              "mw": 120
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 3.0,
+          "maxCurrentMa": 100.0,
+          "powerMw": [
+            {
+              "ohm": 30,
+              "mw": 300
+            }
+          ]
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "chipset": "ESS SABRE ES9018 (printed 'ES9018M' by Audio Advisor/Headfonia)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'Hi-Res music playback up to 24-bit/384kHz, DSD via DoP (up to DSD128 or 5.6MHz)'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac PCM+DSD",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'up to 24-bit/384kHz'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'up to 24-bit/384kHz'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'DSD via DoP (up to DSD128 or 5.6MHz)'; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black and https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac 'up to DSD128 support via DoP'; https://wooaudio.com/amplifiers/wa11 Overview DSD128. CONFLICT: https://wooaudio.com/amplifiers/wa11 Highlights list says 'up to DSD256 (11.2MHz)' – lower, maker-manual value kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac 'Asynchronous Hi-Speed USB Type-C port [data]', 'XMOS xCORE-AUDIO asynchronous clocking'; https://wooaudio.com/amplifiers/wa11 'asynchronous hi-speed'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'Output impedance: 1Ω on both headphone outputs'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'Output impedance: 1Ω on both headphone outputs'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.120 W × 300 Ω) = 6.0 V from rated '120mW @ 300 Ohms' (https://wooaudio.com/amplifiers/wa11; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; 1.2 W @30 Ω and 350 mW @100 Ω give 6.0/5.9 V too). Makers' table does not name the output; https://www.headfonia.com/?p=65579 attributes 1.2 W @30 Ω to the balanced output – verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(1.2 W / 30 Ω) = 200.0 mA from rated 'Maximum power output: 1.2W @ 30 Ohms' (https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same); balanced attribution per https://www.headfonia.com/?p=65579 – verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa11 '1.2W @ 30 Ohms, 350mW @ 100 Ohms, 120mW @ 300 Ohms'; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; output not named by maker, balanced per https://www.headfonia.com/?p=65579 ('Balanced ... rated at 1.2 Watts')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(0.300 W × 30 Ω) = 3.0 V from '300mW at 30 Ohms' unbalanced (https://www.headfonia.com/?p=65579, review quoting maker data; not on wooaudio.com) – voltage at 30 Ω, i.e. a lower bound; consistent with half the balanced 6.0 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(0.300 W / 30 Ω) = 100.0 mA from 'Unbalanced ... 300mW at 30 Ohms' (https://www.headfonia.com/?p=65579; not on wooaudio.com)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.headfonia.com/?p=65579 'Unbalanced output power comes in at 300mW at 30 Ohms' (review quoting maker data; single source)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf 'Signal to noise ratio: 118dB'; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same – device SNR, weighting not stated; stored as analog-output SNR",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa11",
+    "https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf",
+    "https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black",
+    "https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac",
+    "https://www.headfonia.com/?p=65579"
+  ],
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "notes": "Battery-portable solid-state fully balanced Class-A DAC/headphone amp. Ports (Quick Start Guide): USB-C async data in (inputs.0; 2nd USB-C is charge only), 4.4 mm balanced analog LINE in (inputs.1, trs+balanced – no 4.4 mm enum), 4.4 mm balanced HP out (outputs.0), 6.3 mm SE HP out (outputs.1); no line out. All rated; no bench measurement found. Woo's power table (1.2 W @30 / 350 mW @100 / 120 mW @300 Ω) doesn't name the output – Headfonia assigns it to balanced and gives SE 300 mW @30 Ω (single source, verify). HI/LO power switch; no gain figures. DSD: Quick Start/AA/headphones.com DSD128 (5.6 MHz) vs wooaudio Highlights DSD256 – 5.6 kept. Battery life 6 h (QS) vs 7 h (overview/AA). Headfonia: THD <0.01% both outputs (not stored, THD not THD+N). Line-in impedance/sensitivity not published."
+}
