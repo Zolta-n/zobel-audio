@@ -1,0 +1,58 @@
+{
+  "id": "triangle-borea-br03",
+  "name": "Borea BR03",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.2,
+          "sensitivityDb_2_83V_1m": 87.4,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br03-paire: 'Nominal impedance : 8Ω'; Erin's Audio Corner manufacturer spec list https://erinsaudiocorner.com/loudspeakers/triangle_br03/ ('Nominal Impedance: 8 ohms') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "Australian Hi-Fi / Newport Test Labs https://www.pressreader.com/australia/australian-hifi/20210329/281535113761481: impedance 'reaches a minimum of 4.2 at around 180Hz', 'never falls below 4' – 'exactly as specified by Triangle'. Rated 4.2 ohm on https://www.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br03-paire and Borea 2020 datasheet https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://spinorama.org/speakers/Triangle%20Borea%20BR03/ErinsAudioCorner/index_eac.html: 'Measured: 87.4 dB (avg. 300Hz-3kHz for 2.83V measured at 1m)', computed from Erin's Audio Corner Klippel NFS data (https://erinsaudiocorner.com/loudspeakers/triangle_br03/). GoodSound!/SoundStage NRC-based article https://www.goodsound.soundstagenetwork.com/index.php/feature-articles/1066-making-the-french-connection-the-triangle-borea-br03-and-focal-chora-806-speakers-sounds-explained-through-measurements: 'sensitivity turned out to be 86.93dB' (avg 300 Hz–3 kHz) – agrees within 0.5 dB. Newport Test Labs (Australian Hi-Fi) 89.5 dB/2.83 Veq/1 m. Rated 90 dB/W/m",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://www.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br03-paire: 'Power Handling : 100W' (current official page). Older Borea 2020 datasheet https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf says 90 W RMS",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br03-paire",
+    "https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf",
+    "https://www.pressreader.com/australia/australian-hifi/20210329/281535113761481",
+    "https://erinsaudiocorner.com/loudspeakers/triangle_br03/",
+    "https://spinorama.org/speakers/Triangle%20Borea%20BR03/ErinsAudioCorner/index_eac.html",
+    "https://www.goodsound.soundstagenetwork.com/index.php/feature-articles/1066-making-the-french-connection-the-triangle-borea-br03-and-focal-chora-806-speakers-sounds-explained-through-measurements"
+  ],
+  "notes": "Passive Borea BR03 (not the active BR03 BT / BR03 Connect). 2-way bass-reflex standmount: 25 mm EFS silk dome tweeter + 160 mm paper mid/bass; rated 46 Hz–22 kHz ±3 dB. Rated: 8 Ω (min 4.2 Ω), 90 dB/W/m, 100 W, recommended amp 25–130 W into 8 Ω (trianglehifi.com; Erin's spec list says 'Recommended Amplifier Power: 100 watts'). Bench: Newport Test Labs confirms min 4.2 Ω @ ~180 Hz (reviewer calls it more like 6 Ω nominal). Sensitivity CONFLICT between benches: Erin/spinorama 87.4 dB and NRC/GoodSound 86.9 dB (both avg 300 Hz–3 kHz) vs Newport 89.5 dB – the two agreeing Klippel/anechoic figures kept; ~2.5–3 dB below the 90 dB rating. Power handling 100 W (current page) vs 90 W (2020 datasheet). No sign of a Borea refresh for BR03 on trianglehifi.com (Dec 2026); only BR05 flagged 'NEW'."
+}

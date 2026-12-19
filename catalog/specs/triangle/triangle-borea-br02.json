@@ -1,0 +1,54 @@
+{
+  "id": "triangle-borea-br02",
+  "name": "Borea BR02",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.6,
+          "sensitivityDb_2_83V_1m": 89.0,
+          "powerHandlingW": 80
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br02: 'Nominal impedance: 8 Ω (measured at 1 kHz)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br02: 'Minimum impedance: 3.6 Ω'; Borea 2020 datasheet https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf ('3,6 ohms') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated 89 dB/W/m on https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br02 and Borea 2020 datasheet. Converted with src/units.ts maths: 1 W into the 8 ohm nominal impedance = 2.83 V (2.83^2/8 = 1.001 W), so dB@2.83V = dB/W/m + 10*log10(2.83^2/8) = 89 + 0.00 = 89.0 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br02: 'Power handling: 80 W'; Borea 2020 datasheet ('80 W Rms') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-borea-br02",
+    "https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf"
+  ],
+  "notes": "Passive Borea BR02 (not the active BR02 Connect). 2-way bass-reflex standmount: 25 mm EFS silk dome tweeter + 130 mm paper mid/bass; rated 51 Hz–22 kHz ±3 dB. Rated only: 8 Ω (min 3.6 Ω), 89 dB/W/m, 80 W, recommended amp 15–100 W into 8 Ω. No bench measurements found. Caution: sibling BR03 measured ~2.5 dB below its 90 dB rating, so 89 dB is likely optimistic."
+}

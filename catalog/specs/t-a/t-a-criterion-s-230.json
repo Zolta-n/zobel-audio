@@ -1,0 +1,58 @@
+{
+  "id": "t-a-criterion-s-230",
+  "name": "Criterion S 230",
+  "category": "speaker",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 200
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://ta-hifi.de/en/loudspeakers/criterion-s/criterion-s-230-s-240-floor-standing-speaker: 'Impedance 4 Ohms'; https://www.ta-hifi.de/wp-content/uploads/Criterion_S230_GB_web.pdf same; https://www.ta-hifi.de/wp-content/uploads/Image_Hifi_S230_6_2024.pdf 'Impedanz: 4 Ohm'; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1932-t-a-elektroakustik-criterion-s-230-loudspeaker 'nominal impedance is 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://ta-hifi.de/en/loudspeakers/criterion-s/criterion-s-230-s-240-floor-standing-speaker: 'Sensitivity 87 dB' (no reference); https://www.ta-hifi.de/wp-content/uploads/Criterion_S230_GB_web.pdf same; https://www.ta-hifi.de/wp-content/uploads/Image_Hifi_S230_6_2024.pdf 'Empfindlichkeit: 87 dB'; https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1932-t-a-elektroakustik-criterion-s-230-loudspeaker quotes the spec as '87dB (2.83V/m)'. Stored as published, not converted (T+A gives no reference; SoundStage states 2.83 V/m; same T+A '1 W/1 m' question as Talis/Solitaire records)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://ta-hifi.de/en/loudspeakers/criterion-s/criterion-s-230-s-240-floor-standing-speaker: nominal power rating 200 W (music 300 W); https://www.ta-hifi.de/wp-content/uploads/Criterion_S230_GB_web.pdf same; https://www.ta-hifi.de/wp-content/uploads/Image_Hifi_S230_6_2024.pdf 'Nennbelastbarkeit: 200 Watt'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://ta-hifi.de/en/loudspeakers/criterion-s/criterion-s-230-s-240-floor-standing-speaker",
+    "https://www.ta-hifi.de/wp-content/uploads/Criterion_S230_GB_web.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/Image_Hifi_S230_6_2024.pdf",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1932-t-a-elektroakustik-criterion-s-230-loudspeaker",
+    "https://ta-hifi.de/wp-content/uploads/Audio_Stereoplay_6_2024_S230.pdf"
+  ],
+  "notes": "3-way transmission-line floorstander: 2×170 mm bass, 2×120 mm mid, 25 mm tweeter; crossover 200/2000 Hz; 29 Hz–45 kHz rated; 37.5 kg; 105×31×43 cm. Rated: 4 Ω (no min), 87 dB, 200 W nominal / 300 W music. Bench: AUDIO/stereoplay 6/2024 (T+A reprint) gives only LF −3/−6 dB 32/41 Hz, max 105 dB SPL and 'Amp mit knapp 250 W/4 Ω nötig' – no impedance or 2 V sensitivity printed; image hifi 6/2024 calls the impedance 'gutmütig' (no figures). SoundStage! review (G. de Sa, Feb 2025) links NRC measurements that could not be fetched (URL blocked) – they should contain measured impedance/sensitivity. NOT FOUND: minimum impedance → null. FOR THE CHECKER/OWNER: (1) open the SoundStage NRC page for the S 230 and replace min Z / sensitivity with measured values; (2) 87 dB stored unconverted (verify); literal 1 W/4 Ω would be 90.0 dB/2.83 V."
+}

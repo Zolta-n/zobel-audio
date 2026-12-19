@@ -1,0 +1,58 @@
+{
+  "id": "triangle-borea-br08",
+  "name": "Borea BR08",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3,
+          "sensitivityDb_2_83V_1m": 92.0,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-borea-br08: 'Nominal impedance: 8 Ω'; hi-fi+ https://hifiplus.com/articles/triangle-borea-br08-floorstanding-loudspeaker/ ('8 Ohms'), SoundStage! Access https://soundstageaccess.com/index.php/equipment-reviews/1069-triangle-borea-br08-loudspeakers/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-borea-br08: 'Minimum impedance: 3 Ω'; Borea 2020 datasheet https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf ('3 ohms') and hi-fi+ ('3 Ohms') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated 92 dB/W/m on https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-borea-br08, Borea 2020 datasheet and hi-fi+ (SoundStage! Access quotes '92dB/2.83V/m'). Converted with src/units.ts maths: 1 W into the 8 ohm nominal impedance = 2.83 V (2.83^2/8 = 1.001 W), so dB@2.83V = dB/W/m + 10*log10(2.83^2/8) = 92 + 0.00 = 92.0 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-borea-br08: 'Power handling: 150 W'; Borea 2020 datasheet ('150 W Rms') and Stereonet https://www.stereonet.com/uk/reviews/triangle-br08-loudspeaker-review same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://se.trianglehifi.com/products/enceinte-colonne-hi-fi-borea-br08",
+    "https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf",
+    "https://hifiplus.com/articles/triangle-borea-br08-floorstanding-loudspeaker/",
+    "https://soundstageaccess.com/index.php/equipment-reviews/1069-triangle-borea-br08-loudspeakers/",
+    "https://www.stereonet.com/uk/reviews/triangle-br08-loudspeaker-review"
+  ],
+  "notes": "3-way bass-reflex floorstander: 25 mm EFS silk dome tweeter, 160 mm mid, 2×160 mm fibreglass bass; rated 40 Hz–22 kHz ±3 dB. Rated only: 8 Ω (min 3 Ω), 92 dB/W/m, 150 W; recommended amp 75–250 W into 8 Ω in Triangle's spec table (image callout on the same page says 50–250 W). No bench measurements found (no Stereophile/HFN/NRC/Erin/Newport lab data). Caution: Borea BR03 and Antal 40th both measured 2–3 dB below Triangle's dB/W/m rating, so 92 dB is likely optimistic; min Z 3 Ω rated."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "t-a-solitaire-p-se",
+  "name": "Solitaire P-SE",
+  "category": "headphone",
+  "manufacturer": "T+A elektroakustik",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 42,
+          "sensitivity": {
+            "value": 103.9,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/Stereoplay_2_2021_Solitaire_P_SE_Testbericht.pdf (stereoplay 2/2021 lab): 'Impedanz bei 1 kHz 42 Ohm'. Rated 45 Ω (https://www.ta-hifi.de/wp-content/uploads/Solitaire_P_SE_GB.pdf; https://www.ta-hifi.de/en/headphones/solitaire-headphones/solitaire-p-se/; https://www.ta-hifi.de/wp-content/uploads/Hifi_Plus_Solitaire_P_SE_Test.pdf '45 Ohms nominal'; https://audio.com.pl/files/jow/2943-ta-solitaire-p-solitaire-p-se.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "https://www.ta-hifi.de/wp-content/uploads/Stereoplay_2_2021_Solitaire_P_SE_Testbericht.pdf (stereoplay 2/2021 lab): 'Schallpegel 0,1 - 4 kHz 1 mW/32Ω 89 dB', i.e. 89 dB SPL at 0.179 V (1 mW into 32 Ω, not into the headphone); converted to dB/V with dbPerVFromDbPerMw(89, 32) = 89 + 10·log10(1000/32) = 103.9 dB/V (src/units.ts) – 0.1–4 kHz average. Rated '101 dB @ 1 kHz, 1V' (https://www.ta-hifi.de/wp-content/uploads/Solitaire_P_SE_GB.pdf) not used (see notes)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.ta-hifi.de/wp-content/uploads/Stereoplay_2_2021_Solitaire_P_SE_Testbericht.pdf",
+    "https://www.ta-hifi.de/wp-content/uploads/Solitaire_P_SE_GB.pdf",
+    "https://www.ta-hifi.de/en/headphones/solitaire-headphones/solitaire-p-se/",
+    "https://www.ta-hifi.de/wp-content/uploads/Hifi_Plus_Solitaire_P_SE_Test.pdf",
+    "https://audio.com.pl/files/jow/2943-ta-solitaire-p-solitaire-p-se.pdf"
+  ],
+  "notes": "Open-back planar-magnetostatic over-ear (cost-reduced Solitaire P: same driver concept, plastic instead of aluminium parts). Rated: 45 Ω, 101 dB @ 1 kHz/1 V (data sheet; the product page omits sensitivity), 8 Hz–45 kHz, >130 dB max SPL, THD <0.015 % @ 100 dB, 440 g excl. cable. Measured (stereoplay 2/2021, T+A reprint): 42 Ω @ 1 kHz, 89 dB SPL for 1 mW/32 Ω (0.1–4 kHz) = 103.9 dB/V, 'praktisch kein messbarer Klirr'. Ships with 3 m cables: 6.35 mm unbalanced + 4.4 mm Pentaconn (or 4-pin XLR option) – modelled as one unbalanced TRS load; not electrically different variants. hi-fi+ and Audio (PL) state T+A quotes no sensitivity – only the newer data sheet has 101 dB/V. FOR THE CHECKER: (1) sensitivity is a stereoplay band average converted from a voltage reference (verify); rated 101 dB/V @ 1 kHz is ~3 dB lower, similar to the Solitaire P bench/rated gap (RAA 105.1 vs 101); (2) no RAA/ASR measurement of the P-SE found."
+}

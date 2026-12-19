@@ -1,0 +1,55 @@
+{
+  "id": "triangle-borea-br04",
+  "name": "Borea BR04",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.6,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 110
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/borea-br04: 'Nominal impedance: 8Ω' (measured at 1 kHz); https://the-ear.net/review-hardware/triangle-br04-finesse-delicacy-detail/: 'Nominal/minimum impedance: 8/4.6 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/borea-br04: 'Minimum impedance: 4.6 Ω' (measured at low frequencies); https://the-ear.net/review-hardware/triangle-br04-finesse-delicacy-detail/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity: 90 dB' / '90db/W' (https://trianglehifi.com/products/borea-br04; https://the-ear.net/review-hardware/triangle-br04-finesse-delicacy-detail/ 'Sensitivity: 90dB') at 8 Ω nominal: 90 + 10·log10(2.83²/8) = 90 + 0.005 = 90 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/borea-br04: 'Power Handling : 110 Watts' (recommended amplifier 25–130 W into 8 Ω)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/borea-br04",
+    "https://the-ear.net/review-hardware/triangle-br04-finesse-delicacy-detail/",
+    "https://www.hifiverse.io/components/loudspeakers/bookshelf/borea-br04"
+  ],
+  "notes": "2-way bass-reflex standmount: 25 mm silk-dome EFS tweeter, 16 cm natural-cellulose mid/bass; crossover 3.2 kHz; 44 Hz–22 kHz ±3 dB. Rated: 8 Ω nominal / 4.6 Ω min, 90 dB/W/m, 110 W handling, recommended amp 25–130 W (8 Ω). Introduced June 2025 (hifiverse; StereoNET 'Triangle adds Borea BR04'), no earlier BR04 generation found. No bench measurements found (the-ear.net shows only an in-room response plot). Triangle states sensitivity per watt without stating voltage; at 8 Ω nominal 1 W/1 m ≈ 2.83 V/1 m, so value unchanged."
+}

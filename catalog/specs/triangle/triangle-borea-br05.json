@@ -1,0 +1,57 @@
+{
+  "id": "triangle-borea-br05",
+  "name": "Borea BR05",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.7,
+          "sensitivityDb_2_83V_1m": 90,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/borea-br05: 'Nominal impedance: 8 Ω'; https://the-ear.net/review-hardware/triangle-br05-big-sound-small-price/: 'Nominal/minimum impedance: 8/4.7 ohms'; https://listenup.com/products/triangle-borea-br05-2-way-bookshelf-speakers-pair same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/borea-br05: 'Minimum impedance: 4.7 Ω'; https://the-ear.net/review-hardware/triangle-br05-big-sound-small-price/; https://en.homecinesolutions.fr/p/33213-triangle-borea-br05-black ('4.7 – 8 Ω'); https://listenup.com/products/triangle-borea-br05-2-way-bookshelf-speakers-pair",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity: 90 dB' (https://trianglehifi.com/products/borea-br05; https://the-ear.net/review-hardware/triangle-br05-big-sound-small-price/ 'Sensitivity: 90dB'; https://en.homecinesolutions.fr/p/33213-triangle-borea-br05-black '90 dB / W / m') at 8 Ω nominal: 90 + 10·log10(2.83²/8) = 90 + 0.005 = 90 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/borea-br05: 'Speaker power handling: 120 watts' (recommended amplifier 25–130 W/ch into 8 Ω); https://the-ear.net/review-hardware/triangle-br05-big-sound-small-price/: 'power handing is quoted at 120W'; https://en.homecinesolutions.fr/p/33213-triangle-borea-br05-black '120 W RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/borea-br05",
+    "https://the-ear.net/review-hardware/triangle-br05-big-sound-small-price/",
+    "https://en.homecinesolutions.fr/p/33213-triangle-borea-br05-black",
+    "https://listenup.com/products/triangle-borea-br05-2-way-bookshelf-speakers-pair"
+  ],
+  "notes": "2-way bass-reflex standmount: 25 mm silk-dome EFS tweeter with phase plug, 21 cm natural-cellulose mid/bass; crossover 1.7 kHz; 42 Hz–22 kHz ±3 dB. Rated: 8 Ω / 4.7 Ω min, 90 dB/W/m, 120 W handling, recommended amp 25–130 W/ch (8 Ω). New model (marked 'NEW' on trianglehifi.com Borea page, 2025/26); no earlier BR05 generation found. No bench measurements found. Conflict: ListenUp retailer copy lists 89 dB; Triangle, the-ear.net and Home Cinéma Solutions say 90 dB – manufacturer figure kept. 1 W/1 m ≈ 2.83 V/1 m at 8 Ω nominal."
+}

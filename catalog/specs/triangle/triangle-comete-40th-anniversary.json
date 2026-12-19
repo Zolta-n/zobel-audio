@@ -1,0 +1,57 @@
+{
+  "id": "triangle-comete-40th-anniversary",
+  "name": "Comète 40th",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 4.2,
+          "sensitivityDb_2_83V_1m": 90.0,
+          "powerHandlingW": 90
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-anniversaire-40th-comete-paire: 'Nominal impedance: 8Ω'; hi-fi+ https://hifiplus.com/articles/triangle-comete-40th-anniversary-edition-stand%E2%80%91mount-loudspeakers/, SoundStage! https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1582-triangle-40th-anniversary-comete-loudspeakers, https://hifi-regler.de/fm/products/triangle/downloads/triangle-esprit-comete-40th-datenblatt-de.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-anniversaire-40th-comete-paire: 'Minimum impedance: 4,2Ω'; hi-fi+, SoundStage! ('4.2-ohm minimum') and hifi-regler datasheet ('4,2 Ohm') same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "Rated 'Sensitivity (dB/W/m) : 90dB' on https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-anniversaire-40th-comete-paire (hi-fi+ '90dB/m' and hifi-regler datasheet '90 dB / W / m' same). Converted with src/units.ts maths: 1 W into the 8 ohm nominal impedance = 2.83 V (2.83^2/8 = 1.001 W), so dB@2.83V = dB/W/m + 10*log10(2.83^2/8) = 90 + 0.00 = 90.0 dB",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-anniversaire-40th-comete-paire: 'Power handling: 90 W'; hi-fi+ 'Power handling: 90W' same (older hifi-regler datasheet: 80 W)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://nz.trianglehifi.com/products/enceinte-bibliotheque-hi-fi-anniversaire-40th-comete-paire",
+    "https://hifiplus.com/articles/triangle-comete-40th-anniversary-edition-stand%E2%80%91mount-loudspeakers/",
+    "https://www.soundstagenetwork.com/hifi/index.php/equipment-reviews/1582-triangle-40th-anniversary-comete-loudspeakers",
+    "https://hifi-regler.de/fm/products/triangle/downloads/triangle-esprit-comete-40th-datenblatt-de.pdf"
+  ],
+  "notes": "Esprit 40th Comète 40th (= Comète 40th Anniversary, 2021); not the Comète Ez or older Esprit Comète EX. 2-way bass-reflex standmount, 25 mm horn-loaded magnesium dome tweeter + 165 mm mid/bass; rated 47 Hz–22 kHz ±3 dB (hifi-regler/SoundStage quote 49 Hz). Rated only: 8 Ω (min 4.2 Ω), 90 dB/W/m, 90 W, recommended amp 25–130 W into 8 Ω (trianglehifi.com). CONFLICT sensitivity: SoundStage! review quotes Triangle as '92dB (1W/m)' and the hifi-regler datasheet marketing text says 92 dB – Triangle's current product page, hi-fi+ and the datasheet spec table say 90 dB; 90 used. No bench data read: SoundStage! links NRC anechoic measurements (soundstagenetwork.com article id 2614 'nrc-measurements-triangle-40th-anniversary-comete-loudspeakers') but WebFetch refused the URL – checker should read measured sensitivity/impedance there. Sibling Antal 40th measured ~2 dB below its rating with a min Z well under spec, so treat 90 dB / 4.2 Ω with caution."
+}

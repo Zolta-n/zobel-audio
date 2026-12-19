@@ -1,0 +1,55 @@
+{
+  "id": "triangle-borea-br09",
+  "name": "Borea BR09",
+  "category": "speaker",
+  "manufacturer": "Triangle",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 3.3,
+          "sensitivityDb_2_83V_1m": 92,
+          "powerHandlingW": 170
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-borea-br09: 'Nominal impedance : 8Ω' (measured at 1 kHz); https://decibel.ch/upfiles/documents/triangleborea-br09-datasheetfr-29028.pdf: 'Impédance min. / max. (ohms) 3,3 / 8'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-borea-br09: 'Minimum impedance : 3,3Ω'; https://decibel.ch/upfiles/documents/triangleborea-br09-datasheetfr-29028.pdf: 'Impédance min. / max. (ohms) 3,3 / 8'; https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf: 'Minimum Impedance (ohms) 3,3'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 'Sensitivity (dB/W/m) : 92dB' (https://trianglehifi.com/products/enceinte-colonne-borea-br09, current product page) at 8 Ω nominal: 92 + 10·log10(2.83²/8) = 92 + 0.005 = 92 dB/2.83 V/1 m (2.83 V into 8 Ω = 1.001 W; inverse of sensitivityDbPer1W in src/units.ts). Older datasheets say 92.5 dB/W/m (https://decibel.ch/upfiles/documents/triangleborea-br09-datasheetfr-29028.pdf; https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf; https://hifi.de/test/standlautsprecher-triangle-borea-br09-test-66084 '92,5 dB (1 Watt / 1 m)') – lower current figure stored",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://trianglehifi.com/products/enceinte-colonne-borea-br09: 'Power Handling : 170W' (recommended amplifier 60–300 W into 8 Ω); https://decibel.ch/upfiles/documents/triangleborea-br09-datasheetfr-29028.pdf 'Puissance admissible (W Rms) 170'; https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://trianglehifi.com/products/enceinte-colonne-borea-br09",
+    "https://decibel.ch/upfiles/documents/triangleborea-br09-datasheetfr-29028.pdf",
+    "https://www.canhifi.com/Resources/UserManualEntity/FileName/_TRIANGLE_BOREA_Datasheets_2020_EN_2020-10-20-13-33-56-283.pdf",
+    "https://hifi.de/test/standlautsprecher-triangle-borea-br09-test-66084"
+  ],
+  "notes": "3-way bass-reflex floorstander: 25 mm silk-dome EFS tweeter, 16 cm cellulose midrange, 3×16 cm fibreglass woofers; crossover 310 Hz / 3.9 kHz; 35 Hz–22 kHz ±3 dB; 21.8 kg. Rated: 8 Ω / 3.3 Ω min, 170 W handling, recommended amp 60–300 W (8 Ω). Sensitivity: current trianglehifi.com page 92 dB/W/m vs 2020 datasheets and hifi.de test 92.5 dB – 92 stored (conservative); checker please confirm. Original Borea (2020) generation; trianglehifi.com images are labelled 'gamme-borea-2025' but no revised BR09 is announced and driver/impedance/power specs match the 2020 datasheet. No bench measurements found (hifi.de test has no lab data). Min 3.3 Ω – amp should be comfortable with 4 Ω-class loads."
+}
