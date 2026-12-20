@@ -38,7 +38,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.28
+          "inputSensitivityVrms": 0.27
         }
       },
       {
@@ -48,7 +48,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 100000,
-          "inputSensitivityVrms": 0.28
+          "inputSensitivityVrms": 0.27
         }
       }
     ],
@@ -71,8 +71,8 @@
           ],
           "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": null,
-          "gainDb": 36.1,
-          "inputSensitivityVrms": 0.28
+          "gainDb": 36.4,
+          "inputSensitivityVrms": 0.27
         }
       },
       {
@@ -137,7 +137,7 @@
       "corroborated": true
     },
     "inputs.2.inputSensitivityVrms": {
-      "source": "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier 'Input sensitivity: 280mV'; https://en.homecinesolutions.fr/p/29069-cayin-cs-55a-el34-silver spec section '280 mV' (HCS overview and https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver say 270 mV – conflict, 280 used)",
+      "source": "Cayin CS-55A user manual Rev 1.1 https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf spec table, KT88 TUBE column 'Input Sensitivity: 270mV' (EL34 column 280mV); https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver '270 mV'. (Audio Tailor's undifferentiated '280mV' is the EL34 figure.) CHECK 2026-12-20: corrected 280→270 mV",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -149,13 +149,13 @@
       "corroborated": true
     },
     "inputs.3.inputSensitivityVrms": {
-      "source": "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier 'Input sensitivity: 280mV'; https://en.homecinesolutions.fr/p/29069-cayin-cs-55a-el34-silver spec section '280 mV' (HCS overview and https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver say 270 mV – conflict, 280 used)",
+      "source": "Cayin CS-55A user manual Rev 1.1 https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf spec table, KT88 TUBE column 'Input Sensitivity: 270mV' (EL34 column 280mV); https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver '270 mV'. (Audio Tailor's undifferentiated '280mV' is the EL34 figure.) CHECK 2026-12-20: corrected 280→270 mV",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "outputs.0.powerW": {
-      "source": "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier 'RMS output: 40W + 40W Ultralinear; 22W + 22W Triode' (KT88); https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver '40 W + 40 W RMS ultralinear (8 ohms per overview), 22 W + 22 W triode'. Stored UL on both taps (verify)",
+      "source": "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier 'RMS output: 40W + 40W Ultralinear; 22W + 22W Triode' (KT88); https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver '40 W + 40 W RMS ultralinear (8 ohms per overview), 22 W + 22 W triode'. Stored UL on both taps (verify); CHECK 2026-12-20: Cayin manual https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf KT88 TUBE column 'TR:22W+22W (RMS), UL:40W+40W (RMS)', 'Output Impedance 4Ω, 8Ω' (no load per figure)",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -167,18 +167,19 @@
       "corroborated": true
     },
     "outputs.0.gainDb": {
-      "source": "derived: gain = 20·log10(sqrt(40 W × 8 Ω)/0.28 V) = 20·log10(17.89/0.28) = 36.1 dB, from rated UL 40 W (8 Ω assumed) and line sensitivity 280 mV",
+      "source": "derived: gain = 20·log10(sqrt(40 W × 8 Ω)/0.27 V) = 20·log10(17.89/0.27) = 36.4 dB, from rated UL 40 W (8 Ω assumed) and KT88 line sensitivity 270 mV (Cayin manual). CHECK 2026-12-20: recomputed after sensitivity fix (was 36.1 dB from 280 mV)",
       "confidence": "derived",
       "status": "verify"
     },
     "outputs.0.inputSensitivityVrms": {
-      "source": "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier 'Input sensitivity: 280mV'; https://en.homecinesolutions.fr/p/29069-cayin-cs-55a-el34-silver spec section '280 mV' (HCS overview and https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver say 270 mV – conflict, 280 used)",
+      "source": "Cayin CS-55A user manual Rev 1.1 https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf spec table, KT88 TUBE column 'Input Sensitivity: 270mV' (EL34 column 280mV); https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver '270 mV'. (Audio Tailor's undifferentiated '280mV' is the EL34 figure.) CHECK 2026-12-20: corrected 280→270 mV",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     }
   },
   "sources": [
+    "https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf",
     "https://en.homecinesolutions.fr/p/29073-cayin-cs-55a-kt88-silver",
     "https://en.homecinesolutions.fr/p/29069-cayin-cs-55a-el34-silver",
     "https://theaudiotailor.com.au/collections/cayin/products/cayin-cs-55a-integrated-tube-amplifier",
@@ -186,7 +187,7 @@
     "https://www.sonovente.com/en-gb/cayin-cs-55a-kt88-silver-p123659.html",
     "https://www.audioemotion.co.uk/cayin-cs-55a-kt88---type-uk-15210-p.asp"
   ],
-  "notes": "VARIANT: this record = KT88 version (4× KT88, 40 W UL / 22 W triode); EL34 version (38/20 W) has its own record cayin-cs-55a-el34. Push-pull class AB1, 2× 12AX7/ECC83 + 2× 12AU7/ECC82, switchable UL/triode, rear EL34/KT88 selector, bias meter, remote. Ports: inputs.0 USB-B DAC (async, 44.1–384 kHz/16–32 bit; DSD not mentioned → PCM, verify); inputs.1 RCA MM phono (Audio Tailor calls the MM board optional: '3x Line, or optional 1x Phono MM + 2x Line' – modelled the phono + 2 line configuration that HCS/Auditorium sell as standard); inputs.2–3 RCA line (CD, AUX); outputs.0 speaker terminals 4/8 Ω (one speaker_out); outputs.1 front headphone jack (no electrical data published → null). No sub/pre-out (HCS EL34 page: no sub out). Rated: THD 1% 1 kHz; S/N 92 dB line, 68 dB phono; FR 5 Hz–48 kHz −3 dB (HCS overview 44 kHz); line 280 mV (270 mV in HCS overview/KT88 page – conflict)/100 kΩ; phono 3 mV/47 kΩ, 40 dB, RIAA ±0.25 dB. Power load not stated (HCS overview says 8 Ω) → stored on both taps, verify. Speaker gain derived from UL power + 280 mV. Not published: damping factor/output impedance, headphone data, phono capacitance. No bench measurement found.",
+  "notes": "VARIANT: this record = KT88 version (4× KT88, 40 W UL / 22 W triode); EL34 version (38/20 W) has its own record cayin-cs-55a-el34. Push-pull class AB1, 2× 12AX7/ECC83 + 2× 12AU7/ECC82, switchable UL/triode, rear EL34/KT88 selector, bias meter, remote. Ports: inputs.0 USB-B DAC (async, 44.1–384 kHz/16–32 bit; DSD not mentioned → PCM, verify); inputs.1 RCA MM phono (Audio Tailor calls the MM board optional: '3x Line, or optional 1x Phono MM + 2x Line' – modelled the phono + 2 line configuration that HCS/Auditorium sell as standard); inputs.2–3 RCA line (CD, AUX); outputs.0 speaker terminals 4/8 Ω (one speaker_out); outputs.1 front headphone jack (no electrical data published → null). No sub/pre-out (HCS EL34 page: no sub out). Rated: THD 1% 1 kHz; S/N 92 dB line, 68 dB phono; FR 5 Hz–48 kHz −3 dB (HCS overview 44 kHz); line 270 mV KT88 (280 mV = EL34 column, see check)/100 kΩ; phono 3 mV/47 kΩ, 40 dB, RIAA ±0.25 dB. Power load not stated (HCS overview says 8 Ω) → stored on both taps, verify. Speaker gain derived from UL power + 280 mV. Not published: damping factor/output impedance, headphone data, phono capacitance. No bench measurement found. CHECK 2026-12-20: FIXED line sensitivity 280→270 mV (Cayin manual https://img.audiomania.ru/data/cayin_cs-55a_kt88.pdf lists 270 mV in the KT88 column, 280 mV in the EL34 column; HCS KT88 page 270 mV) and derived gain 36.1→36.4 dB. Manual also gives KT88 FR 5 Hz–44 kHz (48 kHz is EL34). Power 40/22 W, 100 kΩ, phono 3 mV/47 kΩ/40 dB, USB 44.1–384 kHz/16–32 bit (no DSD in manual) confirmed.",
   "missing_fields": [
     {
       "portType": "inputs",
