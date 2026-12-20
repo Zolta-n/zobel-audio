@@ -1,0 +1,208 @@
+{
+  "id": "cayin-ru7",
+  "name": "RU7",
+  "category": "dac",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 2.26,
+          "maxCurrentMa": 70.7,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 160
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.0,
+          "maxVrms": 3.58,
+          "maxCurrentMa": 111.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 400
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 0.5,
+          "maxOutputVrms": 1.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 1.0,
+          "maxOutputVrms": 2.4
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 115,
+      "thdPlusNPct": 0.006,
+      "chipset": "Discrete 1-bit resistor network (128 film resistors, FPGA), no DAC IC"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac ('PCM up to 384 kHz', 'DSD64/128/256'); https://hifigo.com/products/cayin-ru7 ('PCM up to 32-bit/384kHz and native DSD256'); https://headfonics.com/cayin-ru7-review/ (same); https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (PCM 44.1–384 kHz, native DSD64/128/256); DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac ('PCM up to 384 kHz', 'DSD64/128/256'); https://hifigo.com/products/cayin-ru7 ('PCM up to 32-bit/384kHz and native DSD256'); https://headfonics.com/cayin-ru7-review/ (same); https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (PCM 44.1–384 kHz, native DSD64/128/256); DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://hifigo.com/products/cayin-ru7 and https://headfonics.com/cayin-ru7-review/ ('up to 32-bit/384kHz'); https://en.homecinesolutions.fr/p/29084-cayin-ru7 ('32-bit / 384 kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac ('PCM up to 384 kHz', 'DSD64/128/256'); https://hifigo.com/products/cayin-ru7 ('PCM up to 32-bit/384kHz and native DSD256'); https://headfonics.com/cayin-ru7-review/ (same); https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (PCM 44.1–384 kHz, native DSD64/128/256); DSD256 = 11.3 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (3.5 mm SE: output impedance 0.5 Ω); https://en.homecinesolutions.fr/p/29084-cayin-ru7 (0.5 Ω SE); https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac ('0.5 ohm'); https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf (Cayin manual DE: 0.5 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.160 W × 32 Ω) = 2.26 V from rated 160 mW @ 32 Ω (3.5 mm SE), https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier; https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7. Single-load rating, so a lower bound; Cayin's German manual gives 150 mW (→ 2.19 V)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(0.160 W / 32 Ω) = 70.7 mA from rated 160 mW @ 32 Ω (3.5 mm SE), https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier; https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (3.5 mm: 160 mW @ 32 Ω); https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7; https://hifigo.com/products/cayin-ru7; https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac – Cayin German manual https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf says 150 mW @ 32 Ω (older revision?)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (4.4 mm BAL: output impedance 1.0 Ω); https://en.homecinesolutions.fr/p/29084-cayin-ru7 (1 Ω BAL); https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac ('1 ohm'); https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf (1.0 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.400 W × 32 Ω) = 3.58 V from rated 400 mW @ 32 Ω (4.4 mm BAL), https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier; https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7. Single-load rating, lower bound; German manual gives 380 mW (→ 3.49 V)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(0.400 W / 32 Ω) = 111.8 mA from rated 400 mW @ 32 Ω (4.4 mm BAL), https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier; https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (4.4 mm: 400 mW @ 32 Ω); https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac; https://en.homecinesolutions.fr/p/29084-cayin-ru7; https://hifigo.com/products/cayin-ru7; https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac – Cayin German manual https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf says 380 mW @ 32 Ω",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (Line output 3.5 mm SE: output impedance 0.5 Ω) – same jack as headphone out in LO mode",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (Line out 3.5 mm: 1.2 Vrms fixed); https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac, https://hifigo.com/products/cayin-ru7, https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac (1.2 Vrms) – German manual https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf: 1.1 Vrms (10 kΩ load)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (Line output 4.4 mm BAL: output impedance 1.0 Ω) – same jack as headphone out in LO mode",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (Line out 4.4 mm: 2.4 Vrms fixed); https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac, https://hifigo.com/products/cayin-ru7, https://headfonics.com/cayin-ru7-review/, https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac (2.4 Vrms) – German manual https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf: 2.2 Vrms (10 kΩ load)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (dynamic range 115 dB, both headphone outputs); https://en.homecinesolutions.fr/p/29084-cayin-ru7 (115 dB); https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf (115 dB, 20 Hz–20 kHz A-weighted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier (THD+N 0.006%, 1 kHz, 1.0 V SE / 1.4 V BAL, headphone outputs); https://en.homecinesolutions.fr/p/29084-cayin-ru7 (0.006%) – German manual https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf gives THD 0.005% SE / 0.008% BAL",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://hifigo.com/products/cayin-ru7 (fully discrete 1-bit, 128 (4×32) high-precision film resistors); https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac ('resistor array composed of 128 discrete resistors')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.minidisc.com.au/cayin-ru7-discrete-1bit-usb-dac-headphone-amplifier",
+    "https://en.homecinesolutions.fr/p/29084-cayin-ru7",
+    "https://www.ecoustics.com/reviews/cayin-ru7-dongle-dac",
+    "https://apos.audio/products/cayin-ru7-1-bit-resistor-network-portable-dac",
+    "https://hifigo.com/products/cayin-ru7",
+    "https://headfonics.com/cayin-ru7-review/",
+    "https://projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/Cayin-RU7-Bedienungsanleitung-DEU.pdf",
+    "https://en.cayin.cn/features/7/124/603.html"
+  ],
+  "notes": "USB-C dongle DAC/amp with fully discrete 1-bit resistor-network DAC (128 resistors), 100-step resistor/relay volume, All-to-DSD (64/128/256) option. Ports: USB-C in (inputs.0); 3.5 mm SE headphone (outputs.0) and 4.4 mm BAL headphone (outputs.1); LO mode turns the SAME two jacks into fixed line outs (outputs.2 3.5 mm, outputs.3 4.4 mm). All values rated (retailer copies of Cayin's spec table: minidisc.com.au full table, homecinesolutions, apos, hifigo, eCoustics); no bench measurement found (no ASR/RAA/Archimago test of the RU7). CONFLICT: Cayin German manual (projekt-akustik) gives 150/380 mW @ 32 Ω, line out 1.1/2.2 Vrms, SNR 113/110 dB, THD 0.005/0.008%, FR 20 Hz–45 kHz vs current table 160/400 mW, 1.2/2.4 V, SNR 114/112 dB, THD+N 0.006%, FR 20 Hz–42 kHz – current/majority figures stored, status verify. Vmax/Imax derived from the single 32 Ω power rating (lower bounds). Line out (minidisc): THD+N 0.02%, SNR 113/112 dB, DR 114 dB. Crosstalk HP 76 dB SE / 92 dB BAL. dac.thdPlusNPct is the headphone-out figure. en.cayin.cn parameter page (Specs tab) not fetchable."
+}

@@ -1,0 +1,205 @@
+{
+  "id": "cayin-ru3",
+  "name": "RU3",
+  "category": "dac",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 768,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.7,
+          "maxVrms": 2.4,
+          "maxCurrentMa": 75.0,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 180
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.2,
+          "maxVrms": 4.23,
+          "maxCurrentMa": 132.3,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 560
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "thdPlusNPct": 0.0015,
+      "chipset": "ESS ES9069Q"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (Cayin manual DE: UAC 2.0 up to 32-bit/768 kHz PCM, native DSD512); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac (same); DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (Cayin manual DE: UAC 2.0 up to 32-bit/768 kHz PCM, native DSD512); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac (same); DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (Cayin manual DE: UAC 2.0 up to 32-bit/768 kHz PCM, native DSD512); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac (same); DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (Cayin manual DE: UAC 2.0 up to 32-bit/768 kHz PCM, native DSD512); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac (same); DSD512 = 22.6 MHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (3.5 mm PO: output impedance 0.7 Ω); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp (0.7 Ω); https://www.audioreviews.org/cayin-ru3-review/ (0.7 Ω SE)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.180 W × 32 Ω) = 2.40 V from rated 180 mW @ 32 Ω, THD+N ≤1% (3.5 mm, HYP mode), https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf; https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3. Single-load rating, lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(0.180 W / 32 Ω) = 75.0 mA from rated 180 mW @ 32 Ω (3.5 mm), https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf; https://apos.audio/products/cayin-ru3-portable-usb-dac-amp",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (180 mW + 180 mW @ 32 Ω, THD+N ≤1%); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac ('measured in Hyper mode')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (4.4 mm PO: output impedance 1.2 Ω); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp (1.2 Ω); https://www.audioreviews.org/cayin-ru3-review/ (1.2 Ω BAL)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.560 W × 32 Ω) = 4.23 V from rated 560 mW @ 32 Ω, THD+N ≤1% (4.4 mm, HYP mode), https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf; https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3. Single-load rating, lower bound",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(0.560 W / 32 Ω) = 132.3 mA from rated 560 mW @ 32 Ω (4.4 mm), https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf; https://apos.audio/products/cayin-ru3-portable-usb-dac-amp",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (560 mW + 560 mW @ 32 Ω, THD+N ≤1%); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3; https://www.hifiverse.io/components/sources/dacs/ru3-dac ('measured in Hyper mode')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (4.4 mm: SNR and dynamic range 117 dB, 20 Hz–20 kHz A-weighted; 3.5 mm 115 dB); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp (same)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf (4.4 mm: THD+N 0.0015%, 32 Ω, 1 kHz, 2.0 Vrms; 3.5 mm 0.0018% @ 1.0 Vrms); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://bloomaudio.com/collections/all/products/cayin-ru3",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://bloomaudio.com/collections/all/products/cayin-ru3 (ESS ES9069Q, SPV5068 USB bridge); https://apos.audio/products/cayin-ru3-portable-usb-dac-amp; https://addictedtoaudio.com.au/products/cayin-ru3-usb-dac-headphone-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://apos.audio/products/cayin-ru3-portable-usb-dac-amp",
+    "https://bloomaudio.com/collections/all/products/cayin-ru3",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Cayin/Anleitungen/cayin-ru3-anleitung.pdf",
+    "https://www.hifiverse.io/components/sources/dacs/ru3-dac",
+    "https://www.audioreviews.org/cayin-ru3-review/",
+    "https://addictedtoaudio.com.au/products/cayin-ru3-usb-dac-headphone-amplifier"
+  ],
+  "notes": "USB-C dongle DAC/amp, single ESS ES9069Q, OPA1602 I/V + SGM8262 output stage, SPV5068 RISC-V USB bridge; $99. Ports: USB-C in (inputs.0); 3.5 mm SE headphone (outputs.0), 4.4 mm BAL headphone (outputs.1); PO/LO menu switch turns the SAME jacks into line outs (outputs.2 3.5 mm, outputs.3 4.4 mm) – line-out level and impedance NOT published (Cayin manual, apos, Bloom, hifiverse) → null. All values rated (Cayin German manual via projekt-akustik, corroborated by apos/Bloom); no bench measurement found. Power 180/560 mW @ 32 Ω is HYP (Hyper) mode, THD+N ≤1%; STD mode lower (not quantified); H/L gain (no dB). Vmax/Imax derived from the single 32 Ω rating (lower bounds). Bloom/Addicted to Audio Hyper-mode text 'up to 50 mW' conflicts with their own 560 mW spec – typo, ignored. audioreviews.org mentions '>4 Vrms into 300 Ω' (reviewer statement, not stored). Crosstalk 82 dB SE / 105 dB BAL; FR 20 Hz–50 kHz ±0.2 dB. dac section = 4.4 mm figures."
+}

@@ -1,0 +1,170 @@
+{
+  "id": "cayin-c9ii",
+  "name": "C9ii",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 2.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.095,
+          "maxVrms": 4.9,
+          "maxCurrentMa": 273.9,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 1200
+            },
+            {
+              "ohm": 32,
+              "mw": 700
+            },
+            {
+              "ohm": 150,
+              "mw": 160
+            },
+            {
+              "ohm": 300,
+              "mw": 80
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.19,
+          "maxVrms": 9.8,
+          "maxCurrentMa": 506.2,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 4100
+            },
+            {
+              "ohm": 32,
+              "mw": 2600
+            },
+            {
+              "ohm": 150,
+              "mw": 640
+            },
+            {
+              "ohm": 300,
+              "mw": 320
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.headphonezone.in/products/cayin-c9ii (input sensitivity table, Line In, high gain: SE>SE 1.5 V, SE>BAL 1.5 V, BAL>SE 2.8 V, BAL>BAL 2.8 V; low gain 3.0/5.6 V; Pre In 2.1/3.6–3.8 V high gain); https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier (same values); https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (SE high gain Line In 1.5 V) – 3.5 mm SE input, Line In mode, HIGH gain (most sensitive setting); low gain 3.0 V",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.headphonezone.in/products/cayin-c9ii (input sensitivity table, Line In, high gain: SE>SE 1.5 V, SE>BAL 1.5 V, BAL>SE 2.8 V, BAL>BAL 2.8 V; low gain 3.0/5.6 V; Pre In 2.1/3.6–3.8 V high gain); https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier (same values); https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (SE high gain Line In 1.5 V) – 4.4 mm BAL input, Line In mode, HIGH gain; low gain 5.6 V",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://www.headphonezone.in/products/cayin-c9ii ('≤95 mΩ / ≤190 mΩ', unlabelled jack); https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier labels 0.095 Ω 'SE→SE' and 0.190 Ω 'SE→BAL' – 95 mΩ assigned to the 3.5 mm SE output (upper bound)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.080 W × 300 Ω) = 4.90 V from rated 80 mW @ 300 Ω (3.5 mm SE), Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(1.2 W / 16 Ω) = 273.9 mA from rated 1200 mW @ 16 Ω (3.5 mm SE), Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical): 3.5 mm SE 1200 mW/16 Ω, 700/32, 160/150, 80/300",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://www.headphonezone.in/products/cayin-c9ii ('≤190 mΩ'); https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (0.190 Ω, labelled 'SE→BAL') – assigned to the 4.4 mm BAL output (upper bound)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vmax = √(P·R) = √(0.320 W × 300 Ω) = 9.80 V from rated 320 mW @ 300 Ω (4.4 mm BAL), Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: Imax = √(P/R) = √(4.1 W / 16 Ω) = 506.2 mA from rated 4100 mW @ 16 Ω (4.4 mm BAL), Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical); https://headfonics.com/cayin-c9ii-review/ ('4.1W balanced into 16Ω')",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "Cayin spec table copied by https://www.headphonezone.in/products/cayin-c9ii, https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier and https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier (tube & solid state, high/low gain identical): 4.4 mm BAL 4100 mW/16 Ω, 2600/32, 640/150, 320/300; https://headfonics.com/cayin-c9ii-review/ (4.1 W @ 16 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://minidisc.com.au/cayin-c9ii-flagship-dual-nutube-vacuum-tube-portable-headphone-amplifier",
+    "https://addictedtoaudio.com.au/products/cayin-c9ii-dual-nutube-portable-tube-headphone-amplifier",
+    "https://www.headphonezone.in/products/cayin-c9ii",
+    "https://headfonics.com/cayin-c9ii-review/",
+    "https://www.moon-audio.com/products/c9ii-portable-headphone-amplifier",
+    "https://bloomaudio.com/collections/holiday-2026/products/cayin-c9ii",
+    "https://en.cayin.cn/features/7/124/675.html"
+  ],
+  "notes": "Portable battery (4× 21700) analogue headphone amp/preamp, dual Korg Nutube 6P1 (Gen 5); Classic Tube / Modern Tube / Solid-State timbres, Class A / AB / Hyper modes, high/low anode voltage, NFB switch, H/L gain; $2,399 (Titanium edition same electronics). Ports: 3.5 mm SE line in (inputs.0), 4.4 mm BAL line in (inputs.1); 3.5 mm SE headphone (outputs.0), 4.4 mm BAL headphone (outputs.1). PRE mode (long-press PRE) uses the headphone jacks as variable pre-out – level/impedance unpublished, NOT modelled as separate line_out ports (owner/checker may add). All values rated (Cayin spec table via Headphone Zone, Addicted to Audio, minidisc.com.au – agree); no bench measurement found. Cayin notes table measured at 32 Ω, high anode, NFB off, Modern tube, full batteries, 'for reference only'; power same for tube/SS and both gains – mode (Class AB/Hyper?) not stated. Vmax derived from 300 Ω power, Imax from 16 Ω power. Input impedance unpublished. Input sensitivity: Line In high gain stored (1.5 V SE / 2.8 V BAL); 'Pre In' column (2.1/3.6–3.8 V) and low gain (×2) not stored. Zout '≤95 mΩ / ≤190 mΩ' unlabelled in two copies, minidisc labels them SE→SE / SE→BAL – assigned SE / BAL (verify). THD+N 0.001–0.002% SS, 0.007–0.06% tube (1 kHz 1 Vrms); SNR SS 121–126 dB, tube 111–120 dB; FR 11 Hz–80 kHz SS / 20 Hz–80 kHz tube ±0.5 dB; crosstalk 75–114 dB."
+}

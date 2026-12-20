@@ -1,0 +1,219 @@
+{
+  "id": "cayin-iha-6",
+  "name": "iHA-6",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.62
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 0.62
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.15,
+          "maxVrms": 14.97,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 7000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.15,
+          "maxVrms": 14.97,
+          "maxCurrentMa": 467.7,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 7000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 10,
+          "maxVrms": 8.39,
+          "maxCurrentMa": 262.2,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2200
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 120,
+          "maxVrms": 8.39,
+          "maxCurrentMa": 262.2,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 2200
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "Cayin manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: 'Input sensitivity 620 mV (High Current, High Gain)' – one figure, output/jack and input not stated, applied to both inputs",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "Cayin manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: 'Input sensitivity 620 mV (High Current, High Gain)' – one figure, output/jack and input not stated, applied to both inputs",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ (APx555 measurement): balanced output 'a very low output impedance of 0.15 Ohms' – applied to the 4-pin XLR",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = sqrt(P×R) = sqrt(7.0 W × 32 Ω) = 14.97 V from rated balanced 7000 mW/32 Ω (Low Current mode) – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured). Lower bound; GoldenSound also got 'over 1.2 W' into 300 Ω (≈19 V) without stating the jack",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = sqrt(P/R) = sqrt(7.0 W / 32 Ω) = 467.7 mA from rated balanced 7000 mW/32 Ω – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ (measured): balanced 0.15 Ω – applied to the dual 3-pin XLR balanced output (same balanced amp; not separately measured)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: sqrt(7.0 W × 32 Ω) = 14.97 V from rated balanced 7000 mW/32 Ω (manual gives one balanced figure for both balanced connectors) – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: sqrt(7.0 W / 32 Ω) = 467.7 mA from rated balanced 7000 mW/32 Ω – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ (measured): 'single-ended outputs are 10 or 120 Ohms' – lower value assigned to the 'Low' 6.35 mm jack (jack-to-value mapping inferred from labels, checker confirm)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: sqrt(2.2 W × 32 Ω) = 8.39 V from rated SE 2200 mW/32 Ω (Low Current) – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured); manual gives one SE figure for both 6.35 mm jacks",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: sqrt(2.2 W / 32 Ω) = 262.2 mA from rated SE 2200 mW/32 Ω – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ (measured): 'single-ended outputs are 10 or 120 Ohms' – higher value assigned to the 'High' (high-impedance headphones) 6.35 mm jack (mapping inferred, checker confirm)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.3.maxVrms": {
+      "source": "derived: sqrt(2.2 W × 32 Ω) = 8.39 V from rated SE 2200 mW/32 Ω – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured); whether the High jack (120 Ω series) reaches this into 32 Ω is doubtful – checker confirm",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.maxCurrentMa": {
+      "source": "derived: sqrt(2.2 W / 32 Ω) = 262.2 mA from rated SE 2200 mW/32 Ω – Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.powerMw": {
+      "source": "Cayin iHA-6 user manual (https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf) and https://www.headphonezone.in/products/cayin-iha-6: balanced 7000 mW+7000 mW (Low Current, RMS, RL=32 Ω), 5000 mW (High Current); SE 2200 mW (Low Current, 32 Ω), 1100 mW (High Current). https://goldensound.audio/2022/08/27/cayin-iha6-measurements/ confirms 7 W/32 Ω standard and 5 W high-current, clipping 'slightly above each figure' (measured)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://goldensound.audio/2022/08/27/cayin-iha6-measurements/",
+    "https://avcomfort.ru/uploads/instructions/audio/138533/iHA-6  User Manual.pdf",
+    "https://www.headphonezone.in/products/cayin-iha-6",
+    "https://bloomaudio.com/products/cayin-iha-6",
+    "https://en.cayin.cn/features/7/59/486.html",
+    "https://www.moon-audio.com/cayin-iha-6-headphone-amplifier-review"
+  ],
+  "notes": "Solid-state fully balanced discrete MOSFET headamp; High/Low Current switch, High/Low gain; $799. Ports (manual): XLR (inputs.0) + RCA (inputs.1) in; HP out 4-pin XLR (outputs.0), dual 3-pin XLR balanced (outputs.1), 6.35 mm 'Low' (outputs.2) and 'High' (outputs.3) impedance jacks. No pre-out. Rated (manual + Headphone Zone, 32 Ω): BAL 7000 mW Low Current / 5000 mW High Current; SE 2200 / 1100 mW – Low Current (=standard) mode is the higher-power one; stored. Measured (GoldenSound, APx555): Zout BAL 0.15 Ω, SE 10 / 120 Ω (jack mapping inferred – verify); power ratings accurate, >1.2 W into 300 Ω (≈19 V, jack unstated, not stored – would raise maxVrms above the 14.97 V derived lower bound); THD+N 0.0015% at 4 V/32 Ω vs 0.02% spec. Rated: 10 Hz–80 kHz −0.5 dB, S/N ≥105 dB(A) SE / ≥110 dB(A) BAL, input sensitivity 620 mV (High Current, High Gain; stored on both inputs, verify). Input impedance and gain unpublished."
+}

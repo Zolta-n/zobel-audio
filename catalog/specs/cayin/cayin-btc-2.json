@@ -1,0 +1,218 @@
+{
+  "id": "cayin-btc-2",
+  "name": "BTC-2",
+  "category": "dac",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1.0,
+          "maxVrms": 2.99,
+          "maxCurrentMa": 93.5,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 280
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.5,
+          "maxVrms": 2.47,
+          "maxCurrentMa": 77.1,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 190
+            }
+          ]
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 110,
+          "maxOutputVrms": 2.1
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 116,
+      "thdPlusNPct": 0.0025,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html 'coaxial S/PDIF via RCA up to 192kHz/24-bit'; https://www.hifiverse.io/components/sources/dacs/btc-2 coax up to 192 kHz/24-bit; https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 'Decoding COAX input' 192 kHz/24 bit; https://bloomaudio.com/products/cayin-btc-2 S/PDIF 192kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html 'coaxial S/PDIF via RCA up to 192kHz/24-bit'; https://www.hifiverse.io/components/sources/dacs/btc-2 coax up to 192 kHz/24-bit; https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 'Decoding COAX input' 192 kHz/24 bit; https://bloomaudio.com/products/cayin-btc-2 S/PDIF 192kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html 'coaxial S/PDIF via RCA up to 192kHz/24-bit'; https://www.hifiverse.io/components/sources/dacs/btc-2 coax up to 192 kHz/24-bit; https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 'Decoding COAX input' 192 kHz/24 bit; https://bloomaudio.com/products/cayin-btc-2 S/PDIF 192kHz/24-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html: 'Line-in sensitivity 2.0V (SE) / 1.3V (BAL)' – per headphone output; lower (balanced-out) figure stored, SE 2.0 V in notes",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: output impedance 'about 1.0 Ω balanced'; https://taingheviet.com/cayin-btc2-pr11913.html gives only one figure ≈0.5 (SE)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = sqrt(0.28 W × 32 Ω) = 2.99 V – https://www.hifiverse.io/components/sources/dacs/btc-2: balanced 4.4 mm 280 mW + 280 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 280 mW+280 mW @0.5% THD+N, load printed '@320' (garbled 32Ω); https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 280 mW, no load",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = sqrt(0.28 W / 32 Ω) = 93.5 mA – https://www.hifiverse.io/components/sources/dacs/btc-2: balanced 4.4 mm 280 mW + 280 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 280 mW+280 mW @0.5% THD+N, load printed '@320' (garbled 32Ω); https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 280 mW, no load",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: balanced 4.4 mm 280 mW + 280 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 280 mW+280 mW @0.5% THD+N, load printed '@320' (garbled 32Ω); https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 280 mW, no load",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: 'about 0.5 Ω single-ended'; https://taingheviet.com/cayin-btc2-pr11913.html 'Output impedance ≈0.5' (unit missing)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vmax = sqrt(0.19 W × 32 Ω) = 2.47 V – https://www.hifiverse.io/components/sources/dacs/btc-2: single-ended 6.35 mm 190 mW + 190 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 190 mW same; https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 190 mW, no load",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: Imax = sqrt(0.19 W / 32 Ω) = 77.1 mA – https://www.hifiverse.io/components/sources/dacs/btc-2: single-ended 6.35 mm 190 mW + 190 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 190 mW same; https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 190 mW, no load",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: single-ended 6.35 mm 190 mW + 190 mW into 32 Ω (0.5% THD+N); https://taingheviet.com/cayin-btc2-pr11913.html 190 mW same; https://bloomaudio.com/products/cayin-btc-2/https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/ 190 mW, no load",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: line output 'about 110 Ω' output impedance",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2: line output 2.1 V into 47 kΩ",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.hifiverse.io/components/sources/dacs/btc-2 and https://bloomaudio.com/products/cayin-btc-2: S/PDIF coaxial digital output listed, no rates",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html: dynamic range SE 116 dB for Bluetooth and coax (BAL 115 dB); line-in (analogue bypass) 121 dB not used",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://taingheviet.com/cayin-btc2-pr11913.html and https://www.hifiverse.io/components/sources/dacs/btc-2: THD+N 0.0025% SE for Bluetooth and coax at 1 Vrms, 1 kHz (BAL 0.0052% BT / 0.0045% coax) – measured at 1 Vrms, not near full scale",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.hifiverse.io/components/sources/dacs/btc-2",
+    "https://taingheviet.com/cayin-btc2-pr11913.html",
+    "https://www.stereoindex.com/hifi/cayin-btc-2-compact-bluetooth-dac-and-headphone-amplifier/",
+    "https://bloomaudio.com/products/cayin-btc-2",
+    "https://www.hifiverse.io/news/audio/cayin-btc-2-bluetooth-dac",
+    "https://en.cayin.cn/features/7/59/680.html"
+  ],
+  "notes": "Desktop Bluetooth 5.1 (QCC5125, LDAC/aptX HD/AAC/SBC, 96/24) DAC/headphone amp, ES9018K2M + OPA1652 + 2× RT6863, ALPS volume, USB-C power only (5 V/1 A, no USB audio); $139. In scope: wired inputs confirmed – coax S/PDIF (inputs.0, 192/24) and RCA analogue line in (inputs.1, bypasses DAC); no optical/USB audio input. Outputs: 4.4 mm BAL (outputs.0), 6.35 mm SE (outputs.1; Bloom/Taingheviet/hifiverse say 6.35 mm), RCA line out (outputs.2), coax digital out (outputs.3, rates unpublished). HP power 280 mW BAL / 190 mW SE at 0.5% THD+N into 32 Ω (load from hifiverse; Taingheviet prints '@320') – Vmax/Imax derived. HP Zout ≈1.0 Ω BAL (hifiverse only) / ≈0.5 Ω SE; line out 2.1 V/≈110 Ω (hifiverse only, verify). Line-in Zin unpublished; sensitivity 2.0 V SE / 1.3 V BAL output (1.3 stored). dac section: DR 116 dB, THD+N 0.0025% @1 Vrms (SE, BT/coax); line-in path 121 dB / 0.0013%; channel separation 68 dB. Bloom page has no full table; Cayin Specs tab not read. No bench measurement found."
+}

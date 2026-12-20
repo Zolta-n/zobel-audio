@@ -1,0 +1,123 @@
+{
+  "id": "cayin-mini-cd-mk2",
+  "name": "Mini-CD MK2",
+  "category": "source",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 90,
+      "thdPlusNPct": 0.007,
+      "chipset": "ESS ES9018K2M"
+    }
+  },
+  "field_meta": {
+    "outputs.0.maxOutputVrms": {
+      "source": "Cayin Mini-CD MK2 manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'Output level: 2.0V[±0.]5dB' (tolerance symbol garbled in PDF text), RCA stereo; https://apos.audio/products/cayin-mini-cd-mk2 'RCA, 2V'; https://www.stereoindex.com/hifi/cayin-mini-cd-mk2-compact-high-quality-cd-player/ 'output voltage 2.0 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.formats": {
+      "source": "Manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'S/Pdif: RCA coaxial, 0.5Vp-p@75Ω, output impedance 75Ω'; 'Disc support: 12cm CD disc' – CD-only player, so PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "Manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'I²S: HDMI-A interface' (proprietary 19-pin pinout); 'Disc support: 12cm CD disc' – PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "Manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'Dynamic range ≥90dB (20-20KHz, A-weighted)', S/N ≥90 dB; https://www.stereoindex.com/hifi/cayin-mini-cd-mk2-compact-high-quality-cd-player/ 'over 90 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "Manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'THD+N ≤0.007% (1kHz)'; https://apos.audio/products/cayin-mini-cd-mk2 and https://www.stereoindex.com/hifi/cayin-mini-cd-mk2-compact-high-quality-cd-player/ '0.007%' (labelled THD/distortion)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "Manual (https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf): 'ES9018K2M D/A converter chipset from ESS'; https://apos.audio/products/cayin-mini-cd-mk2, https://www.stereoindex.com/hifi/cayin-mini-cd-mk2-compact-high-quality-cd-player/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://moon-audio.com/cdn/shop/files/cayin-mini-cd-mk2-manual.pdf",
+    "https://apos.audio/products/cayin-mini-cd-mk2",
+    "https://www.stereoindex.com/hifi/cayin-mini-cd-mk2-compact-high-quality-cd-player/",
+    "https://en.homecinesolutions.fr/p/29093-cayin-mini-cd-mk2",
+    "https://stereo-magazine.com/article/cayin-presents-new-cd-player-mini-cd-mk2"
+  ],
+  "notes": "Compact slot-loading CD player (Sanyo pickup), ES9018K2M DAC, external 9 V supply, 240×58×213 mm, ~2 kg. Ports (manual): outputs.0 RCA analogue, outputs.1 RCA coax S/PDIF (0.5 Vp-p/75 Ω), outputs.2 I²S on HDMI-A. No optical, no USB/digital inputs, no headphone out. Rated (manual): output 2.0 V ±0.5 dB (± sign garbled in PDF), FR 20 Hz–20 kHz ±0.5 dB, THD+N ≤0.007% 1 kHz, S/N and dynamic range ≥90 dB A-wtd, crosstalk ≥77 dB. Not published: analogue output impedance; digital-out sample rate/bit depth – menu offers SRC upsampling Off/44K/88K/176K/352K but the manual does not say whether it applies to the coax/I²S outputs or which rate each output carries (16/44.1 when SRC off is implied by CD but not stated) → maxSampleRateKhz/maxBitDepth null. No bench measurement found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    }
+  ]
+}

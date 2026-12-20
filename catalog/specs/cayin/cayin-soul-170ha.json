@@ -1,0 +1,187 @@
+{
+  "id": "cayin-soul-170ha",
+  "name": "Soul 170HA",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 18
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 21.6,
+          "inputSensitivityVrms": 1.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputSensitivityVrms": {
+      "source": "Speaker-section spec copied from Cayin's table by https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha: 'Input sensitivity 1000 mV' (speaker output, rated 18 W UL) – one figure, input (RCA/XLR) not stated, applied to both line inputs (HA-300 MK3 precedent)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "Speaker-section spec copied from Cayin's table by https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha: 'Input sensitivity 1000 mV' (speaker output, rated 18 W UL) – one figure, input (RCA/XLR) not stated, applied to both line inputs (HA-300 MK3 precedent)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://bloomaudio.com/products/cayin-soul-170ha and https://www.stereoindex.com/amplifiers/cayin-soul-170ha-flagship-class-a-amplifier-launched/: speaker 18 W into 8 Ω (Ultralinear), 10 W into 8 Ω (Triode); https://www.sonovente.com/en-gb/cayin-soul-170ha-p123833.html '2 x 18 W into 8 ohms' UL; https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha 18 W UL / 10 W triode (load only stated for 10 W). UL figure stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha speaker section 'Output impedance: 4–8 Ω' (rated load range, Cayin wording) – lowest rated load 4 Ω",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: gain = 20·log10(sqrt(P×R)/Vin) = 20·log10(sqrt(18 W × 8 Ω)/1.0 V) = 20·log10(12.0/1.0) = 21.6 dB, from rated 18 W/8 Ω UL (https://bloomaudio.com/products/cayin-soul-170ha) and speaker input sensitivity 1000 mV (https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha); input (RCA/XLR) for the sensitivity not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "Speaker-section spec copied from Cayin's table by https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha: 'Input sensitivity 1000 mV' (speaker output, rated 18 W UL) – one figure, input (RCA/XLR) not stated, applied to both line inputs (HA-300 MK3 precedent)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://bloomaudio.com/products/cayin-soul-170ha",
+    "https://en.homecinesolutions.fr/p/29112-cayin-soul-170ha",
+    "https://www.stereoindex.com/amplifiers/cayin-soul-170ha-flagship-class-a-amplifier-launched/",
+    "https://www.sonovente.com/en-gb/cayin-soul-170ha-p123833.html",
+    "https://en.cayin.cn/features/7/59/664.html",
+    "https://bloomaudio.com/blogs/articles/put-a-little-soul-in-your-music-cayin-soul-ha-170-review"
+  ],
+  "notes": "KT170 single-ended Class-A headphone + speaker amp, separate PSU; tubes 2× Tung-Sol KT170, 2× JJ 6SN7, 2× JJ GZ34S; UL/Triode switch; $7,500. Ports: XLR (inputs.0) + RCA (inputs.1) line in; speaker terminals (outputs.0); HP out 4-pin XLR (outputs.1), single-ended jack (outputs.2 – 6.35 mm per HCS/Sonovente, '3.5 mm' in Cayin launch copy on Bloom/Stereoindex, likely typo; trs either way), 4.4 mm balanced (outputs.3). No pre-out listed. Rated HP power UL / Triode at L/M/H impedance setting: 4-pin XLR 15/17/18 W / 12/14/15 W, SE 11/13.5/17 W / 7/8.5/11 W, 4.4 mm 2.5/3.5/4 W / 2/2.4/3 W – NO test load stated (settings = load ranges 8–64 / 65–250 / 251–600 Ω per HCS), so HP maxVrms/maxCurrentMa/powerMw null; HP Zout and gain unpublished. HP: 10 Hz–32 kHz ±3 dB, THD+N 0.3%, S/N 109 dB(A). Speaker: 18 W UL / 10 W triode into 8 Ω, 4–8 Ω loads, THD 1% (1 kHz, 7 W UL), S/N 109 dB(A), sensitivity 1000 mV (stored on both line inputs, verify); speaker Zout/damping not published. Input impedance not published. Cayin Specs tab not read (en.cayin.cn parameter pages unreadable, see RUNLOG); values from retailer copies (Bloom, HCS, Sonovente) + Stereoindex launch article. No bench measurement found."
+}

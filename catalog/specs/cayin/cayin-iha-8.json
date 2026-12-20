@@ -1,0 +1,271 @@
+{
+  "id": "cayin-iha-8",
+  "name": "iHA-8",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.4,
+          "maxVrms": 17.32,
+          "maxCurrentMa": 661.4,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 7000
+            },
+            {
+              "ohm": 32,
+              "mw": 5400
+            },
+            {
+              "ohm": 64,
+              "mw": 3600
+            },
+            {
+              "ohm": 128,
+              "mw": 2100
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.4,
+          "maxVrms": 17.32,
+          "maxCurrentMa": 661.4,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 7000
+            },
+            {
+              "ohm": 32,
+              "mw": 5400
+            },
+            {
+              "ohm": 64,
+              "mw": 3600
+            },
+            {
+              "ohm": 128,
+              "mw": 2100
+            },
+            {
+              "ohm": 300,
+              "mw": 1000
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 0.2,
+          "maxVrms": 8.66,
+          "maxCurrentMa": 403.1,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 2600
+            },
+            {
+              "ohm": 32,
+              "mw": 1800
+            },
+            {
+              "ohm": 64,
+              "mw": 1000
+            },
+            {
+              "ohm": 128,
+              "mw": 560
+            },
+            {
+              "ohm": 300,
+              "mw": 250
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.outputImpedanceOhm": {
+      "source": "Cayin spec via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver: 'Output impedance 0.4 Ω balanced, 0.2 Ω single-ended'; https://headphonezone.in/products/cayin-iha-8 same figures – balanced figure applied to 4-pin XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxVrms": {
+      "source": "derived: Vmax = max sqrt(P×R) over the rated Standard-mode table = sqrt(1.0 W × 300 Ω) = 17.32 V – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4-pin XLR",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.maxCurrentMa": {
+      "source": "derived: Imax = max sqrt(P/R) = sqrt(7.0 W / 16 Ω) = 661.4 mA – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4-pin XLR",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerMw": {
+      "source": "Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4-pin XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "Cayin spec via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver: 'Output impedance 0.4 Ω balanced, 0.2 Ω single-ended'; https://headphonezone.in/products/cayin-iha-8 same figures – balanced figure applied to 4.4 mm (mirrored with XLR per Headfonics; Cayin gives one balanced table)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: Vmax = max sqrt(P×R) over the rated Standard-mode table = sqrt(1.0 W × 300 Ω) = 17.32 V – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4.4 mm (mirrored with XLR per Headfonics; Cayin gives one balanced table)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: Imax = max sqrt(P/R) = sqrt(7.0 W / 16 Ω) = 661.4 mA – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4.4 mm (mirrored with XLR per Headfonics; Cayin gives one balanced table)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier (labelled balanced) and https://headphonezone.in/products/cayin-iha-8: balanced 7000/5400/3600/2100/1000 mW per ch into 16/32/64/128/300 Ω (Hyper 9500/7700/5000/3000/1400 mW); https://headfonics.com/?p=76252 'up to 7W balanced' 16 Ω, '1W' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ balanced 7000 mW/16 Ω; 4.4 mm (mirrored with XLR per Headfonics; Cayin gives one balanced table)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "Cayin spec via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver: 'Output impedance 0.4 Ω balanced, 0.2 Ω single-ended'; https://headphonezone.in/products/cayin-iha-8 same figures – single-ended figure (6.35 mm)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: Vmax = max sqrt(P×R) over the rated Standard-mode SE table = sqrt(0.25 W × 300 Ω) = 8.66 V – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver (labelled single-ended/unbalanced): 2600/1800/1000/560/250 mW per ch into 16/32/64/128/300 Ω (Hyper 3600/2500/1450–1460/800/360 mW); https://headfonics.com/?p=76252 '2.6W SE' 16 Ω, '250mW SE' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ 6.3 mm 2600 mW/16 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: Imax = max sqrt(P/R) = sqrt(2.6 W / 16 Ω) = 403.1 mA – Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver (labelled single-ended/unbalanced): 2600/1800/1000/560/250 mW per ch into 16/32/64/128/300 Ω (Hyper 3600/2500/1450–1460/800/360 mW); https://headfonics.com/?p=76252 '2.6W SE' 16 Ω, '250mW SE' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ 6.3 mm 2600 mW/16 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "Cayin power table (Standard mode) via https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier and https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver (labelled single-ended/unbalanced): 2600/1800/1000/560/250 mW per ch into 16/32/64/128/300 Ω (Hyper 3600/2500/1450–1460/800/360 mW); https://headfonics.com/?p=76252 '2.6W SE' 16 Ω, '250mW SE' 300 Ω; https://www.kopfhoerer.de/test/cayin-iha-8/ 6.3 mm 2600 mW/16 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://www.minidisc.com.au/cayin-iha-8-balanced-class-a-headphone-amplifier",
+    "https://headphonezone.in/products/cayin-iha-8",
+    "https://en.homecinesolutions.fr/p/29120-cayin-iha-8-silver",
+    "https://headfonics.com/?p=76252",
+    "https://www.kopfhoerer.de/test/cayin-iha-8/",
+    "https://bloomaudio.com/products/cayin-iha-8?country=US",
+    "https://en.cayin.cn/features/7/59/622.html"
+  ],
+  "notes": "Solid-state fully balanced 4-ch discrete MOSFET pure Class A headamp, Hyper mode (higher bias/power), 2× MUSES72320 volume, Line/Pre (power-amp) input switch; $999. Ports: 2× XLR (inputs.0–1) + 2× RCA (inputs.2–3) in; HP out 4-pin XLR (outputs.0), 4.4 mm balanced (outputs.1, cannot be used together with XLR per kopfhoerer.de), 6.35 mm SE (outputs.2). No pre-out. Stored Standard-mode power tables (Cayin via Minidisc/HCS/Headphone Zone; Headphone Zone mislabels the SE table as 'XLR inputs'); Hyper mode BAL 9500/7700/5000/3000/1400 mW, SE 3600/2500/1450 (HZ 1460)/800/360 mW at 16/32/64/128/300 Ω not stored (owner: multi-mode convention). Vmax/Imax derived from the tables (17.32 V/661 mA BAL, 8.66 V/403 mA SE). Zout 0.4 Ω BAL / 0.2 Ω SE (rated); 4.4 mm assumed same as XLR. Gain: only 'High = +12 dB' over Low published – absolute gain unpublished; input impedance and sensitivity unpublished (line_in fields null). Rated: 10 Hz–80 kHz ±0.5 dB, THD+N 0.0018% BAL / 0.0038% SE (530 mW), SNR 127/124 dB(A), DR 128/125 dB, crosstalk 103/68 dB. kopfhoerer.de test lists 131 dB S/N and 0.0014% THD (spec box, not measured). No bench measurement found."
+}
