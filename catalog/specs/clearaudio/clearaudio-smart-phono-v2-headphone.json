@@ -1,0 +1,151 @@
+{
+  "id": "clearaudio-smart-phono-v2-headphone",
+  "name": "smart phono V2 headphone",
+  "category": "preamp",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 150,
+          "gainDb": 34
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 50,
+          "inputCapacitancePf": 150,
+          "gainDb": 54
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 10
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1052: shared 'smart phono V2 & smart phono headphone V2' table, unbalanced RCA input, MM or MC operation; https://www.manualslib.de/manual/1223157/Clearaudio-Smart-Phono-V2.html?page=9/https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 (manual): MM/MC selected by jumpers/switches on the underside, one per channel – modelled as MM and MC ports on one socket",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1052: '47 kΩ' with 150/250/400 pF (MM operation); https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 same; https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2: '47 kOhm / 150 pF, 250 pF, 400 pF (MM operation)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1052: MM capacitance selectable '150, 250 or 400 pF'; https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 and https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 same options. Lowest setting stored (house convention; factory setting not stated)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1052: 'Gain at 1 kHz: 34 dB (MM)'; https://www.clearaudio.de/en/products/electronics-smart_phono_v2.php and https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 same. https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 lists '34 - 48 dB (MM operation)' (with built-in volume control) – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1052: same RCA input in MC operation (jumper-selected, https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1052: MC input impedance selectable '50 Ω, 100 Ω, 500 Ω, 1 kΩ, 5 kΩ' (each with 150/250/400 pF); https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 and https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 same; https://upscaleaudio.com/products/clearaudio-smart-phono-v2-mm-mc-phonostage-with-headphone-amp: '50, 100, 500, 1k, 5k Ohms (MC)'. Lowest setting stored (house convention; no recommended value published; manual https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=3 pictures 'Basic Adjustment' and 'Adjustment 500 Ohm')",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1052: MC capacitance selectable '150, 250 or 400 pF'; https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 and https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 same. Lowest setting stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1052: 'Gain at 1 kHz: 54 dB (MC)'; https://www.clearaudio.de/en/products/electronics-smart_phono_v2.php and https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8 same. https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 lists '54 - 68 dB (MC operation)', https://upscaleaudio.com/products/clearaudio-smart-phono-v2-mm-mc-phonostage-with-headphone-amp '65 dB' MC – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1052: 'Output impedance: 75 Ω'; https://www.clearaudio.de/en/products/electronics-smart_phono_v2.php and https://www.manualslib.de/manual/1223157/Clearaudio-Smart-Phono-V2.html?page=9 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1052: max output voltage '10 V RMS (1 kHz)'; https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8, https://www.clearaudio.de/en/products/electronics-smart_phono_v2.php and https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 '10 V eff. (1 kHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "headphone output electrical data (output impedance, max voltage/current, power, load range) not published: https://www.clearaudio.de/en/?p=1052 lists only 'optional headphone output (jack: 3.5 mm)'; https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2 ('a powerful headphone output') and https://upscaleaudio.com/products/clearaudio-smart-phono-v2-mm-mc-phonostage-with-headphone-amp give no figures",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=1052",
+    "https://www.clearaudio.de/en/products/electronics-smart_phono_v2.php",
+    "https://www.manualslib.de/manual/1223157/Clearaudio-Smart-Phono-V2.html?page=9",
+    "https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=8",
+    "https://www.manualslib.de/manual/39594/Clearaudio-Smart-Phono-V2.html?page=3",
+    "https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-smart-phono-headphone-v2",
+    "https://upscaleaudio.com/products/clearaudio-smart-phono-v2-mm-mc-phonostage-with-headphone-amp"
+  ],
+  "notes": "Headphone version of the smart phono V2: identical data table plus a 3.5 mm headphone jack (outputs.1, unbalanced TRS) driven via the built-in volume control. Compact MM/MC phono stage, unbalanced RCA in/out only, external ±18 V DC / 300 mA PSU, 2.7 W. One RCA input pair, MM/MC chosen per channel on the underside (inputs.0 MM / inputs.1 MC on the same socket); jumper-selectable subsonic filter; built-in volume control. Rated (Clearaudio shared smart phono V2 / headphone V2 table, manual): gain 34 dB MM / 54 dB MC at 1 kHz; MM 47 kΩ, MC 50/100/500/1k/5k Ω, capacitance 150/250/400 pF both modes (lowest settings stored, verify); line out 75 Ω, max 10 Vrms; S/N 85 dB(A) MM / 72 dB(A) MC; THD <0.004% (MC); RIAA ±0.3 dB 10 Hz–100 kHz; channel separation >90 dB; MC overload margin 18 dB at max gain. CONFLICT: Auditorium lists gain '34–48 dB' MM / '54–68 dB' MC (with volume control), Upscale Audio '65 dB' MC – Clearaudio base 34/54 stored, verify. No bench measurements found. Headphone output: NO electrical data published (Clearaudio page/manual, Auditorium, Upscale) – headphone_out fields null; owner decision whether usable for headphone matching."
+}

@@ -1,0 +1,207 @@
+{
+  "id": "clearaudio-balance-v2",
+  "name": "Balance V2",
+  "category": "preamp",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 640,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 530,
+          "inputCapacitancePf": 270,
+          "gainDb": 66
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 640,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 530,
+          "inputCapacitancePf": 270,
+          "gainDb": 66
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": 12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf (Clearaudio manual): one balanced XLR and one unbalanced RCA phono input, selected by underside 'Input selector' switches; MM/MC by underside 'Gain' switches – modelled as MM on the RCA socket; https://www.clearaudio.de/en/?p=1056: inputs 'unbalanced (RCA)' and 'balanced (XLR)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1056: input impedance '47 kΩ / 270 pF (MM)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf: 'MM: 47 kOhm / 270 pF'; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf (AUDIO 03/2019 lab): 'Die Eingangskapazität für MM liegt mit 640 pF etwas hoch' – measured value stored (connector not stated, applied to RCA and XLR). Rated 270 pF (https://www.clearaudio.de/en/?p=1056; https://www.clearaudio.de/en/products/electronics-balance_v2.php; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1056: 'Gain at 1 kHz: +46 dB (MM)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf: '+46 dB (MM)'; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf (Clearaudio manual): one balanced XLR and one unbalanced RCA phono input, selected by underside 'Input selector' switches; MM/MC by underside 'Gain' switches – modelled as MC on the RCA socket; https://www.clearaudio.de/en/?p=1056: inputs 'unbalanced (RCA)' and 'balanced (XLR)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf (AUDIO 03/2019 lab): 'die Impedanz von 530 Ohm bei MC' – measured stored (connector not stated). Rated '500 Ω / 270 pF (MC)' (https://www.clearaudio.de/en/?p=1056; https://www.clearaudio.de/en/products/electronics-balance_v2.php; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1056: '500 Ω / 270 pF (MC)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1056: 'Gain at 1 kHz: +66 dB (MC)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same. AUDIO 03/2019 (https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf) text says it lifts MC 'um 60 dB' (prose, not a tabulated measurement) – rated kept, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf (Clearaudio manual): one balanced XLR and one unbalanced RCA phono input, selected by underside 'Input selector' switches; MM/MC by underside 'Gain' switches – modelled as MM on the XLR socket; https://www.clearaudio.de/en/?p=1056: inputs 'unbalanced (RCA)' and 'balanced (XLR)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1056: input impedance '47 kΩ / 270 pF (MM)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf: 'MM: 47 kOhm / 270 pF'; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf (AUDIO 03/2019 lab): 'Die Eingangskapazität für MM liegt mit 640 pF etwas hoch' – measured value stored (connector not stated, applied to RCA and XLR). Rated 270 pF (https://www.clearaudio.de/en/?p=1056; https://www.clearaudio.de/en/products/electronics-balance_v2.php; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.2.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1056: 'Gain at 1 kHz: +46 dB (MM)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf: '+46 dB (MM)'; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf (Clearaudio manual): one balanced XLR and one unbalanced RCA phono input, selected by underside 'Input selector' switches; MM/MC by underside 'Gain' switches – modelled as MC on the XLR socket; https://www.clearaudio.de/en/?p=1056: inputs 'unbalanced (RCA)' and 'balanced (XLR)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf (AUDIO 03/2019 lab): 'die Impedanz von 530 Ohm bei MC' – measured stored (connector not stated). Rated '500 Ω / 270 pF (MC)' (https://www.clearaudio.de/en/?p=1056; https://www.clearaudio.de/en/products/electronics-balance_v2.php; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1056: '500 Ω / 270 pF (MC)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1056: 'Gain at 1 kHz: +66 dB (MC)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same; https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps same. AUDIO 03/2019 (https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf) text says it lifts MC 'um 60 dB' (prose, not a tabulated measurement) – rated kept, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1056: output impedance '75 Ω (unbalanced RCA)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same (manual https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf gives none)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1056: max output voltage '> 12 V (@ 1 kHz)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same – lower bound 12 V stored. AUDIO 03/2019 (https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf) mentions '10 Volt Ausgangsspannung'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1056: output impedance '150 Ω (balanced XLR)'; https://www.clearaudio.de/en/products/electronics-balance_v2.php same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1056: '> 12 V (@ 1 kHz)' (not split per output); https://www.clearaudio.de/en/products/electronics-balance_v2.php same; https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf same – lower bound stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=1056",
+    "https://www.clearaudio.de/en/products/electronics-balance_v2.php",
+    "https://audioadvisor.com/content/pdf/Clearaudio_Balance_V2_User_Manual.pdf",
+    "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_v2_audio-2019-03.pdf",
+    "https://www.stereonet.com/uk/news/clearaudio-balance-v2-and-basic-v2-phono-pre-amps"
+  ],
+  "notes": "Fully balanced MM/MC phono stage, external +21 V DC PSU (±18 V internal), max 6.6 W. One XLR and one RCA phono input (only one used at a time, underside selector switches); MM/MC via underside gain switches; RCA and XLR outputs active simultaneously; front 6.3 mm headphone jack (mutes rear outputs; no headphone specs published → no headphone port). Rated (Clearaudio page/manual): gain 46 dB MM / 66 dB MC at 1 kHz; MM 47 kΩ/270 pF; MC 500 Ω/270 pF (fixed, no loading options); Zout 75 Ω RCA / 150 Ω XLR; max out >12 V; S/N −78 dB MM / −79 dB MC; THD <0.001%; RIAA ±0.1 dB; channel sep. >92 dB; 20 Hz subsonic switchable. MEASURED (AUDIO 03/2019 lab, Clearaudio-hosted PDF): MM input capacitance 640 pF ('etwas hoch', vs rated 270 pF) and MC input impedance 530 Ω (vs rated 500 Ω) stored per runbook; S/N 84 dB MM / 71 dB MC; reviewer text '60 dB' MC gain vs rated 66 dB (rated kept). Connector used for the measurement not stated – verify. No Stereophile/HFN lab report found."
+}

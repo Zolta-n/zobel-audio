@@ -1,0 +1,354 @@
+{
+  "id": "clearaudio-balance-reference-phono",
+  "name": "Balance Reference Phono",
+  "category": "preamp",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 50000,
+          "inputCapacitancePf": 50,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 500,
+          "inputCapacitancePf": 50,
+          "gainDb": 66
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 50000,
+          "inputCapacitancePf": 50,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 500,
+          "inputCapacitancePf": 50,
+          "gainDb": 66
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 50000,
+          "inputCapacitancePf": 50,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 500,
+          "inputCapacitancePf": 50,
+          "gainDb": 66
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 50000,
+          "inputCapacitancePf": 50,
+          "gainDb": 46
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 500,
+          "inputCapacitancePf": 50,
+          "gainDb": 66
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 12
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 150,
+          "maxOutputVrms": 12
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf (Clearaudio manual): two independent phono inputs A and B, each with XLR and RCA socket (underside selector balanced/unbalanced), MM/MC by underside 'gain' switch – modelled as input A RCA MM; https://www.clearaudio.de/en/?p=1059: 'Two separate phono inputs', RCA or XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: input impedance '50 kΩ / 50 pF (MM operation and MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf (fairaudio 02/2023): 'Impedanzwerten von 50 Ohm bis 50 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: base '50 kΩ / 50 pF', switchable '+150 pF, +270 pF, +400 pF (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same (setup section gives basic capacitance as 47 pF) – base 50 pF stored; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf: 'Kapazitäten von 50 bis 400 pF'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 46 dB (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf: input A RCA in MC mode (underside gain switch); https://www.clearaudio.de/en/?p=1059",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: MC load selectable '10 kΩ, 5kΩ, 1000 Ω, 500 Ω, 100 Ω, 50 Ω (MC operation)' (DIP switches, values in parallel, base 50 kΩ); https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same, no default/recommended value – 500 Ω stored as a representative setting (manual's only example; matches Balance V2 fixed MC load), verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: '50 kΩ / 50 pF (MM operation and MC operation)' – base capacitance stored; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 66 dB (MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf (Clearaudio manual): two independent phono inputs A and B, each with XLR and RCA socket (underside selector balanced/unbalanced), MM/MC by underside 'gain' switch – modelled as input A XLR MM; https://www.clearaudio.de/en/?p=1059: 'Two separate phono inputs', RCA or XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: input impedance '50 kΩ / 50 pF (MM operation and MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf (fairaudio 02/2023): 'Impedanzwerten von 50 Ohm bis 50 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: base '50 kΩ / 50 pF', switchable '+150 pF, +270 pF, +400 pF (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same (setup section gives basic capacitance as 47 pF) – base 50 pF stored; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf: 'Kapazitäten von 50 bis 400 pF'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 46 dB (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf: input A XLR in MC mode (underside gain switch); https://www.clearaudio.de/en/?p=1059",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: MC load selectable '10 kΩ, 5kΩ, 1000 Ω, 500 Ω, 100 Ω, 50 Ω (MC operation)' (DIP switches, values in parallel, base 50 kΩ); https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same, no default/recommended value – 500 Ω stored as a representative setting (manual's only example; matches Balance V2 fixed MC load), verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: '50 kΩ / 50 pF (MM operation and MC operation)' – base capacitance stored; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 66 dB (MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf (Clearaudio manual): two independent phono inputs A and B, each with XLR and RCA socket (underside selector balanced/unbalanced), MM/MC by underside 'gain' switch – modelled as input B RCA MM; https://www.clearaudio.de/en/?p=1059: 'Two separate phono inputs', RCA or XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: input impedance '50 kΩ / 50 pF (MM operation and MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf (fairaudio 02/2023): 'Impedanzwerten von 50 Ohm bis 50 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: base '50 kΩ / 50 pF', switchable '+150 pF, +270 pF, +400 pF (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same (setup section gives basic capacitance as 47 pF) – base 50 pF stored; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf: 'Kapazitäten von 50 bis 400 pF'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 46 dB (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf: input B RCA in MC mode (underside gain switch); https://www.clearaudio.de/en/?p=1059",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: MC load selectable '10 kΩ, 5kΩ, 1000 Ω, 500 Ω, 100 Ω, 50 Ω (MC operation)' (DIP switches, values in parallel, base 50 kΩ); https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same, no default/recommended value – 500 Ω stored as a representative setting (manual's only example; matches Balance V2 fixed MC load), verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: '50 kΩ / 50 pF (MM operation and MC operation)' – base capacitance stored; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 66 dB (MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf (Clearaudio manual): two independent phono inputs A and B, each with XLR and RCA socket (underside selector balanced/unbalanced), MM/MC by underside 'gain' switch – modelled as input B XLR MM; https://www.clearaudio.de/en/?p=1059: 'Two separate phono inputs', RCA or XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: input impedance '50 kΩ / 50 pF (MM operation and MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf (fairaudio 02/2023): 'Impedanzwerten von 50 Ohm bis 50 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: base '50 kΩ / 50 pF', switchable '+150 pF, +270 pF, +400 pF (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same (setup section gives basic capacitance as 47 pF) – base 50 pF stored; https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf: 'Kapazitäten von 50 bis 400 pF'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.6.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 46 dB (MM operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.cartridgeType": {
+      "source": "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf: input B XLR in MC mode (underside gain switch); https://www.clearaudio.de/en/?p=1059",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: MC load selectable '10 kΩ, 5kΩ, 1000 Ω, 500 Ω, 100 Ω, 50 Ω (MC operation)' (DIP switches, values in parallel, base 50 kΩ); https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same, no default/recommended value – 500 Ω stored as a representative setting (manual's only example; matches Balance V2 fixed MC load), verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.7.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1059: '50 kΩ / 50 pF (MM operation and MC operation)' – base capacitance stored; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1059: 'Gain at 1 kHz: + 66 dB (MC operation)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: output impedance '75 Ω (unbalanced RCA)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1059: max output voltage '> 12 V' – lower bound stored; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1059: output impedance '150 Ω (balanced XLR)'; https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1059: '> 12 V' (not split per output); https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=1059",
+    "https://cdn.shopify.com/s/files/1/0875/3864/files/CA_Balance_Reference_Phono_E_D.pdf",
+    "https://www.clearaudio.de/_assets/_pdf/reviews/electronics/balance_referene%20_phono_fairaudio-2023-02.pdf",
+    "https://6moons.com/audioreview_articles/clearaudio-balance-reference/3"
+  ],
+  "notes": "Dual-mono, fully balanced MM/MC phono stage with separate dual-mono PSU (2× ±21 V DC external, 2× ±18 V internal), 12 W max. Two independent phono inputs A/B, each with XLR and RCA socket (underside balanced/unbalanced selector) and own MM/MC gain switch and loading DIP switches → 8 phono_in ports (A RCA MM/MC, A XLR MM/MC, B RCA MM/MC, B XLR MM/MC). RCA and XLR outputs active simultaneously; two 6.3 mm headphone jacks (no headphone specs published → no headphone port). Rated (Clearaudio page + manual): gain 46 dB MM / 66 dB MC; base load 50 kΩ / 50 pF (manual setup text: 47 pF); MM +150/+270/+400 pF; MC 10k/5k/1000/500/100/50 Ω, combinable in parallel – no recommended value, 500 Ω stored (verify); Zout 75 Ω RCA / 150 Ω XLR; max out >12 V; overload margin >+21 dB; S/N −89 dB MM (5 mV) / −79 dB MC (500 µV) IEC A; THD <0.001%; RIAA ±0.1 dB 20 Hz–100 kHz; sep. >95 dB; 20 Hz subsonic −18 dB/oct. No bench measurements found (fairaudio 02/2023 and 6moons reviews have no lab data)."
+}

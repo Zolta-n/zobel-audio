@@ -1,0 +1,147 @@
+{
+  "id": "clearaudio-nano-phono-v2-headphone",
+  "name": "nano phono V2 headphone",
+  "category": "preamp",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 34
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 402,
+          "inputCapacitancePf": null,
+          "gainDb": 54
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 10
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1047: shared 'nano phono V2 & nano phono headphone V2' data table, one unbalanced RCA input, 'MM operation' / 'MC operation'; https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html: 'MM / MC input switchable by jumper (at bottom)' – modelled as MM and MC ports on one socket",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1047: input impedance '47 kΩ / 220 pF / MM operation'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2: '47 kO/ 220 pF / MM operation'; https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual (manual technical data) 47 kΩ/220 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1047: '47 kΩ / 220 pF / MM operation'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2 same; https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html: '47 kOhm / 220 pF / MM mode'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Gain at 1 kHz: 34 dB (MM operation)'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2: '34 dB (MM operation)'. Older manual https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual and https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html give '34 dB to 48 dB (MM mode)' (built-in volume/gain control) – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1047: same RCA input in 'MC operation' (jumper-selected at bottom per https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual (Clearaudio manual, Nano Phono V2 / Nano Phono 'H' V2): 'Clearaudio now includes the following resistor pairs: 51, 200, 402 and 1000 Ω'; 'The 402 Ω resistors are recommended for Clearaudio MC cartridges'; no resistor fitted = 47 kΩ. Spec sheet says only 'Individual / MC operation' (https://www.clearaudio.de/en/?p=1047, https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2). Recommended 402 Ω stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Gain at 1 kHz: 54 dB (MC operation)'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2: '54 dB (MC operation)'. Older manual https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual and https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html give '54 to 68 dB (MC mode)' – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Output impedance: 75 Ω'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2: 'Output resistance: 75 O'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1047: max output voltage '10 V RMS (1 kHz)', adjustable 0–10; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2: '10V rms (1kHz)'; https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html: '10 V eff. (1 kHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "headphone output electrical data (output impedance, max voltage/current, power, load range) not published: https://www.clearaudio.de/en/?p=1047 lists only 'optional headphone output (jack: 3.5 mm)'; https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2 and https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html give no figures",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=1047",
+    "https://www.auditorium.de/en/headphones/headphone-amplifiers/clearaudio-nano-phono-headphone-v2",
+    "https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual",
+    "https://www.hifigear.co.uk/eu/clearaudio-nanophonov2hp.html",
+    "https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php"
+  ],
+  "notes": "Headphone version ('H') of the nano phono V2: same circuit and data table as the nano phono V2 plus a 3.5 mm headphone jack (outputs.1, modelled as unbalanced TRS) driven via the built-in volume control. One RCA input pair, MM/MC chosen by underside jumpers (inputs.0 MM / inputs.1 MC on the same socket); jumper-selectable subsonic filter; external ±18 V DC / 300 mA PSU, max 2.3 W. Rated (Clearaudio shared V2/headphone V2 table, Auditorium): gain 34 dB MM / 54 dB MC at 1 kHz; MM 47 kΩ / 220 pF; MC loading by supplied resistor pairs 51/200/402/1000 Ω (402 Ω recommended for Clearaudio MC, stored; 47 kΩ with none fitted); line out RCA 75 Ω, max 10 Vrms, level adjustable 0–10. CONFLICT: older manual copy and hifigear list '34 to 48 dB' MM / '54 to 68 dB' MC (with the gain control) – base stored, verify. Headphone output: NO electrical data published anywhere found (Clearaudio page, manual, Auditorium, hifigear) – headphone_out fields null; owner decision whether the record is usable for headphone matching. MC input capacitance not published. No bench measurements found."
+}

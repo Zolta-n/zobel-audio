@@ -1,0 +1,54 @@
+{
+  "id": "graham-audio-ls6",
+  "name": "LS6",
+  "category": "speaker",
+  "manufacturer": "Graham Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 7,
+          "sensitivityDb_2_83V_1m": 82,
+          "powerHandlingW": 150
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.stoneaudio.co.uk/products/graham-audio-ls6-loudspeaker: 'Nominal impedance 8Ω'; https://touchstone.michaelosborn.opalstacked.com/products/graham-audio/chartwell-ls6/: '8Ω'; https://audio.com.pl/files/dmy/2697-GrahamAudioChartwell-LS6.pdf (Audio, PL): impedancja znamionowa 8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://audio.com.pl/files/dmy/2697-GrahamAudioChartwell-LS6.pdf (Audio magazine, Poland, lab test): 'Minimum na charakterystyce impedancji LS6, pojawiające się w okolicach 200 Hz, ma wartość 7 Ω' (minimum 7 Ω at ~200 Hz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://audio.com.pl/files/dmy/2697-GrahamAudioChartwell-LS6.pdf (Audio magazine, Poland, lab test): measured czułość (2,83 V/1 m) 82 dB – 'w naszym pomiarze wynosi ona 82 dB'; rated '87dB SPL (2.83V, 1m)' (https://www.stoneaudio.co.uk/products/graham-audio-ls6-loudspeaker, https://touchstone.michaelosborn.opalstacked.com/products/graham-audio/chartwell-ls6/) – 5 dB gap, single measurement",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Graham publishes no power handling; top of recommended amplifier power '50 to 150 watts unclipped programme' (https://www.stoneaudio.co.uk/products/graham-audio-ls6-loudspeaker; https://touchstone.michaelosborn.opalstacked.com/products/graham-audio/chartwell-ls6/)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stoneaudio.co.uk/products/graham-audio-ls6-loudspeaker",
+    "https://touchstone.michaelosborn.opalstacked.com/products/graham-audio/chartwell-ls6/",
+    "https://audio.com.pl/files/dmy/2697-GrahamAudioChartwell-LS6.pdf",
+    "https://www.soundonsound.com/reviews/graham-audio-chartwell-ls6"
+  ],
+  "notes": "Graham Audio (Chartwell-badged) LS6, 2-way bass reflex standmount. Rated: 8 Ω, 87 dB SPL (2.83 V, 1 m), 50–150 W unclipped programme, FR 45 Hz–20 kHz ±2 dB, max output >100 dB/pair @ 2 m. Audio (PL) lab test measured only 82 dB/2.83 V/1 m (stored, measured-over-rated rule) and min impedance 7 Ω at ~200 Hz – the 5 dB shortfall vs rated 87 dB is large and from one source, so sensitivity is marked verify (owner decision: keep 82 measured or use 87 rated). Sound On Sound (Nov 2017) measured only LF cutoff with port blocked (-3 dB ~70 Hz). No Stereophile measurements for the LS6 found."
+}
