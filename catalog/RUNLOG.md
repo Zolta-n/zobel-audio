@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-21 00:38 (Asia/Shanghai; 16:38 UTC Dec 20) – batch 103, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 17 (cayin-jazz-90, jazz-100, soul-170i, pearl-30i, cs-55a, cs-100a, cs-150a, cs-300a, cs-805a, cs-845a, mt-12n, mt-50-plus, mt-35-mk3, soul-170p, cs-845m + new rows cs-55a-el34, m-845d); needs_review: 0. No bench data for any model – all rated/derived. Cayin continues at cayin-soul-170c (167 todo rows left).
+- For the checker / owner: all 17 are tube amps rated without (or with ambiguous) load → power on all taps/verify (CS-300A on 16/8/4 Ω); DF unpublished everywhere → speaker Zout null. CS-845M (= 9084D MK2, 28 W, RCA) ≠ M-845D (60 W, XLR) – added M-845D row; audioexcellence CS-845M CA$11,500 page text matches M-845D, price probably belongs there. CS-55A EL34 row rests on HCS only (Sonovente gives KT88 figures) – drop if wrong. CS-150A PP confirmed (product_type updated). Jazz 100 46 W is the <9% THD figure (35 W <3% in notes). Pearl 30i Zin 20 kΩ unusually low (verify); Soul 170i sens Audio Tailor only; CS-845A HP jack absent from Cayin 2022 PDF; Pre-In Zin null on CS series; sub-outs as null line_out.
+- Checked: 15 of batch 102 (all but cayin-jazz-80-el34, next run): 15 checked, 0 needs_review, no wrong values. Soul 170HA Zin 15 kΩ added (minidisc, verify); verify→filled: RU7 power (Phileweb), iDAC-6 MK2 DR 121 dB, iDAP-8 AES rate. moon-audio iHA-6 page carries wrong product specs.
+- Owner decisions still open: as batch 102 (tube amps without rated load, headphone-jack line-out/PRE modes, multi-mode power incl. RU9 DC vs battery, electrostatic outputs, XLR inputs internally single-ended, Cayin HP power without test load, thin records vs needs_review) + iHA-6 120 Ω jack shares derived V/mA with the 10 Ω jack (new); ID6 HDMI ARC/USB out have no connector type (new).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: en.cayin.cn features pages not returned by search (provenance), stereo-magazine.com Soul 170i test (redirect), manualshive.com (bot check); en.cayin.cn parameter pages read when search-returned (MT-12N, Soul 170P, CS-805A).
+- Validator: 0 errors, 415 warnings (1500 files; no new warnings).
+
 ## 2026-12-20 20:38 (Asia/Shanghai; 12:38 UTC) – batch 102, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 16 (cayin-soul-170ha, iha-6, iha-8, id6, btc-2, c9ii, ru3, ru7, ru9, idac-8, idac-6-mk2, idap-8, mini-cd-mk2, jazz-70, jazz-80 + new variant row jazz-80-el34); needs_review: 0. Measured: GoldenSound iHA-6 (Zout only); everything else rated/derived – no bench data found for any other model. Cayin continues at cayin-jazz-90 (182 todo rows left).
