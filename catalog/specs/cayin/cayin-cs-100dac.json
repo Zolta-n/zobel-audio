@@ -117,6 +117,26 @@
           "outputImpedanceOhm": null,
           "maxOutputVrms": 4.6
         }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 8.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 17
+        }
       }
     ],
     "dac": {
@@ -277,21 +297,21 @@
       "corroborated": true
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Line out, solid state: RCA 2.3 Vrms; vacuum tube RCA 2.2 Vrms); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Single-ended Line Out (RCA): 2.3 V (transistor) / 2.2 V (tube)'); https://www.noteworthyaudio.com/products/cayin-cs-100-dac and https://audioessence.ch/en/collections/all/products/cayin-cs-100dac-flaggschiff-rohren-dac ('2.3V+2.3V (transistor or tube)') – solid-state Line (fixed) level stored",
+      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Line out, solid state: RCA 2.3 Vrms; vacuum tube RCA 2.2 Vrms); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Single-ended Line Out (RCA): 2.3 V (transistor) / 2.2 V (tube)'); https://www.noteworthyaudio.com/products/cayin-cs-100-dac and https://audioessence.ch/en/collections/all/products/cayin-cs-100dac-flaggschiff-rohren-dac ('2.3V+2.3V (transistor or tube)') – solid-state Line (fixed) level stored; rear panel items 1/2 of the manual = dedicated Line Out (RCA/XLR) connectors",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "outputs.1.maxOutputVrms": {
-      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Line out, solid state: XLR 4.6 Vrms; vacuum tube XLR 4.2 Vrms); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Balanced Line Out (XLR): 4.6 V (transistor) / 4.2 V (tube)'); https://www.noteworthyaudio.com/products/cayin-cs-100-dac ('4.6V + 4.6V (transistor or tube)') – solid-state Line (fixed) level stored",
+      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Line out, solid state: XLR 4.6 Vrms; vacuum tube XLR 4.2 Vrms); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Balanced Line Out (XLR): 4.6 V (transistor) / 4.2 V (tube)'); https://www.noteworthyaudio.com/products/cayin-cs-100-dac ('4.6V + 4.6V (transistor or tube)') – solid-state Line (fixed) level stored; rear panel items 1/2 of the manual = dedicated Line Out (RCA/XLR) connectors",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
     },
     "dac.dynamicRangeDb": {
-      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (S/N, line out, 20 Hz–20 kHz A-wtd: solid state RCA ≥115 dB, XLR ≥119 dB; tube RCA ≥99 dB, XLR ≥119 dB) – XLR solid-state S/N stored (DacSection accepts dynamic range / SNR; Cayin publishes no dynamic-range figure)",
+      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (S/N, line out, 20 Hz–20 kHz A-wtd: solid state RCA ≥115 dB, XLR ≥119 dB; tube RCA ≥99 dB, XLR ≥119 dB) – XLR solid-state S/N stored (DacSection accepts dynamic range / SNR; Cayin publishes no dynamic-range figure); check 2026-12-21: manual re-read, S/N XLR ≥119 dB confirmed (no dynamic-range figure published); DacSection.dynamicRangeDb is defined as 'Dynamic range / SNR' in src/types.ts, so the S/N is a valid value → filled (single source)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "dac.thdPlusNPct": {
       "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (THD+N, 20 Hz–20 kHz A-wtd, Fs=192 kHz: solid state ≤0.0008%, vacuum tube ≤1.8%) – solid-state value; single source",
@@ -300,6 +320,18 @@
     },
     "dac.chipset": {
       "source": "https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('ES9038Pro (x2)'); https://manuals.online/cayin/media-converter/cs-100dac/user-manual/15yef (two ES9038PRO, each in mono mode); https://www.noteworthyaudio.com/products/cayin-cs-100-dac ('ESS9038Pro (x2)')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxOutputVrms": {
+      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Cayin CS-100DAC manual: rear panel item 3 'Single-ended connector for Pre Out (RCA)'; spec Pre Out solid state RCA '8.8V RMS (Max.)', vacuum tube RCA '8V RMS (Max.)'); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Single-ended Pre Out (RCA): max. 8.8 V (transistor) / max. 8 V (tube)'); separate Pre Out jacks also per https://www.easylounge.com/dac-convertisseur/cayin-cs-100dac-silver-69318 ('Sortie Pré-out RCA') – solid-state max stored; https://audioessence.ch/en/collections/all/products/cayin-cs-100dac-flaggschiff-rohren-dac says 7.0 V 'transistor or tube' (conflict, not used)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "https://en.cayin.cn/uploads/news/20220215/52521e410d5dcff640291c61f6306251.pdf (Cayin CS-100DAC manual: rear panel item 4 'Balanced connector for Pre Out (XLR)'; spec Pre Out solid state XLR '17V RMS (Max.)', vacuum tube XLR '11.5V RMS (Max.)'); https://levelaudio.it/en/startseite/219-cayin-cs-100-dac.html ('Balanced Pre Out (XLR): max. 17 V (transistor) / max. 11.5 V (tube)'); separate Pre Out jacks also per https://www.easylounge.com/dac-convertisseur/cayin-cs-100dac-silver-69318 ('Sortie Pré-out XLR') – solid-state max stored; https://audioessence.ch/en/collections/all/products/cayin-cs-100dac-flaggschiff-rohren-dac says 14.0 V 'transistor or tube' (conflict, not used)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -315,6 +347,16 @@
       "portType": "outputs",
       "index": 1,
       "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
     }
   ],
   "sources": [
@@ -326,5 +368,5 @@
     "https://manuals.online/cayin/media-converter/cs-100dac/user-manual/15yef",
     "https://www.easylounge.com/dac-convertisseur/cayin-cs-100dac-silver-69318"
   ],
-  "notes": "Dual-timbre DAC/preamp: 2× ES9038PRO dual mono, switchable solid-state / vacuum-tube (4× 6922EH) output stage, Line (fixed) / Pre (variable) output mode; CA$5,599. Ports per Cayin manual (cayin.cn PDF) and son-video: USB-B async (inputs.0), coax RCA (1), coax BNC (2), Toslink (3), AES/EBU XLR (4), I²S/DSD on HDMI-A (5); outputs one RCA pair (outputs.0) and one XLR pair (outputs.1) – manual says both RCA and XLR support LINE OUT and PRE OUT modes (= same jacks, mode-switched); easylounge lists four outputs (RCA line, RCA pre, XLR pre, XLR) – checker confirm jack count. All values rated (Cayin manual, corroborated by son-video, levelaudio.it, Noteworthy, audioessence); no bench measurement found. OUTPUT IMPEDANCE NOT PUBLISHED anywhere (manual, 6 retailers) → null. Line outs store SOLID-STATE Line level (tube: RCA 2.2 V, XLR 4.2 V). Pre out max per manual/levelaudio: SS RCA 8.8 V / XLR 17 V, tube RCA 8 V / XLR 11.5 V; Noteworthy/audioessence/reverb instead say Pre RCA 7.0 V / XLR 14.0 V 'transistor or tube' (conflict, older text) – not stored. dac.dynamicRangeDb = XLR S/N 119 dB (no DR published; RCA SS 115 dB, tube RCA 99 dB) – verify. THD+N 0.0008% SS / 1.8% (!) tube. FR RCA 20 Hz–50 kHz, XLR 20 Hz–35 kHz ±0.5 dB @192 kHz. Easylounge text says DSD up to 11.2 MHz vs DSD512 elsewhere – manual DSD512 (USB/I²S) used. Jitter 0.075 ps quoted by son-video/easylounge for the oscillators – not stored (not a measured conversion-clock jitter)."
+  "notes": "Dual-timbre DAC/preamp: 2× ES9038PRO dual mono, switchable solid-state / vacuum-tube (4× 6922EH) output stage, Line (fixed) / Pre (variable) output mode; CA$5,599. Ports per Cayin manual (cayin.cn PDF) and son-video: USB-B async (inputs.0), coax RCA (1), coax BNC (2), Toslink (3), AES/EBU XLR (4), I²S/DSD on HDMI-A (5); outputs: Line Out RCA (outputs.0), Line Out XLR (outputs.1), Pre Out RCA (outputs.2), Pre Out XLR (outputs.3) – see check note. All values rated (Cayin manual, corroborated by son-video, levelaudio.it, Noteworthy, audioessence); no bench measurement found. OUTPUT IMPEDANCE NOT PUBLISHED anywhere (manual, 6 retailers) → null. Line outs store SOLID-STATE Line level (tube: RCA 2.2 V, XLR 4.2 V). Pre out max per manual/levelaudio: SS RCA 8.8 V / XLR 17 V, tube RCA 8 V / XLR 11.5 V; Noteworthy/audioessence/reverb instead say Pre RCA 7.0 V / XLR 14.0 V 'transistor or tube' (conflict, older text) – not stored. dac.dynamicRangeDb = XLR S/N 119 dB (no DR published; RCA SS 115 dB, tube RCA 99 dB) – verify. THD+N 0.0008% SS / 1.8% (!) tube. FR RCA 20 Hz–50 kHz, XLR 20 Hz–35 kHz ±0.5 dB @192 kHz. Easylounge text says DSD up to 11.2 MHz vs DSD512 elsewhere – manual DSD512 (USB/I²S) used. Jitter 0.075 ps quoted by son-video/easylounge for the oscillators – not stored (not a measured conversion-clock jitter). Check 2026-12-21 (batch 105): FIXED port structure – the Cayin manual's rear-panel list has four separate analogue output connectors (1 'Single-ended connector for Line Out (RCA)', 2 'Balanced connector for Line Out (XLR)', 3 'Single-ended connector for Pre Out (RCA)', 4 'Balanced connector for Pre Out (XLR)'), matching easylounge's four outputs; the record had only the two Line Out pairs → added outputs.2 Pre Out RCA 8.8 Vrms max and outputs.3 Pre Out XLR 17 Vrms max (solid state; tube 8 / 11.5 V), from the manual + levelaudio (Cayin manual is the maker's current document; retailer 7/14 V 'transistor or tube' text treated as outdated). All other values re-confirmed against the manual (input rates per interface, line levels 2.3/4.6 V SS, 2.2/4.2 V tube, THD+N ≤0.0008% SS, S/N 115/119 dB SS) and levelaudio; dac.dynamicRangeDb = XLR S/N 119 dB upgraded to filled (types.ts allows SNR). Output impedance still unpublished (null, all four ports). son-video/noteworthy pages not re-openable this run (fetch provenance); their figures were corroboration only."
 }
