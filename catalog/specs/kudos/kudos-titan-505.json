@@ -1,0 +1,58 @@
+{
+  "id": "kudos-titan-505",
+  "name": "Titan 505",
+  "category": "speaker",
+  "manufacturer": "Kudos",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 88.3,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.stoneaudio.co.uk/products/kudos-titan-505: 'Nominal impedance 6 ohms'; https://hifiplus.com/articles/kudos-titan-505-stand‑mount-loudspeaker/: 'Nominal impedance: 6 ohms'; https://www.hifichoice.com/node/144974: '(6ohm)'; https://the-ear.net/review-hardware/kudos-titan-505-standmount-loudspeaker/: 'Impedance nominal: 6 ohms'; https://www.whathifi.com/reviews/kudos-titan-505: '6 ohms'; https://cymbiosis.com/wp-content/uploads/2024/09/Kudos-Titan-505-HIFICRITIC.pdf (HIFICRITIC): '6 Ohms nominal'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 87 dB/1 W/1 m at 6 Ω (https://www.stoneaudio.co.uk/products/kudos-titan-505: '87dB @ 1W,1m'; https://hifiplus.com/articles/kudos-titan-505-stand‑mount-loudspeaker/: '87dB/W/m'; https://www.hifichoice.com/node/144974: 'Quoted sensitivity: 87dB/1W/1m (6ohm)'; https://the-ear.net/review-hardware/kudos-titan-505-standmount-loudspeaker/: '87dB (1W/1m)'; https://www.hifiverse.io/components/loudspeakers/bookshelf/titan-505 same) → 2.83 V into 6 Ω = 1.335 W → 87 + 10·log10(2.83²/6) = 87 + 1.25 = 88.3 dB/2.83 V/1 m. HIFICRITIC spec table gives '88dB/1mW' (body text '87dB/m/W'), consistent with 88 dB at 2.83 V; if Kudos' 87 dB is really per 2.83 V the true value is 87",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Kudos publishes no power handling; top of recommended amplifier power '25W-250W' (https://www.stoneaudio.co.uk/products/kudos-titan-505; https://hifiplus.com/articles/kudos-titan-505-stand‑mount-loudspeaker/; https://www.whathifi.com/reviews/kudos-titan-505; HIFICRITIC: 'the suggested maximum being 250W')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.stoneaudio.co.uk/products/kudos-titan-505",
+    "https://hifiplus.com/articles/kudos-titan-505-stand‑mount-loudspeaker/",
+    "https://www.hifichoice.com/node/144974",
+    "https://the-ear.net/review-hardware/kudos-titan-505-standmount-loudspeaker/",
+    "https://www.whathifi.com/reviews/kudos-titan-505",
+    "https://cymbiosis.com/wp-content/uploads/2024/09/Kudos-Titan-505-HIFICRITIC.pdf",
+    "https://www.hifiverse.io/components/loudspeakers/bookshelf/titan-505"
+  ],
+  "notes": "Kudos Titan 505, 2-way isobaric bass-reflex standmount (29 mm soft-dome K3 tweeter, 2×180 mm coated-paper mid/bass in isobaric push-pull; optional active operation), 45×25.6×32 cm, 18 kg. Rated: 6 Ω nominal, 87 dB/1 W/1 m → 88.3 dB/2.83 V derived (HIFICRITIC table says 88 dB), 25–250 W recommended, FR 40 Hz–30 kHz average in-room response. No bench measurements found (Hi-Fi News lab report exists only for Titan 707 active; Australian Hi-Fi, Hi-Fi Choice, What Hi-Fi, The Ear, HIFICRITIC carry no lab data); no minimum impedance published – null (isobaric 6 Ω design likely dips well below 6 Ω – checker should look for a measurement). kudosaudio.com not reachable/not indexed."
+}
