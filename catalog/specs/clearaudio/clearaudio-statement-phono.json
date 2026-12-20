@@ -60,7 +60,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 10000,
-          "inputSensitivityVrms": null
+          "inputSensitivityVrms": 4
         }
       },
       {
@@ -70,7 +70,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 10000,
-          "inputSensitivityVrms": null
+          "inputSensitivityVrms": 4
         }
       },
       {
@@ -80,7 +80,7 @@
         "specs": {
           "kind": "line_in",
           "inputImpedanceOhm": 10000,
-          "inputSensitivityVrms": null
+          "inputSensitivityVrms": 4
         }
       }
     ],
@@ -187,15 +187,30 @@
       "confidence": "rated",
       "status": "filled"
     },
+    "inputs.4.inputSensitivityVrms": {
+      "source": "https://img.audiomania.ru/data/clearaudio_statement_phono.pdf (Clearaudio manual, line preamplifier section): 'Nominal input voltage: 4 V/1 kHz @ +12 dB' / '2 V/1 kHz @ +20 dB' – 4 V stored to match the +12 dB line gain stored on line_out (4 V +12 dB ≈ 15.9 V, above the '> 12 V' max-output bound, so it is the maker's nominal level, not a measured full-output point); not split per input. Added in Phase 3 check 2026-12-21",
+      "confidence": "rated",
+      "status": "verify"
+    },
     "inputs.5.inputImpedanceOhm": {
       "source": "https://img.audiomania.ru/data/clearaudio_statement_phono.pdf: line input impedance '10 kΩ nominal'; Line 2 (unbalanced RCA) per manual input list and https://www.clearaudio.de/en/?p=1043 – value not split per input",
       "confidence": "rated",
       "status": "filled"
     },
+    "inputs.5.inputSensitivityVrms": {
+      "source": "https://img.audiomania.ru/data/clearaudio_statement_phono.pdf (Clearaudio manual, line preamplifier section): 'Nominal input voltage: 4 V/1 kHz @ +12 dB' / '2 V/1 kHz @ +20 dB' – 4 V stored to match the +12 dB line gain stored on line_out (4 V +12 dB ≈ 15.9 V, above the '> 12 V' max-output bound, so it is the maker's nominal level, not a measured full-output point); not split per input. Added in Phase 3 check 2026-12-21",
+      "confidence": "rated",
+      "status": "verify"
+    },
     "inputs.6.inputImpedanceOhm": {
       "source": "https://img.audiomania.ru/data/clearaudio_statement_phono.pdf: line input impedance '10 kΩ nominal'; Aux (front 3.5 mm jack, unbalanced) per manual input list and https://www.clearaudio.de/en/?p=1043 – value not split per input",
       "confidence": "rated",
       "status": "filled"
+    },
+    "inputs.6.inputSensitivityVrms": {
+      "source": "https://img.audiomania.ru/data/clearaudio_statement_phono.pdf (Clearaudio manual, line preamplifier section): 'Nominal input voltage: 4 V/1 kHz @ +12 dB' / '2 V/1 kHz @ +20 dB' – 4 V stored to match the +12 dB line gain stored on line_out (4 V +12 dB ≈ 15.9 V, above the '> 12 V' max-output bound, so it is the maker's nominal level, not a measured full-output point); not split per input. Added in Phase 3 check 2026-12-21",
+      "confidence": "rated",
+      "status": "verify"
     },
     "outputs.0.outputImpedanceOhm": {
       "source": "https://www.clearaudio.de/en/?p=1043: output impedance '10 Ω' (not split per output); https://img.audiomania.ru/data/clearaudio_statement_phono.pdf: line output impedance '10 Ω nominal'; https://www.stoneaudio.co.uk/products/clearaudio-statement-phono: '10 Ohm'; https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-statement-phono: '10 ohms'",
@@ -252,21 +267,6 @@
       "portType": "inputs",
       "index": 3,
       "field": "inputCapacitancePf"
-    },
-    {
-      "portType": "inputs",
-      "index": 4,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 5,
-      "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "inputs",
-      "index": 6,
-      "field": "inputSensitivityVrms"
     }
   ],
   "sources": [
@@ -275,5 +275,5 @@
     "https://www.stoneaudio.co.uk/products/clearaudio-statement-phono",
     "https://www.auditorium.de/en/vinyl/components/phono-preamplifiers/clearaudio-statement-phono"
   ],
-  "notes": "Flagship phono stage + line preamp with separate battery/mains PSU (2× 18 V / 3.2 Ah per channel; 50–100 W in operation, 200 W max). Inputs: Phono 1 XLR, Phono 2 RCA, Line 1 XLR, Line 2 RCA, front Aux 3.5 mm (rear Input Select Switch must match connector); outputs RCA + XLR (+ front 6.3 mm headphone jack, no specs → no port). Rated: phono gain +34 dB MM / +54 dB MC (MPS), line stage +12/+20 dB (stored 12 on line_out, verify); MM 47 kΩ; loads 5/25/50/100/250/500 Ω/1k/47k by remote (manual, Stone Audio) vs Clearaudio page '25 Ω–10 kΩ' (conflict; 500 Ω stored for MC, verify); capacitance not published; line in 10 kΩ; Zout 10 Ω (2× 10 W Class A into 10 Ω min load); max out >12 V; phono S/N −90 dB(A) 5 mV / −80 dB(A) 0.5 mV; THD+N <0.0035%(A) 5 mV; RIAA ±0.05 dB; 3-band EQ ±6 dB; 20 Hz subsonic −24 dB/oct. Line input sensitivity not published (not derived from the '>12 V' bound). STATUS: Auditorium (€29,000) marks it 'no longer available'; Clearaudio page still lists it (manual dated 09/2025); Stone Audio lists £25,070 with inconsistent stock – owner to decide lineup status. No bench measurements found."
+  "notes": "Flagship phono stage + line preamp with separate battery/mains PSU (2× 18 V / 3.2 Ah per channel; 50–100 W in operation, 200 W max). Inputs: Phono 1 XLR, Phono 2 RCA, Line 1 XLR, Line 2 RCA, front Aux 3.5 mm (rear Input Select Switch must match connector); outputs RCA + XLR (+ front 6.3 mm headphone jack, no specs → no port). Rated: phono gain +34 dB MM / +54 dB MC (MPS), line stage +12/+20 dB (stored 12 on line_out, verify); MM 47 kΩ; loads 5/25/50/100/250/500 Ω/1k/47k by remote (manual, Stone Audio) vs Clearaudio page '25 Ω–10 kΩ' (conflict; 500 Ω stored for MC, verify); capacitance not published; line in 10 kΩ; Zout 10 Ω (2× 10 W Class A into 10 Ω min load); max out >12 V; phono S/N −90 dB(A) 5 mV / −80 dB(A) 0.5 mV; THD+N <0.0035%(A) 5 mV; RIAA ±0.05 dB; 3-band EQ ±6 dB; 20 Hz subsonic −24 dB/oct. Line input: manual gives nominal input 4 V @ +12 dB / 2 V @ +20 dB → 4 V stored on all three line inputs (checker, verify). Phono S/N spec conditions '5 mV/+50 dB' and '0.5 mV/+70 dB' imply a total phono-to-output gain the 12/20 dB line setting does not explain exactly. STATUS: Auditorium (€29,000) marks it 'no longer available'; Clearaudio page still lists it (manual dated 09/2025); Stone Audio lists £25,070 with inconsistent stock – owner to decide lineup status. No bench measurements found."
 }
