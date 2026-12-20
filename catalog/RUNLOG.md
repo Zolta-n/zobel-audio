@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-20 20:38 (Asia/Shanghai; 12:38 UTC) – batch 104, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (cayin-soul-170c, cs-6ph, cs-55cd, cs-100cd, pearl-30c, cs-100dac, pearl-30d; clearaudio-compass, compass-gt, concept-signature-mm, concept-signature-mc, concept-signature-satisfy-mc-signature, emotion-se, innovation-revolver-se, nano-phono-v2); needs_review: 0. Measured: Hi-Fi News 2024 concept V2 MM output (3.3 mV) only; everything else rated/derived. Cayin done; Clearaudio continues at clearaudio-nano-phono-v2-headphone (152 todo rows left).
+- For the checker / owner: Compass GT filled from STANDARD N2 data (special-edition N2 unpublished, all verify – owner may prefer needs_review). Clearaudio MC load 402 Ω comes from the nano phono V2 manual, not the cartridge spec (verify); MM coil impedance "@1 kHz" stored as internal Z (verify). Pearl 30d rests on son-video only (Cayin table is an image). CS-100DAC XLR S/N 119 dB stored as DR, pre-out level conflict, jack count to confirm. CS-55CD USB 384k vs manual 192k; CS-6PH MC gain/load at lowest/highest setting.
+- Checked: 15 (cayin-jazz-80-el34 from batch 102 + 14 of batch 103; soul-170p, cs-845m, m-845d left for next run): 14 checked, 1 needs_review (cayin-cs-845a: HP jack only on Sonovente/HCS, absent from Cayin PDF). Fixed: **CS-55A (KT88) sensitivity 280→270 mV** (Cayin manual Rev 1.1 KT88 column), gain 36.4 dB. verify→filled: Jazz 80 EL34/Jazz 90/CS-100A power + gain. en.cayin.cn/parameter/… pages now readable when search-returned; audiomania.ru Cayin manual PDFs give separate EL34/KT88 columns.
+- Owner decisions still open: as batch 103 + special-edition cartridges with unpublished electrics (Compass GT) (new); MC load taken from the maker's phono-stage manual (new).
+- Tooling note: add_repo tool not available, repo already cloned with push access; system clock 12:38 UTC (batch 103 header said 16:38 UTC; its commits say 16:45 +0800 – batch 103 rows identified by commit). 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: clearaudio.de ?p=1031/compass pages, canvayo.com manual PDFs (proxy 403), hifinews.com, head-fi (bot), manualshive.com, hifisound.de (PHP errors), some en.cayin.cn/sonovente URLs not search-returned.
+- Validator: 0 errors, 416 warnings (1515 files; new 1: Soul 170C XLR max out 16 V, rated).
+
 ## 2026-12-21 00:38 (Asia/Shanghai; 16:38 UTC Dec 20) – batch 103, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 17 (cayin-jazz-90, jazz-100, soul-170i, pearl-30i, cs-55a, cs-100a, cs-150a, cs-300a, cs-805a, cs-845a, mt-12n, mt-50-plus, mt-35-mk3, soul-170p, cs-845m + new rows cs-55a-el34, m-845d); needs_review: 0. No bench data for any model – all rated/derived. Cayin continues at cayin-soul-170c (167 todo rows left).
