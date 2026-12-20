@@ -125,17 +125,17 @@
       "corroborated": true
     },
     "outputs.0.maxVrms": {
-      "source": "derived: V = sqrt(P·R) = sqrt(0.120 W × 300 Ω) = 6.0 V from rated '120mW @ 300 Ohms' (https://wooaudio.com/amplifiers/wa11; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; 1.2 W @30 Ω and 350 mW @100 Ω give 6.0/5.9 V too). Makers' table does not name the output; https://www.headfonia.com/?p=65579 attributes 1.2 W @30 Ω to the balanced output – verify",
+      "source": "derived: V = sqrt(P·R) = sqrt(0.120 W × 300 Ω) = 6.0 V from rated '120mW @ 300 Ohms' (https://wooaudio.com/amplifiers/wa11; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; 1.2 W @30 Ω and 350 mW @100 Ω give 6.0/5.9 V too). Makers' table does not name the output; https://www.headfonia.com/?p=65579 attributes 1.2 W @30 Ω to the balanced output – verify; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black page text also gives the 1.2 W figure for the balanced output",
       "confidence": "derived",
       "status": "verify"
     },
     "outputs.0.maxCurrentMa": {
-      "source": "derived: I = sqrt(P/R) = sqrt(1.2 W / 30 Ω) = 200.0 mA from rated 'Maximum power output: 1.2W @ 30 Ohms' (https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same); balanced attribution per https://www.headfonia.com/?p=65579 – verify",
+      "source": "derived: I = sqrt(P/R) = sqrt(1.2 W / 30 Ω) = 200.0 mA from rated 'Maximum power output: 1.2W @ 30 Ohms' (https://audioadvisor.com/content/pdf/Woo_Audio_WA11_Quick_Start_Guide.pdf; https://wooaudio.com/amplifiers/wa11, https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same); balanced attribution per https://www.headfonia.com/?p=65579 – verify; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black page text also gives the 1.2 W figure for the balanced output",
       "confidence": "derived",
       "status": "verify"
     },
     "outputs.0.powerMw": {
-      "source": "https://wooaudio.com/amplifiers/wa11 '1.2W @ 30 Ohms, 350mW @ 100 Ohms, 120mW @ 300 Ohms'; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; output not named by maker, balanced per https://www.headfonia.com/?p=65579 ('Balanced ... rated at 1.2 Watts')",
+      "source": "https://wooaudio.com/amplifiers/wa11 '1.2W @ 30 Ohms, 350mW @ 100 Ohms, 120mW @ 300 Ohms'; https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black, https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac same; output not named by maker, balanced per https://www.headfonia.com/?p=65579 ('Balanced ... rated at 1.2 Watts'); https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black page text also gives the 1.2 W figure for the balanced output",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -160,6 +160,12 @@
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.audioadvisor.com/products/woo-audio-wa11-topaz-headphone-amplifier-and-dac-black ('ESS ES9018M SABRE Reference'); https://www.headfonia.com/?p=65579 ('The DAC chip used is the ESS9018M'); https://wooaudio.com/amplifiers/wa11 and https://headphones.com/products/woo-audio-wa11-topaz-portable-headphone-amplifier-dac 'ESS SABRE' only",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "sources": [
@@ -181,5 +187,5 @@
       "field": "inputSensitivityVrms"
     }
   ],
-  "notes": "Battery-portable solid-state fully balanced Class-A DAC/headphone amp. Ports (Quick Start Guide): USB-C async data in (inputs.0; 2nd USB-C is charge only), 4.4 mm balanced analog LINE in (inputs.1, trs+balanced – no 4.4 mm enum), 4.4 mm balanced HP out (outputs.0), 6.3 mm SE HP out (outputs.1); no line out. All rated; no bench measurement found. Woo's power table (1.2 W @30 / 350 mW @100 / 120 mW @300 Ω) doesn't name the output – Headfonia assigns it to balanced and gives SE 300 mW @30 Ω (single source, verify). HI/LO power switch; no gain figures. DSD: Quick Start/AA/headphones.com DSD128 (5.6 MHz) vs wooaudio Highlights DSD256 – 5.6 kept. Battery life 6 h (QS) vs 7 h (overview/AA). Headfonia: THD <0.01% both outputs (not stored, THD not THD+N). Line-in impedance/sensitivity not published."
+  "notes": "Battery-portable solid-state fully balanced Class-A DAC/headphone amp. Ports (Quick Start Guide): USB-C async data in (inputs.0; 2nd USB-C is charge only), 4.4 mm balanced analog LINE in (inputs.1, trs+balanced – no 4.4 mm enum), 4.4 mm balanced HP out (outputs.0), 6.3 mm SE HP out (outputs.1); no line out. All rated; no bench measurement found. Woo's power table (1.2 W @30 / 350 mW @100 / 120 mW @300 Ω) doesn't name the output – Headfonia assigns it to balanced and gives SE 300 mW @30 Ω (single source, verify). HI/LO power switch; no gain figures. DSD: Quick Start/AA/headphones.com DSD128 (5.6 MHz) vs wooaudio Highlights DSD256 – 5.6 kept. Battery life 6 h (QS) vs 7 h (overview/AA). Headfonia: THD <0.01% both outputs (not stored, THD not THD+N). Line-in impedance/sensitivity not published. Checked 2026-12-20: all values re-confirmed (Quick Start Guide, wooaudio.com, Audio Advisor, headphones.com, Headfonia); Audio Advisor also ties 1.2 W to the balanced output; added missing field_meta for dac.chipset (no value changed)."
 }

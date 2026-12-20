@@ -12,8 +12,8 @@
         "specs": {
           "kind": "speaker_load",
           "nominalImpedanceOhm": 4,
-          "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 91,
+          "minImpedanceOhm": 2.6,
+          "sensitivityDb_2_83V_1m": 84,
           "powerHandlingW": 400
         }
       }
@@ -27,11 +27,15 @@
       "status": "filled",
       "corroborated": true
     },
+    "inputs.0.minImpedanceOhm": {
+      "source": "i-fidelity.net lab report (Laborbericht) https://www.i-fidelity.net/testberichte/high-end/vienna-acoustics-liszt/seite-6.html: 'Impedanzminimum: 2,6 Ohm @ 104 Hz' (English version https://www.i-fidelity.net/en/testberichte/high-end/translate-to-english-vienna-acoustics-liszt-reference/translate-to-english-seite-6.html: '2.6 Ohm @ 104 Hz'). Model named 'Liszt Reference' on both; review describes the predecessor as 'presented a good ten years ago' and a phase-plug tweeter 'reminiscent of a ring radiator' – i.e. the 2023 Reference version. No minimum published by Vienna Acoustics",
+      "confidence": "measured",
+      "status": "filled"
+    },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.phileweb.com/sp/news/audio/202301/27/24033.html (Japanese distributor launch spec): '能率は91.0dB（2.83V@1M）'; https://positive-feedback.com/industry-news/bluebird-music-announces-the-new-liszt-reference-from-vienna-acoustics/ ('91 dB sensitivity', Canadian distributor, no reference); https://theaudiobeat.com/news/vienna_acoustics_liszt_reference.htm ('its sensitivity is 91dB'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference ('Sensitivity of 91 dB / W / m' – retailer label). Rated 2.83 V figure, stored without conversion",
-      "confidence": "rated",
-      "status": "filled",
-      "corroborated": true
+      "source": "i-fidelity.net lab report https://www.i-fidelity.net/testberichte/high-end/vienna-acoustics-liszt/seite-6.html: 'Empfindlichkeit: 84 dB (2,83 V / 1m; 500-5.000 Hz)' (English version same: '84 dB (2.83 V / 1m; 500-5,000 Hz)'). Rated 91.0 dB at 2.83 V/1 m (https://www.phileweb.com/sp/news/audio/202301/27/24033.html '能率は91.0dB（2.83V@1M）'; positive-feedback, theaudiobeat, audiohum '91 dB') – measured value kept per runbook; 7 dB below rating, in line with Stereophile's 4–7 dB shortfalls on other VA models",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.powerHandlingW": {
       "source": "estimated_typical: no power handling published; top of the recommended amplifier range: https://www.phileweb.com/sp/news/audio/202301/27/24033.html ('推奨アンプ出力は50-400W'); https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference ('Amplification power between 50 and 400 W RMS'); https://www.hifiverse.io/components/loudspeakers/floorstanding/liszt-reference ('50 - 400 W') – runbook rule",
@@ -40,16 +44,16 @@
       "corroborated": true
     }
   },
-  "missing_fields": [
-    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://www.phileweb.com/sp/news/audio/202301/27/24033.html",
     "https://positive-feedback.com/industry-news/bluebird-music-announces-the-new-liszt-reference-from-vienna-acoustics/",
     "https://theaudiobeat.com/news/vienna_acoustics_liszt_reference.htm",
     "https://www.audiohum.com/gb/hi-fi/loudspeakers/floorstanding-speakers/vienna-acoustics-liszt-reference",
     "https://www.hifiverse.io/components/loudspeakers/floorstanding/liszt-reference",
-    "https://av.watch.impress.co.jp/docs/news/1473895.html"
+    "https://av.watch.impress.co.jp/docs/news/1473895.html",
+    "https://www.i-fidelity.net/testberichte/high-end/vienna-acoustics-liszt/seite-6.html",
+    "https://www.i-fidelity.net/en/testberichte/high-end/translate-to-english-vienna-acoustics-liszt-reference/translate-to-english-seite-6.html"
   ],
-  "notes": "Current Reference version (launched Jan 2023; replaces original Liszt). 3-way, 5-driver bass-reflex floorstander: coaxial upper module (19 mm ScanSpeak ring-radiator tweeter with phase plug in a 6\" (152 mm) X4P composite-cone midrange, rotatable top cabinet) over 3× 7\" (178 mm) flat spider-cone woofers; 28 Hz–35 kHz; 49 kg/unit. US $19,995/pr (Piano Black/White, Cherry), $22,995/pr Rosewood. Rated: 4 Ω, 91 dB at 2.83 V/1 m (JP distributor), recommended amp 50–400 W; no minimum impedance or power handling published. Audiohum lists frequency response as 28–25,000 Hz (others 28–35 kHz) – not stored. No bench measurement of the Liszt or Liszt Reference found. Stereophile found VA's earlier ratings 4–7 dB above measured 2.83 V sensitivity (Mozart, Beethoven Concert Grand, BBG Symphony Edition) and sub-3 Ω bass dips on 3-way VA floorstanders – treat 91 dB as optimistic and expect a low impedance minimum. Official vienna-acoustics.com page not fetched (refused in earlier runs)."
+  "notes": "Current Reference version (launched Jan 2023; replaces original Liszt). 3-way, 5-driver bass-reflex floorstander: coaxial upper module (19 mm ScanSpeak ring-radiator tweeter with phase plug in a 6\" (152 mm) X4P composite-cone midrange, rotatable top cabinet) over 3× 7\" (178 mm) flat spider-cone woofers; 28 Hz–35 kHz; 49 kg/unit. US $19,995/pr (Piano Black/White, Cherry), $22,995/pr Rosewood. Rated: 4 Ω, 91 dB at 2.83 V/1 m (JP distributor), recommended amp 50–400 W; no minimum impedance or power handling published. CHECKER 2026-12-20: bench measurement found – i-fidelity.net lab report (EU pair price €14,998): 84 dB at 2.83 V/1 m (500–5,000 Hz), impedance minimum 2.6 Ω @ 104 Hz, i-fidelity DIN-style nominal 6.3 Ω (±20%). Changed sensitivity 91 (rated) → 84 (measured) and minImpedance null → 2.6 (measured); 4 Ω rated nominal kept (Triangle Australe Ez precedent: i-fidelity nominal is their own derived figure). The sentences below about 'no bench measurement' and '91 dB optimistic / expect a low minimum' are superseded by this. Audiohum lists frequency response as 28–25,000 Hz (others 28–35 kHz) – not stored. No bench measurement of the Liszt or Liszt Reference found. Stereophile found VA's earlier ratings 4–7 dB above measured 2.83 V sensitivity (Mozart, Beethoven Concert Grand, BBG Symphony Edition) and sub-3 Ω bass dips on 3-way VA floorstanders – treat 91 dB as optimistic and expect a low impedance minimum. Official vienna-acoustics.com page not fetched (refused in earlier runs)."
 }
