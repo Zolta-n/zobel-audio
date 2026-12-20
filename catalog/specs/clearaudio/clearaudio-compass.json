@@ -1,0 +1,67 @@
+{
+  "id": "clearaudio-compass",
+  "name": "compass",
+  "category": "turntable",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 2.9,
+          "internalImpedanceOhm": 660,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 100
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-compass-turntable-beltdrive (compass: 'Clearaudio T1' tonearm, 'specially tuned N1 MM cartridge', 'Integrated preamplifier: no'); https://www.stereophile.com/content/clearaudio-compass-record-player-specifications ('N1 bonded elliptical moving magnet cartridge factory-installed'); https://www.clearaudio.de/en/produkt-tonabnehmer-n1/ (N1 moving magnet)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.clearaudio.de/en/produkt-tonabnehmer-n1/ ('Output voltage (1kHz, 5cm/s): ~ 2.9mV'); https://www.clearaudio.de/en/?p=989 (same); https://www.musicdirect.com/phono-cartridges/clearaudio-n1-mm-phono-cartridge/ ('~ 2.9mV'); https://www.stereophile.com/content/clearaudio-compass-record-player (review: N1 output 2.9 mV) – Auditorium compass page says ~3.3 mV (= N2/concept figure, conflict noted)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/produkt-tonabnehmer-n1/ ('Coil impedance (1kHz): 0.66kΩ'); https://www.musicdirect.com/phono-cartridges/clearaudio-n1-mm-phono-cartridge/ (same); https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-compass-turntable-beltdrive (0.66 kΩ @1 kHz) – Clearaudio publishes no DC resistance; 1 kHz coil impedance stored (other MM records store DC resistance)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/produkt-tonabnehmer-n1/ ('Load resistance: 47kΩ'); https://www.musicdirect.com/phono-cartridges/clearaudio-n1-mm-phono-cartridge/ (same); https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-compass-turntable-beltdrive (47 kΩ)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/produkt-tonabnehmer-n1/ ('Load capacitance: 100pF'); https://www.musicdirect.com/phono-cartridges/clearaudio-n1-mm-phono-cartridge/ (same); https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-compass-turntable-beltdrive ('Capacitive load: 100 pF')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.clearaudio.de/en/produkt-tonabnehmer-n1/",
+    "https://www.clearaudio.de/en/?p=989",
+    "https://www.musicdirect.com/phono-cartridges/clearaudio-n1-mm-phono-cartridge/",
+    "https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-compass-turntable-beltdrive",
+    "https://www.stereophile.com/content/clearaudio-compass-record-player",
+    "https://www.stereophile.com/content/clearaudio-compass-record-player-specifications",
+    "https://www.audioadvisor.com/products/clearaudio-compass-turntable-n1-mm-cartridge-black"
+  ],
+  "notes": "Belt-drive turntable, factory-fitted Clearaudio T1 radial tonearm + N1 MM cartridge (aluminium cantilever, bonded elliptical), no built-in phono stage (Auditorium spec 'Integrated preamplifier: no'; Stereophile: Direct Wire cable to RCA plugs); €1,290 / US $2,175 with N1. Cartridge data rated from Clearaudio's N1 page (2.9 mV @1 kHz 5 cm/s, coil impedance 0.66 kΩ @1 kHz, 47 kΩ / 100 pF, VTF 2.2 ±0.3 g, 12.5 g), corroborated by Music Direct and Stereophile review text (2.9 mV; not a lab measurement). Conflict: Auditorium compass/N1 pages say ~3.3 mV (likely copied from N2/concept V2) – Clearaudio's 2.9 mV kept. internalImpedanceOhm = 1 kHz coil impedance (no DC resistance published; inductance 400 mH per Auditorium) – verify. Clearaudio compass product page could not be fetched (blocked)."
+}

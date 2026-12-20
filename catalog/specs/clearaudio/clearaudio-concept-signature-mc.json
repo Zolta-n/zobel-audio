@@ -1,0 +1,68 @@
+{
+  "id": "clearaudio-concept-signature-mc",
+  "name": "concept Signature (concept arm + concept MC)",
+  "category": "turntable",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.4,
+          "internalImpedanceOhm": 11,
+          "recommendedLoadImpedanceOhm": 402
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=885: package fitted with Clearaudio concept MC; https://www.clearaudio.de/en/?p=1008: concept MC moving-coil cartridge (copper coils, 11 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.clearaudio.de/en/?p=1008: concept MC 'OUTPUT VOLTAGE (AT 5 CM/SEC): 0.4 mV'; https://www.clearaudio.de/en/products/cartridges-mc-concept_mc.php: concept mc / concept mc Signature 'Output voltage (at 5 cm/sec): 0.4mV'; https://www.manualslib.de/manual/1137734/Clearaudio-Concept-Mc.html?page=13 (Clearaudio manual, technical data): '0.4mV / 0.4mV'; https://www.auditorium.de/en/vinyl/components/cartridges/clearaudio-concept-mc-cartridge-black 'OUTPUT VOLTAGE (AT 5 CM/SEC.): 0.4 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1008: 'CARTRIDGE IMPEDANCE: 11 Ω'; https://www.manualslib.de/manual/1137734/Clearaudio-Concept-Mc.html?page=13 (Clearaudio manual): 'Cartridge impedance: 11Ω / 11Ω'; https://www.analogshop.de/en/Tonabnehmer-MC/concept-mc/MC023: 'internal impedance of 11 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6 (Clearaudio nano phono V2 manual, MC loading section): 'The 402Ω resistors are recommended for Clearaudio MC cartridges' (same text https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual). Generic Clearaudio-MC recommendation from Clearaudio's own phono-stage manual – the concept MC spec page/manual publish no load value",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=885",
+    "https://www.auditorium.de/en/vinyl/components/turntables/clearaudio-concept-signature-turntable",
+    "https://www.clearaudio.de/en/?p=1008",
+    "https://www.clearaudio.de/en/products/cartridges-mc-concept_mc.php",
+    "https://www.manualslib.de/manual/1137734/Clearaudio-Concept-Mc.html?page=13",
+    "https://img.audiomania.ru/data/clearaudio_concept_mc_signature.pdf",
+    "https://www.analogshop.de/en/Tonabnehmer-MC/concept-mc/MC023",
+    "https://www.auditorium.de/en/vinyl/components/cartridges/clearaudio-concept-mc-cartridge-black",
+    "https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6",
+    "https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual"
+  ],
+  "notes": "Factory package concept Signature + concept tonearm + concept MC (analogshop item TT068S/TA035concept/MC023 per devices.csv; that package page was not reached this run – clearaudio.de/?p=885 lists concept-to-Profiler arms and MC cartridges from concept MC, auditorium lists the 'concept' arm option). Belt drive, DC motor with Tacho-Speed-Control, 33/45, no built-in phono stage → phono_out only. Cartridge data (Clearaudio concept MC page, older product page, manual): 0.4 mV @5 cm/s, 11 Ω, VTF 2.2 g ±0.2 (auditorium: 2.0 g), compliance 9 µm/mN, 8.0 g, boron/Micro Line. Clearaudio publishes NO recommended load for the concept MC itself; 402 Ω stored from Clearaudio's nano phono V2 manual ('recommended for Clearaudio MC cartridges') – verify. Load capacitance not published (irrelevant for low-Z MC). No bench measurements found. Concept MC manual PDF (clearaudio.de/downloads/1232 → media.canvayo.com) blocked; technical-data page read via manualslib and the audiomania.ru copy."
+}

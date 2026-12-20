@@ -1,0 +1,119 @@
+{
+  "id": "clearaudio-nano-phono-v2",
+  "name": "nano phono V2",
+  "category": "preamp",
+  "manufacturer": "Clearaudio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 220,
+          "gainDb": 34
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 402,
+          "inputCapacitancePf": null,
+          "gainDb": 54
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 75,
+          "maxOutputVrms": 10
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1047: one RCA input pair, MM or MC selected per channel by jumpers on the underside (https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6) – modelled as MM and MC ports on one socket",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1047: input impedance MM '47 kΩ'; https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: 'Input load: 47 kΩ/ 220pF / MM mode'; https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=17 (manual technical data) same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.clearaudio.de/en/?p=1047: input capacitance '220 pF' (MM); https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: '47 kΩ/ 220pF / MM mode'; https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier '47 kohm / 220pF / MM-Mode'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Gain at 1 kHz: 34 dB (MM)'; https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: 'Amplification: 34dB (MM mode)'; https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=17 same. Older manual copy (https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual) and https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier spec list give '34 to 48 dB (MM-Mode)' – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://www.clearaudio.de/en/?p=1047: same RCA input in MC mode (jumper-selected, https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual (Clearaudio manual): MC load set by plug-in resistor pairs, supplied '51, 200, 402 and 1000 Ω'; 'The 402 Ω resistors are recommended for Clearaudio MC cartridges' (same sentence https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6); https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier: '51 ohm, 200 ohm, 402 ohm, and 1 kohm' included. Spec sheet says only 'User MC mode' (https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php). Recommended 402 Ω setting stored (no resistor fitted = 47 kΩ)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Gain at 1 kHz: 54 dB (MC)'; https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: 'Amplification: 54dB (MC mode)'; https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=17 same. Older manual copy (https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual) and https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier spec list give '54 to 68 dB (MC-Mode)' – base value stored, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.clearaudio.de/en/?p=1047: 'Output impedance: 75 Ω'; https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: 'Output impedance: 75Ω'; https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=17 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://www.clearaudio.de/en/?p=1047: max output '10 V RMS (1 kHz)', adjustable 0–10; https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php: 'Max. output voltage: 10V eff (1 kHz)'; https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier '10 V eff. (1 kHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://www.clearaudio.de/en/?p=1047",
+    "https://www.clearaudio.de/en/products/electronics-nano_phono_v2.php",
+    "https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=17",
+    "https://www.manualslib.de/manual/945323/Clearaudio-Electronic-Nano-Phono-V2.html?page=6",
+    "https://manualmachine.com/clearaudio/nanophonoheadphonev2/21784541-user-manual",
+    "https://www.audioadvisor.com/products/clearaudio-nano-v2-phono-preamplifier",
+    "https://www.hifinews.com/content/clearaudio-nano-phono-%C2%A3255"
+  ],
+  "notes": "Compact MM/MC phono stage, unbalanced RCA in/out only, external ±18 V DC PSU, 2.3 W. One RCA input pair, MM/MC chosen per channel by underside jumpers (inputs.0 MM / inputs.1 MC on the same socket); jumper-selectable subsonic filter. Rated (Clearaudio page/manual): gain 34 dB MM / 54 dB MC at 1 kHz; MM 47 kΩ / 220 pF; MC loading by supplied resistor pairs 51/200/402/1000 Ω (402 Ω recommended for Clearaudio MC, stored; 47 kΩ with none fitted); max output 10 Vrms, output level adjustable 0–10; Zout 75 Ω; S/N 81 dB(A) MM / 70 dB(A) MC; THD <0.04%; RIAA ±0.4 dB 20 Hz–50 kHz; MC overload margin 18 dB. CONFLICT: older manual copy and Audio Advisor list gain as '34 to 48 dB' MM / '54 to 68 dB' MC (likely with the output-level control) – current Clearaudio page says 34/54; base stored, verify. MC input capacitance not published. No V2 bench measurements found: HFN Jan 2012 review covers the original Nano Phono and its lab report is not online; audio.com.pl review PDF blocked (robots). Clearaudio manual PDF download (clearaudio.de/media.canvayo.com) blocked; manual read via manualslib/manualmachine."
+}
