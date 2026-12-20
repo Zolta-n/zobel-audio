@@ -1,0 +1,174 @@
+{
+  "id": "cayin-ha-6a-mk2",
+  "name": "HA-6A MK2",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 16000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 32000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 32,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 16,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 6,
+          "gainDb": 20
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "Cayin supplied specs in https://www.hifipig.com/?p=240647 'Input Impedance: RCA 32kΩ, XLR 16kΩ'; same in https://www.headphonezone.in/products/cayin-ha-6a-mk2 and https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-6a-mk2 ('Input impedance is 32 kohms (RCA) and 16 kohms (XLR)') – XLR figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "Cayin supplied specs in https://www.hifipig.com/?p=240647 'Input Impedance: RCA 32kΩ, XLR 16kΩ'; same in https://www.headphonezone.in/products/cayin-ha-6a-mk2 and https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-6a-mk2 ('Input impedance is 32 kohms (RCA) and 16 kohms (XLR)') – RCA figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifipig.com/?p=240647 (review, Build and Features): 'Cayin state that:' 'Single ended: Low -16Ω, Mid – 50Ω, High – 150Ω' / 'Balanced: Low – 32Ω, Mid – 100Ω, High – 300Ω'; the impedance switch 'affects both the output impedance as well as output power'. Not in the retailer spec tables – manufacturer figure relayed by a review. Low setting stored (lowest Zout) – balanced Low = 32 Ω (applied to the 4-pin XLR jack)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://www.hifipig.com/?p=240647 (review, Build and Features): 'Cayin state that:' 'Single ended: Low -16Ω, Mid – 50Ω, High – 150Ω' / 'Balanced: Low – 32Ω, Mid – 100Ω, High – 300Ω'; the impedance switch 'affects both the output impedance as well as output power'. Not in the retailer spec tables – manufacturer figure relayed by a review. Low setting stored (lowest Zout) – single-ended Low = 16 Ω (6.35 mm jack)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxOutputVrms": {
+      "source": "Preamp spec in https://www.hifipig.com/?p=240647 'Maximum output voltage: 6V'; same in https://www.headphonezone.in/products/cayin-ha-6a-mk2 and https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-6a-mk2 ('Maximum output voltage: 6 V')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.3.gainDb": {
+      "source": "Preamp spec in https://www.hifipig.com/?p=240647 'Gain: 20dB'; same in https://www.headphonezone.in/products/cayin-ha-6a-mk2 and https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-6a-mk2 ('Pre-out gain: 20 dB')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://en.cayin.cn/features/7/59/718.html",
+    "https://www.hifipig.com/?p=240647",
+    "https://www.headphonezone.in/products/cayin-ha-6a-mk2",
+    "https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-6a-mk2",
+    "https://www.moon-audio.com/products/ha-6a-mk2-desktop-tube-headphone-amplifier",
+    "https://bloomaudio.com/collections/all/products/cayin-ha-6a-mk2",
+    "https://soundnews.net/reviews/amplifiers/cayin-ha-6a-mk2-review-one-amplifier-endless-possibilities/"
+  ],
+  "notes": "KT88 push-pull headamp/preamp with separate PSU (umbilical); tubes 2× Genalex KT88 (EL34/KT66/6L6/6550/KT120/KT150 etc. rollable), 2× JJ 12AU7, 2× JJ GZ34/5AR4; UL/Triode switch; $2,999. Ports: XLR (inputs.0) + RCA (inputs.1) in; HP out 4-pin XLR (outputs.0), 6.35 mm (outputs.1), 4.4 mm balanced (outputs.2, attenuated for IEMs); RCA pre-out (outputs.3, rear switch selects pre-out or HP). Rated HP power UL / TR: 4-pin XLR 4500 / 3000 mW, 6.35 mm 3500 / 2300 mW, 4.4 mm 1000 / 650 mW per ch – NO test load in Cayin's table (hifiverse labels them '32 Ohms' in its own template field; not used), so maxVrms/maxCurrentMa/powerMw null. UL is the higher-power mode. Zout per impedance setting (Cayin via Hifi Pig): SE 16/50/150 Ω, BAL 32/100/300 Ω (Low/Mid/High) – Low stored; 4.4 mm Zout not stated (left null). HP: 10 Hz–26 kHz ±3 dB, THD+N 0.3% (1 kHz, 200 mW; hifiverse also '1 Vrms, 300 Ω'), S/N 104 dB(A), sensitivity 240–820 mV (varies with setting – line-in sensitivity left null). Pre-out: 6 V max, 20 dB gain, THD 0.2% @2 Vrms, S/N 98 dB(A), input sensitivity 200 mV; pre-out Zout not published. soundnews review says HP gain '20 dB … fixed' – likely the pre-out figure, not stored. Cayin Specs tab (en.cayin.cn/parameter/7/59/718.html) unreadable this run. No bench measurement found."
+}

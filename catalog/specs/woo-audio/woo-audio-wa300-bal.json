@@ -1,0 +1,75 @@
+{
+  "id": "woo-audio-wa300-bal",
+  "name": "WA300-BAL",
+  "category": "tube_amp_pp",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": null, "inputSensitivityVrms": null }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": null, "inputSensitivityVrms": null }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": { "kind": "line_in", "inputImpedanceOhm": null, "inputSensitivityVrms": null }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            { "ohm": 8, "watts": 25 },
+            { "ohm": 4, "watts": 25 }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.powerW": {
+      "source": "https://wooaudio.com/amplifiers/wa300bal ('Class-A, fully balanced, all-tube with in-house custom output transformers, zero feedback, 25 watts per channel'); https://addictedtoaudio.com.au/products/woo-audio-wa300-fully-balanced-integrated-power-amplifier ('25 watts per channel'); https://zh-tw.abyss-headphones.com/products/woo-audio-wa300-bal-power-amplifier-abyss-headphone-edition ('每聲道 25 瓦'). No load or THD condition stated; output transformer has switchable 8 Ω / 4 Ω taps ('Independent 4 or 8 ohms speaker outputs'), so the single rating is applied to each matching tap (as for McIntosh tap-rated amps) – verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "4 Ω tap: https://wooaudio.com/amplifiers/wa300bal ('Independent 4 or 8 ohms speaker outputs with WBT-0710Cu binding post'; impedance switched via front left dial); https://addictedtoaudio.com.au/products/woo-audio-wa300-fully-balanced-integrated-power-amplifier same (switchable 8/4 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "inputs", "index": 0, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 0, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 1, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 1, "field": "inputSensitivityVrms" },
+    { "portType": "inputs", "index": 2, "field": "inputImpedanceOhm" },
+    { "portType": "inputs", "index": 2, "field": "inputSensitivityVrms" },
+    { "portType": "outputs", "index": 0, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 0, "field": "gainDb" }
+  ],
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa300bal",
+    "https://addictedtoaudio.com.au/products/woo-audio-wa300-fully-balanced-integrated-power-amplifier",
+    "https://zh-tw.abyss-headphones.com/products/woo-audio-wa300-bal-power-amplifier-abyss-headphone-edition"
+  ],
+  "notes": "Fully balanced, dual-mono, Class-A, zero-feedback 300B integrated; $24,999 (Premium Tubes +$3,000: Takatsuki TA-300B + RCA 6SN7 NOS). TOPOLOGY CONFIRMED PUSH-PULL: wooaudio.com 'Each channel consists of one pair of 300B connected in push-pull configuration' and 'Each 6SN7 is connected in a push-pull configuration' (same on Addicted to Audio and ABYSS) → category tube_amp_pp matches devices.csv. Passive STEP-UP first stage, custom output transformers, dual motorized volume, remote, soft-start/tube-fault protection. Ports: inputs.0–1 XLR, inputs.2 RCA (WBT); one set of WBT binding posts with switchable 4/8 Ω taps (modelled as one speaker_out); no headphone out, no pre-out (ABYSS edition only adds a 4-pin XLR-to-banana adapter for driving ABYSS headphones from the speaker posts). Rated only: 25 W/ch (load/THD not stated – applied to both taps, verify); maker says it drives speakers 'down to 86dB sensitivity'. NOT published: gain, input impedance/sensitivity, output impedance/damping factor, FR, THD, S/N. No bench measurements found."
+}

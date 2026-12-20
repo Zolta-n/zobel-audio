@@ -1,0 +1,205 @@
+{
+  "id": "woo-audio-wds-1",
+  "name": "WDS-1",
+  "category": "dac",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": ["pcm"],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 2.2
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 4.4
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 120,
+      "thdPlusNPct": 0.002,
+      "chipset": "TI PCM1795"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.wooaudio.com/sources/wds1 ('offers resolution up to 24-bit, 192kHz for all inputs'; no DSD mentioned); https://www.audioadvisor.com/products/woo-audio-wds-1-digital-to-analog-converter-black and https://audioadvisor.com/wawds1-sil ('Sampling rate: up to 24-Bit, 192 kHz for all inputs'); owner's manual spec page https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 – PCM only, no source lists DSD",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('Sampling rate: up to 24-Bit, 192 kHz for all inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('Sampling rate: up to 24-Bit, 192 kHz for all inputs')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://www.wooaudio.com/sources/wds1 ('Ultra-low jitter USB 2.0 runs on Asynchronous mode'); https://audioadvisor.com/wawds1-sil ('Inputs: Asynchronous USB2.0, ...'); manual https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 ('Asynchronous USB 2.0')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – coaxial input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – coaxial input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – coaxial input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – optical (TOSLINK) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – optical (TOSLINK) input; 192 kHz over TOSLINK is the maker's 'all inputs' claim, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – optical (TOSLINK) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – AES/EBU (XLR) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – AES/EBU (XLR) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "Same as inputs.0: https://www.wooaudio.com/sources/wds1 ('up to 24-bit, 192kHz for all inputs'); https://audioadvisor.com/wawds1-sil ('up to 24-Bit, 192 kHz for all inputs') – AES/EBU (XLR) input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "https://audioadvisor.com/wawds1-sil and https://www.audioadvisor.com/products/woo-audio-wds-1-digital-to-analog-converter-black ('Max output: 2.2vRMS@RCA, 4.4vRMS@XLR'); owner's manual spec page https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 same. Current maker page https://www.wooaudio.com/sources/wds1 instead says 'Maximum output can be set at either two or four volts' (not split per jack) – stored the per-jack manual figure, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://audioadvisor.com/wawds1-sil and https://www.audioadvisor.com/products/woo-audio-wds-1-digital-to-analog-converter-black ('Max output: 2.2vRMS@RCA, 4.4vRMS@XLR'); owner's manual spec page https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 same. Current maker page https://www.wooaudio.com/sources/wds1 instead says 'Maximum output can be set at either two or four volts' (not split per jack) – stored the per-jack manual figure, verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://audioadvisor.com/wawds1-sil ('S/N: 120dB'); owner's manual spec page https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 same – rated S/N used as dynamic-range proxy (weighting/reference not stated), as in other S/N-only records",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://audioadvisor.com/wawds1-sil ('Distortion: <0.002%'); owner's manual spec page https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 same – upper bound; maker says distortion/THD, not THD+N; level/frequency not stated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://audioadvisor.com/wawds1-sil ('Chipset: PCM1795 D/A'); manual https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18 same; https://www.wooaudio.com/sources/wds1 ('Texas Instrument 24-Bit/192kHz DAC chip', no part number)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    { "portType": "outputs", "index": 0, "field": "outputImpedanceOhm" },
+    { "portType": "outputs", "index": 1, "field": "outputImpedanceOhm" }
+  ],
+  "sources": [
+    "https://www.wooaudio.com/sources/wds1",
+    "https://audioadvisor.com/wawds1-sil",
+    "https://www.audioadvisor.com/products/woo-audio-wds-1-digital-to-analog-converter-black",
+    "https://www.manualsdir.com/manuals/648516/woo-audio-wds-1.html?page=18",
+    "https://hometechnologyreview.com/woo-audio-wds-1-usb-digital-to-analog-converter/",
+    "https://positive-feedback.com/Issue61/woo_audio.htm"
+  ],
+  "notes": "Solid-state 24/192 DAC with digital volume (can drive a power amp directly), Sharp/Slow filter, VFD; $1,599 (was $1,199 at 2012–13 launch per Positive Feedback / Home Technology Review – long-running model, no revision number published). Ports: USB-B (async UAC2), coaxial, optical (TOSLINK), AES/EBU (XLR) in; RCA (outputs.0) + XLR (outputs.1) out. Coax connector conflict: current wooaudio.com 'coaxial (RCA)' vs manual 'Coaxial BNC' – connector enum 'coax' either way; checker confirm. Rated (manual + Audio Advisor): PCM1795, 24/192 all inputs, 2.2 Vrms RCA / 4.4 Vrms XLR, 10 Hz–20 kHz ±0.5 dB, distortion <0.002%, S/N 120 dB. Output level conflict: wooaudio.com now says max output 'set at either two or four volts' (setting, not per jack) – manual per-jack figures stored, verify. No DSD in any source. NOT published: analogue output impedance, jitter/clock data, dynamic range proper. No bench measurements found."
+}

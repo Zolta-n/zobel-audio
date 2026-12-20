@@ -1,0 +1,197 @@
+{
+  "id": "cayin-ha-300-mk3",
+  "name": "HA-300 MK3",
+  "category": "headphone_amp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12500,
+          "inputSensitivityVrms": 1.3
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 25000,
+          "inputSensitivityVrms": 1.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 8
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 15.8,
+          "inputSensitivityVrms": 1.3
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "Cayin spec table as copied by https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/ (headphone section) 'Input Impedance: 25kΩ (RCA), 12.5kΩ (XLR)'; same on https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-300-mk3, https://levelaudio.it/en/startseite/415-cayin-ha-300-mk3.html and https://en.homecinesolutions.fr/p/31804-cayin-ha-300-mk3. Cayin's own Specs tab (https://en.cayin.cn/parameter/7/59/730.html) could not be read this run – XLR figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "Cayin spec table as copied by https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/ (headphone section) 'Input Impedance: 25kΩ (RCA), 12.5kΩ (XLR)'; same on https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-300-mk3, https://levelaudio.it/en/startseite/415-cayin-ha-300-mk3.html and https://en.homecinesolutions.fr/p/31804-cayin-ha-300-mk3. Cayin's own Specs tab (https://en.cayin.cn/parameter/7/59/730.html) could not be read this run – RCA figure",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "Speaker-section spec as copied by https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/: 'Input Sensitivity: 1300mV' (speaker output, rated 8W+8W) – one figure, input (RCA/XLR) not stated, applied to both line inputs. Headphone section lists 'Sensitivity: 250mV–1200mV' (varies with L/M/H impedance setting) – not stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "Speaker-section spec as copied by https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/: 'Input Sensitivity: 1300mV' (speaker output, rated 8W+8W) – one figure, input (RCA/XLR) not stated, applied to both line inputs. Headphone section lists 'Sensitivity: 250mV–1200mV' (varies with L/M/H impedance setting) – not stored",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/ speaker section 'Rated Output: 8W+8W', 'Output Impedance: 4–8Ω' (load range), THD <1% (1kHz, 3W), <5% at rated output; https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-300-mk3 '8 W per channel into 4–8 ohms'; https://levelaudio.it/en/startseite/415-cayin-ha-300-mk3.html '8W+8W'. Stored at 8 Ω only – 4 Ω point not separately rated (HCS paraphrase '8 W + 8 W … for 4–8 Ω loads' – checker confirm). https://www.moon-audio.com/products/ha-300-mk3-tube-headphone-amplifier still marks the MK3 speaker figure 'UNCONFIRMED' (MK2 was 8 W/8 Ω)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ / https://www.jaben.co.th/shop/cayin-ha-300mk3/ speaker section 'Output Impedance: 4–8Ω' (rated load range); https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-300-mk3 'into 4-8 ohms'; https://en.cayin.cn/newsDetails/10/24/731.html lists speaker output terminals. Lowest rated load = 4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: gain = 20·log10(sqrt(P×R)/Vin) = 20·log10(sqrt(8 W × 8 Ω)/1.3 V) = 20·log10(8.0/1.3) = 15.78 dB, from rated 8 W (8 Ω) and speaker input sensitivity 1300 mV (https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/, https://www.jaben.co.th/shop/cayin-ha-300mk3/); input (RCA/XLR) for the sensitivity not stated",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "Speaker-section spec as copied by https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/ and https://www.jaben.co.th/shop/cayin-ha-300mk3/: 'Input Sensitivity: 1300mV' (speaker output, rated 8W+8W) – one figure, input (RCA/XLR) not stated, applied to both line inputs. Headphone section lists 'Sensitivity: 250mV–1200mV' (varies with L/M/H impedance setting) – not stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ],
+  "sources": [
+    "https://en.cayin.cn/newsDetails/10/24/731.html",
+    "https://en.cayin.cn/features/7/59/730.html",
+    "https://hifonix.co.uk/detail/cayin-ha-300-mk3-headphone-amplifier/",
+    "https://www.jaben.co.th/shop/cayin-ha-300mk3/",
+    "https://www.hifiverse.io/components/headphones-extra/headphones-amps/ha-300-mk3",
+    "https://levelaudio.it/en/startseite/415-cayin-ha-300-mk3.html",
+    "https://en.homecinesolutions.fr/p/31804-cayin-ha-300-mk3",
+    "https://www.moon-audio.com/products/ha-300-mk3-tube-headphone-amplifier",
+    "https://bloomaudio.com/collections/dacs-and-amps/products/cayin-ha-300-mk3",
+    "https://www.stereoindex.com/news/amplifiers/cayin-ha-300-mk3-flagship-300b-tube-headphone-amp-with-class-a-power/"
+  ],
+  "notes": "300B SET Class-A headphone + speaker amp, separate PSU; tubes 2× Genalex PX300B, 2× JJ 6SN7, 2× JJ GZ34/5AR4; point-to-point, Duelund caps; $4,399. Ports: XLR (inputs.0) + RCA (inputs.1) line in; one pair of speaker terminals (outputs.0); HP out 4-pin XLR (outputs.1), 6.35 mm (outputs.2), 4.4 mm balanced (outputs.3, attenuated for IEMs). No pre-out/line out (HCS: none; not in spec table). Rated HP power per jack: 4-pin XLR 6500 mW+6500 mW, 6.35 mm 6000+6000 mW, 4.4 mm 1600+1600 mW – NO test load stated by any source (impedance selector L 8–65/M 65–300/H 300–600 Ω; Moon/Level copy 8–64/65–250/251–600 Ω), so HP maxVrms/maxCurrentMa/powerMw cannot be derived and are null; HP Zout and gain unpublished. HP: 12 Hz–35 kHz ±3 dB, THD <1% (1 kHz, 1500 mW), S/N 100 dB(A), sensitivity 250–1200 mV. Speaker: 8 W+8 W, 4–8 Ω, 10 Hz–35 kHz ±3 dB, THD <1% (1 kHz, 3 W), S/N 102 dB(A), sensitivity 1300 mV; speaker Zout/damping not published. Line-in sensitivity stored as the speaker figure (1.3 V). Cayin Specs tab (en.cayin.cn/parameter/7/59/730.html) unreadable this run (JS/blocked) – values from retailer copies of the Cayin table (Hifonix, Jaben). No bench measurement found (Stereophile measured the CS-300B integrated, a different model)."
+}

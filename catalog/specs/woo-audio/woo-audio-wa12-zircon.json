@@ -1,0 +1,222 @@
+{
+  "id": "woo-audio-wa12-zircon",
+  "name": "WA12 Zircon",
+  "category": "headphone_amp",
+  "manufacturer": "Woo Audio",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "xlr4",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 13.96,
+          "maxCurrentMa": 968.2,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 7500
+            },
+            {
+              "ohm": 30,
+              "mw": 6500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": true,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": 13.96,
+          "maxCurrentMa": 968.2,
+          "powerMw": [
+            {
+              "ohm": 8,
+              "mw": 7500
+            },
+            {
+              "ohm": 30,
+              "mw": 6500
+            }
+          ]
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 1,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://wooaudio.com/amplifiers/wa12-zircon ('Ultra-low output impedance @ 1Ω'); same on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order, https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier and https://6moons.com/?p=155065 – single device-level figure, applied to the female 4-pin XLR jack",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(6.5 W × 30 Ω) = 13.96 V from rated 6.5 W @30 Ω (highest-impedance load rated; 7.5 W @8 Ω → 7.75 V) – lower bound, swing into 300–600 Ω unpublished. https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(7.5 W / 8 Ω) = 968.2 mA from rated 7.5 W @8 Ω. https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://wooaudio.com/amplifiers/wa12-zircon ('Ultra-low output impedance @ 1Ω'); same on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order, https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier and https://6moons.com/?p=155065 – single device-level figure, applied to the 4.4 mm Pentaconn jack",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: V = sqrt(P·R) = sqrt(6.5 W × 30 Ω) = 13.96 V from rated 6.5 W @30 Ω (highest-impedance load rated; 7.5 W @8 Ω → 7.75 V) – lower bound, swing into 300–600 Ω unpublished. https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: I = sqrt(P/R) = sqrt(7.5 W / 8 Ω) = 968.2 mA from rated 7.5 W @8 Ω. https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://wooaudio.com/amplifiers/wa12-zircon ('7.5 Watts (7,500mW) per channel @ 8 Ohms', '6.5 Watts (6,500mW) per channel @ 30 Ohms'); identical on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order and https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier; 6moons news https://6moons.com/?p=155065 '7.5wpc into 8Ω, 6.5wpc into 30Ω' – per-jack split not published; applied to the balanced dynamic-headphone jacks only (WA22 precedent), not to TR or 6.3 mm SE",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.3.outputImpedanceOhm": {
+      "source": "https://wooaudio.com/amplifiers/wa12-zircon ('Ultra-low output impedance @ 1Ω'); same on https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order, https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier and https://6moons.com/?p=155065 – single device-level figure, applied to the 6.3 mm SE jack (not split per jack)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://wooaudio.com/amplifiers/wa12-zircon",
+    "https://abyss-headphones.com/products/wa12-zircon-solid-state-flagship-headphone-amplifier-pre-order",
+    "https://addictedtoaudio.com.au/products/woo-audio-wa12-zircon-flagship-headphone-amplifier",
+    "https://6moons.com/?p=155065"
+  ],
+  "notes": "Solid-state flagship ('8 current amplifiers per channel'), linear PSU + internal battery (16+ h), $7,999. Ports (wooaudio.com, Abyss, Addicted To Audio, 6moons): 2× XLR + 1× WBT RCA in; HP out: true-ribbon male 4-pin XLR (outputs.0, Abyss AB-1266 TR direct drive), female 4-pin XLR (outputs.1), 4.4 mm Pentaconn balanced (outputs.2), 6.3 mm SE (outputs.3); no pre-out listed. Rated: 7.5 W/ch @8 Ω, 6.5 W/ch @30 Ω (not split per jack, applied to balanced dynamic jacks), Zout 1 Ω, FR 20 Hz–90 kHz full output, THD <0.005%, S/N >110 dB. maxVrms 13.96 V is a lower bound from the 30 Ω rating. NOT published: input impedance, input sensitivity, gain, TR-port current/voltage, SE power. No bench measurements or full reviews found.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    }
+  ]
+}
