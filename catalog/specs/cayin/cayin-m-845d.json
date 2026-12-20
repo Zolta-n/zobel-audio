@@ -1,0 +1,118 @@
+{
+  "id": "cayin-m-845d",
+  "name": "M-845D",
+  "category": "tube_amp_se",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.5
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 60
+            },
+            {
+              "ohm": 4,
+              "watts": 60
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 29.3,
+          "inputSensitivityVrms": 0.75
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf (Cayin M-845D Chinese manual) '【输入阻抗】 100kΩ'; https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 'Impédance d'entrée : 100 kohms' – one figure, applied to RCA and XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf (Cayin M-845D Chinese manual) '【输入阻抗】 100kΩ'; https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 'Impédance d'entrée : 100 kohms' – one figure, applied to RCA and XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf '【灵敏度】 RCA:750mV BALANCE:1500mV'; https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 750 mV RCA",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf '【灵敏度】 RCA:750mV BALANCE:1500mV'; https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 1500 mV XLR",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf '【额定输出功率】 60W' (per monoblock, load not stated); https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 'jusqu'à 60 watts'. Stored on 8 Ω and 4 Ω taps (precedent; 16 Ω tap also exists) – verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf '请使用阻抗为4Ω、8Ω或16Ω的音箱' (use 4/8/16 Ω speakers; 6 Ω safe on 4 or 8 Ω tap); https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d 'Impédance de sortie : 4, 8 et 16 ohms' – lowest 4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: gain = 20·log10(sqrt(P×R)/Vin) = 20·log10(sqrt(60 W × 8 Ω)/0.75 V) = 20·log10(21.91/0.75) = 29.3 dB, from rated 60 W (8 Ω tap assumed) and RCA sensitivity 750 mV (https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf); XLR 1500 mV → 6 dB lower",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf RCA sensitivity 750 mV (RCA figure used for the speaker output)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://www.cayin.cn/uploads/news/20220318/9ea27f1357d7f53bc39d5a4769d99c0f.pdf",
+    "https://www.son-video.com/article/haute-fidelite-amplificateurs-amplis-de-puissance/cayin/m-845d",
+    "https://en.cayin.cn/features/8/58/541.html",
+    "https://en.cayin.cn/parameter/8/58/541.html",
+    "https://hifihub.ai/products/cayin-m-845d",
+    "https://www.audioexcellence.ca/products/cayin-cs-845m-tube-power-amplifier"
+  ],
+  "notes": "Single-ended class A 845 monoblock (sold as a pair); record is ONE monoblock. Tubes per amp (Cayin manual): 845×2, 300B×1 driver (TJ Full Music), 6SN7×3; Cayin features page/retailers say 'an 845' – manual table says ×2 (parallel SE, consistent with 60 W). Switchable NFB 0/−2/−3/−4/−5 dB, bias meter, WBT terminals, gain selector (Son-Video). Ports: inputs.0 RCA, inputs.1 XLR (BALANCE); outputs.0 speaker terminals 0/4/8/16 Ω taps. Rated (Cayin Chinese manual): 60 W (load not stated → stored at 8 and 4 Ω, verify), FR 15 Hz–28 kHz −3 dB, THD 0.3% 1 W/1 kHz (5% rated), S/N 89 dB, sensitivity RCA 750 mV / XLR 1500 mV, Zin 100 kΩ, 380 W consumption (Son-Video; per amp or pair unclear). Gain derived 29.3 dB from RCA. Different product from CS-845M/9084D MK2 (28 W, 1× 845, RCA only). audioexcellence.ca 'CS-845M' page text matches this M-845D tube line-up. en.cayin.cn Specs tab unreadable. Not published: damping factor/output impedance. No bench measurement found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

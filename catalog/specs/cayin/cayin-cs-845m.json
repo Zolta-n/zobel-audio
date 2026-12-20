@@ -1,0 +1,92 @@
+{
+  "id": "cayin-cs-845m",
+  "name": "CS-845M",
+  "category": "tube_amp_se",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 28
+            },
+            {
+              "ohm": 4,
+              "watts": 28
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 23.5,
+          "inputSensitivityVrms": 1.0
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair 'Input impedance: 100 kΩ'; https://www.audioemotion.co.uk/cayin-9084d-mk2-cs-845m-845-class-a-mono-power-amplifier-pair---type-uk-14905-p.asp 'Input impedance: 100 k'; https://elusivedisc.com/cs-845m-monoblock-amplifers '100 kohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair 'Input sensitivity: 1000 mV' (single source)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair, https://www.audioemotion.co.uk/cayin-9084d-mk2-cs-845m-845-class-a-mono-power-amplifier-pair---type-uk-14905-p.asp and https://elusivedisc.com/cs-845m-monoblock-amplifers 'Output power: 28 Watts RMS' (per monoblock, load not stated). Stored on 8 Ω and 4 Ω taps (precedent; 16 Ω tap also exists) – verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair 'Speaker impedance: 4 Ω, 8 Ω, 16 Ω' (taps) – lowest 4 Ω (single source)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: gain = 20·log10(sqrt(P×R)/Vin) = 20·log10(sqrt(28 W × 8 Ω)/1.0 V) = 20·log10(14.97/1.0) = 23.5 dB, from rated 28 W (8 Ω tap assumed) and 1000 mV sensitivity (https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair 'Input sensitivity: 1000 mV' (single source)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.vinylrevival.com.au/products/cayin-cs-845m-class-a-mono-block-valve-power-amplifier-pair",
+    "https://www.audioemotion.co.uk/cayin-9084d-mk2-cs-845m-845-class-a-mono-power-amplifier-pair---type-uk-14905-p.asp",
+    "https://elusivedisc.com/cs-845m-monoblock-amplifers",
+    "https://www.audioexcellence.ca/products/cayin-cs-845m-tube-power-amplifier"
+  ],
+  "notes": "Single-ended class A 845 monoblock, sold as a pair; record is ONE monoblock. = Cayin 9084D MK2 (Audio Emotion title 'Cayin 9084D MK2 (CS-845M)'). Tubes per amp: 1× 845, 1× 300B driver, 1× 6SL7, 1× 6SN7, 1× 22ED4 rectifier. Ports: inputs.0 one RCA ('1 x Chinch', no XLR listed); outputs.0 speaker terminals with 4/8/16 Ω taps. Rated: 28 W RMS (load not stated → stored at 8 and 4 Ω, verify), FR 15 Hz–33 kHz −3 dB, THD 2% 1 kHz, S/N 89 dB A, Zin 100 kΩ, sensitivity 1000 mV (Vinyl Revival only, verify). Gain derived 23.5 dB. NOT THE SAME AS M-845D: Cayin's current M-845D (Chinese manual) is 60 W, 2× 845 + 300B + 3× 6SN7, RCA 750 mV / XLR 1500 mV, 15 Hz–28 kHz – own record cayin-m-845d. Elusive Disc lists CS-845M as Discontinued ($8,699.99). CAUTION: audioexcellence.ca's 'CS-845M' page (CA$11,500, no spec table) describes the M-845D tube line-up (3× 6SN7, TJ 300B) – that listing is likely the M-845D sold under the old name; price/pair status unconfirmed. Not published: damping factor/output impedance. No bench measurement found.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ]
+}

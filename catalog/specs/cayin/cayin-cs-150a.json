@@ -1,0 +1,161 @@
+{
+  "id": "cayin-cs-150a",
+  "name": "CS-150A",
+  "category": "tube_amp_pp",
+  "manufacturer": "Cayin",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.38
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 0.38
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": null,
+          "inputSensitivityVrms": 1.2
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 37.4,
+          "inputSensitivityVrms": 0.38
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf 'Input Impedance: 100kΩ'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input impedance: 100 kΩ' (HCS https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver has the rows shifted – lists 100 kΩ as 'output impedance')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf '380mV (Integrated)'; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver '380 mV (Integrated)'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input sensitivity: 380 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf 'Input Impedance: 100kΩ'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input impedance: 100 kΩ' (HCS https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver has the rows shifted – lists 100 kΩ as 'output impedance')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf '380mV (Integrated)'; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver '380 mV (Integrated)'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input sensitivity: 380 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf 'Input Impedance: 100kΩ'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input impedance: 100 kΩ' (HCS https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver has the rows shifted – lists 100 kΩ as 'output impedance') – single Zin figure for all inputs, applied to XLR (verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf '1200mV (Pre-In)'; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver '1200 mV (Pre-input)' (in the shifted Zin row)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf '100W+100W (Class AB Ultra-linear RMS)', '55W+55W (Triode RMS)', load not stated; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver 100/55 W (8 Ω per overview); https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html '2 x 100 W at 4 and 8 ohms in ultra-linear mode'. Stored UL on both taps (no per-tap rating from Cayin – verify)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf speaker terminals 4 Ω and 8 Ω; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver 'Speaker outputs: 4 Ω, 8 Ω' – lowest 4 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: gain = 20·log10(sqrt(P×R)/Vin) = 20·log10(sqrt(100 W × 8 Ω)/0.38 V) = 20·log10(28.28/0.38) = 37.4 dB, from rated ultralinear 100 W (8 Ω tap assumed) and integrated input sensitivity 380 mV",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "Cayin spec sheet https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf '380mV (Integrated)'; https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver '380 mV (Integrated)'; https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html 'Input sensitivity: 380 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "inputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://en.cayin.cn/uploads/news/20220215/a7af179f32d7594f6a155fc98832d52f.pdf",
+    "https://en.homecinesolutions.fr/p/29063-cayin-cs-150a-silver",
+    "https://en.homecinesolutions.fr/p/29064-cayin-cs-150a-black",
+    "https://www.sonovente.com/en-gb/cayin-cs-150a-silver-p123621.html",
+    "https://6moons.com/newsroom_articles/cs-150a",
+    "https://www.theaudiotailor.com.au/blogs/reviews/cayin-cs-150a-integrated-amplifier-review-a-masterclass-in-tube-amplification"
+  ],
+  "notes": "Push-pull class AB integrated (Cayin spec sheet: push-pull, Class AB, switchable ultralinear/triode – PP confirmed): 4× Tung-Sol KT150, 4× Tung-Sol 6SN7, 1× RCA 22DE4 rectifier. Ports (Cayin spec sheet/HCS/Sonovente): inputs.0–1 RCA line (LINE1–2), inputs.2 XLR balanced line, inputs.3 RCA Pre-In (power-amp direct, 1200 mV); outputs.0 speaker terminals with 4 Ω and 8 Ω taps (one speaker_out). No headphone, pre-out or sub out listed. Rated: 100 W+100 W UL / 55 W+55 W triode RMS (load not stated by Cayin; stored UL on 8 and 4 Ω taps, verify), FR 9 Hz–50 kHz −3 dB, THD 2% 1 kHz, S/N 90 dB, sensitivity 380 mV integrated / 1200 mV Pre-In, Zin 100 kΩ (single figure; applied to RCA and, verify, XLR), 520 W max, 34 kg. Speaker gain derived from UL 100 W + 380 mV (37.4 dB). HCS spec table rows are shifted (Pre-In 1200 mV in the Zin row, 100 kΩ as 'output impedance') – Cayin sheet used. Not published: XLR sensitivity, Pre-In Zin, damping factor/output impedance. No bench measurement found (Audio Tailor review listening-only)."
+}
