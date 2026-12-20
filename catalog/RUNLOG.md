@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-21 04:38 (Asia/Shanghai; 20:38 UTC Dec 20) – batch 106, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 14 (graham-audio-ls8-1f, ls3-1, ls5-8, ls5-5, ls5-5f, ls4-4f, votu-mirama, votu; kudos-titan-505, cardea-super-10a, cardea-super-20a, cardea-c10, cardea-c20, titan-606); needs_review: 1 (graham-audio-ls5-1: data only from hifiverse aggregator, not on any dealer list, status unconfirmed). Measured: Hi-Fi News Cardea C20 (85.5 dB mean, min 6.96 Ω); rest rated/derived. Graham done; Kudos continues at kudos-titan-707 (122 todo rows left).
+- For the checker / owner: no Graham power handling published anywhere → top of amp range estimated_typical/verify on all; Graham min Z null throughout. LS3/1 single source (hificentre). VOTU Mirama nominal 8 Ω from one Greek dealer only (verify); VOTU still on Stone Audio but not Gig Harbor US list (lineup open). Kudos rates at 1 W/1 m → 2.83 V derived (Titan 505 at 6 Ω +1.25 dB). Super 10A/20A min 7 Ω from Hi-Fi Pig launch text (lower bound, verify). Old Super 10/20 and Titan 707 active HFN data not used.
+- Checked: 15 (clearaudio-emotion-se, innovation-revolver-se, nano-phono-v2 from batch 104 + 12 of batch 105; graham-audio-ls6-f, ls5-9f, ls8-1 left for next run): 15 checked, 0 needs_review, no wrong values. Statement Phono line input sensitivity null→4 V @ +12 dB (manual, verify); Basic V2 max out verify→filled; Revolver SE cartridge source ?p=1008→?p=1010.
+- Owner decisions still open: as batch 105 + Statement Phono phono/line gain combination (noise figures quoted at +50/+70 dB) (new); speaker min Z from manufacturer "never below X Ω" text (Kudos) (new).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (CRLF kept). Phase 2 commit subject miscounts (says 8 Graham + 5 Kudos; actually 9 + 6 incl. needs_review – body correct). Blocked: kudosaudio.com, grahamaudio.co.uk, stoneaudio.co.uk collection page, manualmachine.com, stereo-magazine.com (redirect); clearaudio.de pages opened when search-returned.
+- Validator: 0 errors, 423 warnings (1544 files; no new warnings).
+
 ## 2026-12-21 00:38 (Asia/Shanghai; 16:38 UTC Dec 20) – batch 105, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (clearaudio-nano-phono-v2-headphone, compact-phono, smart-phono-v2, smart-phono-v2-headphone, basic-v2, balance-v2, balance-reference-phono, statement-phono; graham-audio-ls3-5, ls3-5a, ls5-9, ls6, ls6-f, ls5-9f, ls8-1); needs_review: 0. Measured: AUDIO 03/2019 Balance V2 (MM C 640 pF, MC 530 Ω), Hi-Fi World LS5/9 (87 dB), Audio (PL) LS6 (82 dB vs rated 87, min 7 Ω), Alpha Audio LS8/1 (min ≥8 Ω, lower bound); rest rated/derived. Clearaudio done; Graham continues at graham-audio-ls8-1f (137 todo rows left).
