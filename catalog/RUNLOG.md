@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-22 12:38 (Asia/Shanghai; 04:38 UTC) – batch 112, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (accuphase-c-2300, p-4600, a-48s, dp-470, dp-570s, dc-500, c-57, c-2900, a-80, p-7500, a-300, dp-770, dc-1000, dp-1000, c-3900s); needs_review: 0. Measured: Stereophile A-300 (11/2023: 210/385/610 W, Zin, Zout 0.14 Ω incl. cable), fidelity P-7500 power (312/620 W); rest rated/derived. Accuphase done; Audio Research continues at audio-research-i-70 (32 todo rows left).
+- For the checker / owner: **HS-LINK (Accuphase RJ-45) mapped to connector `i2s`** on DP-570S/DP-770/DP-1000/DC-500/DC-1000 – must not match other brands' I²S; drop or add a dedicated connector (owner decide). A-48S/A-80/A-300: EN vs JP catalog disagree on which loads are "music signals only" (JP used, 2 Ω stored as continuous) – confirm in PDF. All Accuphase values from WebFetch summaries (tip from checker: JP catalog accuphase.co.jp/cat/<model>.pdf and DE accuphase.com/cat/<model>_g.pdf open via WebFetch once search-returned). DP-470 output only from dealer copies. C-3900S RCA input count 6 vs 7; AD-2900 board in lineup note not found. Preamp HP outputs 2 V/40 Ω stored as lower bounds. DC-500 chip count unclear; DSD 22.5/11.2 stored as 22.6/11.3 per types.ts naming. A-300 Zout measured incl. cable vs DF 1000 → 0.008.
+- Checked: 15 (all of batch 111): 11 checked, 4 needs_review (**krell-solo-375-xd/575-xd: rated Zin 100k/200k vs ~4.9k measured on non-XD Solo 575**; krell-ksa-i400: Zin 34k/17k vs 100k/50k unmeasured; accuphase-e-6000: sensitivity/Zin/gain/pre-out single-source altovolume.it). Fixed: **E-4000 Zout 0.089 → 0.054 Ω** (STEREO DF at 63 Hz, not 14 kHz). Illusion II: added RCA max out 8 V, HP 3 V/94 mA (Cloney, lower bounds). Vanguard: manual confirmed, krell.industries page is a generic template. E-700/E-800S 4/2 Ω stored ratings are music-signal-only (noted).
+- Owner decisions still open: as batch 111 + HS-LINK connector (new); amp Zout measured incl. cable vs DF-derived (recurring: KMA-i800, A-300); storing music-signal-only power ratings (E-700/E-800S) (new).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (LF kept). Blocked: accuphase.com/.co.jp via curl and non-search-returned URLs, soundapproach.com (403), altovolume.it, theabsolutesound.com KSA-i400, soundline A-300 page, Stereophile A-300 spec sidebar.
+- Validator: 0 errors, 452 warnings (1628 files; no new warnings).
+
 ## 2026-12-22 08:38 (Asia/Shanghai; 00:38 UTC) – batch 111, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (krell-duo-175-xd, duo-125-xd, illusion-ii, solo-375-xd, solo-575-xd, ksa-i400, k-300p, vanguard-universal-dac, illusion, kma-i800; accuphase-e-3000, e-4000, e-700, e-6000, e-800s); needs_review: 0. Measured: HFN KSA-i400 and Illusion II, Stereophile KMA-i800 (3/2024), STEREO E-4000 (7/2023); rest rated/derived. Krell done; Accuphase continues at accuphase-c-2300 (47 todo rows left).
