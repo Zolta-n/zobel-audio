@@ -14,7 +14,9 @@
           "kind": "phono_out",
           "cartridgeType": "mc",
           "outputVoltageMv": 0.64,
-          "internalImpedanceOhm": 12
+          "internalImpedanceOhm": 12,
+          "recommendedLoadImpedanceOhm": 100,
+          "recommendedLoadCapacitancePf": 1000
         }
       },
       {
@@ -45,7 +47,7 @@
       "status": "filled"
     },
     "outputs.0.internalImpedanceOhm": {
-      "source": "https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik: 'Impedance: 12 Ohms'",
+      "source": "https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik: 'Impedance: 12 Ohms'; Ekstatik 12 Ω also on docs page only (linn.co.uk product page lists no impedance)",
       "confidence": "rated",
       "status": "filled"
     },
@@ -63,6 +65,17 @@
       "source": "https://docs.linn.co.uk/wiki/index.php/Urika_II: '192k/24bit PCM'",
       "confidence": "rated",
       "status": "filled"
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.linn.co.uk/turntables/components/ekstatik: 'Load Resistance 100 Ω'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik: 'Recommended Load: 42Ω ~ 1kΩ (determine optimum by listening)' – 100 Ω baseline as for Koil/Kendo",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://www.linn.co.uk/turntables/components/ekstatik: 'Load Capacitance 1nF'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik: 'Recommend capacitance: 1 nF' → 1000 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
     }
   },
   "missing_fields": [],
@@ -71,7 +84,9 @@
     "https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik",
     "https://docs.linn.co.uk/wiki/index.php/Urika_II",
     "https://www.linn.co.uk/turntables/components/urika-ii",
-    "https://www.linn.co.uk/us/turntables/klimax-lp12"
+    "https://www.linn.co.uk/us/turntables/klimax-lp12",
+    "https://www.linn.co.uk/turntables/components/ekstatik",
+    "https://audiot.co.uk/p-33732-linn-klimax-lp12-linn-audio-t.aspx"
   ],
-  "notes": "Klimax LP12 package: Klimax Radikal, Keel SE, Ekos SE, Ekstatik MC, Urika II in suspended base. Urika II is a DIGITAL phono stage: outputs are TOSLINK (192k/24 PCM, outputs.1) and Exakt Link (lossless, needs Exakt-enabled Linn DS/DSM; no port type, not modelled). No analogue line output exists, so no line_out port (runbook says add line_out for built-in stage - not applicable). outputs.0 = Ekstatik cartridge data per runbook; NOT externally exposed (tonearm wired to Urika II), connector nominal - checker/lead decide whether to keep. Ekstatik: 0.45 mV @3.54 cm/s (0.64 mV @5 cm/s derived), 12 ohm, recommended load '42 ohm ~ 1 kohm (by listening)' - range, not stored; 2.0 g VTF. Linn spec table still says 'Urika/II moving coil phono stage'."
+  "notes": "Klimax LP12 package: Klimax Radikal, Keel SE, Ekos SE, Ekstatik MC, Urika II in suspended base. Urika II is a DIGITAL phono stage: outputs are TOSLINK (192k/24 PCM, outputs.1) and Exakt Link (lossless, needs Exakt-enabled Linn DS/DSM; no port type, not modelled). No analogue line output exists, so no line_out port (runbook says add line_out for built-in stage - not applicable). outputs.0 = Ekstatik cartridge data per runbook; NOT externally exposed (tonearm wired to Urika II), connector nominal - checker/lead decide whether to keep. Ekstatik: 0.45 mV @3.54 cm/s (0.64 mV @5 cm/s derived), 12 ohm, recommended load '42 ohm ~ 1 kohm (by listening)' - range, not stored; 2.0 g VTF. Linn spec table still says 'Urika/II moving coil phono stage'. Check (2026-12-21): all values re-confirmed (Ekstatik 0.45 mV @3.54 cm/s ×5/3.54 = 0.64 mV OK; 12 Ω; Urika II TOSLINK 192k/24). Added recommended load 100 Ω + 1 nF from linn.co.uk Ekstatik page (were null; same values as Kendo/Koil records). Urika II confirmed as standard (Audio T: no analogue RCA/XLR output; analogue Urika available as an option – not modelled). Open owner points unchanged: cartridge output convention (Kendo record stores 0.45 @3.54 as published) and keeping the internal-only phono_out."
 }

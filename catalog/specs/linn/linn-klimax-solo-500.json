@@ -43,7 +43,7 @@
               "watts": 500
             }
           ],
-          "ratedMinImpedanceOhm": null,
+          "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.01,
           "gainDb": 28.6,
           "inputSensitivityVrms": 1.66
@@ -94,15 +94,14 @@
       "source": "derived: sqrt(250x8)=44.72 V / 10^(28.6/20) -> 1.66 V (RCA path); XLR 3.32 V",
       "confidence": "derived",
       "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0: lowest rated load '500W into 4Ω' (no 2 Ω rating); lowest-rated-load convention as in other records (e.g. linn-selekt-dsm-edition-hub)",
+      "confidence": "rated",
+      "status": "filled"
     }
   },
-  "missing_fields": [
-    {
-      "portType": "outputs",
-      "index": 0,
-      "field": "ratedMinImpedanceOhm"
-    }
-  ],
+  "missing_fields": [],
   "sources": [
     "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0",
     "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-specifications",
@@ -110,5 +109,5 @@
     "https://docs.linn.co.uk/wiki/index.php/FAQ:Klimax_Solo_500",
     "https://www.linn.co.uk/power-amps/klimax-solo-500"
   ],
-  "notes": "Compact mono power amp (current Klimax Solo 500, not the 2008 Klimax 500 Solo). Ports: inputs.0 RCA, inputs.1 balanced XLR; RCA+XLR passthrough not modelled; one pair binding posts. Rated (docs.linn.co.uk + Stereophile spec sidebar): 250 W/8, 500 W/4 ohm, gain 28.6/22.6 dB, Zout 0.01 ohm. Stereophile measured: clipping 265/525 W, Zin 29.8k RCA / 14.5k XLR, gain = rated. No 2 ohm rating or min load published -> ratedMinImpedanceOhm null. Price $32,380 each ($64,760/pair, Stereophile)."
+  "notes": "Compact mono power amp (current Klimax Solo 500, not the 2008 Klimax 500 Solo). Ports: inputs.0 RCA, inputs.1 balanced XLR; RCA+XLR passthrough not modelled; one pair binding posts. Rated (docs.linn.co.uk + Stereophile spec sidebar): 250 W/8, 500 W/4 ohm, gain 28.6/22.6 dB, Zout 0.01 ohm. Stereophile measured: clipping 265/525 W, Zin 29.8k RCA / 14.5k XLR, gain = rated. No 2 ohm rating published -> ratedMinImpedanceOhm = 4 (lowest rated load). Price $32,380 each ($64,760/pair, Stereophile). Check (2026-12-21): all values re-confirmed against LinnDocs + Stereophile measurements (gain 28.6/22.6 dB, Zin 29.8k/14.5k, Zout ≈0.01 Ω, clipping 265/525 W; 1.66/3.32 V arithmetic OK). Fixed ratedMinImpedanceOhm null→4 (lowest load Linn rates, catalogue convention)."
 }
