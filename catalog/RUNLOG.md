@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-21 20:38 (Asia/Shanghai; 12:38 UTC) – batch 110, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 rows → 9 collected (audio-physic-spark, midex-rq, codex-rq, avantera-rq, cardeas-rq; apple-usb-c-to-3-5-mm-headphone-jack-adapter, apple-earpods-3-5mm-headphone-plug; krell-k-300i, krell-duo-300-xd), 6 needs_review (audio-physic-step-ck, tempo-ck, avanti-rq: maker/auditorium pages blocked, no usable data; audio-physic-medeos: only 4 Ω published; apple-earpods-usb-c/lightning: built-in DAC, not representable in schema). Measured: Stereophile/HFN K-300i, ASR (via quoting reviewers) Apple dongle, RAA EarPods 3.5 mm. Audio Physic and Apple done; Krell continues at krell-duo-175-xd (62 todo rows left).
+- For the checker / owner: Audio Physic RQ sensitivities unreferenced as-is (verify); Midex RQ power null, Avantera RQ single dealer source, Cardeas RQ 90 vs 89 dB. Apple dongle = US A2049 (EU A2155 ~0.5 V not stored), ASR values second-hand → verify. EarPods 3.5 mm one bench sample, 4.9 dB L/R spread. K-300i: measured gain 43.5 dB vs rated 25 dB, XLR Zin 4.4k vs rated 16k, DAC module optional (not modelled). Duo 300 XD rated only.
+- Checked: 15 (all of batch 109): 13 checked, 2 needs_review (**vpi-cliffwood/vpi-player factory cartridge: VPI pages + recent review units = Shirley 4.0 mV, manual/dealers = 2M Red**). Fixed: **Tribe Tower 89 → 84.9 dB measured (NRC id 2237)**, **Bison Twin Tower 90 → 88 dB measured (NRC id 2987)**. Element Metal V2 confirmed current (sources repointed off '-legacy'). Stream 1 sensitivity verify→filled (8 Ω).
+- Owner decisions still open: as batch 109 + headphones with built-in DAC (USB-C/Lightning EarPods) – new schema kind or out of scope (new); EU Apple dongle as separate row (new); NRC shows Totem ratings are 2.83 V-based and optimistic → suggests settling "as-is" for Totem; VPI Shirley vs 2M Red.
+- Tooling note: add_repo tool not available, repo already cloned with push access; 6 sub-agents (4 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: audiophysic.com product pages (step-ck, tempo-ck, avanti-rq, midex-rq, avantera-rq, cardeas-rq), auditorium.de product pages, audiosciencereview.com, archimago.blogspot.com, krell.industries/k-300i-integrated (brochure PDF used), NRC impedance chart images.
+- Validator: 0 errors, 432 warnings (1598 files; new 3: K-300i XLR Zin 4400 Ω ×2 and gain 43.5 dB, all measured).
+
 ## 2026-12-21 16:38 (Asia/Shanghai; 08:38 UTC) – batch 109, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (totem-bison-twin-tower, tribe-tower, forest-signature, tribe-tower-thunderbird, wind, element-metal-v2, wind-design; vpi-cliffwood, prime-21-plus, player, cliffwood-phono; audio-physic-stream-1, stream-3, classic-15-last-edition, classic-25-last-edition); needs_review: 0. No bench data for any – all rated/derived. Totem and VPI done; Audio Physic continues at audio-physic-step-ck (77 todo rows left).
