@@ -28,9 +28,9 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://totemacoustic.com/pdf/spec_sheets/Bison TOWER Spec Sheet 03_2023.pdf: '88 db' – no reference stated; https://www.worldwidestereo.com/products/totem-bison-tower-speakers-pair-black-ash: 'Sensitivity: 88 dB'. At 8 Ω nominal 1 W/1 m and 2.83 V/1 m coincide (2.83²/8 = 1.001 W), so stored as-is",
-      "confidence": "rated",
-      "status": "verify",
+      "source": "derived: launch release https://hometheaterhifi.com/press-releases/totem-acoustic-introduces-the-bison-series/ 'Sensitivity 88dB @ @ 1watt', 'Nominal Impedance 8 ohms'; spec sheet https://totemacoustic.com/pdf/spec_sheets/Bison TOWER Spec Sheet 03_2023.pdf '88 db' and https://www.worldwidestereo.com/products/totem-bison-tower-speakers-pair-black-ash 'Sensitivity: 88 dB' (no reference). 2.83 V into 8 Ω = 2.83²/8 = 1.001 W → 88 + 10·log10(1.001) = 88.0 dB/2.83 V/1 m. Distance not stated, 1 m assumed",
+      "confidence": "derived",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
@@ -48,7 +48,8 @@
   ],
   "sources": [
     "https://totemacoustic.com/pdf/spec_sheets/Bison TOWER Spec Sheet 03_2023.pdf",
-    "https://www.worldwidestereo.com/products/totem-bison-tower-speakers-pair-black-ash"
+    "https://www.worldwidestereo.com/products/totem-bison-tower-speakers-pair-black-ash",
+    "https://hometheaterhifi.com/press-releases/totem-acoustic-introduces-the-bison-series/"
   ],
-  "notes": "Totem Bison Tower, floorstander (2023). Rated: 8 Ω, 88 dB (no reference), 30–150 W recommended, 30 Hz–30 kHz ±3 dB. No bench measurement of the Bison Tower found (HFN measured the Bison Monitor: 5.4 Ω min, 84.8 dB mean vs 87 dB rated – suggests the Tower's 8 Ω/88 dB may also be optimistic, not transferred). Totem product page not fetchable (tool provenance block); spec sheet PDF used."
+  "notes": "Totem Bison Tower, floorstander (2023). Rated: 8 Ω, 88 dB (no reference), 30–150 W recommended, 30 Hz–30 kHz ±3 dB. No bench measurement of the Bison Tower found (HFN measured the Bison Monitor: 5.4 Ω min, 84.8 dB mean vs 87 dB rated – suggests the Tower's 8 Ω/88 dB may also be optimistic, not transferred). Totem product page not fetchable (tool provenance block); spec sheet PDF used. Checked 2026-12-21 (batch 109 Phase 3): 8 OHm / 88 db / 30-150W re-confirmed on the Totem spec sheet and Worldwide Stereo; launch release gives the reference '88dB @ 1watt' → sensitivity verify → filled as derived (1 W = 2.83 V at 8 Ω, value unchanged). Launch release says 33 Hz–30 kHz vs spec sheet 30 Hz–30 kHz (not a stored field). Spec sheet dimensions 175 × 850 × 232 mm. Still no bench measurement; min impedance unpublished."
 }

@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 6,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 89,
+          "sensitivityDb_2_83V_1m": 90.3,
           "powerHandlingW": 100
         }
       }
@@ -28,16 +28,15 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf: 'Sensitivity: 89dB' – no reference stated; https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white '89 dB'; https://soundstageaccess.com/index.php/equipment-reviews/1318-totem-acoustic-kin-one-music-system '89dB (presumably at 2.83V/1m, although this is not specified)'. Stored as if 2.83 V/1 m; if Totem meant 1 W/1 m at 6 Ω the 2.83 V figure would be 89 + 10·log10(2.83²/6) = 90.3 dB",
-      "confidence": "rated",
-      "status": "verify",
+      "source": "derived: Totem launch release https://totemacoustic.com/?p=10077 'Sensitivity 89dB @ 1watt', 'Nominal Impedance 6 ohms' (same text in https://www.theabsolutesound.com/articles/totem-acoustic-introduces-the-kin-one/ and https://hifiplus.com/articles/totem-acoustic-introduces-the-kin-one/); spec sheet https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf and Worldwide Stereo give '89dB' without reference. sensitivityDb2_83V = 89 + 10·log10(2.83²/6) = 89 + 1.25 = 90.3 dB/2.83 V/1 m (inverse of src/units.ts sensitivityDbPer1W). Distance not stated, 1 m assumed",
+      "confidence": "derived",
+      "status": "filled",
       "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf: 'Power Handling: 20-100w RMS' (top of the published range); https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white: 'Power Handling: 20–100 W RMS'. Range format suggests it may really be a recommended-amplifier range",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "Totem launch release https://totemacoustic.com/?p=10077 'recommended power 20 – 100W' (also TAS and hi-fi+ copies) shows the spec sheet's 'Power Handling: 20-100w RMS' (https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf; Worldwide Stereo copy) is the recommended amplifier range, not a handling rating → top of range per runbook",
+      "confidence": "estimated_typical",
+      "status": "verify"
     }
   },
   "missing_fields": [
@@ -51,7 +50,10 @@
     "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf",
     "https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white",
     "https://soundstageaccess.com/index.php/equipment-reviews/1318-totem-acoustic-kin-one-music-system",
-    "https://erinsaudiocorner.com/loudspeakers/totem_kin_one/"
+    "https://erinsaudiocorner.com/loudspeakers/totem_kin_one/",
+    "https://totemacoustic.com/?p=10077",
+    "https://www.theabsolutesound.com/articles/totem-acoustic-introduces-the-kin-one/",
+    "https://hifiplus.com/articles/totem-acoustic-introduces-the-kin-one/"
   ],
-  "notes": "KIN by Totem KIN One, compact passive 2-way (designed to pair with the KIN AMP, 100 W/4 Ω). Rated: 6 Ω, 89 dB (reference not stated), 20–100 W RMS 'power handling', 65 Hz–22 kHz ±3 dB (spec sheet reads '65H', taken as 65 Hz). Min impedance not published. Erin's Audio Corner measured this speaker (Klippel NFS, includes an impedance plot) at https://erinsaudiocorner.com/loudspeakers/totem_kin_one/ but the site is blocked from this environment (proxy 403) – checker should pull min impedance and sensitivity from there; spinorama.org also hosts the EAC data. No other bench data found."
+  "notes": "KIN by Totem KIN One, compact passive 2-way (designed to pair with the KIN AMP, 100 W/4 Ω). Rated: 6 Ω, 89 dB (reference not stated), 20–100 W RMS 'power handling', 65 Hz–22 kHz ±3 dB (spec sheet reads '65H', taken as 65 Hz). Min impedance not published. Erin's Audio Corner measured this speaker (Klippel NFS, includes an impedance plot) at https://erinsaudiocorner.com/loudspeakers/totem_kin_one/ but the site is blocked from this environment (proxy 403) – checker should pull min impedance and sensitivity from there; spinorama.org also hosts the EAC data. No other bench data found. Checked 2026-12-21 (batch 109 Phase 3): FIXED sensitivity 89 → 90.3 dB: Totem's own launch release specifies '89dB @ 1watt' at 6 Ω nominal, so the 2.83 V figure is derived (+1.25 dB); the SoundStage! Access 'presumably 2.83 V' guess is superseded. FIXED power confidence rated → estimated_typical/verify: the same release calls 20–100 W 'recommended power', so the spec-sheet 'Power Handling 20-100w RMS' is an amp range (value 100 W unchanged). Min impedance still unknown: erinsaudiocorner.com fails from here and spinorama.org holds only SPL data (no impedance)."
 }
