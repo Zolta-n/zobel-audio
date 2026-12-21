@@ -1,0 +1,293 @@
+{
+  "id": "lyngdorf-tdai-1120",
+  "name": "TDAI-1120",
+  "category": "integrated",
+  "manufacturer": "Lyngdorf",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10200,
+          "inputSensitivityVrms": 1.15,
+          "maxInputVrms": 4.0
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 44.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 71
+            },
+            {
+              "ohm": 4,
+              "watts": 136
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.21,
+          "gainDb": 25.6,
+          "inputSensitivityVrms": 1.15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 76,
+          "maxOutputVrms": 4.0
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 108.9,
+      "thdPlusNPct": 0.011
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: SoundStage! (NRC) measured line input impedance 10.2 kΩ (both channels); Lyngdorf publishes none",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured 'input sensitivity (maximum volume)' line 1.15 Vrms for rated output (60 W/8 Ω); consistent with measured gain 25.6 dB (√(60×8)=21.9 V ÷ 10^(25.6/20)=19.05 → 1.15 V)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '1 x Analog Single Ended RCA (Max level: 4.0V = 0dBFS)'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Datenblaetter/Lyngdorf/Lyngdorf-TDAI-1120-Datenblatt-ENG.pdf and https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx ('Maximum line-input level: 4V RMS at 0dBFS') agree",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '1 x Phono Single Ended RCA (RIAA / 47kOhm 100pF)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx: 'MM phono input', MC needs external step-up",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'RIAA / 47kOhm 100pF'; https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article measured 47.5 kΩ L / 46.5 kΩ R",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'RIAA / 47kOhm 100pF'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx 'Phono input capacitance: 100pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured phono gain 44.6 dB (both channels) at maximum volume, default phono setting (input sensitivity 6.7 mVrms for rated output)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: 'Digital inputs (Asynchronous): 2 x Coaxial (≤192kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum coaxial resolution: 24-bit/192kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '2 x Optical (≤96 kHz/24bit)'; https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agrees ('Maximum optical resolution: 24-bit/96kHz')",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured 1% THD+N, both channels driven: 71 W/8 Ω, 136 W/4 Ω (L and R). Rated '2 x 120 W RMS @ 4Ohm / 2 x 60 W RMS @ 8Ohm' (https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/; https://www.projekt-akustik.de/mediafiles/Sonstiges/Datenblaetter/Lyngdorf/Lyngdorf-TDAI-1120-Datenblatt-ENG.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx: 'Minimum specified loudspeaker impedance: 4 ohms' / 'Minimum specified load: 4 ohms'; Lyngdorf rates 4 Ω as lowest load (https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: SoundStage! measured damping factor 39 (L) / 75 (R) at its standard test point into 8 Ω (https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article) → Zout = 8/39 = 0.205 Ω (worse channel; R = 8/75 = 0.107 Ω). DF ~40/80 from 20 Hz–1 kHz, falling to ~10 at 20 kHz (≈0.8 Ω)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured line-input gain 25.6 dB at maximum volume (both channels)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured line input sensitivity at maximum volume 1.15 Vrms (for rated 60 W/8 Ω)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured line output impedance 76 Ω (rated '75ohm' – https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '1 x Stereo Analog RCA (75ohm-Max output level 4 Vrms)')",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/: '1 x Stereo Analog RCA (75ohm-Max output level 4 Vrms)'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Datenblaetter/Lyngdorf/Lyngdorf-TDAI-1120-Datenblatt-ENG.pdf and https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx agree",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured dynamic range A-weighted, 24/96 digital input, 108.9 dB L / 109.3 dB R (worse channel kept; measured at the speaker outputs, i.e. whole DAC+amp chain; 16/44.1: 95.7 dB)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article: measured THD+N A-weighted, 24/96 digital input, <0.011% L / <0.008% R at 1 kHz, 10 W/8 Ω (speaker output, not near full scale)",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://soundstagenetwork.com/index.php?Itemid=154&catid=97&id=2591%3Alyngdorf-audio-tdai-1120-integrated-amplifier-dac&option=com_content&view=article",
+    "https://soundstagehifi.com/index.php/equipment-reviews/1575-lyngdorf-audio-tdai-1120-streaming-integrated-amplifier-dac",
+    "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-tdai-1120/",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Datenblaetter/Lyngdorf/Lyngdorf-TDAI-1120-Datenblatt-ENG.pdf",
+    "https://audiot.co.uk/p-31469-lyngdorf-tdai-1120-streaming-amplifier-audio-t.aspx"
+  ],
+  "notes": "Lyngdorf TDAI-1120 streaming integrated (fully digital TDAI class-D amp, RoomPerfect, Google Cast/AirPlay 2/Roon Ready). Bench: SoundStage! (NRC) measurements of the review sample (2021) used for power (71/136 W at 1% THD+N vs rated 60/120 W), gain 25.6 dB, line input impedance 10.2 kΩ, damping factor, line-out impedance, phono gain. All analog inputs are digitised (A/D) – line input clips at 4.0 V = 0 dBFS (rated); NRC needed ~2 Vrms for 10 W at unity (0 dB) volume and 1.15 V for rated power at max volume. Ports: RCA line in, MM phono in (RCA, 47 kΩ/100 pF), 2× coax (≤192/24), 2× Toslink (≤96/24) – Lyngdorf labels digital inputs 'Asynchronous' (jitterRejection not set: mechanism not stated). Not modelled: HDMI eARC input (≤192/24; no hdmi connector type), USB-A (storage playback only – no USB computer-audio input per Audio T and SoundStage), XLR mic input for RoomPerfect, LAN/Wi-Fi/Bluetooth, triggers. Outputs: speaker binding posts; one RCA line out (75 Ω, 4 Vrms; configurable as variable pre-out / fixed tape out / sub out). NO headphone jack and NO digital output per Audio T ('Headphone output: Not provided', 'Digital output: Not provided') and SoundStage connection list; the Lyngdorf product-page comparison table lists 'Headphone output' and 'Digital coax output' under TDAI-1120 – conflict, ports not added, verify. Speaker output impedance derived from NRC DF (channels differed: 39 vs 75). dac figures are measured at the speaker output (chain), verify. Rated THD 0.05% max 20 Hz–20 kHz, THD+N 0.04% at 1 W/8 and 4 Ω, FR ±0.5 dB 20 Hz–20 kHz.",
+  "missing_fields": []
+}

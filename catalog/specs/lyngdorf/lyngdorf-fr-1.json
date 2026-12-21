@@ -1,0 +1,56 @@
+{
+  "id": "lyngdorf-fr-1",
+  "name": "FR-1",
+  "category": "speaker",
+  "manufacturer": "Lyngdorf",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-fr-1: 'Nominal impedance 4 Ohm'; https://lyngdorf.com/lyngdorf-fr-1/ and https://www.overtureav.com/speakers/floor-standing/lyngdorf-audio/lyngdorf-audio-fr-1/ agree",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-fr-1: 'Sensitivity 89 dB (2.83V/1m)' – already at 2.83 V/1 m (≈ 86 dB/1 W at 4 Ω), no conversion; https://lyngdorf.com/lyngdorf-fr-1/ agrees; https://www.overtureav.com/speakers/floor-standing/lyngdorf-audio/lyngdorf-audio-fr-1/ prints '89 dB (2.87V/1m)' (typo)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-fr-1: 'Power handling 100 W'; https://lyngdorf.com/lyngdorf-fr-1/ and https://www.overtureav.com/speakers/floor-standing/lyngdorf-audio/lyngdorf-audio-fr-1/ agree",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://lyngdorf.steinwaylyngdorf.com/lyngdorf-fr-1",
+    "https://lyngdorf.com/lyngdorf-fr-1/",
+    "https://www.overtureav.com/speakers/floor-standing/lyngdorf-audio/lyngdorf-audio-fr-1/"
+  ],
+  "notes": "Lyngdorf FR-1 passive 2-way on-wall speaker (1in textile dome with PTC protection, 6.5in aluminium mid/woofer, 8in passive radiator; crossover 2.2 kHz; 50 Hz–20 kHz −3 dB; binding posts; 34 × 57 × 11.5 cm). Rated by Lyngdorf: 4 Ω nominal, 89 dB/2.83 V/1 m (no conversion needed), 100 W power handling (no IEC/RMS qualifier given). Minimum impedance not published (unlike FR-2's 3.7 Ω) – null. No bench measurement found. Catalogued as product_type standmount in devices.csv (no on-wall type).",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "totem-loon-monitor",
+  "name": "Loon Monitor",
+  "category": "speaker",
+  "manufacturer": "Totem Acoustic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 110
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://totemacoustic.com/product/totem-loon-monitor/: '8 Ohm'; https://totemacoustic.com/pdf/spec_sheets/Totem LOON Spec Sheet 2024.pdf: '8ohms'; https://www.worldwidestereo.com/products/totem-loon-bookshelf-speakers-pair-satin-white: '8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated '87dB @ 1watt' (https://totemacoustic.com/product/totem-loon-monitor/; https://www.worldwidestereo.com/products/totem-loon-bookshelf-speakers-pair-satin-white '87 dB at 1 W'; spec sheet https://totemacoustic.com/pdf/spec_sheets/Totem LOON Spec Sheet 2024.pdf '87 dB' without reference) at 8 Ω nominal → 2.83 V into 8 Ω = 2.83²/8 = 1.001 W → 87 + 10·log10(1.001) = 87.0 dB/2.83 V/1 m. Distance not stated by Totem, 1 m assumed",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Totem publishes no power handling; top of recommended amplifier power '20-110W' (https://totemacoustic.com/product/totem-loon-monitor/; https://totemacoustic.com/pdf/spec_sheets/Totem LOON Spec Sheet 2024.pdf; https://www.worldwidestereo.com/products/totem-loon-bookshelf-speakers-pair-satin-white)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://totemacoustic.com/product/totem-loon-monitor/",
+    "https://totemacoustic.com/pdf/spec_sheets/Totem LOON Spec Sheet 2024.pdf",
+    "https://www.worldwidestereo.com/products/totem-loon-bookshelf-speakers-pair-satin-white"
+  ],
+  "notes": "Totem Loon Monitor, compact 2-way standmount (2024). Rated: 8 Ω, 87 dB @ 1 W (distance unstated), 20–110 W recommended, 51 Hz–26 kHz ±3 dB. No bench measurement found (Stereophile, SoundStage!/NRC, HFN, EAC, Audioholics searched; SECRETS has only a video review). Min impedance not published – null."
+}

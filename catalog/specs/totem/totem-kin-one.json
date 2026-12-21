@@ -1,0 +1,57 @@
+{
+  "id": "totem-kin-one",
+  "name": "KIN One",
+  "category": "speaker",
+  "manufacturer": "Totem Acoustic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 6,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 100
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf: 'Impedance: 6 ohm'; https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white: '6 ohm'; https://soundstageaccess.com/index.php/equipment-reviews/1318-totem-acoustic-kin-one-music-system: 'Nominal impedance is 6 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf: 'Sensitivity: 89dB' – no reference stated; https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white '89 dB'; https://soundstageaccess.com/index.php/equipment-reviews/1318-totem-acoustic-kin-one-music-system '89dB (presumably at 2.83V/1m, although this is not specified)'. Stored as if 2.83 V/1 m; if Totem meant 1 W/1 m at 6 Ω the 2.83 V figure would be 89 + 10·log10(2.83²/6) = 90.3 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf: 'Power Handling: 20-100w RMS' (top of the published range); https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white: 'Power Handling: 20–100 W RMS'. Range format suggests it may really be a recommended-amplifier range",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://totemacoustic.com/pdf/spec_sheets/KIN%20ONE_Spec_Sheet_2024.pdf",
+    "https://www.worldwidestereo.com/products/kin-by-totem-one-bookshelf-speakers-pair-satin-white",
+    "https://soundstageaccess.com/index.php/equipment-reviews/1318-totem-acoustic-kin-one-music-system",
+    "https://erinsaudiocorner.com/loudspeakers/totem_kin_one/"
+  ],
+  "notes": "KIN by Totem KIN One, compact passive 2-way (designed to pair with the KIN AMP, 100 W/4 Ω). Rated: 6 Ω, 89 dB (reference not stated), 20–100 W RMS 'power handling', 65 Hz–22 kHz ±3 dB (spec sheet reads '65H', taken as 65 Hz). Min impedance not published. Erin's Audio Corner measured this speaker (Klippel NFS, includes an impedance plot) at https://erinsaudiocorner.com/loudspeakers/totem_kin_one/ but the site is blocked from this environment (proxy 403) – checker should pull min impedance and sensitivity from there; spinorama.org also hosts the EAC data. No other bench data found."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "totem-element-fire-v2",
+  "name": "Element Fire V2",
+  "category": "speaker",
+  "manufacturer": "Totem Acoustic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": 8.05,
+          "sensitivityDb_2_83V_1m": 84,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://totemacoustic.com/product/element-fire-v2/: '8 Ohm'; https://totemacoustic.com/fr/pdf/spec_sheets/Element and Fire V2 Spec sheet.pdf: 'Impedance 8 ohms'; https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker-measurements: 'nominal impedance is specified as 8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.minImpedanceOhm": {
+      "source": "https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker-measurements: 'The minimum impedances were 8.05 ohms at 32Hz and 9.2 ohms at 165Hz'; minimum EPDR 4.1 Ω at 25 Hz and 39 Hz",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker-measurements: 'my estimate was lower, at 84dB(B)/2.83V/1m' vs Totem's specified 88 dB (https://totemacoustic.com/product/element-fire-v2/, no reference)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Totem publishes no power handling; top of recommended amplifier power '50 W – 250 W' (https://totemacoustic.com/product/element-fire-v2/; https://totemacoustic.com/fr/pdf/spec_sheets/Element and Fire V2 Spec sheet.pdf; https://www.worldwidestereo.com/products/totem-element-fire-v2-reference-bookshelf-speakers-pair-dusk '50–250 W'). Stereophile review (https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker) reports the back plate reads '50 to 150 watts' – conflict",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker-measurements",
+    "https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker",
+    "https://totemacoustic.com/product/element-fire-v2/",
+    "https://totemacoustic.com/fr/pdf/spec_sheets/Element and Fire V2 Spec sheet.pdf",
+    "https://www.worldwidestereo.com/products/totem-element-fire-v2-reference-bookshelf-speakers-pair-dusk"
+  ],
+  "notes": "Totem Element Fire V2, 2-way standmount. Rated: 8 Ω, 88 dB (no reference), 50–250 W recommended (Totem site/spec sheet; back-plate 50–150 W per Stereophile), 30 Hz–22 kHz. Measured (Stereophile, JA): 84 dB(B)/2.83V/1m (stored; ~4 dB below rated – JA: adjusted for ~15 Ω average impedance ≈ 86.75 dB/W/1m), impedance >10 Ω over almost the whole band, minima 8.05 Ω @ 32 Hz and 9.2 Ω @ 165 Hz; min EPDR 4.1 Ω (25/39 Hz) and 5.2 Ω @ 143 Hz – an easy load. Stored min 8.05 Ω is just above nominal 8 Ω (within validator tolerance). Stereophile specifications sidebar page could not be fetched (tool provenance block)."
+}
