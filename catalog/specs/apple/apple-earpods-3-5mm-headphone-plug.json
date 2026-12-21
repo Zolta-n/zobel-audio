@@ -28,9 +28,9 @@
       "status": "filled"
     },
     "inputs.0.sensitivity": {
-      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/apple-earpods.php: 'Sensitivity at 1 kHz 111.0 / 115.9 dB/V SPL' (L/R) → mean 113.5 dB/V stored (as sony-ier-m9 precedent). Band avg 100 Hz–10 kHz: 116.7/121.1 dB/V, 103.0/107.4 dB/mW; generic report https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859 band avg 117.2/118.6 dB/V, 103.5/104.8 dB/mW. 4.9 dB L/R spread on this sample",
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/apple-earpods.php: 'Sensitivity at 1 kHz 111.0 / 115.9 dB/V SPL' (L/R) → mean 113.5 dB/V stored (as sony-ier-m9 precedent). Band avg 100 Hz–10 kHz: 116.7/121.1 dB/V, 103.0/107.4 dB/mW; generic report https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859 band avg 117.2/118.6 dB/V, 103.5/104.8 dB/mW. 4.9 dB L/R spread on this sample. The generic RAA report https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859 gives 'Sensitivity at 1 kHz 113.0 / 113.7 dB/V SPL' (mean 113.35, 0.7 dB spread), which agrees with the stored 113.5 dB/V within 0.2 dB → status verify→filled in check 2026-12-22 (same lab, so not marked corroborated). RAA 'Pressed' variant (https://reference-audio-analyzer.pro/en/report/hp/apple-earpods-pressed.php, 124.8/125.9 dB/V at 1 kHz) is a different fit condition – not used",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     }
   },
   "missing_fields": [],
@@ -39,5 +39,5 @@
     "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859",
     "https://www.apple.com/shop/product/mwu53am/a/earpods-35mm-headphone-plug"
   ],
-  "notes": "Wired earbuds with 3.5 mm TRRS plug (inline remote/mic) → unbalanced TRS. Apple publishes no impedance or sensitivity; values are RAA bench (single sample). RAA does not name the connector variant, but an analogue impedance/sensitivity bench implies the 3.5 mm version. Impedance 42.0/41.4 Ω @1 kHz (mean 41.7). Sensitivity @1 kHz 111.0/115.9 dB/V (mean 113.5; large L/R spread – sample variation?), band avg ≈103–107 dB/mW. Unsourced '23 Ω / 109 dB' figures circulate on blogs/aggregators – not used. Single measured source, not corroborated; frieve's 42.4 Ω/117.7 dB/V just re-quotes RAA."
+  "notes": "Wired earbuds with 3.5 mm TRRS plug (inline remote/mic) → unbalanced TRS. Apple publishes no impedance or sensitivity; values are RAA bench (single sample). RAA does not name the connector variant, but an analogue impedance/sensitivity bench implies the 3.5 mm version. Impedance 42.0/41.4 Ω @1 kHz (mean 41.7). Sensitivity @1 kHz 111.0/115.9 dB/V (mean 113.5; large L/R spread – sample variation?), band avg ≈103–107 dB/mW. Unsourced '23 Ω / 109 dB' figures circulate on blogs/aggregators – not used. Single measured source, not corroborated; frieve's 42.4 Ω/117.7 dB/V just re-quotes RAA. Check 2026-12-22 (batch 111): re-opened both RAA reports – 42.0/41.4 Ω @1 kHz, 111.0/115.9 dB/V @1 kHz, band avg 116.7/121.1 dB/V and 103.0/107.4 dB/mW (default report), generic report band avg 117.2/118.6 dB/V, 103.5/104.8 dB/mW – all as stored; unit dB/V correct (1 kHz value, not the dB/mW band average). Generic report's 1 kHz sensitivity 113.0/113.7 dB/V supports the 113.5 mean, so the sensitivity verify flag is settled → filled. No numeric values changed."
 }

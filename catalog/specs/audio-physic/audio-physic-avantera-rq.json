@@ -22,17 +22,19 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://hifimarket.ee/?p=59330: 'Nominal Impedance | 4 ohms' (dealer copy of maker specs; maker page https://www.audiophysic.com/en/product/avantera-rq/ could not be fetched)",
+      "source": "https://www.audiophysic.com/de/product/avantera-rq/: 'Impedanz 4 Ohm' (maker); https://hifimarket.ee/?p=59330: 'Nominal Impedance | 4 ohms'",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://hifimarket.ee/?p=59330: 'Sensitivity | 89 dB' – no reference stated. Unreferenced figure stored as-is. At 4 Ω nominal the two conventions differ by 3.01 dB (2.83 V = 2 W): if the 89 dB is per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB; if it is already 2.83 V/1 m, the per-watt value is 86.0 dB",
+      "source": "https://www.audiophysic.com/de/product/avantera-rq/: 'Wirkungsgrad 89 dB' (maker); https://hifimarket.ee/?p=59330: 'Sensitivity | 89 dB' – no reference stated on either. Unreferenced figure stored as-is. At 4 Ω nominal the two conventions differ by 3.01 dB (2.83 V = 2 W): if the 89 dB is per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB; if it is already 2.83 V/1 m, the per-watt value is 86.0 dB",
       "confidence": "rated",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "inputs.0.powerHandlingW": {
-      "source": "Audio Physic publishes no power handling; top of recommended amplifier power 'Recommended Amplifier Power | 40–250 W' (https://hifimarket.ee/?p=59330)",
+      "source": "Audio Physic publishes no power handling; top of recommended amplifier power 'Empf. Verstärkerleistung 40-250 W' (https://www.audiophysic.com/de/product/avantera-rq/; also https://hifimarket.ee/?p=59330 'Recommended Amplifier Power | 40–250 W')",
       "confidence": "estimated_typical",
       "status": "verify"
     }
@@ -45,7 +47,8 @@
     }
   ],
   "sources": [
+    "https://www.audiophysic.com/de/product/avantera-rq/",
     "https://hifimarket.ee/?p=59330"
   ],
-  "notes": "Audio Physic Avantera RQ, Reference Line 4-way floorstander (2026 successor of Avantera PowerTrain). Rated (dealer copy, hifimarket.ee): 4 Ω, 89 dB (no reference), 40–250 W recommended, 27 Hz–40 kHz; HHCT V+ 39 mm tweeter, HHCM V SL+ 150 mm spiderless midrange, 180 mm Double Surround Q-SET midwoofer, concealed 280 mm alu-cone woofer. Passive: recommended amplifier range, single-wiring standard with bi-wiring/bi-amping option; no amplifier described. Maker product page and auditorium.de listing could not be fetched, so values are single-source – verify against audiophysic.com. Sensitivity reference unknown (±3 dB at 4 Ω). No bench measurement of the RQ found; no minimum impedance published."
+  "notes": "Audio Physic Avantera RQ, Reference Line 4-way floorstander (2026 successor of Avantera PowerTrain). Rated (dealer copy, hifimarket.ee): 4 Ω, 89 dB (no reference), 40–250 W recommended, 27 Hz–40 kHz; HHCT V+ 39 mm tweeter, HHCM V SL+ 150 mm spiderless midrange, 180 mm Double Surround Q-SET midwoofer, concealed 280 mm alu-cone woofer. Passive: recommended amplifier range, single-wiring standard with bi-wiring/bi-amping option; no amplifier described. Maker product page and auditorium.de listing could not be fetched, so values are single-source – verify against audiophysic.com. Sensitivity reference unknown (±3 dB at 4 Ω). No bench measurement of the RQ found; no minimum impedance published. Check 2026-12-22 (batch 111): maker page reached via https://www.audiophysic.com/de/product/avantera-rq/: 4 Ω, 89 dB, 40–250 W, 27 Hz–40 kHz, single-wiring standard with bi-wiring/bi-amping optional – matches the dealer copy, so the record is no longer single-source (impedance/sensitivity now corroborated). No values changed; sensitivity reference still unstated → verify."
 }

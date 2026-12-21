@@ -14,7 +14,7 @@
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": null,
           "sensitivityDb_2_83V_1m": 89,
-          "powerHandlingW": null
+          "powerHandlingW": 180
         }
       }
     ],
@@ -22,13 +22,20 @@
   },
   "field_meta": {
     "inputs.0.nominalImpedanceOhm": {
-      "source": "https://www.auditorium.de/en/speakers/speakers/floorstanding-speakers/audio-physic-midex-rq-floorstanding-speaker-black-glass: 'Impedance in ohms: 4'; same on https://www.auditorium.de/sv/hoegtalare/hoegtalare/golvhoegtalare/audio-physic-midex-rq-floorstanding-speaker-vitt-glas ('Impedans i ohm: 4') – same retailer, so not independent corroboration",
+      "source": "https://www.audiophysic.com/de/product/midex-rq/: 'Impedanz 4 Ohm' (maker); https://www.lite-magazin.de/2026/09/audio-physic-midex-rq-mit-carbon-chaos-zum-klasse-klang/: 'Impedanz: 4 Ω'; https://www.kubikundklang.de/hifisortiment/products/midex-rq/: 'Impedanz : 4 Ohm'; https://www.auditorium.de/en/speakers/speakers/floorstanding-speakers/audio-physic-midex-rq-floorstanding-speaker-black-glass: 'Impedance in ohms: 4'",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://www.auditorium.de/en/speakers/speakers/floorstanding-speakers/audio-physic-midex-rq-floorstanding-speaker-black-glass: 'Efficiency: 89' – no unit or reference stated (Swedish page: 'Effektivitet: 89'). Unreferenced retailer copy of the maker figure, stored as-is. At 4 Ω nominal the two conventions differ by 3.01 dB (2.83 V = 2 W): if the 89 dB is per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB; if it is already 2.83 V/1 m, the per-watt value is 86.0 dB",
+      "source": "https://www.audiophysic.com/de/product/midex-rq/: 'Wirkungsgrad 89 dB' (maker, no reference stated); same in https://www.lite-magazin.de/2026/09/audio-physic-midex-rq-mit-carbon-chaos-zum-klasse-klang/ ('89 dB (Herstellerangabe)'), https://www.kubikundklang.de/hifisortiment/products/midex-rq/ ('Wirkungsgrad : 89 dB') and https://www.auditorium.de/en/speakers/speakers/floorstanding-speakers/audio-physic-midex-rq-floorstanding-speaker-black-glass ('Efficiency: 89'). Unreferenced figure stored as-is. At 4 Ω nominal the two conventions differ by 3.01 dB (2.83 V = 2 W): if the 89 dB is per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB; if it is already 2.83 V/1 m, the per-watt value is 86.0 dB",
       "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Audio Physic publishes no power handling; top of recommended amplifier power 'Empf. Verstärkerleistung 30-180 W' (https://www.audiophysic.com/de/product/midex-rq/; also https://www.lite-magazin.de/2026/09/audio-physic-midex-rq-mit-carbon-chaos-zum-klasse-klang/ 'Empfohlene Verstärkerleistung: 30 - 180 W')",
+      "confidence": "estimated_typical",
       "status": "verify"
     }
   },
@@ -37,16 +44,14 @@
       "portType": "inputs",
       "index": 0,
       "field": "minImpedanceOhm"
-    },
-    {
-      "portType": "inputs",
-      "index": 0,
-      "field": "powerHandlingW"
     }
   ],
   "sources": [
+    "https://www.audiophysic.com/de/product/midex-rq/",
+    "https://www.lite-magazin.de/2026/09/audio-physic-midex-rq-mit-carbon-chaos-zum-klasse-klang/",
+    "https://www.kubikundklang.de/hifisortiment/products/midex-rq/",
     "https://www.auditorium.de/en/speakers/speakers/floorstanding-speakers/audio-physic-midex-rq-floorstanding-speaker-black-glass",
     "https://www.auditorium.de/sv/hoegtalare/hoegtalare/golvhoegtalare/audio-physic-midex-rq-floorstanding-speaker-vitt-glas"
   ],
-  "notes": "Audio Physic Midex RQ, Reference Line 3-way floorstander (successor of Midex Powertrain), 1120 × 202 × 340 mm. Retailer copy: 4 Ω, 89 (no unit/reference), 30 Hz–40 kHz; RECOTec woofer/mid/tweeter, Q-SET 2-stage switchable bass adjustment, WBT nextgen terminals. Passive: 'Passive speaker inputs: Single wire'; no amplifier or mains input described. Maker page https://www.audiophysic.com/en/product/midex-rq/ could not be fetched – it should list the recommended amplifier power (sister Codex RQ page: 40–250 W) to fill powerHandlingW as estimated_typical, and confirm 4 Ω / 89 dB. Predecessor Midex (Powertrain) was 4 Ω, 89 dB, 30–180 W (hifihub.ai) – not used, different model. No bench measurement of the RQ found; no minimum impedance published."
+  "notes": "Audio Physic Midex RQ, Reference Line 3-way floorstander (successor of Midex Powertrain), 1120 × 202 × 340 mm. Rated (maker DE page): 4 Ω, 89 dB (no reference), 30–180 W recommended, 30 Hz–40 kHz; RECOTec woofer/mid/tweeter, Q-SET 2-stage switchable bass adjustment, WBT nextgen terminals, single-wiring standard (bi-wiring/bi-amping optional). Passive; no amplifier or mains input. No bench measurement of the RQ found (lite-magazin test Sep 2026 quotes maker data only); no minimum impedance published. Check 2026-12-22 (batch 111): maker page reached via https://www.audiophysic.com/de/product/midex-rq/ (EN page still not fetchable). Added powerHandlingW = 180 W (estimated_typical/verify, top of maker's 30–180 W range – note: not the Codex RQ's 40–250 W). Impedance and 89 dB confirmed by maker + lite-magazin + kubik&klang + auditorium → corroborated; impedance verify→filled. Sensitivity reference still unstated → stays verify."
 }
