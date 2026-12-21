@@ -1,0 +1,57 @@
+{
+  "id": "audio-physic-classic-15-last-edition",
+  "name": "Classic 15 Last Edition",
+  "category": "speaker",
+  "manufacturer": "Audio Physic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.audiophysic.com/en/product/classic-15-2/: 'Impedance 4 Ohm'; https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf: '4 Ohm' (Classic 12/15); https://www.audiophysic.com/wp-content/uploads/2018/12/Classic-15_HT119_en.pdf: 'Impedance 4 Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audiophysic.com/en/product/classic-15-2/: 'Sensitivity 89 dB' – no reference stated; same in https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf (Classic 12/15 column, '89 dB'), https://www.audiophysic.com/wp-content/uploads/2021/09/Testbericht-Classic-15-Lite-Mag-2020.pdf ('89 dB (Herstellerangabe)') and https://hifi.de/test/audio-physic-classic-15-test-55099. Unreferenced figure stored as-is. At 4 Ω nominal: if per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB (+3.01 dB); if already 2.83 V, per-watt is 86.0 dB",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Audio Physic publishes no power handling; top of recommended amplifier power '20-120 W' (https://www.audiophysic.com/en/product/classic-15-2/; also https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf Classic 12/15 '20-120 watts', https://www.audiophysic.com/wp-content/uploads/2021/09/Testbericht-Classic-15-Lite-Mag-2020.pdf)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audiophysic.com/en/product/classic-15-2/",
+    "https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf",
+    "https://www.audiophysic.com/wp-content/uploads/2021/09/Testbericht-Classic-15-Lite-Mag-2020.pdf",
+    "https://www.audiophysic.com/wp-content/uploads/2018/12/Classic-15_HT119_en.pdf",
+    "https://hifi.de/test/audio-physic-classic-15-test-55099"
+  ],
+  "notes": "Audio Physic Classic 15 Last Edition, 2.5-way bass-reflex floorstander, single-wiring (HiFi Test 1/2019). Rated: 4 Ω, 89 dB (no reference), 20–120 W recommended, 38 Hz–30 kHz; crossover 500 Hz / 3 kHz (lite-magazin). 'Last Edition' is the maker's current name for the final Classic 15 run (Classic line being scaled down); published electrical specs are identical to the original Classic 15 (2018). No bench measurement with numeric impedance or sensitivity found: HiFi Test 1/2019 gives only qualitative FR/distortion comments; hifi.de 2021 and lite-magazin 2019 repeat maker data; no STEREO/stereoplay/AUDIO lab test located. Passive. Minimum impedance not published."
+}

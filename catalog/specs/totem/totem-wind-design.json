@@ -1,0 +1,55 @@
+{
+  "id": "totem-wind-design",
+  "name": "Wind Design",
+  "category": "speaker",
+  "manufacturer": "Totem Acoustic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 87,
+          "powerHandlingW": 250
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://totemacoustic.com/pdf/spec_sheets/Totem_SpecSheet_ Wind Design.pdf: 'Impedance 4 ohms'; https://www.musicdirect.com/speakers/totem-acoustic-wind-design-floor-standing-speakers-pair/: 'Impedance: 4 ohms'; https://hometechnologyreview.com/totem-acoustic-wind-design-loudspeaker-reviewed/: 'a nominal impedance of four ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://totemacoustic.com/pdf/spec_sheets/Totem_SpecSheet_ Wind Design.pdf: 'Sensitivity 87 dB' – no reference stated; https://www.musicdirect.com/speakers/totem-acoustic-wind-design-floor-standing-speakers-pair/: 'Sensitivity: 87 dB'; https://hometechnologyreview.com/totem-acoustic-wind-design-loudspeaker-reviewed/: '87dB sensitivity'. If Totem meant 1 W/1 m at 4 Ω the 2.83 V figure would be 87 + 10·log10(2.83²/4) = 90.0 dB. Brand convention: Totem's unreferenced figures bench AT or ABOVE Stereophile's 2.83 V/1 m values (Signature One 87.5 rated vs 83.5 dB(B)/2.83 V, Stereophile noting Totem specifies '87dB/2.83V/m', https://www.stereophile.com/content/totem-acoustic-signature-one-loudspeaker-measurements; Element Fire V2 88 rated vs 84, https://stereophile.com/content/totem-acoustic-element-fire-v2-loudspeaker-measurements), so a '1 W into 4 Ω' reading (+3 dB) is not applied; stored as-is, likely optimistic",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Totem publishes no power handling; top of recommended amplifier power '80 - 250 W' (https://totemacoustic.com/pdf/spec_sheets/Totem_SpecSheet_ Wind Design.pdf; https://www.musicdirect.com/speakers/totem-acoustic-wind-design-floor-standing-speakers-pair/ '80 - 250 W'; https://hometechnologyreview.com/totem-acoustic-wind-design-loudspeaker-reviewed/ '80 to 250 watts')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://totemacoustic.com/pdf/spec_sheets/Totem_SpecSheet_ Wind Design.pdf",
+    "https://www.musicdirect.com/speakers/totem-acoustic-wind-design-floor-standing-speakers-pair/",
+    "https://hometechnologyreview.com/totem-acoustic-wind-design-loudspeaker-reviewed/"
+  ],
+  "notes": "Totem Wind Design, flagship 3-way floorstander (refined Wind; same 8.5\" woofer / 2× mid-woofer / 1\" alloy-dome layout). Rated: 4 Ω, 87 dB (no reference), 80–250 W recommended, 24 Hz–21 kHz ±3 dB in room – spec sheet identical to the Wind. No bench measurement found (Stereophile 'Totem Wind Design' page is an SSI 2009 show report; Home Technology Review review quotes maker specs only). Sensitivity unreferenced at 4 Ω (would be 90 dB/2.83 V if a 1 W figure; Totem's ratings bench above measured 2.83 V on other models). Min impedance unknown. Totem product page not fetchable (tool provenance block)."
+}

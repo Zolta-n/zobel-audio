@@ -1,0 +1,91 @@
+{
+  "id": "vpi-cliffwood-phono",
+  "name": "Cliffwood Phono",
+  "category": "preamp",
+  "manufacturer": "VPI",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 180,
+          "gainDb": 44
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "https://www.analogplanet.com/node/120923: 'VPI Introduces Cliffwood Dedicated MM Phono Preamp'; https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps: 'Cliffwood MM Phono Preamplifier'; https://www.vpiindustries.com/cliffwoo-phono (MM only, 47 kΩ loading)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.vpiindustries.com/cliffwoo-phono: 'Input loading: 47K Ohm -180pF'; https://www.vpiindustries.com/single-post/2017/11/16/cliffwood-phono-preamplifier, https://www.analogplanet.com/node/120923, https://elusivedisc.com/vpi-cliffwood-mm-phono-preamp-silver/, https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps, https://www.turntablelab.com/products/vpi-cliffwood-phono-preamp-black same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputCapacitancePf": {
+      "source": "https://www.vpiindustries.com/cliffwoo-phono: 'Input loading: 47K Ohm -180pF'; https://www.vpiindustries.com/single-post/2017/11/16/cliffwood-phono-preamplifier, https://elusivedisc.com/vpi-cliffwood-mm-phono-preamp-silver/, https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://www.vpiindustries.com/cliffwoo-phono: 'Gain 44db'; https://www.vpiindustries.com/single-post/2017/11/16/cliffwood-phono-preamplifier, https://www.analogplanet.com/node/120923, https://elusivedisc.com/vpi-cliffwood-mm-phono-preamp-silver/, https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps, https://www.turntablelab.com/products/vpi-cliffwood-phono-preamp-black same; consistent with 'Input sensitivity: 3mV for 500mV output' (20·log(500/3) = 44.4 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "not published: https://www.vpiindustries.com/cliffwoo-phono, https://www.vpiindustries.com/single-post/2017/11/16/cliffwood-phono-preamplifier, https://www.analogplanet.com/node/120923, https://elusivedisc.com/vpi-cliffwood-mm-phono-preamp-silver/, https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps, https://www.turntablelab.com/products/vpi-cliffwood-phono-preamp-black give no output impedance",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "not published: only 'Input sensitivity: 3mV for 500mV output' and 'Maximum input level: 125mV' (https://www.vpiindustries.com/cliffwoo-phono); 500 mV is a reference output, not a maximum, and 125 mV × 44 dB (≈19.8 V) would be an implausible clipping level for a 110 VAC/100 mA unit, so nothing derived",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    }
+  ],
+  "sources": [
+    "https://www.vpiindustries.com/cliffwoo-phono",
+    "https://www.vpiindustries.com/single-post/2017/11/16/cliffwood-phono-preamplifier",
+    "https://www.analogplanet.com/node/120923",
+    "https://elusivedisc.com/vpi-cliffwood-mm-phono-preamp-silver/",
+    "https://store.acousticsounds.com/d/133215/VPI-Cliffwood_MM_Phono_Preamplifier-Phono_Pre_Amps",
+    "https://www.turntablelab.com/products/vpi-cliffwood-phono-preamp-black"
+  ],
+  "notes": "MM-only phono stage. Rated (VPI page/2017 announcement, AnalogPlanet, Elusive Disc, Acoustic Sounds, Turntable Lab all identical): gain 44 dB, loading 47 kΩ / 180 pF, max input 125 mV, sensitivity 3 mV for 500 mV out, FR 17 Hz (−3 dB)–75 kHz (−0.2 dB) into 50 kΩ, RIAA ±0.18 dB 100 Hz–75 kHz, 110 VAC @ 100 mA. NOT PUBLISHED: output impedance, max output voltage, S/N – line_out fields null (verify). Connectors not stated in any source; RCA in/out assumed as for all VPI/MM stages in this class – verify on the unit. No bench measurement found (no Stereophile/ASR/HFN test)."
+}

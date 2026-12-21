@@ -1,0 +1,151 @@
+{
+  "id": "vpi-player",
+  "name": "Player",
+  "category": "turntable",
+  "manufacturer": "VPI",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5.5,
+          "internalImpedanceOhm": 1300,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 0.287,
+          "gainDb": 35
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": 7.7,
+          "maxCurrentMa": 71.8,
+          "powerMw": [
+            {
+              "ohm": 32,
+              "mw": 165
+            },
+            {
+              "ohm": 150,
+              "mw": 395
+            }
+          ],
+          "gainDb": 10
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf (VPI Player manual): 'Cartridge Ortofon 2M Red', 'Output 5.5 mV @ 1 KHz'; https://www.audioadvice.com/vpi-player-turntable: pre-mounted 'Ortofon 2M Red cartridge on a 9” gimbal tonearm'; https://www.whathifi.com/news/vpi-introduces-new-all-in-one-turntable-headphone-amp; https://www.elusivedisc.com/vpi-player-turntable-with-headphone-amp-white-finish. CONFLICT: https://www.vpiindustries.com/player names a 'Shirley cartridge' – manual + dealers followed, verify; https://ortofon.com/products/2m-red: 2M Red is a moving magnet cartridge",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://ortofon.com/products/2m-red: 'Output voltage at 1 kHz, 5cm/sec 5.5 mV'; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/: '5cm/sec. 5.5 mV'; https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf: 'Output 5.5 mV @ 1 KHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Internal impedance, DC resistance 1.3 kOhm' (internal inductance 700 mH); https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/: '1.3 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load resistance 47 kOhm'; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load capacitance 150-300 pF' – lower bound stored (range 150–300 pF), as in technics-sl-1500c; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf: 'Output Voltage (on RCA Jacks) 287 mV @ 1 KHz' (with the 2M Red; 5.5 mV + 35 dB = 309 mV, so VPI's figure is consistent). Reference-groove programme level, not a clipping maximum (no overload/max-output figure published) – same semantics as rega-planar-1-plus; validator WARN <0.5 V expected",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf: 'Phono Preamplifier Gain 35 db'; built-in stage loads the cartridge with 'Cartridge Loading 150 pF Across 47K Ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "not published: https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf gives no phono-stage output impedance; https://www.vpiindustries.com/player, https://www.audioadvice.com/vpi-player-turntable, https://www.whathifi.com/news/vpi-introduces-new-all-in-one-turntable-headphone-amp no figures",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived from rated 'Output Level 395 mW per Channel @ 150 Ohm' (https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf): V = √(0.395×150) = 7.70 Vrms – lower bound for the open-circuit maximum (no max voltage published)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived from rated '165 mW per Channel @ 32 Ohm' (https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf): I = √(0.165/32) = 0.0718 A = 71.8 mA (lower bound)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf: 'Output Level 395 mW per Channel @ 150 Ohm', '165 mW per Channel @ 32 Ohm'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.gainDb": {
+      "source": "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf: 'Headphone Amplifier Gain 10 db' – gain of the headphone stage after the 35 dB phono stage (≈45 dB cartridge-to-headphone at full volume), informational",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "not published: https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf gives no headphone output impedance; https://www.whathifi.com/news/vpi-introduces-new-all-in-one-turntable-headphone-amp, https://www.audioadvice.com/vpi-player-turntable no figures",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.vpiindustries.com/_files/ugd/5e0564_6817ceae7e074adca04cf76e9de42afc.pdf",
+    "https://www.audioadvice.com/vpi-player-turntable",
+    "https://www.whathifi.com/news/vpi-introduces-new-all-in-one-turntable-headphone-amp",
+    "https://www.elusivedisc.com/vpi-player-turntable-with-headphone-amp-white-finish",
+    "https://www.vpiindustries.com/player",
+    "https://ortofon.com/products/2m-red",
+    "https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/"
+  ],
+  "notes": "Belt-drive turntable (300 rpm motor, 11.5\" aluminium platter, 9\" gimbal arm, W&F 0.1%) with factory-mounted Ortofon 2M Red, built-in MM phono stage and headphone amp (24 VAC supply). Rear: one RCA pair + ground block; front-left headphone jack with its own volume control (3.5 mm per What Hi-Fi → trs). Manual: phono stage is 'defeat-able' (disengage before using an external phono stage) – so the same RCA jacks carry either line level (outputs.1, stage on) or cartridge level (outputs.0, stage defeated); only one is live. Rated (VPI Player manual): phono gain 35 dB, loading 47 kΩ || 150 pF, RCA output 287 mV @1 kHz (reference level, not max – verify; WARN <0.5 V expected); headphone gain 10 dB, 395 mW/150 Ω, 165 mW/32 Ω → maxVrms 7.70 V and maxCurrentMa 71.8 mA derived (lower bounds). NOT PUBLISHED: line and headphone output impedance, overload/S/N. 2M Red data from Ortofon (5.5 mV @5 cm/s, 1.3 kΩ, 47 kΩ, 150–300 pF lower bound stored). CARTRIDGE CONFLICT: vpiindustries.com/player says 'Shirley cartridge'; Player manual, Audio Advice, Elusive Disc and What Hi-Fi say 2M Red – cartridgeType verify. No bench measurement found."
+}

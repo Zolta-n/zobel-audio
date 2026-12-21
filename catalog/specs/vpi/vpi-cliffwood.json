@@ -1,0 +1,68 @@
+{
+  "id": "vpi-cliffwood",
+  "name": "Cliffwood",
+  "category": "turntable",
+  "manufacturer": "VPI",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 5.5,
+          "internalImpedanceOhm": 1300,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 150
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.audioadvice.com/vpi-cliffwood-turntable.html: 'Cartridge Included: Ortofon 2M Red', pre-mounted; https://www.turntablelab.com/products/vpi-clifford-turntable-black: 'pre-mounted with the Ortofon 2M Red Cartridge'; https://goodsound.soundstagenetwork.com/index.php/equipment-reviews/1151-vpi-cliffwood-turntable-with-ortofon-2m-red-cartridge: 2M Red installed at the factory. CONFLICT: https://www.vpiindustries.com/cliffwood spec table says 'Cartridge Included: VPI Shirley' (VPI MM, 4.0 mV) and the VPI manual https://www.vpiindustries.com/_files/ugd/5e0564_acdbddfd9e43495093fed01334acfa0e.pdf names the 'VPI Green cartridge which is made by Grado' – 2M Red stored per devices.csv row / current dealer packages, verify; https://ortofon.com/products/2m-red: 2M Red is a moving magnet cartridge",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://ortofon.com/products/2m-red: 'Output voltage at 1 kHz, 5cm/sec 5.5 mV'; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/: '5cm/sec. 5.5 mV'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Internal impedance, DC resistance 1.3 kOhm' (internal inductance 700 mH); https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/: '1.3 kOhm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load resistance 47 kOhm'; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://ortofon.com/products/2m-red: 'Recommended load capacitance 150-300 pF' – lower bound stored (range 150–300 pF), as in technics-sl-1500c; https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.audioadvice.com/vpi-cliffwood-turntable.html",
+    "https://www.turntablelab.com/products/vpi-clifford-turntable-black",
+    "https://goodsound.soundstagenetwork.com/index.php/equipment-reviews/1151-vpi-cliffwood-turntable-with-ortofon-2m-red-cartridge",
+    "https://www.vpiindustries.com/cliffwood",
+    "https://www.vpiindustries.com/_files/ugd/5e0564_acdbddfd9e43495093fed01334acfa0e.pdf",
+    "https://www.vpiindustries.com/shirley",
+    "https://ortofon.com/products/2m-red",
+    "https://www.musicdirect.com/equipment/phono-cartridges/ortofon-2m-red-mm-phono-cartridge/"
+  ],
+  "notes": "Belt-drive turntable (600 rpm motor, 11.5\" 7 lb aluminium platter, Cliffwood gimbal tonearm), no built-in phono stage → one phono_out (RCA tonearm lead). Cartridge: dealer packages at the listed $1,499 price (Audio Advice, Turntable Lab) and the SoundStage! GoodSound review say factory-mounted Ortofon 2M Red; data from Ortofon: 5.5 mV @1 kHz 5 cm/s, 1.3 kΩ DC resistance, 700 mH, 47 kΩ, 150–300 pF (lower bound stored). CARTRIDGE CONFLICT (unresolved, hence cartridgeType status verify): VPI's own Cliffwood page now lists 'VPI Shirley' (VPI 'Stereo Dual MM', 4.0 mV, no reference velocity or loading published at vpiindustries.com/shirley) and the VPI Cliffwood manual names the 'VPI Green' by Grado; other dealer bundles exist (Grado Green at Acoustic Sounds, AT-VM95E at Elusive Disc). If the shipping cartridge is the Shirley, outputVoltageMv would be 4.0 and the rest unpublished. No bench measurement found (GoodSound review has no lab data; tracking force preset 1.5 g)."
+}

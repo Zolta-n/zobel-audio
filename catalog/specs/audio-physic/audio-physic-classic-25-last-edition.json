@@ -1,0 +1,56 @@
+{
+  "id": "audio-physic-classic-25-last-edition",
+  "name": "Classic 25 Last Edition",
+  "category": "speaker",
+  "manufacturer": "Audio Physic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 4,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.audiophysic.com/en/product/classic-25/: 'Impedance 4 Ohm'; https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf: '4 Ohm' (Classic 22/25); https://www.kirstein.de/en/HiFi/HiFi-Speakers/Audio-Physic-Classic-25-Floorstanding-Speaker-Pair.html: 'Nominal impedance 4 ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audiophysic.com/en/product/classic-25/: 'Sensitivity 89 dB' – no reference stated; same in https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf (Classic 22/25 column, '89 dB') and https://www.kirstein.de/en/HiFi/HiFi-Speakers/Audio-Physic-Classic-25-Floorstanding-Speaker-Pair.html ('Sensitivity 89 dB'). Unreferenced figure stored as-is. At 4 Ω nominal: if per 1 W/1 m, the 2.83 V/1 m value would be 92.0 dB (+3.01 dB); if already 2.83 V, per-watt is 86.0 dB. LowBeats (2019) called the efficiency 'rather modest' without a number",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Audio Physic publishes no power handling; top of recommended amplifier power '20 - 120 W' on the current page (https://www.audiophysic.com/en/product/classic-25/; also https://www.kirstein.de/en/HiFi/HiFi-Speakers/Audio-Physic-Classic-25-Floorstanding-Speaker-Pair.html '20 - 120 watts'). The 2019 manual (https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf) gives '25 - 150 watts' for Classic 22/25 – current page used",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audiophysic.com/en/product/classic-25/",
+    "https://www.audiophysic.com/wp-content/uploads/2019/03/Manual_classic_e.pdf",
+    "https://www.kirstein.de/en/HiFi/HiFi-Speakers/Audio-Physic-Classic-25-Floorstanding-Speaker-Pair.html",
+    "https://www.audiophysic.com/wp-content/uploads/2019/08/Classic25-Review-LowBeats_de_July19_EN.pdf"
+  ],
+  "notes": "Audio Physic Classic 25 Last Edition, 3-way floorstander with internal 215 mm bandpass woofer (crossover ~100 Hz per LowBeats). Rated (current maker page): 4 Ω, 89 dB (no reference), 20–120 W recommended, 34 Hz–30 kHz; HHCT III 39 mm tweeter, HHCM SL 150 mm mid. Older manual (2019) gave 25–150 W recommended. LowBeats 7/2019 measured the original Classic 25: 'critical impedance minimum ... 3 ohms @ 80Hz' and advised ≥100 W at 4 Ω – NOT stored because that unit had a 22 mm Wavecor silk-dome tweeter, i.e. a different driver set from the Last Edition (HHCT III 39 mm); the 80 Hz minimum is in the woofer range and likely similar, so 3 Ω is a good candidate for minImpedanceOhm once a Last Edition measurement confirms it. Passive. Classic 25 40th Anniversary Edition is a separate variant, not covered."
+}

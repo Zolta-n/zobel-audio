@@ -1,0 +1,55 @@
+{
+  "id": "audio-physic-stream-1",
+  "name": "STREAM 1",
+  "category": "speaker",
+  "manufacturer": "Audio Physic",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 89,
+          "powerHandlingW": 120
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.audiophysic.com/en/product/stream-1/: 'Impedance 8 Ohm'; https://www.stereonet.com/news/audio-physic-adds-stream-line-to-its-loudspeaker-range: '8-ohm impedance'; https://hifi.de/news/high-end-2026-audio-physic-zeigt-lautsprecher-serie-stream-line-274248: 'Impedanz: 8 Ohm'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "https://www.audiophysic.com/en/product/stream-1/: 'Sensitivity 89 dB' – no reference stated; same 89 dB in https://www.stereonet.com/news/audio-physic-adds-stream-line-to-its-loudspeaker-range and https://hifi.de/news/high-end-2026-audio-physic-zeigt-lautsprecher-serie-stream-line-274248 ('Wirkungsgrad: 89 dB'). At 8 Ω nominal 1 W/1 m and 2.83 V/1 m coincide (2.83²/8 = 1.001 W), so stored as-is",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Audio Physic publishes no power handling; top of recommended amplifier power '20-120 W' (https://www.audiophysic.com/en/product/stream-1/; also https://www.stereonet.com/news/audio-physic-adds-stream-line-to-its-loudspeaker-range, https://hifi.de/news/high-end-2026-audio-physic-zeigt-lautsprecher-serie-stream-line-274248)",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.audiophysic.com/en/product/stream-1/",
+    "https://www.stereonet.com/news/audio-physic-adds-stream-line-to-its-loudspeaker-range",
+    "https://hifi.de/news/high-end-2026-audio-physic-zeigt-lautsprecher-serie-stream-line-274248"
+  ],
+  "notes": "Audio Physic STREAM 1, Stream Line 2-way compact (2026). Rated: 8 Ω, 89 dB (no reference), 20–120 W recommended, 42 Hz–40 kHz; 45 mm thin-ply carbon tweeter, 180 mm carbon-Kevlar mid/woofer. Passive: the maker lists a recommended amplifier power range and positions it for use 'in combination with popular all-in-one streaming amplifiers'; no built-in amplifier, mains input or streaming function described (page does not say 'passive' verbatim). No bench measurement found (new model, no STEREO/stereoplay/AUDIO/lowbeats lab test located). No minimum impedance published."
+}
