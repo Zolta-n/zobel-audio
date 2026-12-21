@@ -1,0 +1,117 @@
+{
+  "id": "krell-duo-300-xd",
+  "name": "Duo 300 XD",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 300
+            },
+            {
+              "ohm": 4,
+              "watts": 540
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.007,
+          "gainDb": 26.2,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 2.4 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier 'Single-ended or balanced: 2.4 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 2.4 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier 'Single-ended or balanced: 2.4 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://krell.industries/duo-xd: '300 watts RMS per channel at 8 ohms, 540 watts RMS per channel at 4 ohms'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier '300 W RMS at 8 Ω' / '540 W RMS at 4 Ω'; https://www.audioadvisor.com/content/pdf/Krell_Duo300XD_Product_Sheet.pdf '300 Watts into 8 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load rated: '540 watts RMS per channel at 4 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier); no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>1140, 20 Hz to 20 kHz, referred to 8 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier) → 8/1140 = 0.007 Ω; matches rated 'Output Impedance: <0.007Ω, 20 Hz to 20 kHz' (same sources)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 300 W/8 Ω = √(300×8) = 48.99 Vrms; sensitivity 2.4 Vrms → 20·log10(48.99/2.4) = 26.2 dB; matches rated 'Gain: 26.2 dB' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 2.4 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier 'Single-ended or balanced: 2.4 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://krell.industries/duo-xd",
+    "https://www.stoneaudio.co.uk/products/krell-duo-300-xd-300xd-power-amplifier",
+    "https://www.audioadvisor.com/content/pdf/Krell_Duo300XD_Product_Sheet.pdf"
+  ],
+  "notes": "Stereo Class-A-biased (iBias XD) power amp. Ports: inputs.0 RCA, inputs.1 XLR ('2 single-ended via RCA connectors; 2 balanced via XLR connectors' = one stereo pair each; product sheet '2 ea'); outputs.0 speakers (2 pairs WBT binding posts per channel, one port). Ethernet, 12 V trigger not modelled. Rated only (Krell page + Stone Audio maker copy agree): 300/540 W 8/4 Ω, Zout <0.007 Ω, DF >1140, gain 26.2 dB, sensitivity 2.4 V (SE or bal), Zin 100k SE / 200k bal, S/N >98 dB unweighted / >116 dB A, THD <0.045% 1 kHz / <0.17% 20 kHz at 400 W 8 Ω. No bench test of the XD version found; HFN's Duo 300 review (hifinews.com/content/krell-duo-300-£9500) is the earlier non-XD model (different output stage) – not used. vinylrevival.com.au Duo 300 XD page shows Duo 175 XD figures – ignored."
+}

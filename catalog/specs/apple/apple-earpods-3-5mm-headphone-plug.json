@@ -1,0 +1,43 @@
+{
+  "id": "apple-earpods-3-5mm-headphone-plug",
+  "name": "EarPods (3.5mm Headphone Plug)",
+  "category": "headphone",
+  "manufacturer": "Apple",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_load",
+          "nominalImpedanceOhm": 41.7,
+          "sensitivity": {
+            "value": 113.5,
+            "unit": "dB/V"
+          }
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/apple-earpods.php and https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859: 'Resistance at 1 kHz 42.0 41.4 ohm' (L/R) → mean 41.7 Ω stored. Apple publishes no impedance; unsourced blog figure 23 Ω (https://tomstek.us/apple-earpods-earbuds-review/) not used",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.sensitivity": {
+      "source": "RAA bench https://reference-audio-analyzer.pro/en/report/hp/apple-earpods.php: 'Sensitivity at 1 kHz 111.0 / 115.9 dB/V SPL' (L/R) → mean 113.5 dB/V stored (as sony-ier-m9 precedent). Band avg 100 Hz–10 kHz: 116.7/121.1 dB/V, 103.0/107.4 dB/mW; generic report https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859 band avg 117.2/118.6 dB/V, 103.5/104.8 dB/mW. 4.9 dB L/R spread on this sample",
+      "confidence": "measured",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://reference-audio-analyzer.pro/en/report/hp/apple-earpods.php",
+    "https://reference-audio-analyzer.pro/en/report-pro-hp-generic.php?id=859",
+    "https://www.apple.com/shop/product/mwu53am/a/earpods-35mm-headphone-plug"
+  ],
+  "notes": "Wired earbuds with 3.5 mm TRRS plug (inline remote/mic) → unbalanced TRS. Apple publishes no impedance or sensitivity; values are RAA bench (single sample). RAA does not name the connector variant, but an analogue impedance/sensitivity bench implies the 3.5 mm version. Impedance 42.0/41.4 Ω @1 kHz (mean 41.7). Sensitivity @1 kHz 111.0/115.9 dB/V (mean 113.5; large L/R spread – sample variation?), band avg ≈103–107 dB/mW. Unsourced '23 Ω / 109 dB' figures circulate on blogs/aggregators – not used. Single measured source, not corroborated; frieve's 42.4 Ω/117.7 dB/V just re-quotes RAA."
+}
