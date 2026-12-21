@@ -1,0 +1,116 @@
+{
+  "id": "krell-solo-575-xd",
+  "name": "Solo 575 XD",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 3.03
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 3.03
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 575
+            },
+            {
+              "ohm": 4,
+              "watts": 900
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 27.0,
+          "inputSensitivityVrms": 3.03
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://krell.industries/solo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier 'Single-ended: 100 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 3.03 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier 'Single-ended or balanced: 3.03 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://krell.industries/solo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier 'Balanced: 200 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 3.03 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier 'Single-ended or balanced: 3.03 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://krell.industries/solo-xd: '575 watts RMS at 8 ohms, 900 watts RMS at 4 ohms'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier '575 W RMS at 8 Ω' / '900 W RMS at 4 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load rated: '900 watts RMS at 4 ohms' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier); no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>530, 20 Hz to 20 kHz, referred to 8 ohms' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier) → 8/530 = 0.015 Ω; matches rated 'Output Impedance: <0.015Ω, 20 Hz to 20 kHz' (same sources)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 575 W/8 Ω = √(575×8) = 67.82 Vrms; sensitivity 3.03 Vrms → 20·log10(67.82/3.03) = 27.00 dB; matches rated 'Gain: 27 dB' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 3.03 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier 'Single-ended or balanced: 3.03 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://krell.industries/solo-xd",
+    "https://www.stoneaudio.co.uk/products/krell-solo-575-xd-575xd-mono-power-amplifier"
+  ],
+  "notes": "MONOBLOCK, modelled as one amp = one channel (a stereo system needs two). Class-A-biased (iBias XD). Ports: inputs.0 RCA, inputs.1 XLR ('1 single-ended via RCA connector, 1 balanced via XLR connector'); CAST (Krell current-mode) input not modelled; outputs.0 speakers. Rated only (Krell page + Stone Audio maker copy agree): 575/900 W 8/4 Ω, Zout <0.015Ω, DF >530, gain 27 dB, sensitivity 3.03 V (SE or bal), Zin 100k SE / 200k bal, S/N >108 dB unweighted / >115 dB A, THD <0.03% 1 kHz / <0.19% 20 kHz at 575 W 8 Ω. No bench test of the XD version found. Stereophile measured the earlier NON-XD Solo 575 (https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-measurements: gain 26.5 dB, clipping 625/910/1050 W 8/4/2 Ω, Zout 0.09–0.11 Ω incl. cable, and input impedance ~4.9k for both inputs vs rated 100k/200k) – different generation, not used; FOR THE CHECKER: if the XD kept that input stage, real Zin may be far below the rated 100k/200k."
+}

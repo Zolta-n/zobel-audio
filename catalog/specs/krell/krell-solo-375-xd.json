@@ -1,0 +1,116 @@
+{
+  "id": "krell-solo-375-xd",
+  "name": "Solo 375 XD",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 2.45
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 2.45
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 375
+            },
+            {
+              "ohm": 4,
+              "watts": 600
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.018,
+          "gainDb": 27.0,
+          "inputSensitivityVrms": 2.45
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://krell.industries/solo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended: 100 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 2.45 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended or balanced: 2.45 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://krell.industries/solo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Balanced: 200 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 2.45 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended or balanced: 2.45 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://krell.industries/solo-xd: '375 watts RMS at 8 ohms, 600 watts RMS at 4 ohms'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier '375 W RMS at 8 Ω' / '600 W RMS at 4 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load rated: '600 watts RMS at 4 ohms' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier); no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>440, 20 Hz to 20 kHz, referred to 8 ohms' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier) → 8/440 = 0.018 Ω; matches rated 'Output Impedance: <0.018Ω, 20 Hz to 20 kHz' (same sources)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 375 W/8 Ω = √(375×8) = 54.77 Vrms; sensitivity 2.45 Vrms → 20·log10(54.77/2.45) = 26.99 dB; matches rated 'Gain: 27 dB' (https://krell.industries/solo-xd; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/solo-xd: 'Input Sensitivity: 2.45 V RMS'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended or balanced: 2.45 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://krell.industries/solo-xd",
+    "https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier"
+  ],
+  "notes": "MONOBLOCK, modelled as one amp = one channel (a stereo system needs two). Class-A-biased (iBias XD). Ports: inputs.0 RCA, inputs.1 XLR ('1 single-ended via RCA connector, 1 balanced via XLR connector'); CAST (Krell current-mode) input not modelled; outputs.0 speakers. Rated only (Krell page + Stone Audio maker copy agree): 375/600 W 8/4 Ω, Zout <0.018Ω, DF >440, gain 27 dB, sensitivity 2.45 V (SE or bal), Zin 100k SE / 200k bal, S/N >103 dB unweighted / >114 dB A, THD <0.03% 1 kHz / <0.19% 20 kHz at 375 W 8 Ω. No bench test of the XD version found."
+}

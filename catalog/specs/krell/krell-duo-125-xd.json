@@ -1,0 +1,117 @@
+{
+  "id": "krell-duo-125-xd",
+  "name": "Duo 125 XD",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.63
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.63
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 125
+            },
+            {
+              "ohm": 4,
+              "watts": 250
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 25.8,
+          "inputSensitivityVrms": 1.63
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier 'Single-ended: 100 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.63 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier 'Single-ended or balanced: 1.63 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier 'Balanced: 200 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.63 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier 'Single-ended or balanced: 1.63 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://krell.industries/duo-xd: '125 watts RMS per channel at 8 ohms, 250 watts RMS per channel at 4 ohms'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier '125 W RMS at 8 Ω' / '250 W RMS at 4 Ω'; https://www.audioadvisor.com/content/pdf/Krell_Duo125XD_Product_Sheet.pdf '125 Watts into 8 Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load rated: '250 watts RMS per channel at 4 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier); no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>530, 20 Hz to 20 kHz, referred to 8 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier) → 8/530 = 0.015 Ω; matches rated 'Output Impedance: <0.015Ω, 20 Hz to 20 kHz' (same sources)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 125 W/8 Ω = √(125×8) = 31.62 Vrms; sensitivity 1.63 Vrms → 20·log10(31.62/1.63) = 25.76 dB; matches rated 'Gain: 25.8 dB' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.63 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier 'Single-ended or balanced: 1.63 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://krell.industries/duo-xd",
+    "https://www.stoneaudio.co.uk/products/krell-duo-125-xd-125xd-power-amplifier",
+    "https://www.audioadvisor.com/content/pdf/Krell_Duo125XD_Product_Sheet.pdf"
+  ],
+  "notes": "Stereo Class-A-biased (iBias XD) power amp. Ports: inputs.0 RCA, inputs.1 XLR ('2 single-ended via RCA connectors; 2 balanced via XLR connectors' = one stereo pair each); outputs.0 speakers (one port). Ethernet, 12 V trigger not modelled. Rated only (Krell page + Stone Audio maker copy agree): 125/250 W 8/4 Ω, Zout <0.015Ω, DF >530, gain 25.8 dB, sensitivity 1.63 V (SE or bal), Zin 100k SE / 200k bal, S/N >95 dB unweighted / >112 dB A, THD <0.03% 1 kHz / <0.17% 20 kHz at 125 W 8 Ω. No bench test of the XD version found (searched Stereophile, HFN, SoundStage, ASR); earlier non-XD Duo models not used."
+}

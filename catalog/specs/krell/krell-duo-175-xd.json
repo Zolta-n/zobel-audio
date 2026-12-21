@@ -1,0 +1,117 @@
+{
+  "id": "krell-duo-175-xd",
+  "name": "Duo 175 XD",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.84
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 1.84
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 175
+            },
+            {
+              "ohm": 4,
+              "watts": 350
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.015,
+          "gainDb": 26.2,
+          "inputSensitivityVrms": 1.84
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier 'Single-ended: 100 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.84 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier 'Single-ended or balanced: 1.84 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://krell.industries/duo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier 'Balanced: 200 kΩ'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.84 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier 'Single-ended or balanced: 1.84 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://krell.industries/duo-xd: '175 watts RMS per channel at 8 ohms, 350 watts RMS per channel at 4 ohms'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier '175 W RMS at 8 Ω' / '350 W RMS at 4 Ω'; https://www.audioadvisor.com/krd175xd-blk '175 watts RMS power output at 8 ohms and a whopping 350 watts RMS at 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load rated: '350 watts RMS per channel at 4 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier); no 2 Ω rating",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '>530, 20 Hz to 20 kHz, referred to 8 ohms' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier) → 8/530 = 0.015 Ω; matches rated 'Output Impedance: <0.015Ω, 20 Hz to 20 kHz' (same sources)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 175 W/8 Ω = √(175×8) = 37.42 Vrms; sensitivity 1.84 Vrms → 20·log10(37.42/1.84) = 26.16 dB; matches rated 'Gain: 26.2 dB' (https://krell.industries/duo-xd; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://krell.industries/duo-xd: 'Input Sensitivity: 1.84 V RMS'; https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier 'Single-ended or balanced: 1.84 V RMS'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://krell.industries/duo-xd",
+    "https://www.stoneaudio.co.uk/products/krell-duo-175-xd-175xd-2-channel-power-amplifier",
+    "https://www.audioadvisor.com/krd175xd-blk"
+  ],
+  "notes": "Stereo Class-A-biased (iBias XD) power amp. Ports: inputs.0 RCA, inputs.1 XLR ('2 single-ended via RCA connectors; 2 balanced via XLR connectors' = one stereo pair each); outputs.0 speakers (one port). Ethernet, 12 V trigger not modelled. Rated only (Krell page + Stone Audio maker copy agree): 175/350 W 8/4 Ω, Zout <0.015Ω, DF >530, gain 26.2 dB, sensitivity 1.84 V (SE or bal), Zin 100k SE / 200k bal, S/N >95 dB unweighted / >115 dB A, THD <0.03% 1 kHz / <0.13% 20 kHz at 175 W 8 Ω. No bench test of the XD version found (searched Stereophile, HFN, SoundStage, ASR); earlier non-XD Duo models not used."
+}

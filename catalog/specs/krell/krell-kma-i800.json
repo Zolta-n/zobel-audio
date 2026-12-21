@@ -1,0 +1,116 @@
+{
+  "id": "krell-kma-i800",
+  "name": "KMA-i800",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 12400,
+          "inputSensitivityVrms": 3.68
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 28000,
+          "inputSensitivityVrms": 3.68
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 930
+            },
+            {
+              "ohm": 4,
+              "watts": 1500
+            },
+            {
+              "ohm": 2,
+              "watts": 2600
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.2,
+          "gainDb": 26.75,
+          "inputSensitivityVrms": 3.68
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'the single-ended input impedance was lower, at 12.4k ohms at 20Hz and 1kHz, 10k ohms at 20kHz'. Rated '14k ohms single-ended' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications); Krell page '50 kOhms (single-ended RCA)' (https://krell.industries/kma-i800) – not used",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 800 W/8 Ω = √(800×8) = 80 Vrms; measured gain 26.75 dB for both inputs (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'the voltage gain was slightly higher than the specified 26dB for both types of input, at 26.75dB') → 80 / 10^(26.75/20) = 3.68 Vrms. Rated 'Input sensitivity: 3.8V RMS' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: balanced input impedance 'the specified 28k ohms at 20Hz and 1kHz', 'dropping inconsequentially to 22.6k ohms at 20kHz'. Rated 'Input impedance: 28k ohms, balanced' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications); Krell page '100 kOhms (balanced XLR)' (https://krell.industries/kma-i800) – not used",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 800 W/8 Ω = √(800×8) = 80 Vrms; measured gain 26.75 dB for both inputs (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'the voltage gain was slightly higher than the specified 26dB for both types of input, at 26.75dB') → 80 / 10^(26.75/20) = 3.68 Vrms. Rated 'Input sensitivity: 3.8V RMS' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'clipping at 930W into 8 ohms (29.7dBW, fig.4)', 'clipping at 1.5kW (28.75dBW, fig.5)' into 4 Ω ('fell slightly short of its specified power into 4 ohms', wall voltage 110 V), 'clipped at a massive 2.6kW into that load (28.1dBW)' into 2 Ω (wall voltage 109 V) – all 1% THD+N. Rated 'Rated output power: 800W into 8 ohms (29dBW), 1600W into 4 ohms', 3200 W into 2 Ω (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications); Krell page 800/1600 W 8/4 Ω (https://krell.industries/kma-i800)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest rated load: 3200 W into 2 ohms (29dBW) in Krell's spec as printed by Stereophile (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications); measured 2.6 kW into 2 Ω (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements); https://hifiverse.io/components/amplifiers/power-amps-mono/kma-i800 'Rated output power is 800 W into 8 ohms, 1600 W into 4 ohms and 3200 W into 2 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: output impedance 0.17 ohms at 20Hz and 1kHz, 0.2 ohms at 20kHz, including 'the series impedance of 6' of spaced-pair cable' (~0.04 Ω) – upper value stored. CONFLICT: rated 'Output impedance: 0.009 ohms at 20Hz; 0.018 ohms at 1kHz', DF '>800 at 20Hz referenced to 8 ohms' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications); Krell page '< 0.05 Ohms', '> 400 (20 Hz to 20 kHz)' (https://krell.industries/kma-i800) – verify",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'the voltage gain was slightly higher than the specified 26dB for both types of input, at 26.75dB'. Rated 'Gain: 26.5dB.' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications; Krell page '26.5 dB', https://krell.industries/kma-i800)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 800 W/8 Ω = √(800×8) = 80 Vrms; measured gain 26.75 dB for both inputs (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements: 'the voltage gain was slightly higher than the specified 26dB for both types of input, at 26.75dB') → 80 / 10^(26.75/20) = 3.68 Vrms. Rated 'Input sensitivity: 3.8V RMS' (https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-measurements",
+    "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier-specifications",
+    "https://krell.industries/kma-i800",
+    "https://stereophile.com/content/krell-kma-i800-monoblock-power-amplifier",
+    "https://hifiverse.io/components/amplifiers/power-amps-mono/kma-i800"
+  ],
+  "notes": "MONOBLOCK, modelled as one amp = one channel (a stereo system needs two). iBias Class-A-biased flagship. Ports: inputs.0 RCA, inputs.1 XLR ('Inputs: one each balanced (XLR) and single-ended (RCA).'); outputs.0 speakers. Measured (Stereophile, JA, Mar 2024): clipping 930 W/8 Ω, 1.5 kW/4 Ω, 2.6 kW/2 Ω at 1% THD+N with wall voltage sagging to 110/109 V (rated 800/1600/3200 W), gain 26.75 dB both inputs (rated 26.5), Zin 28k bal / 12.4k SE (rated 28k/14k), Zout 0.17–0.2 Ω incl. ~0.04 Ω cable (rated 0.009–0.018 Ω), S/N 92.4 dB A re 1 W/8 Ω, XLR pin 2 positive. Rated sensitivity 3.8 V; stored 3.68 V is derived from measured gain. Krell's own KMA-i800 page lists Zin 100k/50k, Zout <0.05 Ω, DF >400, S/N >110 dB A – contradicts the Stereophile-printed maker spec and the measurement, not used. FOR THE CHECKER: Zout 0.2 Ω measured (incl. cable) vs rated 0.018 Ω; 4/2 Ω measured power below rating attributed to mains sag – stored measured values are conservative. No dealer price found; Stereophile $73,000/pair."
+}

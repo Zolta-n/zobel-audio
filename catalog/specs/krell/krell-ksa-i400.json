@@ -1,0 +1,115 @@
+{
+  "id": "krell-ksa-i400",
+  "name": "KSA-i400",
+  "category": "power_amp",
+  "manufacturer": "Krell",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 17000,
+          "inputSensitivityVrms": 2.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 34000,
+          "inputSensitivityVrms": 2.75
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 483
+            },
+            {
+              "ohm": 4,
+              "watts": 845
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.018,
+          "gainDb": 26.4,
+          "inputSensitivityVrms": 2.75
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400: 'Single-ended: 17 kΩ'. CONFLICT: Krell page '100 kOhms (balanced XLR)' / '50 kOhms (single-ended RCA)' (https://krell.industries/ksa-i400) – the identical figures (and DF >400, Zout <0.05) appear on Krell's KMA-i800 page, where Stereophile's spec sheet says 28k/14k and measured 28k bal; Cloney's sheet also matches TAS's 'damping factor of greater than 800' – so Cloney's figure stored, verify. No measurement.",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400: '2.8 V RMS Single-ended'. HFN measured only the balanced input ('Input sensitivity (for 0dBW/400W) 135mV / 2750mV', https://www.hifinews.com/node/133611); Krell page lists no sensitivity",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400: 'Balanced: 34 kΩ'. CONFLICT: Krell page '100 kOhms (balanced XLR)' / '50 kOhms (single-ended RCA)' (https://krell.industries/ksa-i400) – the identical figures (and DF >400, Zout <0.05) appear on Krell's KMA-i800 page, where Stereophile's spec sheet says 28k/14k and measured 28k bal; Cloney's sheet also matches TAS's 'damping factor of greater than 800' – so Cloney's figure stored, verify. No measurement.",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/node/133611: 'Input sensitivity (for 0dBW/400W) 135mV / 2750mV' (balanced; 'Gain is a sensible +26.4dB (balanced input)'). Rated '2.8 V RMS Balanced' (https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400) agrees",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.hifinews.com/node/133611: 'Power output (<1% THD, 8/4ohm) 483W / 845W'; 'Dynamic power (<1% THD, 8/4/2/1ohm) 500W/990W/1.95kW/3.61kW' (2/1 Ω only dynamic – not stored). Rated '400 Watts per Channel into 8 Ohms'; '800 Watts per Channel into 4 Ohms' (https://krell.industries/ksa-i400; https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400; https://www.theabsolutesound.com/articles/2023-golden-ear-krell-ksa-i400-power-amplifier/)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load with a published power rating: '800 Watts per Channel into 4 Ohms' (https://krell.industries/ksa-i400; https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400 '800W RMS per channel at 4Ω'). No numeric 2 Ω rating; Stereophile preview says power doubles 'all the way down to 2 ohms' (https://stereophile.com/content/krells-forthcoming-ksa-i400-power-amplifier), HFN review 'power keeps doubling, to 1600W into 2ohm' (https://www.hifinews.com/content/krell-illusion-iiksa-i400-prepower-amplifiers) and HFN measured 1.95 kW/2 Ω, 3.61 kW/1 Ω dynamic (https://www.hifinews.com/node/133611)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.hifinews.com/node/133611: 'Output imp. (20Hz–20kHz/100kHz) 0.015-0.018ohm / 0.105ohm' – upper audioband value stored. Rated: '<0.01 Ω, 20 Hz to 20 kHz', DF '>800, 20 Hz to 20 kHz, referred to 8 Ω' (https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400; TAS 'greater than 800') vs Krell page '< 0.05 Ohms', DF '> 400 (20 Hz to 20 kHz)' (https://krell.industries/ksa-i400)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.hifinews.com/node/133611: 'Gain is a sensible +26.4dB (balanced input)'. Rated 'Gain: 26.4 dB' (https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400); Krell page '26.5 dB' (https://krell.industries/ksa-i400)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.hifinews.com/node/133611: 'Input sensitivity (for 0dBW/400W) 135mV / 2750mV' (balanced). Rated 2.8 V RMS (https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.hifinews.com/node/133611",
+    "https://www.hifinews.com/content/krell-illusion-iiksa-i400-prepower-amplifiers",
+    "https://krell.industries/ksa-i400",
+    "https://cloneyaudio.squarespace.com/store/p/krell-ksa-i400",
+    "https://www.theabsolutesound.com/articles/2023-golden-ear-krell-ksa-i400-power-amplifier/",
+    "https://stereophile.com/content/krells-forthcoming-ksa-i400-power-amplifier"
+  ],
+  "notes": "Stereo iBias Class-A-biased flagship power amp (40th anniversary). Ports: inputs.0 RCA, inputs.1 XLR ('1 pr. balanced via XLR connectors', '1 pr. single-ended via RCA connectors'); outputs.0 speakers. Measured (HFN lab report, Illusion II/KSA-i400 review): 483/845 W continuous 8/4 Ω (rated 400/800 W), dynamic 500 W/990 W/1.95 kW/3.61 kW 8/4/2/1 Ω, Zout 0.015–0.018 Ω (0.105 Ω at 100 kHz), gain +26.4 dB bal, 2.75 V bal for 400 W, A-wtd S/N 115.5 dB re 400 W, THD 0.0022–0.013% 10 W/8 Ω. Rated sheets disagree: Cloney Audio (dealer copy of maker sheet) gain 26.4 dB, 2.8 V SE/bal, Zin 34k bal / 17k SE, Zout <0.01 Ω, DF >800 (TAS also 'greater than 800'); Krell's own page gain 26.5 dB, Zin 100k bal / 50k SE, Zout <0.05 Ω, DF >400, S/N >105 dB A, THD <0.05% 1 kHz 400 W – Krell page appears to share a template with the KMA-i800 page. FOR THE CHECKER: input impedance (34k/17k stored vs Krell page 100k/50k, unmeasured); RCA sensitivity is rated only. Krell soundapproach.com data-sheet PDF could not be loaded."
+}
