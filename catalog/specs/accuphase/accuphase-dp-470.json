@@ -1,0 +1,254 @@
+{
+  "id": "accuphase-dp-470",
+  "name": "DP-470",
+  "category": "source",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 117,
+      "thdPlusNPct": 0.0008,
+      "chipset": "ES9026PRO ×4 (MDS+)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: USB Type-B PCM up to 384 kHz/32 bit, DSD up to 22.5 MHz (ASIO native) / 11.2 MHz (DoP); https://en.homecinesolutions.fr/p/33521-accuphase-dp-470 and https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: USB PCM up to 384 kHz; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: 44.1–384 kHz; https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: USB up to 32 bit; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: 16–32 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: USB DSD up to 22.5 MHz (ASIO native; DoP ≤11.2 MHz); https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.ecoustics.com/products/accuphase-dp-470-cd-player/ author reply: 2.8/5.6/11.2/22.5 MHz – stored as 22.6 per types.ts convention",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: COAXIAL PCM up to 192 kHz/24 bit; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: IEC 60958/AES-3, 75 Ω, PCM 32–192 kHz 16–24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent: coaxial up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: coaxial up to 24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: OPTICAL PCM up to 96 kHz/24 bit; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: JEITA CP-1212, PCM 32–96 kHz 16–24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent: optical up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: optical up to 24 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink, JEITA CP-1212) input – inherently galvanically isolated (https://en.homecinesolutions.fr/p/33521-accuphase-dp-470)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "LINE (RCA) output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470 (dealer copy of maker spec): '2.5 V, 50 Ω' for balanced and unbalanced; https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "LINE (RCA) output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: rated output 2.5 V (0 dBFS, level 0 dB; digital level control 0 to −60 dB in 1 dB steps, also https://www.phileweb.com/sp/news/audio/202608/10/27991.html); https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "BALANCED (XLR) output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470 (dealer copy of maker spec): '2.5 V, 50 Ω' for balanced and unbalanced; https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "BALANCED (XLR) output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: rated output 2.5 V (0 dBFS, level 0 dB; digital level control 0 to −60 dB in 1 dB steps, also https://www.phileweb.com/sp/news/audio/202608/10/27991.html); https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "COAXIAL (IEC 60958 / AES-3, 75 Ω) transport output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.phileweb.com/sp/news/audio/202608/10/27991.html (CD transport / DG-series voicing-equaliser loop); S/PDIF = PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "OPTICAL (JEITA CP-1212) transport output: https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.phileweb.com/sp/news/audio/202608/10/27991.html (CD transport / DG-series voicing-equaliser loop); S/PDIF = PCM",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: dynamic range 117 dB (DP-450: 116 dB); https://en.homecinesolutions.fr/p/33521-accuphase-dp-470; https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470; audioconnection.com.au same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: THD+N 0.0008%; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470: 0.0008% (20 Hz–20 kHz); https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470 same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.phileweb.com/sp/news/audio/202608/10/27991.html: ESS ES9026PRO, four circuits in parallel (MDS+); https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent; https://en.homecinesolutions.fr/p/33521-accuphase-dp-470",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.phileweb.com/sp/news/audio/202608/10/27991.html",
+    "https://en.homecinesolutions.fr/p/33521-accuphase-dp-470",
+    "https://www.hifiverse.io/components/sources/cd-sacd-players/dp-470",
+    "https://www.stereonet.com/news/accuphase-dp-470-cd-player-spins-silver-discs-with-serious-intent",
+    "https://www.ecoustics.com/products/accuphase-dp-470-cd-player/"
+  ],
+  "notes": "CD-only player (no SA-CD) with digital inputs (works as a DAC), replaces DP-450; launched late Aug 2026 (phileweb 2026-08-10). Ports: inputs.0 USB-B, inputs.1 coax, inputs.2 Toslink; outputs.0 RCA LINE, outputs.1 XLR BALANCED (independent Direct Balanced Filter paths, XLR polarity switch), both variable (digital, 0 to −60 dB, 1 dB steps); outputs.2 coax transport out, outputs.3 Toslink transport out (no published rates – null). No HS-LINK. Rated: outputs 2.5 V / 50 Ω, FR 0.7 Hz–50 kHz (+0/−3 dB), THD+N 0.0008%, S/N 120 dB, DR 117 dB, separation 114 dB; DAC 4× ES9026PRO (MDS+), ANCC in I/V stage. USB transfer mode not stated (usbMode omitted). No bench measurement found (too new; no accuphase.com review entry). FOR THE CHECKER: (1) the maker page/catalog (accuphase.com/model/dp-470.html, accuphase.co.jp) could not be fetched (WebFetch provenance block; no dp-470 catalog PDF found by search) – output 2.5 V / 50 Ω comes only from two secondary copies of the maker sheet (homecinesolutions.fr dealer, hifiverse.io), via WebFetch summaries; phileweb/StereoNET give the digital and performance figures but no output voltage/impedance; (2) transport-output rates unpublished."
+}

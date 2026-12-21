@@ -1,0 +1,113 @@
+{
+  "id": "accuphase-p-4600",
+  "name": "P-4600",
+  "category": "power_amp",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 1.38
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": 1.38
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 150
+            },
+            {
+              "ohm": 4,
+              "watts": 300
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 28.0,
+          "inputSensitivityVrms": 1.38
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/p-4600.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/p-4600_e.pdf; dealer copy https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/p-4600.pdf: input sensitivity (normal/bi-amp) '1.38 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/p-4600.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/p-4600_e.pdf; dealer copy https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/p-4600.pdf: input sensitivity (normal/bi-amp) '1.38 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.accuphase.co.jp/cat/p-4600.pdf: rated output (20–20,000 Hz, THD 0.05%, normal/bi-amp) '150 W/8 Ω, 300 W/4 Ω', '450 W/2 Ω' marked music signals only (2 Ω not stored); https://www.accuphase.com/cat/p-4600_e.pdf features text '150 W/8 ohms, 300 W/4 ohms, 450 W/2 ohms'; dealer copy https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier: 150/300/450 W 8/4/2 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.accuphase.co.jp/cat/p-4600.pdf: load impedance (normal/bi-amp) '4–16 Ω' for continuous ratings (lower loads 'music signals only'); dealer copy https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 800 (normal/bi-amp, https://www.accuphase.co.jp/cat/p-4600.pdf; https://www.accuphase.com/cat/p-4600_e.pdf) → 8 / 800 = 0.0100 Ω (upper bound for '800 or more' where stated)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 8 Ω power 150 W → √(150×8) = 34.64 V ÷ rated input sensitivity 1.38 V = 20·log10(25.10) = 27.99 dB ≈ 28 dB; matches maker 'Gain 28 dB' at GAIN selector MAX (−3/−6/−12 dB → 25/22/16 dB) (https://www.accuphase.co.jp/cat/p-4600.pdf; https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.accuphase.co.jp/cat/p-4600.pdf: input sensitivity (normal/bi-amp) '1.38 V' at rated output, gain MAX",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.accuphase.co.jp/cat/p-4600.pdf",
+    "https://www.accuphase.com/cat/p-4600_e.pdf",
+    "https://www.audiotrends.com.au/products/accuphase-p-4600-stereo-power-amplifier"
+  ],
+  "notes": "Class-AB stereo power amp (MCS+ quad-parallel push-pull, successor of P-4500; launched Oct 2023 per phileweb). Ports: inputs.0 RCA LINE, inputs.1 XLR BALANCED (input selector; XLR polarity switch); outputs.0 speakers (A/B dual terminals, one port). Rated (JP catalog): 150/300 W 8/4 Ω continuous, 450 W 2 Ω music signals only; bridged 600 W/8 Ω, 900 W/4 Ω (music only) – bridge mode NOT modelled; THD 0.03% 4–16 Ω / 0.05% 2 Ω, IMD 0.01%, FR 0.5 Hz–160 kHz −3 dB @1 W, gain 28 dB (MAX; 25/22/16 dB), DF 800 or more, sensitivity 1.38 V rated / 0.11 V 1 W (bridge 2.76 V), Zin 40 kΩ BAL / 20 kΩ LINE, S/N 125 dB (A, shorted, gain MAX), load 4–16 Ω (2–16 Ω music only). No bench measurement found (accuphase.com review list has no P-4600 entry; no Stereophile/HFN/STEREO lab report located). FOR THE CHECKER: (1) Zout is the DF-derived upper bound (DF '800 or more'); (2) RCA/XLR inferred from LINE/BALANCED labelling; (3) the EN catalog PDF text was mostly unreadable via WebFetch – numbers come from the WebFetch summary of the JP catalog, corroborated by the Audio Trends dealer copy; (4) Soundline NZ's P-4600 page lists 90/180/360/500 W and 'DF 700' – those are P-4500 figures, IGNORED."
+}

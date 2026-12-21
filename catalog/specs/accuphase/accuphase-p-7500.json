@@ -1,0 +1,117 @@
+{
+  "id": "accuphase-p-7500",
+  "name": "P-7500",
+  "category": "power_amp",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 1.95
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": 1.95
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 312
+            },
+            {
+              "ohm": 4,
+              "watts": 620
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": 28.0,
+          "inputSensitivityVrms": 1.95
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/p-7500.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/p-7500_e.pdf same; dealer copy https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier 'Input Impedance (Balanced): 40 Kilo Ohms', '(Line): 20 Kilo Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/p-7500.pdf/https://www.accuphase.com/cat/p-7500_e.pdf: input sensitivity (normal/bi-amp) '1.95 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs; dealer copy https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier '1.95 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/p-7500.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/p-7500_e.pdf same; dealer copy https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier 'Input Impedance (Balanced): 40 Kilo Ohms', '(Line): 20 Kilo Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/p-7500.pdf/https://www.accuphase.com/cat/p-7500_e.pdf: input sensitivity (normal/bi-amp) '1.95 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs; dealer copy https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier '1.95 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "measured: fidelity 03/2024 lab (https://www.accuphase.com/review_pdf/P-7500_fidelity_03-2024-.pdf; English translation https://www.accuphase.com/review_pdf/P-7500_03.2024.pdf): '312, 620 und 902 W an 8, 4 und 2 Ω' (intro of the translation says 903 W at 2 Ω; continuous vs. burst not stated). Rated (https://www.accuphase.co.jp/cat/p-7500.pdf/https://www.accuphase.com/cat/p-7500_e.pdf, 20–20,000 Hz, THD 0.05%, normal/bi-amp): 300 W/8 Ω, 600 W/4 Ω, 900 W/2 Ω (2 Ω music signals only) – 2 Ω not stored (music-only rating, as on P-4600); dealer copy https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier 300/600/900 W",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.accuphase.co.jp/cat/p-7500.pdf/https://www.accuphase.com/cat/p-7500_e.pdf: load impedance (normal/bi-amp) '4–16 Ω' for continuous ratings ('2–16 Ω' music signals only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '1,000 or more' (normal/bi-amp, https://www.accuphase.co.jp/cat/p-7500.pdf; https://www.accuphase.com/cat/p-7500_e.pdf; https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier) → 8 / 1000 = 0.008 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 8 Ω power 300 W → √(300×8) = 48.99 V ÷ rated input sensitivity 1.95 V = 25.12× = 20·log10(25.12) = 28.0 dB; matches maker 'Gain 28 dB' at GAIN MAX (−3/−6/−12 dB → 25/22/16 dB) (https://www.accuphase.co.jp/cat/p-7500.pdf; https://www.accuphase.com/cat/p-7500_e.pdf; https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier). fidelity 03/2024 measured 28.78 dB at MAX (https://www.accuphase.com/review_pdf/P-7500_fidelity_03-2024-.pdf)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.accuphase.co.jp/cat/p-7500.pdf/https://www.accuphase.com/cat/p-7500_e.pdf: input sensitivity (normal/bi-amp) '1.95 V' at rated output, gain MAX; https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier '1.95 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.accuphase.co.jp/cat/p-7500.pdf",
+    "https://www.accuphase.com/cat/p-7500_e.pdf",
+    "https://www.audiotrends.com.au/products/accuphase-p-7500-stereo-power-amplifier",
+    "https://www.accuphase.com/review_pdf/P-7500_fidelity_03-2024-.pdf",
+    "https://www.accuphase.com/review_pdf/P-7500_03.2024.pdf"
+  ],
+  "notes": "Class-AB flagship stereo power amp (MCS+ parallel push-pull). Ports: inputs.0 RCA LINE, inputs.1 XLR BALANCED (input selector); outputs.0 speakers (upper/lower terminals carry the same signal, one port). Measured (fidelity 03/2024 lab, German original + Accuphase English translation): 312/620/902 W at 8/4/2 Ω (2 Ω figure 903 W in the translation intro; not stored), gain 28.78/25.72/22.01/16.96 dB at MAX/−3/−6/−12, S/N mean 138 dB (computed in the article); DF and THD not measured. Rated (JP + EN catalog): 300/600 W 8/4 Ω continuous, 900 W/2 Ω music only; bridged 1200 W/8 Ω, 1800 W/4 Ω (music only) – bridge mode NOT modelled; THD 0.03% 4–16 Ω / 0.05% 2 Ω, IMD 0.01%, FR 0.5 Hz–160 kHz −3 dB @1 W, gain 28 dB (MAX; 25/22/16 dB), DF 1,000 or more, sensitivity 1.95 V rated / 0.11 V @1 W (bridge 3.90 V), Zin 40 kΩ BAL / 20 kΩ LINE, S/N 130 dB (A, shorted, MAX) / 135 dB (−12 dB), load 4–16 Ω (2–16 Ω music only); idle 142 W. FOR THE CHECKER: (1) powerW holds the measured fidelity values (rated 300/600 W); fidelity does not say continuous vs. burst; (2) gainDb is derived from rated values (28.0 dB) per runbook – fidelity measured 28.78 dB; (3) Zout is the DF-derived upper bound; (4) RCA/XLR inferred from LINE/BALANCED labelling; (5) catalog and fidelity values come from WebFetch summaries of the PDFs (direct download blocked) – wording not verbatim; JP, EN and Audio Trends dealer copy agree."
+}

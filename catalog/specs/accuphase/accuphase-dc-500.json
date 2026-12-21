@@ -1,0 +1,314 @@
+{
+  "id": "accuphase-dc-500",
+  "name": "DC-500",
+  "category": "dac",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 119,
+      "thdPlusNPct": 0.0004,
+      "chipset": "ES9028PRO, 8 DAC channels in parallel per channel (8MDS++ / 8MDSD)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "USB 1 (USB 2.0 High Speed, Type B): https://www.accuphase.com/cat/dc-500_e.pdf: PCM 44.1–384 kHz 16–32 bit; DSD 2.8/5.6/11.2/22.5 MHz (DoP ≤11.2 MHz); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'USB: PCM to 384 kHz/32-bit; DSD to 22.5 MHz (DoP to 11.2 MHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "USB 1: https://www.accuphase.com/cat/dc-500_e.pdf: PCM up to 384 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same; https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 'USB2.0: 384kHz/32bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "USB 1: https://www.accuphase.com/cat/dc-500_e.pdf: 16–32 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 32-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "USB 1: https://www.accuphase.com/cat/dc-500_e.pdf: DSD up to 22.5 MHz (DSD512; DoP ≤11.2 MHz); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor, https://av.watch.impress.co.jp/docs/news/2112034.html same – stored as 22.6 per types.ts convention (as DP-570S). https://www.accuphase.com/technical_information/dc-500_technical_information.pdf block diagram lists only '11.2896MHz/1bit' for USB (likely the DoP limit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.formats": {
+      "source": "USB 2 (USB 2.0 High Speed, Type B): https://www.accuphase.com/cat/dc-500_e.pdf: PCM 44.1–384 kHz 16–32 bit; DSD 2.8/5.6/11.2/22.5 MHz (DoP ≤11.2 MHz); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'USB: PCM to 384 kHz/32-bit; DSD to 22.5 MHz (DoP to 11.2 MHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "USB 2: https://www.accuphase.com/cat/dc-500_e.pdf: PCM up to 384 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same; https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 'USB2.0: 384kHz/32bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "USB 2: https://www.accuphase.com/cat/dc-500_e.pdf: 16–32 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 32-bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.dsdMaxRateMhz": {
+      "source": "USB 2: https://www.accuphase.com/cat/dc-500_e.pdf: DSD up to 22.5 MHz (DSD512; DoP ≤11.2 MHz); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor, https://av.watch.impress.co.jp/docs/news/2112034.html same – stored as 22.6 per types.ts convention (as DP-570S). https://www.accuphase.com/technical_information/dc-500_technical_information.pdf block diagram lists only '11.2896MHz/1bit' for USB (likely the DoP limit)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "OPTICAL 1 (JEITA CP-1212): https://www.accuphase.com/cat/dc-500_e.pdf: PCM 32–96 kHz, 16–24 bit, no DSD; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'Optical: PCM to 96 kHz/24-bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "OPTICAL 1: https://www.accuphase.com/cat/dc-500_e.pdf 96 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor, https://www.accuphase.com/technical_information/dc-500_technical_information.pdf '96kHz/24bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "OPTICAL 1: https://www.accuphase.com/cat/dc-500_e.pdf 24 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink, JEITA CP-1212) input – inherently galvanically isolated (https://www.accuphase.com/cat/dc-500_e.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "OPTICAL 2 (JEITA CP-1212): https://www.accuphase.com/cat/dc-500_e.pdf: PCM 32–96 kHz, 16–24 bit, no DSD; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'Optical: PCM to 96 kHz/24-bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "OPTICAL 2: https://www.accuphase.com/cat/dc-500_e.pdf 96 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor, https://www.accuphase.com/technical_information/dc-500_technical_information.pdf '96kHz/24bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "OPTICAL 2: https://www.accuphase.com/cat/dc-500_e.pdf 24 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.galvanicIsolation": {
+      "source": "optical (Toslink, JEITA CP-1212) input – inherently galvanically isolated (https://www.accuphase.com/cat/dc-500_e.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "COAXIAL (IEC 60958 / AES-3, 75 Ω): https://www.accuphase.com/cat/dc-500_e.pdf: PCM 32–192 kHz, 16–24 bit, no DSD; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'Coaxial: PCM to 192 kHz/24-bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "COAXIAL: https://www.accuphase.com/cat/dc-500_e.pdf 192 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "COAXIAL: https://www.accuphase.com/cat/dc-500_e.pdf 24 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "HS-LINK (Accuphase proprietary, dedicated cable): https://www.accuphase.com/cat/dc-500_e.pdf: Ver.2 DSD 2.8/5.6 MHz + PCM 32–384 kHz/16–32 bit; Ver.1 DSD 2.8 MHz + PCM 32–192 kHz/16–24 bit; https://www.accuphase.com/technical_information/dc-500_technical_information.pdf same; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'HS-LINK Ver. 2: PCM to 384 kHz/32-bit; DSD 2.8 / 5.6 MHz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dc-500_e.pdf/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 384 kHz; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor, https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dc-500_e.pdf/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf 32 bit; https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dc-500_e.pdf/https://www.accuphase.com/technical_information/dc-500_technical_information.pdf DSD 5.6 MHz ('5.6448MHz/1bit'); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "BALANCED output (XLR): https://www.accuphase.com/cat/dc-500_e.pdf: 'BALANCED: 2.5 V, 50 Ω'; dealer copy https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'Balanced (XLR) and line (RCA), 2.5 V, 50 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "BALANCED output (XLR): https://www.accuphase.com/cat/dc-500_e.pdf: rated output 2.5 V (at 0 dBFS, output level control at 0 dB; digital control 0 to −80 dB per https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor '2.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "LINE output (RCA): https://www.accuphase.com/cat/dc-500_e.pdf: 'LINE: 2.5 V, 50 Ω'; dealer copy https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor 'Balanced (XLR) and line (RCA), 2.5 V, 50 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "LINE output (RCA): https://www.accuphase.com/cat/dc-500_e.pdf: rated output 2.5 V (at 0 dBFS, output level control at 0 dB; digital control 0 to −80 dB per https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor); https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor '2.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.accuphase.com/cat/dc-500_e.pdf: dynamic range '119 dB'; S/N 121 dB; dealer copy https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.accuphase.com/cat/dc-500_e.pdf: THD+N '0.0004% (20–20,000 Hz)'; dealer copy https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor same (https://www.accuphase.com/technical_information/dc-500_technical_information.pdf graph shows ~0.0001% at 1 kHz – not used)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://www.accuphase.com/technical_information/dc-500_technical_information.pdf: 'ES9028PRO 32bit HyperStream DAC, 1 chip per channel', 8 parallel D/A converters per channel (8MDS++ PCM / 8MDSD DSD, https://www.accuphase.com/cat/dc-500_e.pdf); https://av.watch.impress.co.jp/docs/news/2112034.html 'ES9028PRO を8回路並列'; dealers (https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor, choiceaudio) say 'ES9028PRO × 8'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.accuphase.com/cat/dc-500_e.pdf",
+    "https://www.accuphase.com/technical_information/dc-500_technical_information.pdf",
+    "https://www.accuphase.com/model/dc-500.html",
+    "https://choiceaudio.com/products/accuphase-dc-500-precision-mdsd-digital-processor",
+    "https://audioconnection.com.au/products/accuphase-dc-500-mdsd-digital-processor",
+    "https://www.phileweb.com/sp/news/audio/202605/26/27683.html",
+    "https://av.watch.impress.co.jp/docs/news/2112034.html"
+  ],
+  "notes": "MDSD/MDS++ digital processor (DAC only, no disc drive), launched mid-June 2026 at ¥748,000 (phileweb). Ports: inputs.0–1 USB-B ×2, inputs.2–3 Toslink ×2, inputs.4 coax, inputs.5 HS-LINK (Accuphase proprietary RJ-45 link, modelled as connector 'i2s' as on DP-570S); outputs.0 XLR BALANCED (polarity switch), outputs.1 RCA LINE, both variable (digital level control 0 to −80 dB per dealer copy; EN catalog value garbled in extraction). No digital outputs (catalog lists none; dealer says DC-1000 adds them). Rated (EN catalog, corroborated by Choice Audio dealer copy): 2.5 V / 50 Ω both outputs, FR 0.5 Hz–50 kHz (+0/−3 dB per dealer; tolerance garbled in catalog extraction), THD+N 0.0004% 20–20 kHz, S/N 121 dB, DR 119 dB, separation 118 dB. USB transfer mode not stated (usbMode omitted). No bench measurement found (not in accuphase.com review list; Stereophile/HFN/STEREO none). FOR THE CHECKER: (1) DAC chip count – Accuphase tech info says '1 chip per channel' with 8 parallel DACs per channel (= 2 × ES9028PRO), dealers/press say '× 8' – chipset string avoids a count; (2) USB DSD 22.5 MHz (catalog, dealers, av.watch) vs tech info diagram '11.2896 MHz' (DoP limit?) – stored 22.6; (3) HS-LINK mapped to 'i2s' – must not be treated as compatible with other brands' I²S; (4) phileweb launch article mixes DC-1000 text into the DC-500 report – used for price/date and input list only. Catalog values come from WebFetch summaries of the EN catalog and tech-info PDFs (direct download blocked) – wording not verbatim."
+}

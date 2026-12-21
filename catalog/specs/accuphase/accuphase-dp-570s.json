@@ -1,0 +1,296 @@
+{
+  "id": "accuphase-dp-570s",
+  "name": "DP-570S",
+  "category": "source",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 22.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118,
+      "thdPlusNPct": 0.0006,
+      "chipset": "ES9028PRO ×4 (MDS+)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: USB (USB 2.0 Type B) PCM 44.1–384 kHz 16–32 bit; DSD 2.8/5.6/11.2/22.5 MHz 1 bit (DoP ≤11.2 MHz, ASIO native for 22.5)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: USB PCM up to 384 kHz; https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf '384kHz / 32bit'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: USB 16–32 bit; https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: USB DSD up to 22.5 MHz (DSD512, ASIO native; DoP ≤11.2 MHz) – stored as 22.6 per types.ts convention",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: COAXIAL (IEC 60958 / AES-3, 75 Ω) PCM 32–192 kHz, 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: coaxial PCM up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: coaxial 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: OPTICAL (JEITA CP-1212) PCM 32–96 kHz, 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: optical PCM up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: optical 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink, JEITA CP-1212) input – inherently galvanically isolated (https://www.accuphase.co.jp/cat/dp-570s.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: HS-LINK input Ver.1 DSD 2.8 MHz + PCM 32–192 kHz/16–24 bit; Ver.2 DSD 2.8/5.6 MHz + PCM 32–384 kHz/16–32 bit (auto-recognised, https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: HS-LINK Ver.2 PCM up to 384 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: HS-LINK Ver.2 16–32 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf: HS-LINK Ver.2 DSD 2.8/5.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "LINE (RCA) output: https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: '2.5 V, 50 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "LINE (RCA) output: https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: rated output '2.5 V' (at 0 dBFS, level control 0 dB; digital level control 0 to −80 dB in 1 dB steps)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "BALANCED (XLR) output: https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: '2.5 V, 50 Ω'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "BALANCED (XLR) output: https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: rated output '2.5 V' (at 0 dBFS, level control 0 dB; digital level control 0 to −80 dB in 1 dB steps)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: COAXIAL transport output IEC 60958 / AES-3, 75 Ω (S/PDIF = PCM; SA-CD DSD is only sent over HS-LINK)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Coaxial: 192kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: coaxial '192kHz / 24bit (input and output)' – WebFetch summary",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: OPTICAL transport output JEITA CP-1212 (S/PDIF = PCM)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Optical: 96kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: optical '96kHz / 24bit (input and output)' – WebFetch summary",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: dynamic range '118 dB' (JEITA CP-2402A); S/N 121 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: THD+N '0.0006% (20–20,000 Hz)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf/https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: ESS ES9028PRO, 4 DACs in parallel per channel (MDS+)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://www.accuphase.co.jp/cat/dp-570s.pdf",
+    "https://www.accuphase.com/cat/dp-570s_e.pdf",
+    "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf"
+  ],
+  "notes": "MDS+ SA-CD/CD player with digital inputs (works as a DAC), successor of DP-570. Ports: inputs.0 USB-B, inputs.1 coax, inputs.2 Toslink, inputs.3 HS-LINK (Accuphase proprietary RJ-45 link, modelled as connector 'i2s'); outputs.0 RCA LINE, outputs.1 XLR BALANCED (polarity switch), both variable (digital, 0 to −80 dB, 1 dB steps), outputs.2 coax transport out, outputs.3 Toslink transport out, outputs.4 HS-LINK transport out (no published format/rate – null). Rated (JP + EN catalog, JEITA CP-2402A): outputs 2.5 V / 50 Ω both, FR 0.5 Hz–50 kHz (+0/−3 dB), THD+N 0.0006%, S/N 121 dB, DR 118 dB, separation 117 dB; DAC 4× ES9028PRO in parallel. USB transfer mode not stated (usbMode omitted). No bench measurement found (no DP-570S entry in accuphase.com review list). FOR THE CHECKER: (1) HS-LINK is Accuphase-only (RJ-45 LVDS), mapped to 'i2s' for want of an enum – it must not be treated as compatible with HDMI/I²S ports of other brands; consider dropping or a dedicated connector; (2) coax/optical OUTPUT rates (192/96 kHz) come only from a WebFetch summary of the technical-information PDF ('input and output') – status verify; (3) dsdMaxRateMhz 22.6 stored for the maker's '22.5 MHz' (DSD512) per types.ts naming. Catalog values via WebFetch summaries (direct download blocked); EN and JP summaries agree."
+}

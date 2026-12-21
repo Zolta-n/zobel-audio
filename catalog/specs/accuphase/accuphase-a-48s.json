@@ -1,0 +1,117 @@
+{
+  "id": "accuphase-a-48s",
+  "name": "A-48S",
+  "category": "power_amp",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": 0.8
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            },
+            {
+              "ohm": 2,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": 28.0,
+          "inputSensitivityVrms": 0.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA LINE input: https://accuphase.co.jp/cat/a-48s.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/a-48s_e.pdf; dealer copy https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA LINE input: https://accuphase.co.jp/cat/a-48s.pdf: input sensitivity (normal/bi-amp) '0.80 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "XLR BALANCED input: https://accuphase.co.jp/cat/a-48s.pdf: input impedance BALANCED 40 kΩ / LINE 20 kΩ; https://www.accuphase.com/cat/a-48s_e.pdf; dealer copy https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "XLR BALANCED input: https://accuphase.co.jp/cat/a-48s.pdf: input sensitivity (normal/bi-amp) '0.80 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://accuphase.co.jp/cat/a-48s.pdf: rated output (20–20,000 Hz, normal/bi-amp) '8 Ω 50 W, 4 Ω 100 W, 2 Ω 200 W', '1 Ω 400 W' marked music signals only (1 Ω not stored); https://www.accuphase.com/cat/a-48s_e.pdf same figures; dealer copy https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier: 50/100/200/400 W 8/4/2/1 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://accuphase.co.jp/cat/a-48s.pdf: load impedance (normal/bi-amp) '2–16 Ω' for continuous ratings (lower loads 'music signals only'); dealer copy https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor 1000 (normal/bi-amp, https://accuphase.co.jp/cat/a-48s.pdf; https://www.accuphase.com/cat/a-48s_e.pdf) → 8 / 1000 = 0.0080 Ω (upper bound for '1000 or more' where stated)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 8 Ω power 50 W → √(50×8) = 20.00 V ÷ rated input sensitivity 0.8 V = 20·log10(25.00) = 27.96 dB ≈ 28 dB; matches maker 'Gain 28 dB' at GAIN selector MAX (−3/−6/−12 dB → 25/22/16 dB) (https://accuphase.co.jp/cat/a-48s.pdf; https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://accuphase.co.jp/cat/a-48s.pdf: input sensitivity (normal/bi-amp) '0.80 V' at rated output, gain MAX",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://accuphase.co.jp/cat/a-48s.pdf",
+    "https://www.accuphase.com/cat/a-48s_e.pdf",
+    "https://soundline.co.nz/products/accuphase-a-48s-class-a-stereo-power-amplifier"
+  ],
+  "notes": "Pure class-A stereo power amp (MOS-FET 5-parallel push-pull, successor of A-48; launched Oct 2024 per phileweb). Ports: inputs.0 RCA LINE, inputs.1 XLR BALANCED (input selector; XLR polarity selector); outputs.0 speakers (A/B dual terminals, one port). Rated (JP + EN catalog): 50/100/200 W 8/4/2 Ω, 400 W 1 Ω music signals only; bridged 200/400 W 8/4 Ω, 800 W 2 Ω (music only) – bridge mode NOT modelled; THD 0.03% 4–16 Ω / 0.05% 2 Ω, IMD 0.01%, FR 0.5 Hz–160 kHz −3 dB @1 W, gain 28 dB (MAX; 25/22/16 dB), DF 1000, sensitivity 0.80 V rated / 0.11 V 1 W (bridge 1.59 V), Zin 40 kΩ BAL / 20 kΩ LINE, S/N 118 dB (A, shorted, gain MAX), load 2–16 Ω (1–16 Ω music only), idle 200 W, 34.8 kg. No bench measurement found (no A-48S entry in accuphase.com review list; HighFidelity.pl review has no lab data). FOR THE CHECKER: (1) the EN-catalog WebFetch summary marked 4/2 Ω as 'music signals only' as well, but the JP catalog summary marks only 1 Ω and bridged 2 Ω, and the JP/dealer load-impedance spec '2–16 Ω (1–16 Ω music only)' supports the JP reading – 2 Ω 200 W stored, ratedMin 2 Ω; confirm against the PDF table; (2) Zout DF-derived; (3) RCA/XLR inferred from LINE/BALANCED labelling; (4) catalog values via WebFetch summaries (direct download blocked)."
+}

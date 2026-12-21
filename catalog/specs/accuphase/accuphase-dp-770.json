@@ -1,0 +1,309 @@
+{
+  "id": "accuphase-dp-770",
+  "name": "DP-770",
+  "category": "source",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 119,
+      "thdPlusNPct": 0.0004,
+      "chipset": "ES9028PRO (8 DAC circuits in parallel per channel, MDS++ PCM / MDSD DSD)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "USB (USB 2.0 Type B): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM 44.1–384 kHz 16–32 bit; DSD 2.8/5.6/11.2 MHz 1 bit (11.2 MHz ASIO only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "USB: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM up to 384 kHz; https://www.phileweb.com/news/audio/202310/24/24779.html 'PCM 384kHz/32bit'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "USB: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: 16–32 bit; https://www.phileweb.com/news/audio/202310/24/24779.html 32 bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "USB: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: DSD up to 11.2 MHz (DSD256, ASIO only; DoP ≤5.6 MHz per https://www.accuphase.com/technical_information/dp-770_technical_information.pdf) – stored as 11.3 per types.ts naming",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "COAXIAL (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM 32–192 kHz 16–24 bit, no DSD",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "COAXIAL: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM up to 192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "COAXIAL: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "OPTICAL (JEITA CP-1212): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM 32–96 kHz 16–24 bit, no DSD",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "OPTICAL: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM up to 96 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "OPTICAL: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "HS-LINK (Accuphase RJ-45, mapped to 'i2s'): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: Ver.1 PCM 32–192 kHz 16–24 bit + DSD 2.8 MHz; Ver.2 PCM 32–384 kHz 16–32 bit + DSD 2.8/5.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: PCM up to 384 kHz (Ver.1 192 kHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: 16–32 bit (Ver.1 24 bit)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.dsdMaxRateMhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: DSD 2.8/5.6 MHz (Ver.1 2.8 MHz)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "RCA LINE output: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: '2.5 V, 50 Ω' (digital level control 0 to −80 dB, 1 dB steps); https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "RCA LINE output: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: rated output 2.5 V at 0 dBFS, level 0 dB; https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player 2.5 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "XLR BALANCED output: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: '2.5 V, 50 Ω' (digital level control 0 to −80 dB, 1 dB steps); https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "XLR BALANCED output: https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: rated output 2.5 V at 0 dBFS, level 0 dB; https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player 2.5 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.formats": {
+      "source": "COAXIAL transport output (IEC 60958/AES-3): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf (PCM only per catalog note on voicing EQ); rate from https://www.accuphase.com/technical_information/dp-770_technical_information.pdf",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxSampleRateKhz": {
+      "source": "COAXIAL output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: '192kHz/24bit' – only from a WebFetch summary of the tech-info PDF; catalog spec table gives no output rates",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxBitDepth": {
+      "source": "COAXIAL output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: 24 bit (WebFetch summary only)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "OPTICAL transport output (JEITA CP-1212): https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf; PCM",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "OPTICAL output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: '96kHz/24bit' (WebFetch summary only)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "OPTICAL output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: 24 bit (WebFetch summary only)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.formats": {
+      "source": "HS-LINK transport output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: Ver.1 192 kHz/24 bit PCM or 2.8 MHz DSD, Ver.2 384 kHz/32 bit PCM or 5.6 MHz DSD, version auto-detected (WebFetch summary only); dealer copy https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player 'EXT DSP: SA-CD 2.8224 MHz/1 bit DSD, CD 44.1 kHz/16 bit PCM'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.maxSampleRateKhz": {
+      "source": "HS-LINK output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: Ver.2 384 kHz (link capability; disc content is 44.1 kHz CD / DSD SA-CD, data discs per catalog) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.maxBitDepth": {
+      "source": "HS-LINK output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: Ver.2 32 bit – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.dsdMaxRateMhz": {
+      "source": "HS-LINK output: https://www.accuphase.com/technical_information/dp-770_technical_information.pdf: Ver.2 DSD 5.6 MHz (SA-CD 2.8 MHz per https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player) – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: dynamic range 119 dB; https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player 119 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.accuphase.com/cat/dp-770_e.pdf/https://www.accuphase.co.jp/cat/dp-770.pdf: THD+N 0.0004% (20 Hz–20 kHz); https://www.phileweb.com/news/audio/202310/24/24779.html 0.0004%; https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player 0.0004%",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.accuphase.com/cat/dp-770_e.pdf",
+    "https://www.accuphase.co.jp/cat/dp-770.pdf",
+    "https://www.accuphase.com/technical_information/dp-770_technical_information.pdf",
+    "https://soundline.co.nz/products/accuphase-dp-770-sacd-cd-player",
+    "https://www.phileweb.com/news/audio/202310/24/24779.html"
+  ],
+  "notes": "MDSD SA-CD/CD player with digital inputs (works as a DAC), successor of DP-750, launched Nov 2023 (phileweb). Ports: inputs.0 USB-B, inputs.1 coax, inputs.2 Toslink, inputs.3 HS-LINK (Accuphase proprietary RJ-45, mapped to 'i2s' as on DP-570S); outputs.0 RCA LINE, outputs.1 XLR BALANCED (polarity switch), both variable (digital, 0 to −80 dB, 1 dB steps), outputs.2 coax, outputs.3 Toslink, outputs.4 HS-LINK transport outputs. RATED (EN + JP catalog): 2.5 V / 50 Ω both outputs, FR 0.5 Hz–50 kHz +0/−3 dB, THD+N 0.0004%, S/N 121 dB, DR 119 dB, separation 118 dB; plays SA-CD/CD and data discs (WAV, FLAC, DSF, DSDIFF). Tech info: guaranteed output noise 2.2 µV, THD+N <0.0001% over most of the band (graph). USB transfer mode not stated (usbMode omitted). No bench measurement found (image hifi 02/2025 and HighFidelity.pl are listening reviews). FOR THE CHECKER: (1) HS-LINK ↔ 'i2s' mapping must not be read as HDMI/I²S compatibility with other brands; (2) transport-output rates come only from a WebFetch summary of the tech-info PDF (status verify); HS-LINK output values are link capability – disc content is SA-CD DSD 2.8 MHz / CD 44.1/16 (Soundline 'EXT DSP'); (3) dsdMaxRateMhz 11.3 stored for maker '11.2 MHz' (types.ts naming); (4) DAC chip count not published – tech info says 8 parallel DACs per channel. Catalog values via WebFetch summary (direct download blocked)s; EN and JP summaries agree.",
+  "missing_fields": []
+}

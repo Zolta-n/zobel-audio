@@ -1,0 +1,386 @@
+{
+  "id": "accuphase-dc-1000",
+  "name": "DC-1000",
+  "category": "dac",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 50,
+          "maxOutputVrms": 2.5
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": null,
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 121,
+      "thdPlusNPct": 0.0004,
+      "chipset": "ES9038PRO ×2 (one per channel, 8 DACs in parallel, MDSD/MDS++)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "HS-LINK (Accuphase RJ-45, mapped to 'i2s'): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: Ver.1 DSD 2.8 MHz + PCM 32–192 kHz 16–24 bit; Ver.2 DSD 2.8/5.6 MHz + PCM 32–384 kHz 16–32 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM up to 384 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–32 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "HS-LINK Ver.2: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: DSD up to 5.6 MHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "BALANCED digital input (XLR, 110 Ω AES/EBU; phileweb 'デジタルXLR×1'): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "BALANCED digital input (XLR, 110 Ω AES/EBU; phileweb 'デジタルXLR×1'): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "BALANCED digital input (XLR, 110 Ω AES/EBU; phileweb 'デジタルXLR×1'): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.formats": {
+      "source": "COAXIAL input 1 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "COAXIAL input 1 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "COAXIAL input 1 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "COAXIAL input 2 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "COAXIAL input 2 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "COAXIAL input 2 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "COAXIAL input 3 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "COAXIAL input 3 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–192 kHz",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "COAXIAL input 3 of 3 (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "OPTICAL input 1 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "OPTICAL input 1 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–96 kHz (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "OPTICAL input 1 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "OPTICAL input 2 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM only (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "OPTICAL input 2 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 32–96 kHz (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "OPTICAL input 2 of 2 (JEITA CP-1212): https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 16–24 bit (EN-catalog summary: same figures, text partly garbled)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "USB 2.0 Type B: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: PCM 44.1–384 kHz 16–32 bit; DSD 2.8/5.6/11.2 MHz 1 bit (11.2 MHz ASIO only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "USB: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: up to 384 kHz; https://www.accuphase.com/technical_information/dc-1000_technical_information.pdf '384 kHz/32-bit'; https://www.phileweb.com/sp/news/audio/202107/19/22638.html 384kHz/32bit",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "USB: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: 32 bit; https://www.phileweb.com/sp/news/audio/202107/19/22638.html",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.7.dsdMaxRateMhz": {
+      "source": "USB: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: DSD up to 11.2 MHz (ASIO 2.1; DoP ≤5.6 MHz per https://www.accuphase.com/technical_information/dc-1000_technical_information.pdf) – stored as 11.3 per types.ts naming",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "RCA LINE output: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: '2.5 V, 50 Ω' (digital level control 0 to −80 dB per JP catalog)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "RCA LINE output: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: rated output 2.5 V at 0 dBFS, level 0 dB; https://www.accuphase.com/technical_information/dc-1000_technical_information.pdf '0 dB = 2.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "XLR BALANCED output: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: '2.5 V, 50 Ω' (digital level control 0 to −80 dB per JP catalog)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "XLR BALANCED output: https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: rated output 2.5 V at 0 dBFS, level 0 dB; https://www.accuphase.com/technical_information/dc-1000_technical_information.pdf '0 dB = 2.5 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: dynamic range 121 dB; https://www.phileweb.com/sp/news/audio/202107/19/22638.html 121 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf: THD+N 0.0004% (20 Hz–20 kHz); https://www.phileweb.com/sp/news/audio/202107/19/22638.html 0.0004%",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf",
+    "https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf",
+    "https://www.accuphase.com/technical_information/dc-1000_technical_information.pdf",
+    "https://www.phileweb.com/sp/news/audio/202107/19/22638.html"
+  ],
+  "notes": "Flagship MDSD digital processor (DAC only, no disc drive), partner of the DP-1000 transport; launched Aug 2021 (50th anniversary, phileweb). Ports (JP catalog + phileweb: 8 digital inputs of 5 types): inputs.0 HS-LINK (RJ-45, mapped to 'i2s'), inputs.1 XLR AES/EBU 'BALANCED', inputs.2–4 coax, inputs.5–6 Toslink, inputs.7 USB-B; outputs.0 RCA LINE, outputs.1 XLR BALANCED (digital level control 0 to −80 dB), outputs.2 coax and outputs.3 Toslink digital outputs 'for digital recording' (catalog feature list, phileweb) – no format/rate published (null). RATED (EN + JP catalog): 2.5 V / 50 Ω, FR 0.5 Hz–50 kHz +0/−3 dB, THD+N 0.0004%, S/N 123 dB (= 1.8 µV re 2.5 V per tech info), DR 121 dB, separation 120 dB. USB transfer mode not stated (usbMode omitted). No bench measurement found (HighFidelity.pl review is listening-only). FOR THE CHECKER: (1) HS-LINK ↔ 'i2s' mapping (Accuphase-only link); (2) digital-output rates unpublished; (3) EN-catalog optical text was garbled in the WebFetch summary – optical 96 kHz from JP catalog; (4) dsdMaxRateMhz 11.3 stored for maker '11.2 MHz'. Catalog values via WebFetch summary (direct download blocked)s; EN and JP summaries agree.",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "formats"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    }
+  ]
+}

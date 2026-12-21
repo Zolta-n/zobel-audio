@@ -1,0 +1,86 @@
+{
+  "id": "accuphase-dp-1000",
+  "name": "DP-1000",
+  "category": "source",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "digital",
+        "connector": "i2s",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16,
+          "dsdMaxRateMhz": 2.8
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 44.1,
+          "maxBitDepth": 16
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.formats": {
+      "source": "HS-LINK output (RJ-45, Ver.1/Ver.2 switchable, mapped to 'i2s'): dealer copy of maker sheet https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: 'SA-CD 2.8224 MHz/1 bit DSD; CD 44.1 kHz/16-bit PCM'; HS-LINK output also in https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf (no rates there)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxSampleRateKhz": {
+      "source": "HS-LINK output: https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: CD '44.1 kHz/16-bit PCM'. Data discs (DVD-R) up to 192 kHz/24 bit PCM per https://www.accuphase.com/technical_information/dp-1000_technical_information.pdf – not stored (output port for data-disc PCM not stated); verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxBitDepth": {
+      "source": "HS-LINK output: https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: CD 16-bit PCM (data discs up to 24 bit per https://www.accuphase.com/technical_information/dp-1000_technical_information.pdf – not stored); verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.dsdMaxRateMhz": {
+      "source": "HS-LINK output: https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: SA-CD '2.8224 MHz/1 bit DSD' (Ver.1 and Ver.2). Data-disc DSD 5.6 MHz per https://www.accuphase.com/technical_information/dp-1000_technical_information.pdf – not stored; verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.formats": {
+      "source": "COAXIAL output (IEC 60958/AES-3, 75 Ω): https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf/https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf; https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: CD '44.1 kHz/16-bit PCM' (no SA-CD rate on coax)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "COAXIAL output: https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: CD 44.1 kHz PCM; data-disc PCM rate on coax not published – verify",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "COAXIAL output: https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport: CD 16-bit PCM – verify",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "sources": [
+    "https://www.accuphase.com/cat/dp-1000_dc-1000_e.pdf",
+    "https://www.accuphase.co.jp/cat/dp-1000_dc-1000.pdf",
+    "https://www.accuphase.com/technical_information/dp-1000_technical_information.pdf",
+    "https://soundline.co.nz/products/accuphase-dp-1000-precision-sacd-transport",
+    "https://www.phileweb.com/sp/news/audio/202107/19/22638.html",
+    "https://www.safeandsoundhq.com/products/accuphase-dp-1000-precision-sacd-cd-transport"
+  ],
+  "notes": "Flagship SA-CD/CD transport, no DAC and no analog outputs, no digital inputs; partner of DC-1000; launched Aug 2021 (phileweb: 'HS-LINK or Coaxial, one each'). Ports: outputs.0 HS-LINK (Accuphase RJ-45, Ver.1/Ver.2 switchable, supplied AHDL-15 cable; mapped to 'i2s'), outputs.1 coax (IEC 60958/AES-3, 75 Ω). No optical output (EN/JP catalog list only HS-LINK + COAXIAL). Plays 2-ch SA-CD, CD and data discs (WAV/FLAC/DSF/DSDIFF; tech info: up to 192 kHz/24 bit PCM and 5.6 MHz DSD from DVD-R). Power 16 W, 29.8 kg. Stored rates are the per-output disc formats from the Soundline dealer copy of the maker sheet (SA-CD DSD 2.8 MHz and CD 44.1/16 on HS-LINK; CD 44.1/16 on coax) – a conservative floor. FOR THE CHECKER: (1) EN/JP catalog WebFetch summaries list the output types but no rates – the 44.1/16 and DSD 2.8 figures rest on the Soundline copy; (2) data-disc output (192/24, DSD 5.6) presumably via HS-LINK Ver.2, but no source states which output carries it, so not stored; (3) HS-LINK ↔ 'i2s' mapping. No bench measurements exist for a transport here. Catalog/tech-info values via WebFetch summary (direct download blocked)s.",
+  "missing_fields": []
+}

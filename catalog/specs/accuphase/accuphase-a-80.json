@@ -1,0 +1,121 @@
+{
+  "id": "accuphase-a-80",
+  "name": "A-80",
+  "category": "power_amp",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.91
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 40000,
+          "inputSensitivityVrms": 0.91
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 65
+            },
+            {
+              "ohm": 4,
+              "watts": 130
+            },
+            {
+              "ohm": 2,
+              "watts": 260
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.008,
+          "gainDb": 28.0,
+          "inputSensitivityVrms": 0.91
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/a-80.pdf: input impedance balanced 40 kΩ / line 20 kΩ; https://www.accuphase.com/cat/a-80_e.pdf same; dealer copy https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier 'Input Impedance (Balanced): 40 Kilo Ohms', '(Line): 20 Kilo Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA LINE input: https://www.accuphase.co.jp/cat/a-80.pdf/https://www.accuphase.com/cat/a-80_e.pdf: input sensitivity (normal/bi-amp) '0.91 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs; dealer copy https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier '0.91 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/a-80.pdf: input impedance balanced 40 kΩ / line 20 kΩ; https://www.accuphase.com/cat/a-80_e.pdf same; dealer copy https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier 'Input Impedance (Balanced): 40 Kilo Ohms', '(Line): 20 Kilo Ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "XLR BALANCED input: https://www.accuphase.co.jp/cat/a-80.pdf/https://www.accuphase.com/cat/a-80_e.pdf: input sensitivity (normal/bi-amp) '0.91 V' at rated output, '0.11 V' at 1 W (gain MAX); single figure for both inputs; dealer copy https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier '0.91 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.accuphase.co.jp/cat/a-80.pdf: rated output (20–20,000 Hz, normal/bi-amp, pure class A) 65 W/8 Ω, 130 W/4 Ω, 260 W/2 Ω, 520 W/1 Ω (1 Ω music signals only – not stored); https://www.accuphase.com/cat/a-80_e.pdf same figures; dealer copy https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier 65/130/260/520 W",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.accuphase.co.jp/cat/a-80.pdf: load impedance (normal/bi-amp) '2–16 Ω' for continuous ratings ('1–16 Ω' music signals only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated damping factor '1,000 or more' (https://www.accuphase.co.jp/cat/a-80.pdf; https://www.accuphase.com/cat/a-80_e.pdf; https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier) → 8 / 1000 = 0.008 Ω (upper bound)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 8 Ω power 65 W → √(65×8) = 22.80 V ÷ rated input sensitivity 0.91 V = 25.06× = 20·log10(25.06) = 27.98 dB ≈ 28 dB; matches maker 'Gain 28 dB' at GAIN MAX (−3/−6/−12 dB → 25/22/16 dB) (https://www.accuphase.co.jp/cat/a-80.pdf; https://www.accuphase.com/cat/a-80_e.pdf; https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://www.accuphase.co.jp/cat/a-80.pdf/https://www.accuphase.com/cat/a-80_e.pdf: input sensitivity (normal/bi-amp) '0.91 V' at rated output, gain MAX; https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier '0.91 V'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.accuphase.co.jp/cat/a-80.pdf",
+    "https://www.accuphase.com/cat/a-80_e.pdf",
+    "https://www.audiotrends.com.au/products/accuphase-a-80-class-a-stereo-power-amplifier",
+    "https://www.hifireport.com/accuphase-a-80-power-amplifier-review/"
+  ],
+  "notes": "Pure class-A stereo power amp (MCS+ parallel push-pull), successor of A-75. Ports: inputs.0 RCA LINE, inputs.1 XLR BALANCED (input selector); outputs.0 speakers (upper/lower terminals carry the same signal, one port). Rated (JP + EN catalog): 65/130/260 W at 8/4/2 Ω continuous, 520 W/1 Ω music only; bridged 260 W/8 Ω, 520 W/4 Ω, 1040 W/2 Ω (music only) – bridge mode NOT modelled; THD 0.03% 4–16 Ω / 0.07% 2 Ω (bridged 0.05%), IMD 0.01%, FR 0.5 Hz–160 kHz −3 dB @1 W, gain 28 dB (MAX; 25/22/16 dB), DF 1,000 or more, sensitivity 0.91 V rated / 0.11 V @1 W (bridge 1.82 V), Zin 40 kΩ BAL / 20 kΩ LINE, S/N 123 dB (A, shorted, MAX) / 129 dB (−12 dB), load 2–16 Ω (1–16 Ω music only); idle 211 W. No bench measurement found (accuphase.com review list has no A-80 entry; hifireport.com review quotes maker specs only – its 'measured DF 1,000, can exceed 2,000' is unattributed, not used). FOR THE CHECKER: (1) the WebFetch summary of the EN catalog flagged the 4 and 2 Ω figures as 'music signals only', while the JP summary marks only 1 Ω music-only and gives the continuous load range as 2–16 Ω – stored 8/4/2 Ω continuous and ratedMin 2 Ω per the JP table; confirm in the PDF; (2) Zout is the DF-derived upper bound; (3) RCA/XLR inferred from LINE/BALANCED labelling; (4) catalog values come from WebFetch summaries (direct download blocked) – wording not verbatim; JP, EN and Audio Trends dealer copy agree on the numbers."
+}

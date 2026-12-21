@@ -1,0 +1,118 @@
+{
+  "id": "accuphase-a-300",
+  "name": "A-300",
+  "category": "power_amp",
+  "manufacturer": "Accuphase",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 19300,
+          "inputSensitivityVrms": 1.26
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 39600,
+          "inputSensitivityVrms": 1.26
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 210
+            },
+            {
+              "ohm": 4,
+              "watts": 385
+            },
+            {
+              "ohm": 2,
+              "watts": 610
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.14,
+          "gainDb": 28.0,
+          "inputSensitivityVrms": 1.26
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA LINE input: measured 19.3 kΩ at 20 Hz and 1 kHz (5 kΩ at 20 kHz), https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements; rated 20 kΩ ('LINE 20 kΩ', https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA LINE input: rated input sensitivity 1.26 V for rated output 125 W/8 Ω (0.11 V for 1 W), gain MAX, https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf (1.26 V, normal and bridged)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "XLR BALANCED input: measured 39.6 kΩ at 20 Hz and 1 kHz (14.8 kΩ at 20 kHz), https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements; rated 40 kΩ (https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "XLR BALANCED input: rated input sensitivity 1.26 V for rated output (single figure for both inputs), gain MAX, https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "measured clipping power (1% THD+N): 210 W/8 Ω, 385 W/4 Ω, 610 W/2 Ω, https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements (1 Ω not measured). Rated (0.05% THD, 20 Hz–20 kHz): 125 W/8 Ω, 250 W/4 Ω, 500 W/2 Ω, 1000 W/1 Ω music signals only (https://www.accuphase.co.jp/cat/a-300.pdf; https://www.accuphase.com/cat/a-300_e.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.accuphase.co.jp/cat/a-300.pdf: load impedance normal/bi-amp '2–16 Ω' (1–16 Ω music signals only); bridged 4–16 Ω (2–16 Ω music only) – bridge not modelled",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "measured 0.14 Ω at 20 Hz and 1 kHz, 0.18 Ω at 20 kHz, INCLUDING the series impedance of 6 ft of spaced-pair cable (https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements). Rated damping factor '1000 or greater' (https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf) → derived 8 / 1000 = 0.008 Ω upper bound; tech info says measured DF over 2000 (https://www.accuphase.com/technical_information/a-300_technical_information.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: rated 125 W/8 Ω → √(125×8) = 31.62 V ÷ rated sensitivity 1.26 V = 20·log10(25.10) = 27.99 dB ≈ 28.0 dB at GAIN MAX (https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf); matches maker 'gain 28 dB' (selector MAX/−3/−6/−12 dB → 28/25/22/16 dB) and Stereophile measured 27.83 dB, both inputs (https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "rated 1.26 V for rated output (125 W/8 Ω), gain MAX, https://www.accuphase.com/cat/a-300_e.pdf; https://www.accuphase.co.jp/cat/a-300.pdf",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "sources": [
+    "https://www.accuphase.com/cat/a-300_e.pdf",
+    "https://www.accuphase.co.jp/cat/a-300.pdf",
+    "https://www.accuphase.com/technical_information/a-300_technical_information.pdf",
+    "https://stereophile.com/content/accuphase-300-monoblock-power-amplifier-measurements",
+    "https://stereophile.com/content/accuphase-300-monoblock-power-amplifier",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-mono/a-300"
+  ],
+  "notes": "Pure class-A MOS-FET mono power amp (one channel per unit – a stereo pair needs two; JP price is per unit). Ports: inputs.0 RCA LINE, inputs.1 XLR BALANCED (LINE/BALANCED selector, balanced polarity selector; RCA/XLR inferred from LINE/BALANCED labelling and Stereophile's 'single-ended'/'balanced' wording); outputs.0 speakers (two pairs of terminals carrying the same signal, one port). Bridged mode (two A-300 per channel: 500/1000 W 8/4 Ω, 2000 W 2 Ω music only, 1.26 V) NOT modelled. MEASURED (Stereophile, J. Atkinson, Nov 2023): clipping 210/385/610 W 8/4/2 Ω at 1% THD+N; gain 27.83 dB (both inputs, MAX); Zin 39.6 kΩ bal / 19.3 kΩ SE at 1 kHz (14.8/5 kΩ at 20 kHz); Zout 0.14 Ω incl. 6 ft cable; −3 dB 180 kHz/8 Ω, 130 kHz/4 Ω; S/N 106.3 dB A re 1 W; balanced input inverts polarity by default (pin 2 negative, switchable). RATED (JP + EN catalog): 125/250/500 W 8/4/2 Ω, 1000 W 1 Ω music only, 0.05% THD; THD 0.03% 4–16 Ω / 0.05% 2 Ω; IMD 0.01%; FR 0.5 Hz–160 kHz −3 dB at 1 W; DF ≥1000; gain 28 dB; sensitivity 1.26 V rated / 0.11 V 1 W; Zin 40/20 kΩ; S/N 130 dB A shorted (gain MAX); idle 230 W. FOR THE CHECKER: (1) power and Zin stored as measured (Stereophile) per 'measured beats rated'; rated 125/250/500 W in source; (2) Zout 0.14 Ω measured includes ~6 ft of speaker cable – the DF-derived amp-only figure is 0.008 Ω; decide which the engine should carry; (3) the EN-catalog WebFetch summary marked 4/2 Ω as music-only too, but the JP catalog summary marks only 1 Ω (and bridged 2 Ω) and gives continuous load 2–16 Ω – JP reading used (same doubt as on A-48S). Accuphase catalog values come from WebFetch summary (direct download blocked)s of the EN and JP PDFs, wording not verbatim; Stereophile figures from WebFetch summaries of the measurements page (sentences quoted back by WebFetch).",
+  "missing_fields": []
+}
