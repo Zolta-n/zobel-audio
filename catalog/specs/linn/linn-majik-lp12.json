@@ -1,0 +1,64 @@
+{
+  "id": "linn-majik-lp12",
+  "name": "Majik LP12 MM (Adikt)",
+  "category": "turntable",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mm",
+          "outputVoltageMv": 6.5,
+          "internalImpedanceOhm": null,
+          "recommendedLoadImpedanceOhm": 47000,
+          "recommendedLoadCapacitancePf": 175
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://linn.co.uk/turntables/majik-lp12: spec table 'Adikt moving magnet (MM) or Koil moving coil (MC) cartridge' – this row = Adikt MM; https://www.linn.co.uk/turntables/components/adikt",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.linn.co.uk/turntables/components/adikt: '6.5mV @ 5cm/s'; Linn Adikt datasheet https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Adikt-Datenblatt-ENG.pdf: 'Output at 5cm/s 1kHz 6.5mV ± 1.5dB'; https://ripcaster.co.uk/Linn_Cartridge_Settings: '6.5mV @ 5cm/s 1Khz'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.linn.co.uk/turntables/components/adikt: 'Load resistance 47 kΩ'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Adikt-Datenblatt-ENG.pdf: 'Recommended load resistance 47kohms'; https://ripcaster.co.uk/Linn_Cartridge_Settings",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "derived: midpoint of Linn's 'Load capacitance 150–200 pF' (https://www.linn.co.uk/turntables/components/adikt; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Adikt-Datenblatt-ENG.pdf '150 - 200pF') → (150+200)/2 = 175 pF",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "internalImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://linn.co.uk/turntables/majik-lp12",
+    "https://www.linn.co.uk/turntables/components/adikt",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Adikt-Datenblatt-ENG.pdf",
+    "https://ripcaster.co.uk/Linn_Cartridge_Settings"
+  ],
+  "notes": "Majik LP12 (Krane arm, internal Majik PSU, 33⅓ rpm motor, 45 via adaptor) with factory-fitted Linn Adikt MM. Adikt: 6.5 mV ±1.5 dB @ 5 cm/s, 47 kΩ, 150–200 pF (175 pF midpoint stored), VTF 1.5–2.0 g (1.75 nom). Internal impedance/inductance not published – null. No built-in phono stage → no line_out. No bench measurement found."
+}

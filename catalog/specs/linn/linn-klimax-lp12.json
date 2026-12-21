@@ -1,0 +1,77 @@
+{
+  "id": "linn-klimax-lp12",
+  "name": "Klimax LP12",
+  "category": "turntable",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.64,
+          "internalImpedanceOhm": 12
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.linn.co.uk/turntables/klimax-lp12 spec table 'Ekstatik flagship moving coil (MC) cartridge'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "derived: https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik rates '0.45mV @ 3.54 cm/s' -> x 5/3.54 = 0.64 mV at 5 cm/s (velocity-proportional)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik: 'Impedance: 12 Ohms'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Urika_II: Urika II TOSLINK digital output 'will provide 192k/24bit PCM stream'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Urika_II: '192k/24bit PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Urika_II: '192k/24bit PCM'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.linn.co.uk/turntables/klimax-lp12",
+    "https://docs.linn.co.uk/wiki/index.php/Cartridge/Ekstatik",
+    "https://docs.linn.co.uk/wiki/index.php/Urika_II",
+    "https://www.linn.co.uk/turntables/components/urika-ii",
+    "https://www.linn.co.uk/us/turntables/klimax-lp12"
+  ],
+  "notes": "Klimax LP12 package: Klimax Radikal, Keel SE, Ekos SE, Ekstatik MC, Urika II in suspended base. Urika II is a DIGITAL phono stage: outputs are TOSLINK (192k/24 PCM, outputs.1) and Exakt Link (lossless, needs Exakt-enabled Linn DS/DSM; no port type, not modelled). No analogue line output exists, so no line_out port (runbook says add line_out for built-in stage - not applicable). outputs.0 = Ekstatik cartridge data per runbook; NOT externally exposed (tonearm wired to Urika II), connector nominal - checker/lead decide whether to keep. Ekstatik: 0.45 mV @3.54 cm/s (0.64 mV @5 cm/s derived), 12 ohm, recommended load '42 ohm ~ 1 kohm (by listening)' - range, not stored; 2.0 g VTF. Linn spec table still says 'Urika/II moving coil phono stage'."
+}

@@ -1,0 +1,340 @@
+{
+  "id": "linn-majik-dsm",
+  "name": "Majik DSM (2025)",
+  "category": "integrated",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 470,
+          "gainDb": 54
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 20,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 300,
+          "maxOutputVrms": 2.0
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 57,
+          "maxVrms": 4.5,
+          "maxCurrentMa": 61.7,
+          "powerMw": [
+            {
+              "ohm": 16,
+              "mw": 61
+            },
+            {
+              "ohm": 32,
+              "mw": 83
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 110
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 'Analogue inputs (RCA) 1 × line level', sensitivity selectable 1, 2 or 4 V RMS, input impedance 50 kΩ",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 'Analogue inputs (RCA) 1 × line level', sensitivity selectable 1, 2 or 4 V RMS, input impedance 50 kΩ. Middle setting (2 V) recorded; digitised input → selected sensitivity = 0 dBFS, which gives full rated power at volume 80 (2 V line level / 20 dB amp gain); 1 V setting available",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 'Analogue inputs (RCA) 1 × line level', sensitivity selectable 1, 2 or 4 V RMS, input impedance 50 kΩ. 4 V = least sensitive setting",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MM) max 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MM) max 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MM) max 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MM) max 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MC) max 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MC) max 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MC) max 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: Phono input (MC) max 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × Toslink, 32–192 kHz; word depth 16–24 bit (DSD64/128/256 listed only as DSF/DFF file playback)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × S/PDIF coax, 32–192 kHz, 0.5 V peak nominal (unavailable when configured as output); word depth 16–24 bit (DSD64/128/256 listed only as DSF/DFF file playback)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × S/PDIF coax, 32–192 kHz, 0.5 V peak nominal (unavailable when configured as output); word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × S/PDIF coax, 32–192 kHz, 0.5 V peak nominal (unavailable when configured as output); word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × USB Type-C, Audio Class 2, 44.1–192 kHz; word depth 16–24 bit (DSD64/128/256 listed only as DSF/DFF file playback)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × USB Type-C, Audio Class 2, 44.1–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: 1 × USB Type-C, Audio Class 2, 44.1–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: power amplifier (bridged class D, post-filter feedback) '100 W per channel into 4 Ω', '50 W per channel into 8 Ω', gain 20 dB, dynamic range 106 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: power amplifier (bridged class D, post-filter feedback) '100 W per channel into 4 Ω', '50 W per channel into 8 Ω', gain 20 dB, dynamic range 106 dB – 4 Ω is the lowest load Linn rates",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: power amplifier (bridged class D, post-filter feedback) '100 W per channel into 4 Ω', '50 W per channel into 8 Ω', gain 20 dB, dynamic range 106 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(50 W × 8 Ω) = 20.0 V ÷ 10^(20/20) = 10 ⇒ 2.0 V (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5); matches the 2 V RMS @ volume 80 line-out level",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: line output 1 × RCA, 'Output Level: 2V rms @volume 80', output impedance 300 Ω, dynamic range 110 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: line output 1 × RCA, 'Output Level: 2V rms @volume 80', output impedance 300 Ω, dynamic range 110 dB (0 dBFS at volume 80; volume shared with all analogue outputs)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: headphone 1 × 6.35 mm TRS, 61 mW RMS into 16 Ω, 83 mW RMS into 32 Ω, output impedance 57 Ω, dynamic range 115 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: headphone 1 × 6.35 mm TRS, 61 mW RMS into 16 Ω, 83 mW RMS into 32 Ω, output impedance 57 Ω, dynamic range 115 dB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "derived: open-circuit EMF from rated power and Zout – 32 Ω: sqrt(0.083×32)=1.630 V × (32+57)/32 = 4.53 V; 16 Ω: sqrt(0.061×16)=0.988 V × (16+57)/16 = 4.51 V ⇒ 4.5 V (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: current at the 16 Ω rating point sqrt(0.061/16) = 61.7 mA (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.3.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: S/PDIF socket configurable as fixed-volume stereo digital output, 32–192 kHz; word depth 16–24 bit (general spec, not stated per output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: S/PDIF socket configurable as fixed-volume stereo digital output, 32–192 kHz; word depth 16–24 bit (general spec, not stated per output)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: S/PDIF socket configurable as fixed-volume stereo digital output, 32–192 kHz; word depth 16–24 bit (general spec, not stated per output)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5: line output 'dynamic range 110 dB' (power amp 106 dB, headphone 115 dB)",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Majik_DSM/5",
+    "https://docs.linn.co.uk/wiki/index.php/Majik_DSM_/5_(2025_Variant)",
+    "https://www.soundandvision.com/content/linn-majik-dsm-streaming-integrated-amplifier-review-specs"
+  ],
+  "notes": "Majik DSM /5 (2025 variant, introduced Apr 2025), bridged class-D streaming integrated. All values RATED from the LinnDocs Majik DSM/5 tech spec; no bench measurement found. NOTE power: Linn rates 50 W/8 Ω and 100 W/4 Ω per channel (devices.csv note '2×100 W' is the 4 Ω figure). Sound & Vision's (earlier-gen, Majik DSM/4) spec box also lists 50 W/8 Ω, 100 W/4 Ω, 57 Ω headphone Z-out – consistent but not used as the source. Ports: RCA line (1/2/4 V selectable, 50 kΩ; 2 V recorded, verify), phono MM and MC (listed as separate inputs; spec page doesn't say whether they share a socket), Toslink, S/PDIF coax (shared with the digital output), USB-C UAC2 – PCM ≤192/24; USB mode not stated. Not modelled: HDMI eARC (1×), Ethernet/Wi-Fi/Bluetooth, Exakt Link. Outputs: speaker (2 pairs 4 mm terminals; damping/output impedance unpublished → null), RCA line out 2 V @ vol 80 / 300 Ω, 6.35 mm headphone 61 mW/16 Ω, 83 mW/32 Ω, Zout 57 Ω (maxVrms 4.5 V and maxCurrentMa 61.7 derived, verify), S/PDIF fixed-volume out ≤192 kHz. No sub out. dac: 110 dB = Linn's line-out dynamic range (verify); THD+N, chipset unpublished."
+}

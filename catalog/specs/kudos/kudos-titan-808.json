@@ -1,0 +1,57 @@
+{
+  "id": "kudos-titan-808",
+  "name": "Titan 808",
+  "category": "speaker",
+  "manufacturer": "Kudos",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_load",
+          "nominalImpedanceOhm": 8,
+          "minImpedanceOhm": null,
+          "sensitivityDb_2_83V_1m": 91.0,
+          "powerHandlingW": 300
+        }
+      }
+    ],
+    "outputs": []
+  },
+  "field_meta": {
+    "inputs.0.nominalImpedanceOhm": {
+      "source": "https://www.stoneaudio.co.uk/products/kudos-titan-808: 'Nominal impedance 8 ohms'; https://hifigear.co.uk/kudos-titan-808.html: '8 ohms'; hi-fi+ https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/: '8 Ohms nominal'; SoundStage Australia https://soundstageaustralia.com/index.php/reviews/889-kudos-audio-titan-808-loudspeakers: 'nominal impedance is quoted as 8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.sensitivityDb_2_83V_1m": {
+      "source": "derived: rated 91 dB/1 W/1 m at 8 Ω nominal (https://www.stoneaudio.co.uk/products/kudos-titan-808 'Sensitivity @1W, 1m, 91 dB'; https://hifigear.co.uk/kudos-titan-808.html '@ 1W 1m 91dB'; https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/ '91dB for 1 Watt at 1 Metre'; https://soundstageaustralia.com/index.php/reviews/889-kudos-audio-titan-808-loudspeakers '91dB at 1 watt/1m') → 2.83 V into 8 Ω = 2.83²/8 = 1.001 W → 91 + 10·log10(2.83²/8) = 91 + 0.005 = 91.0 dB/2.83 V/1 m (no change at 8 Ω nominal)",
+      "confidence": "derived",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.powerHandlingW": {
+      "source": "Kudos publishes no power handling; top of recommended amplifier power '25W – 300W' (https://www.stoneaudio.co.uk/products/kudos-titan-808; https://hifigear.co.uk/kudos-titan-808.html; https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/ '25–300W (recommended)'; https://soundstageaustralia.com/index.php/reviews/889-kudos-audio-titan-808-loudspeakers 'minimum of 25 watts and a maximum of 300 watts')",
+      "confidence": "estimated_typical",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.stoneaudio.co.uk/products/kudos-titan-808",
+    "https://hifigear.co.uk/kudos-titan-808.html",
+    "https://hifiplus.com/articles/kudos-audio-titan-808-floorstanding-loudspeakers/",
+    "https://cymbiosis.com/wp-content/uploads/2024/09/Kudos-Titan-808-hi-fi.pdf",
+    "https://soundstageaustralia.com/index.php/reviews/889-kudos-audio-titan-808-loudspeakers"
+  ],
+  "notes": "Kudos Titan 808 flagship, 2.5-way isobaric bass-reflex floorstander (220 mm Nextel mid/bass + 2×220 mm bass + K3 29 mm dome), passive with crossover bypass for active use. Rated 8 Ω, 91 dB/1 W/1 m (= 91.0 dB/2.83 V, derived), 25–300 W amp, 20 Hz–30 kHz in-room. No bench measurement found (hi-fi+ Issue 223 and SoundStage Australia passive reviews are subjective) – min impedance null. Note sister 707 measured ~2.7 dB below its rating."
+}

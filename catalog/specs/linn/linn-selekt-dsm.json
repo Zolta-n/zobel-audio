@@ -1,0 +1,419 @@
+{
+  "id": "linn-selekt-dsm",
+  "name": "Selekt DSM: Classic Hub",
+  "category": "integrated",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 2,
+          "maxInputVrms": 4
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "inputCapacitancePf": 100,
+          "gainDb": 40
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 100,
+          "inputCapacitancePf": 470,
+          "gainDb": 54
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 50
+            },
+            {
+              "ohm": 4,
+              "watts": 100
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": null,
+          "gainDb": 20,
+          "inputSensitivityVrms": 2.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": null,
+          "maxVrms": null,
+          "maxCurrentMa": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 110,
+      "thdPlusNPct": 0.001
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 'Analogue input (RCA) 1 x line level. Input sensitivity selectable: 1, 2 or 4 V RMS. Input impedance 50 kΩ'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 'Analogue input (RCA) 1 x line level. Input sensitivity selectable: 1, 2 or 4 V RMS. Input impedance 50 kΩ'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees. Middle setting (2 V) recorded; input is digitised, so the selected sensitivity = 0 dBFS, which gives full rated power at volume 80 (2 V = 50 W/8 Ω at the cartridge's 20 dB gain). 1 V setting available",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.0.maxInputVrms": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 'Analogue input (RCA) 1 x line level. Input sensitivity selectable: 1, 2 or 4 V RMS. Input impedance 50 kΩ'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees. 4 V = least sensitive setting (input clips at the selected sensitivity)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.cartridgeType": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MM) 'max input 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MM) 'max input 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputCapacitancePf": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MM) 'max input 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MM) 'max input 67 mV RMS @1 kHz, gain +40 dB, 47 kΩ / 100 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.cartridgeType": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MC) 'max input 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MC) 'max input 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.inputCapacitancePf": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MC) 'max input 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: Phono input (MC) 'max input 5.5 mV RMS @1 kHz, gain +54 dB, 100 Ω / 470 pF'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit (PCM; DSD is file playback only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit (PCM; DSD is file playback only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x Toslink, 32–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit (PCM; DSD is file playback only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit (PCM; DSD is file playback only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 2 x S/PDIF (RCA), 32–192 kHz, 0.5 V peak nominal; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 1 x USB (type B) Audio Class 2, 44.1–192 kHz; word depth 16–24 bit (PCM; DSD is file playback only)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxSampleRateKhz": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 1 x USB (type B) Audio Class 2, 44.1–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.maxBitDepth": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: 1 x USB (type B) Audio Class 2, 44.1–192 kHz; word depth 16–24 bit",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT and https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules: Power Out cartridge (bridged class D) '100W/channel into 4Ω load', '50W / channel into 8Ω load', 'Gain 20dB'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT and https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules: Power Out cartridge (bridged class D) '100W/channel into 4Ω load', '50W / channel into 8Ω load', 'Gain 20dB'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees – 4 Ω is the lowest load Linn rates",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT and https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules: Power Out cartridge (bridged class D) '100W/channel into 4Ω load', '50W / channel into 8Ω load', 'Gain 20dB'; retailer copy https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx agrees",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(50 W × 8 Ω) = 20.0 V ÷ 10^(20 dB/20) = 10 ⇒ 2.0 V (https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT); matches Linn's 2 V RMS @ volume 80 line-cartridge level (https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.4.formats": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM: S/PDIF 1 socket configurable as fixed-volume stereo digital output (from Davaar 75); DSD only via analogue cartridge outputs (https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT / https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules: Power Out cartridge 'THD+N 0.001%', 'Dynamic range 110dB' – whole digital-to-speaker chain incl. DAC module; no separate Standard DAC figures published",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT / https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules: Power Out cartridge 'THD+N 0.001%', 'Dynamic range 110dB' – whole digital-to-speaker chain incl. DAC module; no separate Standard DAC figures published",
+      "confidence": "rated",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxCurrentMa"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Selekt_DSM",
+    "https://docs.linn.co.uk/wiki/index.php/Selekt_DSM_Modules",
+    "https://docs.linn.co.uk/wiki/index.php/Template:ModuleInfo:SELEKT_DSM_CARTRIDGE_-_POWER_OUT",
+    "https://docs.linn.co.uk/wiki/index.php/Template:Backpanel:Selekt_DSM_-_one_Power_Amplifier_Cartridge",
+    "https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx",
+    "https://www.linn.co.uk/network-music-players/selekt-dsm-classic-hub"
+  ],
+  "notes": "Modular streaming integrated. Row config: Selekt DSM Classic Hub + Standard DAC module + one Stereo Power Out cartridge (2 ch bridged class D); other slots empty. All values RATED (LinnDocs + Audio T retailer copy of Linn specs); no bench measurement of any Selekt found (What Hi-Fi/StereoNET/hi-fi+ reviews have no lab data). Ports: inputs = RCA line (sensitivity selectable 1/2/4 V, 50 kΩ; input is digitised – 2 V recorded, verify), phono MM and phono MC (Linn back panel lists 'Phono inputs (RCA, MM/MC)' plus phono ground; Audio T lists them as separate pairs – modelled as two phono_in ports), 2× Toslink, 2× S/PDIF RCA, USB-B (UAC2) – all PCM ≤192/24. Not modelled: HDMI ARC (rear; optional HDMI module adds 4 in/1 out eARC), Ethernet/Wi-Fi/Bluetooth, 2× Exakt Link. Network playback to 192/24 (384 kHz only with Organik DAC); DSD64/128/256 only via analogue cartridges. Outputs: speaker (50 W/8 Ω, 100 W/4 Ω, gain 20 dB; damping/output impedance not published → null), 2× RCA sub out (source: https://audiot.co.uk/p-32783-linn-selekt-dsm-classic-hub-streamer-audio-t.aspx: 'two RCA line-level sockets for a stereo 2.1 setup'; https://www.linn.co.uk/network-music-players/selekt-dsm-classic-hub: 'dedicated outputs for a subwoofer'; level/impedance unpublished), 6.3 mm headphone (no figures published), S/PDIF 1 as fixed-volume digital out (shares the S/PDIF 1 input socket; rates unpublished). The 2018 Selekt DSM tech page (renamed Classic Hub Oct 2022) is the main spec source; the current Classic Hub (2024) adds sub outs and headphone jack per Linn/Audio T – LinnDocs 'Selekt DSM Classic/1' spec page could not be fetched. dac: 110 dB DR / 0.001% THD+N are Linn's Power Out cartridge figures (DAC→speaker), verify. Variants: Katalyst/Organik DAC, Line Out cartridge (RCA 2 V @vol 80, 300 Ω; XLR 4 V, 600 Ω), Hybrid 1.1."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "linn-klimax-solo-800",
+  "name": "Klimax Solo 800",
+  "category": "power_amp",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 9930,
+          "inputSensitivityVrms": 2.15
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7760,
+          "inputSensitivityVrms": 4.29
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 400
+            },
+            {
+              "ohm": 4,
+              "watts": 800
+            },
+            {
+              "ohm": 2,
+              "watts": 1200
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.17,
+          "gainDb": 28.4,
+          "inputSensitivityVrms": 2.15
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.pressreader.com/usa/stereophile/20240501/282067691913687 (Stereophile May 2024 measurements, J. Atkinson: unbalanced 9930 ohms at 20Hz and 1kHz, 9600 ohms at 20kHz); not rated by Linn (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(400 W x 8 ohm)=56.57 V / 10^(28.4/20)=26.30 -> 2.15 V (rated 400 W/8 ohm https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0; measured RCA gain 28.4 dB https://www.pressreader.com/usa/stereophile/20240501/282067691913687); with rated 28.6 dB -> 2.10 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.pressreader.com/usa/stereophile/20240501/282067691913687 (balanced 7760 ohms, 20Hz-20kHz); not rated by Linn",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 56.57 V / 10^(22.4/20)=13.18 -> 4.29 V (measured XLR gain 22.4 dB https://www.pressreader.com/usa/stereophile/20240501/282067691913687; rated 22.6 dB https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0 -> 4.19 V)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0 (400 W/8, 800 W/4, 1.2 kW/2 ohm, THD+N 0.0004-0.0006% @1kHz); https://www.pressreader.com/usa/stereophile/20240501/282067691913687 measured 1% THD+N clipping 410 W/8, 805 W/4, 1260 W/2 ohm; https://www.stereophile.com/content/linn-klimax-solo-800-monoblock-power-amplifier-more-measurements second sample 410 W/8, 790 W/4, protection at 1.1 kW/2",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0: lowest rated load 2 ohm (1.2 kW); Stereophile measured 1260 W into 2 ohm",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.pressreader.com/usa/stereophile/20240501/282067691913687 measured 0.17 ohm at 20Hz/1kHz, 0.187 at 20kHz INCLUDING 6 ft of spaced-pair cable; https://www.stereophile.com/content/linn-klimax-solo-800-monoblock-power-amplifier-more-measurements second sample 0.13 ohm (also incl. cable); Linn rates 0.01 ohm @1kHz (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0) - measured value kept per runbook, cable share unknown",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.pressreader.com/usa/stereophile/20240501/282067691913687 measured 28.44 dB unbalanced, 22.4 dB balanced (1kHz, 8 ohm); rated 28.6 dB RCA / 22.6 dB XLR (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0); speaker_out gain = RCA path",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(400x8)=56.57 V / 10^(28.4/20) -> 2.15 V (RCA path); XLR 4.29 V",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_800/0",
+    "https://www.pressreader.com/usa/stereophile/20240501/282067691913687",
+    "https://www.stereophile.com/content/linn-klimax-solo-800-monoblock-power-amplifier-more-measurements",
+    "https://www.linn.co.uk/us/power-amps/klimax-solo-800"
+  ],
+  "notes": "Mono power amp (2024), class D (Linn Organik-era Solo platform). Ports: inputs.0 RCA, inputs.1 balanced XLR (one each per Linn tech spec); RCA+XLR passthrough (daisy-chain) not modelled; one pair binding posts. Rated (docs.linn.co.uk): 400 W/8, 800 W/4, 1.2 kW/2 ohm; gain 28.6 dB RCA / 22.6 dB XLR; Zout 0.01 ohm. Stereophile measured (May 2024): gain 28.44 dB RCA / 22.4 dB XLR, Zin 9.93k RCA / 7.76k XLR (low - check source drive), clipping 410/805/1260 W, Zout 0.17 ohm incl. 6 ft cable (stored, verify; rated 0.01). Input sensitivities derived from rated power and measured gain. Price US$ per unit (Stereophile/Linn) - checker confirm."
+}

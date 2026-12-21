@@ -1,0 +1,65 @@
+{
+  "id": "linn-selekt-lp12",
+  "name": "Selekt LP12",
+  "category": "turntable",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.45,
+          "internalImpedanceOhm": 12,
+          "recommendedLoadImpedanceOhm": 100,
+          "recommendedLoadCapacitancePf": 1000
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://linn.co.uk/turntables/selekt-lp12: spec table 'Kendo moving coil (MC) cartridge'; https://www.linn.co.uk/turntables/components/kendo",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.linn.co.uk/turntables/components/kendo: 'Output voltage 0.45mV @3.54cm/s'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Kendo: '0.45mV @ 3.54 cm/s'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Koil-Kendo-Datenblatt-ENG.pdf: 'Output Voltage 0.45mV @ 3.54cm/s' – stored as published at 3.54 cm/s (≈0.64 mV at 5 cm/s, not stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Cartridge/Kendo: 'Impedance: 12 Ω'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Koil-Kendo-Datenblatt-ENG.pdf: 'Int Impedance 12 Ω'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "https://www.linn.co.uk/turntables/components/kendo: 'Load resistance 100Ω'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Koil-Kendo-Datenblatt-ENG.pdf: 'Recommended Load 100 Ω'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Kendo: '42Ω ~ 1kΩ (determine optimum by listening)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadCapacitancePf": {
+      "source": "https://www.linn.co.uk/turntables/components/kendo: 'Load capacitance 1nF'; https://docs.linn.co.uk/wiki/index.php/Cartridge/Kendo: 'Recommend capacitance: 1 nF'; https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Koil-Kendo-Datenblatt-ENG.pdf: 'Recommended Capacitance 1nF' → 1000 pF",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://linn.co.uk/turntables/selekt-lp12",
+    "https://www.linn.co.uk/turntables/components/kendo",
+    "https://docs.linn.co.uk/wiki/index.php/Cartridge/Kendo",
+    "https://www.projekt-akustik.de/mediafiles/Sonstiges/Hersteller/Linn/Produktinformationen/Linn-Koil-Kendo-Datenblatt-ENG.pdf",
+    "https://ripcaster.co.uk/Linn_Cartridge_Settings"
+  ],
+  "notes": "Selekt LP12 (Arko gimballed arm, Lingo hybrid PSU) with factory-fitted Linn Kendo MC. Kendo: 0.45 mV @ 3.54 cm/s (≈0.64 mV @ 5 cm/s, +3 dB; published figure stored), 12 Ω, 100 Ω load (Linn range 42 Ω–1 kΩ), 1 nF, VTF 2.0 g. 1000 pF trips the >400 pF WARN (Linn figure). No built-in phono stage. No bench measurement found."
+}

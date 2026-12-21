@@ -1,0 +1,113 @@
+{
+  "id": "linn-klimax-twin",
+  "name": "Klimax Twin",
+  "category": "power_amp",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7800,
+          "inputSensitivityVrms": 1.09
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 7800,
+          "inputSensitivityVrms": 2.21
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 111
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.08,
+          "gainDb": 28.7,
+          "inputSensitivityVrms": 1.09
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27 (Linn Klimax Twin manual: input impedance '7K8ohms' single-ended and balanced); no measurement found",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(111 W x 8 ohm)=29.80 V / 10^(28.7/20)=27.2 -> 1.09 V (rated power https://linn.co.uk/power-amps/klimax-twin; measured gain 28.7 dB https://soundstagenetwork.com/measurements/linn_klimax_twin). Manual https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27 lists 'input level for clipping' single-ended 1.67 Vrms / balanced 2 V / unbalanced 4 V (inconsistent with its own 28.6 dB gain) - verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27 ('7K8ohms' balanced)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 29.80 V / 10^(22.6/20)=13.49 -> 2.21 V (rated XLR gain 22.6 dB https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=26); manual clipping level 'balanced 2v rms' (https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27) roughly agrees",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://linn.co.uk/power-amps/klimax-twin current Linn spec 'Max Output: 200 W into 4 ohm; 111 W into 8 ohm'; older manual https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27 100 W/8, 230 W/4; measured 1% THD 118 W/8, 212 W/4 (https://soundstagenetwork.com/measurements/linn_klimax_twin, Aug 2003) and 110 W/8, 210 W/4 1% THD+N (https://www.stereophile.com/content/linn-klimax-kontrol-preamplifier-klimax-twin-power-amplifier-measurements-part-2, 2003)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://soundstagenetwork.com/measurements/linn_klimax_twin measured 'Output impedance at 50Hz: 0.08 ohms'; not rated by Linn",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://soundstagenetwork.com/measurements/linn_klimax_twin measured 'Gain: 27.1x, 28.7dB' (input not stated, matches RCA); rated 28.6 dB single-ended / 22.6 dB balanced (https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=26)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(111x8)=29.80 V / 10^(28.7/20) -> 1.09 V (RCA path); XLR 2.21 V",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://linn.co.uk/power-amps/klimax-twin",
+    "https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=26",
+    "https://www.manualsdir.com/manuals/165013/linn-twin-klimax.html?page=27",
+    "https://soundstagenetwork.com/measurements/linn_klimax_twin",
+    "https://www.stereophile.com/content/linn-klimax-kontrol-preamplifier-klimax-twin-power-amplifier-measurements-part-2"
+  ],
+  "notes": "Stereo power amp, Linn Chakra output stage + Dynamik SMPS (long-running design, still listed). Ports: inputs.0 RCA (WBT), inputs.1 balanced XLR (one per channel, selected by switch); WBT binding posts. Current linn.co.uk rating 111 W/8, 200 W/4 stored; older manual 100/230 W. Measured (2003): SoundStage 118/212 W, gain 28.7 dB, Zout 0.08 ohm; Stereophile 110/210 W, cut out before clipping into 2 ohm. Zin 7.8k rated (low). Manual says 'unconditionally stable into all loudspeaker loads' but no min load -> null. Measurements are of the 2003 unit; checker confirm same circuit."
+}

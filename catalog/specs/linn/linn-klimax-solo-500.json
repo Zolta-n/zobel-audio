@@ -1,0 +1,114 @@
+{
+  "id": "linn-klimax-solo-500",
+  "name": "Klimax Solo 500",
+  "category": "power_amp",
+  "manufacturer": "Linn",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 29800,
+          "inputSensitivityVrms": 1.66
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 14500,
+          "inputSensitivityVrms": 3.32
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 250
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 28.6,
+          "inputSensitivityVrms": 1.66
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements (Stereophile, J. Atkinson 2026: RCA 29.8k ohms at 1kHz, just below 20k at 20kHz); not rated by Linn (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0, https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(250 W x 8 ohm)=44.72 V / 10^(28.6/20)=26.92 -> 1.66 V (rated power https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0; RCA gain 28.6 dB measured https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements = rated)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements (XLR 14.5k ohms across both legs, 10.1k at 20kHz)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 44.72 V / 10^(22.6/20)=13.49 -> 3.32 V (XLR gain 22.6 dB measured https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements = rated https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0 (250 W/8 ohm THD+N 0.0004%, 500 W/4 ohm 0.0005% @1kHz); https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-specifications same; https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements measured clipping 265 W/8, 525 W/4 ohm (1%); https://docs.linn.co.uk/wiki/index.php/FAQ:Klimax_Solo_500 'up to 500W into a 4 Ohm load'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements: measured output impedance 'consistent with the manufacturer's specified 0.01 ohms', rising <0.002 ohm towards 20kHz; rated 0.01 ohm @1kHz (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements measured 28.6 dB RCA / 22.6 dB XLR; rated identical (https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0, https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-specifications); speaker_out gain = RCA path",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: sqrt(250x8)=44.72 V / 10^(28.6/20) -> 1.66 V (RCA path); XLR 3.32 V",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://docs.linn.co.uk/wiki/index.php/Technical_Specification:Klimax_Solo_500/0",
+    "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-specifications",
+    "https://www.stereophile.com/content/linn-klimax-solo-500-mono-power-amplifier-measurements",
+    "https://docs.linn.co.uk/wiki/index.php/FAQ:Klimax_Solo_500",
+    "https://www.linn.co.uk/power-amps/klimax-solo-500"
+  ],
+  "notes": "Compact mono power amp (current Klimax Solo 500, not the 2008 Klimax 500 Solo). Ports: inputs.0 RCA, inputs.1 balanced XLR; RCA+XLR passthrough not modelled; one pair binding posts. Rated (docs.linn.co.uk + Stereophile spec sidebar): 250 W/8, 500 W/4 ohm, gain 28.6/22.6 dB, Zout 0.01 ohm. Stereophile measured: clipping 265/525 W, Zin 29.8k RCA / 14.5k XLR, gain = rated. No 2 ohm rating or min load published -> ratedMinImpedanceOhm null. Price $32,380 each ($64,760/pair, Stereophile)."
+}
