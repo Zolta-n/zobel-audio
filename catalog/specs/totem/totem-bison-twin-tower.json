@@ -13,7 +13,7 @@
           "kind": "speaker_load",
           "nominalImpedanceOhm": 4,
           "minImpedanceOhm": null,
-          "sensitivityDb_2_83V_1m": 90,
+          "sensitivityDb_2_83V_1m": 88,
           "powerHandlingW": 200
         }
       }
@@ -28,10 +28,9 @@
       "corroborated": true
     },
     "inputs.0.sensitivityDb_2_83V_1m": {
-      "source": "https://totemacoustic.com/pdf/spec_sheets/Bison Twin TOWER Spec Sheet 03_2023.pdf: '90 db' – no reference stated; https://www.worldwidestereo.com/products/totem-bison-twin-tower-floorstanding-speakers-pair-black-ash: 'Sensitivity: 90 dB'; https://hometheaterhifi.com/reviews/speaker/floor-standing/totem-bison-twin-tower-floor-standing-speakers-review/: '90dB'. Stored as-is (assumed 2.83 V). At 4 Ω nominal, if Totem's figure is per 1 W/1 m the 2.83 V value would be 93.0 dB (2.83²/4 = 2 W) – the as-is reading is the conservative one",
-      "confidence": "rated",
-      "status": "verify",
-      "corroborated": true
+      "source": "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2987:nrc-measurements-totem-acoustic-bison-twin-tower-loudspeaker&catid=77&Itemid=153: 'Voltage sensitivity: 87.98dB (averaged 300Hz-3kHz on Listening Window, 2.83V/1m)' – NRC anechoic, grille off, tweeter axis; stored 88.0. Rated 90 dB (https://totemacoustic.com/pdf/spec_sheets/Bison Twin TOWER Spec Sheet 03_2023.pdf '90 db', no reference; https://www.worldwidestereo.com/products/totem-bison-twin-tower-floorstanding-speakers-pair-black-ash; https://hometheaterhifi.com/reviews/speaker/floor-standing/totem-bison-twin-tower-floor-standing-speakers-review/; https://www.soundstagehifi.com/index.php/system-one/1871-the-bison-twin-tower-in-white-totem-acoustics-best-sounding-and-most-beautiful-speaker-yet '90dB sensitivity (2.83V/m)'). Measured beats rated (batch 110 checker fix: 90 → 88)",
+      "confidence": "measured",
+      "status": "filled"
     },
     "inputs.0.powerHandlingW": {
       "source": "Totem publishes no power handling; top of recommended amplifier power '30-200W' (https://totemacoustic.com/pdf/spec_sheets/Bison Twin TOWER Spec Sheet 03_2023.pdf; https://www.worldwidestereo.com/products/totem-bison-twin-tower-floorstanding-speakers-pair-black-ash '30–200 W')",
@@ -40,12 +39,18 @@
     }
   },
   "missing_fields": [
-    { "portType": "inputs", "index": 0, "field": "minImpedanceOhm" }
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "minImpedanceOhm"
+    }
   ],
   "sources": [
+    "https://www.soundstagenetwork.com/index.php?option=com_content&view=article&id=2987:nrc-measurements-totem-acoustic-bison-twin-tower-loudspeaker&catid=77&Itemid=153",
     "https://totemacoustic.com/pdf/spec_sheets/Bison Twin TOWER Spec Sheet 03_2023.pdf",
     "https://www.worldwidestereo.com/products/totem-bison-twin-tower-floorstanding-speakers-pair-black-ash",
-    "https://hometheaterhifi.com/reviews/speaker/floor-standing/totem-bison-twin-tower-floor-standing-speakers-review/"
+    "https://hometheaterhifi.com/reviews/speaker/floor-standing/totem-bison-twin-tower-floor-standing-speakers-review/",
+    "https://www.soundstagehifi.com/index.php/system-one/1871-the-bison-twin-tower-in-white-totem-acoustics-best-sounding-and-most-beautiful-speaker-yet"
   ],
-  "notes": "Totem Bison Twin Tower, ported 2-way floorstander (2023): 1.3\" textile dome, twin 5.25\" woofers, 2.5 kHz 2nd-order crossover. Rated: 4 Ω, 90 dB (no reference), 30–200 W recommended (Secrets review text says 20–200 W, spec box 30–200 W), 31 Hz–29.9 kHz ±3 dB. No bench measurement found (Secrets/hometheaterhifi review has no measurements). At 4 Ω the unreferenced 90 dB is ambiguous by 3 dB (90 if per 2.83 V, 93 if per 1 W); stored 90. HFN measured the sibling Bison Monitor ~2 dB below rated and closer to 6 Ω than the 8 Ω claimed – not transferred, but suggests Totem ratings run optimistic. Min impedance not published (a 4 Ω nominal tower likely dips near or below ~3.5 Ω; unknown)."
+  "notes": "Totem Bison Twin Tower, ported 2-way floorstander (2023): 1.3\" textile dome, twin 5.25\" woofers, 2.5 kHz 2nd-order crossover. Rated: 4 Ω, 90 dB (no reference), 30–200 W recommended (Secrets review text says 20–200 W, spec box 30–200 W), 31 Hz–29.9 kHz ±3 dB. Secrets/hometheaterhifi review has no measurements. HFN measured the sibling Bison Monitor ~2 dB below rated and closer to 6 Ω than the 8 Ω claimed – not transferred, but suggests Totem ratings run optimistic. Min impedance not published (a 4 Ω nominal tower likely dips near or below ~3.5 Ω; unknown). Checked batch 110: a SoundStage!/NRC measurement exists (id 2987, linked from SoundStage! Hi-Fi's review) – measured 87.98 dB/2.83 V/1 m (listening window 300 Hz–3 kHz), stored 88 (measured) replacing rated 90 dB; SoundStage! quotes the rating as 90 dB/2.83 V, so the '1 W → 93 dB' reading is ruled out. NRC impedance is chart-only – min Z still null."
 }
