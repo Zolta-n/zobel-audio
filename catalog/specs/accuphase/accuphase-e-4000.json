@@ -132,7 +132,7 @@
             }
           ],
           "ratedMinImpedanceOhm": 4,
-          "outputImpedanceOhm": 0.089,
+          "outputImpedanceOhm": 0.054,
           "gainDb": 46,
           "inputSensitivityVrms": 0.19
         }
@@ -334,7 +334,7 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.accuphase.com/review_pdf/STEREO_E-4000_Stereo_07-2023.pdf: 'Dämpfungsf. an 4 Ohm (63Hz/1kHz/14kHz) 74/77/45' → Zout = 4/74 = 0.054, 4/77 = 0.052, 4/45 = 0.089 Ω; worst (14 kHz) stored. CONFLICT: rated 'Damping factor 800' (https://www.accuphase.com/cat/e-4000_e.pdf) → 8/800 = 0.010 Ω. STEREO's figure likely includes terminals/test leads – verify",
+      "source": "https://www.accuphase.com/review_pdf/STEREO_E-4000_Stereo_07-2023.pdf (STEREO 7/2023 Messwerte): 'Dämpfungsf. an 4 Ohm (63Hz/1kHz/14kHz) 74/77/45' → Zout = 4/74 = 0.054 Ω at 63 Hz (low-frequency value, nearest to Accuphase's 50 Hz DF condition; 1 kHz 0.052 Ω, 14 kHz 0.089 Ω). CONFLICT: rated 'Damping factor 800' (https://www.accuphase.com/cat/e-4000_e.pdf, https://www.accuphase.co.jp/cat/e-4000.pdf) → 8/800 = 0.010 Ω; measured kept per runbook, STEREO's figure may include terminals/leads",
       "confidence": "measured",
       "status": "verify"
     },
@@ -409,7 +409,8 @@
   "sources": [
     "https://www.accuphase.com/cat/e-4000_e.pdf",
     "https://www.accuphase.com/review_pdf/STEREO_E-4000_Stereo_07-2023.pdf",
-    "https://www.phileweb.com/news/audio/202210/21/23769.html"
+    "https://www.phileweb.com/news/audio/202210/21/23769.html",
+    "https://www.accuphase.co.jp/cat/e-4000.pdf"
   ],
-  "notes": "Class-AB integrated (four-fold parallel push-pull, AAVA volume; successor of E-480, launched Oct/Nov 2022 per phileweb – not a 2026 model). Modelled: inputs.0–4 RCA line (TUNER, CD, LINE 1–3), inputs.5 RCA RECORDER PLAY, inputs.6–7 XLR (BAL CD, BAL), inputs.8 RCA MAIN IN, inputs.9 XLR MAIN IN; outputs.0 speakers (A/B), outputs.1 RCA PRE OUT, outputs.2 XLR PRE OUT, outputs.3 RCA RECORDER REC out (no published specs), outputs.4 front 6.3 mm headphone jack. Measured (STEREO 7/2023 lab): 187/300 W continuous 8/4 Ω, 375 W impulse 4 Ω, THD 0.006% @50 mW / 0.0012% @5 W, S/N 79/89 dB @50 mW/5 W, DF at 4 Ω 74/77/45 (63 Hz/1 kHz/14 kHz), −3 dB >80 kHz, headphone max 3 V (1% THD), idle 59 W. Rated: 180/260 W 8/4 Ω, THD 0.05% 4–16 Ω, IMD 0.01%, DF 800, S/N (A, rated output) BAL 102 / LINE 109 / MAIN IN 125 dB, EIA 97/101 dB, max input 5.0 V. No phono stage: two option slots (DAC-60, AD-50/AD-60 phono, LINE-10) – OPTIONAL, NOT modelled. FOR THE CHECKER: Zout measured 0.052–0.089 Ω (STEREO, at 4 Ω) vs rated 0.010 Ω (DF 800); headphone 3 V load unknown. Pre-out max output not published. Quoted accuphase.com text in field_meta comes from WebFetch's summarised page extraction (direct download blocked), so wording may not be verbatim – checker: confirm against the page/catalog PDF."
+  "notes": "Class-AB integrated (four-fold parallel push-pull, AAVA volume; successor of E-480, launched Oct/Nov 2022 per phileweb – not a 2026 model). Modelled: inputs.0–4 RCA line (TUNER, CD, LINE 1–3), inputs.5 RCA RECORDER PLAY, inputs.6–7 XLR (BAL CD, BAL), inputs.8 RCA MAIN IN, inputs.9 XLR MAIN IN; outputs.0 speakers (A/B), outputs.1 RCA PRE OUT, outputs.2 XLR PRE OUT, outputs.3 RCA RECORDER REC out (no published specs), outputs.4 front 6.3 mm headphone jack. Measured (STEREO 7/2023 lab): 187/300 W continuous 8/4 Ω, 375 W impulse 4 Ω, THD 0.006% @50 mW / 0.0012% @5 W, S/N 79/89 dB @50 mW/5 W, DF at 4 Ω 74/77/45 (63 Hz/1 kHz/14 kHz), −3 dB >80 kHz, headphone max 3 V (1% THD), idle 59 W. Rated: 180/260 W 8/4 Ω, THD 0.05% 4–16 Ω, IMD 0.01%, DF 800, S/N (A, rated output) BAL 102 / LINE 109 / MAIN IN 125 dB, EIA 97/101 dB, max input 5.0 V. No phono stage: two option slots (DAC-60, AD-50/AD-60 phono, LINE-10) – OPTIONAL, NOT modelled. FOR THE CHECKER: Zout measured 0.052–0.089 Ω (STEREO, at 4 Ω) vs rated 0.010 Ω (DF 800); headphone 3 V load unknown. Pre-out max output not published. Check (2026-12-22, batch 111): FIXED outputs.0.outputImpedanceOhm 0.089 → 0.054 Ω – the old value was STEREO's 14 kHz damping factor (45 at 4 Ω), which reflects the output network's HF rise, not the damping factor; the 63 Hz figure (DF 74 at 4 Ω → 4/74) matches the low-frequency DF convention (rated DF is at 50 Hz) and the TDAI-2210 precedent. Measured kept over rated 0.010 Ω (DF 800) per runbook; status stays verify. STEREO Messwerte re-read: 187/300 W, 375 W impulse, DF 74/77/45, headphone 3 V (1% THD, load not stated) – all as stored. Rated values re-confirmed against the English catalog and a second copy, the Japanese catalog (https://www.accuphase.co.jp/cat/e-4000.pdf): 180/260 W, THD 0.05% 4–16 Ω, DF 800, sens 190 mV / MAIN IN 1.51 V, Zin 40 k/20 k (INPUT and MAIN IN), gains 18/28 dB, PRE OUT 1.51 V / 50 Ω, max in 5.0 V, headphone ≥8 Ω, 5 line + 2 BAL. Wording caveat cleared. English extraction shows an asterisk on the 4 Ω row with no footnote; the Japanese catalog has none. Gain 46 dB recomputed: 37.95 V / 0.190 V = 46.0 dB."
 }

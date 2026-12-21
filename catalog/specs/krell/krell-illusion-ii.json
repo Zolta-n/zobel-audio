@@ -142,7 +142,7 @@
         "specs": {
           "kind": "line_out",
           "outputImpedanceOhm": 155,
-          "maxOutputVrms": null,
+          "maxOutputVrms": 8,
           "gainDb": 6.0
         }
       },
@@ -153,8 +153,8 @@
         "specs": {
           "kind": "headphone_out",
           "outputImpedanceOhm": 3,
-          "maxVrms": null,
-          "maxCurrentMa": null,
+          "maxVrms": 3,
+          "maxCurrentMa": 94,
           "gainDb": 5.1
         }
       }
@@ -168,9 +168,10 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ' (Illusion II spec list). Not measured by HFN (https://www.hifinews.com/node/133611)",
+      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ' (Illusion II spec list). Not measured by HFN (https://www.hifinews.com/node/133611); https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (40 kΩ bal / 20 kΩ SE)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
       "source": "derived: HFN measured max output 18.2 V balanced and 'maximum (balanced) gain is +12.0dB' (https://www.hifinews.com/node/133611: table 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)') → 18.2 / 10^(12.0/20) = 4.57 Vrms to reach clipping at full volume. HFN's 'Input sensitivity (re. 0dBV) 250mV (balanced)' is for 1 V out, not full output",
@@ -178,9 +179,10 @@
       "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ' (Illusion II spec list). Not measured by HFN (https://www.hifinews.com/node/133611)",
+      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ' (Illusion II spec list). Not measured by HFN (https://www.hifinews.com/node/133611); https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (40 kΩ bal / 20 kΩ SE)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
       "source": "derived: HFN measured max output 18.2 V balanced and 'maximum (balanced) gain is +12.0dB' (https://www.hifinews.com/node/133611: table 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)') → 18.2 / 10^(12.0/20) = 4.57 Vrms to reach clipping at full volume. HFN's 'Input sensitivity (re. 0dBV) 250mV (balanced)' is for 1 V out, not full output",
@@ -188,19 +190,22 @@
       "status": "filled"
     },
     "inputs.2.inputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'",
+      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'; https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (40 kΩ bal / 20 kΩ SE)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.3.inputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'",
+      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'; https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (40 kΩ bal / 20 kΩ SE)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.4.inputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'",
+      "source": "https://krell.industries/illusion-l-ll: 'Input impedance: balanced 40 kΩ; single-ended 20 kΩ'; https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (40 kΩ bal / 20 kΩ SE)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.5.formats": {
       "source": "https://homemovie.hu/wp-content/uploads/2020/03/Krell_IllusionII_sellsheet.pdf: '1 AES/EBU via XLR connectors digital input'; 'up to 24 bit/192kHz LPCM' (one figure for all digital inputs); https://www.audioholics.com/av-preamp-processor-reviews/krell-illusion-ii and https://krell.industries/illusion-l-ll same; PCM only (no DSD stated)",
@@ -303,14 +308,15 @@
       "status": "filled"
     },
     "outputs.0.outputImpedanceOhm": {
-      "source": "https://www.hifinews.com/node/133611: 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)' – upper value stored. CONFLICT: rated 'Output impedance: balanced 310 Ω; single-ended 155 Ω' (https://krell.industries/illusion-l-ll) – measured stored, verify",
+      "source": "https://www.hifinews.com/node/133611: 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)' – upper value stored. CONFLICT: rated 'Output impedance: balanced 310 Ω; single-ended 155 Ω' (https://krell.industries/illusion-l-ll) – measured stored, verify; https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii also rates 310 Ω bal. CHECK 2026-12-22: rated 310 = 2×155 (SE), i.e. a total-differential figure; HFN's 150 Ω may be per leg – cannot be settled from the text; both are negligible vs 40 kΩ-class loads. Measured kept per runbook, verify.",
       "confidence": "measured",
       "status": "verify"
     },
     "outputs.0.maxOutputVrms": {
-      "source": "https://www.hifinews.com/node/133611: 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)'. Not rated by Krell",
+      "source": "https://www.hifinews.com/node/133611: 'Maximum output / Impedance 18.2V / 149-150ohm (balanced)'. Rated '>16 V RMS balanced' (https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii) agrees",
       "confidence": "measured",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "outputs.0.gainDb": {
       "source": "https://www.hifinews.com/node/133611: 'The maximum (balanced) gain is +12.0dB'; rated 'Gain: 12.0 dB (balanced)' (https://krell.industries/illusion-l-ll)",
@@ -319,9 +325,10 @@
       "corroborated": true
     },
     "outputs.1.outputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: 'Output impedance: balanced 310 Ω; single-ended 155 Ω'. Not measured (HFN measured balanced only at 149-150 Ω, i.e. about half the rating – RCA may be lower too)",
+      "source": "https://krell.industries/illusion-l-ll: 'Output impedance: balanced 310 Ω; single-ended 155 Ω'. Not measured (HFN measured balanced only at 149-150 Ω, i.e. about half the rating – RCA may be lower too); https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same (155 Ω SE)",
       "confidence": "rated",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.1.gainDb": {
       "source": "https://krell.industries/illusion-l-ll: 'Gain: ... 6.0 dB (single-ended)'; manual: balanced connections have 6 dB more gain than single-ended (https://manualmachine.com/krell/illusioniipreamplifier/1538483-user-manual)",
@@ -330,9 +337,10 @@
       "corroborated": true
     },
     "outputs.2.outputImpedanceOhm": {
-      "source": "https://krell.industries/illusion-l-ll: headphone output impedance '<3.0 Ω' – upper bound stored",
+      "source": "https://krell.industries/illusion-l-ll: headphone output impedance '<3.0 Ω' – upper bound stored; https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii same ('<3 Ω')",
       "confidence": "rated",
-      "status": "verify"
+      "status": "verify",
+      "corroborated": true
     },
     "outputs.2.gainDb": {
       "source": "https://krell.industries/illusion-l-ll: 'Gain: ... 5.1 dB (headphone, 32 Ω load)'",
@@ -353,6 +361,21 @@
       "source": "https://www.hifinews.com/node/133611: table 'Digital jitter (USB at 48kHz/96kHz) 18psec / 7psec' – 48 kHz value stored. The unit has NO USB input per Krell/sellsheet/manual, so the 'USB' label is likely an HFN template label; input actually used unknown",
       "confidence": "measured",
       "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii: maximum output '>8 V RMS' single-ended (lower bound stored; the balanced rating '>16 V' sits below HFN's measured 18.2 V, so the true RCA figure is likely ~9 V). Not on krell.industries; single source",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii: headphone maximum output '>3 V RMS' into 32 Ω (lower bound; open-circuit maximum not published). Single source",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: rated '>3 V RMS' into 32 Ω (https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii) → 3 / 32 = 93.75 mA ≈ 94 mA RMS – a lower bound, not a current limit",
+      "confidence": "derived",
+      "status": "verify"
     }
   },
   "sources": [
@@ -363,9 +386,10 @@
     "https://manualmachine.com/krell/illusioniipreamplifier/1538483-user-manual",
     "https://www.manualsdir.com/manuals/592479/krell-illusion-ii-preamplifier.html",
     "https://www.stereonet.com/news/krell-debuts-new-pre-amplifiers",
-    "https://ecoustics.com/products/krell-illusion-stereo-preamplifiers"
+    "https://ecoustics.com/products/krell-illusion-stereo-preamplifiers",
+    "https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii"
   ],
-  "notes": "Single-chassis fully balanced Class A line preamp with built-in DAC module and headphone amp. Ports (Krell spec list/sellsheet/Audioholics): inputs.0–1 XLR, inputs.2–4 RCA analogue; inputs.5 AES/EBU, inputs.6–7 2× coax, inputs.8–9 2× Toslink (all PCM to 24/192, ESS Sabre DAC); NO USB input (none listed by Krell, sellsheet, Audioholics or manual). Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 6.35 mm headphone (main outputs mute when headphones are inserted, manual). 12 V triggers not modelled. Measured (Hi-Fi News lab, node/133611): gain +12.0 dB bal; max out 18.2 V bal; Zout 149–150 Ω bal; input sensitivity 250 mV bal re 0 dBV; analogue A-wtd S/N 97.3 dB re 0 dBV; analogue THD 0.0004–0.001%; FR +0.02/−0.00 dB 20 Hz–20 kHz; DAC: 16.2 V bal at 0 dBFS (volume not stated), A-wtd S/N 107.1 dB (text 110.0), THD 0.008–0.0085% at 0 dBFS, FR −0.2 dB/20 kHz, −2.2 dB/90 kHz, jitter 18/7 ps (48/96 kHz). Rated (krell.industries): gain 12.0/6.0/5.1 dB (bal/SE/HP 32 Ω); Zin 40 k bal / 20 k SE; Zout 310 Ω bal / 155 Ω SE / <3 Ω HP; THD <0.003% bal 4 V 20 Hz–20 kHz, HP <0.09% 2 V/32 Ω; FR 20 Hz–20 kHz +0/−0.02 dB, 0.25 Hz–1.2 MHz −3 dB. Prices: US$7,000 launch (StereoNET/ecoustics), £13,500 (HFN). FOR THE CHECKER: (1) XLR Zout measured 150 Ω vs rated 310 Ω – measured stored; (2) XLR maxOutputVrms 18.2 V measured (WARN >12 V expected); (3) RCA max output, RCA input sensitivity and headphone max V/current are not published; (4) HFN jitter row is labelled 'USB' although the unit has no USB input; (5) krell.industries is the pre-closure site and the only source for Zin/Zout ratings – its Vanguard Universal DAC page contradicts Krell's own manual, so treat its figures with care. HFN content page (hifinews.com/content/...lab-report) returned client_error; node/133611 copy used.",
+  "notes": "Single-chassis fully balanced Class A line preamp with built-in DAC module and headphone amp. Ports (Krell spec list/sellsheet/Audioholics): inputs.0–1 XLR, inputs.2–4 RCA analogue; inputs.5 AES/EBU, inputs.6–7 2× coax, inputs.8–9 2× Toslink (all PCM to 24/192, ESS Sabre DAC); NO USB input (none listed by Krell, sellsheet, Audioholics or manual). Outputs: outputs.0 XLR, outputs.1 RCA, outputs.2 6.35 mm headphone (main outputs mute when headphones are inserted, manual). 12 V triggers not modelled. Measured (Hi-Fi News lab, node/133611): gain +12.0 dB bal; max out 18.2 V bal; Zout 149–150 Ω bal; input sensitivity 250 mV bal re 0 dBV; analogue A-wtd S/N 97.3 dB re 0 dBV; analogue THD 0.0004–0.001%; FR +0.02/−0.00 dB 20 Hz–20 kHz; DAC: 16.2 V bal at 0 dBFS (volume not stated), A-wtd S/N 107.1 dB (text 110.0), THD 0.008–0.0085% at 0 dBFS, FR −0.2 dB/20 kHz, −2.2 dB/90 kHz, jitter 18/7 ps (48/96 kHz). Rated (krell.industries): gain 12.0/6.0/5.1 dB (bal/SE/HP 32 Ω); Zin 40 k bal / 20 k SE; Zout 310 Ω bal / 155 Ω SE / <3 Ω HP; THD <0.003% bal 4 V 20 Hz–20 kHz, HP <0.09% 2 V/32 Ω; FR 20 Hz–20 kHz +0/−0.02 dB, 0.25 Hz–1.2 MHz −3 dB. Prices: US$7,000 launch (StereoNET/ecoustics), £13,500 (HFN). FOR THE CHECKER: (1) XLR Zout measured 150 Ω vs rated 310 Ω – measured stored; (2) XLR maxOutputVrms 18.2 V measured (WARN >12 V expected); (3) RCA max output, RCA input sensitivity and headphone max V/current are not published; (4) HFN jitter row is labelled 'USB' although the unit has no USB input; (5) krell.industries is the pre-closure site and the only source for Zin/Zout ratings – its Vanguard Universal DAC page contradicts Krell's own manual, so treat its figures with care. HFN content page (hifinews.com/content/...lab-report) returned client_error; node/133611 copy used. | Check 2026-12-22 (batch 111 checker): HFN values, krell.industries ratings and digital-input specs re-confirmed; derivation 18.2/10^(12/20) = 4.57 V correct. Cloney Audio's copy of the maker sheet (https://cloneyaudio.squarespace.com/store/p/krell-illusion-ii) corroborates Zin 40k/20k and Zout 310/155/<3 Ω and adds max output >16 V bal / >8 V SE / >3 V HP into 32 Ω: added RCA maxOutputVrms 8 (was null), HP maxVrms 3 (was null) and HP maxCurrentMa 94 derived (was null) – all lower bounds, verify. XLR Zout 150 measured vs 310 rated: unresolved per-leg vs differential question, practically irrelevant; measured kept.",
   "missing_fields": [
     {
       "portType": "inputs",
@@ -381,21 +405,6 @@
       "portType": "inputs",
       "index": 4,
       "field": "inputSensitivityVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 1,
-      "field": "maxOutputVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 2,
-      "field": "maxVrms"
-    },
-    {
-      "portType": "outputs",
-      "index": 2,
-      "field": "maxCurrentMa"
     }
   ]
 }

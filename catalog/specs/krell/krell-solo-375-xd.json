@@ -53,9 +53,9 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "https://krell.industries/solo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended: 100 kΩ'",
+      "source": "https://krell.industries/solo-xd: 'Input Impedance: Single-ended: 100 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Single-ended: 100 kΩ' | CHECK 2026-12-22: rating re-confirmed on both sources, but the earlier NON-XD Solo 575 carried the identical rated set (100k SE / 200k bal, 27 dB, 3.03 V; https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-specifications) and Stereophile measured 'close to 4.9k ohms for both inputs' (https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-measurements). No XD measurement exists (hifitest.de spec table = maker data) – real Zin may be ~5k; verify.",
       "confidence": "rated",
-      "status": "filled",
+      "status": "verify",
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
@@ -65,9 +65,9 @@
       "corroborated": true
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "https://krell.industries/solo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Balanced: 200 kΩ'",
+      "source": "https://krell.industries/solo-xd: 'Balanced: 200 kΩ'; https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier 'Balanced: 200 kΩ' | CHECK 2026-12-22: rating re-confirmed on both sources, but the earlier NON-XD Solo 575 carried the identical rated set (100k SE / 200k bal, 27 dB, 3.03 V; https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-specifications) and Stereophile measured 'close to 4.9k ohms for both inputs' (https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-measurements). No XD measurement exists (hifitest.de spec table = maker data) – real Zin may be ~5k; verify.",
       "confidence": "rated",
-      "status": "filled",
+      "status": "verify",
       "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
@@ -110,7 +110,9 @@
   "missing_fields": [],
   "sources": [
     "https://krell.industries/solo-xd",
-    "https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier"
+    "https://www.stoneaudio.co.uk/products/krell-solo-375-xd-375xd-mono-power-amplifier",
+    "https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-measurements",
+    "https://stereophile.com/content/krell-solo-575-monoblock-power-amplifier-specifications"
   ],
-  "notes": "MONOBLOCK, modelled as one amp = one channel (a stereo system needs two). Class-A-biased (iBias XD). Ports: inputs.0 RCA, inputs.1 XLR ('1 single-ended via RCA connector, 1 balanced via XLR connector'); CAST (Krell current-mode) input not modelled; outputs.0 speakers. Rated only (Krell page + Stone Audio maker copy agree): 375/600 W 8/4 Ω, Zout <0.018Ω, DF >440, gain 27 dB, sensitivity 2.45 V (SE or bal), Zin 100k SE / 200k bal, S/N >103 dB unweighted / >114 dB A, THD <0.03% 1 kHz / <0.19% 20 kHz at 375 W 8 Ω. No bench test of the XD version found."
+  "notes": "MONOBLOCK, modelled as one amp = one channel (a stereo system needs two). Class-A-biased (iBias XD). Ports: inputs.0 RCA, inputs.1 XLR ('1 single-ended via RCA connector, 1 balanced via XLR connector'); CAST (Krell current-mode) input not modelled; outputs.0 speakers. Rated only (Krell page + Stone Audio maker copy agree): 375/600 W 8/4 Ω, Zout <0.018Ω, DF >440, gain 27 dB, sensitivity 2.45 V (SE or bal), Zin 100k SE / 200k bal, S/N >103 dB unweighted / >114 dB A, THD <0.03% 1 kHz / <0.19% 20 kHz at 375 W 8 Ω. No bench test of the XD version found. | Check 2026-12-22 (batch 111 checker): all values re-confirmed against krell.industries/solo-xd and Stone Audio; DF/Zout and gain derivations correct. Zin set to verify – Krell's rated 100k/200k is the same figure Stereophile disproved (~4.9k measured) on the non-XD Solo 575, and Krell's rated Zin was also off on the K-300i (16k rated vs 4.4k measured XLR) and KMA-i800 web page; no XD bench test found -> needs_review."
 }
