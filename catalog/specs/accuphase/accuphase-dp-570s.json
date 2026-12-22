@@ -125,7 +125,7 @@
     "dac": {
       "dynamicRangeDb": 118,
       "thdPlusNPct": 0.0006,
-      "chipset": "ES9028PRO ×4 (MDS+)"
+      "chipset": "ES9028PRO, 4 parallel D/A circuits per channel (MDS+)"
     }
   },
   "field_meta": {
@@ -230,14 +230,14 @@
       "status": "filled"
     },
     "outputs.2.maxSampleRateKhz": {
-      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Coaxial: 192kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate",
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Coaxial: 192kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate | Checker 2026-12-22: re-opened, tech-info PDF lists 'Coaxial INPUT / OUTPUT – 192kHz / 24bit', 'Optical INPUT / OUTPUT – 96kHz / 24bit' (maker document) → verify→filled",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.2.maxBitDepth": {
-      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: coaxial '192kHz / 24bit (input and output)' – WebFetch summary",
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: coaxial '192kHz / 24bit (input and output)' – WebFetch summary | Checker 2026-12-22: re-opened, tech-info PDF lists 'Coaxial INPUT / OUTPUT – 192kHz / 24bit', 'Optical INPUT / OUTPUT – 96kHz / 24bit' (maker document) → verify→filled",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.3.formats": {
       "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: OPTICAL transport output JEITA CP-1212 (S/PDIF = PCM)",
@@ -245,14 +245,14 @@
       "status": "filled"
     },
     "outputs.3.maxSampleRateKhz": {
-      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Optical: 96kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate",
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: 'Optical: 96kHz / 24bit (input and output)' – WebFetch summary; catalog gives no output rate | Checker 2026-12-22: re-opened, tech-info PDF lists 'Coaxial INPUT / OUTPUT – 192kHz / 24bit', 'Optical INPUT / OUTPUT – 96kHz / 24bit' (maker document) → verify→filled",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.3.maxBitDepth": {
-      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: optical '96kHz / 24bit (input and output)' – WebFetch summary",
+      "source": "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: optical '96kHz / 24bit (input and output)' – WebFetch summary | Checker 2026-12-22: re-opened, tech-info PDF lists 'Coaxial INPUT / OUTPUT – 192kHz / 24bit', 'Optical INPUT / OUTPUT – 96kHz / 24bit' (maker document) → verify→filled",
       "confidence": "rated",
-      "status": "verify"
+      "status": "filled"
     },
     "dac.dynamicRangeDb": {
       "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf: dynamic range '118 dB' (JEITA CP-2402A); S/N 121 dB",
@@ -265,7 +265,7 @@
       "status": "filled"
     },
     "dac.chipset": {
-      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf/https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: ESS ES9028PRO, 4 DACs in parallel per channel (MDS+)",
+      "source": "https://www.accuphase.co.jp/cat/dp-570s.pdf/https://www.accuphase.com/cat/dp-570s_e.pdf/https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf: ESS ES9028PRO, 4 DACs in parallel per channel (MDS+) | Checker 2026-12-22: EN catalog says ES9028PRO with four circuits in parallel (MDS+) – chip count not stated, string changed from 'ES9028PRO ×4 (MDS+)' to avoid implying 4 chips",
       "confidence": "rated",
       "status": "filled"
     }
@@ -292,5 +292,5 @@
     "https://www.accuphase.com/cat/dp-570s_e.pdf",
     "https://www.accuphase.com/technical_information/dp-570s_technical_information.pdf"
   ],
-  "notes": "MDS+ SA-CD/CD player with digital inputs (works as a DAC), successor of DP-570. Ports: inputs.0 USB-B, inputs.1 coax, inputs.2 Toslink, inputs.3 HS-LINK (Accuphase proprietary RJ-45 link, modelled as connector 'i2s'); outputs.0 RCA LINE, outputs.1 XLR BALANCED (polarity switch), both variable (digital, 0 to −80 dB, 1 dB steps), outputs.2 coax transport out, outputs.3 Toslink transport out, outputs.4 HS-LINK transport out (no published format/rate – null). Rated (JP + EN catalog, JEITA CP-2402A): outputs 2.5 V / 50 Ω both, FR 0.5 Hz–50 kHz (+0/−3 dB), THD+N 0.0006%, S/N 121 dB, DR 118 dB, separation 117 dB; DAC 4× ES9028PRO in parallel. USB transfer mode not stated (usbMode omitted). No bench measurement found (no DP-570S entry in accuphase.com review list). FOR THE CHECKER: (1) HS-LINK is Accuphase-only (RJ-45 LVDS), mapped to 'i2s' for want of an enum – it must not be treated as compatible with HDMI/I²S ports of other brands; consider dropping or a dedicated connector; (2) coax/optical OUTPUT rates (192/96 kHz) come only from a WebFetch summary of the technical-information PDF ('input and output') – status verify; (3) dsdMaxRateMhz 22.6 stored for the maker's '22.5 MHz' (DSD512) per types.ts naming. Catalog values via WebFetch summaries (direct download blocked); EN and JP summaries agree."
+  "notes": "MDS+ SA-CD/CD player with digital inputs (works as a DAC), successor of DP-570. Ports: inputs.0 USB-B, inputs.1 coax, inputs.2 Toslink, inputs.3 HS-LINK (Accuphase proprietary RJ-45 link, modelled as connector 'i2s'); outputs.0 RCA LINE, outputs.1 XLR BALANCED (polarity switch), both variable (digital, 0 to −80 dB, 1 dB steps), outputs.2 coax transport out, outputs.3 Toslink transport out, outputs.4 HS-LINK transport out (no published format/rate – null). Rated (JP + EN catalog, JEITA CP-2402A): outputs 2.5 V / 50 Ω both, FR 0.5 Hz–50 kHz (+0/−3 dB), THD+N 0.0006%, S/N 121 dB, DR 118 dB, separation 117 dB; DAC 4× ES9028PRO in parallel. USB transfer mode not stated (usbMode omitted). No bench measurement found (no DP-570S entry in accuphase.com review list). FOR THE CHECKER: (1) HS-LINK is Accuphase-only (RJ-45 LVDS), mapped to 'i2s' for want of an enum – it must not be treated as compatible with HDMI/I²S ports of other brands; consider dropping or a dedicated connector; (2) coax/optical OUTPUT rates (192/96 kHz) come only from a WebFetch summary of the technical-information PDF ('input and output') – status verify; (3) dsdMaxRateMhz 22.6 stored for the maker's '22.5 MHz' (DSD512) per types.ts naming. Catalog values via WebFetch summaries (direct download blocked); EN and JP summaries agree. CHECKED 2026-12-22: all values re-confirmed against the EN catalog (inputs/rates, 2.5 V/50 Ω both outputs, THD+N 0.0006%, DR 118 dB, S/N 121 dB, transport outs HS-LINK/coax/optical) and tech-info PDF (coax/optical output 192/96 kHz → verify→filled). Chipset string reworded (count not stated). HS-LINK→'i2s' mapping still an open owner decision."
 }
