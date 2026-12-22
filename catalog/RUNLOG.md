@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-22 16:38 (Asia/Shanghai; 08:38 UTC) – batch 115, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 2 (mark-levinson-no-519, no-5105-mc); needs_review: 0. Measured: HFN No519 lab box (dealer reprint, analogueseduction.net): XLR 13.7 V/73 Ω at full volume, A-wtd S/N 118.4 dB, 0.0005 % @1 kHz 0 dBFS. **Todo queue now empty of actionable rows** (189 todo rows left are all lineup_status=discontinued). Only these 2 records remain to be checked next run.
+- For the checker / owner: No519 rated "DAC output 3.7 Vrms @ 0 dBFS" not tied to RCA or XLR → RCA max out/Zout null; S/PDIF/AES/optical rates from one aggregate list (verify), digital-out rates null; HP Zout <3 Ω / >9 V / 100 mA derived are bounds; validator WARN derived XLR gain 35 dB (variable-output max volume). No5105 MC: Stereophile/Harman say Quintet Black, What Hi-Fi says Quintet Black S – identical ratings (0.3 mV, 5 Ω, >20 Ω → 20 stored); RCA output connector assumed.
+- Checked: 15 (all of batch 114): 13 checked, 2 needs_review (**No. 5805 Zout** HFN 0.011 vs rated ~0.1 vs Stereophile 0.15 incl. cable; **No. 631** 4 Ω 1000 W/DF >800 only from mislabelled dealer table, official prelim sheet on ambertech.com.au blocked). Fixed: **No. 5802 line-out Zout 55/4.5 V removed** (manual: No5805 only); **dac.thdPlusNPct** No. 5206 0.0025→null and No. 626 0.0001→null (THD-only ratings), No. 526 0.003 (single H3)→0.00065 % HFN, DR 120→112.6 dB HFN (verify). Settled: Ref Phono 10 is two-chassis; No. 5302 2 Ω min load filled. Open: No. 626 manual says 384k on all inputs and DSD512 vs spec 11.2 MHz.
+- Owner decisions still open: as batch 114 (HS-LINK connector, amp Zout measured incl. cable vs DF-derived, music-signal-only ratings / JP vs EN catalogs, validator 30 V max-output limit vs 80 V phono stage); what to do with the 189 discontinued todo rows (collect, or mark skipped?).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 3 sub-agents (checks), 2 records collected directly, CSV updates applied centrally (CRLF kept). Blocked: hifinews.com No523/No534 page 2 and phono-flair lab page, ambertech.com.au No. 631 PDF, marklevinson.com/audioresearch.com product pages; HFN No519 review only via dealer reprint.
+- Validator: 0 errors, 484 warnings (1660 files; new 1: No519 XLR derived gain 35 dB).
+
 ## 2026-12-22 12:38 (Asia/Shanghai; 04:38 UTC per container clock) – batch 114, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (audio-research-reference-20, reference-phono-10; mark-levinson-no-5802, 5805, 585-5, 5206, 523, 526, 626, 5302, 534, 536, 632, 631, 5101); needs_review: 0. Measured: Stereophile Ref 20 (10/2026), No. 5805 (+HFN lab), No. 526, No. 536; HFN No. 523; rest rated/derived. Audio Research done; Mark Levinson continues at mark-levinson-no-519 (2 todo rows left: No. 519, No. 5105 MC) – **queue nearly empty**.
