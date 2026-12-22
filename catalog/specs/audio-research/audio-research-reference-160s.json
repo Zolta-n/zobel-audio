@@ -49,7 +49,7 @@
           ],
           "ratedMinImpedanceOhm": 4,
           "outputImpedanceOhm": 0.69,
-          "gainDb": 24.0,
+          "gainDb": 24,
           "inputSensitivityVrms": 2.1
         }
       }
@@ -63,18 +63,18 @@
       "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
-      "source": "XLR balanced input: https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report lab-report spec box input sensitivity (for 0 dBW / rated o/p) '179mV / 2105mV (balanced)' → 2.105 V for rated 140 W, stored 2.1 V. Rated 2.4 V RMS balanced (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf; https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications) – measured kept, see notes",
+      "source": "XLR balanced input: https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report lab-report spec box input sensitivity (for 0 dBW / rated o/p) '179mV / 2105mV (balanced)' → 2.105 V for rated 140 W, stored 2.1 V. Rated 2.4 V RMS balanced (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf; https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications) – measured kept, see notes; CHECK: HFN spec-box row label re-read verbatim: \"Input sensitivity (for 0dBW/140W)\": \"179mV / 2105mV (balanced)\"",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/ '100k ohms Single-ended'; maker data sheet https://data.heimkinowelt.at/d/dat/a/audio-research-ref160s-dat-a38135.pdf '100k ohms Single-ended'. CONFLICT: owner's manual https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf '75K ohms Single Ended' – see notes",
+      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/ '100k ohms Single-ended'; maker data sheet https://data.heimkinowelt.at/d/dat/a/audio-research-ref160s-dat-a38135.pdf '100k ohms Single-ended'. CONFLICT: owner's manual https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf '75K ohms Single Ended' – see notes; CHECK: Stereophile specifications sidebar (https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications) '300k ohms balanced, 100k ohms single-ended' also gives 100 kΩ; current manual (https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF160S_manual.pdf) still says '75K ohms Single Ended'. 100 kΩ kept (3 sources vs 1); both values far above any source Zout, so no verdict depends on it",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
     },
     "outputs.0.powerW": {
-      "source": "https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/ '140 watts continuous from 20Hz to 20kHz'; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf same, and 'puts out the same amount of power whether the 4, 8, or 16-ohm terminals are used' → 140 W stored on 16/8/4 Ω taps; https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications 140 W/ch. Measured https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report: 169 W/8 Ω, 170 W/4 Ω (<1% THD, ultralinear) – rated continuous figure stored",
+      "source": "https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/ '140 watts continuous from 20Hz to 20kHz'; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf same, and 'puts out the same amount of power whether the 4, 8, or 16-ohm terminals are used' → 140 W stored on 16/8/4 Ω taps; https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications 140 W/ch. Measured https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report: 169 W/8 Ω, 170 W/4 Ω (<1% THD, ultralinear) – rated continuous figure stored; current manual URL https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF160S_manual.pdf",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -88,17 +88,17 @@
     "outputs.0.outputImpedanceOhm": {
       "source": "https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report: output impedance '0.687–1.48ohm' (20 Hz–20 kHz, 8 Ω tap) – lower bound stored (rises toward 20 kHz). Rated DF ≈14 (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf) → 8/14 = 0.57 Ω for comparison",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.gainDb": {
-      "source": "derived from measured: https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report 0 dBW sensitivity 179 mV (balanced) → 0 dBW into 8 Ω = 2.828 V; 20·log10(2.828/0.179) = 23.97 dB. Cross-check: 2.105 V for rated o/p × 15.8 = 33.3 V ≈ 139 W/8 Ω. Maker states '25.5 dB gain into 8 ohms' (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/) but its own 2.4 V for 140 W implies 22.9 dB",
+      "source": "derived from measured: https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report 0 dBW sensitivity 179 mV (balanced) → 0 dBW into 8 Ω = 2.828 V; 20·log10(2.828/0.179) = 23.97 dB. Cross-check: 2.105 V for rated o/p × 15.8 = 33.3 V ≈ 139 W/8 Ω. Maker states '25.5 dB gain into 8 ohms' (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/) but its own 2.4 V for 140 W implies 22.9 dB; CHECK: HFN row \"Input sensitivity (for 0dBW/140W)\" confirmed; HFN measured the Ref 160M with the same 179 mV / 2105 mV (https://hifinews.com/node/129639)",
       "confidence": "derived",
-      "status": "verify"
+      "status": "filled"
     },
     "outputs.0.inputSensitivityVrms": {
       "source": "balanced input, https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report spec box '179mV / 2105mV (balanced)' for 0 dBW / rated output → 2.1 V. Rated 2.4 V RMS balanced (https://audioresearch.com/new_website/audio-research-reference-160s-stereo-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/REF160S_manual.pdf)",
       "confidence": "measured",
-      "status": "verify"
+      "status": "filled"
     }
   },
   "sources": [
@@ -107,9 +107,11 @@
     "https://data.heimkinowelt.at/d/dat/a/audio-research-ref160s-dat-a38135.pdf",
     "https://www.hifinews.com/content/audio-research-ref160s-tube-power-amplifier-lab-report",
     "https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-specifications",
-    "https://hifinews.com/content/audio-research-ref160s-tube-power-amplifier"
+    "https://hifinews.com/content/audio-research-ref160s-tube-power-amplifier",
+    "https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF160S_manual.pdf",
+    "https://hifinews.com/node/129639"
   ],
-  "notes": "Stereo push-pull tube power amp: 8× KT150 (4 matched pairs) + 4× 6H30 gain stage, fully balanced, switchable ultralinear/triode, auto bias. Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended (manual: 'a pair of balanced XLR input connectors and a pair of single-ended RCA input connectors', BAL/SE selector switch, do not connect both); outputs.0 speaker terminals with 4/8/16 Ω taps (one speaker_out). Rated (official page + manual): 140 W/ch continuous 20 Hz–20 kHz (70 W/ch triode per manual – not stored), THD typ. 1% at 140 W / <0.04% at 1 W, power bandwidth 5–70 kHz, FR 0.5 Hz–110 kHz −3 dB @1 W, sensitivity 2.4 V bal for rated output with '25.5 dB gain into 8 ohms', Zin 300 kΩ bal, regulation ~0.6 dB 16 Ω to open (DF ≈14), 14 dB NFB, slew 13 V/µs, 875 W at rated output. Measured (Hi-Fi News lab report): 169/170 W 8/4 Ω ultralinear (<1% THD), 82/85 W triode; dynamic 180/181/215/185 W 8/4/2/1 Ω; Zout 0.687–1.48 Ω (8 Ω tap, 20 Hz–20 kHz); sensitivity 179 mV (0 dBW) / 2105 mV (rated); S/N 93.6 dB A-wtd re 0 dBW; THD 0.06–0.19% at 10 W/8 Ω 20 Hz–20 kHz; FR +0.1 to −0.25 dB 20 Hz–20 kHz, −4.0 dB/100 kHz. BLOCKED: Stereophile measurements sidebar (https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-measurements) could not be fetched – it should give per-tap output impedance and unbalanced gain. Not published: RCA input sensitivity/gain (left null). FOR THE CHECKER: (1) gain stored 24.0 dB derived from HFN measured 0 dBW sensitivity; maker says 25.5 dB, and its own 2.4 V/140 W implies 22.9 dB – three different numbers; HFN 2105 mV for rated output agrees with 24.0 dB; (2) HFN spec-box sensitivity labels (0 dBW / rated o/p, balanced) read from a WebFetch summary – confirm row label; (3) RCA Zin 100 kΩ (official page + dealer-hosted maker data sheet) vs 75 kΩ (official owner's manual) – stored 100 kΩ, verify; (4) Zout stored 0.69 Ω = HFN lower bound, 1.48 Ω at the frequency extreme; DF-derived 0.57 Ω; (5) the official file Ref-160S.pdf (audioresearch.com/new_website/wp-content/uploads/2024/11/Ref-160S.pdf) actually contains preamp specs (12 dB bal / 6 dB SE gain) – appears mis-uploaded, not used.",
+  "notes": "Stereo push-pull tube power amp: 8× KT150 (4 matched pairs) + 4× 6H30 gain stage, fully balanced, switchable ultralinear/triode, auto bias. Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended (manual: 'a pair of balanced XLR input connectors and a pair of single-ended RCA input connectors', BAL/SE selector switch, do not connect both); outputs.0 speaker terminals with 4/8/16 Ω taps (one speaker_out). Rated (official page + manual): 140 W/ch continuous 20 Hz–20 kHz (70 W/ch triode per manual – not stored), THD typ. 1% at 140 W / <0.04% at 1 W, power bandwidth 5–70 kHz, FR 0.5 Hz–110 kHz −3 dB @1 W, sensitivity 2.4 V bal for rated output with '25.5 dB gain into 8 ohms', Zin 300 kΩ bal, regulation ~0.6 dB 16 Ω to open (DF ≈14), 14 dB NFB, slew 13 V/µs, 875 W at rated output. Measured (Hi-Fi News lab report): 169/170 W 8/4 Ω ultralinear (<1% THD), 82/85 W triode; dynamic 180/181/215/185 W 8/4/2/1 Ω; Zout 0.687–1.48 Ω (8 Ω tap, 20 Hz–20 kHz); sensitivity 179 mV (0 dBW) / 2105 mV (rated); S/N 93.6 dB A-wtd re 0 dBW; THD 0.06–0.19% at 10 W/8 Ω 20 Hz–20 kHz; FR +0.1 to −0.25 dB 20 Hz–20 kHz, −4.0 dB/100 kHz. BLOCKED: Stereophile measurements sidebar (https://www.stereophile.com/content/audio-research-reference-160s-power-amplifier-measurements) could not be fetched – it should give per-tap output impedance and unbalanced gain. Not published: RCA input sensitivity/gain (left null). FOR THE CHECKER: (1) gain stored 24.0 dB derived from HFN measured 0 dBW sensitivity; maker says 25.5 dB, and its own 2.4 V/140 W implies 22.9 dB – three different numbers; HFN 2105 mV for rated output agrees with 24.0 dB; (2) HFN spec-box sensitivity labels (0 dBW / rated o/p, balanced) read from a WebFetch summary – confirm row label; (3) RCA Zin 100 kΩ (official page + dealer-hosted maker data sheet) vs 75 kΩ (official owner's manual) – stored 100 kΩ, verify; (4) Zout stored 0.69 Ω = HFN lower bound, 1.48 Ω at the frequency extreme; DF-derived 0.57 Ω; (5) the official file Ref-160S.pdf (audioresearch.com/new_website/wp-content/uploads/2024/11/Ref-160S.pdf) actually contains preamp specs (12 dB bal / 6 dB SE gain) – appears mis-uploaded, not used. CHECK 2026-12-22 (batch 114): official page, current owner's manual (2026/06 path; the 2024/11 path cited earlier was not fetchable this session), Stereophile spec sidebar and HFN lab report re-opened. Confirmed: 140 W, 'same amount of power whether the 4, 8, or 16-ohm terminals are used', 300 kΩ bal, DF ≈14; HFN 169/170 W, Zout 0.687–1.48 Ω, sensitivity row 'for 0dBW/140W' 179 mV / 2105 mV (balanced) → gain 24.0 dB derived and 2.1 V stored correctly; status verify→filled on sensitivity, gain, Zout (Zout = measured lower bound, as on Ref 80S). RCA Zin: 100 kΩ (page, Stereophile sidebar, dealer data sheet) vs 75 kΩ (manual) – 100 kΩ kept, stays verify, immaterial for matching. No values changed.",
   "missing_fields": [
     {
       "portType": "inputs",
