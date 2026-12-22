@@ -1,0 +1,115 @@
+{
+  "id": "audio-research-reference-330m",
+  "name": "Reference 330M",
+  "category": "tube_amp_pp",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 179000,
+          "inputSensitivityVrms": 2.48
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 34000,
+          "inputSensitivityVrms": 1.23
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 360
+            },
+            {
+              "ohm": 4,
+              "watts": 330
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.73,
+          "gainDb": 26.5,
+          "inputSensitivityVrms": 2.48
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced input: https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements measured 179 kΩ at 1 kHz (167.3 kΩ at 20 Hz, 143 kΩ at 20 kHz). Rated 168.5 kΩ (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf); Stereophile spec sidebar https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications prints 200 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/ '2.48V RMS Balanced for rated output' (135 mV for 1 W); https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf same; https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications same. Consistent with measured 26.5 dB gain: √(330×8)=51.4 V / 10^(26.5/20) = 2.43 V",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA single-ended input: https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements measured 34 kΩ at 1 kHz (22 kΩ at 20 Hz, ~7 kΩ at top of audioband). Rated 19.5 kΩ (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf); https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications prints 36 kΩ",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/ '1.23V RMS single-ended for rated output' (70 mV for 1 W); https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf same; https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications same. Measured SE gain 32.5 dB (https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements) → 51.4 V / 42.2 = 1.22 V, agrees",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "measured, https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements: 8 Ω tap clipped (1% THD+N, 1 kHz) at 360 W into 8 Ω; 4 Ω tap clipped at 330 W into 4 Ω ('the specified 330W'). Stored best tap per load. Rated: 330 W at 1 kHz, 0.92% THD+N, taps 4/8 Ω, no per-tap split (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf; https://upscaleaudio.com/products/audio-research-reference-330m-monoblock-poweramplifier-each)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "output taps '4 ohms, 8 ohms' – lowest 4 Ω (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf; https://upscaleaudio.com/products/audio-research-reference-330m-monoblock-poweramplifier-each)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "measured, https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements: 8 Ω tap 0.73 Ω at 1 kHz (0.87 Ω at 20 Hz, 0.8 Ω at 20 kHz); 4 Ω tap 0.42 Ω at 1 kHz (0.49 Ω at 20 Hz/20 kHz). Stored 8 Ω tap @1 kHz. Rated 0.812 Ω / DF 10 at 8 Ω (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "measured, https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements: 26.5 dB balanced from the 8 Ω tap into 8 Ω (32.5 dB single-ended; 4 Ω tap 2.6 dB lower). Rated 26.3 dB bal / 34 dB SE (https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/ '2.48V RMS Balanced for rated output'; https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf; https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-measurements",
+    "https://www.stereophile.com/content/audio-research-reference-330m-monoblock-power-amplifier-specifications",
+    "https://audioresearch.com/new_website/audio-research-reference-330m-monoblock-power-amplifier/",
+    "https://audioresearch.com/new_website/wp-content/uploads/2026/06/Ref-330M-Owners-Manual.pdf",
+    "https://upscaleaudio.com/products/audio-research-reference-330m-monoblock-poweramplifier-each"
+  ],
+  "notes": "Flagship mono push-pull tube power amp (price per unit): 6× KT170 output, 1× ECC83 + 1× 6H30 input, 6550 + 6H30 in the regulated supply, auto bias. Ports (owner's manual rear panel): inputs.0 XLR balanced, inputs.1 RCA single-ended (BAL/SE toggle; never connect both); outputs.0 speaker terminals with 4 Ω and 8 Ω taps (one speaker_out). Also 12 V trigger in/out and RS-232 (not modelled). Rated (official page + manual): 330 W @1 kHz 0.92% THD+N, 0.013% @1 W; sensitivity 2.48 V bal / 1.23 V SE; gain 26.3 dB bal / 34 dB SE into 8 Ω; Zin 168.5 kΩ bal / 19.5 kΩ SE; DF 10 at 8 Ω; regulation 0.82 dB 8 Ω–open; Zout 0.812 Ω; FR 0.5 Hz–110 kHz −3 dB @1 W (page) vs 5 Hz–100 kHz (manual); 987 W at rated output, 386 W idle. Measured (Stereophile): gain 26.5 dB bal / 32.5 dB SE (8 Ω tap), SE input inverting; Zout 0.73 Ω (8 Ω tap) / 0.42 Ω (4 Ω tap) at 1 kHz; clipping 360 W/8 Ω (8 Ω tap), 330 W/4 Ω (4 Ω tap), but only 155 W into 4 Ω from the 8 Ω tap and 225 W into 8 Ω from the 4 Ω tap; 0.11% THD+N at 50 W/8 Ω; A-wtd S/N 91.2 dB ref 1 W/8 Ω; from the 4 Ω tap into 2 Ω THD+N ~1% through the bass to low treble, so 2 Ω not rated. Measured values replace rated ones where they differ (rated kept above). Hi-Fi News lab report (https://www.hifinews.com/content/audio-research-ref-330m-tube-monoblock-lab-report) failed to fetch (client_error) – would give a second measurement. FOR THE CHECKER: (1) powerW uses measured 1%-THD clipping on the matching tap (360 W/8 Ω, 330 W/4 Ω) rather than the single 330 W rating; Stereophile also says relaxing to 3% THD+N gave 'a maximum power of 200W into 8 ohms (23dBW)', which contradicts 360 W at 1% – looks like a different test condition or an error in the article, please re-read fig.4; (2) input impedance: stored 1 kHz measured values; bal 143 kΩ and SE ~7 kΩ at 20 kHz – the SE input is a fairly low load at HF; Stereophile spec sidebar prints 200 kΩ / 36 kΩ vs official 168.5 / 19.5 kΩ; (3) outputImpedanceOhm and gainDb are for the 8 Ω tap and balanced input; the 4 Ω tap is 0.42 Ω and 2.6 dB less gain; SE gain 32.5 dB."
+}

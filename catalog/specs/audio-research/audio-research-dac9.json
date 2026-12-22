@@ -1,0 +1,250 @@
+{
+  "id": "audio-research-dac9",
+  "name": "DAC9",
+  "category": "dac",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 24,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 96,
+          "maxBitDepth": 24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 500,
+          "maxOutputVrms": 3.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 250,
+          "maxOutputVrms": 1.9
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 114,
+      "thdPlusNPct": 0.002
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "USB input: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'USB2.0HS 44.1 to 384kHz, DSD, 2xDSD'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "USB input: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '44.1 to 384kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "USB input: bit depth: official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf give only 'DAC Resolution 24 bits' (no per-input figure) – applied to every input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "USB input: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf 'DSD, 2xDSD' (2xDSD = DSD128 = 5.6448 MHz; no MHz figure printed)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "USB input: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ product text describes the USB input as asynchronous",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "Coax RCA (75 Ω S/PDIF): https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'RCA, BNC, XLR 44.1 to 192kHz' (DSD listed for USB only); manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "Coax RCA: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '44.1 to 192kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "Coax RCA: bit depth: official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf give only 'DAC Resolution 24 bits' (no per-input figure) – applied to every input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.formats": {
+      "source": "Coax BNC (75 Ω S/PDIF): https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'RCA, BNC, XLR 44.1 to 192kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "Coax BNC: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '44.1 to 192kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.2.maxBitDepth": {
+      "source": "Coax BNC: bit depth: official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf give only 'DAC Resolution 24 bits' (no per-input figure) – applied to every input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.formats": {
+      "source": "AES/EBU XLR (110 Ω): https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'RCA, BNC, XLR 44.1 to 192kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "AES/EBU XLR: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '44.1 to 192kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.maxBitDepth": {
+      "source": "AES/EBU XLR: bit depth: official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf give only 'DAC Resolution 24 bits' (no per-input figure) – applied to every input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.formats": {
+      "source": "Optical Toslink: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'TOS 44.1 to 96kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "Optical Toslink: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '44.1 to 96kHz'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.maxBitDepth": {
+      "source": "Optical Toslink: bit depth: official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ and owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf give only 'DAC Resolution 24 bits' (no per-input figure) – applied to every input",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "XLR balanced main out: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ 'Output Impedance 500 Ohms balanced, 250 Ohms SE'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "XLR balanced main out: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '3.8V RMS Max Balanced; 1.9V max SE (@ 0dB input)'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf '3.8 V max balanced'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "RCA single-ended main out: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '250 Ohms SE'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "RCA single-ended main out: https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ '1.9V max SE (@ 0dB input)'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.dynamicRangeDb": {
+      "source": "owner's manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf: 'Dynamic range 114 dB (AES17)'; official page https://audioresearch.com/new_website/audio-research-dac9-tube-dac/ lists S/N '>114dB' (no separate DR line)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://audioresearch.com/new_website/audio-research-dac9-tube-dac/: 'Less than .002% at 2V RMS 1kHz Balanced output'; manual https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf same (upper bound stored)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://audioresearch.com/new_website/audio-research-dac9-tube-dac/",
+    "https://www.audiofast.pl/assets/Uploads/DAC9-Manual.pdf",
+    "https://houseofstereo.com/products/dac9"
+  ],
+  "notes": "Tube-output DAC: quad D/A converters (dual stereo DACs in mono per channel), output stage 2× 6H30, all inputs upsampled to 354.8/384 kHz (switchable), fast/slow filter, no volume control stated. Ports (manual rear panel): inputs.0 USB 2.0 HS (async, Windows driver needed), inputs.1 coax RCA 75 Ω, inputs.2 coax BNC 75 Ω, inputs.3 AES/EBU XLR 110 Ω, inputs.4 Toslink; outputs.0 XLR balanced main, outputs.1 RCA SE main. Also RS-232 and IR jack (not modelled). Rated (official page + manual): FR ±0.15 dB 20 Hz–20 kHz, 6 Hz–192 kHz −3 dB; S/N >114 dB; DR 114 dB AES17; THD+N <0.002% @2 V bal 1 kHz; IMD 0.001% SMPTE; separation 107 dB; intrinsic jitter '<10 pS' (upper bound only – dac.intrinsicJitterPs not stored). DAC chipset not named by Audio Research – dac.chipset left out. No bench measurement found (no Stereophile/HFN/SoundStage!/ASR lab test of the DAC9 located; Stereophile/HFN measured the REF CD9, a different product). The manual used is a distributor-hosted (audiofast.pl) copy of the ARC DAC9 owner's manual; product is the same DAC9 first launched in the Foundation series. FOR THE CHECKER: (1) maxBitDepth 24 on all inputs comes from 'DAC resolution 24 bits' – USB may accept 32-bit words, not published; (2) dsdMaxRateMhz 5.6 interprets '2xDSD' as DSD128; (3) USB async from product prose, not the spec table."
+}

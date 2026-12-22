@@ -1,0 +1,116 @@
+{
+  "id": "audio-research-reference-160m-mkii",
+  "name": "Reference 160M MkII",
+  "category": "tube_amp_pp",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 200000,
+          "inputSensitivityVrms": 2.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 140
+            },
+            {
+              "ohm": 4,
+              "watts": 140
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.57,
+          "gainDb": 25.5,
+          "inputSensitivityVrms": 2.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/ 'Input impedance: 200k ohms Balanced'; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each '200k ohms balanced'. Original Ref 160M manual (https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf) says 300K ohms balanced",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/ '2.4V RMS Balanced for rated output. (25.5 dB gain into 8 ohms)'; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each same; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/ '100k ohms Single-ended'; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf '100K ohms single-ended'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/: '140 watts continuous from 20Hz to 20kHz', THD typ. 1% at 140 W; output taps '4, 8, 16 ohms' – no per-tap rating; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each same; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf same (operation section: ~150 W ultralinear, ~75 W triode). Stored 140 W (ultralinear) on 8 and 4 Ω taps (rated into the matching tap) – verify",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/: output taps '4, 8, 16 ohms' – lowest 4 Ω; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated 'Damping factor approximately 14' (https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf) → 8 / 14 = 0.571 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/: '(25.5 dB gain into 8 ohms)' stated explicitly; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each same. NOTE: √(140×8)/2.4 V = 13.94× = 22.9 dB – maker's 2.4 V sensitivity and 25.5 dB gain are mutually inconsistent; explicit gain stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/: '2.4V RMS Balanced for rated output'; https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each; https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://audioresearch.com/new_website/audio-research-reference-160m-mkii-mono-power-amplifier/",
+    "https://upscaleaudio.com/products/audio-research-reference-160m-mkii-monoblock-poweramplifier-each",
+    "https://audioresearch.com/new_website/wp-content/uploads/2026/06/REF-160M-Manual.pdf"
+  ],
+  "notes": "Mono push-pull tube power amp (price per unit): 2 matched pairs KT150 + 6H30 gain stage (official MkII page says '4 6H30 (Gain stage V5 and V6)' – inconsistent count; original manual says 2× 6H30), switchable ultralinear/triode, auto bias, tube monitoring. Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended (connector types from the Ref 160M owner's manual rear panel: one XLR, one RCA, use one at a time; MkII page only says balanced/single-ended); outputs.0 speaker terminals with 4/8/16 Ω taps (one speaker_out). Rated (MkII official page): 140 W continuous 20 Hz–20 kHz, THD typ. 1% at 140 W / <0.04% at 1 W, power bandwidth 5–70 kHz, FR 0.5 Hz–110 kHz −3 dB @1 W, sensitivity 2.4 V bal, gain 25.5 dB into 8 Ω, Zin 200 kΩ bal / 100 kΩ SE, regulation ~0.6 dB 16 Ω to open (DF ≈ 14), 14 dB NFB, slew 13 V/µs, 400 W at rated output, 25.5 kg. Triode mode ~75 W (manual operation section) – not stored. No MkII bench measurement found; Hi-Fi News (REF160M lab report) and Stereophile measured the ORIGINAL Reference 160M (2018) – not used, since the MkII changes the circuit (fewer signal-path parts, Zin 200 vs 300 kΩ). Not published: single-ended input sensitivity (RCA sensitivity left null), per-tap power. FOR THE CHECKER: (1) 2.4 V for 140 W implies 22.9 dB, not the stated 25.5 dB (25.5 dB would need ~1.8 V) – stored explicit 25.5 dB and 2.4 V as published; consider using the original-160M HFN/Stereophile measured gain to settle; (2) balanced Zin 200 kΩ (MkII page + Upscale) vs 300 kΩ in the 2018 Ref 160M manual still hosted on the MkII page; (3) powerW 140 W on both 4 and 8 Ω taps without per-tap statement – verify; (4) the linked manual is the original REF 160M manual (Rev B, ©2018), not MkII-specific.",
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ]
+}

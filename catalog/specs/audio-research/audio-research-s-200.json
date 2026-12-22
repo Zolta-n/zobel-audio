@@ -1,0 +1,115 @@
+{
+  "id": "audio-research-s-200",
+  "name": "S-200",
+  "category": "power_amp",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 200
+            },
+            {
+              "ohm": 4,
+              "watts": 400
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.0267,
+          "gainDb": 26.9,
+          "inputSensitivityVrms": 1.8
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced input (manual rear panel 'XLR inputs, balanced/differential'): https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/ 'Input Impedance 100kΩ Balanced or Single-Ended'; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf same; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier '100 kΩ, balanced or single-ended'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/ '1.8V RMS for rated output' (not split bal/SE); https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf same; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier same; applied to the balanced input only (see notes)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/ '100kΩ Balanced or Single-Ended'; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/ '200 Watts channel into 8 ohms / 400 Watts channel into 4 ohms'; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf same; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier '200 Wpc into 8 ohms; 400 Wpc into 4 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker rates: 4 Ω (https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf); no explicit minimum-load statement",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated 'Damping Factor 300 from 20Hz to 1KHz' (https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier) → 8 / 300 = 0.027 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "derived: √(200 W × 8 Ω) = 40.0 V / 1.8 V rated sensitivity (https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf) = 22.22× = 26.9 dB. Maker gives no dB figure (gain row only says 'Non-inverting')",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/ '1.8V RMS for rated output'; https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf; https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://audioresearch.com/new_website/audio-research-s-200-power-amplifier/",
+    "https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf",
+    "https://upscaleaudio.com/products/audio-research-s-200-stereo-power-amplifier",
+    "https://www.stereoindex.com/news/amplifiers/audio-research-s-200-s-100-dual-mono-class-ab-solid-state-power-amplifiers/"
+  ],
+  "notes": "Stereo dual-mono class A/B bipolar solid-state power amp. Ports (owner's manual rear panel): inputs.0 XLR balanced, inputs.1 RCA single-ended (one each per channel, BAL/SE mode switch); outputs.0 speaker binding posts. Rated (official page + manual): 200 W/8 Ω, 400 W/4 Ω per channel, THD <0.1% 0.25 W–rated @1 kHz/8 Ω, sensitivity 1.8 V for rated output, Zin 100 kΩ bal/SE, non-inverting (pin 2 hot), noise '100dB', FR ±0.1 dB 20 Hz–20 kHz, DF 300 (20 Hz–1 kHz). Official page lists power draw 'Rated output: 475W' (identical to S-100, likely copied); manual says 950 W rated / 1800 W max. MEASUREMENT EXISTS BUT BLOCKED: Hi-Fi News LS-2/S-200 lab report (https://hifinews.com/content/audio-research-ls-2s-200-prepower-amplifiers-s-200-lab-report) failed to fetch (client_error) – it should settle gain, output impedance and real power into 4/2 Ω. RCA sensitivity left null: the 1.8 V figure is not qualified bal/SE and the S-100 sibling quotes its sensitivity explicitly 'Balanced'; SE gain may differ. FOR THE CHECKER: gain 26.9 dB is derived from 1.8 V/200 W – please replace with the HFN measured gain if reachable; ratedMinImpedanceOhm 4 = lowest rated load."
+}

@@ -1,0 +1,107 @@
+{
+  "id": "audio-research-ph9",
+  "name": "PH9",
+  "category": "preamp",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 58
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 58
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 200,
+          "maxOutputVrms": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.cartridgeType": {
+      "source": "inferred: maker never says MM/MC; single input with selectable loads 47k/1000/500/200/100 Ω (https://audioresearch.com/new_website/audio-research-ph9-phono-stage/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf) – 47 kΩ setting = MM",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.0.inputImpedanceOhm": {
+      "source": "https://audioresearch.com/new_website/audio-research-ph9-phono-stage/ 'Selectable loads: 47k, 1000, 500, 200, 100 Ohms'; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf same; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH-9.pdf same – 47 kΩ setting stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.gainDb": {
+      "source": "https://audioresearch.com/new_website/audio-research-ph9-phono-stage/ 'Gain: 58 dB at 1 kHz'; data sheet https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH-9.pdf '58 dB at 1 kHz'; https://upscaleaudio.com/products/audio-research-ph9-phonostage '58 dB fixed gain at 1 kHz'. CONFLICT: owner's manual https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf and https://www.kjwestone.co.uk/product/audio-research-ph9/ say '55 dB at 1 kHz' – see notes",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.cartridgeType": {
+      "source": "inferred: same physical input; low load settings 1000/500/200/100 Ω (https://audioresearch.com/new_website/audio-research-ph9-phono-stage/; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf) are MC loads",
+      "confidence": "inferred",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "https://audioresearch.com/new_website/audio-research-ph9-phono-stage/ 'Selectable loads: 47k, 1000, 500, 200, 100 Ohms'; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf same – 1000 Ω (highest MC setting) stored; 500/200/100 Ω also selectable",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.gainDb": {
+      "source": "https://audioresearch.com/new_website/audio-research-ph9-phono-stage/ 'Gain: 58 dB at 1 kHz'; data sheet https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH-9.pdf '58 dB at 1 kHz'; https://upscaleaudio.com/products/audio-research-ph9-phonostage '58 dB fixed gain at 1 kHz'. CONFLICT: owner's manual https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf and https://www.kjwestone.co.uk/product/audio-research-ph9/ say '55 dB at 1 kHz' – see notes (single fixed gain for all loads)",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "RCA main out: https://audioresearch.com/new_website/audio-research-ph9-phono-stage/ 'Output Impedance: 200 ohms. Recommended load 50k-100k Ohms and 100 pF (10k Ohms minimum and 2000 pF maximum)'; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf same; https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH-9.pdf same; https://upscaleaudio.com/products/audio-research-ph9-phonostage same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "sources": [
+    "https://audioresearch.com/new_website/audio-research-ph9-phono-stage/",
+    "https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH-9.pdf",
+    "https://audioresearch.com/new_website/wp-content/uploads/2024/11/PH9-Manual-O.pdf",
+    "https://upscaleaudio.com/products/audio-research-ph9-phonostage",
+    "https://www.kjwestone.co.uk/product/audio-research-ph9/",
+    "https://www.tonepublications.com/?p=18783"
+  ],
+  "notes": "Tube phono stage: 3× 6H30P dual triodes, 6550WE + 6H30P in the regulated supply; one stereo input, fixed gain, 5 resistive loads selectable by remote (47k/1000/500/200/100 Ω). Ports: inputs.0 and inputs.1 are the SAME physical RCA input pair modelled twice (MM setting 47 kΩ; MC setting 1000 Ω – other MC loads 500/200/100 Ω); outputs.0 RCA main out. Connector type RCA inferred from maker 'The single-ended inputs and outputs assure compatibility' (data sheet) and manual 'a pair of input connectors' / 'a pair of single-ended main outputs'. Rated (official page / data sheet): gain 58 dB @1 kHz, max input 80 mV RMS @1 kHz, Zout 200 Ω (recommended load 50–100 kΩ/100 pF, min 10 kΩ / max 2000 pF), rated output '0.5V RMS 10 Hz to 60 kHz into 100K ohm load', THD <0.015% at 3 V RMS out, noise >77 dB shorted inputs, RIAA ±0.2 dB 5 Hz–20 kHz, non-inverting, 120 W max. NOT MODELLED: 'Record Output' listed in the manual contents but not described (no connector/specs). Not published: input capacitance, overload margin in dB. No bench measurement found. FOR THE CHECKER: (1) gain 58 dB (current official page + PH-9.pdf data sheet + Upscale) vs 55 dB (owner's manual PH9-Manual-O.pdf + KJ West One) – 58 dB stored, verify; (2) maxOutputVrms left NULL: maker text 'maximum balanced output capability is 0.46V RMS at less than 0.5% THD' contradicts its own 'THD <0.015% at 3V RMS output', 80 mV max input × 58 dB and the absence of a balanced output – looks like a spec-sheet copy error; (3) MM/MC suitability is inferred from the load menu, maker never says 'MM' or 'MC'; 58 dB is low for low-output MC (0.25 mV → ~0.2 V).",
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "inputs",
+      "index": 0,
+      "field": "inputCapacitancePf"
+    }
+  ]
+}

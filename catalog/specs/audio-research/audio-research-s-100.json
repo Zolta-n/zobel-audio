@@ -1,0 +1,117 @@
+{
+  "id": "audio-research-s-100",
+  "name": "S-100",
+  "category": "power_amp",
+  "manufacturer": "Audio Research",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.4
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 100
+            },
+            {
+              "ohm": 4,
+              "watts": 200
+            }
+          ],
+          "ratedMinImpedanceOhm": 4,
+          "outputImpedanceOhm": 0.267,
+          "gainDb": 26,
+          "inputSensitivityVrms": 1.4
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ 'Input Impedance 100kΩ Balanced or Single-Ended'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier '100 kΩ balanced or single-ended'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "XLR balanced input: https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ '1.4V RMS Balanced for rated output'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier 'Balanced Input Sensitivity 1.4 V RMS for rated output'; https://www.stereoindex.com/news/amplifiers/audio-research-s-200-s-100-dual-mono-class-ab-solid-state-power-amplifiers/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA single-ended input: https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ '100kΩ Balanced or Single-Ended'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.powerW": {
+      "source": "https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ '100 Watts channel into 8 ohms / 200 Watts channel into 4 ohms'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier '100 Wpc into 8 ohms; 200 Wpc into 4 ohms'; https://www.stereoindex.com/news/amplifiers/audio-research-s-200-s-100-dual-mono-class-ab-solid-state-power-amplifiers/ same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "lowest load the maker rates: 4 Ω (https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier); no explicit minimum-load statement",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: rated 'Damping Factor 30 from 20Hz to 1KHz' (https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/; https://www.hifiverse.io/components/amplifiers/power-amps-stereo/s-100) → 8 / 30 = 0.267 Ω. Sibling S-200 is rated DF 300 – see notes",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ 'Gain 26dB'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier '26 dB'. Consistent with derived √(100×8)/1.4 V = 20.20× = 26.1 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/ '1.4V RMS Balanced for rated output'; https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier; https://www.stereoindex.com/news/amplifiers/audio-research-s-200-s-100-dual-mono-class-ab-solid-state-power-amplifiers/",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "inputSensitivityVrms"
+    }
+  ],
+  "sources": [
+    "https://audioresearch.com/new_website/audio-research-s-100-power-amplifier/",
+    "https://upscaleaudio.com/products/audio-research-s-100-stereo-power-amplifier",
+    "https://www.stereoindex.com/news/amplifiers/audio-research-s-200-s-100-dual-mono-class-ab-solid-state-power-amplifiers/",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-stereo/s-100",
+    "https://audioresearch.com/new_website/wp-content/uploads/2026/06/S-200-Owners-Manual.pdf"
+  ],
+  "notes": "Stereo dual-mono class A/B bipolar solid-state power amp, same chassis as the S-200. Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended (S-100 page only says 'Balanced or Single-Ended'; hifiverse names XLR and RCA; S-200 owner's manual rear panel – same chassis – shows one XLR + one RCA per channel with a BAL/SE mode switch); outputs.0 speaker binding posts. Rated (official page): 100 W/8 Ω, 200 W/4 Ω per channel ('conservatively rated and doubles into 4 ohms'), THD <0.1% 0.25 W–rated @1 kHz/8 Ω, sensitivity 1.4 V bal, gain 26 dB, Zin 100 kΩ bal/SE, noise <60 µV, FR ±0.1 dB 20 Hz–20 kHz, DF 30 (20 Hz–1 kHz), 475 W at rated output. No S-100 owner's manual found online; no bench measurement found. RCA sensitivity left null: Upscale also lists an unqualified 'Input Sensitivity 1.8 V RMS' beside the balanced 1.4 V – that is the S-200 figure and probably a copy-paste; not used. FOR THE CHECKER: (1) DF 30 (→ 0.267 Ω) vs S-200 DF 300 (→ 0.027 Ω) for the same circuit family – the S-100 '30' may be a typo for 300; status verify; (2) ratedMinImpedanceOhm 4 = lowest rated load, not an explicit minimum."
+}
