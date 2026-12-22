@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-22 16:38 (Asia/Shanghai; 08:38 UTC) – batch 113, scheduled
+- Lineup: no to_verify brands left – Phase 1 skipped.
+- Collected: 15 (audio-research-i-70, i-55, ls-2, d-80, reference-160m-mkii, reference-160s, reference-80s, reference-7, ph9, ls28se, dac9, ls-3, s-100, s-200, reference-330m); needs_review: 0. Measured: SoundStage! D-80 (id 3037: 67 W/8 Ω, 24.7 dB, Zin 268k, DF 6.7), HFN Ref 160S and Ref 80S, Stereophile Ref 330M; rest rated/derived. Audio Research continues at audio-research-reference-20 (17 todo rows left, then Mark Levinson).
+- For the checker / owner: **LS-2 Zout null** – maker sources conflict (10/225, 10/25, manual 600/375 Ω); HFN LS-2/S-200 lab reports blocked. Ref 160M MkII and Ref 160S: 2.4 V for 140 W = 22.9 dB vs stated 25.5 dB (160S stores HFN-derived 24.0 dB); 160S RCA Zin 100k page vs 75k manual. PH9 gain 58 vs 55 dB (manual), max out null, MM/MC inferred from load settings. S-100 DF 30 (→ 0.267 Ω, verify; S-200 is DF 300). LS-3 manual figures look copied from LS-2 (page used). Ref 330M: Stereophile text "200 W at 3%" vs 360 W at 1% – re-read fig.4. I/70 and I/55: power stored on both taps (verify), pre-out/HP ports all null, KT120 confirmed (CSV note said 6550). D-80 4 Ω power not stored (measured only at 1.5–4% THD). Ref 160S official PDF holds preamp specs (mis-upload).
+- Checked: 15 (all of batch 112, Accuphase): 15 checked, 0 needs_review, no value changes. DP-470/DP-570S chipset strings reworded (no chip count published); DP-570S coax/opt out rates verify→filled (tech info); DP-470 2.5 V/50 Ω now corroborated. C-3900S: 6 LINE + PLAY = 7 RCA confirmed. **JP vs EN/DE catalogs differ systematically on music-signal-only loads** (EN/DE mark 4/2 Ω on A-48S/A-80/A-300, 4 Ω on P-7500; JP only 1 Ω/2 Ω) – JP kept and noted everywhere.
+- Owner decisions still open: as batch 112 (HS-LINK→i2s connector; amp Zout measured incl. cable vs DF-derived; music-signal-only power ratings – now JP vs EN catalog conflict on A-48S/A-80/A-300/P-7500, likely E-700/E-800S too).
+- Tooling note: add_repo tool not available, repo already cloned with push access; 5 sub-agents (3 collect, 2 check), CSV updates applied centrally (CRLF kept). Blocked: hifinews.com LS-2/S-200 and Ref 330M lab reports, Stereophile Ref 160S measurements sidebar, soundstageu robots.txt; audioresearch.com and accuphase pages only after search returned them.
+- Validator: 0 errors, 457 warnings (1643 files; new 5: Audio Research D-80/Ref 160S/Ref 80S XLR Zin 268–300 kΩ, LS28SE XLR max out 17 V ×2 – all as measured/published).
+
 ## 2026-12-22 12:38 (Asia/Shanghai; 04:38 UTC) – batch 112, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 15 (accuphase-c-2300, p-4600, a-48s, dp-470, dp-570s, dc-500, c-57, c-2900, a-80, p-7500, a-300, dp-770, dc-1000, dp-1000, c-3900s); needs_review: 0. Measured: Stereophile A-300 (11/2023: 210/385/610 W, Zin, Zout 0.14 Ω incl. cable), fidelity P-7500 power (312/620 W); rest rated/derived. Accuphase done; Audio Research continues at audio-research-i-70 (32 todo rows left).
