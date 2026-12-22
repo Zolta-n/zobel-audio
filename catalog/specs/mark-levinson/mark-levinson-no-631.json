@@ -53,9 +53,10 @@
   },
   "field_meta": {
     "inputs.0.inputImpedanceOhm": {
-      "source": "XLR: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ No 631 input impedance 900 kΩ balanced (same as No 632); aggregator https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 900 kΩ balanced",
+      "source": "XLR: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ No 631 input impedance 900 kΩ balanced (same as No 632); aggregator https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 900 kΩ balanced; Harman JP press release via https://www.phileweb.com/news/audio/202609/03/28069.html (checked 2026-12-22)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.0.inputSensitivityVrms": {
       "source": "derived: √(500·8)=63.25 V / 10^(26/20) = 3.17 V for rated 500 W/8 Ω; gain 26 dB per https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/. (Aggregator https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 lists '142 mV for 2.83 V output' = 26 dB, consistent)",
@@ -63,9 +64,10 @@
       "status": "filled"
     },
     "inputs.1.inputImpedanceOhm": {
-      "source": "RCA: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 450 kΩ unbalanced; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 450 kΩ unbalanced",
+      "source": "RCA: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 450 kΩ unbalanced; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 450 kΩ unbalanced; Harman JP press release via https://www.phileweb.com/news/audio/202609/03/28069.html (checked 2026-12-22)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "filled",
+      "corroborated": true
     },
     "inputs.1.inputSensitivityVrms": {
       "source": "derived, same as XLR (single gain figure published): 63.25 V / 10^(26/20) = 3.17 V",
@@ -73,7 +75,7 @@
       "status": "verify"
     },
     "outputs.0.powerW": {
-      "source": "8 Ω: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 'rated at 500W into 8 ohms'; https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 8 Ohm: 500'. 4 Ω: https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 4 Ohm: 1,000' (dealer page, spec table mislabelled 'Model No. 632'); https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 'doubling into 4 ohms' – 4 Ω figure only from dealer/aggregator",
+      "source": "8 Ω: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 'rated at 500W into 8 ohms'; https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 8 Ohm: 500'. 4 Ω: https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 4 Ohm: 1,000' (dealer page, spec table mislabelled 'Model No. 632'); https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 'doubling into 4 ohms' – 4 Ω figure only from dealer/aggregator; 8 Ω figure confirmed by Harman JP press release via https://www.phileweb.com/news/audio/202609/03/28069.html",
       "confidence": "rated",
       "status": "verify",
       "corroborated": true
@@ -84,7 +86,7 @@
       "status": "verify"
     },
     "outputs.0.gainDb": {
-      "source": "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ gain 26 dB; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 voltage gain 26 dB",
+      "source": "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ gain 26 dB; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 voltage gain 26 dB; Harman JP press release via https://www.phileweb.com/news/audio/202609/03/28069.html (checked 2026-12-22)",
       "confidence": "rated",
       "status": "filled",
       "corroborated": true
@@ -103,6 +105,7 @@
     }
   ],
   "sources": [
+    "https://www.phileweb.com/news/audio/202609/03/28069.html",
     "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/",
     "https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier",
     "https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631",
@@ -111,5 +114,5 @@
     "https://www.ecoustics.com/products/mark-levinson-600/",
     "https://www.whathifi.com/hi-fi/stereo-amplifiers/mark-levinsons-new-600-series-redefines-whats-possible-from-preamplifiers-and-amplifiers"
   ],
-  "notes": "Fully discrete, fully differential Class A/AB monoblock (600 Series flagship, selectable high-bias mode), 83.5 kg. Ports: inputs.0 XLR, inputs.1 RCA (one each per maker spec copies at petertyson/usatubeaudio/ecoustics); outputs.0 speaker terminals (two pairs Hurricane posts, one port). Rated (audiomatome JP launch report): 500 W 8 Ω, gain 26 dB, Zin 900 kΩ bal / 450 kΩ unbal, S/N >94 dB, FR 10 Hz–50 kHz ±0.2 dB. Dealer (safeandsoundhq): 1,000 W 4 Ω, DF >800, S/N >94. Aggregator hifiverse: 500 W <0.3% THD 20 Hz–20 kHz, doubling into 4 Ω, 'stable into 2 ohms' (not used for ratedMinImpedanceOhm – aggregator only). No bench measurement, no official spec page reachable. ratedMinImpedanceOhm left null. FOR THE CHECKER: (1) 4 Ω power and DF come only from a dealer page with obvious copy errors – confirm against an official ML spec sheet; (2) 2 Ω stability likely (stated for No 632 and by hifiverse) but no primary source found; (3) ecoustics notes ML published no power specs at launch."
+  "notes": "Fully discrete, fully differential Class A/AB monoblock (600 Series flagship, selectable high-bias mode), 83.5 kg. Ports: inputs.0 XLR, inputs.1 RCA (one each per maker spec copies at petertyson/usatubeaudio/ecoustics); outputs.0 speaker terminals (two pairs Hurricane posts, one port). Rated (audiomatome JP launch report): 500 W 8 Ω, gain 26 dB, Zin 900 kΩ bal / 450 kΩ unbal, S/N >94 dB, FR 10 Hz–50 kHz ±0.2 dB. Dealer (safeandsoundhq): 1,000 W 4 Ω, DF >800, S/N >94. Aggregator hifiverse: 500 W <0.3% THD 20 Hz–20 kHz, doubling into 4 Ω, 'stable into 2 ohms' (not used for ratedMinImpedanceOhm – aggregator only). No bench measurement, no official spec page reachable. ratedMinImpedanceOhm left null. FOR THE CHECKER: (1) 4 Ω power and DF come only from a dealer page with obvious copy errors – confirm against an official ML spec sheet; (2) 2 Ω stability likely (stated for No 632 and by hifiverse) but no primary source found; (3) ecoustics notes ML published no power specs at launch. CHECK 2026-12-22: Harman JP press release (phileweb 2026-09-03) confirms 500 W/8 Ω, gain 26 dB, Zin 900k/450k, S/N ≥94 dB. 4-ohm 1000 W and DF >800 still only from safeandsoundhq table (labelled 'Model No. 632', identical DF/S/N to its No 632 page) + hifiverse 'doubling'; theaudiosolutions.com lists 400 W/800 W (No 536 figures, ignored). Official prelim spec sheet linked on ambertech.com.au (No631_prelimProdSpecSheet_v11_20260205) could not be fetched – needs_review until read."
 }

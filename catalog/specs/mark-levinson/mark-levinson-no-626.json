@@ -210,7 +210,7 @@
     ],
     "dac": {
       "dynamicRangeDb": 120,
-      "thdPlusNPct": 0.0001,
+      "thdPlusNPct": null,
       "chipset": "ESS ES9039PRO"
     }
   },
@@ -447,9 +447,9 @@
       "status": "verify"
     },
     "dac.thdPlusNPct": {
-      "source": "https://www.marklevinson.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw16ca3c1a/pdfs/LS_ML_No626_ProdSpecSheet_v2_20260519.pdf DAC 'THD <0.0001% at 1 kHz … full scale' (THD, rated ceiling)",
+      "source": "https://dextra.com.mx/img/files/PRODUCTOS/MARK-LEVINSON-HI-END-Audio/19-NO626/Manual-de-usuario-NO626---Ingles.pdf DAC spec is THD only ('<0.0001% @ 1KHZ, FULL SCALE'), no THD+N; with S/N >117 dB unweighted the noise alone exceeds 0.0001%, so it cannot stand as THD+N – left null (check 2026-12-22)",
       "confidence": "rated",
-      "status": "filled"
+      "status": "verify"
     },
     "dac.chipset": {
       "source": "https://www.marklevinson.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw16ca3c1a/pdfs/LS_ML_No626_ProdSpecSheet_v2_20260519.pdf/https://dextra.com.mx/img/files/PRODUCTOS/MARK-LEVINSON-HI-END-Audio/19-NO626/Hoja-de-especificaciones-NO626---Ingles.pdf 'ES9039PRO … 8-channel Hyperstream IV DAC from ESS Technology' (Precision Link III); https://www.auditorium.de/en/hi-fi/components/amplifiers/preamplifiers/multichannel/mark-levinson-no.-626-dual-monaural-pre-amplifier 'ESS ES9039PRO'",
@@ -508,13 +508,19 @@
       "portType": "inputs",
       "index": 12,
       "field": "maxBitDepth"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "thdPlusNPct"
     }
   ],
   "sources": [
     "https://www.marklevinson.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw16ca3c1a/pdfs/LS_ML_No626_ProdSpecSheet_v2_20260519.pdf",
     "https://dextra.com.mx/img/files/PRODUCTOS/MARK-LEVINSON-HI-END-Audio/19-NO626/Hoja-de-especificaciones-NO626---Ingles.pdf",
     "https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier",
-    "https://www.auditorium.de/en/hi-fi/components/amplifiers/preamplifiers/multichannel/mark-levinson-no.-626-dual-monaural-pre-amplifier"
+    "https://www.auditorium.de/en/hi-fi/components/amplifiers/preamplifiers/multichannel/mark-levinson-no.-626-dual-monaural-pre-amplifier",
+    "https://dextra.com.mx/img/files/PRODUCTOS/MARK-LEVINSON-HI-END-Audio/19-NO626/Manual-de-usuario-NO626---Ingles.pdf"
   ],
-  "notes": "600 Series dual-mono preamp/DAC (2025), Precision Link III ES9039PRO. Ports: inputs.0–2 RCA line, inputs.3–4 XLR line, inputs.5/6 = the single RCA phono pair (with ground post) modelled twice, MM and MC setting; inputs.7 USB-C async, inputs.8–9 coax, inputs.10–11 optical, inputs.12 AES/EBU; outputs.0 RCA, outputs.1 XLR, outputs.2 front 6.3 mm TS headphone jack. Rated (official spec sheet LS_ML_No626_ProdSpecSheet_v2): Zin >45 kΩ; max in >10/15 V RCA/XLR normal gain (7/7.5 V high gain); gain variable mode 7.5/13.5 dB SE/bal, fixed mode −3/+3 dB; Zout <80/<160 Ω; max out >11/>22 V; THD+N <0.003% 1 kHz at 2/4 V; S/N >97 dB wideband, >100 dB A; MM 47 kΩ, 50/100/150/200/680 pF, 40 dB, max in >95 mV/1 kHz; MC 20–1000 Ω/47 kΩ, 50 pF, 50/60/70 dB; headphone <3 Ω low / 75 Ω high, >3 V/30 Ω (0.3 W), >7 V/300 Ω high; DAC 3.7 V at 0 dBFS, THD <0.0001% 1 kHz / <0.0003% 20 kHz, S/N >117 dB unweighted / >120 dB A; PCM 32–384 kHz up to 32-bit; DSD native/DoP 2.8/5.6/11.2 MHz (native DSD only with Linux/Android sources). No bench measurement found (SoundStage! Australia review quotes maker specs only). BLOCKED: auditorium.de German owner's manual PDF (WebFetch provenance refusal). FOR THE CHECKER: (1) line sensitivities derived from max output ÷ max gain; (2) S/PDIF/AES per-input rates not published – null; (3) MC stored 1000 Ω / 70 dB (selectable); (4) headphone maxVrms 3 V is the low-setting 30 Ω figure (lower bound)."
+  "notes": "600 Series dual-mono preamp/DAC (2025), Precision Link III ES9039PRO. Ports: inputs.0–2 RCA line, inputs.3–4 XLR line, inputs.5/6 = the single RCA phono pair (with ground post) modelled twice, MM and MC setting; inputs.7 USB-C async, inputs.8–9 coax, inputs.10–11 optical, inputs.12 AES/EBU; outputs.0 RCA, outputs.1 XLR, outputs.2 front 6.3 mm TS headphone jack. Rated (official spec sheet LS_ML_No626_ProdSpecSheet_v2): Zin >45 kΩ; max in >10/15 V RCA/XLR normal gain (7/7.5 V high gain); gain variable mode 7.5/13.5 dB SE/bal, fixed mode −3/+3 dB; Zout <80/<160 Ω; max out >11/>22 V; THD+N <0.003% 1 kHz at 2/4 V; S/N >97 dB wideband, >100 dB A; MM 47 kΩ, 50/100/150/200/680 pF, 40 dB, max in >95 mV/1 kHz; MC 20–1000 Ω/47 kΩ, 50 pF, 50/60/70 dB; headphone <3 Ω low / 75 Ω high, >3 V/30 Ω (0.3 W), >7 V/300 Ω high; DAC 3.7 V at 0 dBFS, THD <0.0001% 1 kHz / <0.0003% 20 kHz, S/N >117 dB unweighted / >120 dB A; PCM 32–384 kHz up to 32-bit; DSD native/DoP 2.8/5.6/11.2 MHz (native DSD only with Linux/Android sources). No bench measurement found (SoundStage! Australia review quotes maker specs only). BLOCKED: auditorium.de German owner's manual PDF (WebFetch provenance refusal). FOR THE CHECKER: (1) line sensitivities derived from max output ÷ max gain; (2) S/PDIF/AES per-input rates not published – null; (3) MC stored 1000 Ω / 70 dB (selectable); (4) headphone maxVrms 3 V is the low-setting 30 Ω figure (lower bound). Check 2026-12-22: all line/phono/headphone/DAC figures re-confirmed against the No 626 owner's manual (dextra.com.mx copy) and spec sheet; marklevinson.com spec-sheet PDF not re-openable (fetch blocked). FIX: dac.thdPlusNPct 0.0001 → null (rated THD only, not THD+N). Open: manual Key Features claim '32-bit/384kHz PCM (all digital inputs)' – S/PDIF/AES rates left null (no per-input spec; Toslink 384k doubtful); Key Features say 'quad-speed DSD512' vs spec 11.2 MHz – 11.2 kept; manual MC gain lists 60/70 dB, MM load menu 50–400 pF vs spec 680 pF."
 }

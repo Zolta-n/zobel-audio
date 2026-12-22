@@ -116,8 +116,8 @@
         "balanced": false,
         "specs": {
           "kind": "line_out",
-          "outputImpedanceOhm": 55,
-          "maxOutputVrms": 4.5
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
         }
       },
       {
@@ -207,16 +207,6 @@
       "status": "filled",
       "corroborated": true
     },
-    "outputs.1.outputImpedanceOhm": {
-      "source": "RCA variable line out (https://support.harmanaudio.com/mark-levinson/ml-integrated-amplifiers/MARK+LEVINSON+NO+5802.html: '1 pair single-ended line-level outputs (RCA)'): rated 55 Ω in the joint owner's manual (https://manualmachine.com/harman/mlno580x/11349635-user-manual) / spec sheet (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf) – sheet's analogue section is labelled for the 5805, so applicability to the 5802 is assumed",
-      "confidence": "rated",
-      "status": "verify"
-    },
-    "outputs.1.maxOutputVrms": {
-      "source": "RCA line out: rated output overload '>4.5V RMS' (https://manualmachine.com/harman/mlno580x/11349635-user-manual; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf) – lower bound; same applicability caveat as Zout",
-      "confidence": "rated",
-      "status": "verify"
-    },
     "outputs.2.outputImpedanceOhm": {
       "source": "Headphone (front 6.35 mm jack, Class A stage – https://support.harmanaudio.com/mark-levinson/ml-integrated-amplifiers/MARK+LEVINSON+NO+5802.html; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf): rated 'Output Impedance: <2.5Ω, 20Hz to 20kHz' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf headphone section applies to both models; https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
       "confidence": "rated",
@@ -304,6 +294,16 @@
       "portType": "outputs",
       "index": 0,
       "field": "inputSensitivityVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "maxOutputVrms"
     }
   ],
   "sources": [
@@ -313,5 +313,5 @@
     "https://manualmachine.com/harman/mlno580x/11349635-user-manual",
     "https://www.stereonet.com/au/reviews/mark-levinson-ml5802-integrated-amplifier-review"
   ],
-  "notes": "Digital-only Class-AB integrated: NO analogue line or phono inputs (brochure/spec sheet list none for the No5802). DAC ESS Sabre 32-bit, MQA; Bluetooth aptX HD receiver (not modelled as a port). Ports: inputs.0 USB-B async, inputs.1–2 coax, inputs.3 AES/EBU (XLR), inputs.4–5 Toslink; outputs.0 speakers (2 pairs of posts), outputs.1 RCA variable line out, outputs.2 6.35 mm headphone. Rated (Harman spec sheet + brochure + product page + owner's manual): 125 W/8 Ω, 'nearly 250 W/4 Ω', stable to 2 Ω, DF 72 @20 kHz / 82 @10 kHz, Zout 0.11/0.098 Ω, digital S/N 100 dB A (24/192), THD 0.0025%, headphone <2.5 Ω, >3.3 V into 30 Ω; quiescent 95 W; 27.6 kg. speaker_out gainDb and inputSensitivityVrms NULL: the rated 34.5 dB 'system gain' / 53 mV sensitivity are line-input figures of the analogue section (5805); the 5802 has no analogue input, so no gain figure exists for this exact model. Per-input S/PDIF/AES sample rates and bit depth NOT published (maker: one list 'up to 384 kHz/32 bit'; StereoNET: '192kHz/32-bit PCM and DSD 5.6' for all ports collectively – conflicts with maker 11.2 MHz) → NULL. No bench measurement found (StereoNET and hifireport are listening reviews). Maker page https://us.marklevinson.com/products/integrated-amplifiers/MARK+LEVINSON+NO+5802.html blocked (provenance); Harman support page used. FOR THE CHECKER: (1) Harman 'General Specifications' list only 2 optical + 1 USB but features text, brochure and manual give 2 coax + AES + 2 opt + USB – 6 modelled; (2) line-out 55 Ω/>4.5 V assumed to apply to the 5802 (joint manual); (3) 4 Ω 'nearly 250 W' stored as 250 (verify)."
+  "notes": "Digital-only Class-AB integrated: NO analogue line or phono inputs (brochure/spec sheet list none for the No5802). DAC ESS Sabre 32-bit, MQA; Bluetooth aptX HD receiver (not modelled as a port). Ports: inputs.0 USB-B async, inputs.1–2 coax, inputs.3 AES/EBU (XLR), inputs.4–5 Toslink; outputs.0 speakers (2 pairs of posts), outputs.1 RCA variable line out, outputs.2 6.35 mm headphone. Rated (Harman spec sheet + brochure + product page + owner's manual): 125 W/8 Ω, 'nearly 250 W/4 Ω', stable to 2 Ω, DF 72 @20 kHz / 82 @10 kHz, Zout 0.11/0.098 Ω, digital S/N 100 dB A (24/192), THD 0.0025%, headphone <2.5 Ω, >3.3 V into 30 Ω; quiescent 95 W; 27.6 kg. speaker_out gainDb and inputSensitivityVrms NULL: the rated 34.5 dB 'system gain' / 53 mV sensitivity are line-input figures of the analogue section (5805); the 5802 has no analogue input, so no gain figure exists for this exact model. Per-input S/PDIF/AES sample rates and bit depth NOT published (maker: one list 'up to 384 kHz/32 bit'; StereoNET: '192kHz/32-bit PCM and DSD 5.6' for all ports collectively – conflicts with maker 11.2 MHz) → NULL. No bench measurement found (StereoNET and hifireport are listening reviews). Maker page https://us.marklevinson.com/products/integrated-amplifiers/MARK+LEVINSON+NO+5802.html blocked (provenance); Harman support page used. FOR THE CHECKER: (1) Harman 'General Specifications' list only 2 optical + 1 USB but features text, brochure and manual give 2 coax + AES + 2 opt + USB – 6 modelled; (2) line-out 55 Ω/>4.5 V assumed to apply to the 5802 (joint manual); (3) 4 Ω 'nearly 250 W' stored as 250 (verify). CHECK 2026-12-22 (FIX): RCA line out outputImpedanceOhm 55 → null and maxOutputVrms 4.5 → null – the owner's manual (https://manualmachine.com/harman/mlno580x/11349635-user-manual) lists 'Output Impedance: 55Ω' and 'Output Overload: >4.5V RMS' under 'ANALOG LINE STAGE (№5805 ONLY)', and the Harman spec sheet/brochure mark the analogue section 5805-only; no 5802 figure published (the port itself exists per the Harman 5802 support page). Confirmed: 125 W/8 Ω, 'nearly 250W/channel at 4 ohms' (Harman 5802 page + brochure; 250 stored as maker's round figure, true value slightly lower – status verify), stable to 2 Ω, Zout 0.098 Ω @10 kHz (0.11 @20 kHz), headphone <2.5 Ω / >3.3 V into 30 Ω (manual section not model-labelled), digital S/N 100 dB A, THD 0.0025%, inputs 2 coax + AES + 2 opt + USB (spec sheet connector list), USB PCM 384/32, DSD 11.2 MHz."
 }
