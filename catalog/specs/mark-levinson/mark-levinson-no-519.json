@@ -1,0 +1,408 @@
+{
+  "id": "mark-levinson-no-519",
+  "name": "No. 519",
+  "category": "source",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 5.6,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": null
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 73,
+          "maxOutputVrms": 13.7
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 3,
+          "maxVrms": 9,
+          "maxCurrentMa": 100,
+          "powerMw": [
+            {
+              "ohm": 30,
+              "mw": 300
+            }
+          ]
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 118.4,
+      "thdPlusNPct": 0.0005,
+      "chipset": "ESS Sabre 32-bit (Precision Link DAC; exact model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "USB-B async: https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html 'receives audio data over USB in PCM format at up to 32-bit, 192 kHz' and native DSD up to 5.6 MHz; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf 'PCM … 192kHz/up to 32-bit; DSD: Native, single- and double-speed'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "USB-B: https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html 'PCM format at up to 32-bit, 192 kHz'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf same aggregate list",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "USB-B: https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html 'PCM format at up to 32-bit, 192 kHz'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf same aggregate list",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.dsdMaxRateMhz": {
+      "source": "USB-B: https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html native DSD up to 5.6 MHz; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf 'Native or DoP, single- and double-speed (2.8 and 5.6MHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.usbMode": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf '1 asynchronous USB input (USB-B)'; https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html CMedia chip for asynchronous USB",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "AES/EBU XLR: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf give one aggregate PCM list for all digital inputs '32 … 192kHz; up to 32 bits' – not confirmed per interface; bit depth left null; DSD (DoP) over S/PDIF not confirmed per interface → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.formats": {
+      "source": "AES/EBU XLR: PCM per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf aggregate list; DSD only confirmed for USB (https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.maxSampleRateKhz": {
+      "source": "Coax S/PDIF RCA 1: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf give one aggregate PCM list for all digital inputs '32 … 192kHz; up to 32 bits' – not confirmed per interface; bit depth left null; DSD (DoP) over S/PDIF not confirmed per interface → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.2.formats": {
+      "source": "Coax S/PDIF RCA 1: PCM per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf aggregate list; DSD only confirmed for USB (https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.maxSampleRateKhz": {
+      "source": "Coax S/PDIF RCA 2: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf give one aggregate PCM list for all digital inputs '32 … 192kHz; up to 32 bits' – not confirmed per interface; bit depth left null; DSD (DoP) over S/PDIF not confirmed per interface → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.3.formats": {
+      "source": "Coax S/PDIF RCA 2: PCM per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf aggregate list; DSD only confirmed for USB (https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.maxSampleRateKhz": {
+      "source": "Optical Toslink 1: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf give one aggregate PCM list for all digital inputs '32 … 192kHz; up to 32 bits' – not confirmed per interface; bit depth left null; DSD (DoP) over S/PDIF not confirmed per interface → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.formats": {
+      "source": "Optical Toslink 1: PCM per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf aggregate list; DSD only confirmed for USB (https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "Optical Toslink 2: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf and https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf give one aggregate PCM list for all digital inputs '32 … 192kHz; up to 32 bits' – not confirmed per interface; bit depth left null; DSD (DoP) over S/PDIF not confirmed per interface → pcm only",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.5.formats": {
+      "source": "Optical Toslink 2: PCM per https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf aggregate list; DSD only confirmed for USB (https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.4.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.5.galvanicIsolation": {
+      "source": "optical (Toslink) output is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "AES/EBU XLR out: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf '1 balanced AES/EBU output (XLR); 1 coaxial S/PDIF output (RCA); 1 optical output (Toslink)' – no rates or DSD support published; PCM assumed as S/PDIF-family format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.4.formats": {
+      "source": "Coax RCA out: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf '1 balanced AES/EBU output (XLR); 1 coaxial S/PDIF output (RCA); 1 optical output (Toslink)' – no rates or DSD support published; PCM assumed as S/PDIF-family format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.5.formats": {
+      "source": "Optical out: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf '1 balanced AES/EBU output (XLR); 1 coaxial S/PDIF output (RCA); 1 optical output (Toslink)' – no rates or DSD support published; PCM assumed as S/PDIF-family format",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "XLR: Hi-Fi News lab report (P. Miller) reprinted in dealer booklet https://www.analogueseduction.net/user/Mark LevinsonReviews Booklet.pdf: 'At full volume (80 on the TFT display), the No519 offers a full 13.7V output via its 73ohm balanced XLR outputs' – variable-output mode at max volume. Maker rates 'DAC output voltage @ full scale (0dBFS): 3.7VRMS' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf, https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html) without saying which output (fixed level?) – not stored",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "XLR: HFN lab box via https://www.analogueseduction.net/user/Mark LevinsonReviews Booklet.pdf 'Maximum output level/Impedance 13.7Vrms / 73ohm (Balanced)'",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "6.3 mm TS headphone jack: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf 'HEADPHONE OUTPUT IMPEDANCE: selectable; < 3Ω or 75Ω' – low setting, upper bound 3 Ω stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "Headphone: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf 'HEADPHONE MAXIMUM OUTPUT, LOW IMPEDANCE SETTING … 30Ω (0.3W) … < 0.1% THD: >3VRMS'; '300Ω … >9VRMS' – lower bound 9 V (300 Ω) stored, as on No. 526/523 records",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: >3 VRMS into 30 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf) → 3/30 = 100 mA (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.powerMw": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf '30Ω (0.3W)' at >3 VRMS",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "HFN lab via https://www.analogueseduction.net/user/Mark LevinsonReviews Booklet.pdf 'A-wtd S/N Ratio (CD / S/PDIF / USB) 118.2dB / 118.4dB / 118.4dB' – S/PDIF/USB value stored as A-wtd dynamic range (catalog convention, cf. No. 526); rated DAC SNR '>120dB (A-weighted)' ref 3.7 VRMS (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf, https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html)",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "HFN lab via https://www.analogueseduction.net/user/Mark LevinsonReviews Booklet.pdf 'Distortion (1kHz, 0dBFs/–30dBFs) 0.0005% / 0.00017%' – 0 dBFS value stored (HFN figure is THD; noise contribution small); rated 'DAC THD … < 0.0001% @ 1kHz' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf) is THD only",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "dac.chipset": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf 'Precision Link DAC featuring the renowned ESS Sabre 32-bit processor'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf 'ESS Sabre Reference chip' – exact model not published",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 1,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "maxOutputVrms"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 4,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 5,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4baf8438/pdfs/OM-191012 - No519 V4.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdc19a65f/pdfs/MarkLevinson_No519_Brochure.pdf",
+    "https://support.harmanaudio.com/se/sv/mark-levinson/ml-streamingcd-players/NO519-.html",
+    "https://www.analogueseduction.net/user/Mark LevinsonReviews Booklet.pdf"
+  ],
+  "notes": "Streaming CD player with DAC and variable (preamp-capable) outputs; Roon Ready, Ethernet/Wi-Fi/Bluetooth aptX (not modelled as ports). Digital inputs per owner's manual: 1 AES/EBU, 2 coax, 2 optical, 1 async USB-B; outputs: RCA + XLR line, 6.3 mm TS headphone (Class A, drives up to 32 Ω per maker; selectable <3/75 Ω), AES/coax/optical digital out. Maker publishes one aggregate PCM 192 kHz/32-bit + DSD 2.8/5.6 (native/DoP) list; only USB confirmed per interface. Rated 'DAC output voltage @ 0 dBFS 3.7 VRMS' not attributed to RCA or XLR, so RCA max out left null; XLR 13.7 V/73 Ω is HFN measured at full volume (variable mode). Headphone figures are maker lower/upper bounds. HFN lab data read from a dealer reprint (analogueseduction.net booklet), not hifinews.com. No Stereophile/ASR measurements found."
+}
