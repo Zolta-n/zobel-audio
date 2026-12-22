@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-23 00:38 (Asia/Shanghai; 16:38 UTC per container clock) – batch 117, scheduled
+- **Queue still empty – stopped.** No to_verify brands; no todo rows with lineup verified/added; no collected rows to check. State unchanged since batch 116: 189 todo (all lineup_status=discontinued), 231 needs_review, 6 skipped, 1492 checked.
+- Lineup: skipped. Collected: 0. Checked: 0.
+- Owner decisions still open: as batch 116 (incl. what to do with the 189 discontinued todo rows and 231 needs_review rows). Recommend pausing the scheduled task until the queue gets new work.
+- Validator: 0 errors, 484 warnings (1660 files; unchanged).
+
 ## 2026-12-23 04:38 (Asia/Shanghai; 20:38 UTC) – batch 116, scheduled
 - **Queue empty – no further actionable work.** No to_verify brands; no todo rows with lineup verified/added; no collected rows left. Remaining: 189 todo rows that are all lineup_status=discontinued (not collected per runbook), 231 needs_review, 6 skipped, 1490 checked.
 - Lineup: skipped (nothing to verify). Collected: 0.
