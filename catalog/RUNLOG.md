@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 2026-12-23 04:38 (Asia/Shanghai; 20:38 UTC) – batch 116, scheduled
+- **Queue empty – no further actionable work.** No to_verify brands; no todo rows with lineup verified/added; no collected rows left. Remaining: 189 todo rows that are all lineup_status=discontinued (not collected per runbook), 231 needs_review, 6 skipped, 1490 checked.
+- Lineup: skipped (nothing to verify). Collected: 0.
+- Checked: 2 (all of batch 115): mark-levinson-no-519 and mark-levinson-no-5105-mc both checked, no value changes. No519 brochure + HFN lab box (dealer reprint) re-confirmed. No5105 MC: RCA output (+ground) now confirmed by owner's manual, Stereophile cartridge specs re-confirmed.
+- Owner decisions still open: as batch 115 (HS-LINK connector, amp Zout measured incl. cable vs DF-derived, music-signal-only ratings / JP vs EN catalogs, validator 30 V max-output limit, what to do with the 189 discontinued todo rows, 231 needs_review rows). Scheduled task can be paused until the queue gets new work.
+- Validator: 0 errors, 484 warnings (1660 files; no new warnings).
+
 ## 2026-12-22 16:38 (Asia/Shanghai; 08:38 UTC) – batch 115, scheduled
 - Lineup: no to_verify brands left – Phase 1 skipped.
 - Collected: 2 (mark-levinson-no-519, no-5105-mc); needs_review: 0. Measured: HFN No519 lab box (dealer reprint, analogueseduction.net): XLR 13.7 V/73 Ω at full volume, A-wtd S/N 118.4 dB, 0.0005 % @1 kHz 0 dBFS. **Todo queue now empty of actionable rows** (189 todo rows left are all lineup_status=discontinued). Only these 2 records remain to be checked next run.
