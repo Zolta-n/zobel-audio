@@ -1,0 +1,115 @@
+{
+  "id": "mark-levinson-no-631",
+  "name": "No. 631",
+  "category": "power_amp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 900000,
+          "inputSensitivityVrms": 3.17
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 450000,
+          "inputSensitivityVrms": 3.17
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 500
+            },
+            {
+              "ohm": 4,
+              "watts": 1000
+            }
+          ],
+          "ratedMinImpedanceOhm": null,
+          "outputImpedanceOhm": 0.01,
+          "gainDb": 26,
+          "inputSensitivityVrms": 3.17
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ No 631 input impedance 900 kΩ balanced (same as No 632); aggregator https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 900 kΩ balanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(500·8)=63.25 V / 10^(26/20) = 3.17 V for rated 500 W/8 Ω; gain 26 dB per https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/. (Aggregator https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 lists '142 mV for 2.83 V output' = 26 dB, consistent)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 450 kΩ unbalanced; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 450 kΩ unbalanced",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived, same as XLR (single gain figure published): 63.25 V / 10^(26/20) = 3.17 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "8 Ω: https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 'rated at 500W into 8 ohms'; https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 8 Ohm: 500'. 4 Ω: https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier 'Power Output 4 Ohm: 1,000' (dealer page, spec table mislabelled 'Model No. 632'); https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 'doubling into 4 ohms' – 4 Ω figure only from dealer/aggregator",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "derived: damping factor '> 800' (https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier, dealer spec table) → 8/800 = 0.01 Ω (upper bound). Dealer table has errors (labelled 'Model No. 632', THD '> 0.3%') – verify",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ gain 26 dB; https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631 voltage gain 26 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(500·8)=63.25 V / 10^(26/20) = 3.17 V",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "ratedMinImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/",
+    "https://safeandsoundhq.com/products/mark-levinson-no-631-fully-discrete-monaural-power-amplifier",
+    "https://www.hifiverse.io/components/amplifiers/power-amps-mono/no-631",
+    "https://petertyson.co.uk/mark-levison-631-pair",
+    "https://www.usatubeaudio.com/product/amplification/power-amps/mark-levinson-no631-mono-amplifier",
+    "https://www.ecoustics.com/products/mark-levinson-600/",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/mark-levinsons-new-600-series-redefines-whats-possible-from-preamplifiers-and-amplifiers"
+  ],
+  "notes": "Fully discrete, fully differential Class A/AB monoblock (600 Series flagship, selectable high-bias mode), 83.5 kg. Ports: inputs.0 XLR, inputs.1 RCA (one each per maker spec copies at petertyson/usatubeaudio/ecoustics); outputs.0 speaker terminals (two pairs Hurricane posts, one port). Rated (audiomatome JP launch report): 500 W 8 Ω, gain 26 dB, Zin 900 kΩ bal / 450 kΩ unbal, S/N >94 dB, FR 10 Hz–50 kHz ±0.2 dB. Dealer (safeandsoundhq): 1,000 W 4 Ω, DF >800, S/N >94. Aggregator hifiverse: 500 W <0.3% THD 20 Hz–20 kHz, doubling into 4 Ω, 'stable into 2 ohms' (not used for ratedMinImpedanceOhm – aggregator only). No bench measurement, no official spec page reachable. ratedMinImpedanceOhm left null. FOR THE CHECKER: (1) 4 Ω power and DF come only from a dealer page with obvious copy errors – confirm against an official ML spec sheet; (2) 2 Ω stability likely (stated for No 632 and by hifiverse) but no primary source found; (3) ecoustics notes ML published no power specs at launch."
+}

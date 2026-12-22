@@ -1,0 +1,119 @@
+{
+  "id": "mark-levinson-no-632",
+  "name": "No. 632",
+  "category": "power_amp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 900000,
+          "inputSensitivityVrms": 2.24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 450000,
+          "inputSensitivityVrms": 2.24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 250
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": null,
+          "gainDb": 26,
+          "inputSensitivityVrms": 2.24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced: https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier '900 Kohms balanced'; https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 900 kΩ balanced",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: √(250·8)=44.72 V / 10^(26/20) = 2.24 V for rated 250 W/8 Ω; gain 26 dB per https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier and https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA unbalanced: https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier '450 Kohms unbalanced'; https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ 450 kΩ unbalanced",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived, same as XLR (single gain figure published): 44.72 V / 10^(26/20) = 2.24 V",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://www.alpha-audio.net/hi-fi/2026/06/mark-levinson-no-600-series/ '250 watts per channel into 8 ohms', 'Less than 0.3% THD from 20 Hz to 20 kHz', '500 watts per channel into 4 ohms'; https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier 250 W/8 Ω, 500 W/4 Ω; https://www.senso-systems.co.uk/product/mark-levinson-%E2%84%96-632-dual-monaural-power-amplifier/; https://www.stereoindex.com/hifi/mark-levinson-no-626-and-no-632-deliver-reference-level-performance-for-serious-audiophiles; https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ '250W x 2 into 8 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://www.alpha-audio.net/hi-fi/2026/06/mark-levinson-no-600-series/ 'Full stability into 2-ohm loads'; https://www.senso-systems.co.uk/product/mark-levinson-%E2%84%96-632-dual-monaural-power-amplifier/ 'Stable operation with 2-ohm loudspeaker loads'; https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier 'said to be stable into 2 ohm loads'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier gain 26 dB (not labelled 'voltage gain'); https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/ gain 26 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(250·8)=44.72 V / 10^(26/20) = 2.24 V",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    }
+  ],
+  "sources": [
+    "https://www.soundstageaustralia.com/index.php/reviews/1053-mark-levinson-626-preamplifier-and-632-power-amplifier",
+    "https://audiomatome.com/en/news/2026-09-04-mark-levinson-no-600-jp/",
+    "https://www.alpha-audio.net/hi-fi/2026/06/mark-levinson-no-600-series/",
+    "https://www.senso-systems.co.uk/product/mark-levinson-%E2%84%96-632-dual-monaural-power-amplifier/",
+    "https://www.stereoindex.com/hifi/mark-levinson-no-626-and-no-632-deliver-reference-level-performance-for-serious-audiophiles",
+    "https://dextra.com.mx/img/files/PRODUCTOS/MARK-LEVINSON-HI-END-Audio/19-NO632/Hoja-de-especificaciones-NO632---Ingles.pdf",
+    "https://www.ecoustics.com/products/mark-levinson-600/",
+    "https://www.whathifi.com/hi-fi/stereo-amplifiers/mark-levinsons-new-600-series-redefines-whats-possible-from-preamplifiers-and-amplifiers"
+  ],
+  "notes": "Dual-monaural stereo Class A/AB power amp (600 Series, 2025; ~5–10 W/ch Class A per maker via SoundStage! Australia), bridgeable to mono per Gear Patrol. Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended – maker spec sheet (dextra.com.mx) lists 'Two, balanced XLR inputs; Two, single-ended RCA inputs' = one of each per channel; outputs.0 speaker terminals (two pairs Hurricane posts per channel, one port). Rated (press/dealer copies of maker specs): 250 W/ch 8 Ω 20 Hz–20 kHz <0.3% THD, 500 W/ch 4 Ω, stable into 2 Ω, gain 26 dB, Zin 900 kΩ bal / 450 kΩ unbal, S/N ≥94 dB ref 2.83 V, FR 10 Hz–50 kHz ±0.2 dB, 1,900 VA toroid, 80,000 µF/ch, 47.2 kg. No bench measurement found (SoundStage! Australia is a listening review). Output impedance / damping factor not published (null). Official marklevinson.com product page not reachable; maker spec sheet PDF (dextra) has no electrical figures. FOR THE CHECKER: (1) all electrical values come from review/press/dealer copies, not an official spec page – confirm against an official ML spec sheet if one appears; (2) 26 dB gain is assumed to be voltage gain; (3) RCA sensitivity assumes same gain."
+}

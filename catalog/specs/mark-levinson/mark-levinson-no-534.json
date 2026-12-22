@@ -1,0 +1,112 @@
+{
+  "id": "mark-levinson-no-534",
+  "name": "No. 534",
+  "category": "power_amp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 60000,
+          "inputSensitivityVrms": 2.24
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30000,
+          "inputSensitivityVrms": 2.24
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 250
+            },
+            {
+              "ohm": 4,
+              "watts": 500
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.054,
+          "gainDb": 26,
+          "inputSensitivityVrms": 2.24
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced: owner's manual https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf '60kΩ (balanced); 30kΩ (unbalanced)'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html '60 kΩ balanced'; Stereophile spec sidebar https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications '60k ohms balanced'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 250 W/8 Ω = √(250·8) = 44.72 V; rated gain 26 dB (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf, https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html) → 44.72/10^(26/20) = 44.72/19.95 = 2.24 V for full rated power. (Maker sensitivity '2.83VRMS output at 142mVRMS input' = 26.0 dB, consistent)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA unbalanced: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf '30kΩ (unbalanced)'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html '30 kΩ unbalanced'; https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications '30k ohms unbalanced'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived, same as XLR: 44.72 V / 10^(26/20) = 2.24 V. Maker states one gain figure (26 dB) for the amp, not per input – assumed equal for RCA (Stereophile measured equal bal/unbal gain on sister No.536)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf spec '250WRMS per channel at 8 ohms, 20Hz to 20kHz, at <0.3% THD' and features '500W per channel into 4 ohms'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html '250 wpc RMS @ 8Ω', 'doubles to 500 watts at 4 ohms'; https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications 250 W/ch 8 Ω",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html page description: 'remains stable into 2-ohm loads' (no 2 Ω wattage published)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications (maker spec sidebar): output impedance '0.054 ohm (20 Hz–1 kHz)'; 0.056 Ω at 10 Hz; sidebar shows 0.59 Ω at 20 kHz (probably typo for 0.059). No DF published; not in manual/support page",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf 'Voltage gain: 26dB'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html 26 dB. Stereophile spec sidebar https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications prints 25.5 dB",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(250·8)=44.72 V / 10^(26/20) = 2.24 V for rated 250 W/8 Ω",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO534-.html",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf",
+    "https://www.stereophile.com/content/mark-levinson-no534-power-amplifier-specifications"
+  ],
+  "notes": "Dual-monaural stereo Class AB power amp (500 Series). Ports: inputs.0 XLR balanced, inputs.1 RCA single-ended (one pair each, per channel); outputs.0 speaker terminals (two pairs Hurricane binding posts per channel, one port). Rated (manual + Harman support page): 250 W/ch 8 Ω 20 Hz–20 kHz <0.3% THD, 500 W/ch 4 Ω, stable into 2 Ω, gain 26 dB, 2.83 V out for 142 mV in, Zin 60 kΩ bal / 30 kΩ unbal, S/N >85 dB ref 2.83 V, FR 10 Hz–20 kHz ±0.2 dB, 1500 W consumption. Stereophile spec sidebar (from an earlier maker sheet) gives 25.5 dB gain, 150 mV sensitivity, 0.25% THD+N, ±0.05 dB, and output impedance 0.054 Ω. No bench measurement found: Stereophile's No.534 review has no measurements sidebar online (commenters note it missing); a Hi-Fi News No523/No534 review exists but the page could not be fetched (lab report unverified). FOR THE CHECKER: (1) HFN review https://hifinews.com/content/mark-levinson-no523no534-prepower-amplifier-page-2 failed to load – if it has a lab report, prefer its measured Zout/sensitivity/power; (2) output impedance only from Stereophile spec sidebar (maker figure); 20 kHz value printed as 0.59 Ω, likely 0.059; (3) RCA sensitivity assumes same gain as XLR."
+}

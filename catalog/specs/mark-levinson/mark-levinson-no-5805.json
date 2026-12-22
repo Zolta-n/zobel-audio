@@ -1,0 +1,391 @@
+{
+  "id": "mark-levinson-no-5805",
+  "name": "No. 5805",
+  "category": "integrated",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 16000,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 16000,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 49000,
+          "gainDb": 39
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 770,
+          "gainDb": 69
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.3,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 133.5
+            },
+            {
+              "ohm": 4,
+              "watts": 210
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.011,
+          "gainDb": 32.5,
+          "inputSensitivityVrms": 0.75
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 52,
+          "maxOutputVrms": 4.5,
+          "gainDb": 8
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.8,
+          "maxVrms": 3.3,
+          "maxCurrentMa": 110,
+          "gainDb": 8
+        }
+      }
+    ],
+    "dac": {
+      "dynamicRangeDb": 101.0,
+      "thdPlusNPct": 0.0025,
+      "chipset": "ESS Sabre 32-bit (model not stated)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR line input: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements balanced input impedance '20k ohms'; rated 20 kΩ XLR (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 125 W/8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications) = √(125×8) = 31.62 Vrms; measured gain 32.5 dB at max volume (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: 'voltage gain at 1kHz into 8 ohms ... 32.5dB' for balanced and unbalanced) → 31.62 / 10^(32.5/20) = 0.750 Vrms. Rated system gain 34.5 dB / '53 mV for 2.83 V' would give 0.594 V – not used (measured gain kept)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA line input 1: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements unbalanced input impedance '16k ohms' at low and mid frequencies, '13.5k ohms' at 20kHz. Rated 10 kΩ RCA (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: rated 125 W/8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications) = √(125×8) = 31.62 Vrms; measured gain 32.5 dB at max volume (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: 'voltage gain at 1kHz into 8 ohms ... 32.5dB' for balanced and unbalanced) → 31.62 / 10^(32.5/20) = 0.750 Vrms. Rated system gain 34.5 dB / '53 mV for 2.83 V' would give 0.594 V – not used (measured gain kept)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "RCA line input 2: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements unbalanced input impedance '16k ohms' at low and mid frequencies, '13.5k ohms' at 20kHz. Rated 10 kΩ RCA (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "derived: rated 125 W/8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications) = √(125×8) = 31.62 Vrms; measured gain 32.5 dB at max volume (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: 'voltage gain at 1kHz into 8 ohms ... 32.5dB' for balanced and unbalanced) → 31.62 / 10^(32.5/20) = 0.750 Vrms. Rated system gain 34.5 dB / '53 mV for 2.83 V' would give 0.594 V – not used (measured gain kept)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.3.cartridgeType": {
+      "source": "Dedicated MM phono input (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf '1 pair single-ended moving-magnet phono inputs (RCA)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "MM phono: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements MM input impedance '54k ohms' at 20Hz, '49k ohms' (1 kHz), '41k ohms' at 20kHz. Rated 47 kΩ (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.3.gainDb": {
+      "source": "MM phono: rated 'Gain 39dB at 1kHz' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications). Corroborated: Stereophile measured 48.1 dB at the preamp outputs (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements) which include the 8 dB line-to-pre-out gain at max volume → ≈40 dB for the phono stage; HFN 'turning out closer to +48dB ... in practice' (https://hifinews.com/node/130603)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.cartridgeType": {
+      "source": "Dedicated MC phono input (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf '1 pair single-ended moving-coil phono inputs (RCA)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "MC phono: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements 'set to 1000 ohms' the MC input measured '770 ohms' (37 Ω setting measured exactly 37 Ω). Rated selectable 37–1000 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "inputs.4.gainDb": {
+      "source": "MC phono: rated 'Gain 69dB at 1kHz' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications). Corroborated: Stereophile 77.8 dB at preamp outputs (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements) minus 8 dB line-to-pre-out gain ≈ 69.8 dB; HFN '+77.5dB in practice' (https://hifinews.com/node/130603)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.formats": {
+      "source": "USB input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf 'PCM: 32 ... 352.8, or 384kHz; up to 32 bits'; 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)' (DSD filters apply to USB only per manual https://manualmachine.com/harman/mlno580x/11349635-user-manual); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf same; 11.2 MHz stored as 11.3 (DSD256 convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxSampleRateKhz": {
+      "source": "USB input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf 'PCM: 32 ... 352.8, or 384kHz; up to 32 bits'; 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)' (DSD filters apply to USB only per manual https://manualmachine.com/harman/mlno580x/11349635-user-manual); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf same; 11.2 MHz stored as 11.3 (DSD256 convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.maxBitDepth": {
+      "source": "USB input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf 'PCM: 32 ... 352.8, or 384kHz; up to 32 bits'; 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)' (DSD filters apply to USB only per manual https://manualmachine.com/harman/mlno580x/11349635-user-manual); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf same; 11.2 MHz stored as 11.3 (DSD256 convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.dsdMaxRateMhz": {
+      "source": "USB input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf 'PCM: 32 ... 352.8, or 384kHz; up to 32 bits'; 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)' (DSD filters apply to USB only per manual https://manualmachine.com/harman/mlno580x/11349635-user-manual); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf same; 11.2 MHz stored as 11.3 (DSD256 convention)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.5.usbMode": {
+      "source": "USB input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf 'PCM: 32 ... 352.8, or 384kHz; up to 32 bits'; 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)' (DSD filters apply to USB only per manual https://manualmachine.com/harman/mlno580x/11349635-user-manual); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf same; 11.2 MHz stored as 11.3 (DSD256 convention) – 'asynchronous USB (USB-B)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.formats": {
+      "source": "Coaxial S/PDIF input (ML): PCM via S/PDIF/AES; maker lists DSD filters/DSD for USB only (https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.7.formats": {
+      "source": "Optical input 1 (ML): PCM via S/PDIF/AES; maker lists DSD filters/DSD for USB only (https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.formats": {
+      "source": "Optical input 2 (ML): PCM via S/PDIF/AES; maker lists DSD filters/DSD for USB only (https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: clipping (1% THD+N) both channels driven '133.5Wpc' into 8 ohms, '210Wpc' into 4 ohms (one channel into 2 ohms: 370 W – not stored). HFN lab (https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf): continuous <1% THD 148 W/8 Ω, 245 W/4 Ω. Rated 125 W/8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications), maker '250W/4ohm' (quoted in https://www.hifinews.com/node/130602)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Maker 'stable operation down to 2ohm' quoted for the No5805 in https://www.hifinews.com/node/130602; same wording in the 5000-series brochure https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "HFN lab report (https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf): output impedance 20Hz–20kHz amp '0.010–0.011Ω' (upper value stored). Stereophile measured 0.15–0.17 Ω INCLUDING speaker cables (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements); rated 0.098 Ω @10 kHz / 0.11 Ω @20 kHz, DF 82/72 (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf) → 8/82 = 0.098 Ω",
+      "confidence": "measured",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: 'voltage gain at 1kHz into 8 ohms' at max volume ('80') '32.5dB' for balanced and unbalanced line inputs. Rated system gain 34.5 dB (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: rated 125 W/8 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications) = √(125×8) = 31.62 Vrms; measured gain 32.5 dB at max volume (https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements: 'voltage gain at 1kHz into 8 ohms ... 32.5dB' for balanced and unbalanced) → 31.62 / 10^(32.5/20) = 0.750 Vrms. Rated system gain 34.5 dB / '53 mV for 2.83 V' would give 0.594 V – not used (measured gain kept)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "RCA variable pre-out: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements preamp output impedance '52 ohms'; HFN pre 50 Ω (https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf); rated 55 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "RCA pre-out: rated preamp output overload '>4.5V RMS' (https://manualmachine.com/harman/mlno580x/11349635-user-manual; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf '4.5 V RMS') – lower bound",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.gainDb": {
+      "source": "RCA pre-out: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements gain to preamp and headphone outputs '8dB' at max volume (line input). Rated line-stage gain 8.5 dB max (https://manualmachine.com/harman/mlno580x/11349635-user-manual)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "6.35 mm front headphone jack (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf): https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements headphone output impedance '2.8 ohms'; rated '<2.5Ω, 20Hz to 20kHz' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.2.maxVrms": {
+      "source": "Headphone: rated 'Output Overload: >3.3V RMS, 30Ω load' (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf; https://manualmachine.com/harman/mlno580x/11349635-user-manual) – lower bound, not a stated maximum",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "derived: rated overload 3.3 Vrms into 30 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf) → 3.3/30 = 0.110 A = 110 mA (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.2.gainDb": {
+      "source": "Headphone: https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements gain to 'preamp and headphone outputs' '8dB' at max volume",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.dynamicRangeDb": {
+      "source": "HFN lab report (https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf): A-wtd S/N digital '101.0dB'. Rated digital S/N 100 dB A-wtd @24/192 (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "dac.thdPlusNPct": {
+      "source": "Rated digital THD 0.0025% @24/192 (0.003% @16/44.1) (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf) – THD, not THD+N. HFN measured distortion 0.0003–0.0014% 20Hz–20kHz (https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 6,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-measurements",
+    "https://stereophile.com/content/mark-levinson-no5805-integrated-amplifier-specifications",
+    "https://plus.webdo.com.tw/userfiles/Carmen/files/Mark%20Levinson%20No5805%20_hifinews%E5%BE%97%E7%8D%8E.pdf",
+    "https://www.hifinews.com/node/130602",
+    "https://hifinews.com/node/130603",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw73e7eba9/pdfs/SC02497_Mark Levinson No5805 & No5802 Specifications_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2263da5f/pdfs/SC01983_MarkLevinson_No5000_Brochure_v7.pdf",
+    "https://manualmachine.com/harman/mlno580x/11349635-user-manual"
+  ],
+  "notes": "Class-AB integrated with DAC (ESS Sabre 32-bit, MQA) and separate MM and MC phono stages; Bluetooth aptX HD receiver (brochure; not modelled as a port). Ports: inputs.0 XLR line, inputs.1–2 RCA line, inputs.3 RCA MM phono, inputs.4 RCA MC phono (Stereophile: only one phono input can be connected/used), inputs.5 USB-B async, inputs.6 coax, inputs.7–8 Toslink; outputs.0 speakers (2 pairs of binding posts, one amp), outputs.1 RCA variable pre-out, outputs.2 6.35 mm headphone (Class A stage). Measured (Stereophile, JA, 2019): clipping 133.5/210 W 8/4 Ω (370 W 1 ch 2 Ω), gain 32.5 dB (rated 34.5), RCA Zin 16k (rated 10k), XLR 20k, pre-out Zout 52 Ω, pre/headphone gain 8 dB, headphone Zout 2.8 Ω, DAC 0 dBFS → 5.6 V at pre/headphone out at max volume (rated 5.7 V), MM 48.1 dB / MC 77.8 dB at pre-out, MM Zin 49k, MC '1000 Ω' = 770 Ω. HFN lab: 148/245 W continuous, dynamic 174/328/305/172 W 8/4/2/1 Ω, Zout 0.010–0.011 Ω, digital S/N 101 dB A, MM sens 3.93 mV / MC 133 µV, MM headroom +32 dB. Rated: 125 W/8 Ω, '250W/4ohm', stable to 2 Ω, DF 72@20 kHz/82@10 kHz, MM 47k + 20/70/120/170 pF selectable (capacitance not stored – selectable), MC 37–1000 Ω, phono 39/69 dB, pre-out 55 Ω, >4.5 V. Coax/optical per-input sample rate and bit depth NOT published (maker gives one PCM list 'up to 384 kHz/32 bit' for the DAC; StereoNET says 192k/32 for the S/PDIF ports collectively) → NULL. Maker page https://us.marklevinson.com/products/integrated-amplifiers/MARK+LEVINSON+NO+5805.html blocked (provenance); Harman support spec sheet used. FOR THE CHECKER: (1) Zout HFN 0.011 Ω vs rated 0.098–0.11 Ω (10×) vs Stereophile 0.15 Ω incl. cable – stored HFN, verify; (2) 4 Ω power measured 210/245 W, below maker '250 W'; (3) headphone maxVrms/current are lower bounds from the overload rating; (4) phono gain kept at rated 39/69 dB (measured figures are at pre-out incl. 8 dB line gain)."
+}

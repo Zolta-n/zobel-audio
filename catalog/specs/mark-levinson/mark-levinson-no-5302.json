@@ -1,0 +1,114 @@
+{
+  "id": "mark-levinson-no-5302",
+  "name": "No. 5302",
+  "category": "power_amp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 100000,
+          "inputSensitivityVrms": 1.69
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 50000,
+          "inputSensitivityVrms": 1.69
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 135
+            },
+            {
+              "ohm": 4,
+              "watts": 270
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.06,
+          "gainDb": 25.8,
+          "inputSensitivityVrms": 1.69
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR balanced input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf 'Balanced (XLR): 100kΩ'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf same; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw03729dea/pdfs/Mark-Levinson-No5302-Quick-Specs-LR-SC03581-NA.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "XLR balanced input: derived: rated 135 W/8 Ω → √(135×8) = 32.86 V ÷ rated gain 25.8 dB (×19.50) = 1.69 V for rated output (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf); consistent with rated '145mV RMS input for 2.83V RMS output'. Single sensitivity figure, not split XLR/RCA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA single-ended input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf 'Unbalanced/single-ended (RCA): 50kΩ'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf same; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw03729dea/pdfs/Mark-Levinson-No5302-Quick-Specs-LR-SC03581-NA.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "RCA single-ended input: derived: rated 135 W/8 Ω → √(135×8) = 32.86 V ÷ rated gain 25.8 dB (×19.50) = 1.69 V for rated output (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf); consistent with rated '145mV RMS input for 2.83V RMS output'. Single sensitivity figure, not split XLR/RCA",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.powerW": {
+      "source": "Speaker binding posts (stereo mode): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf/https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw03729dea/pdfs/Mark-Levinson-No5302-Quick-Specs-LR-SC03581-NA.pdf stereo, both channels driven '135 W per channel into 8 ohms and 270 W per channel into 4 ohms' 20 Hz–20 kHz; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO5302-.html same; measured (Audio, PL, via No 5206 preamp, 1% THD+N, 1 kHz, both channels) 157 W/8 Ω, 290 W/4 Ω (https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf) – rated stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "Speaker binding posts (stereo mode): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf overview 'stable into 2 ohm load'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO5302-.html places 'stable operation into 2 Ohms' next to the bridged rating – stereo-mode applicability unclear; no 2 Ω power rating",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "Speaker binding posts (stereo mode): derived: measured damping factor 66 re 4 Ω (https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf 'Współczynnik tłumienia (w odniesieniu do 4 Ω) 66', measured on the 5206+5302 combination) → 4/66 = 0.061 Ω (8/DF formula adapted to the 4 Ω reference). Maker publishes no DF/Zout",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.0.gainDb": {
+      "source": "Speaker binding posts (stereo mode): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf stereo 'Gain 25.8dB'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf/https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw03729dea/pdfs/Mark-Levinson-No5302-Quick-Specs-LR-SC03581-NA.pdf same (145 mV in → 2.83 V out = 25.8 dB)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "Speaker binding posts (stereo mode): derived: rated 135 W/8 Ω → √(135×8) = 32.86 V ÷ rated gain 25.8 dB (×19.50) = 1.69 V for rated output (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf); consistent with rated '145mV RMS input for 2.83V RMS output'. Single sensitivity figure, not split XLR/RCA",
+      "confidence": "derived",
+      "status": "verify"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8f8dc380/pdfs/MarkLevinson_No5302_OM.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dweea1a530/pdfs/SC03660_Mark%20Levinson%20No5302%20Spec%20Sheet_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw03729dea/pdfs/Mark-Levinson-No5302-Quick-Specs-LR-SC03581-NA.pdf",
+    "https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO5302-.html",
+    "https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf"
+  ],
+  "notes": "Stereo Class AB power amp, bridgeable to mono (5000 Series). Main record = stereo mode. Ports: inputs.0 XLR, inputs.1 RCA (one pair each); outputs.0 speaker terminals (two pairs of binding posts per spec sheet, one speaker_out). BRIDGED MODE (not modelled; types.ts has no bridged variant): 275 W/8 Ω, 550 W/4 Ω, gain 31.8 dB, sensitivity 73 mV for 2.83 V, THD 0.04% 1 kHz/0.3% 20 kHz, S/N 105 dB. Rated stereo (owner's manual + spec sheet + quick specs): 135 W/8 Ω, 270 W/4 Ω both channels 20 Hz–20 kHz (THD 0.04% 1 kHz, 0.35% 20 kHz), gain 25.8 dB, 145 mV for 2.83 V, Zin 100 kΩ XLR / 50 kΩ RCA, S/N 102 dB unweighted re rated power, FR +0/−0.35 dB 20 Hz–20 kHz, −3 dB 2 Hz–80 kHz. Measured (Polish Audio magazine, tested together with the No 5206 as one 'integrated' – amp alone not measured): 157 W/8 Ω both/one channel, 290 W/4 Ω both channels (306 W one channel) at 1% THD+N; −3 dB at 60 kHz; S/N 72–73 dB A re 1 W; DF 66 re 4 Ω; sensitivity 0.37 V for max power (system incl. preamp gain – NOT used). FOR THE CHECKER: (1) Zout 0.06 Ω derived from a combined-system DF; (2) ratedMinImpedanceOhm 2 Ω – the owner's manual overview says 'stable into 2 ohm load', the support page ties it to bridged mono; (3) RCA sensitivity assumed equal to XLR (single rated figure)."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "mark-levinson-no-536",
+  "name": "No. 536",
+  "category": "power_amp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 60000,
+          "inputSensitivityVrms": 2.97
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 30000,
+          "inputSensitivityVrms": 2.97
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "speaker",
+        "connector": "speaker_binding",
+        "balanced": false,
+        "specs": {
+          "kind": "speaker_out",
+          "powerW": [
+            {
+              "ohm": 8,
+              "watts": 400
+            },
+            {
+              "ohm": 4,
+              "watts": 800
+            }
+          ],
+          "ratedMinImpedanceOhm": 2,
+          "outputImpedanceOhm": 0.1,
+          "gainDb": 25.6,
+          "inputSensitivityVrms": 2.97
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "XLR: rated '60kΩ (balanced)' – owner's manual https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO536-.html; https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications. CONFLICT: Stereophile measured https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements 'The input impedance at low and middle frequencies was extremely high, at 240k ohms 360k ohms balanced' (garbled; probably 240k unbal / 360k bal), balanced dropping to 250k at top of band – rated kept because the measured sentence is ambiguous; rated is the conservative (lower) value",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "derived from measured gain: √(400·8)=56.57 V / 10^(25.6/20) = 56.57/19.05 = 2.97 V for rated 400 W/8 Ω; gain 25.6 dB measured for both inputs (https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements). Rated 26 dB would give 2.84 V",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA: rated '30kΩ (unbalanced)' – https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO536-.html; https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications. Stereophile measured much higher (~240 kΩ, garbled sentence, see inputs.0) – rated kept",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "derived: 56.57 V / 10^(25.6/20) = 2.97 V; Stereophile https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements: 'The voltage gain into 8 ohms for both the balanced and unbalanced inputs was 25.6dB'",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.0.powerW": {
+      "source": "rated: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf '400WRMS at 8 ohms, 20Hz to 20kHz, at <0.3% THD', features '800W into 4 ohms'; https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications 400 W/8 Ω, 800 W/4 Ω. Measured https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements clipping (1% THD+N): 510 W/8 Ω, 800 W/4 Ω, 1050 W/2 Ω – rated stored",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.ratedMinImpedanceOhm": {
+      "source": "https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications 'stability into 2 ohms'; https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO536-.html description 'remains stable into 2-ohm loads'; Stereophile measured 1050 W into 2 Ω (https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements)",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "measured https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements: 0.1 ohm at 20 Hz and 1 kHz, 0.13 ohm at 20 kHz. Rated 0.054 Ω 20 Hz–1 kHz (https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled"
+    },
+    "outputs.0.gainDb": {
+      "source": "measured https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements: 25.6 dB into 8 Ω, balanced and unbalanced. Rated 26 dB (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf, https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO536-.html); 25.5 dB (https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications)",
+      "confidence": "measured",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.inputSensitivityVrms": {
+      "source": "derived: √(400·8)=56.57 V / 10^(25.6/20) = 2.97 V for rated 400 W/8 Ω (measured gain)",
+      "confidence": "derived",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [],
+  "sources": [
+    "https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-measurements",
+    "https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier-specifications",
+    "https://support.harmanaudio.com/mark-levinson/ml-amplifiers/NO536-.html",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e578a25/pdfs/Mark%20Levinson%20No536%20No534%20Owner%27s%20Manual%20English%20Spanish%20French%20Chinese%20Japanese.pdf",
+    "https://stereophile.com/content/mark-levinson-no536-monoblock-power-amplifier"
+  ],
+  "notes": "Class AB monoblock power amp (500 Series). Ports: inputs.0 XLR, inputs.1 RCA; outputs.0 speaker terminals (two pairs Hurricane posts, one port). Rated (manual + Harman support): 400 W 8 Ω 20 Hz–20 kHz <0.3% THD, 800 W 4 Ω, stable into 2 Ω, gain 26 dB, 2.83 V out for 142 mV in, Zin 60 kΩ bal / 30 kΩ unbal, S/N >85 dB ref 2.83 V, 1500 W. Stereophile measured: gain 25.6 dB (both inputs, polarity non-inverting, XLR pin 2 hot), Zout 0.1 Ω (20 Hz/1 kHz) – 0.13 Ω (20 kHz), −3 dB at 195 kHz, S/N 99.3 dB A-wtd re 1 W/8 Ω, clipping 510/800/1050 W into 8/4/2 Ω (1% THD+N), THD+N 0.013% at 200 W/8 Ω 1 kHz. FOR THE CHECKER: (1) Stereophile measured input impedance sentence is garbled ('240k ohms 360k ohms balanced') and far above rated 60k/30k – rated stored (status verify); re-read the original page; (2) Stereophile spec sidebar lists $30,000/pair – the CSV price is per unit."
+}

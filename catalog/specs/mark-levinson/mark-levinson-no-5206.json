@@ -1,0 +1,455 @@
+{
+  "id": "mark-levinson-no-5206",
+  "name": "No. 5206",
+  "category": "preamp",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.99
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 10000,
+          "inputSensitivityVrms": 2.99
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.99
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_in",
+          "inputImpedanceOhm": 20000,
+          "inputSensitivityVrms": 2.99
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mm",
+          "inputImpedanceOhm": 47000,
+          "gainDb": 39
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_in",
+          "cartridgeType": "mc",
+          "inputImpedanceOhm": 1000,
+          "gainDb": 69
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "usb",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm",
+            "dsd"
+          ],
+          "maxSampleRateKhz": 384,
+          "maxBitDepth": 32,
+          "dsdMaxRateMhz": 11.2,
+          "usbMode": "async"
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null,
+          "galvanicIsolation": true
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "aes",
+        "balanced": true,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 55,
+          "maxOutputVrms": 7.5,
+          "gainDb": 8
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": 55,
+          "maxOutputVrms": 15,
+          "gainDb": 14
+        }
+      },
+      {
+        "domain": "headphone",
+        "connector": "trs",
+        "balanced": false,
+        "specs": {
+          "kind": "headphone_out",
+          "outputImpedanceOhm": 2.5,
+          "maxVrms": 3.3,
+          "maxCurrentMa": 110
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.0025,
+      "chipset": "ESS Sabre Pro series 32-bit (exact part not named)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.inputImpedanceOhm": {
+      "source": "RCA line input 1: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf Specifications 'Line Input Impedance: ... Single-ended (RCA): 10kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.inputSensitivityVrms": {
+      "source": "RCA line input 1: derived: RCA output overload '>7.5V RMS, single-ended outputs' ÷ max gain '8dB maximum, single-ended outputs' (×2.512) = 2.99 V for full output at max volume (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same figures). No sensitivity published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.1.inputImpedanceOhm": {
+      "source": "RCA line input 2: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf Specifications 'Line Input Impedance: ... Single-ended (RCA): 10kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.inputSensitivityVrms": {
+      "source": "RCA line input 2: derived: RCA output overload '>7.5V RMS, single-ended outputs' ÷ max gain '8dB maximum, single-ended outputs' (×2.512) = 2.99 V for full output at max volume (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same figures). No sensitivity published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.2.inputImpedanceOhm": {
+      "source": "XLR line input 1: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf Specifications 'Line Input Impedance: Balanced (XLR): 20kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.2.inputSensitivityVrms": {
+      "source": "XLR line input 1: derived: balanced output overload '>15V RMS' ÷ max gain '14dB maximum, balanced outputs' (×5.012) = 2.99 V for full output at max volume (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf). No sensitivity published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.3.inputImpedanceOhm": {
+      "source": "XLR line input 2: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf Specifications 'Line Input Impedance: Balanced (XLR): 20kΩ'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.3.inputSensitivityVrms": {
+      "source": "XLR line input 2: derived: balanced output overload '>15V RMS' ÷ max gain '14dB maximum, balanced outputs' (×5.012) = 2.99 V for full output at max volume (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf). No sensitivity published",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "inputs.4.cartridgeType": {
+      "source": "MM phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf/https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf: '1 single-ended moving-magnet phono pair (RCA)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.inputImpedanceOhm": {
+      "source": "MM phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Phono, moving magnet ... Input Resistance: 47kΩ'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.4.gainDb": {
+      "source": "MM phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Gain: 39dB at 1kHz' (MM); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.cartridgeType": {
+      "source": "MC phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf/https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf: '1 single-ended moving-coil phono pair (RCA)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.5.inputImpedanceOhm": {
+      "source": "MC phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Input Resistance: Selectable, 37Ω to 1000Ω' (MC) – top of range stored; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same; https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf '37 Ω to 1 kΩ in 12 steps'",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "inputs.5.gainDb": {
+      "source": "MC phono input (separate RCA pair): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Gain: 69dB at 1kHz' (MC, fixed); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same; https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf 'wzmocnienie jest stałe i wynosi 69 dB'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.formats": {
+      "source": "USB-B asynchronous input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf 'asynchronous USB for playback of high-resolution PCM (up to 32 bit/384kHz) and DSD (up to 11.2MHz) files'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.6.maxSampleRateKhz": {
+      "source": "USB-B asynchronous input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf 'PCM (up to 32 bit/384kHz)' (USB); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf PCM 32–384 kHz",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.maxBitDepth": {
+      "source": "USB-B asynchronous input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf 'up to 32 bit/384kHz' (USB); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'up to 32 bits'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.dsdMaxRateMhz": {
+      "source": "USB-B asynchronous input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf 'DSD (up to 11.2MHz)' (USB); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'DSD: Native or DoP; single, double, or quad speed (2.8, 5.6, or 11.2MHz)'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "inputs.6.usbMode": {
+      "source": "USB-B asynchronous input: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '1 asynchronous USB digital input (USB-B)'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.7.formats": {
+      "source": "Coaxial S/PDIF input 1 (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '2 coaxial digital S/PDIF input (RCA)'; PCM assumed – the manual states DSD only for USB (SPG https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.8.formats": {
+      "source": "Coaxial S/PDIF input 2 (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '2 coaxial digital S/PDIF input (RCA)'; PCM assumed – the manual states DSD only for USB (SPG https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.formats": {
+      "source": "Optical input 1 (Toslink): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '2 optical digital inputs (Toslink)'; PCM assumed – the manual states DSD only for USB (SPG https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.9.galvanicIsolation": {
+      "source": "Optical input 1 (Toslink): optical (Toslink) input – inherently galvanically isolated (types.ts DigitalIn note)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.10.formats": {
+      "source": "Optical input 2 (Toslink): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '2 optical digital inputs (Toslink)'; PCM assumed – the manual states DSD only for USB (SPG https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.10.galvanicIsolation": {
+      "source": "Optical input 2 (Toslink): optical (Toslink) input – inherently galvanically isolated (types.ts DigitalIn note)",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.11.formats": {
+      "source": "AES/EBU input (XLR): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf '1 balanced digital AES/EBU input (XLR)'; PCM assumed – the manual states DSD only for USB (SPG https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.outputImpedanceOhm": {
+      "source": "RCA main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Output Impedance: 55Ω' (single value, not split RCA/XLR)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "RCA main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Output Overload: >7.5V RMS, single-ended outputs'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.gainDb": {
+      "source": "RCA main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Gain: 8dB maximum, single-ended outputs'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputImpedanceOhm": {
+      "source": "XLR main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Output Impedance: 55Ω' (single value, not split RCA/XLR)",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "XLR main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Output Overload: >15V RMS, balanced outputs'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.gainDb": {
+      "source": "XLR main output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf 'Gain: 14dB maximum, balanced outputs'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.2.outputImpedanceOhm": {
+      "source": "Front 6.35 mm MainDrive headphone jack: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf headphone 'Output Impedance: <2.5Ω, 20Hz to 20kHz' – upper bound stored",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "outputs.2.maxVrms": {
+      "source": "Front 6.35 mm MainDrive headphone jack: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf headphone 'Output Overload: >3.3V RMS, 30Ω load'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf same – lower bound, only 30 Ω rated",
+      "confidence": "rated",
+      "status": "verify",
+      "corroborated": true
+    },
+    "outputs.2.maxCurrentMa": {
+      "source": "Front 6.35 mm MainDrive headphone jack: derived: 3.3 V RMS overload into 30 Ω (https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf) → 3.3/30 = 0.110 A = 110 mA (lower bound)",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf DAC stage '<0.0025%, 20Hz to 20kHz, 3V RMS single-ended output [with 44.1kHz/16 bit signal]' – rated ceiling",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "dac.chipset": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf Overview 'An ESS Sabre Pro series 32-bit D/A converter'; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf 'Precision Link II' ESS Pro Sabre 32-bit series",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 7,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 8,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 9,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 9,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 10,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 10,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "inputs",
+      "index": 11,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "inputs",
+      "index": 11,
+      "field": "maxBitDepth"
+    }
+  ],
+  "sources": [
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwc2f33033/pdfs/19_Levinson_No5206_OM.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7681147d/pdfs/SC03659_Mark%20Levinson%20No5206%20Spec%20Sheet_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw118edcc8/pdfs/SPG_120524_MarkLevinson_No5206.pdf",
+    "https://audio.com.pl/files/hnx/2878-MarkLevinsonNo.5206-No.5302.pdf"
+  ],
+  "notes": "Dual-mono preamp with Precision Link II DAC (5000 Series). Ports: inputs.0–1 RCA line, inputs.2–3 XLR line, inputs.4 MM phono RCA, inputs.5 MC phono RCA (separate pairs), inputs.6 USB-B async, inputs.7–8 coax, inputs.9–10 optical, inputs.11 AES/EBU; outputs.0 RCA, outputs.1 XLR, outputs.2 front 6.35 mm MainDrive headphone jack. Ethernet/RS-232/IR/triggers not modelled. Rated (owner's manual + spec sheet): line THD <0.003% 20 Hz–20 kHz, S/N >93 dB wideband unweighted, FR ±0.03 dB; MM 47 kΩ, 20/70/120/170 pF selectable, 39 dB, max in >190 mV/1 kHz; MC 37–1000 Ω selectable, 69 dB fixed, max in >6.5 mV/1 kHz; headphone >3.3 V/30 Ω, <2.5 Ω, THD <0.04%; DAC out 5.6 V RCA / 11.2 V XLR at 0 dBFS at max volume, S/N >92 dB (16/44.1) / >98 dB (24/192) wideband unweighted (no A-wtd / dynamic range figure → dac.dynamicRangeDb not filled); PCM 32–384 kHz/32-bit, DSD native/DoP 2.8/5.6/11.2 MHz, MQA. No bench measurement found: not measured by Stereophile; TAS review (no lab data); Polish Audio magazine (audio.com.pl) measured only the 5206+5302 combination as a whole (see No. 5302 record). FOR THE CHECKER: (1) line inputSensitivityVrms 2.99 V derived from output overload ÷ max gain (no sensitivity/rated output published); (2) Zout 55 Ω is the manual's single figure for both outputs; (3) S/PDIF/AES per-input sample rate and bit depth not published – the 384 kHz/32-bit/DSD figures are aggregate and the SPG attaches them to USB, so S/PDIF rates left null; (4) MC load stored at top of range 1000 Ω; (5) manual specs say phono inputs single-ended RCA but phono text says 'The phono inputs are balanced' – RCA stored; (6) the No 5206 owner's manual lists no headphone power."
+}

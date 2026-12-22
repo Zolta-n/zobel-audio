@@ -1,0 +1,205 @@
+{
+  "id": "mark-levinson-no-5101",
+  "name": "No. 5101",
+  "category": "source",
+  "manufacturer": "Mark Levinson",
+  "specs": {
+    "inputs": [
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_in",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": 192,
+          "maxBitDepth": 24,
+          "galvanicIsolation": true
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "domain": "line",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 3.0
+        }
+      },
+      {
+        "domain": "line",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "line_out",
+          "outputImpedanceOhm": null,
+          "maxOutputVrms": 6.0
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "coax",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      },
+      {
+        "domain": "digital",
+        "connector": "optical",
+        "balanced": false,
+        "specs": {
+          "kind": "digital_out",
+          "formats": [
+            "pcm"
+          ],
+          "maxSampleRateKhz": null,
+          "maxBitDepth": null
+        }
+      }
+    ],
+    "dac": {
+      "thdPlusNPct": 0.002,
+      "chipset": "ESS Sabre PRO 32-bit (exact model not published)"
+    }
+  },
+  "field_meta": {
+    "inputs.0.formats": {
+      "source": "COAX S/PDIF (RCA): owner's manual https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'S/PDIF: Supports PCM sources up to 24bit /192k' – no DSD on S/PDIF inputs",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxSampleRateKhz": {
+      "source": "COAX S/PDIF (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'S/PDIF: Supports PCM sources up to 24bit /192k'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.0.maxBitDepth": {
+      "source": "COAX S/PDIF (RCA): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'up to 24bit /192k'",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "inputs.1.formats": {
+      "source": "OPTICAL (Toslink): owner's manual https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'S/PDIF: Supports PCM sources up to 24bit /192k' – no DSD on S/PDIF inputs",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxSampleRateKhz": {
+      "source": "OPTICAL (Toslink): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'S/PDIF: Supports PCM sources up to 24bit /192k' – manual states this for S/PDIF generally; optical at 192 kHz not separately confirmed",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.maxBitDepth": {
+      "source": "OPTICAL (Toslink): https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'up to 24bit /192k'",
+      "confidence": "rated",
+      "status": "verify"
+    },
+    "inputs.1.galvanicIsolation": {
+      "source": "optical (Toslink) input is inherently galvanically isolated (types.ts convention)",
+      "confidence": "derived",
+      "status": "filled"
+    },
+    "outputs.2.formats": {
+      "source": "COAX S/PDIF (RCA) output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'DSD (Direct Stream Digital) formatted audio will not be routed to the digital outputs due to copy protection requirements' → PCM only; https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html lists 1 coax + 1 optical digital output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.3.formats": {
+      "source": "OPTICAL (Toslink) output: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'DSD (Direct Stream Digital) formatted audio will not be routed to the digital outputs due to copy protection requirements' → PCM only; https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html lists 1 coax + 1 optical digital output",
+      "confidence": "rated",
+      "status": "filled"
+    },
+    "outputs.0.maxOutputVrms": {
+      "source": "RCA: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf '3.0V RMS single-ended at full scale (0dBFS)'; https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html same; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdda6f1cc/pdfs/SC03657_Mark%20Levinson%20No5101%20Spec%20Sheet_LR.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.maxOutputVrms": {
+      "source": "XLR: https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf '6.0V RMS balanced at full scale (0dBFS)'; https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html same; https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdda6f1cc/pdfs/SC03657_Mark%20Levinson%20No5101%20Spec%20Sheet_LR.pdf",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.thdPlusNPct": {
+      "source": "https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html/https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf: THD+N '<0.002%' 20 Hz–20 kHz, balanced, 6 V RMS, 192 kHz/24-bit (<0.003% balanced at 44.1/16; single-ended <0.003%/<0.004%); https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdda6f1cc/pdfs/SC03657_Mark%20Levinson%20No5101%20Spec%20Sheet_LR.pdf same",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "dac.chipset": {
+      "source": "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf 'The latest generation ESS PRO Sabre 32-bit D/A converter' – exact model not published (CSV lead 'Precision Link II' not found in maker docs)",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "outputImpedanceOhm"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 2,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxSampleRateKhz"
+    },
+    {
+      "portType": "outputs",
+      "index": 3,
+      "field": "maxBitDepth"
+    },
+    {
+      "portType": "dac",
+      "index": 0,
+      "field": "dynamicRangeDb"
+    }
+  ],
+  "sources": [
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw18037abd/pdfs/070-00001_MarkLevinson_No5101_OwnersManual_RevD.pdf",
+    "https://support.harmanaudio.com/ch/fr/mark-levinson/ml-streamingcd-players/NO5101-.html",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwdda6f1cc/pdfs/SC03657_Mark%20Levinson%20No5101%20Spec%20Sheet_LR.pdf",
+    "https://support.harmanaudio.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3768f4b2/pdfs/MarkLevinson_No5101_SpecSheet_2024092.pdf",
+    "https://www.audioholics.com/blu-ray-and-dvd-player-reviews/5101-sacd-player",
+    "https://www.hifireport.com/mark-levinson-no-5101-review/"
+  ],
+  "notes": "Network-streaming SACD/CD player with DAC (5000 Series). Ports: inputs.0 coax S/PDIF, inputs.1 Toslink; outputs.0 RCA, outputs.1 XLR (fixed level per spec: 3.0/6.0 V at 0 dBFS), outputs.2 coax, outputs.3 Toslink. USB-A (flash-drive playback, PCM per manual), Ethernet and Wi-Fi 2.4 GHz streaming are not modelled as ports (catalog convention for storage/host ports). Network/file playback: FLAC/WAV/AIFF/OGG up to 24/192, DSF/DFF up to 5.6 MHz (DSD128). Digital output: setting limits rate to 48 kHz max / 96 kHz max / 'No Downsampling'; absolute max rate and bit depth not published (null); DSD never output digitally. Rated: THD+N <0.004%/<0.003% SE/bal at 44.1/16, <0.003%/<0.002% at 192/24; S/N >94 dB SE / >106 dB bal (wideband, unweighted, ref 3 V / 6 V) – not stored as dynamicRangeDb because it is unweighted S/N, not A-weighted DR (stored null). Output impedance not published. No bench measurement found (Stereophile only news item; Audioholics preview; hifireport listening review; TAS review no lab data). FOR THE CHECKER: (1) optical input 192 kHz rests on manual's generic 'S/PDIF up to 24/192' line; (2) consider whether >106 dB unweighted S/N should populate dynamicRangeDb; (3) official us.marklevinson.com product page was blocked (provenance), Harman support (ch/fr mirror) used."
+}
