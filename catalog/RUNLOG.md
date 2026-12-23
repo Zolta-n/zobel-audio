@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-23 08:38 (Asia/Shanghai; 00:38 UTC per container clock) – batch 119, scheduled
+- **Queue still empty – stopped (4th empty run in a row).** No to_verify brands (100/100 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 231 needs_review, 6 skipped, 1492 checked.
+- Lineup: skipped. Collected: 0. Checked: 0.
+- Owner decisions still open: as batch 116 (incl. the 189 discontinued todo rows and 231 needs_review rows). **Please pause the scheduled task** until the queue gets new work. Clock note: batch 116–118 stamps are inconsistent with the container clock; this run's stamp matches the scheduler's fire time.
+- Validator: 0 errors, 484 warnings (1660 files; unchanged).
+
 ## 2026-12-23 04:38 (Asia/Shanghai; 20:38 UTC per container clock) – batch 118, scheduled
 - **Queue still empty – stopped (3rd empty run in a row).** No to_verify brands (100/100 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 231 needs_review, 6 skipped, 1492 checked.
 - Lineup: skipped. Collected: 0. Checked: 0.
