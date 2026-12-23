@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-24 04:38 (Asia/Shanghai; 20:38 UTC Dec 23) – batch 123, scheduled
+- **Queue empty – stopped.** No to_verify brands (102/102 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 232 needs_review, 6 skipped, 1494 checked.
+- Lineup: skipped. Collected: 0. Checked: 0.
+- Owner decisions still open: the 189 discontinued todo rows, the 232 needs_review rows (incl. the pro-ject-signature-12-2 cartridge pairing). **Please pause the scheduled task** until the queue gets new work.
+- Validator: 0 errors, 484 warnings (1662 files; unchanged).
+
 ## 2026-12-24 00:38 (Asia/Shanghai; 16:38 UTC Dec 23) – batch 122, scheduled
 - Lineup: skipped (no to_verify brands; 102/102 verified).
 - Collected: 0 (no todo rows with lineup verified/added).
