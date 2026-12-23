@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-23 23:50 (Asia/Shanghai; 15:50 UTC) – batch 121b, owner request
+- Lineup: +3 rows on owner request; new brands EAT (rank 101) and Thorens (rank 102) added as verified. None of the three decks ships with a cartridge.
+- Collected: 2. **eat-fortissimo-f-note-jo-no-8**: owner-specified pairing; Jo No.8 0.3 mV/5 Ω, load >15 Ω stored as 15 (verify); 5-pin socket stored as RCA. **thorens-td-124-dd-spu-124**: paired with the dedicated optional SPU 124; 0.5 mV/2 Ω, load 10–50 Ω stored as 30 (derived/verify); RCA + XLR. Both rated only (HFN lab pages unreachable); to be checked next run.
+- needs_review: 1. **pro-ject-signature-12-2** is sold without a cartridge; owner to choose the pairing.
+- Validator: 0 errors, 484 warnings (1662 files).
+
 ## 2026-12-23 23:27 (Asia/Shanghai; 15:27 UTC) – batch 121, run by hand
 - **Queue still empty – stopped (6th empty run in a row).** No to_verify brands (100/100 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 231 needs_review, 6 skipped, 1492 checked.
 - Lineup: skipped. Collected: 0. Checked: 0.

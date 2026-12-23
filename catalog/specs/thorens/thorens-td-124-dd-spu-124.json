@@ -1,0 +1,110 @@
+{
+  "id": "thorens-td-124-dd-spu-124",
+  "name": "TD 124 DD (TP 124 arm + SPU 124 MC)",
+  "category": "turntable",
+  "manufacturer": "Thorens",
+  "specs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "domain": "phono",
+        "connector": "rca",
+        "balanced": false,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.5,
+          "internalImpedanceOhm": 2,
+          "recommendedLoadImpedanceOhm": 30,
+          "recommendedLoadCapacitancePf": null
+        }
+      },
+      {
+        "domain": "phono",
+        "connector": "xlr",
+        "balanced": true,
+        "specs": {
+          "kind": "phono_out",
+          "cartridgeType": "mc",
+          "outputVoltageMv": 0.5,
+          "internalImpedanceOhm": 2,
+          "recommendedLoadImpedanceOhm": 30,
+          "recommendedLoadCapacitancePf": null
+        }
+      }
+    ]
+  },
+  "field_meta": {
+    "outputs.0.cartridgeType": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf (Thorens-Ortofon SPU 124 moving coil); https://thorens.com/assets/downloads/TD%20124%20DD/en/en-td-124-dd.pdf 'optional Thorens-Ortofon SPU 124'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.outputVoltageMv": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf '0.5 mV at 1000 Hz, 5 cm/sec'; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications '0.5 mV at 1 kHz, 5 cm/s'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.internalImpedanceOhm": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf 'Internal impedance, DC resistance: 2 ohm'; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications '2 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.0.recommendedLoadImpedanceOhm": {
+      "source": "derived: midpoint of 'Recommended load impedance 10–50 ohm' (https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications) → (10+50)/2 = 30 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.cartridgeType": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf (Thorens-Ortofon SPU 124 moving coil); https://thorens.com/assets/downloads/TD%20124%20DD/en/en-td-124-dd.pdf 'optional Thorens-Ortofon SPU 124'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.outputVoltageMv": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf '0.5 mV at 1000 Hz, 5 cm/sec'; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications '0.5 mV at 1 kHz, 5 cm/s'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.internalImpedanceOhm": {
+      "source": "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf 'Internal impedance, DC resistance: 2 ohm'; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications '2 ohms'",
+      "confidence": "rated",
+      "status": "filled",
+      "corroborated": true
+    },
+    "outputs.1.recommendedLoadImpedanceOhm": {
+      "source": "derived: midpoint of 'Recommended load impedance 10–50 ohm' (https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf; https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications) → (10+50)/2 = 30 Ω",
+      "confidence": "derived",
+      "status": "verify"
+    },
+    "outputs.1.connector": {
+      "source": "https://thorens.com/assets/downloads/TD%20124%20DD/en/en-td-124-dd.pdf 'Outputs: RCA / balanced XLR'",
+      "confidence": "rated",
+      "status": "filled"
+    }
+  },
+  "missing_fields": [
+    {
+      "portType": "outputs",
+      "index": 0,
+      "field": "recommendedLoadCapacitancePf"
+    },
+    {
+      "portType": "outputs",
+      "index": 1,
+      "field": "recommendedLoadCapacitancePf"
+    }
+  ],
+  "sources": [
+    "https://thorens.com/assets/downloads/TD%20124%20DD/en/en-td-124-dd.pdf",
+    "https://www.stereophile.com/content/thorens-td-124-dd-record-player-specifications",
+    "https://www.thorens.com/assets/downloads/SPU TD 124/datasheet-spu-124.pdf",
+    "https://thorens.com/en/thorens-spu-td-124-en.html",
+    "https://www.hifinews.com/content/thorens-td-124-dd-turntable-thorens-spu-124"
+  ],
+  "notes": "Deck ships with the TP 124 arm (232.8 mm, eff. mass 18 g) but no cartridge (Thorens sheet, Stereophile). Collected as a package with the Thorens-Ortofon SPU 124, the dedicated optional MC that Thorens offers for this arm and that Stereophile and HFN reviewed with the deck; owner may want another pairing. Deck has RCA and balanced XLR outputs (Thorens sheet) → two phono_out ports; no built-in phono stage. SPU 124 rated 0.5 mV @1 kHz 5 cm/s, 2 Ω, load 10–50 Ω (30 Ω midpoint, derived/verify), compliance 8 µm/mN, VTF 3 g, 30 g incl. headshell. Capacitance not published. HFN review page could not be opened this run; no measured cartridge output used."
+}
