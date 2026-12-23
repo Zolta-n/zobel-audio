@@ -82,6 +82,37 @@ test("da_placement: combo pair with specs on both sides is spec-confident and fa
   assert.match(placement!.detail, /currently evaluated over the line/);
 });
 
+test("the selected cable decides which connection is evaluated", () => {
+  const withCable = (cable?: Chain["nodes"][number]["cableToNext"]): Chain => ({
+    context: { targetSplDb: 80, crestFactorDb: 15, distanceM: 2, roomGainDb: 3 },
+    nodes: [{ component: networkStreamer, cableToNext: cable }, { component: integratedWithDac }],
+  });
+  const digitalOut = networkStreamer.outputs.find((p) => p.domain === "digital")!;
+  const digital = evaluateChain(withCable({ kind: "digital", lengthM: 1.5, connector: digitalOut.connector }));
+  assert.equal(digital.links[0]!.domain, "digital");
+  assert.ok(digital.links[0]!.results.some((r) => r.id === "digital_link"));
+  assert.match(digital.recommendations.find((r) => r.kind === "da_placement")!.detail, /evaluated over the digital/);
+
+  const analog = evaluateChain(withCable({ kind: "interconnect", lengthM: 1, capacitancePfPerM: 150, balanced: false }));
+  assert.equal(analog.links[0]!.domain, "line");
+  assert.ok(analog.links[0]!.results.find((r) => r.id === "hf_rolloff")!.value !== undefined);
+
+  // No cable selected: analog still wins, as before.
+  assert.equal(evaluateChain(withCable()).links[0]!.domain, "line");
+});
+
+test("a cable neither device can use falls back and is flagged", () => {
+  const report = evaluateChain({
+    context: { targetSplDb: 80, crestFactorDb: 15, distanceM: 2, roomGainDb: 3 },
+    nodes: [
+      { component: integratedWithDac, cableToNext: { kind: "digital", lengthM: 1.5, connector: "optical" } },
+      { component: towerSpeaker },
+    ],
+  });
+  assert.equal(report.links[0]!.domain, "speaker");
+  assert.equal(report.links[0]!.results.find((r) => r.id === "cable_match")?.verdict, "warn");
+});
+
 test("da_placement: stripping one side's specs degrades confidence to heuristic", () => {
   const noSpecAmp: Component = { ...integratedWithDac, dac: undefined };
   const recs = recommendForChain(chainOf(networkStreamer, noSpecAmp));

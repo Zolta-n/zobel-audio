@@ -6,7 +6,8 @@
 // not "sound signature" (all working digital links deliver the same bits).
 // ---------------------------------------------------------------------------
 
-import type { Chain, Component, Connector, DigitalIn, DigitalOut, Port, SignalDomain } from "../types";
+import type { Cable, Chain, Component, Connector, DigitalIn, DigitalOut, Port, SignalDomain } from "../types";
+import { resolveLink } from "./resolveLink";
 import { RANKING } from "./thresholds";
 
 export type RecommendationKind = "da_placement" | "digital_connection";
@@ -50,8 +51,8 @@ export interface LinkOption {
 
 /**
  * Every domain-compatible out→in port pairing between two components. Used
- * only by this recommendation layer; evaluateChain's resolveLink still picks
- * the single evaluated path via DOMAIN_PRIORITY.
+ * only by this recommendation layer; evaluateChain's resolveLink picks the
+ * single evaluated path from the selected cable (see ./resolveLink.ts).
  */
 export function enumerateLinkOptions(from: Component, to: Component): LinkOption[] {
   const options: LinkOption[] = [];
@@ -63,10 +64,6 @@ export function enumerateLinkOptions(from: Component, to: Component): LinkOption
   }
   return options;
 }
-
-// Keep in sync with DOMAIN_PRIORITY in ./index.ts — used only to tell the user
-// which of the alternative paths the report actually evaluated.
-const DOMAIN_PRIORITY: SignalDomain[] = ["speaker", "headphone", "line", "phono", "digital"];
 
 function clamp01(x: number): number {
   return Math.max(0, Math.min(1, x));
@@ -148,6 +145,7 @@ function daPlacement(
   to: Component,
   options: LinkOption[],
   fromIndex: number,
+  cable?: Cable,
 ): Recommendation | null {
   const analog = options.filter((o) => o.domain === "line" || o.domain === "headphone");
   const digital = options.filter((o) => o.domain === "digital");
@@ -173,18 +171,18 @@ function daPlacement(
   const winner = ranked[0]!;
   const margin = Math.abs(qFrom.score - qTo.score);
 
-  // Which path does the report actually evaluate? resolveLink walks
-  // DOMAIN_PRIORITY, so the first available domain wins (line beats digital).
-  const evaluatedDomain = DOMAIN_PRIORITY.find((d) => options.some((o) => o.domain === d));
+  // Which path does the report actually evaluate? Same resolver as
+  // evaluateChain: the selected cable decides, analog wins when it doesn't.
+  const evaluatedDomain = resolveLink(from, to, cable)?.domain;
   const evaluatedNote =
     evaluatedDomain === "digital"
-      ? `Note: this chain is currently evaluated over the digital connection — ${to.name}'s DAC does the conversion. To use ${from.name}'s DAC instead, connect via an analog cable.`
-      : `Note: this chain is currently evaluated over the ${evaluatedDomain} (analog) connection — ${from.name}'s DAC does the conversion. To use ${to.name}'s DAC instead, connect via a digital cable.`;
+      ? `Note: this chain is currently evaluated over the digital connection — ${to.name}'s DAC does the conversion. To use ${from.name}'s DAC instead, select an analog interconnect.`
+      : `Note: this chain is currently evaluated over the ${evaluatedDomain} (analog) connection — ${from.name}'s DAC does the conversion. To use ${to.name}'s DAC instead, select a digital cable.`;
 
   const detail =
     margin < 5
       ? `Both devices can do the D/A conversion and on ${confidence === "spec" ? "spec" : "type"} they are effectively tied (${margin.toFixed(0)}-point margin) — either works; pick the connection that suits your setup. ${evaluatedNote}`
-      : `${winner.label.replace(/ \(.*\)$/, "")} has the stronger D/A stage (${winner.score.toFixed(0)} vs ${ranked[1]!.score.toFixed(0)} on a 0–100 scale${confidence === "heuristic" ? ", by device-type rule of thumb — treat as a starting point, not a measurement" : ""}). ${evaluatedNote}`;
+      : `${winner === optFrom ? from.name : to.name} has the stronger D/A stage (${winner.score.toFixed(0)} vs ${ranked[1]!.score.toFixed(0)} on a 0–100 scale${confidence === "heuristic" ? ", by device-type rule of thumb — treat as a starting point, not a measurement" : ""}). ${evaluatedNote}`;
 
   return {
     id: `da_placement:${fromIndex}-${fromIndex + 1}`,
@@ -307,7 +305,7 @@ export function recommendForChain(chain: Chain): Recommendation[] {
     const to = chain.nodes[i + 1]!.component;
     const options = enumerateLinkOptions(from, to);
     if (options.length === 0) continue;
-    const placement = daPlacement(from, to, options, i);
+    const placement = daPlacement(from, to, options, i, chain.nodes[i]!.cableToNext);
     if (placement) recs.push(placement);
     const connection = digitalConnection(from, to, options, i);
     if (connection) recs.push(connection);
