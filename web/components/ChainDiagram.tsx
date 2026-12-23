@@ -150,12 +150,13 @@ export default function ChainDiagram({
                   style={{
                     background: "none",
                     border: "none",
-                    color: "var(--pa-faint)",
-                    fontSize: "1rem",
+                    color: "var(--pa-navtext)",
                     lineHeight: 1,
                     // Generous touch target without growing the header row.
-                    padding: "8px 6px",
-                    margin: "-8px -4px -8px -8px",
+                    padding: "10px 10px",
+                    margin: "-10px -6px -10px -10px",
+                    WebkitTouchCallout: "none",
+                    WebkitTapHighlightColor: "transparent",
                     cursor: drag?.from === i ? "grabbing" : "grab",
                     touchAction: "none",
                     userSelect: "none",
@@ -165,7 +166,12 @@ export default function ChainDiagram({
                     flexShrink: 0,
                   }}
                 >
-                  ⠿
+                  {/* Drawn, not a text glyph: the braille dots character is missing from iOS fonts. */}
+                  <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true" style={{ display: "block" }}>
+                    {[3, 8, 13].flatMap((y) => [2, 8].map((x) => (
+                      <circle key={`${x}-${y}`} cx={x} cy={y} r="1.5" fill="currentColor" />
+                    )))}
+                  </svg>
                 </button>
               )}
               <span style={{
@@ -235,7 +241,9 @@ export default function ChainDiagram({
               display: "flex",
               alignItems: "center",
               gap: "7px",
+              minWidth: 0,
             }}>
+              <div style={{ display: "flex", alignItems: "center", gap: "7px", flex: 1, minWidth: 0 }}>
               {tone ? (
                 <>
                   <div className={
@@ -274,6 +282,41 @@ export default function ChainDiagram({
                   </span>
                 </>
               )}
+              </div>
+              {canMove && ([-1, 1] as const).map((dir) => {
+                const to = i + dir;
+                const disabled = to < 0 || to >= chain.length;
+                return (
+                  <button
+                    key={dir}
+                    onClick={() => onMove?.(i, to)}
+                    disabled={disabled}
+                    title={dir < 0 ? "Move left" : "Move right"}
+                    aria-label={`Move ${entry.component.name} ${dir < 0 ? "left" : "right"}`}
+                    style={{
+                      background: "none",
+                      border: "1px solid rgba(217,119,6,0.3)",
+                      borderRadius: "4px",
+                      color: "var(--pa-navtext)",
+                      opacity: disabled ? 0.3 : 1,
+                      cursor: disabled ? "default" : "pointer",
+                      width: "24px",
+                      height: "22px",
+                      padding: 0,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      flexShrink: 0,
+                      position: "relative",
+                      zIndex: 1,
+                    }}
+                  >
+                    <svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true">
+                      <path d={dir < 0 ? "M6 1 2 5l4 4" : "M2 1l4 4-4 4"} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </button>
+                );
+              })}
             </div>
           </div>
         );
