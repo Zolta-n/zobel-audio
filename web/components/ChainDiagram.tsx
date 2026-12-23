@@ -1,7 +1,10 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import type { ChainEntry, SystemReport, LinkReport, Verdict } from "@/types";
 import { CATEGORY_LABELS } from "@/types";
+
+const GAP_PX = 18;
 
 const AMP_CATEGORIES = new Set(["power_amp", "tube_amp_se", "tube_amp_pp", "integrated", "headphone_amp"]);
 
@@ -37,20 +40,64 @@ export default function ChainDiagram({
   chain,
   report,
   onRemoveAt,
+  onMove,
   insertAtIdx,
   onToggleInsertAt,
 }: {
   chain: ChainEntry[];
   report: SystemReport | null;
   onRemoveAt?: (idx: number) => void;
+  /** Reorder: move the component at `from` to position `to`. */
+  onMove?: (from: number, to: number) => void;
   insertAtIdx?: number | null;
   onToggleInsertAt?: (idx: number) => void;
 }) {
+  const gridRef = useRef<HTMLDivElement>(null);
+  // Drag-to-reorder. `step` is one column pitch (card width + gap) in px,
+  // `dx` how far the grabbed card has travelled, `to` the slot it would land in.
+  const [drag, setDrag] = useState<{ from: number; to: number; dx: number; step: number; startX: number } | null>(null);
+  const canMove = Boolean(onMove) && chain.length > 1;
+  // A keyboard move re-renders the cards; put focus back on the moved one so
+  // repeated arrow presses keep working.
+  const refocusIdx = useRef<number | null>(null);
+  useEffect(() => {
+    if (refocusIdx.current === null) return;
+    gridRef.current?.querySelectorAll<HTMLButtonElement>("[data-reorder-handle]")[refocusIdx.current]?.focus();
+    refocusIdx.current = null;
+  }, [chain]);
+
+  const startDrag = (e: React.PointerEvent<HTMLButtonElement>, i: number) => {
+    if (!canMove || !gridRef.current) return;
+    e.preventDefault();
+    e.currentTarget.setPointerCapture(e.pointerId);
+    const step = (gridRef.current.getBoundingClientRect().width + GAP_PX) / chain.length;
+    setDrag({ from: i, to: i, dx: 0, step, startX: e.clientX });
+  };
+  const moveDrag = (e: React.PointerEvent<HTMLButtonElement>) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.startX;
+    const to = Math.max(0, Math.min(chain.length - 1, drag.from + Math.round(dx / drag.step)));
+    setDrag({ ...drag, dx, to });
+  };
+  const endDrag = (commit: boolean) => {
+    if (!drag) return;
+    if (commit && drag.to !== drag.from) onMove?.(drag.from, drag.to);
+    setDrag(null);
+  };
+  /** Horizontal offset of card i while a drag is in progress. */
+  const offsetFor = (i: number): number => {
+    if (!drag) return 0;
+    if (i === drag.from) return drag.dx;
+    if (drag.from < drag.to && i > drag.from && i <= drag.to) return -drag.step;
+    if (drag.to < drag.from && i >= drag.to && i < drag.from) return drag.step;
+    return 0;
+  };
+
   return (
-    <div style={{
+    <div ref={gridRef} style={{
       display: "grid",
       gridTemplateColumns: `repeat(${chain.length}, minmax(0, 1fr))`,
-      gap: "18px",
+      gap: `${GAP_PX}px`,
       position: "relative",
     }}>
       {chain.length > 1 && (
@@ -67,10 +114,60 @@ export default function ChainDiagram({
         return (
           <div
             key={`${entry.component.id}-${i}`}
-            className="pa-rack-unit pa-fade-up"
-            style={{ padding: "20px 20px 16px", animationDuration: "0.8s", animationDelay: `${0.05 + i * 0.1}s` }}
+            // The entry animation holds `transform`, so it is dropped while dragging.
+            className={drag ? "pa-rack-unit" : "pa-rack-unit pa-fade-up"}
+            style={{
+              padding: "20px 20px 16px",
+              animationDuration: "0.8s",
+              animationDelay: `${0.05 + i * 0.1}s`,
+              ...(drag
+                ? {
+                    transform: `translateX(${offsetFor(i)}px)${i === drag.from ? " scale(1.03)" : ""}`,
+                    transition: i === drag.from ? "none" : "transform 0.2s ease",
+                    zIndex: i === drag.from ? 3 : undefined,
+                    opacity: i === drag.from ? 0.92 : undefined,
+                  }
+                : {}),
+            }}
           >
             <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "9px" }}>
+              {canMove && (
+                <button
+                  data-reorder-handle
+                  onPointerDown={(e) => startDrag(e, i)}
+                  onPointerMove={moveDrag}
+                  onPointerUp={() => endDrag(true)}
+                  onPointerCancel={() => endDrag(false)}
+                  onKeyDown={(e) => {
+                    const to = e.key === "ArrowLeft" ? i - 1 : e.key === "ArrowRight" ? i + 1 : -1;
+                    if (to < 0 || to >= chain.length) return;
+                    e.preventDefault();
+                    refocusIdx.current = to;
+                    onMove?.(i, to);
+                  }}
+                  title="Drag to reorder (or focus and use ← →)"
+                  aria-label={`Reorder ${entry.component.name}: position ${i + 1} of ${chain.length}. Drag, or use the left and right arrow keys.`}
+                  style={{
+                    background: "none",
+                    border: "none",
+                    color: "var(--pa-faint)",
+                    fontSize: "1rem",
+                    lineHeight: 1,
+                    // Generous touch target without growing the header row.
+                    padding: "8px 6px",
+                    margin: "-8px -4px -8px -8px",
+                    cursor: drag?.from === i ? "grabbing" : "grab",
+                    touchAction: "none",
+                    userSelect: "none",
+                    WebkitUserSelect: "none",
+                    position: "relative",
+                    zIndex: 1,
+                    flexShrink: 0,
+                  }}
+                >
+                  ⠿
+                </button>
+              )}
               <span style={{
                 fontSize: "0.54rem",
                 letterSpacing: "0.28em",
@@ -181,7 +278,7 @@ export default function ChainDiagram({
           </div>
         );
       })}
-      {onToggleInsertAt && chain.length > 1 && chain.slice(0, -1).map((entry, k) => (
+      {onToggleInsertAt && !drag && chain.length > 1 && chain.slice(0, -1).map((entry, k) => (
         <button
           key={`insert-${entry.component.id}-${k}`}
           onClick={() => onToggleInsertAt(k + 1)}
