@@ -2,7 +2,7 @@
 
 Newest first.
 
-## 2026-12-24 08:38 (Asia/Shanghai; 00:38 UTC) – batch 122, scheduled
+## 2026-12-24 00:38 (Asia/Shanghai; 16:38 UTC Dec 23) – batch 122, scheduled
 - Lineup: skipped (no to_verify brands; 102/102 verified).
 - Collected: 0 (no todo rows with lineup verified/added).
 - Checked: 2 OK – **eat-fortissimo-f-note-jo-no-8** and **thorens-td-124-dd-spu-124** (batch 121b). All values match the cited sources; HFN's Jo No.8 lab report still can't be opened, so the Jo No.8 values stay rated (four sources agree).
