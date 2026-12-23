@@ -4,6 +4,7 @@ import { useState, useCallback, useMemo } from "react";
 import type { UIComponent, ChainEntry, ContextSettings, SystemReport } from "@/types";
 import { CABLE_DEFS } from "@/types";
 import { suggestCableId } from "@/lib/cableSuggest";
+import { moveChainEntry } from "@/lib/chainReorder";
 import ResultsPanel from "@/components/ResultsPanel";
 import ChainDiagram from "@/components/ChainDiagram";
 import RoomCanvas from "@/components/RoomCanvas";
@@ -214,6 +215,12 @@ export default function ChainBuilder({
 
   const removeAt = useCallback((idx: number) => {
     setChain((prev) => prev.filter((_, i) => i !== idx));
+    setInsertAtIdx(null);
+    setReport(null);
+  }, []);
+
+  const moveComponent = useCallback((from: number, to: number) => {
+    setChain((prev) => moveChainEntry(prev, from, to));
     setInsertAtIdx(null);
     setReport(null);
   }, []);
@@ -430,6 +437,7 @@ export default function ChainBuilder({
                 chain={chain}
                 report={report}
                 onRemoveAt={removeAt}
+                onMove={moveComponent}
                 insertAtIdx={insertAtIdx}
                 onToggleInsertAt={(idx) => setInsertAtIdx(insertAtIdx === idx ? null : idx)}
               />
