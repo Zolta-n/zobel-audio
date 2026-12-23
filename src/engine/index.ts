@@ -38,6 +38,7 @@ import { digitalLink, digitalInterfaceNotes } from "./checks/digitalLink";
 import { recommendForChain } from "./recommend";
 import type { Recommendation } from "./recommend";
 import { gainStructure, endToEndSpl } from "./system";
+import { resolveLink } from "./resolveLink";
 
 export interface LinkReport {
   from: string;
@@ -64,29 +65,6 @@ export type {
 } from "./recommend";
 export { enumerateLinkOptions } from "./recommend";
 
-// Priority for picking the link domain when more than one matches.
-const DOMAIN_PRIORITY: SignalDomain[] = ["speaker", "headphone", "line", "phono", "digital"];
-
-function resolveLink(
-  from: Component,
-  to: Component,
-): { domain: SignalDomain; out: Port; in: Port; connectorMismatch: boolean } | undefined {
-  for (const domain of DOMAIN_PRIORITY) {
-    const outs = (from.outputs ?? []).filter((p) => p.domain === domain);
-    const ins = (to.inputs ?? []).filter((p) => p.domain === domain);
-    if (outs.length === 0 || ins.length === 0) continue;
-    // Prefer a port pair that shares a physical connector (e.g. XLR→XLR).
-    for (const out of outs) {
-      const match = ins.find((i) => i.connector === out.connector);
-      if (match) return { domain, out, in: match, connectorMismatch: false };
-    }
-    // Domain matches but no shared connector — usable with an adapter.
-    return { domain, out: outs[0]!, in: ins[0]!, connectorMismatch: true };
-  }
-  return undefined;
-}
-
-
 // Which spec kinds each domain's checks expect on the out/in ports.
 const EXPECTED_KINDS: Record<SignalDomain, { out: string; in: string }> = {
   digital: { out: "digital_out", in: "digital_in" },
@@ -104,6 +82,11 @@ function asSpeakerCable(cable?: Cable): SpeakerCable | undefined {
 }
 function asDigitalCable(cable?: Cable): DigitalCable | undefined {
   return cable?.kind === "digital" ? cable : undefined;
+}
+
+function cableName(cable: Cable): string {
+  if (cable.kind === "digital") return `${cable.connector} digital cable`;
+  return cable.kind === "speaker" ? "speaker cable" : "analog interconnect";
 }
 
 /** Run all checks for a single resolved link. */
@@ -187,7 +170,7 @@ export function evaluateChain(chain: Chain): SystemReport {
   for (let i = 0; i < chain.nodes.length - 1; i++) {
     const fromNode = chain.nodes[i]!;
     const toNode = chain.nodes[i + 1]!;
-    const link = resolveLink(fromNode.component, toNode.component);
+    const link = resolveLink(fromNode.component, toNode.component, fromNode.cableToNext);
     if (!link) {
       links.push({
         from: fromNode.component.name,
@@ -205,7 +188,32 @@ export function evaluateChain(chain: Chain): SystemReport {
       });
       continue;
     }
-    const results = checkLink(link.domain, link.out, link.in, fromNode.cableToNext, chain);
+    const cable = fromNode.cableToNext;
+    // A cable that can't make this connection isn't fed to the checks.
+    const results = checkLink(link.domain, link.out, link.in, link.cableMismatch ? undefined : cable, chain);
+    if (cable && link.cableMismatch) {
+      results.push({
+        id: "cable_match",
+        label: "Selected cable",
+        verdict: "warn",
+        explanation:
+          `The selected ${cableName(cable)} can't connect ${fromNode.component.name} to ${toNode.component.name} — ` +
+          `they share no ${cable.kind === "digital" ? "digital" : cable.kind === "speaker" ? "speaker-level" : "analog"} connection. ` +
+          `Evaluated over the ${link.domain} connection instead; pick a matching cable.`,
+      });
+    } else if (
+      cable?.kind === "digital" &&
+      (link.out.connector !== cable.connector || link.in.connector !== cable.connector)
+    ) {
+      results.push({
+        id: "cable_match",
+        label: "Selected cable",
+        verdict: "warn",
+        explanation:
+          `The selected ${cableName(cable)} doesn't fit both ends: the digital output is ${link.out.connector}, ` +
+          `the input is ${link.in.connector}. Pick the cable type both devices share.`,
+      });
+    }
     if (link.connectorMismatch) {
       results.push({
         id: "connector_match",

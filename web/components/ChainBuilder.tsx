@@ -2,7 +2,8 @@
 
 import { useState, useCallback, useMemo } from "react";
 import type { UIComponent, ChainEntry, ContextSettings, SystemReport } from "@/types";
-import { CABLE_DEFS, CABLE_SUGGESTION } from "@/types";
+import { CABLE_DEFS } from "@/types";
+import { suggestCableId } from "@/lib/cableSuggest";
 import ResultsPanel from "@/components/ResultsPanel";
 import ChainDiagram from "@/components/ChainDiagram";
 import RoomCanvas from "@/components/RoomCanvas";
@@ -21,12 +22,12 @@ const DEMO_CHAINS: Record<string, { componentIds: string[]; cableIds: string[] }
   speaker: {
     // Schiit Modi 5 → Schiit Freya+ → Schiit Aegir 2F → Wharfedale Linton
     componentIds: ["schiit-modi-5", "freya-plus-f", "aegir-2f", "wharfedale-linton"],
-    cableIds:     ["coax", "xlr-1m", "speaker-12awg-3m", "none"],
+    cableIds:     ["rca-1m", "xlr-1m", "speaker-12awg-3m", "none"],
   },
   headphone: {
     // Schiit Modi 5 → Schiit Asgard X → Meze 109 PRO
     componentIds: ["schiit-modi-5", "schiit-asgard-x", "meze-audio-109-pro"],
-    cableIds:     ["coax", "none", "none"],
+    cableIds:     ["rca-1m", "none", "none"],
   },
 };
 
@@ -68,8 +69,14 @@ export default function ChainBuilder({
         // Match cable object back to a cable definition
         let cableId = "none";
         if (node.cable) {
+          // Compare every field the definition carries: kind + length alone
+          // can't tell optical from USB, or RCA from XLR, and the cable type
+          // decides which connection gets evaluated.
+          const saved = node.cable as Record<string, unknown>;
           const match = CABLE_DEFS.find(c =>
-            c.cable && c.cable.kind === node.cable!.kind && c.cable.lengthM === node.cable!.lengthM
+            c.cable && Object.entries(c.cable).every(([k, v]) => saved[k] === v)
+          ) ?? CABLE_DEFS.find(c =>
+            c.cable && c.cable.kind === saved.kind && c.cable.lengthM === saved.lengthM
           );
           if (match) cableId = match.id;
         }
@@ -86,7 +93,7 @@ export default function ChainBuilder({
           const next = components[i + 1];
           return {
             component: c,
-            cableId: next ? (CABLE_SUGGESTION[`${c.category}->${next.category}`] ?? "xlr-1m") : "none",
+            cableId: next ? suggestCableId(c, next) : "none",
           };
         });
       }
@@ -142,7 +149,7 @@ export default function ChainBuilder({
       const from = catalogById[fromId];
       const to   = catalogById[toId];
       if (!from || !to) return "none";
-      return CABLE_SUGGESTION[`${from.category}->${to.category}`] ?? "xlr-1m";
+      return suggestCableId(from, to);
     },
     [catalogById],
   );
@@ -213,6 +220,8 @@ export default function ChainBuilder({
 
   const setCableAt = useCallback((idx: number, cableId: string) => {
     setChain((prev) => prev.map((n, i) => (i === idx ? { ...n, cableId } : n)));
+    // The cable decides which connection is evaluated — drop the stale report.
+    setReport(null);
   }, []);
 
   const evaluate = useCallback(async () => {

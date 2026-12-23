@@ -89,8 +89,9 @@ export function pairKind(source: PairComponent, load: PairComponent): PairKind |
 
 /**
  * Cable the builder pre-selects between these two categories
- * (ChainBuilder.suggestCable). Using the same one keeps the damping factor,
- * and so every number, identical to what the builder shows.
+ * (lib/cableSuggest, which only refines this rule for line/digital links —
+ * never for the amp → speaker/headphone pairs evaluated here). Using the same
+ * one keeps the damping factor, and so every number, identical to the builder.
  */
 export function suggestedCableId(sourceCategory: string, loadCategory: string): string {
   return CABLE_SUGGESTION[`${sourceCategory}->${loadCategory}`] ?? "xlr-1m";
