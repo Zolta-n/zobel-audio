@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-12-26 12:38 (Asia/Shanghai; 04:38 UTC Dec 26) – batch 137, scheduled
+- **Queue empty – stopped.** No to_verify brands (102/102 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 232 needs_review, 6 skipped, 1494 checked.
+- Lineup: skipped. Collected: 0. Checked: 0.
+- Owner decisions still open: as batch 123. **Please pause the scheduled task** until the queue gets new work.
+- Validator: 0 errors, 484 warnings (1662 files; unchanged).
+
 ## 2026-12-26 08:38 (Asia/Shanghai; 00:38 UTC Dec 26) – batch 136, scheduled
 - **Queue empty – stopped.** No to_verify brands (102/102 verified); no todo rows with lineup verified/added; no collected rows to check. State unchanged: 189 todo (all lineup_status=discontinued), 232 needs_review, 6 skipped, 1494 checked.
 - Lineup: skipped. Collected: 0. Checked: 0.
